@@ -1,0 +1,445 @@
+@g5 Adding and subtracting fractions | Give fractions the same size parts, then add or take away.
+#
+^ I can give two fractions a common denominator.
+. Set the first fraction to 1/2 and the second to 1/3. Then change them to 3/6 and 2/6. The colored parts do not change size. | {"params":{"a":1,"b":2,"c":1,"d":3},"layers":{"second":true}}
+- You can only add parts of the **same size**. So find a **common denominator**.
+- Use a number both bottoms divide into. For 2 and 3, use 6. The **least** one keeps numbers small.
+- Multiply top and bottom by the **same** number: 1/2 = 3/6, 1/3 = 2/6.
+- Then add the tops and **keep** the bottom: 3/6 + 2/6 = 5/6.
+- Never add the bottoms.
+> 3/4 − 1/6 => Use 12: 9/12 − 2/12 = **7/12**
+~ common denominator = a bottom number that two fractions share
+~ numerator = the top number
+? What is a common denominator of 1/4 and 1/5? | 20 | 9 | 5 | 4 :: 4 × 5 = 20, and both divide into it.
+? 1/2 + 1/5 = | 7/10 | 2/7 | 1/7 | 2/10 :: 5/10 + 2/10.
+! 2/3 + 1/4 = | 11/12 | 3/7 | 3/12 | 8/12 :: 8/12 + 3/12.
+! 5/6 − 1/3 = | 1/2 | 4/3 | 4/6 | 2/3 :: 5/6 − 2/6 = 3/6.
+! What went wrong in 1/3 + 1/3 = 2/6? | The bottoms were added | The tops were added | Nothing | It should be 1/6 :: It is 2/3.
+#
+^ I can add and subtract mixed numbers.
+. Show 7/4 with the first fraction. It is 1 whole and 3/4 more. | {"params":{"a":7,"b":4},"layers":{}}
+- A **mixed number** has a whole part and a fraction: 1 3/4 = 7/4.
+- Add the wholes and add the fractions. If the fractions make more than 1, **regroup**.
+- To subtract when the first fraction is too small, **borrow 1** from the whole: 5 1/4 = 4 5/4.
+- You can also change both to fractions greater than 1.
+> 3 1/2 + 1 2/3 => 3/6 + 4/6 = 7/6 = 1 1/6. Wholes: 3 + 1 + 1 = 5. **5 1/6**
+~ mixed number = a whole number and a fraction together
+~ improper fraction = a fraction whose top is as big as or bigger than its bottom
+? 2 1/4 + 1 1/4 = | 3 1/2 | 3 2/8 | 4 | 3 1/4 :: 2/4 is 1/2.
+? What is 2 3/5 as a fraction? | 13/5 | 6/5 | 23/5 | 5/13 :: 2 × 5 + 3 = 13.
+! 4 1/3 − 1 2/3 = | 2 2/3 | 3 1/3 | 3 2/3 | 2 1/3 :: 3 4/3 − 1 2/3.
+! 1 5/6 + 2 1/2 = | 4 1/3 | 3 6/8 | 4 | 3 1/3 :: 5/6 + 3/6 = 8/6, which is 1 1/3.
+! 6 − 2 3/8 = | 3 5/8 | 4 3/8 | 4 5/8 | 3 3/8 :: 5 8/8 − 2 3/8.
+#
+^ I can estimate with 0, 1/2 and 1.
+. Set 7/8. It is close to 1. Set 3/7. It is close to 1/2. | {"params":{"a":7,"b":8},"layers":{"line":true}}
+- Is the fraction near **0**, **1/2** or **1**? Round it, then add.
+- Near 1/2: the top is about **half** the bottom.
+- If an answer is far from your estimate, look for a mistake.
+> Is 1/2 + 3/7 = 4/9 possible? => 3/7 is about 1/2, so the sum is about 1. 4/9 is less than 1/2. **No.**
+~ benchmark = an easy number to compare with
+? 5/9 is closest to | 1/2 | 0 | 1 | 2 :: Half of 9 is 4.5.
+? 9/10 + 11/12 is about | 2 | 1 | 1/2 | 20 :: Each is near 1.
+! 1/8 + 1/10 is about | 0 | 1/2 | 1 | 2 :: Both are small.
+! Which answer to 4/5 + 1/9 makes sense? | 41/45 | 5/14 | 5/45 | 2 1/2 :: It should be a bit less than 1.
+! 6 7/8 − 2 1/12 is about | 5 | 4 | 3 | 8 :: 7 − 2.
+#
+^ I can solve word problems with fractions.
+. Set 3/4 and 1/2 and compare. How much longer is the first? | {"params":{"a":3,"b":4,"c":1,"d":2},"layers":{"second":true}}
+- Both fractions must be parts of the **same whole**.
+- Picture it. Choose + or −. Find a common denominator. **Check** with an estimate.
+- Simplify at the end: divide top and bottom by the same number.
+> Ana ran 2/3 mile and Ben ran 3/4 mile. How much farther did Ben run? => 9/12 − 8/12 = **1/12 mile**
+~ simplify = write a fraction with smaller numbers
+? A cup has 3/4 cup of milk. You drink 1/3 cup. How much is left? | 5/12 cup | 2/1 cup | 2/4 cup | 1/12 cup :: 9/12 − 4/12.
+? You use 1/2 yard and 3/8 yard of ribbon. How much in all? | 7/8 yard | 4/10 yard | 4/8 yard | 1 yard :: 4/8 + 3/8.
+! A trail is 5 miles. You walked 2 3/4 miles. How far is left? | 2 1/4 mi | 3 1/4 mi | 3 3/4 mi | 2 3/4 mi :: 4 4/4 − 2 3/4.
+! Three friends ate 1/2, 1/6 and 1/4 of a pie. How much did they eat? | 11/12 | 3/12 | 3/24 | 5/6 :: 6/12 + 2/12 + 3/12.
+! Simplify 18/24. | 3/4 | 9/10 | 2/3 | 6/12 :: Divide both by 6.
+@g5 Multiplying and dividing fractions | Take part of a part, or see how many fit.
+#
+^ I can find a fraction of a number.
+. Show 2/3. Imagine the bar is 12 candies. Each part holds 4. | {"params":{"a":2,"b":3},"layers":{}}
+- **Of** means multiply. 2/3 of 12 = 2/3 × 12.
+- **Divide** by the bottom, then **multiply** by the top: 12 ÷ 3 = 4, 4 × 2 = 8.
+- A fraction is also a division: **3/4 = 3 ÷ 4**. Three pizzas for 4 people is 3/4 each.
+- Multiplying by a fraction **less than 1** makes a number **smaller**.
+> 3/5 of 20 => 20 ÷ 5 = 4, 4 × 3 = **12**
+~ product = the answer when you multiply
+?n What is 3/4 of 24? | 18 |  | 0 :: 24 ÷ 4 × 3 = 18
+? 5 cakes are shared by 8 people. How much does each get? | 5/8 of a cake | 8/5 of a cake | 1/8 of a cake | 3 cakes :: 5 ÷ 8.
+!n What is 5/6 of 30? | 25 |  | 0 :: 30 ÷ 6 × 5 = 25
+!n 2/7 of 21 students wear glasses. How many is that? | 6 | students | 0 :: 21 ÷ 7 × 2 = 6
+! Without working it out: 7/8 × 50 is | less than 50 | more than 50 | exactly 50 | 0 :: 7/8 is less than 1.
+#
+^ I can multiply two fractions.
+. Show 1/2 with the first bar and 1/3 with the second. Half of a third is a sixth. | {"params":{"a":1,"b":2,"c":1,"d":3},"layers":{"second":true}}
+- Multiply **tops**, multiply **bottoms**: 2/3 × 4/5 = 8/15.
+- You do **not** need a common denominator.
+- Picture a rectangle: 2/3 wide and 4/5 tall. Its area is 8 of 15 equal boxes.
+- Change **mixed numbers** first: 1 1/2 = 3/2.
+- You can cancel before you multiply: 3/4 × 2/3, cross out the 3s → 2/4 = 1/2.
+> 1 1/2 × 2/5 => 3/2 × 2/5 = 6/10 = **3/5**
+~ area model = a rectangle used to show multiplying
+? 1/2 × 3/4 = | 3/8 | 4/6 | 3/4 | 5/4 :: 1 × 3 over 2 × 4.
+? 2/5 × 5/6 = | 1/3 | 7/11 | 10/11 | 2/6 of 5 :: 10/30.
+! 3/4 × 8/9 = | 2/3 | 11/13 | 24/13 | 3/9 :: 24/36.
+! 2 1/3 × 3/7 = | 1 | 2 1/7 | 6/21 | 2 4/10 :: 7/3 × 3/7 = 21/21.
+! A garden is 3/4 yard by 2/3 yard. What is its area? | 1/2 square yard | 5/7 square yard | 17/12 square yard | 6/7 square yard :: 6/12.
+#
+^ I can divide with unit fractions.
+. Show 1/4. How many fourths fit in 1? In 3? | {"params":{"a":1,"b":4},"layers":{"line":true}}
+- **Whole ÷ unit fraction**: how many fit? 3 ÷ 1/4 = 12, because 4 fit in each whole.
+- **Unit fraction ÷ whole**: share it. 1/4 ÷ 3 = 1/12.
+- Rule: 3 ÷ 1/4 = 3 × 4. And 1/4 ÷ 3 = 1/(4 × 3).
+- Dividing by a fraction less than 1 gives a **bigger** answer.
+> 1/2 pound of nuts is shared by 5. How much does each get? => 1/2 ÷ 5 = **1/10 pound**
+~ unit fraction = a fraction with 1 on top
+?n What is 5 ÷ 1/3? | 15 |  | 0 :: 5 × 3 = 15
+? 1/6 ÷ 2 = | 1/12 | 1/3 | 2/6 | 12 :: Cut each sixth in two.
+!n How many 1/8-pound burgers can you make from 4 pounds? | 32 | burgers | 0 :: 4 × 8 = 32
+! Which story fits 1/3 ÷ 4? | 4 friends share 1/3 of a pizza | 4 pizzas are cut in thirds | 1/3 of 4 friends eat | 4 more than 1/3 :: Each gets 1/12.
+! 6 ÷ 1/2 is | 12 | 3 | 6 1/2 | 1/12 :: 12 halves fit in 6.
+#
+^ I can choose the operation in a word problem.
+. Set 3/4 as the first bar. Half of it, or how many 1/4s fit? Different questions need different operations. | {"params":{"a":3,"b":4,"c":1,"d":4},"layers":{"second":true}}
+- **Part of a part** (*of*): multiply.
+- **How many fit** or **share equally**: divide.
+- **In all** or **left**: add or subtract.
+- Check the size: should the answer be bigger or smaller?
+> A recipe needs 2/3 cup of oil. You make half. How much oil? => 1/2 × 2/3 = **1/3 cup**
+~ operation = add, subtract, multiply or divide
+? A 6-foot board is cut into 1/2-foot pieces. How do you find how many? | 6 ÷ 1/2 | 6 × 1/2 | 6 − 1/2 | 1/2 ÷ 6 :: How many halves fit?
+? 3/5 of the class plays a sport. 1/3 of those play soccer. What part of the class plays soccer? | 1/5 | 4/8 | 14/15 | 1/3 :: 1/3 × 3/5.
+!n A jug holds 3 liters. A cup holds 1/4 liter. How many cups can you fill? | 12 | cups | 0 :: 3 × 4 = 12
+! You have 7/8 yard of cloth and use 1/4 yard. How much is left? | 5/8 yard | 6/4 yard | 7/32 yard | 3 1/2 yards :: 7/8 − 2/8.
+! A rug is 2 1/2 feet by 4 feet. What is its area? | 10 square feet | 6 1/2 square feet | 13 square feet | 8 1/2 square feet :: 5/2 × 4.
+@g5 Volume | Measure how much space a solid takes up.
+#
+^ I can count unit cubes.
+. Show the cubes. Build a box 3 wide, 2 deep and 2 high. Count one layer, then the layers. | {"params":{"shape":0,"width":3,"depth":2,"height":2},"layers":{"cubes":true}}
+- **Volume** is the space inside a solid. We count it in **cubic** units.
+- A **unit cube** is 1 by 1 by 1. Its volume is 1 cubic unit.
+- Pack them with **no gaps** and no overlaps.
+- Count one **layer**, then multiply by the number of layers. Do not forget the hidden cubes.
+> One layer has 6 cubes. There are 4 layers. What is the volume? => 6 × 4 = **24 cubic units**
+~ volume = the space inside a solid
+~ cubic unit = a cube that measures 1 on each side
+?n A box is 4 cubes long, 2 wide and 1 high. How many cubes? | 8 | cubes | 0 :: 4 × 2 × 1 = 8
+? Which unit measures volume? | cubic cm | square cm | cm | grams :: cm³.
+!n Each layer has 9 cubes. There are 3 layers. What is the volume? | 27 | cubic units | 0 :: 9 × 3 = 27
+! Why can you not measure volume with marbles exactly? | They leave gaps | They are round and red | They roll away | They are too small :: Unit cubes fill the space.
+!n A box holds 20 cubes in 4 equal layers. How many cubes are in each layer? | 5 | cubes | 0 :: 20 ÷ 4 = 5
+#
+^ I can use the volume formula.
+. Set 5 by 4 by 3. Then change only the height and watch the total. | {"params":{"shape":0,"width":5,"depth":4,"height":3},"layers":{"cubes":true}}
+- For a box: **V = l × w × h**. Also **V = B × h**, where B is the area of the base.
+- You may multiply in any order.
+- Know V and two sides? **Divide** to find the third.
+> A box is 8 in by 5 in by 3 in. => 8 × 5 × 3 = **120 in³**
+~ base = the bottom face
+~ rectangular prism = a box shape
+?n A box is 6 cm by 4 cm by 5 cm. What is its volume? | 120 | cm³ | 0 :: 6 × 4 × 5 = 120
+?n The base area is 30 m² and the height is 3 m. What is the volume? | 90 | m³ | 0 :: 30 × 3 = 90
+!n A cube has edges of 5 ft. What is its volume? | 125 | ft³ | 0 :: 5 × 5 × 5 = 125
+!n The volume is 84 in³. The base is 7 in by 3 in. What is the height? | 4 | in | 0 :: 84 ÷ (7 × 3) = 4
+! You double the height of a box. Its volume | doubles | stays the same | is 4 times as big | is 8 times as big :: Twice as many layers.
+#
+^ I can find the volume of combined solids.
+. Look at one box, then picture a smaller box on top. Add the two. | {"params":{"shape":0,"width":4,"depth":3,"height":2},"layers":{"cubes":true}}
+- Cut the solid into **boxes that do not overlap**. Find each volume. **Add.**
+- Or find a big box and **subtract** the missing part.
+- Label the size of each box before you multiply.
+> A step is made of a 4 × 2 × 1 box and a 2 × 2 × 1 box. => 8 + 4 = **12 cubic units**
+~ composite solid = a solid made of simpler ones
+?n Two boxes: 5 × 2 × 3 and 2 × 2 × 2. What is the total volume? | 38 | cubic units | 0 :: 5 × 2 × 3 + 2 × 2 × 2 = 38
+?n A 6 × 5 × 4 block has a 2 × 2 × 4 hole cut through it. What volume is left? | 104 | cubic units | 0 :: 6 × 5 × 4 − 2 × 2 × 4 = 104
+!n An L-shaped solid is a 3 × 3 × 2 box and a 4 × 3 × 1 box. What is its volume? | 30 | cubic units | 0 :: 3 × 3 × 2 + 4 × 3 × 1 = 30
+! What must be true of the boxes you cut a solid into? | They do not overlap | They are all cubes | They are the same | There are three :: Or you would count space twice.
+!n Three cubes with edges of 2 are stacked. What is the total volume? | 24 | cubic units | 0 :: 3 × 2 × 2 × 2 = 24
+#
+^ I can solve word problems about volume.
+. Set 8 by 5 by 4, like a small fish tank. | {"params":{"shape":0,"width":8,"depth":5,"height":4},"layers":{"ghost":true}}
+- **Fill, pack, hold** → volume. **Cover, wrap** → area. **Around** → perimeter.
+- All sides must be in the **same unit**.
+- 1 cubic centimeter holds **1 mL**. 1,000 cm³ = 1 L.
+- How many small boxes fit? Divide the volumes only if they pack with no gaps.
+> A tank is 50 cm by 20 cm by 30 cm. How many liters? => 30,000 cm³ = **30 L**
+~ capacity = how much a container can hold
+?n A sandbox is 6 ft by 4 ft and 1 ft deep. How many cubic feet of sand fill it? | 24 | ft³ | 0 :: 6 × 4 × 1 = 24
+? You want to wrap a gift. What do you need to know? | Surface area | Volume | Perimeter only | Weight :: Paper covers it.
+!n How many 1-inch cubes fit in a box 10 in by 6 in by 2 in? | 120 | cubes | 0 :: 10 × 6 × 2 = 120
+!n A truck bed is 8 ft by 5 ft by 2 ft. Each crate is 2 cubic feet and they fill it exactly. How many crates? | 40 | crates | 0 :: 8 × 5 × 2 ÷ 2 = 40
+!n A tank holds 24000 cm³. How many liters is that? | 24 | L | 0 :: 24000 ÷ 1000 = 24
+@g5 Coordinate plane | Give every point an address.
+#
+^ I can read an ordered pair.
+. Look at the axes on the graph. They cross at the origin. | {}
+- The **x-axis** goes across. The **y-axis** goes up. They cross at the **origin**, (0, 0).
+- An **ordered pair** (x, y) says how far **right**, then how far **up**.
+- **Order matters**: (2, 5) is not (5, 2).
+- Trick: walk along the hall (x) before you take the elevator (y).
+> Where is (4, 1)? => Start at 0, go **right 4, up 1**.
+~ origin = the point (0, 0)
+~ ordered pair = two numbers in order that name a point
+~ axis = a number line on a graph
+? In (3, 7), how far up do you go? | 7 | 3 | 10 | 4 :: The second number is y.
+? What is the point (0, 0) called? | The origin | The x-axis | The corner | The pair :: Both axes start there.
+! Which point is 6 right and 2 up? | (6, 2) | (2, 6) | (6, 6) | (8, 0) :: x first.
+! The point (0, 5) is on | the y-axis | the x-axis | the origin | neither axis :: It is 0 to the right.
+! Which point is farther right? | (7, 1) | (1, 7) | (3, 9) | (6, 8) :: It has the largest x.
+#
+^ I can plot points.
+. Drag x along the curve and read both numbers at the marker. | {}
+- Put your finger on the origin. Go **right**, then **up**. Make a dot. Label it.
+- Points with the **same x** are on one up-and-down line. Points with the **same y** are on one flat line.
+- The distance between them is the **difference** of the numbers that change.
+> How far is (2, 3) from (2, 9)? => Same x. 9 − 3 = **6 units**
+~ plot = mark a point on a graph
+?n How far is (1, 4) from (8, 4)? | 7 | units | 0 :: 8 − 1 = 7
+? Points (1, 1), (1, 5), (4, 5) are three corners of a rectangle. What is the fourth? | (4, 1) | (5, 1) | (1, 4) | (4, 4) :: Under (4, 5) and level with (1, 1).
+!n A rectangle has corners (0, 0), (6, 0), (6, 4), (0, 4). What is its area? | 24 | square units | 0 :: 6 × 4 = 24
+! Which points are on the same flat line? | (2, 3) and (9, 3) | (2, 3) and (2, 9) | (1, 2) and (2, 1) | (0, 0) and (3, 3) :: Same y.
+! Lia went up 5 and right 2 to plot (5, 2). What should she have done? | Right 5, up 2 | Left 5, up 2 | Up 2 only | Nothing, it is right :: x comes first.
+#
+^ I can graph two patterns.
+. Slide x and watch y change with it. A graph shows how two numbers move together. | {}
+- Make a table from two rules. *Add 2*: 0, 2, 4, 6. *Add 6*: 0, 6, 12, 18.
+- Pair them: (0, 0), (2, 6), (4, 12), (6, 18). Here y is always **3 times** x.
+- The points make a **straight line**.
+> x: add 1. y: add 4. Both start at 0. What is y when x is 5? => 5 × 4 = **20**
+~ corresponding = matching, in the same position
+?n x goes 0, 1, 2, 3. y goes 0, 5, 10, 15. What is y when x is 6? | 30 |  | 0 :: 6 × 5 = 30
+? x: 0, 3, 6. y: 0, 6, 12. How is y linked to x? | y is 2 times x | y is x plus 3 | y is half of x | y is x plus 6 :: 3 × 2 = 6.
+!n Rule for x: add 3. Rule for y: add 9. Both start at 0. What is y when x is 12? | 36 |  | 0 :: 12 × 3 = 36
+! Points (1, 4), (2, 8), (3, 12). Which comes next? | (4, 16) | (4, 13) | (5, 16) | (16, 4) :: y is 4 times x.
+! x: 0, 2, 4, 6. y: 0, 1, 2, 3. How is y linked to x? | y is half of x | y is twice x | y is x plus 1 | y is x minus 1 :: 2 → 1, 4 → 2.
+#
+^ I can read a graph about real life.
+. Imagine x is hours and y is miles. Move the marker and say what the point means. | {}
+- Read the **labels** first. What does x stand for? What does y stand for?
+- A point tells two facts: (3, 12) on a graph of hours and miles means **after 3 hours, 12 miles**.
+- **Steeper** means changing faster. **Flat** means not changing.
+> A graph shows weeks and plant height in cm. Point (4, 10). => **In week 4, the plant was 10 cm tall.**
+~ scale = how much each step on the axis is worth
+? On a graph of hours and temperature, (2, 70) means | at 2 hours it was 70° | at 70 hours it was 2° | it rose 70° | it was 72° :: x is hours.
+? A flat line on a graph of time and distance means | the person stopped | the person ran | the person went home | time stopped :: Distance does not change.
+!n A graph goes through (1, 8) and (2, 16): hours and dollars earned. How many dollars after 5 hours? | 40 | dollars | 0 :: 5 × 8 = 40
+! Runner A's line is steeper than runner B's. A is | faster | slower | taller | tired :: More distance in the same time.
+! Each step on the y-axis is worth 5. A point is 3 steps up. What is y? | 15 | 3 | 8 | 5 :: 3 × 5.
+@g5 Order of operations | One rule so everyone gets the same answer.
+#
+^ I can use parentheses.
+- Do what is inside **( )** first. Then **[ ]**, then **{ }**: work from the inside out.
+- They can change the answer: 3 × (4 + 2) = 18, but 3 × 4 + 2 = 14.
+- Write a new line for each step.
+> 2 × [10 − (3 + 1)] => 3 + 1 = 4. 10 − 4 = 6. 2 × 6 = **12**
+~ parentheses = the marks ( ) that say do this first
+~ brackets = the marks [ ]
+?n What is (8 + 4) ÷ 3? | 4 |  | 0 :: (8 + 4) ÷ 3 = 4
+?n What is 20 − (6 + 5)? | 9 |  | 0 :: 20 − (6 + 5) = 9
+!n What is 5 × (9 − 3)? | 30 |  | 0 :: 5 × (9 − 3) = 30
+!n What is 3 × [12 − (2 + 4)]? | 18 |  | 0 :: 3 × (12 − (2 + 4)) = 18
+! Where do parentheses go to make 6 + 2 × 5 equal 40? | (6 + 2) × 5 | 6 + (2 × 5) | (6 + 2 × 5) | 6 + 2 × (5) :: 8 × 5.
+#
+^ I can multiply and divide before I add and subtract.
+- 1 Parentheses. 2 **Multiply and divide**, from left to right. 3 **Add and subtract**, from left to right.
+- × does not always come before ÷. Go **left to right**: 12 ÷ 3 × 2 = 8.
+- The same with + and −: 10 − 4 + 3 = 9.
+> 4 + 6 × 3 − 2 => 4 + 18 − 2 = **20**
+~ order of operations = the rule for which step comes first
+?n What is 7 + 3 × 4? | 19 |  | 0 :: 7 + 3 × 4 = 19
+?n What is 18 ÷ 6 × 3? | 9 |  | 0 :: 18 ÷ 6 × 3 = 9
+!n What is 20 − 8 + 2? | 14 |  | 0 :: 20 − 8 + 2 = 14
+!n What is 5 + 12 ÷ 4 × 2? | 11 |  | 0 :: 5 + 12 ÷ 4 × 2 = 11
+!n What is 6 × 5 − 4 × 3? | 18 |  | 0 :: 6 × 5 − 4 × 3 = 18
+#
+^ I can write an expression from words.
+- An **expression** has numbers and operations but no equal sign.
+- *Add 8 and 7, then multiply by 2*: 2 × (8 + 7).
+- *Subtract 3 **from** 10*: 10 − 3. Watch the order!
+- You can compare without working it out: 3 × (18,932 + 921) is **three times** as big as 18,932 + 921.
+> Write: *half of the sum of 6 and 4*. => **(6 + 4) ÷ 2**
+~ expression = numbers and operations with no equal sign
+~ sum = the answer when you add
+~ quotient = the answer when you divide
+? *Multiply 5 by 3, then subtract 1* is | 5 × 3 − 1 | 5 × (3 − 1) | 1 − 5 × 3 | 5 + 3 − 1 :: Multiply comes first.
+? *Subtract 4 from 9, then double it* is | 2 × (9 − 4) | 2 × 9 − 4 | 2 × (4 − 9) | 9 − 4 × 2 :: The subtraction is done first.
+! Which is 4 times as big as 256 + 81? | 4 × (256 + 81) | 4 + 256 + 81 | 4 × 256 + 81 | (256 + 81) ÷ 4 :: The whole sum is multiplied.
+! *The sum of 7 and 9, divided by 4* is | (7 + 9) ÷ 4 | 7 + 9 ÷ 4 | 4 ÷ (7 + 9) | 7 ÷ 4 + 9 :: The sum comes first.
+! You buy 3 pens at $2 and a $5 book. Which gives the cost? | 3 × 2 + 5 | 3 × (2 + 5) | 3 + 2 + 5 | 3 + 2 × 5 :: Only the pens are multiplied.
+#
+^ I can compare two patterns.
+- Make both lists from their rules. Line them up.
+- Look for a link: is one always **2 times**, **3 times** or **5 more than** the other?
+- Then explain **why**: if one adds 3 and the other adds 6 (both from 0), the second is always double.
+> A: start 0, add 4. B: start 0, add 12. How do they compare? => B is **3 times** A, because 12 is 3 times 4.
+~ relationship = how two things are linked
+?n A: 0, 5, 10, 15. B: 0, 10, 20, 30. When A is 35, what is B? | 70 |  | 0 :: 35 × 2 = 70
+? A: 1, 3, 5, 7. B: 4, 6, 8, 10. How do they compare? | B is 3 more than A | B is 4 times A | B is double A | A is 3 more :: Both add 2, and B starts 3 higher.
+! A: start 0, add 2. B: start 0, add 8. B is always | 4 times A | 6 more than A | 2 times A | the same :: 8 is 4 times 2.
+!n A: start 0, add 6. B: start 0, add 3. When B is 21, what is A? | 42 |  | 0 :: 21 × 2 = 42
+! Why does B stay double when A adds 5 and B adds 10, both from 0? | Each step of B is double A's step | They start at 5 | It is luck | B is even :: Every pair keeps the same link.
+@g5 Multi-digit multiplication and division | Handle big numbers with confidence.
+#
+^ I can multiply large numbers.
+- **Standard way**: multiply by the ones, then the tens (write a 0 first), then the hundreds (two 0s). Add.
+- 243 × 25: 243 × 5 = 1,215; 243 × 20 = 4,860; total 6,075.
+- **Estimate** first: 240 × 25 is about 6,000.
+> 316 × 42 => 632 + 12,640 = **13,272**
+~ partial product = part of the answer that you add up
+?n What is 134 × 23? | 3082 |  | 0 :: 134 × 23 = 3082
+?n What is 207 × 45? | 9315 |  | 0 :: 207 × 45 = 9315
+!n What is 1,250 × 16? | 20000 |  | 0 :: 1250 × 16 = 20000
+!n What is 618 × 74? | 45732 |  | 0 :: 618 × 74 = 45732
+! Why do we write a 0 when we multiply by the tens digit? | We are multiplying by tens | To fill space | It looks neat | The answer must be even :: 4 in 42 means 40.
+#
+^ I can divide by a two-digit number.
+- **Divide, multiply, subtract, bring down**, and repeat.
+- Round the divisor to guess each digit: for 32, think 30.
+- If what you subtract is too big, use 1 less. If what is left is as big as the divisor, use 1 more.
+- Write a **0** in the answer when it does not fit.
+> 768 ÷ 24 => 24 into 76: 3 (72). Left 4, bring down 8: 48 ÷ 24 = 2. **32**
+~ dividend = the number being divided
+~ divisor = the number you divide by
+?n What is 525 ÷ 21? | 25 |  | 0 :: 525 ÷ 21 = 25
+?n What is 1,344 ÷ 32? | 42 |  | 0 :: 1344 ÷ 32 = 42
+!n What is 4,590 ÷ 45? | 102 |  | 0 :: 4590 ÷ 45 = 102
+!n What is 2,418 ÷ 62? | 39 |  | 0 :: 2418 ÷ 62 = 39
+! How can you check 768 ÷ 24 = 32? | 32 × 24 | 768 + 24 | 32 + 24 | 768 × 24 :: Multiplying undoes dividing.
+#
+^ I can decide what to do with a remainder.
+- **Drop it**: how many full boxes? **Round up**: how many buses for everyone? **Use it**: how many are left? **Split it**: write a fraction or decimal.
+- 25 ÷ 4 = 6 R1 = 6 1/4 = 6.25.
+- The remainder is always **less** than the divisor.
+> 130 students ride buses that hold 48. How many buses? => 130 ÷ 48 = 2 R34. Everyone must ride: **3 buses**
+~ remainder = what is left over
+?n 100 eggs are packed in cartons of 12. How many full cartons? | 8 | cartons | 0 :: (100 − 4) ÷ 12 = 8
+? 7 miles are split evenly among 2 runners. Each runs | 3 1/2 miles | 3 miles | 4 miles | 3 R1 miles :: Distance can be split.
+!n 95 people sit at tables of 8. How many tables are needed? | 12 | tables | 0 :: (95 + 1) ÷ 8 = 12
+! 50 stickers are shared by 8 kids. How many are left over? | 2 | 6 | 8 | 0 :: 8 × 6 = 48.
+! Which could not be a remainder when you divide by 15? | 17 | 14 | 1 | 0 :: It must be less than 15.
+#
+^ I can estimate products and quotients.
+- **Round** to easy numbers: 389 × 21 is about 400 × 20 = 8,000.
+- For division, use **compatible** numbers: 3,478 ÷ 52 is about 3,500 ÷ 50 = 70.
+- An estimate catches big mistakes, such as a missing zero.
+> Is 612 × 48 = 2,937 possible? => 600 × 50 = 30,000. **No**, it is too small.
+~ compatible numbers = numbers that are easy to work with together
+? 296 × 31 is about | 9,000 | 900 | 90,000 | 600 :: 300 × 30.
+? 4,210 ÷ 68 is about | 60 | 6 | 600 | 400 :: 4,200 ÷ 70.
+! Which is a sensible answer for 503 × 79? | 39,737 | 3,973 | 397,370 | 582 :: About 500 × 80 = 40,000.
+! 7,150 ÷ 91 is about | 80 | 8 | 800 | 70,000 :: 7,200 ÷ 90.
+! You round both factors up. Your estimate will be | too high | too low | exact | zero :: Both got bigger.
+@g5 Classifying shapes | Sort shapes by their sides and angles.
+#
+^ I can classify triangles.
+- By **angles**: acute, right, obtuse. By **sides**: equilateral, isosceles, scalene.
+- The three angles always add to **180°**.
+- An **equilateral** triangle is also **isosceles**, because it has at least two equal sides. Its angles are all 60°.
+- Any two sides together must be **longer** than the third.
+> Two angles are 50° and 60°. Find the third and name the type. => 180 − 110 = **70°**. All are less than 90°: **acute**.
+~ classify = sort into groups
+?n Two angles of a triangle are 35° and 95°. What is the third? | 50 | ° | 0 :: 180 − 35 − 95 = 50
+? Which triangle has all sides equal? | Equilateral | Scalene | Right | Obtuse :: equi means equal.
+! Can you make a triangle with sides 2, 3 and 7? | No, 2 + 3 is less than 7 | Yes | Only a right one | Only a small one :: The short sides would not meet.
+! Every equilateral triangle is also | isosceles | right | obtuse | scalene :: It has at least two equal sides.
+!n A right triangle has an angle of 28°. What is the other small angle? | 62 | ° | 0 :: 90 − 28 = 62
+#
+^ I can classify quadrilaterals.
+- **Trapezoid**: at least one pair of parallel sides. **Parallelogram**: two pairs. **Rectangle**: parallelogram with 4 right angles. **Rhombus**: parallelogram with 4 equal sides. **Square**: both.
+- A **kite** has two pairs of equal sides that are next to each other.
+- The four angles add to **360°**.
+- (Some books say a trapezoid has *exactly* one pair.)
+> A shape has 4 equal sides and no right angles. Name it. => A **rhombus**.
+~ quadrilateral = a shape with four sides
+~ parallelogram = a quadrilateral with two pairs of parallel sides
+? Which is always a parallelogram? | Rectangle | Kite | Trapezoid | Any quadrilateral :: It has two pairs of parallel sides.
+?n Three angles of a quadrilateral are 90°, 80° and 100°. What is the fourth? | 90 | ° | 0 :: 360 − 90 − 80 − 100 = 90
+! Which shape is both a rectangle and a rhombus? | Square | Kite | Trapezoid | Triangle :: Right angles and equal sides.
+! A shape has two pairs of equal sides next to each other, and no parallel sides. It is a | kite | rhombus | rectangle | square :: Like the ones you fly.
+! What must a rhombus have? | 4 equal sides | 4 right angles | 5 sides | No parallel sides :: Its angles can be anything that fits.
+#
+^ I can use properties that pass down.
+- Shapes sit in a **hierarchy**, like a family tree. What is true of the big group is true of every group inside it.
+- All rectangles are parallelograms, so all rectangles have opposite sides that are equal.
+- It does **not** go back up: not all parallelograms are rectangles.
+- **Always, sometimes, never** are key words.
+> Is a square a parallelogram? => **Always.** It has two pairs of parallel sides.
+~ hierarchy = groups inside bigger groups
+~ property = something true of a shape
+? A rectangle is ___ a square. | sometimes | always | never | exactly :: Only when its sides are equal.
+? All parallelograms have opposite sides equal. So a rhombus | does too | does not | might | has five sides :: It is a parallelogram.
+! A square is ___ a rhombus. | always | sometimes | never | once :: It has 4 equal sides.
+! A trapezoid is ___ a triangle. | never | always | sometimes | often :: They have different numbers of sides.
+! Which statement is true? | All squares are rectangles. | All rectangles are squares. | All quadrilaterals are kites. | All rhombuses are squares. :: Properties pass down.
+#
+^ I can name polygons.
+- A **polygon** is closed, with straight sides that do not cross.
+- 3 triangle, 4 quadrilateral, 5 **pentagon**, 6 **hexagon**, 7 **heptagon**, 8 **octagon**, 9 **nonagon**, 10 **decagon**.
+- **Regular**: all sides and all angles equal.
+- A **circle** is not a polygon. It has no straight sides.
+> Is a stop sign a regular polygon? => Yes, a **regular octagon**: 8 equal sides and angles.
+~ polygon = a closed shape with straight sides
+~ regular = with all sides and angles equal
+? How many sides does a hexagon have? | 6 | 5 | 7 | 8 :: Like a honeycomb cell.
+? Which is not a polygon? | Circle | Square | Pentagon | Triangle :: It is curved.
+! A rectangle 3 by 5 is not regular because | its sides are not all equal | its angles are not equal | it is open | it is curved :: Regular needs both.
+!n A regular pentagon has sides of 7 cm. What is its perimeter? | 35 | cm | 0 :: 5 × 7 = 35
+! Which has the most sides? | Decagon | Octagon | Nonagon | Hexagon :: Ten.
+@g5 Powers of ten and measurement | Shift digits and switch units with ease.
+#
+^ I can multiply and divide by powers of ten.
+. Set 7, then 70, then 700. Each time the digit moves one place left. | {"params":{"n":70},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- 10^{2} = 10 × 10 = 100. 10^{3} = 1,000. The small number, the **exponent**, counts the zeros.
+- **Multiply** by 10: digits move one place **left**. **Divide**: one place **right**.
+- 3.6 × 100 = 360. 3.6 ÷ 100 = 0.036.
+- *Add a zero* does not work with decimals: 3.6 × 10 is 36, not 3.60.
+> 0.45 × 10^{3} => Move 3 places: **450**
+~ power of ten = 10 multiplied by itself, such as 10, 100, 1,000
+~ exponent = the small raised number
+?n What is 2.7 × 100? | 270 |  | 0 :: 2.7 × 100 = 270
+?n What is 85 ÷ 1,000? | 0.085 |  | 0 :: 85 ÷ 1000 = 0.085
+!n What is 6 × 10^{4}? | 60000 |  | 0 :: 6 × 10000 = 60000
+! What is 10^{5}? | 100,000 | 50 | 10,000 | 1,000,000 :: Five zeros.
+!n What is 0.09 × 1,000? | 90 |  | 0 :: 0.09 × 1000 = 90
+#
+^ I can change metric units with powers of ten.
+. Look at the places. Metric steps work just like place value. | {"params":{"n":250},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- km —1,000→ m —100→ cm —10→ mm.
+- Big → small: **multiply**. Small → big: **divide**.
+- 250 cm = 2.5 m. 0.75 kg = 750 g. 1,200 mL = 1.2 L.
+- Check: smaller units need a **bigger number**.
+> 3.4 km = ? m => 3.4 × 1,000 = **3,400 m**
+~ metric = the system built on tens
+?n How many meters are in 480 cm? | 4.8 | m | 0 :: 480 ÷ 100 = 4.8
+?n How many grams are in 2.35 kg? | 2350 | g | 0 :: 2.35 × 1000 = 2350
+!n How many liters are in 750 mL? | 0.75 | L | 0 :: 750 ÷ 1000 = 0.75
+!n How many millimeters are in 6.2 cm? | 62 | mm | 0 :: 6.2 × 10 = 62
+! Which is longest? | 0.5 km | 450 m | 4,000 cm | 30,000 mm :: 500 m, 450 m, 40 m, 30 m.
+#
+^ I can change customary units.
+. This set does not go by tens: 12, 3, 16, 4. You must remember each one. | {"params":{"n":36},"layers":{"tens":true,"ones":true}}
+- Length: 12 in = 1 ft, 3 ft = 1 yd, 5,280 ft = 1 mi. Weight: 16 oz = 1 lb, 2,000 lb = 1 ton. Volume: 8 fl oz = 1 cup, 2 c = 1 pt, 2 pt = 1 qt, 4 qt = 1 gal.
+- Big → small multiply, small → big divide.
+- Leftovers can be a fraction: 30 in = 2 1/2 ft.
+> 100 oz = ? lb => 100 ÷ 16 = 6 R4 = **6 lb 4 oz**, or 6 1/4 lb
+~ conversion = changing from one unit to another
+?n How many feet are in 84 inches? | 7 | ft | 0 :: 84 ÷ 12 = 7
+?n How many quarts are in 3.5 gallons? | 14 | qt | 0 :: 3.5 × 4 = 14
+!n How many yards are in 45 feet? | 15 | yd | 0 :: 45 ÷ 3 = 15
+!n How many ounces are in 2.5 pounds? | 40 | oz | 0 :: 2.5 × 16 = 40
+!n How many cups are in 5 pints? | 10 | cups | 0 :: 5 × 2 = 10
+#
+^ I can solve multi-step measurement problems.
+. Write each step before you use the number line in your head. | {"params":{"n":125},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- 1 What is asked, and in what **unit**? 2 **Convert** so units match. 3 Work it out. 4 Convert the answer if needed. 5 Check the size.
+- Write units beside every number.
+- Think about what a leftover means: 7.5 glasses is only 7 full ones.
+> A 1.5 L bottle fills glasses of 200 mL. How many full glasses? => 1,500 ÷ 200 = 7.5: **7 full glasses**
+~ step = one part of the work
+?n You walk 1.2 km to school and back each day. How many kilometers in 5 days? | 12 | km | 0 :: 1.2 × 2 × 5 = 12
+?n A 5 ft board is cut into 4 equal pieces. How many inches is each? | 15 | in | 0 :: 5 × 12 ÷ 4 = 15
+!n Apples cost $2 a pound. How many dollars for 40 ounces? | 5 | dollars | 0 :: 40 ÷ 16 × 2 = 5
+!n A tap drips 5 mL every minute. How many liters in 10 hours? | 3 | L | 0 :: 5 × 60 × 10 ÷ 1000 = 3
+!n A 2 kg bag of rice is split into 8 equal bags. How many grams is each? | 250 | g | 0 :: 2 × 1000 ÷ 8 = 250

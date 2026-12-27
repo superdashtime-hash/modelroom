@@ -1,0 +1,448 @@
+@g10 Reasoning and proof | Say why, one sure step at a time.
+#
+^ I can make and test conjectures.
+- **Inductive reasoning**: pattern → **conjecture** (may be wrong). **Deductive**: from accepted facts to a sure conclusion.
+- One **counterexample** disproves.
+- **Postulate** (accepted), **theorem** (proved), **definition**.
+- Examples never prove a general statement.
+> *All primes are odd.* => Counterexample: **2**
+~ conjecture = a statement believed true but not yet proved
+~ counterexample = one case that shows a statement is false
+? *n² > n for every number n.* Which is a counterexample? | n = 1/2 | n = 3 | n = −2 | n = 10 :: 1/4 < 1/2.
+? Reasoning from patterns is | inductive | deductive | circular | indirect :: Specific to general.
+!n 1, 4, 9, 16, … What is the 9th number? | 81 |  | 0 :: 9 × 9 = 81
+! A statement accepted without proof is a | postulate | theorem | corollary | conjecture :: Starting point.
+! 100 examples agree with a rule. The rule is | supported but not proved | proved | false | a theorem :: Could still fail.
+#
+^ I can use conditional statements.
+- **If p, then q** (p → q). **Converse** q → p. **Inverse** ~p → ~q. **Contrapositive** ~q → ~p.
+- A conditional and its **contrapositive** are equivalent; converse and inverse are equivalent.
+- **Biconditional**: p **if and only if** q: both directions true.
+- **Detachment**: p → q, p ⇒ q. **Syllogism**: p → q, q → r ⇒ p → r.
+> *If it is a square, it has 4 sides.* Contrapositive => If it does **not** have 4 sides, it is **not** a square
+~ contrapositive = switch and negate both parts
+~ biconditional = an if and only if statement
+? The converse of *If it rains, I stay in* is | If I stay in, it rains | If it does not rain, I go out | If I go out, it is not raining | It rains :: Switch.
+? Which always has the same truth value as p → q? | contrapositive | converse | inverse | negation :: Equivalent.
+! *If x = 3, then x² = 9.* Its converse is | false: x could be −3 | true | a definition | undefined :: Counterexample.
+! If a → b and b → c are true and a is true, then | c is true | c is false | b is false | nothing follows :: Syllogism.
+! Which is a true biconditional? | A triangle is equilateral if and only if it is equiangular. | A shape is a square if and only if it is a rectangle. | x² = 4 if and only if x = 2. | It is a dog if and only if it is a pet. :: Both ways.
+#
+^ I can write two-column proofs.
+- **Statement | Reason**. Start with **given**, end with **prove**. Reasons: definitions, postulates, theorems, algebra properties.
+- **Reflexive** a = a; **symmetric**; **transitive**; **substitution**; **segment/angle addition**.
+- Also **paragraph** and **flow** proofs; **indirect** (assume the opposite, find a contradiction).
+- Plan backward.
+> Given: M is the midpoint of AB. Prove AM = ½AB. => AM = MB (def. midpoint); AM + MB = AB; 2AM = AB; **AM = ½AB**
+~ given = what the proof may start from
+~ reflexive property = anything equals itself
+? *If a = b and b = c, then a = c* is | transitive | reflexive | symmetric | addition :: Chain.
+? The reason for AB + BC = AC with B between A and C: | segment addition | midpoint | reflexive | transitive :: Parts and whole.
+! The first line of a proof is usually | the given | what to prove | a diagram only | a guess :: Start.
+! An indirect proof begins by | assuming the conclusion is false | restating it | measuring | drawing :: Contradiction.
+!n AC = 30, AB = 2x + 1 and BC = 3x + 4 with B between. What is x? | 5 |  | 0 :: (30 − 1 − 4) ÷ 5 = 5
+#
+^ I can prove angle facts.
+- **Vertical** angles equal; **linear pair** sum 180°; **complements** 90°, **supplements** 180°. **Bisector** halves.
+- **Congruent supplements theorem**: supplements of the same angle are equal.
+- Proof of vertical angles: 1 + 2 = 180 = 2 + 3 → 1 = 3.
+- All **right angles** are congruent.
+> Vertical: 5x − 10 and 3x + 20 => 2x = 30; x = 15; **65°**
+~ linear pair = two adjacent angles forming a line
+~ supplementary = adding to 180°
+?n An angle is 4 times its supplement. How many degrees is the smaller? | 36 | ° | 0 :: 180 ÷ 5 = 36
+? ∠1 and ∠2 are supplementary, and ∠3 and ∠2 are supplementary. Then | ∠1 = ∠3 | ∠1 + ∠3 = 180° | ∠1 = ∠2 | ∠3 = 90° :: Same supplement.
+!n A bisector splits an angle into 3x + 4 and 5x − 10. What is the whole angle in degrees? | 50 | ° | 0 :: 2 × (3 × 7 + 4) = 50
+!n Two complementary angles differ by 24°. What is the larger? | 57 | ° | 0 :: (90 + 24) ÷ 2 = 57
+! The proof that vertical angles are equal uses | two linear pairs | parallel lines | a protractor | the Pythagorean theorem :: Subtract the shared angle.
+@g10 Parallel lines and triangles | The angle and congruence facts that prove almost everything else.
+#
+^ I can use transversals in proofs.
+- Parallel ⇒ **corresponding =**, **alternate interior =**, **alternate exterior =**, **same-side interior sum 180°**.
+- **Converses** prove lines are parallel.
+- Two lines perpendicular to the same line are parallel (in a plane).
+- **Auxiliary line**: draw a parallel to help.
+> Zigzag: 40° and 35° bend between parallels => bend = **75°**
+~ transversal = a line crossing two or more lines
+~ auxiliary line = a line added to help a proof
+?n Alternate interior angles are 6x − 5 and 4x + 25. What is x? | 15 |  | 0 :: (25 + 5) ÷ (6 − 4) = 15
+? Which proves lines are parallel? | Same-side interior angles add to 180° | Vertical angles are equal | A linear pair adds to 180° | Corresponding angles add to 180° :: Converse.
+!n Same-side interior angles are 3x + 10 and 2x + 20. What is x? | 30 |  | 0 :: (180 − 10 − 20) ÷ 5 = 30
+!n A bend between two parallel lines makes 28° with one and 47° with the other. How large is the bend? | 75 | ° | 0 :: 28 + 47 = 75
+! m ⟂ k and n ⟂ k in a plane, so | m ∥ n | m ⟂ n | m = k | nothing :: Both at 90°.
+#
+^ I can use triangle sums and inequalities.
+- Sum **180°**; **exterior = sum of remote interiors**.
+- **Triangle inequality**: any two sides > third. Third side between |a − b| and a + b.
+- Longest side is across from the largest angle.
+- **Midsegment**: parallel to the third side, half its length. **Hinge theorem**.
+> Sides 5 and 9 => third is between **4 and 14**
+~ midsegment = a segment joining midpoints of two sides
+~ triangle inequality = two sides together are longer than the third
+? Which can be a triangle? | 5, 7, 11 | 4, 5, 9 | 2, 3, 6 | 1, 1, 3 :: 12 > 11.
+?n A midsegment is 7.5. How long is the third side? | 15 |  | 0 :: 7.5 × 2 = 15
+!n An exterior angle is 7x, with remote angles 3x + 8 and 2x + 12. What is x? | 10 |  | 0 :: (8 + 12) ÷ (7 − 5) = 10
+! In a triangle with angles 50°, 60°, 70°, the longest side is across from | 70° | 50° | 60° | none :: Largest.
+!n Sides are 6 and 10. What is the greatest whole number the third side can be? | 15 |  | 0 :: 6 + 10 − 1 = 15
+#
+^ I can prove triangles congruent.
+- **SSS, SAS, ASA, AAS, HL** (right triangles). **Not** SSA, not AAA.
+- Look for a **shared side** (reflexive), vertical angles, parallel lines, midpoints.
+- **CPCTC**: then all other parts match.
+- Order of letters matters: ΔABC ≅ ΔDEF: A ↔ D.
+> AB ∥ CD and AB = CD, diagonal AC => alt. interior, AC = AC: **SAS**
+~ congruent triangles = triangles with all matching parts equal
+~ CPCTC = corresponding parts of congruent triangles are congruent
+? Two angles and the side between: | ASA | AAS | SAS | SSS :: Included side.
+? Which does not prove congruence? | SSA | SSS | AAS | HL :: Ambiguous.
+! ΔPQR ≅ ΔXYZ. Which is true? | QR = YZ | PQ = YZ | ∠P = ∠Z | PR = XY :: Order.
+! M is the midpoint of AC and BD. ΔAMB ≅ ΔCMD by | SAS | SSS | HL | AAA :: Vertical angle between equal sides.
+! After proving triangles congruent, ∠A = ∠D by | CPCTC | SAS | reflexive | HL :: Corresponding.
+#
+^ I can use isosceles triangle theorems.
+- Equal sides ⇔ equal **base angles** (converse true).
+- The **bisector of the vertex angle** is the altitude, median and perpendicular bisector of the base.
+- **Equilateral** ⇔ equiangular (60°).
+- **Perpendicular bisector**: points equidistant from the ends. **Centers**: **centroid** (medians, 2 : 1), **circumcenter** (perp. bisectors), **incenter** (angle bisectors), **orthocenter** (altitudes).
+> Vertex 50° => base angles **65°**
+~ base angles = the angles across from the equal sides
+~ centroid = where the three medians meet
+?n A base angle is 72°. What is the vertex angle? | 36 | ° | 0 :: 180 − 2 × 72 = 36
+?n A median is 18 long. How far is the centroid from the vertex? | 12 |  | 0 :: 18 × 2 ÷ 3 = 12
+!n An equilateral triangle has sides 4x − 3 and 2x + 9. How long is a side? | 21 |  | 0 :: 4 × 6 − 3 = 21
+! The center equidistant from all three vertices is the | circumcenter | incenter | centroid | orthocenter :: Circle through them.
+! A point on the perpendicular bisector of AB is | the same distance from A and B | on AB | nearer A | the midpoint always :: Theorem.
+@g10 Quadrilaterals and polygons | Four sides, many families.
+#
+^ I can use properties of parallelograms.
+- Opposite **sides** equal and parallel; opposite **angles** equal; consecutive angles supplementary; diagonals **bisect each other**.
+- To prove: both pairs of opposite sides equal/parallel; **one pair equal and parallel**; both pairs of opposite angles; diagonals bisect.
+- One diagonal makes two congruent triangles.
+> Angles 3x and 2x + 30 are opposite => x = 30; **90°**
+~ parallelogram = a quadrilateral with both pairs of opposite sides parallel
+?n An angle of a parallelogram is 112°. What is the next one? | 68 | ° | 0 :: 180 − 112 = 68
+? Diagonals of any parallelogram | bisect each other | are equal | are perpendicular | bisect angles :: Halve.
+!n Diagonals cross at E. AE = 2x + 1 and EC = 11. What is x? | 5 |  | 0 :: (11 − 1) ÷ 2 = 5
+! Which is enough to prove a parallelogram? | One pair of sides both equal and parallel | One pair parallel | Equal diagonals | One right angle :: Theorem.
+!n Opposite sides are 5x − 7 and 3x + 5. How long are they? | 23 |  | 0 :: 5 × 6 − 7 = 23
+#
+^ I can use special quadrilaterals.
+- **Rectangle**: 4 right angles, **equal diagonals**. **Rhombus**: 4 equal sides, **perpendicular** diagonals that bisect angles. **Square**: both.
+- **Trapezoid**: one pair parallel (some say at least one); **midsegment** = average of bases. **Isosceles** trapezoid: equal base angles and diagonals.
+- **Kite**: two pairs of adjacent equal sides; perpendicular diagonals.
+> Trapezoid bases 8 and 14 => midsegment **11**
+~ rhombus = a parallelogram with four equal sides
+~ kite = a quadrilateral with two pairs of adjacent equal sides
+? Equal and perpendicular bisecting diagonals: | square | rectangle | rhombus | kite :: Both properties.
+?n A rhombus has diagonals 10 and 24. How long is a side? | 13 |  | 0 :: (5 × 5 + 12 × 12) ÷ 13 = 13
+!n A trapezoid has midsegment 15 and one base 11. What is the other? | 19 |  | 0 :: 2 × 15 − 11 = 19
+! Which is always true? | Every square is a rhombus. | Every rhombus is a square. | Every kite is a parallelogram. | Every rectangle is a square. :: Four equal sides.
+!n A rectangle's diagonals are 3x + 2 and 5x − 8. How long is each? | 17 |  | 0 :: 3 × 5 + 2 = 17
+#
+^ I can find polygon angles.
+- **Interior sum** (n − 2)·180°. **Exterior sum** 360°. **Regular**: interior = 180 − 360/n.
+- **Diagonals**: n(n − 3)/2.
+- **Tessellation**: angles at a point total 360°: triangles, squares, hexagons.
+> Regular 12-gon => 180 − 30 = **150°**
+~ regular polygon = one with all sides and angles equal
+~ tessellation = shapes covering a plane with no gaps
+?n What is the interior angle sum of a decagon? | 1440 | ° | 0 :: (10 − 2) × 180 = 1440
+?n A regular polygon has interior angles of 160°. How many sides? | 18 | sides | 0 :: 360 ÷ (180 − 160) = 18
+!n How many diagonals has an octagon? | 20 |  | 0 :: 8 × 5 ÷ 2 = 20
+! Which regular polygon tessellates alone? | Hexagon | Pentagon | Octagon | Heptagon :: 3 × 120.
+!n Four angles of a pentagon are 100°, 110°, 120° and 95°. What is the fifth? | 115 | ° | 0 :: 540 − 100 − 110 − 120 − 95 = 115
+#
+^ I can write coordinate proofs.
+- Tools: **slope** (parallel, perpendicular), **distance** (equal), **midpoint** (bisect).
+- Place one vertex at (0, 0), a side on the x-axis; use letters: (0, 0), (a, 0), (a + b, c), (b, c).
+- Use 2a to avoid fractions for midpoints.
+- State what each calculation shows.
+> A(0, 0), B(4, 2), C(3, 4): AB slope ½; BC slope −2 => **right angle at B**
+~ coordinate proof = a proof using algebra on the grid
+? To show a parallelogram, show | opposite slopes are equal | one slope is 0 | all sides equal | a right angle :: Parallel pairs.
+? To show diagonals bisect, use | midpoint formula | slope | area | angle sum :: Same midpoint.
+! A(1, 1), B(5, 3), C(7, 7), D(3, 5). AB and AD each have length √20. ABCD is | a rhombus | a rectangle | a trapezoid | a kite only :: Equal sides, slopes ½ and 2.
+!n The midpoint of (−3, 4) and (9, y) is (3, 1). What is y? | -2 |  | 0 :: 2 × 1 − 4 = -2
+! The fourth vertex of a rectangle with (0, 0), (a, 0), (0, b) is | (a, b) | (b, a) | (a, 0) | (a + b, 0) :: Opposite the origin.
+@g10 Right triangles and trigonometry | Turn angles into lengths.
+#
+^ I can use the Pythagorean theorem and geometric mean.
+. Change the angle and check that the two legs' squares add to the radius squared. | {"params":{"angle":37},"layers":{"triangle":true}}
+- a² + b² = c². **Acute** if c² < a² + b²; **obtuse** if >.
+- The **altitude to the hypotenuse** makes three similar triangles: h² = pq; leg² = (near part)(hypotenuse).
+- **Geometric mean** of a and b: √(ab).
+> Parts 4 and 9 => h = √36 = **6**
+~ geometric mean = the square root of the product of two numbers
+?n Legs are 20 and 21. What is the hypotenuse? | 29 |  | 0 :: (20 × 20 + 21 × 21) ÷ 29 = 29
+?n The altitude splits a hypotenuse into 3 and 12. How long is the altitude? | 6 |  | 0 :: 3 × 12 ÷ 6 = 6
+! 7, 9, 12 is | obtuse | right | acute | impossible :: 144 > 130.
+!n Hypotenuse 25; the part next to a leg is 9. How long is that leg? | 15 |  | 0 :: 9 × 25 ÷ 15 = 15
+!n A square has diagonal 10. What is its area? | 50 |  | 0 :: 10 × 10 ÷ 2 = 50
+#
+^ I can use special right triangles.
+. Set the angle to 45°, then to 30° and 60°, and compare the two legs. | {"params":{"angle":45},"layers":{"triangle":true}}
+- **45–45–90**: x, x, **x√2**. **30–60–90**: x, **x√3**, **2x** (short, long, hypotenuse).
+- Short leg is across from **30°**.
+- Equilateral side s: height (s√3)/2; area (√3/4)s².
+> Hypotenuse 10 in 30–60–90 => **5 and 5√3**
+~ 30-60-90 triangle = half of an equilateral triangle
+? Legs of 6 in a 45–45–90 give a hypotenuse of | 6√2 | 12 | 6√3 | 3√2 :: x√2.
+? Short leg 4 in a 30–60–90: the long leg is | 4√3 | 8 | 4√2 | 2√3 :: x√3.
+! Hypotenuse 8 in a 45–45–90: each leg is | 4√2 | 4 | 8√2 | 4√3 :: 8/√2.
+! An equilateral triangle with side 12 has height | 6√3 | 6 | 12√3 | 6√2 :: 12√3/2.
+!n The long leg is 9√3 in a 30–60–90. How long is the hypotenuse? | 18 |  | 0 :: 9 × 2 = 18
+#
+^ I can use sine, cosine and tangent.
+. With radius 1, the height is the sine and the width is the cosine. | {"params":{"angle":30},"layers":{"triangle":true,"sine":true}}
+- **SOH CAH TOA**. sin = opp/hyp; cos = adj/hyp; tan = opp/adj.
+- **sin A = cos(90° − A)**. tan = sin/cos. sin² + cos² = 1.
+- Find an angle with **inverse**: tan^{−1}(opp/adj).
+- Values: sin 30 = ½, cos 60 = ½, tan 45 = 1.
+> Legs 5, 12; angle across from 5 => sin **5/13**, cos **12/13**, tan **5/12**
+~ sine = opposite over hypotenuse
+~ inverse tangent = the angle with a given tangent
+? cos 25° equals | sin 65° | sin 25° | tan 65° | cos 65° :: Cofunction.
+?n Use sin 40° = 0.643. The hypotenuse is 20. How long is the side opposite 40°? | 12.86 |  | 0.05 :: 20 × 0.643 = 12.86
+! In a 3-4-5 triangle, tan of the smaller acute angle is | 3/4 | 4/3 | 3/5 | 4/5 :: Across from 3.
+!n sin A = 0.6 and A is acute. What is cos A? | 0.8 |  | 0 :: (1 − 0.6 × 0.6) ÷ 0.8 = 0.8
+! To find an angle from its adjacent side and hypotenuse, use | cos⁻¹ | sin⁻¹ | tan⁻¹ | cos :: CAH.
+#
+^ I can solve elevation problems.
+. Stand at the center and look up along the radius: the angle is the angle of elevation. | {"params":{"angle":35},"layers":{"triangle":true}}
+- **Elevation**: up from horizontal; **depression**: down. They are equal (alternate interior).
+- Draw, label, choose ratio, solve. Add **eye height**.
+- **Law of sines**: a/sin A = b/sin B. **Law of cosines**: c² = a² + b² − 2ab cos C.
+- **Area** = ½ab sin C.
+> 50 m away, 35° up, tan 35° = 0.700 => **35 m**
+~ angle of elevation = the angle up from horizontal
+~ angle of depression = the angle down from horizontal
+?n Use tan 60° = 1.732. You are 40 m from a tower and look up 60°. How tall is it? | 69.28 | m | 0.05 :: 40 × 1.732 = 69.28
+?n A ramp rises 3 ft at 30° (sin 30° = 0.5). How long is it? | 6 | ft | 0 :: 3 ÷ 0.5 = 6
+!n From a 90 m cliff, a boat is at a 45° angle of depression. How far out is it? | 90 | m | 0 :: 90 ÷ 1 = 90
+!n Sides 8 and 5 meet at 60° (cos 60° = 0.5). What is the square of the third side? | 49 |  | 0 :: 64 + 25 − 2 × 8 × 5 × 0.5 = 49
+!n Sides 10 and 12 meet at 30° (sin 30° = 0.5). What is the area? | 30 |  | 0 :: 0.5 × 10 × 12 × 0.5 = 30
+@g10 Circles | Arcs, angles and lines around one center.
+#
+^ I can use arcs and central angles.
+. The angle at the center matches the arc it cuts. | {"params":{"angle":72}}
+- **Central angle = its arc** in degrees. Minor < 180°, major > 180°, semicircle 180°.
+- **Arc length** = (θ/360)·2πr. **Radians**: s = rθ; 180° = π.
+- Equal chords ⇔ equal arcs.
+> r = 9, 80° => (80/360) × 18π = **4π**
+~ central angle = an angle with its vertex at the center
+~ radian = the angle whose arc equals the radius
+?n A minor arc is 130°. What is the major arc? | 230 | ° | 0 :: 360 − 130 = 230
+? r = 6 and a 60° arc has length | 2π | 6π | π | 12π :: 1/6 of 12π.
+! 150° in radians is | 5π/6 | 3π/4 | 2π/3 | 5π/3 :: 150/180.
+!n r = 5 and the angle is 2.4 radians. How long is the arc? | 12 |  | 0 :: 5 × 2.4 = 12
+!n An arc is 1/9 of a circle. How many degrees is its central angle? | 40 | ° | 0 :: 360 ÷ 9 = 40
+#
+^ I can use inscribed angles.
+. Keep this arc in mind and picture the angle from a point on the far side: it is half. | {"params":{"angle":80}}
+- **Inscribed = ½ arc**. Same arc → equal angles. In a **semicircle** → **90°**.
+- **Inscribed quadrilateral**: opposite angles add to 180°.
+- Two **chords** crossing inside: angle = ½(sum of arcs). **Secants/tangents** outside: ½(difference).
+> Arcs 70° and 110° between crossing chords => **90°**
+~ inscribed angle = an angle with its vertex on the circle
+~ intercepted arc = the arc inside an angle
+?n An inscribed angle cuts a 96° arc. How large is it? | 48 | ° | 0 :: 96 ÷ 2 = 48
+? An angle inscribed in a semicircle is | 90° | 180° | 45° | 60° :: Half of 180.
+!n An inscribed quadrilateral has an angle of 82°. What is the opposite one? | 98 | ° | 0 :: 180 − 82 = 98
+!n Two secants from outside cut arcs of 100° and 30°. What is the angle? | 35 | ° | 0 :: (100 − 30) ÷ 2 = 35
+!n A central angle and an inscribed angle cut the same arc. The central is 124°. What is the inscribed? | 62 | ° | 0 :: 124 ÷ 2 = 62
+#
+^ I can use tangents and chords.
+. A tangent at the tip of this radius would make a right angle with it. | {"params":{"angle":50}}
+- **Tangent ⟂ radius**. Two tangents from a point are **equal**.
+- A radius ⟂ chord **bisects** it.
+- **Chords**: ab = cd. **Secants**: outside × whole = outside × whole. **Tangent² = outside × whole**.
+> Tangent, r = 5, center to point 13 => tangent **12**
+~ tangent = a line touching a circle at one point
+~ secant = a line crossing a circle at two points
+?n A chord of 16 is 6 from the center. What is the radius? | 10 |  | 0 :: (8 × 8 + 6 × 6) ÷ 10 = 10
+?n Chords cross: 4 and 9 on one, 6 and x on the other. What is x? | 6 |  | 0 :: 4 × 9 ÷ 6 = 6
+!n Tangents from P are 3x − 2 and x + 10. How long is each? | 16 |  | 0 :: 3 × 6 − 2 = 16
+!n A secant has outside part 4 and whole 9. How long is the tangent from the same point? | 6 |  | 0 :: 4 × 9 ÷ 6 = 6
+! A line meets a radius at its end on the circle at 90°. The line is | tangent | a chord | a diameter | a secant :: Converse.
+#
+^ I can write the equation of a circle.
+. Every point on this circle is the same distance from the center. | {"params":{"angle":53},"layers":{"triangle":true}}
+- **(x − h)² + (y − k)² = r²**. From the distance formula.
+- General form → **complete the square**.
+- Inside if distance < r.
+- **Tangent line**: slope is the negative reciprocal of the radius.
+> x² + y² − 6x + 4y = 12 => (x − 3)² + (y + 2)² = 25: center **(3, −2)**, r = **5**
+~ complete the square = add a number to make a perfect square
+? (x + 4)² + (y − 1)² = 49 has center and radius | (−4, 1), 7 | (4, −1), 7 | (−4, 1), 49 | (4, 1), 7 :: Signs flip; √49.
+? Center (0, 3), through (4, 0): | x² + (y − 3)² = 25 | x² + (y + 3)² = 25 | (x − 3)² + y² = 5 | x² + (y − 3)² = 5 :: r = 5.
+!n x² + y² + 10x − 2y + 10 = 0. What is the radius? | 4 |  | 0 :: (25 + 1 − 10) ÷ 4 = 4
+! The point (5, 5) with x² + y² = 49 is | outside | inside | on it | the center :: 50 > 49.
+! The tangent to x² + y² = 25 at (3, 4) has slope | −3/4 | 4/3 | 3/4 | −4/3 :: Radius slope 4/3.
+@g10 Area and volume | Measure flat and solid shapes, then use them.
+#
+^ I can find polygon areas.
+. The faces of these solids are polygons. Find the base area first. | {"params":{"shape":3,"width":4}}
+- Parallelogram bh; triangle ½bh; trapezoid ½(b_1 + b_2)h; rhombus/kite ½d_{1}d_2.
+- **Regular polygon**: ½ × **apothem** × **perimeter**.
+- **Heron**: √(s(s − a)(s − b)(s − c)).
+- Scale k → area **k²**.
+> Hexagon side 6: apothem 3√3; ½ × 3√3 × 36 => **54√3**
+~ apothem = the distance from the center to the middle of a side
+?n A kite has diagonals 14 and 9. What is its area? | 63 |  | 0 :: 14 × 9 ÷ 2 = 63
+?n A regular pentagon has apothem 5.5 and side 8. What is its area? | 110 |  | 0 :: 0.5 × 5.5 × 5 × 8 = 110
+!n A trapezoid has bases 9 and 15 and area 96. What is its height? | 8 |  | 0 :: 96 × 2 ÷ (9 + 15) = 8
+!n A triangle has sides 13, 14 and 15; the height to 14 is 12. What is its area? | 84 |  | 0 :: 14 × 12 ÷ 2 = 84
+!n Similar polygons have sides 3 : 5. The smaller has area 27. What is the larger? | 75 |  | 0 :: 27 × 25 ÷ 9 = 75
+#
+^ I can find sector areas.
+. Imagine cutting the round base of this cylinder like a pizza. | {"params":{"shape":1,"width":5,"height":2}}
+- **Sector** = (θ/360)πr². Radians: ½r²θ.
+- **Segment** = sector − triangle.
+- **Annulus**: π(R² − r²).
+- Shaded area = big − small.
+> r = 6, 90° => 9π; segment **9π − 18**
+~ sector = a slice of a circle
+~ segment = the part between a chord and its arc
+? r = 10, 72°: sector area | 20π | 72π | 10π | 4π :: 1/5 of 100π.
+? A ring has radii 7 and 5. Its area is | 24π | 2π | 4π | 74π :: 49 − 25.
+!n Use 3.14. What is the area of a 60° sector with r = 6? | 18.84 |  | 0.05 :: 3.14 × 36 ÷ 6 = 18.84
+!n A sector has area 12π and r = 6. What is its angle in degrees? | 120 | ° | 0 :: 12 ÷ 36 × 360 = 120
+! A circle inside a square of side 8 leaves | 64 − 16π | 16π | 64 − 64π | 64 − 8π :: r = 4.
+#
+^ I can find surface area.
+. Compare the outside of each shape by thinking of its net. | {"params":{"shape":1,"width":4,"height":5}}
+- Prism/cylinder: **2B + Ph**; cylinder 2πr² + 2πrh. Pyramid **B + ½Pl**; cone πr² + **πrl**. Sphere **4πr²**.
+- l = slant height; l² = r² + h².
+- Similar solids: areas k², volumes k³.
+> Cone r = 3, h = 4 => l = 5; 9π + 15π = **24π**
+~ lateral area = the area of the sides, without bases
+~ net = a flat pattern that folds into a solid
+? A sphere with r = 5 has surface area | 100π | 25π | 500π/3 | 20π :: 4 × 25.
+? A cylinder with r = 2, h = 7: | 36π | 28π | 32π | 14π :: 8π + 28π.
+!n A square pyramid has base 10 and slant height 13. What is its total surface area? | 360 |  | 0 :: 100 + 0.5 × 40 × 13 = 360
+!n Two similar solids have a scale factor of 2 : 3. The smaller has surface area 40. What is the larger? | 90 |  | 0 :: 40 × 9 ÷ 4 = 90
+!n A box is 3 × 4 × 5. What is its surface area? | 94 |  | 0 :: 2 × (12 + 15 + 20) = 94
+#
+^ I can use volume and density.
+. Tilt the idea: a leaning stack of coins has the same volume as a straight one. | {"params":{"shape":1,"width":3,"height":6}}
+- **V = Bh** (prism, cylinder), **⅓Bh** (pyramid, cone), **4/3πr³**.
+- **Cavalieri**: equal cross-sections and height → equal volume.
+- **Density = mass ÷ volume**; population density.
+- **Cross-sections**; **solids of revolution**.
+> Iron ball r = 3, density 7.9 => 36π × 7.9 ≈ **893 g**
+~ density = mass per unit of volume
+~ cross-section = the shape made by a cut through a solid
+?n A block 2 × 5 × 10 cm has mass 270 g. What is its density in g/cm³? | 2.7 | g/cm³ | 0 :: 270 ÷ (2 × 5 × 10) = 2.7
+? Spinning a right triangle around a leg makes a | cone | cylinder | sphere | pyramid :: Revolution.
+!n A pyramid has a 6 × 6 base and height 10. What is its volume? | 120 |  | 0 :: 6 × 6 × 10 ÷ 3 = 120
+! A plane cuts a cylinder parallel to its base. The cross-section is | a circle | a rectangle | an ellipse | a triangle :: Same as base.
+!n A town has 45,000 people on 30 km². How many people per km²? | 1500 |  | 0 :: 45000 ÷ 30 = 1500
+@g10 Transformations and constructions | Move figures by rule, and draw them with only a compass and straightedge.
+#
+^ I can use rigid motions.
+- **Translation, rotation, reflection** keep distance and angle. **Congruent** ⇔ linked by rigid motions.
+- Rules: 90° CCW (−y, x); y = x (y, x); translation by a **vector** ⟨a, b⟩.
+- **Glide reflection**: slide + flip. Two reflections: parallel lines → translation (twice the gap); crossing lines → rotation (twice the angle).
+- Order can matter.
+> Reflect over x = 2 then x = 5 => translate **6 right**
+~ rigid motion = a move that keeps size and shape
+~ vector = a quantity with length and direction
+? Reflecting over two lines that cross at 40° gives a rotation of | 80° | 40° | 20° | 160° :: Double.
+? (3, −5) rotated 90° counterclockwise is | (5, 3) | (−5, 3) | (−3, 5) | (5, −3) :: (−y, x).
+! (2, 7) translated by ⟨−6, 3⟩ is | (−4, 10) | (8, 4) | (−4, 4) | (8, 10) :: Add.
+! Which reverses orientation? | Glide reflection | Rotation | Translation | Two reflections :: One flip.
+! ΔABC maps onto ΔDEF by a rotation and a reflection. The triangles are | congruent | only similar | unrelated | equal in area only :: Rigid.
+#
+^ I can find symmetry.
+- **Line symmetry**; **rotational**: maps onto itself by a turn less than 360°; **order**; angle = 360/order. **Point**: 180°.
+- Regular n-gon: n lines, order n.
+- **Even** functions: y-axis; **odd**: origin.
+- 3-D: planes of symmetry.
+> Parallelogram => no lines, **180°** rotation
+~ rotational symmetry = looking the same after a partial turn
+?n What is the smallest rotation angle for a regular octagon? | 45 | ° | 0 :: 360 ÷ 8 = 45
+? A rhombus that is not a square has ___ lines of symmetry. | 2 | 4 | 0 | 1 :: Its diagonals.
+! Which letter has point symmetry but no line symmetry? | S | A | H | B :: 180°.
+! y = x² is symmetric about | the y-axis | the origin | the x-axis | y = x :: Even.
+!n A figure has rotation symmetry at 72°. What is its order? | 5 |  | 0 :: 360 ÷ 72 = 5
+#
+^ I can perform dilations.
+- Center C, factor k: distances from C × k. Lines not through C map to **parallel** lines; angles stay.
+- Center not at the origin: subtract the center, multiply, add back.
+- **Similar** ⇔ rigid motions + dilation. k < 0 flips through the center.
+- Area k², volume k³.
+> Center (1, 2), k = 3, P(3, 5) => (2, 3) × 3 = (6, 9); **(7, 11)**
+~ scale factor = image length ÷ original length
+? (4, −6) dilated by 1/2 from the origin is | (2, −3) | (8, −12) | (4.5, −5.5) | (−2, 3) :: Halve.
+?n The image is 21 where the original is 6. What is k? | 3.5 |  | 0 :: 21 ÷ 6 = 3.5
+! Center (2, 1), k = 2, P(5, 3) → | (8, 5) | (10, 6) | (7, 4) | (6, 4) :: (3, 2) doubled + center.
+! Under a dilation, a line through the center | maps to itself | becomes parallel | turns 90° | vanishes :: Same line.
+!n A photo's area grows 9 times. By what factor did its sides grow? | 3 |  | 0 :: 9 ÷ 3 = 3
+#
+^ I can construct with compass and straightedge.
+- **Copy a segment/angle**; **perpendicular bisector** (equal arcs from both ends); **angle bisector**; **perpendicular** through a point; **parallel** (copy an angle).
+- **Equilateral triangle**; **hexagon** (radius steps 6 times); square in a circle.
+- **Circumscribed circle**: perpendicular bisectors; **inscribed**: angle bisectors.
+- Why: equal radii → SSS.
+> Three wells, one equal distance => **circumcenter**
+~ construction = a drawing made only with compass and straightedge
+~ straightedge = a ruler without marks
+? To bisect a segment, draw arcs from | both endpoints with the same radius | the middle | one end | a point off it :: More than half.
+? Why does the angle bisector construction work? | It makes SSS triangles | Luck | AAA | Parallel lines :: Equal arcs.
+! A compass set at the radius marks a circle into | 6 equal arcs | 5 | 8 | 4 :: Equilateral triangles.
+! To inscribe a circle in a triangle, find the | incenter | circumcenter | centroid | orthocenter :: Angle bisectors.
+! A parallel line through P is made by copying | a corresponding angle | the length | a circle | the midpoint :: Converse.
+@g10 Probability | Count carefully, then compare.
+#
+^ I can use sample spaces.
+- **P = favorable ÷ total**. **Complement**: 1 − P. **Union, intersection**: P(A or B) = P(A) + P(B) − P(A and B). **Mutually exclusive**: overlap 0.
+- **Venn diagrams**, tables, trees.
+- **Geometric probability**: area ratios.
+- **Law of large numbers**.
+> Card: king or heart => 4 + 13 − 1 = 16; **4/13**
+~ sample space = the set of all outcomes
+~ mutually exclusive = unable to happen together
+? P(red or ace) in a deck is | 28/52 | 30/52 | 26/52 | 4/52 :: 26 + 4 − 2.
+?n P(rain) = 0.35. What is P(no rain)? | 0.65 |  | 0 :: 1 − 0.35 = 0.65
+!n P(A) = 0.5, P(B) = 0.4, P(A and B) = 0.2. What is P(A or B)? | 0.7 |  | 0 :: 0.5 + 0.4 − 0.2 = 0.7
+! Two dice: P(sum 7) is | 1/6 | 1/12 | 7/36 | 1/7 :: 6 of 36.
+!n A target has a 2 cm circle inside a 4 cm circle (radii). What percent of darts hit the inner one? | 25 | % | 0 :: 4 ÷ 16 × 100 = 25
+#
+^ I can use conditional probability.
+- **P(A|B) = P(A and B) ÷ P(B)**: among B only.
+- **P(A and B) = P(B)·P(A|B)**.
+- Two-way tables: restrict to a row or column.
+- **Medical tests**: false positives; rare disease → many false alarms.
+> 30 of 100 like tea; 12 like both tea and jazz => P(jazz | tea) = **0.4**
+~ conditional probability = the chance of A given that B happened
+?n P(A and B) = 0.18 and P(B) = 0.6. What is P(A|B)? | 0.3 |  | 0 :: 0.18 ÷ 0.6 = 0.3
+? 5 red and 3 blue; draw two without replacing. P(both red) is | 5/14 | 25/64 | 5/8 | 15/56 :: 5/8 × 4/7.
+!n Of 1,000 people 10 are ill. A test finds 9 of them and wrongly flags 99 healthy. What percent of positives are ill? | 8.33 | % | 0.05 :: 9 ÷ (9 + 99) × 100 = 8.33
+! P(A|B) and P(B|A) are | usually different | always equal | opposites | both 1 :: Order.
+!n 40 students: 25 play sport; 10 of those play music. What percent of sport players play music? | 40 | % | 0 :: 10 ÷ 25 × 100 = 40
+#
+^ I can test independence.
+- **Independent** ⇔ P(A and B) = P(A)·P(B) ⇔ P(A|B) = P(A).
+- With replacement: independent. Without: dependent.
+- **At least one** = 1 − P(none).
+- Mutually exclusive events (with chance > 0) are **not** independent.
+> P(A) 0.5, P(B) 0.3, both 0.15 => **independent**
+~ independent events = events where one does not change the other's chance
+?n A free throw goes in 70% of the time. What is the chance of two in a row? | 0.49 |  | 0 :: 0.7 × 0.7 = 0.49
+?n A coin is flipped 3 times. What is the chance of at least one head? | 0.875 |  | 0 :: 1 − 0.5 × 0.5 × 0.5 = 0.875
+! P(A) = 0.4, P(B) = 0.5, P(A and B) = 0.3. They are | dependent | independent | mutually exclusive | impossible :: 0.2 expected.
+! After 5 heads, P(head) next is | 1/2 | less than 1/2 | more | 1/64 :: No memory.
+!n Each part works with chance 0.9. All 3 must work. What is the chance? | 0.729 |  | 0 :: 0.9 × 0.9 × 0.9 = 0.729
+#
+^ I can count with permutations and combinations.
+- **Counting principle**: multiply. **n!**. **Permutation** (order matters): nPr = n!/(n − r)!. **Combination** (does not): nCr = n!/(r!(n − r)!).
+- Repeats: MISSISSIPPI: 11!/(4!4!2!).
+- Ask: *Does swapping make something new?*
+> 3 officers from 8 => **336**; 3 members => **56**
+~ permutation = an arrangement where order matters
+~ combination = a choice where order does not matter
+?n In how many ways can 5 books be lined up? | 120 | ways | 0 :: 5 × 4 × 3 × 2 × 1 = 120
+?n How many ways can you choose 2 of 10 toppings? | 45 | ways | 0 :: 10 × 9 ÷ 2 = 45
+!n How many ways can gold, silver and bronze go to 7 runners? | 210 | ways | 0 :: 7 × 6 × 5 = 210
+!n From 5 boys and 4 girls, how many teams have 2 boys and 1 girl? | 40 | teams | 0 :: 5 × 4 ÷ 2 × 4 = 40
+! A lock *combination* 3-7-2 is really a | permutation | combination | factorial | union :: Order matters.

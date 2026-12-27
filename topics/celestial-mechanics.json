@@ -1,0 +1,680 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "celestial-mechanics",
+ "title": "Central forces and celestial mechanics",
+ "subject": "Physics",
+ "grade": "university",
+ "level": "year-2",
+ "scene": "orbit",
+ "summary": "Derive orbits from conservation laws and use them for transfers and real systems.",
+ "standards": [
+  "Junior-level classical mechanics (Taylor ch. 8",
+  "Goldstein ch. 3)"
+ ],
+ "chapters": [
+  {
+   "id": "reducing-the-two-body-problem",
+   "title": "Reducing the two-body problem",
+   "goal": "I can reduce two bodies to one and identify conserved quantities.",
+   "activity": {
+    "text": "The star stays put here because its mass dominates. In general both bodies move around the center of mass.",
+    "camera": "tilt",
+    "set": {
+     "params": {
+      "speed": 33,
+      "mass": 1
+     },
+     "layers": {
+      "path": true,
+      "velocity": true,
+      "gravity": true,
+      "areas": false,
+      "well": true
+     },
+     "playing": true
+    }
+   },
+   "notes": [
+    "With no external force, separate the motion: R_cm moves uniformly, and **r = r₁ − r₂** obeys μr̈ = F(r)r̂, with **μ = m₁m₂/(m₁ + m₂)**.",
+    "For a central force, τ = 0, so **L is conserved**: motion lies in a plane, and ℓ = μr²φ̇.",
+    "If F is also conservative, **E** is conserved: E = ½μṙ² + ℓ²/(2μr²) + U(r).",
+    "Areal velocity dA/dt = ℓ/(2μ) is constant. **Kepler's second law holds for every central force**, not only gravity."
+   ],
+   "example": {
+    "q": "Two equal masses m attract. What is μ, and where is the center of mass?",
+    "a": "μ = m·m/(2m) = **m/2**; the center of mass is at the midpoint, so each has an orbit half the size of the relative orbit."
+   },
+   "words": [
+    [
+     "reduced mass",
+     "m₁m₂/(m₁ + m₂)"
+    ],
+    [
+     "areal velocity",
+     "the rate at which the radius vector sweeps area, ℓ/2μ"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "For which forces is Kepler's second law true?",
+     "options": [
+      "All central forces",
+      "Inverse-square only",
+      "Conservative only",
+      "Linear only"
+     ],
+     "why": "It follows from zero torque."
+    },
+    {
+     "q": "When m₁ ≫ m₂, μ approaches…",
+     "options": [
+      "m₂",
+      "m₁",
+      "(m₁ + m₂)/2",
+      "0"
+     ],
+     "why": "m₁m₂/m₁."
+    }
+   ],
+   "test": [
+    {
+     "q": "Masses of 3 kg and 6 kg interact. What is the reduced mass in kg?",
+     "number": 2.0,
+     "unit": "kg",
+     "tolerance": 0.0,
+     "why": "18/9."
+    },
+    {
+     "q": "Conservation of angular momentum implies the motion is…",
+     "options": [
+      "planar",
+      "circular",
+      "periodic",
+      "bound"
+     ],
+     "why": "r is always perpendicular to the fixed L."
+    },
+    {
+     "q": "A particle in a central potential has r halved while ℓ is constant. φ̇ becomes…",
+     "options": [
+      "4 times larger",
+      "2 times larger",
+      "half",
+      "unchanged"
+     ],
+     "why": "φ̇ = ℓ/(μr²)."
+    }
+   ],
+   "from": "orbit/throw"
+  },
+  {
+   "id": "effective-potential",
+   "title": "Effective potential",
+   "goal": "I can use U_eff to classify orbits and find turning points and stability.",
+   "activity": {
+    "text": "The planet moves in and out between two radii, like a ball rolling in a one-dimensional valley.",
+    "camera": "side",
+    "set": {
+     "params": {
+      "speed": 33,
+      "mass": 1
+     },
+     "layers": {
+      "areas": false,
+      "well": true,
+      "path": true,
+      "velocity": true,
+      "gravity": true
+     },
+     "playing": true
+    }
+   },
+   "notes": [
+    "**U_eff(r) = U(r) + ℓ²/(2μr²)**, with ½μṙ² = E − U_eff.",
+    "**Turning points**: E = U_eff. **Circular orbit**: U′_eff(r₀) = 0. **Stable** if U″_eff(r₀) > 0.",
+    "For U = −k/r: r₀ = ℓ²/(μk) and E_min = −μk²/(2ℓ²).",
+    "Small radial oscillations: ω_r = √(U″_eff(r₀)/μ). For F ∝ −rⁿ, circular orbits are stable if **n > −3**, and ω_r = √(n + 3) ω_φ.",
+    "**Bertrand**: only n = −2 and n = 1 give closed orbits for all bound motion."
+   ],
+   "example": {
+    "q": "For F = −kr (n = 1), compare radial and angular frequencies.",
+    "a": "ω_r = √4 ω_φ = **2ω_φ**: r oscillates twice per revolution, an ellipse **centered** on the force center."
+   },
+   "words": [
+    [
+     "effective potential",
+     "U(r) plus the centrifugal term ℓ²/2μr²"
+    ],
+    [
+     "centrifugal barrier",
+     "the ℓ²/2μr² term that keeps r > 0"
+    ],
+    [
+     "apsis",
+     "a turning point of the radial motion"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "At a turning point…",
+     "options": [
+      "ṙ = 0",
+      "φ̇ = 0",
+      "the total speed is 0",
+      "U = 0"
+     ],
+     "why": "The angular motion continues."
+    },
+    {
+     "q": "For n = −2, ω_r/ω_φ is…",
+     "options": [
+      "1",
+      "2",
+      "√2",
+      "0"
+     ],
+     "why": "√(−2 + 3) = 1, so orbits close after one revolution."
+    }
+   ],
+   "test": [
+    {
+     "q": "Circular orbits in an attractive F ∝ −r⁻⁴ force are…",
+     "options": [
+      "unstable",
+      "stable",
+      "impossible",
+      "neutrally stable"
+     ],
+     "why": "n = −4 < −3."
+    },
+    {
+     "q": "For F ∝ −r⁶, what is ω_r/ω_φ?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "√(6 + 3)."
+    },
+    {
+     "q": "For U = −k/r at fixed ℓ, the minimum energy orbit is…",
+     "options": [
+      "circular",
+      "parabolic",
+      "radial",
+      "hyperbolic"
+     ],
+     "why": "E sits at the bottom of U_eff."
+    }
+   ]
+  },
+  {
+   "id": "the-orbit-equation",
+   "title": "The orbit equation",
+   "goal": "I can derive the conic solution and relate its parameters to E and ℓ.",
+   "activity": {
+    "text": "Change launch speed and watch eccentricity. Each path is one member of the same family of curves.",
+    "camera": "slices",
+    "highlight": [
+     "areas"
+    ],
+    "set": {
+     "params": {
+      "speed": 36,
+      "mass": 1
+     },
+     "layers": {
+      "areas": true,
+      "velocity": true,
+      "gravity": false,
+      "well": false,
+      "path": true
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "How do the areas compare?",
+     "options": [
+      {
+       "text": "Slices near the star are bigger",
+       "feedback": "They are wider, but also much shorter."
+      },
+      {
+       "text": "Slices far from the star are bigger",
+       "feedback": "They are longer, but also much thinner."
+      },
+      {
+       "text": "They are all the same",
+       "feedback": "",
+       "correct": true
+      }
+     ],
+     "hints": [
+      "Click a slice to read its area."
+     ],
+     "success": "What a slice loses in length it gains in width. That is Kepler’s second law."
+    }
+   },
+   "notes": [
+    "With u = 1/r: u″ + u = −(μ/(ℓ²u²)) F(1/u) (**Binet**). For F = −k/r²: u″ + u = μk/ℓ².",
+    "Solution: **r(φ) = p/(1 + e cos φ)**, with p = ℓ²/(μk).",
+    "**e = √(1 + 2Eℓ²/(μk²))**. e = 0 circle; 0 < e < 1 ellipse; 1 parabola; > 1 hyperbola.",
+    "Ellipse: r_min = a(1 − e), r_max = a(1 + e), p = a(1 − e²), b = a√(1 − e²), **E = −k/(2a)**.",
+    "The **Laplace–Runge–Lenz vector** A = p × L − μk r̂ is conserved, points to perihelion, and has |A| = μke."
+   ],
+   "example": {
+    "q": "A launch at r₀ is tangential at speed v = 1.2 v_c. Find e.",
+    "a": "r₀ is perihelion. v²r₀/GM = 1 + e = 1.44, so **e = 0.44**."
+   },
+   "words": [
+    [
+     "semi-latus rectum",
+     "p = ℓ²/μk, the radius at φ = 90°"
+    ],
+    [
+     "Laplace–Runge–Lenz vector",
+     "a conserved vector along the major axis in the Kepler problem"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The energy of a bound Kepler orbit depends only on…",
+     "options": [
+      "a",
+      "e",
+      "ℓ",
+      "b"
+     ],
+     "why": "E = −k/2a."
+    },
+    {
+     "q": "E = 0 gives which conic?",
+     "options": [
+      "Parabola",
+      "Ellipse",
+      "Circle",
+      "Hyperbola"
+     ],
+     "why": "e = 1."
+    }
+   ],
+   "test": [
+    {
+     "q": "A comet has e = 0.6 and a = 10 AU. What is its perihelion distance in AU?",
+     "number": 4.0,
+     "unit": "AU",
+     "tolerance": 0.0,
+     "why": "a(1 − e)."
+    },
+    {
+     "q": "Tangential launch at 1.3 times circular speed. What is e?",
+     "number": 0.69,
+     "unit": "",
+     "tolerance": 0.005,
+     "why": "1.3² − 1."
+    },
+    {
+     "q": "Conservation of the LRL vector explains why Kepler ellipses…",
+     "options": [
+      "do not precess",
+      "are planar",
+      "have equal areas",
+      "are bound"
+     ],
+     "why": "The perihelion direction is fixed."
+    }
+   ],
+   "from": "orbit/slices"
+  },
+  {
+   "id": "kepler-s-third-law-and-vis-viva",
+   "title": "Kepler's third law and vis-viva",
+   "goal": "I can use the third law, vis-viva and Kepler's equation.",
+   "activity": {
+    "text": "The ratio T²/a³ holds for every launch speed at a fixed mass. Now derive why.",
+    "camera": "side",
+    "set": {
+     "params": {
+      "speed": 33,
+      "mass": 1
+     },
+     "layers": {
+      "areas": false,
+      "well": true,
+      "path": true
+     }
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "Try three launch speeds and watch “T² ÷ a³”. What do you find?",
+     "options": [
+      {
+       "text": "It grows with the orbit",
+       "feedback": "Watch the number again while you move only the launch speed."
+      },
+      {
+       "text": "It stays the same until you change the star",
+       "feedback": "",
+       "correct": true
+      },
+      {
+       "text": "It changes with both",
+       "feedback": "Keep the mass still, then move only the speed."
+      }
+     ],
+     "hints": [
+      "Open the controls and move one slider at a time."
+     ],
+     "success": "You can weigh a star by timing anything that goes around it. That is how we know the Sun’s mass."
+    },
+    "formula": "T^{2} = (4π² / GM) · a^{3}"
+   },
+   "notes": [
+    "From dA/dt = ℓ/2μ and area πab: **T² = 4π²a³/(G(m₁ + m₂))**.",
+    "**Vis-viva**: **v² = GM(2/r − 1/a)**.",
+    "**Virial theorem** for U ∝ 1/r: ⟨T⟩ = −½⟨U⟩, so E = −⟨T⟩.",
+    "**Kepler's equation**: **M = E − e sin E**, with M = 2πt/T, and tan(φ/2) = √((1+e)/(1−e)) tan(E/2). It is transcendental, so solve it numerically; Newton's method converges quickly."
+   ],
+   "example": {
+    "q": "Halley's comet: a = 17.8 AU, e = 0.967. Find its perihelion speed. (GM☉ = 887 km²/s² · AU)",
+    "a": "r_p = 0.587 AU. v² = 887(2/0.587 − 1/17.8) = 887 × 3.351 = 2972, so v = **54.5 km/s**."
+   },
+   "words": [
+    [
+     "vis-viva equation",
+     "v² = GM(2/r − 1/a)"
+    ],
+    [
+     "eccentric anomaly",
+     "the auxiliary angle E in Kepler's equation"
+    ],
+    [
+     "mean anomaly",
+     "2πt/T, which grows uniformly in time"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "In vis-viva, a → ∞ gives…",
+     "options": [
+      "escape speed",
+      "circular speed",
+      "zero speed",
+      "infinite speed"
+     ],
+     "why": "v² = 2GM/r."
+    },
+    {
+     "q": "As a bound satellite loses energy to drag, its average speed…",
+     "options": [
+      "increases",
+      "decreases",
+      "is unchanged",
+      "oscillates about zero"
+     ],
+     "why": "⟨T⟩ = −E, and E becomes more negative."
+    }
+   ],
+   "test": [
+    {
+     "q": "A planet orbits a 0.5 solar-mass star with a = 2 AU. What is T in years?",
+     "number": 4.0,
+     "unit": "years",
+     "tolerance": 0.0,
+     "why": "T² = 8/0.5 = 16."
+    },
+    {
+     "q": "At r = a on an ellipse, v² equals how many times GM/a?",
+     "number": 1.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2/a − 1/a = 1/a."
+    },
+    {
+     "q": "Kepler's equation is solved numerically because…",
+     "options": [
+      "it is transcendental in E",
+      "M is unknown",
+      "e is imaginary",
+      "the orbit is unbound"
+     ],
+     "why": "E appears both alone and inside a sine."
+    }
+   ],
+   "from": "orbit/kepler"
+  },
+  {
+   "id": "transfers-escape-and-scattering",
+   "title": "Transfers, escape and scattering",
+   "goal": "I can plan a Hohmann transfer and analyze unbound orbits.",
+   "activity": {
+    "text": "Find the slowest launch that escapes. That single speed separates ellipses from hyperbolas.",
+    "camera": "wide",
+    "highlight": [
+     "well"
+    ],
+    "set": {
+     "params": {
+      "speed": 38,
+      "mass": 1
+     },
+     "layers": {
+      "areas": false,
+      "well": true,
+      "velocity": true,
+      "gravity": true,
+      "path": true
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "With a star of 1 Sun, find the slowest launch that still escapes. Get within half a km/s.",
+     "goal": {
+      "all": [
+       {
+        "param": "mass",
+        "op": "between",
+        "value": [
+         0.99,
+         1.01
+        ]
+       },
+       {
+        "measure": "eccentricity",
+        "op": "between",
+        "value": [
+         1,
+         1.026
+        ]
+       }
+      ]
+     },
+     "watch": "eccentricity",
+     "hold": 0.6,
+     "hints": [
+      "When it escapes, “One lap” reads “never returns”.",
+      "The circle needed 29.8 km/s. The answer is about 1.4 times that."
+     ],
+     "success": "About 42.1 km/s, which is √2 times the circular speed. That ratio holds for every star."
+    },
+    "formula": "v_{escape} = √(2GM/r) = √2 · v_{circle}"
+   },
+   "notes": [
+    "**Hohmann transfer**: half an ellipse with a_t = (r₁ + r₂)/2. Two tangential burns, each found from vis-viva. Time is ½T_t.",
+    "Δv₁ = √(GM/r₁)(√(2r₂/(r₁+r₂)) − 1).",
+    "Burns at **high speed** change energy most: dE = v·dv (the **Oberth effect**).",
+    "**Hyperbolic excess**: v_∞² = v² − v_esc².",
+    "**Gravity assist**: speed relative to the planet is unchanged, but its direction turns, so heliocentric speed can change.",
+    "**Rutherford scattering**: tan(Θ/2) = k/(μv_∞²b), and dσ/dΩ = (k/(4E))² / sin⁴(Θ/2)."
+   ],
+   "example": {
+    "q": "Find the Earth-to-Mars Hohmann time (1.00 and 1.52 AU).",
+    "a": "a_t = 1.26 AU, T = 1.26^1.5 = 1.414 years; half is **0.71 years ≈ 258 days**."
+   },
+   "words": [
+    [
+     "Hohmann transfer",
+     "a two-impulse transfer along an ellipse tangent to both orbits"
+    ],
+    [
+     "impact parameter",
+     "the perpendicular miss distance without the force"
+    ],
+    [
+     "hyperbolic excess speed",
+     "the speed left at infinity"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "To rendezvous with a target slightly ahead in the same circular orbit, first…",
+     "options": [
+      "slow down",
+      "speed up",
+      "burn radially outward",
+      "wait without burning"
+     ],
+     "why": "A lower orbit has a shorter period, so you catch up."
+    },
+    {
+     "q": "The Oberth effect says a burn is most effective…",
+     "options": [
+      "at periapsis",
+      "at apoapsis",
+      "at infinity",
+      "at the minor axis"
+     ],
+     "why": "Speed is highest there."
+    }
+   ],
+   "test": [
+    {
+     "q": "For a Hohmann transfer between r = 1 AU and 3 AU, how long does it take in years? Round to 2 decimals.",
+     "number": 1.41,
+     "unit": "years",
+     "tolerance": 0.01,
+     "why": "a = 2, T = 2.83, and half is 1.41."
+    },
+    {
+     "q": "A probe is moving at 13 km/s where escape speed is 5 km/s. What is its v_∞ in km/s?",
+     "number": 12.0,
+     "unit": "km/s",
+     "tolerance": 0.0,
+     "why": "√(169 − 25)."
+    },
+    {
+     "q": "In a gravity assist, in the planet's frame, the probe's initial and final speeds far away are…",
+     "options": [
+      "equal",
+      "larger at the end",
+      "smaller at the end",
+      "zero"
+     ],
+     "why": "Energy is conserved in that frame."
+    }
+   ],
+   "from": "orbit/escape"
+  },
+  {
+   "id": "perturbations-and-real-systems",
+   "title": "Perturbations and real systems",
+   "goal": "I can analyze precession, tides, and three-body and relativistic effects.",
+   "activity": {
+    "text": "This ellipse never rotates. Any extra term in the potential would make it precess.",
+    "camera": "top",
+    "set": {
+     "params": {
+      "speed": 35,
+      "mass": 1
+     },
+     "layers": {
+      "path": true,
+      "velocity": false,
+      "gravity": false,
+      "areas": false,
+      "well": false
+     },
+     "playing": true
+    }
+   },
+   "notes": [
+    "Adding δU = β/r² shifts the apsidal angle; the orbit **precesses**.",
+    "**General relativity**: Δφ = 6πGM/(c²a(1 − e²)) per orbit. For Mercury that is **43″ per century**.",
+    "Oblateness (J₂) causes nodal regression, used for sun-synchronous orbits.",
+    "**Restricted three-body problem**: five **Lagrange points**. L1–L3 are unstable; L4 and L5 are stable if m₁/m₂ > about 24.96.",
+    "**Hill radius**: r_H ≈ a(m/3M)^{1/3}. **Tides** scale as 1/d³; the **Roche limit** (fluid) ≈ 2.44R(ρ_M/ρ_m)^{1/3}.",
+    "**Exoplanets**: radial velocity gives M sin i; transit depth gives (R_p/R_*)²."
+   ],
+   "example": {
+    "q": "A planet with R_p = 0.1R_* transits. How deep is the dip?",
+    "a": "(0.1)² = **1%**."
+   },
+   "words": [
+    [
+     "apsidal precession",
+     "rotation of the major axis of an orbit"
+    ],
+    [
+     "Lagrange point",
+     "an equilibrium point in the rotating frame of two bodies"
+    ],
+    [
+     "Hill radius",
+     "the region where a body's gravity dominates over its primary's tide"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "GR precession is largest for orbits with…",
+     "options": [
+      "small a and large e",
+      "large a and small e",
+      "large a and large e",
+      "small a and e = 0"
+     ],
+     "why": "It scales as 1/(a(1 − e²))."
+    },
+    {
+     "q": "Which Lagrange points can be stable?",
+     "options": [
+      "L4 and L5",
+      "L1 and L2",
+      "L1 to L3",
+      "All five"
+     ],
+     "why": "The Coriolis force stabilizes them. Trojans are there."
+    }
+   ],
+   "test": [
+    {
+     "q": "The Moon's distance is halved. Tidal acceleration on Earth becomes…",
+     "options": [
+      "8 times larger",
+      "2 times larger",
+      "4 times larger",
+      "16 times larger"
+     ],
+     "why": "1/d³."
+    },
+    {
+     "q": "A transit dims a star by 0.25%. What is R_p/R_*?",
+     "number": 0.05,
+     "unit": "",
+     "tolerance": 0.001,
+     "why": "√0.0025."
+    },
+    {
+     "q": "Radial velocity alone gives a planet's…",
+     "options": [
+      "minimum mass",
+      "exact mass",
+      "radius",
+      "density"
+     ],
+     "why": "The inclination is unknown, so you get M sin i."
+    }
+   ]
+  }
+ ]
+}

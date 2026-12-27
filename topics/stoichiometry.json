@@ -1,0 +1,293 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "stoichiometry",
+ "title": "The mole and stoichiometry",
+ "subject": "Chemistry",
+ "grade": "high",
+ "level": "grade-10",
+ "scene": "page",
+ "summary": "Count particles by weighing, and predict how much product a reaction makes.",
+ "standards": [
+  "NGSS HS-PS1-7"
+ ],
+ "chapters": [
+  {
+   "id": "the-mole",
+   "title": "The mole",
+   "goal": "I can convert between grams, moles and particles.",
+   "activity": {},
+   "notes": [
+    "A **mole** is 6.022 × 10^{23} particles (**Avogadro's number**).",
+    "**Molar mass** is the mass of one mole, in g/mol. Add the atomic masses: H_2O = 2(1.0) + 16.0 = 18.0.",
+    "moles = grams ÷ molar mass. particles = moles × 6.022 × 10^{23}.",
+    "One mole of any ideal gas at 0 °C and 1 atm takes up **22.4 L**."
+   ],
+   "example": {
+    "q": "How many moles are in 36 g of water?",
+    "a": "36 ÷ 18.0 = **2.0 mol**."
+   },
+   "words": [
+    [
+     "mole",
+     "6.022 × 10²³ of something"
+    ],
+    [
+     "molar mass",
+     "the mass of one mole in grams"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the molar mass of CO₂? Use C = 12, O = 16.",
+     "number": 44.0,
+     "unit": "g/mol",
+     "tolerance": 0.1,
+     "why": "12 + 2 × 16 = 44"
+    },
+    {
+     "q": "How many moles are in 80 g of NaOH (40 g/mol)?",
+     "number": 2.0,
+     "unit": "mol",
+     "tolerance": 0.0,
+     "why": "80 ÷ 40 = 2"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the mass of 0.25 mol of CaCO₃ (100 g/mol)?",
+     "number": 25.0,
+     "unit": "g",
+     "tolerance": 0.0,
+     "why": "0.25 × 100 = 25"
+    },
+    {
+     "q": "How many liters does 3 mol of gas fill at 0 °C and 1 atm?",
+     "number": 67.2,
+     "unit": "L",
+     "tolerance": 0.1,
+     "why": "3 × 22.4 = 67.2"
+    },
+    {
+     "q": "Which has the most molecules?",
+     "options": [
+      "10 g of H₂ (2 g/mol)",
+      "10 g of O₂ (32 g/mol)",
+      "10 g of CO₂ (44 g/mol)",
+      "10 g of N₂ (28 g/mol)"
+     ],
+     "why": "The lightest molecules give the most moles."
+    }
+   ]
+  },
+  {
+   "id": "formulas-and-percent-composition",
+   "title": "Formulas and percent composition",
+   "goal": "I can find percent composition and empirical formulas.",
+   "activity": {},
+   "notes": [
+    "**Percent by mass** = mass of the element ÷ molar mass × 100.",
+    "**Empirical formula**: simplest whole-number ratio. Grams → moles → divide by the smallest.",
+    "**Molecular formula** is a whole-number multiple of it. The multiple is molar mass ÷ empirical mass."
+   ],
+   "example": {
+    "q": "40.0% C, 6.7% H, 53.3% O.",
+    "a": "3.33 : 6.7 : 3.33 = 1 : 2 : 1, so **CH_2O**. If the molar mass is 180, it is C_6H_{12}O_6."
+   },
+   "words": [
+    [
+     "empirical formula",
+     "the simplest ratio of atoms"
+    ],
+    [
+     "molecular formula",
+     "the actual number of atoms in a molecule"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What percent of water is oxygen, by mass?",
+     "number": 88.9,
+     "unit": "%",
+     "tolerance": 0.2,
+     "why": "16 ÷ 18 × 100 = 88.9"
+    },
+    {
+     "q": "What is the empirical formula of C₆H₆?",
+     "options": [
+      "CH",
+      "C₆H₆",
+      "C₂H₂",
+      "CH₂"
+     ],
+     "why": "Divide both by 6."
+    }
+   ],
+   "test": [
+    {
+     "q": "What percent of CH₄ is carbon, by mass? (C = 12, H = 1)",
+     "number": 75.0,
+     "unit": "%",
+     "tolerance": 0.2,
+     "why": "12 ÷ 16 × 100 = 75"
+    },
+    {
+     "q": "A compound has empirical formula CH₂ and molar mass 56. What is its molecular formula?",
+     "options": [
+      "C₄H₈",
+      "C₂H₄",
+      "C₃H₆",
+      "CH₂"
+     ],
+     "why": "56 ÷ 14 = 4."
+    },
+    {
+     "q": "A compound contains 2.4 g C and 0.6 g H. What is its empirical formula?",
+     "options": [
+      "CH₃",
+      "CH₄",
+      "C₂H₅",
+      "CH₂"
+     ],
+     "why": "0.2 mol C to 0.6 mol H is 1 : 3."
+    }
+   ]
+  },
+  {
+   "id": "mole-ratios",
+   "title": "Mole ratios",
+   "goal": "I can calculate amounts from a balanced equation.",
+   "activity": {},
+   "notes": [
+    "Balance first. The **coefficients** give the mole ratio.",
+    "Path: grams A → moles A → moles B → grams B.",
+    "In 2H_2 + O_2 → 2H_2O, 2 mol H_2 need 1 mol O_2 and make 2 mol H_2O.",
+    "Coefficients compare **moles**, never grams."
+   ],
+   "example": {
+    "q": "What mass of water forms from 4.0 g H_2?",
+    "a": "4.0 ÷ 2.0 = 2.0 mol H_2 → 2.0 mol H_2O → **36 g**."
+   },
+   "words": [
+    [
+     "coefficient",
+     "the number in front of a formula in an equation"
+    ],
+    [
+     "mole ratio",
+     "the ratio of moles from the coefficients"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "N₂ + 3H₂ → 2NH₃. How many moles of H₂ react with 2 mol of N₂?",
+     "number": 6.0,
+     "unit": "mol",
+     "tolerance": 0.0,
+     "why": "2 × 3 = 6"
+    },
+    {
+     "q": "What do coefficients compare?",
+     "options": [
+      "Moles",
+      "Grams",
+      "Densities",
+      "Volumes of solids"
+     ],
+     "why": "They count particles."
+    }
+   ],
+   "test": [
+    {
+     "q": "CH₄ + 2O₂ → CO₂ + 2H₂O. What mass of CO₂ comes from 32 g of CH₄? (16 and 44 g/mol)",
+     "number": 88.0,
+     "unit": "g",
+     "tolerance": 0.5,
+     "why": "32 ÷ 16 × 44 = 88"
+    },
+    {
+     "q": "2KClO₃ → 2KCl + 3O₂. How many moles of O₂ come from 5 mol of KClO₃?",
+     "number": 7.5,
+     "unit": "mol",
+     "tolerance": 0.0,
+     "why": "5 × 3 ÷ 2 = 7.5"
+    },
+    {
+     "q": "2Mg + O₂ → 2MgO. What mass of MgO (40 g/mol) comes from 12 g of Mg (24 g/mol)?",
+     "number": 20.0,
+     "unit": "g",
+     "tolerance": 0.1,
+     "why": "12 ÷ 24 × 40 = 20"
+    }
+   ]
+  },
+  {
+   "id": "limiting-reactants-and-yield",
+   "title": "Limiting reactants and yield",
+   "goal": "I can find the limiting reactant and percent yield.",
+   "activity": {},
+   "notes": [
+    "The **limiting reactant** runs out first and sets how much product forms. The other is in **excess**.",
+    "Work out the product from each reactant. The **smaller** answer is right.",
+    "**Percent yield** = actual ÷ theoretical × 100.",
+    "Yields fall short because of side reactions, incomplete reactions and losses."
+   ],
+   "example": {
+    "q": "3 mol H_2 and 2 mol O_2 make water. Which limits?",
+    "a": "3 mol H_2 makes 3 mol water; 2 mol O_2 could make 4. **H_2 limits**."
+   },
+   "words": [
+    [
+     "limiting reactant",
+     "the reactant that runs out first"
+    ],
+    [
+     "theoretical yield",
+     "the most product possible"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The limiting reactant is the one that…",
+     "options": [
+      "makes the least product",
+      "has the least mass",
+      "has the largest coefficient",
+      "is left over"
+     ],
+     "why": "Compare product, not grams."
+    },
+    {
+     "q": "Theoretical yield is 50 g and actual is 40 g. What is the percent yield?",
+     "number": 80.0,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "40 ÷ 50 × 100 = 80"
+    }
+   ],
+   "test": [
+    {
+     "q": "N₂ + 3H₂ → 2NH₃. How many moles of NH₃ come from 2 mol N₂ and 3 mol H₂?",
+     "number": 2.0,
+     "unit": "mol",
+     "tolerance": 0.0,
+     "why": "3 × 2 ÷ 3 = 2"
+    },
+    {
+     "q": "2Al + 3Cl₂ → 2AlCl₃. 4 mol Al and 3 mol Cl₂ react. How many moles of Al are left?",
+     "number": 2.0,
+     "unit": "mol",
+     "tolerance": 0.0,
+     "why": "4 − 3 × 2 ÷ 3 = 2"
+    },
+    {
+     "q": "A reaction should give 25 g but has an 88% yield. How much is made?",
+     "number": 22.0,
+     "unit": "g",
+     "tolerance": 0.1,
+     "why": "25 × 0.88 = 22"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+@g10 Enlightenment and revolutions | New ideas topple old orders.
+#
+^ I can explain Enlightenment ideas.
+- **Hobbes**: people selfish; need strong ruler. **Locke**: natural rights, consent, right to revolt. **Montesquieu**: separation of powers. **Voltaire**: free speech, tolerance. **Rousseau**: social contract, general will. **Beccaria**: no torture. **Wollstonecraft**: women's education. **Adam Smith**: free markets.
+- Roots: **Scientific Revolution** (reason). Spread: **salons**, *Encyclopédie* (Diderot).
+- **Enlightened despots**: Frederick, Catherine, Joseph II.
+> *Man is born free, and everywhere he is in chains.* => **Rousseau**
+~ natural rights = life, liberty and property, held by all from birth
+~ social contract = an agreement between people and government
+? Who argued for separation of powers? | Montesquieu | Hobbes | Voltaire | Smith :: US Constitution.
+? Hobbes supported | strong monarchy to keep order | revolution | free trade | women's votes :: *Leviathan*.
+! Mary Wollstonecraft argued that women | need equal education | should rule | should not work | lack reason :: 1792.
+! The *invisible hand* belongs to | Adam Smith | Locke | Diderot | Beccaria :: Markets.
+! Salons mattered because | ideas met and spread there | hair was cut | armies trained | kings lived there :: Paris.
+#
+^ I can explain the American Revolution as a world event.
+- War debt → taxes without representation → 1776. **Locke** in the Declaration.
+- French aid; won 1783. **Constitution** 1787: Montesquieu's branches; **Bill of Rights** 1791.
+- **Effects**: proof a colony could win and rule itself; inspired France, Haiti, Latin America; French debt.
+- Limits: slavery, women, Native land.
+> France bankrupt after helping America => a **cause** of its own revolution
+~ republic = a state without a king, ruled by elected people
+? The French learned from America that | people can replace a king | war is cheap | taxes help | slavery ended :: Example.
+? Which idea is Montesquieu's in the Constitution? | Three branches | Slavery | The bank | The army :: Checks.
+! *Consent of the governed* comes from | Locke | Hobbes | Smith | Louis XVI :: Contract.
+! A conservative side of the American Revolution: | social classes and slavery stayed | the king returned | land was all shared | women voted :: Compared with France.
+! The French helped mainly to | weaken Britain | spread slavery | gain Canada back | please Spain :: Rival.
+#
+^ I can explain the French Revolution.
+- **Causes**: three **Estates** (97% in the Third paid the taxes), debt, bad harvests, ideas. **1789**: Estates-General → **National Assembly**, Tennis Court Oath, **Bastille** (July 14), ***Declaration of the Rights of Man***.
+- **Radical** 1792–94: republic, Louis executed 1793, **Jacobins**, **Robespierre**, **Reign of Terror**. **Olympe de Gouges**.
+- **Directory** → **Napoleon** 1799: **Napoleonic Code**, conquest; Russia 1812; **Waterloo** 1815. **Congress of Vienna**: balance of power.
+> *Liberty, equality, fraternity*, then the guillotine => Fear turned revolution **on itself**
+~ estate = one of the three social classes in old France
+~ coup = a sudden seizure of power
+? Who paid most taxes before 1789? | The Third Estate | Clergy | Nobles | The king :: 97% of people.
+? The Reign of Terror was led by | Robespierre | Napoleon | Louis XVI | Voltaire :: Committee of Public Safety.
+! The Napoleonic Code gave | equality of men before the law | votes to women | power to nobles | free land :: But limited women.
+! The Congress of Vienna wanted | stability and old rulers back | more revolutions | a united Germany | democracy :: Metternich.
+! Order: | Bastille, Louis executed, Terror ends, Napoleon's coup | Napoleon's coup, Bastille, Terror, Vienna | Terror, Bastille, Louis executed, coup | Louis executed, Bastille, coup, Terror :: 1789, 93, 94, 99.
+#
+^ I can explain Haitian and Latin American revolutions.
+- **Haiti** (Saint-Domingue): richest sugar colony; 500,000 enslaved. **1791** uprising; **Toussaint L'Ouverture**; Dessalines; free **1804**: the only successful slave revolution to found a state. France demanded a crushing **payment** (1825).
+- **Latin America**: **creoles** resent **peninsulares**; Napoleon invades Spain 1808. **Hidalgo, Morelos** (Mexico 1821), **Bolívar** (north), **San Martín** (south), Brazil peacefully (Pedro I, 1822).
+- After: **caudillos**, class gaps stayed. **Monroe Doctrine**.
+> *The Liberator* => **Simón Bolívar**
+~ creole = a person of Spanish descent born in the Americas
+~ caudillo = a military strongman ruler
+? Haiti was unique since it was led by | formerly enslaved people | creoles | priests | Spain :: 1804.
+? The spark for Latin American independence was | Napoleon taking Spain's throne | a volcano | US invasion | the slave trade's end :: 1808.
+! Top of the colonial ladder: | peninsulares | creoles | mestizos | mulattoes :: Born in Spain.
+! Bolívar's dream of one large state failed due to | geography and rivalries | Spain's win | US rule | plague :: Gran Colombia split.
+! Haiti stayed poor partly because | it had to pay France for its freedom | it had no sugar | it was too large | it had kings :: Until 1947.
+@g10 Industrial Revolution | Machines, money and a new way to live.
+#
+^ I can explain why it began in Britain.
+- **Factors of production**: land, labor, capital. **Coal, iron**, rivers, ports; **Agricultural Revolution** (enclosure, crop rotation) → food and free workers; **stable government**, banks, patents; **colonies**: cotton, markets.
+- **Textiles**: flying shuttle, spinning jenny, water frame, power loom; **Watt's** steam engine (1769–). Railways 1825+.
+- Spread: Belgium, US, Germany; Japan later.
+> Farmers pushed off by fences → cities => **Enclosure**
+~ enclosure = fencing common land into private farms
+~ capital = money and machines used to produce
+? Which industry mechanized first? | Textiles | Cars | Steel | Chemicals :: Cotton.
+? James Watt improved the | steam engine | cotton gin | loom | telegraph :: Condenser.
+! Which helped Britain? | Coal near iron and rivers | Many wars at home | No colonies | A closed economy :: Resources.
+! The Agricultural Revolution gave industry | food and workers | steam | tariffs | silver :: Fewer farmers needed.
+! Germany industrialized later mainly since it was | divided until 1871 | without coal | an island | too warm :: Many states.
+#
+^ I can describe factory life.
+- **Factory system**: clock, rules, 12–16 hours, low pay, danger; **women and children** paid less. Mines. **Luddites** broke machines.
+- **Cities**: Manchester: smoke, cholera, tenements. Later: sewers, better wages.
+- **Sadler Report** 1832; **Factory Act** 1833; Mines Act 1842.
+- **Unions** legal 1824/1871.
+> 6-year-old under machines => evidence in the **Sadler** hearings
+~ urbanization = the growth of cities
+~ Luddite = a worker who smashed machines, fearing job loss
+? Children were hired because they | were cheap and small | were strong | could read | liked it :: Low pay.
+? The Luddites feared | losing work to machines | steam trains | cholera | the king :: 1811–16.
+! Cholera spread in cities through | dirty water | bad air | rats' bites | food trade :: John Snow, 1854.
+! The Factory Act of 1833 | limited child labor | banned unions | raised hours | ended mines :: Under 9 banned in textiles.
+! Long-term, for most workers living standards | rose | fell forever | stayed the same | vanished :: After about 1850.
+#
+^ I can explain social change.
+- **Middle class** (bourgeoisie) grows; **working class** (proletariat). *Separate spheres*: home for women. Mass education, leisure.
+- **Population** boom; migration. **Second Industrial Revolution** (1870–1914): **steel, electricity, chemicals, oil**, assembly line.
+- **Science**: Pasteur, Darwin; **Social Darwinism** (misuse).
+- **Women's suffrage**: Pankhurst.
+- Art: Romantic → **Realist** (Dickens).
+> *Germs cause disease* → clean water => people live **longer**
+~ bourgeoisie = the middle class who own businesses
+~ Social Darwinism = the false use of *survival of the fittest* to excuse inequality
+? The Second Industrial Revolution ran on | steel and electricity | wool and water | wood | wind :: 1870+.
+? Who gained the most power at first? | Factory owners | Farmers | Children | Monks :: Capital.
+! Emmeline Pankhurst fought for | votes for women | lower tariffs | child labor | empire :: Suffragettes.
+! Social Darwinism was used to justify | imperialism and lack of aid | free schools | unions | vaccines :: Pseudo-science.
+! Dickens's novels showed | city poverty | knights | space | farms in Rome :: Realism.
+#
+^ I can explain socialism and reform.
+- **Laissez-faire** (Smith; Malthus, Ricardo). **Utilitarianism** (Bentham, Mill): greatest good. **Utopian socialism** (Owen, New Lanark).
+- **Marx & Engels**, *Communist Manifesto* **1848**: history = **class struggle**; proletariat will overthrow; classless society.
+- **Democratic socialism**: votes, unions. **Bismarck**: first social insurance 1880s.
+- 1848 revolutions. Reform Acts widen the vote.
+> *Workers of the world, unite!* => **Marx**
+~ laissez-faire = leaving business free of government control
+~ communism = a system with common ownership and no classes
+? Marx said history is driven by | class struggle | great kings | weather | religion :: Owners vs. workers.
+? Government leaving business alone is | laissez-faire | socialism | mercantilism | communism :: Hands off.
+! Why did Bismarck start old-age insurance? | To weaken support for socialists | He was a Marxist | Britain made him | To pay for war :: Politics.
+! Robert Owen showed that | better conditions can still make profit | unions fail | children work best | kings are needed :: New Lanark.
+! Marx's prediction was partly wrong because | workers won gains through reform | there were no factories | he was a king | classes vanished in 1850 :: Wages, votes.
+@g10 Imperialism | A few industrial states divide the world.
+#
+^ I can explain motives.
+. Find Britain, then Egypt, India, Australia and South Africa: the sun never set. | {}
+- **MAGNIF**: **M**ilitary, **A**dventure, **G**od, **N**ationalism, **I**ndustry (raw materials, markets), **F**unds. *White Man's Burden* (Kipling), **Social Darwinism**.
+- Tools: **steamship, quinine, Maxim gun, telegraph, railway**.
+- Forms: **colony**, **protectorate**, **sphere of influence**, **economic**.
+- **Direct** (France) vs. **indirect** rule (Britain).
+> Europeans survive malaria => **Quinine**
+~ imperialism = one country's control over others
+~ sphere of influence = an area where one power has trade rights
+? Local rulers stay but obey a foreign power: | protectorate | colony | alliance | free trade :: Indirect.
+? *The White Man's Burden* expresses | racist belief in a duty to rule others | hard work | workers' rights | peace :: Kipling.
+! Factories drove empire by needing | raw materials and markets | fewer goods | less trade | more farmers :: Rubber, cotton.
+! France's policy of making subjects *French* was | assimilation | indirect rule | isolation | apartheid :: Direct.
+! Which gave Europeans a military edge? | Maxim gun | Longbow | Chariot | Radar :: Machine gun.
+#
+^ I can explain the scramble for Africa.
+. In 1880 Europe held 10% of Africa; by 1914 about 90%. Find Ethiopia and Liberia. | {}
+- **Berlin Conference 1884–85**: rules for claiming; **no Africans** invited; borders ignored peoples.
+- **Congo**: **Leopold II**: rubber terror; up to ~10 million died. **Zulu** 1879; **Boer War** 1899–1902. **Suez** 1869/1882.
+- **Resistance**: **Ethiopia** (Menelik II, **Adwa 1896**) won; **Maji Maji**; Samori Touré; Yaa Asantewaa.
+- Legacies: borders, cash crops, weak institutions.
+> Straight borders on the map => drawn in **Europe**
+~ Berlin Conference = the meeting where Europe set rules to divide Africa
+? Ethiopia stayed free by | defeating Italy at Adwa | hiding | paying gold | joining France :: 1896.
+? The Congo Free State belonged to | King Leopold II personally | Britain | the Boers | Germany :: Rubber.
+! Colonial borders cause later conflict because they | split and mixed peoples | were too large | followed rivers only | were secret :: Civil wars.
+! The Boers were | descendants of Dutch settlers | Zulu soldiers | British miners | missionaries :: South Africa.
+! Africans at the Berlin Conference numbered | none | 14 | 2 | 50 :: Not invited.
+#
+^ I can explain British India.
+. Find India. In 1757 a trading company began to rule there. | {}
+- **East India Company** → **Sepoy Rebellion 1857** (rifle grease, taxes, disrespect) → **Raj** (Crown rule 1858).
+- *Jewel in the crown*: cotton, tea, opium. **Railways**, English, law; but **deindustrialized** textiles, **famines** (tens of millions died), salt tax.
+- **Indian National Congress** 1885; **Muslim League** 1906.
+- **Divide and rule**.
+> Buy raw cotton, sell cloth back => India's **weavers ruined**
+~ Raj = British rule in India, 1858–1947
+~ sepoy = an Indian soldier in British service
+? After 1857 India was ruled by | the British government | the Company | the Mughals | France :: Crown.
+? The spark in 1857 was | cartridges greased with animal fat | a tea tax | a famine | a railway :: Cow and pig.
+! Railways in India mainly served | moving goods and troops | poor farmers' free travel | China | tourism :: Export.
+! The Indian National Congress began as a group for | more Indian say in government | war | selling tea | the Raj's army :: 1885.
+! *Divide and rule* means | using divisions between groups to keep power | sharing land | long division | elections :: Hindu/Muslim.
+#
+^ I can compare China and Japan.
+. Find China and Japan. One was forced open and weakened; the other modernized fast. | {}
+- **China**: **Opium Wars** (1839–42, 1856–60) → **unequal treaties**, **Hong Kong**, extraterritoriality; **Taiping** (20+ million died); **spheres**; **Boxer** 1900; Open Door; 1911 **Sun Yat-sen**.
+- **Japan**: **Perry 1853** → **Meiji Restoration 1868**: army, industry, schools, constitution; beats China 1895, **Russia 1905**; annexes **Korea** 1910.
+- *Rich country, strong army.*
+> Why did Japan avoid colonization? => **Rapid modernization** from the top
+~ extraterritoriality = foreigners living under their own laws in another land
+~ Meiji Restoration = Japan's return of imperial rule and modernization
+? Britain fought the Opium Wars to | keep selling opium in China | stop drugs | free Hong Kong | help Japan :: Trade.
+? Who forced Japan to open? | Commodore Perry | Leopold | Cook | Raffles :: US, 1853.
+! The Boxers wanted to | drive out foreigners | open trade | join Japan | crown a pope :: 1900.
+! Japan's 1905 victory shocked the world because | an Asian state beat a European power | it used atomic bombs | Russia won | it was at sea only :: Russia.
+! Meiji leaders copied | Western industry and army while keeping the emperor | China's exams | feudalism | the samurai class :: Selective.
+@g10 World War I | A local murder becomes a world disaster.
+#
+^ I can explain the causes.
+- **MAIN**: **Militarism** (naval race), **Alliances** (Triple Entente: Britain, France, Russia; Triple Alliance: Germany, Austria-Hungary, Italy), **Imperialism**, **Nationalism** (Balkans *powder keg*).
+- **June 28, 1914**: **Gavrilo Princip** kills **Franz Ferdinand** in Sarajevo → *blank check* → ultimatum → chain of declarations.
+- **Schlieffen Plan**: through Belgium → Britain joins.
+> Serb nationalism + alliances => **world war in 6 weeks**
+~ militarism = glorifying and building up the military
+~ ultimatum = a final demand with a threat
+? The spark was | the killing of Franz Ferdinand | the *Lusitania* | Versailles | the Somme :: Sarajevo.
+? Britain entered when Germany | invaded Belgium | sank a ship | attacked Russia | took Serbia :: 1839 treaty.
+! *Blank check* means Germany promised Austria | full support | money for ships | land | peace :: July crisis.
+! The Balkans were a *powder keg* because of | rival nationalisms | gunpowder mines | rich oil | cold :: Slavs, Austria, Ottomans.
+! Which is NOT part of MAIN? | Inflation | Militarism | Alliances | Nationalism :: I = imperialism.
+#
+^ I can describe trench warfare.
+- **Western Front**: **stalemate**, trenches from sea to Switzerland; **no man's land**; mud, rats, shell shock. **Machine guns, artillery, gas, tanks, planes, U-boats**.
+- **Verdun, Somme** (1916): ~1 million+ dead and wounded each; Britain 57,000 casualties on day one.
+- **Eastern Front**; **Gallipoli**; **colonial troops**. **Total**: ~9–10 million soldiers dead.
+- **US** enters April **1917**: **unrestricted submarine warfare**, **Zimmermann telegram**. **Armistice Nov 11, 1918**.
+> New guns + old tactics => **mass slaughter**
+~ stalemate = a position where neither side can win
+~ armistice = an agreement to stop fighting
+? The Zimmermann telegram offered Mexico | US land for joining Germany | gold | peace | ships :: 1917.
+? What ended the stalemate in 1918? | Fresh US troops, tanks, German exhaustion | Gas | Russia's return | Spain :: Hundred Days.
+! Defense beat attack because of | machine guns and barbed wire | castles | horses | rain only :: Until tanks.
+! Gallipoli was an Allied failure against | the Ottomans | Japan | Italy | Bulgaria :: 1915.
+! Russia left the war after | its 1917 revolution | Verdun | Versailles | the Somme :: Brest-Litovsk.
+#
+^ I can explain the home front.
+- **Total war**: whole economy. **Rationing, conscription, propaganda, censorship, war bonds**. **Women** in factories → votes (Britain 1918, US 1920).
+- **Armenian genocide** 1915: ~1–1.5 million killed by the Ottoman government.
+- **Influenza 1918**: ~50 million.
+- Dissent jailed: *Schenck*. British **blockade** starved Germany.
+> Posters show *Huns* as beasts => **Propaganda** to raise hatred and bonds
+~ total war = a war that uses all of a nation's people and resources
+~ rationing = limiting how much each person may buy
+? Women's war work helped win | the vote | equal pay at once | seats as generals | the war alone :: Suffrage.
+? The 1915 mass killing of Armenians is called | a genocide | a battle | a strike | a truce :: Ottoman Empire.
+! The flu pandemic spread fast due to | troop movements | cold food | gas | ships of tea :: Camps.
+! Governments censored news to | keep up support | save paper | help spies | sell bonds abroad :: Morale.
+! Total war blurs the line between | soldiers and civilians | land and sea | rich and poor | East and West :: All targets.
+#
+^ I can explain Versailles and its results.
+- **Wilson's 14 Points**: self-determination, **League of Nations**. **Clemenceau** wanted security; Lloyd George between.
+- **Treaty (June 28, 1919)**: **Article 231** war guilt; **reparations** (132 billion marks); army 100,000; lost **Alsace-Lorraine**, colonies; Rhineland demilitarized.
+- **Empires fall**: German, Austro-Hungarian, Ottoman, Russian. New: Poland, Czechoslovakia, Yugoslavia. **Mandates** in the Middle East (Sykes–Picot, **Balfour**).
+- US Senate **rejected** the League.
+> Germans call it a *Diktat* => anger **Hitler** will use
+~ reparations = payments for war damage
+~ mandate = a territory ruled by a power for the League
+? Article 231 | blamed Germany for the war | made the League | freed Poland | ended submarines :: War guilt.
+? The League was weak since | the US never joined and it had no army | it was too large | Britain left | it was secret :: No teeth.
+! Self-determination was denied to | colonies in Africa and Asia | Poland | Finland | Czechoslovakia :: Double standard.
+! Clemenceau's main aim was | to keep Germany weak | to help Germany | free seas | the League :: Two invasions.
+! Which empire became mandates of Britain and France? | Ottoman | German in Europe | Russian | Japanese :: Iraq, Syria, Palestine.
+@g10 Russian Revolution and dictators | Hard times bring hard men.
+#
+^ I can explain the revolutions of 1917.
+- **Causes**: poverty, 1905 **Bloody Sunday**, weak **Nicholas II**, Rasputin, WWI losses, hunger. **February**: tsar falls → **Provisional Government** (Kerensky) stays in the war. **October**: **Lenin's Bolsheviks**: *Peace, Land, Bread*.
+- **Brest-Litovsk** 1918. **Civil War**: Reds (**Trotsky**) beat Whites. War communism → **NEP** 1921. **USSR** 1922.
+- Lenin: a **vanguard party** leads.
+> Why did Kerensky fall? => He **kept fighting** the war
+~ Bolsheviks = Lenin's radical Marxist party
+~ soviet = a council of workers and soldiers
+? *Peace, Land, Bread* was the slogan of | the Bolsheviks | the tsar | the Whites | Kerensky :: 1917.
+? The February Revolution | ended the monarchy | made Stalin leader | started the war | freed the serfs :: 1917.
+! The NEP | allowed some private trade | took all grain | ended money | sold factories to Germany :: Step back.
+! Trotsky's main role was | leading the Red Army | writing poems | crowning Lenin | leading the Whites :: Civil War.
+! Marx expected revolution in | industrial countries, not farm-based Russia | Russia first | China | the US South :: Lenin adapted.
+#
+^ I can explain Stalin's rule.
+- **Stalin** beat Trotsky; in power by **1928**. **Five-Year Plans**: heavy industry. **Collectivization**: farms joined; **kulaks** deported; **Holodomor** 1932–33: ~3.5–5 million Ukrainians died.
+- **Great Purge** 1936–38: show trials, ~700,000 shot; **Gulag**; **cult of personality**; secret police (**NKVD**).
+- Results: industrial power, literacy; enormous human cost.
+- **Totalitarian**.
+> Ukraine starves as grain is taken => **Holodomor**
+~ collectivization = forcing farms into state-run units
+~ Gulag = the system of forced labor camps
+? Five-Year Plans put first | heavy industry | clothes | homes | farms' profit :: Steel, coal.
+? The Great Purge targeted | supposed enemies, even party members | foreigners only | tsars | farmers only :: Fear.
+! Stalin's cult of personality used | posters, songs, false history | elections | churches | free press :: Father of nations.
+! Kulaks were | better-off peasants | soldiers | nobles | priests :: Class enemies.
+! Collectivization at first caused food output to | fall | double | stay | vanish entirely :: Resistance, slaughter of animals.
+#
+^ I can explain Mussolini and fascism.
+- **Fascism**: extreme **nationalism**, one leader, violence, state over individual, against communism and democracy.
+- Italy: *mutilated victory*, strikes, fear of reds → **Blackshirts**; **March on Rome 1922**; king appoints him; **Il Duce**; corporate state; **Lateran Pact** 1929.
+- **Ethiopia 1935**: League fails.
+- **Franco** in Spain: Civil War 1936–39 (**Guernica**).
+> How do fascism and communism differ, though both became dictatorships? => Fascism keeps **classes and private property** and exalts the **nation**
+~ fascism = rule stressing nation, leader and force
+~ totalitarian = controlling all parts of life
+? Mussolini took power after | the March on Rome | an election landslide | World War II | a coup by the pope :: 1922.
+? The League's response to Ethiopia was | weak sanctions | war | nothing said | expelling Ethiopia :: Oil not included.
+! Fascists gained support by promising | order and national glory | classless society | free votes | peace :: Fear of communism.
+! *Guernica* was bombed by | German planes helping Franco | Britain | the USSR | France :: 1937.
+! Which is shared by fascism and Stalinism? | One-party terror state | Private business | No leader | Free press :: Totalitarian.
+#
+^ I can explain Hitler's rise.
+- **Weimar** Germany: Versailles, **hyperinflation 1923**, Depression 1929 (6 million jobless). **Nazis**: *Mein Kampf*: racism, **antisemitism**, **Lebensraum**, *stab in the back* lie.
+- **Jan 30, 1933**: appointed **chancellor** by Hindenburg → **Reichstag Fire** → **Enabling Act** → one party; **Führer** 1934. **Gestapo, SS**, Goebbels, Hitler Youth. **Nuremberg Laws 1935**.
+- Conservatives thought they could **control** him. Never won a majority in a free election (37% in July 1932).
+> Democracy ended by => **legal steps plus terror**
+~ hyperinflation = extremely fast price rises
+~ Lebensraum = *living space*: land to be taken in the east
+? What did the Enabling Act do? | Let Hitler make laws without parliament | Gave votes to all | Ended the army | Left the League :: March 1933.
+? Nazi votes rose most after | the Great Depression | the 1923 putsch | the Olympics | Versailles was signed :: 1930, 32.
+! Goebbels controlled | propaganda | the navy | farms | trains :: Radio, film.
+! The *stab in the back* myth blamed defeat on | Jews and politicians | generals | Austria | weather :: Lie.
+! Who appointed Hitler chancellor? | President Hindenburg | The people directly | Stalin | The Kaiser :: 1933.
+@g10 World War II | The deadliest war in history: 70–85 million dead.
+#
+^ I can explain the causes.
+- Versailles anger, Depression, dictators, weak League, US **isolationism**. **Aggression**: Japan → **Manchuria** 1931, **China** 1937 (**Nanjing**); Italy → Ethiopia; Germany → Rhineland 1936, **Austria** 1938, **Sudetenland**.
+- **Appeasement**: **Munich** 1938 (Chamberlain: *peace for our time*). **Nazi–Soviet Pact** Aug 1939.
+- **Sept 1, 1939**: **Poland**. Britain and France declare war.
+> Give in at Munich → Hitler takes the rest of Czechoslovakia => appeasement **failed**
+~ appeasement = giving in to demands to keep peace
+~ blitzkrieg = lightning war with tanks and planes
+? The Nazi–Soviet Pact let Hitler | avoid a two-front war at first | win Britain | take Japan | end the war :: And split Poland.
+? The war in Europe began with the invasion of | Poland | France | the USSR | Austria :: 1939.
+! Why did Britain choose appeasement? | Memory of WWI and not being ready | Love of Nazis | Orders from the US | Oil :: Avoid war.
+! The 1937 massacre in China's capital took place at | Nanjing | Beijing | Shanghai | Hong Kong :: ~200,000+.
+! US Neutrality Acts showed | isolationism | imperialism | appeasement of France | militarism :: 1930s.
+#
+^ I can explain major turning points.
+- **1940**: France falls; **Dunkirk**; **Battle of Britain** (radar, RAF): first Nazi failure. **1941**: **Barbarossa** (June), **Pearl Harbor** (Dec 7).
+- **1942–43**: **Midway**, **El Alamein**, **Stalingrad** (~2 million casualties): tide turns. **D-Day** June 6, 1944. **Battle of the Bulge**. **V-E Day** May 8, 1945.
+- USSR lost ~**27 million**. **Lend-Lease**. **Allies/Axis**.
+- **Tehran, Yalta, Potsdam**.
+> First big German surrender => **Stalingrad**, Feb 1943
+~ Allies = Britain, USSR, US, China, France and others
+~ Axis = Germany, Italy, Japan
+? D-Day landings were in | Normandy | Italy | Greece | Denmark :: June 1944.
+? The Battle of Britain was won largely by | the RAF with radar | tanks | US troops | winter :: 1940.
+! Hitler's invasion of the USSR failed partly because of | distance, winter and Soviet resistance | US troops in Moscow | lack of tanks at first | rain in June :: Barbarossa.
+! Lend-Lease was | US supplies to the Allies | a peace treaty | a German loan | a secret code :: 1941.
+! Which country lost the most people? | USSR | US | Britain | Italy :: ~27 million.
+#
+^ I can explain the war in the Pacific.
+- Japan needs **oil**; US embargo → **Pearl Harbor**. **Bataan Death March**. **Midway** (June 1942): 4 carriers sunk: turning point.
+- **Island hopping**: Guadalcanal, **Iwo Jima, Okinawa**; kamikaze. **MacArthur, Nimitz**. **Navajo Code Talkers**.
+- **Japanese American internment**: ~120,000; *Korematsu* 1944; apology 1988.
+- **Comfort women**; harsh occupation.
+> Why skip some islands? => Cut supplies, move **faster**
+~ island hopping = taking key islands and skipping others
+~ internment = locking people up without trial
+? The turning point in the Pacific was | Midway | Okinawa | Pearl Harbor | Manila :: 1942.
+? Navajo soldiers helped by | using their language as a code | flying | building ships | spying in Tokyo :: Never broken.
+! About ___ Japanese Americans were interned. | 120,000 | 1,000 | 2 million | 12 :: Two-thirds citizens.
+! The US embargo that pushed Japan toward war was on | oil | rice | silk | tea :: 1941.
+! Okinawa convinced many US leaders that invading Japan would | cost huge numbers of lives | be easy | be needless | take a day :: 1945.
+#
+^ I can discuss the atomic bomb.
+- **Manhattan Project** (Oppenheimer). **Hiroshima** Aug 6, **Nagasaki** Aug 9, 1945: ~**110,000–210,000** died by the end of 1945. USSR declared war Aug 8. **Surrender** Aug 15; signed Sept 2.
+- **For**: end the war fast, save lives of an invasion, blockade deaths. **Against**: civilians, Japan near surrender, demonstration possible, aimed at USSR.
+- **UN** 1945; **Nuremberg** and Tokyo trials; US and USSR **superpowers**.
+> Historians disagree. Strong answer => weighs **both** with evidence
+~ Manhattan Project = the secret program that built the atomic bomb
+~ superpower = a state with worldwide power
+? Which cities were bombed? | Hiroshima and Nagasaki | Tokyo and Kyoto | Osaka and Kobe | Nagoya and Hiroshima :: August 1945.
+? An argument against using it: | mostly civilians died | it ended the war | it saved soldiers | it was secret :: Moral.
+! The UN was created mainly to | keep peace | run trade | rule Germany | build bombs :: 1945.
+! At Nuremberg, *just following orders* was | rejected as a defense | accepted | not raised | law :: Personal duty.
+! Some historians think a further aim was to | impress the USSR | punish Italy | test planes | help China's emperor :: Cold War.
+@g10 The Holocaust | How a modern state murdered six million Jews, and why we must remember.
+#
+^ I can explain antisemitism.
+- **Antisemitism**: hatred of Jews: centuries of religious blame, expulsions, **blood libel** lies, pogroms; 1800s **racial** myth; the forged ***Protocols***.
+- Nazis used **scapegoating** for defeat and Depression, though Jews were **under 1%** of Germans.
+- **Eugenics**.
+- Steps of hate: stereotype → exclusion → violence.
+> *The Jews caused the crisis.* => **Scapegoating** with no evidence
+~ antisemitism = hatred of Jews
+~ scapegoat = a person or group blamed unfairly
+? Jews made up what share of Germany in 1933? | Under 1% | 10% | 25% | Half :: ~500,000.
+? A new part of 1800s antisemitism was | false race science | religion | envy only | taxes :: Biology myth.
+! The *Protocols of the Elders of Zion* is | a proven forgery | a holy book | a law | a diary :: 1903.
+! Scapegoating appeals in crises because it | gives a simple target for blame | solves problems | is true | helps trade :: Fear.
+! Nazi ideology called Jews a | race, wrongly | nation at war with proof | party | class of workers :: No basis.
+#
+^ I can trace persecution.
+- **1933** boycott, book burning, **Dachau**. **1935 Nuremberg Laws**: no citizenship, no mixed marriage. **Kristallnacht Nov 9–10, 1938**: synagogues burned, 30,000 arrested.
+- Refugees blocked: **Évian**, the ***St. Louis*** 1939. **Kindertransport**.
+- War: **ghettos** (Warsaw), yellow star, hunger.
+- Others: Roma, disabled people (**T4**: ~250,000 killed), Poles, gay men, Jehovah's Witnesses, Soviet POWs.
+> Stripped of citizenship on paper first => **law** used as a weapon
+~ ghetto = a sealed city area where Jews were forced to live
+~ Kristallnacht = the Night of Broken Glass
+? The Nuremberg Laws | took citizenship from Jews | began camps in Poland | freed Jews | started the war :: 1935.
+? The *St. Louis* carried | Jewish refugees who were turned away | troops | gold | food :: Cuba, US, Canada.
+! Kristallnacht marked a shift to | open mass violence | peace | legal rights | emigration bans at once :: 1938.
+! The T4 program killed | disabled people | generals | priests only | spies :: *Euthanasia* lie.
+! Which came first? | Boycott of shops, 1933 | Ghettos | Kristallnacht | Death camps :: Step by step.
+#
+^ I can explain the genocide.
+- **Einsatzgruppen** 1941: mass shootings: ~1.5–2 million (**Babi Yar**: 33,771 in two days). **Wannsee**, Jan 1942: *Final Solution* organized.
+- **Death camps**: **Auschwitz-Birkenau** (~1.1 million), **Treblinka** (~900,000), Sobibór, Belzec, Chełmno, Majdanek. Total **6 million Jews**, about two-thirds of Europe's.
+- **Resistance**: **Warsaw Ghetto Uprising** 1943, Sobibór, partisans; hidden archives.
+- **Rescuers**: Denmark, Schindler, Wallenberg, Irena Sendler. **Bystanders, collaborators**.
+> Trains, clerks, firms all took part => a **state-run** crime
+~ genocide = trying to destroy a people
+~ Final Solution = the Nazi term for murdering all Jews
+? How many Jews were murdered? | About 6 million | 600,000 | 1 million | 20 million :: Two-thirds of Europe's.
+? The Warsaw Ghetto fighters in 1943 | held off German troops for weeks | escaped by plane | won the war | surrendered at once :: Nearly a month.
+! The Wannsee Conference | coordinated the murder of Europe's Jews | ended the war | built the League | freed Poland :: 1942.
+! Denmark's people saved most of their Jews by | ferrying them to Sweden | hiding them in Berlin | paying Hitler | a treaty :: 1943.
+! Treblinka differed from a concentration camp in being | built for killing on arrival | a prison for soldiers | a farm | a hospital :: Death camp.
+#
+^ I can discuss remembrance and justice.
+- **Nuremberg Trials** 1945–46: **crimes against humanity**. **Eichmann** 1961. **Genocide Convention** 1948 (**Raphael Lemkin**). **Universal Declaration of Human Rights**.
+- Later genocides: **Cambodia, Rwanda** 1994, **Srebrenica** 1995. **ICC** 2002.
+- **Denial** is false: documents, sites, testimony, trials.
+- **Yad Vashem**, Wiesel's *Night*, Levi, **Anne Frank**. Remember **people**, not only numbers.
+> *Never again* means => act early against **hate and exclusion**
+~ crimes against humanity = mass attacks on civilians
+~ upstander = someone who acts against wrong
+? Who invented the word *genocide*? | Raphael Lemkin | Elie Wiesel | Churchill | Eichmann :: 1944.
+? In 1994, about 800,000 people, mostly Tutsi, were murdered in | Rwanda | Bosnia | Cambodia | Sudan :: 100 days.
+! Strongest answer to denial: | Nazi records, sites, trials and testimony agree | One film | Opinion | Silence :: Evidence.
+! Elie Wiesel wrote | Night | Maus | Schindler's List | The Diary of a Young Girl :: Nobel.
+! A bystander becomes an upstander by | speaking or acting to help | watching | filming only | leaving :: Choice.
+@g10 Cold War | Two superpowers, one fear, 45 years.
+#
+^ I can explain the superpower rivalry.
+- **US**: capitalism, democracy; **USSR**: communism, one party. **Yalta** splits; **Iron Curtain** (Churchill 1946).
+- **Containment** (Kennan): **Truman Doctrine**, **Marshall Plan** ($13 billion), **Berlin Airlift** 1948–49, **NATO** 1949 / **Warsaw Pact** 1955.
+- **Arms race**: USSR bomb 1949; **MAD**. **Space race**: **Sputnik** 1957, Moon 1969. **Berlin Wall** 1961.
+- **Mao** wins China **1949**.
+> Feed West Berlin by plane for 11 months => **Airlift**
+~ containment = stopping the spread of communism
+~ mutually assured destruction = both sides would be destroyed in a nuclear war
+? The Marshall Plan gave | aid to rebuild Western Europe | arms to Stalin | food to China | bombs to NATO :: Against communism.
+? NATO is | a military alliance | a bank | a trade bloc | a treaty with the USSR :: Attack on one.
+! *Cold* war means | no direct fighting between the two superpowers | fought in winter | short | without weapons :: Proxy wars.
+! Sputnik shocked Americans since it showed | Soviet rocket power | a moon landing | peace | spies on land :: Missiles.
+! The Berlin Wall was built to | stop East Germans leaving | keep out tanks | mark a park | help trade :: 1961.
+#
+^ I can explain Korea and Vietnam.
+- **Korea 1950–53**: North invades → **UN**/US; Inchon; **China** enters; **armistice** at the **38th parallel**; ~2.5–3 million dead; still divided.
+- **Vietnam**: **Ho Chi Minh** beats France (**Dien Bien Phu** 1954); split at the 17th; **domino theory**; **Gulf of Tonkin** 1964; guerrilla **Viet Cong**; **Tet** 1968; protests; US out 1973; Saigon falls **1975**. ~58,000 US, ~2–3 million Vietnamese dead.
+- **Agent Orange**, napalm. Laos, **Cambodia** (Khmer Rouge: ~1.7 million).
+> If one falls, neighbors follow => **Domino theory**
+~ proxy war = a war where great powers back opposing sides
+~ guerrilla warfare = small-group hit-and-run fighting
+? Korea is divided near the | 38th parallel | 17th | 49th | equator :: Armistice 1953.
+? The Tet Offensive mattered most because it | turned US opinion | won the war for the South | ended the draft | took Hanoi :: 1968.
+! Ho Chi Minh was both a communist and a | nationalist | French ally | king | capitalist :: Independence.
+! The Khmer Rouge ruled | Cambodia | Laos | Korea | Thailand :: Pol Pot.
+! Why did China enter the Korean War? | UN troops neared its border | To help the US | For oil | To take Japan :: Yalu River.
+#
+^ I can explain the Cuban Missile Crisis.
+- **Castro** 1959 → **Bay of Pigs** 1961 fails → Soviet missiles, **October 1962**: 13 days. **Kennedy**: **quarantine** (blockade), not air strike. **Khrushchev** removes; US pledges no invasion and quietly removes **Turkey** missiles.
+- Results: **hotline**, 1963 **Test Ban**. **Détente** 1970s: **SALT**, Nixon in China 1972.
+- **Vasili Arkhipov** refused to fire a nuclear torpedo.
+- US also backed coups: Iran 1953, Guatemala 1954, Chile 1973.
+> Choice: bomb, invade, talk, **blockade** => time to **negotiate**
+~ détente = an easing of tension
+~ quarantine = Kennedy's word for a naval blockade
+? The missiles were in | Cuba | Haiti | Mexico | Alaska :: 90 miles from Florida.
+? The secret part of the deal concerned US missiles in | Turkey | Japan | France | Korea :: Jupiter.
+! A result was the | Washington–Moscow hotline | Berlin Wall | NATO | Korean War :: Quick talk.
+! Détente describes | the calmer 1970s | the war in Korea | 1948 | the Soviet collapse :: SALT.
+! Why *quarantine*, not *blockade*? | A blockade is an act of war | It was a disease | Shorter | Castro asked :: Words.
+#
+^ I can explain the collapse of the USSR.
+- **Causes**: slow economy, arms cost, **Afghanistan** 1979–89, **Chernobyl** 1986, nationalism. **Gorbachev** 1985: **glasnost** (openness), **perestroika** (restructuring).
+- **Poland**: **Solidarity** (Wałęsa). **1989**: Eastern Europe frees itself; **Berlin Wall falls Nov 9**. Germany reunited 1990. **Dec 1991**: 15 states; **Yeltsin**.
+- **Reagan**: arms build-up, then talks (INF 1987).
+- China: reform + **Tiananmen** 1989.
+> Freedom to criticize → people demand more => reform **outran** its maker
+~ glasnost = openness in the USSR
+~ perestroika = economic restructuring
+? The Berlin Wall fell in | 1989 | 1991 | 1985 | 1975 :: November 9.
+? Solidarity was | a Polish trade union movement | a Soviet army | a German party | a treaty :: Gdańsk.
+! The USSR officially ended in | December 1991 | 1989 | 1985 | 2000 :: 15 republics.
+! *The Soviet Vietnam* was the war in | Afghanistan | Chechnya | Korea | Angola :: 1979–89.
+! Unlike the USSR, China's leaders | freed the economy but not politics | freed politics first | split up | stopped trade :: Deng.
+@g10 Decolonization and globalization | New nations, old borders, one connected economy.
+#
+^ I can explain India's independence.
+. Find India, Pakistan and Bangladesh: one colony, now three states. | {}
+- **Amritsar** 1919. **Gandhi**: **satyagraha**: nonviolent noncooperation; **Salt March 1930**; Quit India 1942. **Nehru, Jinnah**.
+- **August 1947**: independence and **Partition**: ~12–15 million moved, up to 1–2 million died. **Kashmir** dispute. **Bangladesh** 1971.
+- WWII left Britain weak.
+- India: largest democracy.
+> Make salt from the sea => break an **unjust law** openly
+~ satyagraha = Gandhi's nonviolent resistance; *truth-force*
+~ partition = dividing a country
+? The Salt March protested | the British salt tax and monopoly | sugar prices | the draft | partition :: 1930.
+? Jinnah led the call for | Pakistan | Bangladesh | British rule | Nepal :: Muslim League.
+! Partition violence came mainly from | mass movement of Hindus, Sikhs and Muslims | a British war | famine | earthquakes :: 1947.
+! East Pakistan became | Bangladesh | Burma | Sri Lanka | Nepal :: 1971.
+! Gandhi's methods later influenced | Martin Luther King Jr. | Stalin | Mussolini | Napoleon :: Nonviolence.
+#
+^ I can explain independence in Africa.
+. In 1960 alone, 17 African countries became free. Find Ghana, Algeria, Kenya, South Africa. | {}
+- **Pan-Africanism**. **Ghana 1957** (**Nkrumah**), 1960 *Year of Africa*. **Algeria** 1954–62: bloody; **Kenya**: Mau Mau, Kenyatta. **Congo**: Lumumba killed 1961.
+- Problems: borders, single crops, coups, Cold War, debt.
+- **Apartheid** 1948–94: **Sharpeville, Soweto**, sanctions; **Mandela** jailed 27 years → president **1994**; **Truth and Reconciliation**.
+> Peaceful vs. violent path? => Settler colonies (Algeria, Kenya) were **more violent**
+~ apartheid = South Africa's system of racial separation
+~ Pan-Africanism = the idea of unity among African peoples
+? First sub-Saharan colony to win freedom (1957): | Ghana | Kenya | Nigeria | Angola :: Nkrumah.
+? Mandela became president in | 1994 | 1960 | 1976 | 2004 :: First free vote.
+! Algeria's war was long because | about a million French settlers lived there | it had no oil | Britain helped | it was small :: Settler colony.
+! The Truth and Reconciliation Commission offered | amnesty for full confession | revenge | land | money for all :: Healing.
+! A colonial economic legacy is | dependence on one export | many factories | high wages | no trade :: Cocoa, copper.
+#
+^ I can explain conflicts in the Middle East.
+. Find Israel, Egypt, Iran, Iraq and Saudi Arabia. | {}
+- **Balfour** 1917, mandate, Holocaust → UN partition plan 1947 → **Israel 1948**; war; ~700,000 Palestinians displaced (**Nakba**). **Suez** 1956; **1967** war (West Bank, Gaza); **1973**; **Camp David** 1978; **Oslo** 1993. Still unresolved; both peoples claim the land.
+- **Iran 1979**: shah → Khomeini. Iran–Iraq war. **Gulf War** 1991. **9/11** → Afghanistan 2001, Iraq 2003. **Arab Spring** 2011; Syria.
+- **Oil**, OPEC 1973.
+- Discuss with **care and many sources**.
+> Sadat and Begin shake hands => **Camp David Accords**
+~ Zionism = the movement for a Jewish homeland
+~ OPEC = a group of oil-exporting countries
+? The state of Israel was declared in | 1948 | 1917 | 1967 | 1979 :: May 14.
+? Iran's 1979 revolution created | an Islamic republic | a monarchy | a colony | a democracy without clerics :: Khomeini.
+! In 1967 Israel took | the West Bank and Gaza | Lebanon | Iraq | Jordan's capital :: Six-Day War.
+! The 1973 oil embargo caused | price jumps in the West | cheaper gas | war in Korea | the euro :: OPEC.
+! The Arab Spring began in | Tunisia | Syria | Egypt | Libya :: December 2010.
+#
+^ I can explain the global economy.
+. Follow a phone: minerals from Congo, chips from Taiwan, assembly in China, sold in Europe. | {}
+- **Globalization**: containers, jets, internet, free trade: **WTO, NAFTA/USMCA, EU**; IMF, World Bank. **Multinationals**, **outsourcing**, supply chains.
+- **Gains**: cheaper goods, ~1 billion+ out of extreme poverty (China, India). **Losses**: factory jobs, inequality, sweatshops, environment.
+- **2008** crisis; **COVID** supply shocks; **BRICS**.
+- **Comparative advantage**.
+> Shirt sewn in Bangladesh => jobs there, **low pay and safety** issues (Rana Plaza 2013)
+~ globalization = growing links between the world's economies and peoples
+~ outsourcing = moving work to another firm or country
+? A simple invention that cut shipping cost most: | the container | the telephone | the canal boat | the sail :: 1956.
+? The EU lets members trade | without tariffs among themselves | only in gold | with no rules | once a year :: Single market.
+! Since 1990 extreme poverty has mostly | fallen | risen | stayed | ended :: Asia.
+! A critic of globalization would point to | lost factory jobs and pollution | cheaper phones | faster news | more choice :: Costs.
+! COVID showed that long supply chains can be | fragile | unbreakable | local | free :: Shortages.

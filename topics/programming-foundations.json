@@ -1,0 +1,315 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "programming-foundations",
+ "title": "Programming foundations",
+ "subject": "Computer science",
+ "grade": "university",
+ "level": "year-1",
+ "scene": "page",
+ "summary": "Trace, write and debug programs with variables, decisions, loops, functions and lists.",
+ "standards": [
+  "CS1",
+  "Python"
+ ],
+ "chapters": [
+  {
+   "id": "values-variables-and-expressions",
+   "title": "Values, variables and expressions",
+   "goal": "I can predict the value and type of an expression.",
+   "activity": {},
+   "notes": [
+    "Types: **int**, **float**, **str**, **bool**. A variable is a name bound to a value; **=** assigns, **==** compares.",
+    "7 / 2 is 3.5, **7 // 2 is 3**, **7 % 2 is 1**, pow(2, 3) is 8.",
+    "\"3\" + \"4\" is \"34\". Convert with int(\"3\").",
+    "input() always returns a **string**."
+   ],
+   "example": {
+    "q": "x = 5, then x = x + 2, then y = x * 2.",
+    "a": "x is 7, so **y is 14**."
+   },
+   "words": [
+    [
+     "assignment",
+     "binding a name to a value"
+    ],
+    [
+     "modulo (%)",
+     "the remainder of a division"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 17 % 5?",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "17 − 15 = 2"
+    },
+    {
+     "q": "What is \"2\" * 3 in Python?",
+     "options": [
+      "\"222\"",
+      "6",
+      "\"6\"",
+      "an error"
+     ],
+     "why": "A string times an int repeats it."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 23 // 4?",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "4 goes into 23 five whole times."
+    },
+    {
+     "q": "age = input() then age + 1 fails because…",
+     "options": [
+      "age is a string",
+      "input is slow",
+      "age is a float",
+      "1 must be quoted"
+     ],
+     "why": "Use int(age) + 1."
+    },
+    {
+     "q": "a = 3; b = a; a = 10. What is b?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "b keeps the old value; changing a later does not affect it."
+    }
+   ]
+  },
+  {
+   "id": "decisions",
+   "title": "Decisions",
+   "goal": "I can write and trace conditionals.",
+   "activity": {},
+   "notes": [
+    "**if / elif / else**: only the **first** true branch runs.",
+    "**and** needs both, **or** needs at least one, **not** flips.",
+    "**Short-circuit**: in A and B, B is skipped if A is false.",
+    "De Morgan: not (A and B) is the same as (not A) or (not B)."
+   ],
+   "example": {
+    "q": "n = 15: if n % 3 == 0: \"Fizz\", elif n % 5 == 0: \"Buzz\"",
+    "a": "Prints **\"Fizz\"** only; the elif is skipped."
+   },
+   "words": [
+    [
+     "boolean",
+     "a value that is True or False"
+    ],
+    [
+     "short-circuit",
+     "stopping once the result is known"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "x = 7. What is (x > 5 and x < 10)?",
+     "options": [
+      "True",
+      "False",
+      "7",
+      "an error"
+     ],
+     "why": "Both parts are true."
+    },
+    {
+     "q": "not (a or b) equals…",
+     "options": [
+      "(not a) and (not b)",
+      "(not a) or (not b)",
+      "a and b",
+      "not a or b"
+     ],
+     "why": "De Morgan's law."
+    }
+   ],
+   "test": [
+    {
+     "q": "score = 85: if score > 60: \"D\", elif score > 80: \"B\". What prints?",
+     "options": [
+      "D",
+      "B",
+      "D and B",
+      "nothing"
+     ],
+     "why": "The first true test wins, so order matters."
+    },
+    {
+     "q": "Why is (i < len(a) and a[i] > 0) safe when i is too big?",
+     "options": [
+      "The second test is skipped",
+      "a[i] returns 0",
+      "len grows",
+      "and ignores errors"
+     ],
+     "why": "Short-circuit evaluation."
+    },
+    {
+     "q": "Which tests that n is even?",
+     "options": [
+      "n % 2 == 0",
+      "n / 2 == 0",
+      "n % 2 = 0",
+      "n // 2 == 0"
+     ],
+     "why": "No remainder when divided by 2."
+    }
+   ]
+  },
+  {
+   "id": "loops",
+   "title": "Loops",
+   "goal": "I can trace loops and avoid off-by-one errors.",
+   "activity": {},
+   "notes": [
+    "**for** repeats over a sequence. range(5) is 0 to **4**. range(2, 10, 3) is 2, 5, 8.",
+    "**while** repeats as long as its test is true. Something in the body must change the test.",
+    "**break** leaves the loop; **continue** skips to the next pass.",
+    "**Accumulator** pattern: start at 0 (or 1, or empty), update each time.",
+    "A nested loop of n inside n runs n^{2} times."
+   ],
+   "example": {
+    "q": "total = 0; for i in range(1, 5): total += i",
+    "a": "1 + 2 + 3 + 4 = **10**."
+   },
+   "words": [
+    [
+     "iteration",
+     "one pass through a loop"
+    ],
+    [
+     "off-by-one error",
+     "looping one time too many or too few"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "How many times does \"for i in range(3, 8)\" run?",
+     "number": 5.0,
+     "unit": "times",
+     "tolerance": 0.0,
+     "why": "8 − 3 = 5"
+    },
+    {
+     "q": "total = 0; for i in range(4): total += i. What is total?",
+     "number": 6.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "0 + 1 + 2 + 3 = 6"
+    }
+   ],
+   "test": [
+    {
+     "q": "x = 100; while x > 10: x = x // 2. What is x at the end?",
+     "number": 6.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "100, 50, 25, 12, 6."
+    },
+    {
+     "q": "Two nested loops each use range(6). How many times does the inner body run?",
+     "number": 36.0,
+     "unit": "times",
+     "tolerance": 0.0,
+     "why": "6 × 6 = 36"
+    },
+    {
+     "q": "while n != 0: n = n − 2 never ends when n starts at…",
+     "options": [
+      "5",
+      "4",
+      "8",
+      "0"
+     ],
+     "why": "5, 3, 1, −1 … skips 0."
+    }
+   ]
+  },
+  {
+   "id": "functions-and-lists",
+   "title": "Functions and lists",
+   "goal": "I can write functions and use lists safely.",
+   "activity": {},
+   "notes": [
+    "**def** defines a function. **Parameters** receive **arguments**. **return** sends a value back; without it you get None. Printing is not returning.",
+    "Names assigned inside a function are **local**.",
+    "Lists start at index **0**; a[-1] is the last item. a[1:3] gives items 1 and 2.",
+    "Lists are **mutable**: b = a gives two names for one list. Copy with a[:].",
+    "Test with normal, edge (empty, one item) and bad cases."
+   ],
+   "example": {
+    "q": "a = [1, 2]; b = a; b.append(3). What is a?",
+    "a": "**[1, 2, 3]**; both names refer to the same list."
+   },
+   "words": [
+    [
+     "parameter",
+     "a name in a function definition that receives a value"
+    ],
+    [
+     "mutable",
+     "able to be changed in place"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "a = [4, 8, 15, 16]. What is a[1:3]?",
+     "options": [
+      "[8, 15]",
+      "[4, 8]",
+      "[8, 15, 16]",
+      "[4, 8, 15]"
+     ],
+     "why": "The end index is left out."
+    },
+    {
+     "q": "def f(x): print(x * 2). What is the value of f(3)?",
+     "options": [
+      "None",
+      "6",
+      "\"6\"",
+      "an error"
+     ],
+     "why": "It prints 6 but returns nothing."
+    }
+   ],
+   "test": [
+    {
+     "q": "def f(n): return 1 if n == 0 else n * f(n − 1). What is f(5)?",
+     "number": 120.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "5 × 4 × 3 × 2 × 1 = 120"
+    },
+    {
+     "q": "a = [1, 2, 3]; b = a[:]; b[0] = 9. What is a?",
+     "options": [
+      "[1, 2, 3]",
+      "[9, 2, 3]",
+      "[9]",
+      "[1, 9, 3]"
+     ],
+     "why": "The slice made a copy."
+    },
+    {
+     "q": "Which index gives an error for a list of length 5?",
+     "options": [
+      "5",
+      "0",
+      "4",
+      "−5"
+     ],
+     "why": "Valid indexes are 0 to 4 and −5 to −1."
+    }
+   ]
+  }
+ ]
+}

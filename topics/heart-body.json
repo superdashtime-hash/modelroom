@@ -1,0 +1,682 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "heart-body",
+ "title": "Your heart and blood",
+ "subject": "Science",
+ "grade": "elementary",
+ "level": "grade-4",
+ "scene": "heart",
+ "summary": "Find out how your heart moves blood around your whole body.",
+ "standards": [
+  "NGSS 4-LS1-1"
+ ],
+ "chapters": [
+  {
+   "id": "what-the-heart-does",
+   "title": "What the heart does",
+   "goal": "I can say what the heart is and what it does.",
+   "activity": {
+    "text": "Drag the heart to turn it. Watch the little blood cells move. The heart squeezes, then rests, again and again.",
+    "camera": "front",
+    "set": {
+     "section": 0.56,
+     "explode": 0,
+     "layers": {
+      "muscle": true,
+      "vessels": true,
+      "valves": true,
+      "blood": true,
+      "nerve": false
+     },
+     "params": {
+      "slowmo": 0.35,
+      "heartRate": 70,
+      "strokeVolume": 70
+     },
+     "playing": true
+    }
+   },
+   "notes": [
+    "Your heart is a **muscle** about the size of your fist. It sits in the middle of your chest, a little to the left.",
+    "Its job is to **pump** blood. Pumping means squeezing to push blood along.",
+    "Your heart never stops working, even when you sleep. A child's heart beats about 70 to 110 times a minute at rest.",
+    "You can feel each beat as a **pulse** in your wrist or neck."
+   ],
+   "example": {
+    "q": "You count 20 beats in 15 seconds. How many beats is that in one minute?",
+    "a": "One minute has four lots of 15 seconds. 20 × 4 = **80 beats a minute**."
+   },
+   "words": [
+    [
+     "heart",
+     "the muscle that pumps blood around your body"
+    ],
+    [
+     "pulse",
+     "the push you feel in a blood vessel each time the heart beats"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What kind of body part is the heart?",
+     "options": [
+      "A muscle",
+      "A bone",
+      "A nerve",
+      "A lung"
+     ],
+     "why": "It squeezes, and squeezing is what muscles do."
+    },
+    {
+     "q": "What do you feel when you find your pulse?",
+     "options": [
+      "Blood pushed by a heartbeat",
+      "Air going into your lungs",
+      "A bone moving",
+      "Food going down"
+     ],
+     "why": "Each squeeze sends a push of blood through your blood vessels."
+    }
+   ],
+   "test": [
+    {
+     "q": "About how big is your heart?",
+     "options": [
+      "The size of your fist",
+      "The size of your thumb",
+      "The size of your head",
+      "The size of your foot"
+     ],
+     "why": "Make a fist: that is close to your heart's size."
+    },
+    {
+     "q": "What is the heart's main job?",
+     "options": [
+      "To pump blood",
+      "To make food",
+      "To help you think",
+      "To clean the air"
+     ],
+     "why": "The heart is a pump."
+    },
+    {
+     "q": "You count 25 beats in 15 seconds. How many beats is that in one minute?",
+     "number": 100.0,
+     "unit": "beats",
+     "tolerance": 0.0,
+     "why": "25 × 4 = 100."
+    }
+   ],
+   "from": "heart/watch"
+  },
+  {
+   "id": "four-rooms",
+   "title": "Four rooms",
+   "goal": "I can name the four chambers and say which wall is thickest.",
+   "activity": {
+    "text": "Slide \"Pull apart\". The heart opens into four rooms. Look at the cut walls. Are they all the same?",
+    "camera": "apart",
+    "set": {
+     "explode": 0.8,
+     "section": 0.56,
+     "playing": true
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the chamber that has to push blood the farthest.",
+     "accept": [
+      "lv"
+     ],
+     "wrong": {
+      "rv": "This one only pushes blood to the lungs, right next door. Which wall is thicker?",
+      "la": "The atria just pass blood down to the room below. Look lower.",
+      "ra": "The atria just pass blood down to the room below. Look lower."
+     },
+     "hints": [
+      "Pushing farther takes more muscle.",
+      "Look at the cut edges. One wall is about twice as thick as the others."
+     ],
+     "success": "You read the job from the shape: the longest trip needs the thickest wall."
+    }
+   },
+   "notes": [
+    "The heart has four rooms called **chambers**.",
+    "The two top rooms are the **atria**. One is called an **atrium**. They collect blood that comes in.",
+    "The two bottom rooms are the **ventricles**. They push blood out.",
+    "The **left ventricle** has the thickest wall because it pushes blood all the way around your body.",
+    "On this picture, left and right are switched, as if the person is facing you."
+   ],
+   "example": {
+    "q": "Why does the right ventricle have a thinner wall?",
+    "a": "It only pushes blood to the lungs, which are right next door. A short trip needs less muscle."
+   },
+   "words": [
+    [
+     "chamber",
+     "one of the four rooms inside the heart"
+    ],
+    [
+     "atrium",
+     "a top chamber that collects blood"
+    ],
+    [
+     "ventricle",
+     "a bottom chamber that pushes blood out"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "How many chambers does the heart have?",
+     "options": [
+      "Four",
+      "Two",
+      "Three",
+      "Six"
+     ],
+     "why": "Two atria on top and two ventricles below."
+    },
+    {
+     "q": "Which chambers are at the top?",
+     "options": [
+      "The atria",
+      "The ventricles",
+      "The valves",
+      "The veins"
+     ],
+     "why": "Atria on top, ventricles at the bottom."
+    }
+   ],
+   "test": [
+    {
+     "q": "What do the ventricles do?",
+     "options": [
+      "Push blood out of the heart",
+      "Collect blood from the body",
+      "Make new blood",
+      "Clean the blood"
+     ],
+     "why": "The strong bottom rooms do the pushing."
+    },
+    {
+     "q": "Why is the left ventricle's wall the thickest?",
+     "options": [
+      "It pushes blood the farthest",
+      "It holds the most air",
+      "It is the oldest part",
+      "It stores food"
+     ],
+     "why": "Blood from the left ventricle goes to your whole body."
+    },
+    {
+     "q": "Blood comes back to the heart. Which kind of chamber does it enter first?",
+     "options": [
+      "An atrium",
+      "A ventricle",
+      "A valve",
+      "A lung"
+     ],
+     "why": "Atria are the waiting rooms."
+    }
+   ],
+   "from": "heart/apart"
+  },
+  {
+   "id": "doors-that-go-one-way",
+   "title": "Doors that go one way",
+   "goal": "I can explain what valves do.",
+   "activity": {
+    "text": "Move the heartbeat slider slowly. Watch the pale flaps open and shut.",
+    "camera": "valves",
+    "highlight": [
+     "mitral",
+     "tricuspid"
+    ],
+    "set": {
+     "explode": 0,
+     "section": 0.6,
+     "playing": false,
+     "time": 0.7,
+     "layers": {
+      "valves": true,
+      "muscle": true,
+      "blood": true,
+      "nerve": false
+     }
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "The left ventricle is about to squeeze. Click the valve that stops blood going back up into the left atrium.",
+     "accept": [
+      "mitral"
+     ],
+     "wrong": {
+      "tricuspid": "Right idea, wrong side. This one guards the right atrium. Remember that left and right are the patient’s.",
+      "aorticValve": "This is the way out. It has to open when the ventricle squeezes.",
+      "pulmonaryValve": "This one leads to the lungs, from the other ventricle.",
+      "lv": "That is the ventricle itself. Look for the pale flaps above it.",
+      "la": "That is the room being protected. Look at its floor."
+     },
+     "hints": [
+      "It sits between the upper and lower rooms.",
+      "On screen, the patient’s left is on your right.",
+      "It has two flaps. The one on the other side has three."
+     ],
+     "success": "The squeeze that would push blood backward is the same squeeze that slams the door."
+    }
+   },
+   "notes": [
+    "Between the rooms are little doors called **valves**.",
+    "Valves open one way only, so blood cannot go backward.",
+    "When a ventricle squeezes, the blood itself pushes the valve shut.",
+    "The \"lub-dub\" sound of your heart is the sound of valves closing."
+   ],
+   "example": {
+    "q": "A valve does not close all the way. What could happen?",
+    "a": "Some blood would leak backward. The heart would have to work harder to move the same amount of blood."
+   },
+   "words": [
+    [
+     "valve",
+     "a flap that lets blood go only one way"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is a valve most like?",
+     "options": [
+      "A one-way door",
+      "A pump",
+      "A water tank",
+      "A net"
+     ],
+     "why": "It opens one way and shuts the other."
+    },
+    {
+     "q": "What pushes a valve closed?",
+     "options": [
+      "The blood",
+      "Your bones",
+      "Air",
+      "Your brain"
+     ],
+     "why": "Blood trying to go back pushes the flaps shut."
+    }
+   ],
+   "test": [
+    {
+     "q": "What makes the \"lub-dub\" sound?",
+     "options": [
+      "Valves closing",
+      "Blood bubbling",
+      "Lungs filling",
+      "Bones tapping"
+     ],
+     "why": "Each closing makes a sound."
+    },
+    {
+     "q": "What would happen without valves?",
+     "options": [
+      "Blood could flow backward",
+      "Blood would turn blue",
+      "The heart would grow",
+      "You would breathe faster"
+     ],
+     "why": "Valves keep blood going one way."
+    },
+    {
+     "q": "When a ventricle squeezes, the valve to the atrium above it should be…",
+     "options": [
+      "closed",
+      "open",
+      "half open",
+      "gone"
+     ],
+     "why": "It must be shut so blood goes out, not back up."
+    }
+   ],
+   "from": "heart/doors"
+  },
+  {
+   "id": "blood-vessels",
+   "title": "Blood vessels",
+   "goal": "I can tell arteries, veins and capillaries apart.",
+   "activity": {
+    "text": "Look at the tubes joined to the heart. Tap the dots to find the biggest one.",
+    "camera": "back",
+    "set": {
+     "explode": 0,
+     "section": 0,
+     "layers": {
+      "muscle": true,
+      "vessels": true,
+      "blood": true,
+      "valves": true,
+      "nerve": false
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the aorta, the biggest artery. It curves over the top.",
+     "accept": [
+      "aorta"
+     ],
+     "wrong": {
+      "pulmonaryArtery": "This one goes to the lungs. Look for the red arch.",
+      "venaCava": "This one brings blood back. Look for the red arch."
+     },
+     "hints": [
+      "It is red.",
+      "It makes an arch, like a cane."
+     ],
+     "success": "All the blood for your body starts its trip in the aorta."
+    }
+   },
+   "notes": [
+    "Blood travels in tubes called **blood vessels**. There are three kinds.",
+    "**Arteries** carry blood **away** from the heart. Their walls are thick and strong.",
+    "**Veins** carry blood **back** to the heart. Their walls are thinner.",
+    "**Capillaries** are tiny vessels, thinner than a hair. Here, oxygen and food pass from the blood into your body, and waste passes back."
+   ],
+   "example": {
+    "q": "Put these in order for blood leaving the heart: vein, capillary, artery.",
+    "a": "**Artery → capillary → vein.** Out in arteries, through tiny capillaries, back in veins."
+   },
+   "words": [
+    [
+     "artery",
+     "a vessel that carries blood away from the heart"
+    ],
+    [
+     "vein",
+     "a vessel that carries blood back to the heart"
+    ],
+    [
+     "capillary",
+     "a tiny vessel where blood swaps oxygen, food and waste"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which vessels carry blood away from the heart?",
+     "options": [
+      "Arteries",
+      "Veins",
+      "Capillaries",
+      "Valves"
+     ],
+     "why": "A for artery, A for away."
+    },
+    {
+     "q": "Which are the smallest vessels?",
+     "options": [
+      "Capillaries",
+      "Arteries",
+      "Veins",
+      "The aorta"
+     ],
+     "why": "Some are so thin that blood cells go through one at a time."
+    }
+   ],
+   "test": [
+    {
+     "q": "What do veins do?",
+     "options": [
+      "Carry blood back to the heart",
+      "Carry blood away from the heart",
+      "Make the heart beat",
+      "Carry air to the lungs"
+     ],
+     "why": "Veins bring blood home."
+    },
+    {
+     "q": "Where does oxygen pass from the blood into your body?",
+     "options": [
+      "Capillaries",
+      "The left ventricle",
+      "Valves",
+      "The aorta"
+     ],
+     "why": "Their thin walls let oxygen through."
+    },
+    {
+     "q": "What is the right order?",
+     "options": [
+      "Artery, capillary, vein",
+      "Vein, artery, capillary",
+      "Capillary, vein, artery",
+      "Vein, capillary, artery"
+     ],
+     "why": "Out, across, back."
+    }
+   ]
+  },
+  {
+   "id": "two-loops",
+   "title": "Two loops",
+   "goal": "I can trace blood to the lungs and around the body.",
+   "activity": {
+    "text": "Follow a blue cell, then a red one. They never mix. One side of the heart sends blood to the lungs. The other sends it to the body.",
+    "camera": "front",
+    "set": {
+     "explode": 0,
+     "section": 0.56,
+     "layers": {
+      "muscle": true,
+      "vessels": true,
+      "blood": true,
+      "valves": true,
+      "nerve": false
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the chamber that sends blood to the whole body.",
+     "accept": [
+      "lv"
+     ],
+     "wrong": {
+      "rv": "This one sends blood to the lungs.",
+      "la": "This room collects blood from the lungs.",
+      "ra": "This room collects blood from the body."
+     },
+     "hints": [
+      "It is a bottom room.",
+      "It has the thickest wall."
+     ],
+     "success": "The left ventricle sends blood on the long trip."
+    }
+   },
+   "notes": [
+    "Blood makes **two loops**. The right side sends blood to the **lungs**. The left side sends blood to the **body**.",
+    "In the lungs, blood picks up **oxygen** from the air and drops off **carbon dioxide**, which you breathe out.",
+    "Around the body, blood drops off oxygen and picks up carbon dioxide.",
+    "We draw blood with little oxygen in blue, but real blood is always red. It is just a darker red."
+   ],
+   "example": {
+    "q": "Trace the blood, starting at the right atrium.",
+    "a": "Right atrium → right ventricle → lungs → left atrium → left ventricle → body → back to the right atrium."
+   },
+   "words": [
+    [
+     "oxygen",
+     "the part of air your body needs"
+    ],
+    [
+     "carbon dioxide",
+     "a waste gas you breathe out"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Where does blood pick up oxygen?",
+     "options": [
+      "In the lungs",
+      "In the heart",
+      "In the stomach",
+      "In the bones"
+     ],
+     "why": "You breathe oxygen into your lungs, and blood collects it there."
+    },
+    {
+     "q": "What color is blood with little oxygen?",
+     "options": [
+      "Dark red",
+      "Blue",
+      "Green",
+      "Clear"
+     ],
+     "why": "Blue is only used in pictures."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which side of the heart sends blood to the lungs?",
+     "options": [
+      "The right side",
+      "The left side",
+      "Both sides",
+      "Neither side"
+     ],
+     "why": "Right to the lungs, left to the body."
+    },
+    {
+     "q": "Blood leaves the lungs. Which chamber does it enter?",
+     "options": [
+      "Left atrium",
+      "Right atrium",
+      "Right ventricle",
+      "Left ventricle"
+     ],
+     "why": "Fresh blood comes back to the left atrium."
+    },
+    {
+     "q": "What does blood drop off at the lungs?",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Food",
+      "Water"
+     ],
+     "why": "Then you breathe it out."
+    }
+   ]
+  },
+  {
+   "id": "a-healthy-heart",
+   "title": "A healthy heart",
+   "goal": "I can explain why my heart speeds up and how to keep it healthy.",
+   "activity": {
+    "text": "Pretend you are running. Move the heart rate slider up. What happens to the blood each minute?",
+    "camera": "left",
+    "set": {
+     "section": 0.56,
+     "playing": true,
+     "params": {
+      "heartRate": 80
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "You are running! Make the heart pump more than 9 liters a minute.",
+     "goal": {
+      "measure": "output",
+      "op": ">=",
+      "value": 9.0
+     },
+     "watch": "output",
+     "hold": 0.6,
+     "hints": [
+      "Make it beat faster.",
+      "You can also raise the blood per beat."
+     ],
+     "success": "Faster beats bring more oxygen to hard-working muscles."
+    }
+   },
+   "notes": [
+    "When you exercise, your muscles need more **oxygen**, so your heart beats faster and you breathe faster.",
+    "When you rest, it slows down again.",
+    "Blood carries four main things: **red cells** carry oxygen, **white cells** fight germs, **platelets** help stop bleeding, and **plasma** is the liquid that carries it all.",
+    "Keep your heart healthy: move every day, eat fruit and vegetables, sleep well, and never smoke."
+   ],
+   "example": {
+    "q": "Your heart beats 80 times a minute at rest and 140 when you run. How many more beats a minute is that?",
+    "a": "140 − 80 = **60 more beats** every minute."
+   },
+   "words": [
+    [
+     "red blood cell",
+     "a blood cell that carries oxygen"
+    ],
+    [
+     "white blood cell",
+     "a blood cell that fights germs"
+    ],
+    [
+     "platelet",
+     "a tiny piece in blood that helps stop bleeding"
+    ],
+    [
+     "plasma",
+     "the liquid part of blood"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Why does your heart beat faster when you run?",
+     "options": [
+      "Muscles need more oxygen",
+      "Your blood gets thinner",
+      "Your lungs stop working",
+      "Your heart gets smaller"
+     ],
+     "why": "Faster beats deliver oxygen faster."
+    },
+    {
+     "q": "Which blood cells fight germs?",
+     "options": [
+      "White blood cells",
+      "Red blood cells",
+      "Platelets",
+      "Plasma"
+     ],
+     "why": "White cells defend you."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which part of blood carries oxygen?",
+     "options": [
+      "Red blood cells",
+      "White blood cells",
+      "Platelets",
+      "Capillaries"
+     ],
+     "why": "Red cells pick it up in the lungs."
+    },
+    {
+     "q": "You get a cut. What helps stop the bleeding?",
+     "options": [
+      "Platelets",
+      "White blood cells",
+      "Oxygen",
+      "Valves"
+     ],
+     "why": "They stick together to plug the cut."
+    },
+    {
+     "q": "Which is best for your heart?",
+     "options": [
+      "Playing outside every day",
+      "Sitting all day",
+      "Skipping sleep",
+      "Eating mostly sweets"
+     ],
+     "why": "The heart is a muscle, and exercise makes it stronger."
+    }
+   ]
+  }
+ ]
+}

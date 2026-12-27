@@ -1,0 +1,250 @@
+import { Stage } from './engine/stage.js';
+import { MODELS } from './models/index.js';
+import { Rail } from './ui/rail.js';
+import { PASS } from './learn/quiz.js';
+import { Catalog, shelf } from './learn/catalog.js';
+import { writeChapter } from './learn/writer.js';
+import { Hud } from './ui/hud.js';
+import { Tutor } from './tutor/tutor.js';
+import { $, el, fmt } from './ui/dom.js';
+
+// Topic addresses from before topics were split by grade.
+const MOVED = { heart: 'cardiac-physiology', orbit: 'gravity-orbits', molecule: 'molecular-shape', surface: 'multivariable-calculus' };
+const OLD = { elementary: 'grade-4', middle: 'grade-7', high: 'grade-10', university: 'year-1' };
+const BASICS = [['Drag', 'to turn the model'], ['Scroll or pinch', 'to zoom in'], ['Tap a dot', 'to learn about a part']];
+const KEYS = [['Next or previous chapter', '] and ['], ['Play or pause', 'Space'], ['Pull apart', 'E'], ['Cross-section', 'X'], ['Layers', '1 to 9'], ['All labels', 'L'], ['Pin a note', 'N'], ['Reset the view', 'R'], ['Ask the tutor', 'T'], ['Hide or show the lesson', 'H'], ['Hide or show controls', 'C'], ['Turn the model (canvas focused)', 'Arrows'], ['Zoom', '+ and −'], ['This list', '?']];
+const store = { get() { try { return JSON.parse(localStorage.getItem('modelroom')) || {}; } catch { return {}; } }, set(v) { try { localStorage.setItem('modelroom', JSON.stringify(v)); } catch { /* private mode */ } } };
+
+class App {
+  saved = { grade: null, done: [], notes: {}, at: {}, scores: {}, tests: {}, labels: false, still: null, lesson: null, ...store.get() };
+  measures = null; mt = 0; side = 'controls';
+  get formal() { return ['high', 'university'].includes(this.lesson?.grade); }
+
+  async start() {
+    this.catalog = new Catalog(await this.json('topics/index.json')); this.topics = this.catalog.topics; this.files = {}; this.writing = new Map(); this.saved.grade = OLD[this.saved.grade] || this.saved.grade;
+    this.canWrite = null; this.sample = Promise.resolve(window.claude?.use?.('sample')).catch(() => null).then(s => { this.canWrite = !!s; if (this.rail?.lesson?.written && !document.body.classList.contains('home') && !this.rail.chapter.notes) this.rail.render(); return s; });
+    for (const [a, b] of Object.entries(MOVED)) if (this.saved.notes[a]) { (this.saved.notes[b] ??= []).push(...this.saved.notes[a]); delete this.saved.notes[a]; }
+    try {
+      this.stage = new Stage({ canvas: $('#canvas'), overlay: $('#pins'), onSelect: p => this.select(p), onHotspot: (h, b) => this.openCard(h, b), onFrame: L => this.frame(L), onAnnotate: (h, e) => this.writeNote(h, e), onHover: (p, x, y) => this.tip(p, x, y) });
+    } catch { $('#loading p').textContent = 'This browser cannot draw 3D (WebGL is off). Try another browser, or turn on hardware acceleration.'; document.body.classList.add('busy'); return; }
+    this.stage.reducedOverride = this.saved.still; this.motion(); this.stage.motion.addEventListener('change', () => this.motion());
+    this.rail = new Rail(this); this.hud = new Hud(this); this.tutor = new Tutor(this);
+    const lv = (l, t) => el('button', { type: 'button', 'data-g': l.id, 'aria-label': l.name, onclick: () => { $('#find').value = ''; location.hash = l.id; } }, t), school = this.catalog.levels.filter(l => l.id.startsWith('grade')), uni = this.catalog.levels.filter(l => l.id.startsWith('year')), ap = this.catalog.byLevel.get('ap');
+    $('#grades').replaceChildren(el('div', { role: 'group', 'aria-label': 'School grades' }, el('b', { text: 'Grade' }), el('div', { class: 'nums' }, school.map(l => lv(l, l.name.slice(6))))), el('div', { role: 'group', 'aria-label': 'University years' }, el('b', { text: 'University' }), el('div', { class: 'nums years' }, uni.map(l => lv(l, l.name)))), el('div', { role: 'group', 'aria-label': 'Advanced Placement' }, el('b', { text: 'AP' }), el('div', { class: 'nums one' }, lv(ap, 'AP courses'))));
+    document.querySelectorAll('[data-by]').forEach(b => b.addEventListener('click', () => { $('#find').value = ''; const to = b.dataset.by === 'course' ? 'courses' : this.saved.grade || 'topics'; if (b.dataset.by === 'grade') { this.saved.by = 'grade'; this.course = null; } if (location.hash === `#${to}`) this.route(); else location.hash = to; }));
+    $('#find').addEventListener('input', () => this.list());
+    $('#back').addEventListener('click', () => this.home());
+    document.querySelectorAll('[data-side]').forEach(b => b.addEventListener('click', () => this.showSide(b.dataset.side)));
+    document.querySelectorAll('[data-tab]').forEach(b => b.tagName === 'BUTTON' && b.addEventListener('click', () => this.tab(b.dataset.tab)));
+    $('#helpBtn').addEventListener('click', () => this.help());
+    addEventListener('keydown', e => this.key(e)); let slim = this.narrow; addEventListener('resize', () => { this.layout(); if (slim !== this.narrow) { slim = this.narrow; if (this.rail.lesson && !document.body.classList.contains('home')) this.rail.render(); } });
+    addEventListener('hashchange', () => this.route());
+    document.body.classList.toggle('labels', !!this.saved.labels);
+    this.showSide('controls'); this.tab('lesson');
+    await this.route();
+  }
+  // The address decides the screen: #fractions opens that topic, #middle lists a grade's topics. So the browser's Back works.
+  route() {
+    let id = location.hash.slice(1); id = MOVED[id] || OLD[id] || id; if (this.catalog.byId.has(id)) return this.open(id);
+    if (this.catalog.byLevel.has(id)) { if (id !== this.saved.grade) this.subject = null; this.saved.grade = id; this.saved.by = 'grade'; this.course = null; this.from = id; this.remember(); }
+    else if (id === 'courses' || this.catalog.byCourse.has(id)) { this.saved.by = 'course'; this.course = this.catalog.byCourse.get(id) || null; this.from = id; this.remember(); }
+    return this.showHome();
+  }
+  home() { // back to the list you came from, if this topic is in it; otherwise to the topic's own level
+    const t = this.lesson && this.catalog.byId.get(this.lesson.id), c = this.catalog.byCourse.get(this.from), here = !t || $('#find').value.trim() || (c ? c.name === t.course : this.from === t.level);
+    location.hash = (here && this.from) || t?.level || this.saved.grade || 'topics';
+  }
+  state(t) {
+    const d = t.chapters.filter(c => this.saved.done.includes(`${t.id}/${c}/practice`)).length, s = this.saved.scores[t.id]?.best, begun = d || this.saved.done.some(k => k.startsWith(`${t.id}/`));
+    return s >= PASS ? ['done', `Mastered, ${s}%`] : s !== undefined ? ['on', `Best final: ${s}%`] : begun ? ['on', `${d} of ${t.chapters.length} chapters done`] : t.ready ? ['ready', 'Ready'] : null;
+  }
+  showHome() {
+    this.want = null;
+    if (this.lesson) this.closeCard(false); this.stage.paused = true; const was = !document.body.classList.contains('home');
+    document.body.classList.remove('wide', 'busy', 'plain'); document.body.classList.add('home'); document.documentElement.dataset.tone = 'light';
+    document.querySelectorAll('[data-g]').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === this.saved.grade)); this.list();
+    if (was && this.lesson) $('#homeTitle').focus({ preventScroll: true });
+  }
+  tile(t, where, h = 'h4') {
+    const q = this.state(t), k = t.look;
+    return el('li', {}, el('a', { href: `#${t.id}`, style: `--c:${k.backdrop};--a:${k.accent}` }, t.scene && el('img', { src: `scenes/thumbs/${t.scene}.webp`, alt: '', loading: 'lazy', width: 88, height: 88 }),
+      el('span', { class: 'words' }, where && el('span', { class: 'subject', text: `${t.level === 'ap' ? t.subject : `${t.levelName}, ${t.course}`}` }), el(h, { class: 'name', text: t.title }), el('span', { class: 'sum', text: t.parts.join(', ') }), q && el('span', { class: `state ${q[0]}`, text: q[1] }))));
+  }
+  list() { // cards come in one after another when the list changes, but not on every letter typed in the search box
+    const box = $('#topics'), sig = [this.saved.by, this.course?.id, this.saved.grade, this.subject, !!$('#find').value.trim()].join(), on = sig !== this.listed; this.listed = sig;
+    const heads = [$('#gradeTitle'), $('#listNote'), $('#subjects')]; for (const x of [box, ...heads]) x.classList.remove('enter'); this.fill();
+    if (on) { [...box.querySelectorAll('li,h2,h3,.course,.pick')].forEach((x, i) => x.style.setProperty('--i', Math.min(i, 16))); void box.offsetWidth; for (const x of [box, ...heads]) x.classList.add('enter'); }
+  }
+  fill() { // one level, one course, all courses, or search results
+    const find = $('#find').value.trim(), C = this.catalog, L = C.byLevel.get(this.saved.grade), box = $('#topics'), G = $('#gradeTitle'), chips = $('#subjects'), note = $('#listNote'), byCourse = this.saved.by === 'course';
+    $('#homeTitle').textContent = byCourse ? 'What course are you taking?' : 'What grade are you in?'; $('#grades').hidden = byCourse; document.querySelectorAll('[data-by]').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.by === 'course') === byCourse)));
+    chips.replaceChildren(); chips.className = ''; note.textContent = '';
+    const link = (c, on) => el('a', { href: `#${c.id}`, class: 'chip', 'aria-current': on ? 'page' : null, onclick: () => { $('#find').value = ''; if (location.hash === `#${c.id}`) this.route(); } }, c.name);
+    if (find) {
+      const hits = C.search(find), found = C.findCourses(find); G.textContent = hits.length ? `${hits.length} ${hits.length === 1 ? 'topic' : 'topics'} for “${find}”` : `No topic matches “${find}”`; if (!hits.length) note.textContent = 'Try a shorter word, such as “fractions” or “war”.'; else if (hits.length > 60) note.textContent = 'Showing the first 60.';
+      if (found.length) chips.replaceChildren(el('b', { text: found.length === 1 ? 'Course' : 'Courses' }), ...found.map(c => link(c)));
+      return box.replaceChildren(el('ul', {}, hits.slice(0, 60).map(t => this.tile(t, true))));
+    }
+    if (byCourse && !this.course) { G.textContent = ''; return box.replaceChildren(el('div', { class: 'fields' }, C.fields.map(f => el('section', { 'aria-label': f }, el('h2', { text: f }), el('ul', {}, C.courses.filter(c => c.field === f).map(c => el('li', {}, el('a', { href: `#${c.id}` }, el('span', { text: c.name }), el('small', { text: `${c.topics.length} ${c.topics.length === 1 ? 'topic' : 'topics'}` }))))))))); }
+    if (byCourse) {
+      const c = this.course, parts = new Map(); for (const t of c.topics) { const k = t.level === 'ap' ? t.subject : t.levelName; parts.set(k, [...(parts.get(k) || []), t]); }
+      G.textContent = c.name; note.textContent = `${c.topics.length} ${c.topics.length === 1 ? 'topic' : 'topics'}, in order from the earliest level.`;
+      chips.replaceChildren(el('a', { href: '#courses', class: 'chip all' }, 'All courses'), el('b', { text: c.field }), ...C.courses.filter(x => x.field === c.field).map(x => link(x, x === c))); const now = chips.querySelector('[aria-current]'); chips.scrollLeft = now.offsetLeft - chips.offsetLeft - 80;
+      return box.replaceChildren(...[...parts].map(([k, ts]) => el('section', { 'aria-label': k }, el('h3', { text: k }), el('ul', {}, ts.map(t => this.tile(t))))));
+    }
+    if (!L) { G.textContent = ''; return box.replaceChildren(); }
+    const n = L.subjects.reduce((a, x) => a + x.topics.length, 0); G.textContent = L.id === 'ap' ? 'AP courses' : L.name.startsWith('Year') ? `University, ${L.name.toLowerCase()}` : L.name; const AP = L.id === 'ap';
+    const left = L.subjects.some(x => x.topics.some(t => !t.ready)); note.textContent = `${AP ? `${L.subjects.length} courses with ${n} units, based on College Board’s published outlines. This app is not connected with College Board. ` : `${n} topics. `}${left ? `Those marked Ready are already written. Claude writes the others when you open them.` : 'All of them are ready to study.'}`;
+    if (!L.subjects.some(x => x.name === this.subject)) this.subject = null;
+    const chip = x => el('button', { type: 'button', 'aria-pressed': String(this.subject === x), onclick: () => { this.subject = x; this.list(); if (AP) { box.scrollIntoView({ block: 'start' }); box.querySelector('a')?.focus({ preventScroll: true }); } else [...chips.querySelectorAll('button')].find(b => b.getAttribute('aria-pressed') === 'true')?.focus(); } }, x ? x.replace(/^AP /, '') : 'All subjects');
+    chips.classList.toggle('many', AP);
+    if (AP) { const of = x => C.courses.find(c => c.name === x.topics[0].course).field; chips.replaceChildren(...C.fields.map(f => [f, L.subjects.filter(x => of(x) === f)]).filter(x => x[1].length).map(([f, xs]) => el('div', { role: 'group', 'aria-label': f }, el('b', { text: f }), xs.map(x => chip(x.name))))); }
+    else chips.replaceChildren(chip(null), ...L.subjects.map(x => chip(x.name)));
+    if (AP && !this.subject) return box.replaceChildren(el('p', { class: 'pick', text: 'Choose a course to see its units.' }));
+    box.replaceChildren(...L.subjects.filter(x => !this.subject || x.name === this.subject).map(x => { // a subject, split into its courses
+      const g = C.groups(x.topics), one = AP || (g.length === 1);
+      return el('section', { 'aria-label': x.name }, el('h3', { text: x.name }), one ? el('ul', {}, x.topics.map(t => this.tile(t))) : el('div', { class: 'groups' }, g.map(([c, ts]) => el('div', { class: `cgroup s${Math.min(3, ts.length)}` }, el('h4', { class: 'course' }, c.name), el('ul', {}, ts.map(t => this.tile(t, false, 'h5')))))));
+    }));
+  }
+  // ---- chapters Claude writes on demand --------------------------------------
+  async write(i, L = this.lesson) {
+    const c = L.chapters[i], key = `${L.id}/${c.id}/w`, T = this.catalog.byId.get(L.id); if (c.notes || (this.writing.get(key) && !this.writing.get(key).error)) return;
+    const job = { stage: 'Asking Claude…' }, draw = () => { if (this.rail.lesson === L && !document.body.classList.contains('home') && (this.rail.i === i || this.rail.view === 'final')) this.rail.render(); }; this.writing.set(key, job); draw();
+    try {
+      const sample = await Promise.race([this.sample, new Promise(r => setTimeout(() => r(null), 70000))]); if (!sample) throw Object.assign(new Error('no sample'), { code: 'none' });
+      const chapter = await writeChapter(p => sample.json(p, { cache: false }), T, i, L.plain ? null : L, stage => { job.stage = stage; draw(); });
+      Object.assign(c, chapter); job.kept = shelf.write(L.id, c.id, chapter); this.writing.delete(key);
+      if (this.rail.lesson === L && this.rail.i === i && !document.body.classList.contains('home')) { this.rail.go(i, 'try', false); this.announce(`${c.title} is ready.`); } else draw();
+    } catch (e) {
+      console.warn('chapter', e?.code || e?.message); job.error = { not_granted: 'Claude was not allowed to write this. Try again and choose Allow when Claude asks.', rate_limited: 'You have reached a usage limit for now. Wait a while, then try again.', none: 'Claude is not available on this page right now.' }[e?.code] || 'Something went wrong while writing, and nothing was saved. Try again.'; draw(); return e?.code || 'error';
+    }
+  }
+  async writeAll(list) { const L = this.lesson; for (const i of list) { const bad = await this.write(i, L); if (bad) { if (this.rail.lesson === L && this.rail.view === 'final') this.rail.go(i); return; } } }
+  rewrite(i) {
+    const L = this.lesson, c = L.chapters[i]; shelf.drop(L.id, c.id); for (const k of ['goal', 'notes', 'example', 'words', 'practice', 'test']) delete c[k]; c.activity = {}; delete this.saved.tests[L.id]; delete this.rail.quiz[c.id];
+    this.saved.done = this.saved.done.filter(k => !k.startsWith(`${L.id}/${c.id}/`)); this.rail.go(i); this.write(i, L);
+  }
+  coach() {
+    const c = $('#coach'); if (this.saved.coached) return; c.hidden = false;
+    c.replaceChildren(el('ul', {}, BASICS.map(([a, t]) => el('li', {}, el('b', { text: a }), ` ${t}`))), el('button', { type: 'button', class: 'go', text: 'Got it', onclick: () => { c.hidden = true; this.saved.coached = true; this.remember(); $('#canvas').focus(); } }));
+  }
+  async json(p) { const r = await fetch(p); if (!r.ok) throw new Error(`${p}: ${r.status}`); return r.json(); }
+  remember() { this.saved.lesson = this.lesson?.id; if (this.rail?.lesson && this.rail.lesson === this.lesson) this.saved.at[this.lesson.id] = [this.rail.i, this.rail.part]; store.set(this.saved); }
+
+  async open(id) {
+    const T = this.catalog.byId.get(id); if (!T) return; let L; const want = this.want = id;
+    try { L = await (this.files[id] ??= Promise.all([T.ready ? (T.pack ? this.json(`topics/pack/${T.pack}.json`).then(p => p[id]) : this.json(`topics/${id}.json`)) : this.catalog.shell(T, shelf.read), this.json(`scenes/${T.scene || 'page'}.json`)]).then(([topic, scene]) => ({ ...scene, ...(T.scene ? {} : { look: { ...scene.look, ...T.look } }), ...topic, levelName: T.levelName, plain: !T.scene }))); } catch (e) { console.error(e); delete this.files[id]; document.body.classList.remove('home', 'wide'); document.body.classList.add('busy'); $('#loading').classList.remove('spin'); $('#loading p').textContent = 'This topic did not load. Go back and choose it again.'; return; }
+    if (this.want !== want) return;
+    const root = document.documentElement; root.dataset.tone = L.look.tone; document.body.classList.remove('home'); this.stage.paused = L.plain; this.saved.grade = L.level; this.subject = L.level === 'ap' ? L.subject : this.subject; document.body.classList.toggle('plain', L.plain);
+    $('#whereSubject').textContent = L.title; $('#whereTitle').textContent = L.levelName; if (L.plain) $('#coach').hidden = true; else this.coach();
+    if (L === this.lesson && !this.failed) { if (this.rail.lesson === L) { this.rail.go(this.rail.i, this.rail.part, false); this.stage.arrive(); } return; } // already loaded, or still loading
+    this.closeCard(); this.lesson = L; this.measures = null; this.stage.timeMax = undefined; this.failed = false;
+    root.style.setProperty('--bg', L.look.backdrop); root.style.setProperty('--accent', L.look.accent);
+    document.body.classList.add('busy'); $('#loading p').textContent = L.plain ? 'Opening the lesson…' : 'Building the model…'; $('#loading').classList.add('spin');
+    if (location.hash.slice(1) !== id) history.replaceState(null, '', `#${id}`);
+    await new Promise(r => setTimeout(r, 40)); // let the backdrop paint before the heavy work
+    try {
+      const st = await this.stage.load(L, (await MODELS[L.model.type]()).default); if (!st || this.lesson !== L) return;
+      st.subscribe(() => { this.hud.sync(); this.tutor.sees(); });
+      $('#modelAlt').textContent = L.model.alt; $('#canvas').setAttribute('aria-label', `${L.title}. Interactive 3D model. Use the arrow keys to turn it.`);
+      this.measures = this.stage.model.measure(st.live);
+      this.hud.load(L); this.tutor.load(L); $('#q').placeholder = L.plain ? 'Ask about this chapter' : 'Ask about what you see'; this.side = L.plain ? 'tutor' : 'controls'; this.showSide(this.side); this.tab('lesson'); this.layout(); this.rail.load(L, this.saved.at[id]); this.stage.stepCamera && this.stage.fly && this.stage.stepCamera(1); this.stage.arrive();
+      (this.saved.notes[id] || []).forEach(n => this.stage.addNote(n));
+      document.body.classList.remove('busy');
+    } catch (e) { console.error(e); this.failed = true; $('#loading').classList.remove('spin'); $('#loading p').textContent = 'This model did not load. Go back and choose it again.'; }
+  }
+
+  frame(L) {
+    if (!this.hud.L || this.hud.L !== this.lesson) return;
+    const now = performance.now(), dt = now - this.mt; if (dt < 60) return; this.mt = now; // readouts at ~16 Hz are plenty
+    this.measures = this.stage.model.measure({ ...L, selected: this.stage.store.target.selected });
+    this.hud.frame(L, this.measures); this.rail.frame(L, this.measures, Math.min(.2, dt / 1000));
+    if (this.cardRows) for (const [id, dd] of this.cardRows) { const t = fmt(this.measures[id]); if (dd.textContent !== t) dd.textContent = t; }
+  }
+
+  // ---- selecting and explaining -------------------------------------------
+  select(part) {
+    const st = this.stage.store; st.set({ selected: part });
+    const judged = this.rail.pick(part); const pin = part && this.stage.pins.find(p => p.def.part === part);
+    if (!part || judged) return this.closeCard(false);
+    if (pin) this.openCard(pin.def, pin.el, false);
+  }
+  openCard(h, anchor, focus = true) {
+    const st = this.stage.store; if (st.target.selected !== h.part) st.set({ selected: h.part });
+    if (h.note === undefined && this.rail.pick(h.part)) return this.closeCard(false);
+    this.openHotspot = h.id; this.cardFrom = anchor; this.tutor.sees();
+    const rows = (h.measures || []).map(id => [id, el('dd', { text: fmt(this.measures[id]) })]); this.cardRows = rows;
+    this.card(h.label, [
+      el('p', { text: h.note ? h.note.text : this.formal ? h.text.formal : h.text.simple }),
+      rows.length && el('dl', {}, rows.map(([id, dd]) => el('div', {}, el('dt', { text: this.measures[id]?.label }), dd))),
+      el('footer', {}, h.note ? el('button', { type: 'button', text: 'Delete note', onclick: () => this.dropNote(h.note.id) }) : el('button', { type: 'button', text: 'Ask the tutor', onclick: () => { this.showSide('tutor'); this.closeCard(false); this.openHotspot = h.id; $('#q').value = `Tell me about the ${h.label.toLowerCase()}.`; $('#q').focus(); } })),
+    ], focus);
+    if (!focus) this.announce(`${h.label}. ${h.note ? h.note.text : this.formal ? h.text.formal : h.text.simple}`);
+  }
+  card(title, kids, focus) {
+    const c = $('#card'), a = this.cardFrom?.getBoundingClientRect?.() || this.cardFrom, i = this.stage.insets, W = innerWidth, H = innerHeight;
+    c.replaceChildren(el('header', {}, el('h3', { id: 'cardTitle', text: title }), el('button', { type: 'button', 'aria-label': 'Close', text: '×', onclick: () => this.closeCard() })), ...kids.filter(Boolean)); c.hidden = false;
+    const w = c.offsetWidth, h = c.offsetHeight, x0 = a.left ?? W / 2, y0 = a.top ?? H / 2, gap = a.width ? 44 : 20; let x = x0 + gap; if (x + w > W - i.right - 8) x = x0 - w - 6;
+    c.style.left = `${Math.max(i.left + 8, Math.min(W - i.right - w - 8, x))}px`; c.style.top = `${Math.max(64, Math.min(H - i.bottom - h - 8, y0 - 40))}px`;
+    if (focus) c.querySelector('button').focus();
+  }
+  closeCard(refocus = true) {
+    const c = $('#card'); if (!c.hidden) { const had = c.contains(document.activeElement); c.hidden = true; if (refocus && had) (this.cardFrom?.isConnected ? this.cardFrom : $('#canvas')).focus?.(); }
+    this.cardRows = null; this.openHotspot = null; this.tutor?.sees();
+  }
+  tip(part, x, y) {
+    const t = $('#tip'), h = part && $('#card').hidden && this.lesson.hotspots.find(h => h.part === part);
+    // Naming parts on hover would give away an open pick challenge.
+    const secret = this.rail.step.challenge?.type === 'pick' && !this.rail.done; t.hidden = !h || secret; if (t.hidden) return;
+    const same = this.lesson.hotspots.filter(q => q.part === part); t.textContent = same.length > 1 ? (this.lesson.model.data?.routes?.find(r => r.id === part)?.name || h.label) : h.label; t.style.transform = `translate(${x + 14}px,${y + 14}px)`;
+  }
+
+  // ---- notes ----------------------------------------------------------------
+  toggleNote(on = !this.stage.annotating, quiet = false) { this.stage.annotating = on; this.hud.sync(); if (!quiet) this.announce(on ? 'Click the model where the note should go.' : 'Notes off.'); $('#canvas').style.cursor = on ? 'crosshair' : ''; }
+  writeNote(hit, e) {
+    this.toggleNote(false); this.cardFrom = { left: e.clientX, top: e.clientY }; this.cardRows = null;
+    const local = hit.object.worldToLocal(hit.point.clone()).toArray(), box = el('textarea', { id: 'noteText', rows: 3, maxlength: 240, 'aria-label': 'Note' });
+    this.card('Write a note', [box, el('footer', {}, el('button', { type: 'button', text: 'Pin it', onclick: () => { const text = box.value.trim(); if (!text) return box.focus(); const n = { id: `n${Date.now()}`, part: hit.part, local, text }; (this.saved.notes[this.lesson.id] ??= []).push(n); this.remember(); this.stage.addNote(n); this.closeCard(); } }))]); box.focus();
+  }
+  dropNote(id) { this.saved.notes[this.lesson.id] = (this.saved.notes[this.lesson.id] || []).filter(n => n.id !== id); this.stage.removeNote(id); this.remember(); this.closeCard(); }
+
+  // ---- layout and tools ------------------------------------------------------
+  motion() { const r = this.stage.reduced; document.body.classList.toggle('still', r); document.body.classList.toggle('moving', !r); }
+  get narrow() { return innerWidth <= 980; }
+  layout() {
+    if (!this.stage) return; const b = document.body, cs = getComputedStyle(b), W = v => parseFloat(cs.getPropertyValue(v));
+    this.stage.setInsets(this.narrow ? { left: 0, right: 0, top: 60, bottom: innerHeight * .46 + 62 + $('#bar').offsetHeight } : { left: b.classList.contains('no-rail') ? 0 : W('--rail') + 16, right: b.classList.contains('no-side') ? 0 : W('--side') + 16, top: 60, bottom: 84 });
+  }
+  showSide(k) {
+    this.side = k; $('#controls').hidden = k !== 'controls'; $('#tutor').hidden = k !== 'tutor'; $('#side').classList.toggle('tutoring', k === 'tutor');
+    document.querySelectorAll('[data-side]').forEach(b => b.setAttribute('aria-pressed', b.dataset.side === k));
+    if (document.body.classList.contains('no-side')) this.toggle('no-side'); if (this.narrow && document.body.dataset.tab !== k) this.tab(k);
+  }
+  tab(k) { document.body.dataset.tab = k; document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.tab === k)); if (k !== 'lesson' && this.side !== k) this.showSide(k); }
+  toggle(c) { document.body.classList.toggle(c); this.layout(); }
+  toggleLayer(i) { const l = this.lesson.layers[i]; if (!l) return; const st = this.stage.store, v = !st.target.layers[l.id]; st.set({ layers: { [l.id]: v } }); this.announce(`${l.label} ${v ? 'shown' : 'hidden'}`); }
+  togglePlay() { if (!this.lesson.timeline) return; const st = this.stage.store, v = !st.target.playing; st.set({ playing: v, ...(v && st.live.time >= (this.stage.timeMax ?? 1) ? { time: this.lesson.timeline.min } : {}) }); }
+  toggleLabels() { this.saved.labels = !this.saved.labels; document.body.classList.toggle('labels', this.saved.labels); this.remember(); this.hud.sync(); }
+  resetView() { this.stage.goTo(this.rail.chapter.activity.camera); }
+  announce(t) { const l = $('#live'); l.textContent = ''; setTimeout(() => { l.textContent = t; }, 60); }
+  help() {
+    const d = $('#help'), cb = (id, label, on, fn) => el('label', {}, el('input', { type: 'checkbox', id, checked: on, onchange: e => fn(e.target.checked) }), label);
+    d.replaceChildren(el('h2', { id: 'helpTitle', text: 'How this works' }), el('ul', { class: 'basics' }, BASICS.map(([a, t]) => el('li', {}, el('span', {}, el('b', { text: a }), ` ${t}`)))), el('p', { text: 'Choose your grade, or a course such as Algebra 1, then a topic. In each chapter you try it on a 3D model if there is one, learn the ideas, then practice. When you have done every chapter, read the study sheet and take the final test. Stuck? Ask for a hint, or ask the tutor.' }),
+      el('details', {}, el('summary', { text: 'Keyboard shortcuts' }), el('ul', {}, KEYS.map(([a, k]) => el('li', {}, el('span', { text: a }), el('kbd', { text: k }))))),
+      cb('still', 'Reduce motion: no gliding or decorative animation', this.stage.reduced, v => { this.saved.still = v; this.stage.reducedOverride = v; this.motion(); if (v) this.stage.store.set({ playing: false }); this.remember(); }),
+      cb('lab', 'Keep all labels visible', this.saved.labels, () => this.toggleLabels()),
+      el('p', { class: 'small', text: 'Progress and notes are kept in this browser only.' }), el('p', { style: 'margin-top:12px' }, el('button', { class: 'go', type: 'button', text: 'Done', onclick: () => d.close() })));
+    d.showModal();
+  }
+  key(e) {
+    if (e.ctrlKey || e.metaKey || e.altKey || $('#help').open || !this.stage?.store || (this.stage.paused && !this.lesson?.plain)) return;
+    if (e.key === 'Escape') { if (this.stage.annotating) this.toggleNote(false); return this.closeCard(); }
+    const t = e.target; if (/^(TEXTAREA|SELECT)$/.test(t.tagName) || (t.tagName === 'INPUT' && t.type !== 'range')) return;
+    const st = this.stage.store, T = st.target, k = e.key.toLowerCase(), S = this.lesson.stage; if ((this.rail.view !== 'chapter' || this.lesson.plain) && !'?'.includes(k)) return;
+    if (t.id === 'canvas') { const a = { arrowleft: [-.2, 0], arrowright: [.2, 0], arrowup: [0, .16], arrowdown: [0, -.16] }[k]; if (a) { e.preventDefault(); return this.stage.nudge(...a); } }
+    const run = { ']': () => this.rail.go(this.rail.i + 1), '[': () => this.rail.go(this.rail.i - 1), e: () => S.explode && st.set({ explode: T.explode > .4 ? 0 : .8 }), x: () => S.section && st.set({ section: T.section > .01 ? 0 : .55 }), l: () => this.toggleLabels(), n: () => this.toggleNote(), r: () => this.resetView(), t: () => { this.showSide('tutor'); e.preventDefault(); $('#q').focus(); }, h: () => this.toggle('no-rail'), c: () => (this.side !== 'controls' && !document.body.classList.contains('no-side') ? this.showSide('controls') : this.toggle('no-side')), '+': () => this.stage.nudge(0, 0, .85), '=': () => this.stage.nudge(0, 0, .85), '-': () => this.stage.nudge(0, 0, 1.18), '?': () => this.help(), ' ': () => { if (t.tagName === 'BUTTON') return; e.preventDefault(); this.togglePlay(); } }[k];
+    if (run) run(); else if (/^[1-9]$/.test(k)) this.toggleLayer(+k - 1);
+  }
+}
+const app = new App(); window.modelroom = app; // handy in the console and in tests
+app.start().catch(e => { console.error(e); document.body.classList.add('busy'); $('#loading p').textContent = 'The lessons did not load. Reload the page to try again.'; });

@@ -1,0 +1,421 @@
+@g7 Photosynthesis and respiration | How sunlight becomes sugar and sugar becomes motion.
+#
+^ I can say what plants take in and give off.
+. In the plant cell, find a chloroplast. This is where light is caught. | {"params":{"kind":1},"layers":{"inside":true}}
+- In: **carbon dioxide** through **stomata** in leaves, **water** through roots, **light**. Out: **oxygen**.
+- **Guard cells** open and close stomata, trading CO2 against water loss.
+- Minerals (nitrogen, phosphorus) help build proteins, but are not food energy.
+- **Xylem** carries water up; **phloem** carries sugar.
+> Why do many plants close stomata at midday in heat? => To **save water**, though it slows photosynthesis.
+~ stomata = tiny openings in leaves for gas exchange
+~ xylem = tubes that carry water up a plant
+~ phloem = tubes that carry sugar
+? Which gas do leaves take in to make food? | Carbon dioxide | Oxygen | Nitrogen | Helium :: Through stomata.
+? What carries sugar around a plant? | Phloem | Xylem | Stomata | Guard cells :: Leaves to roots and fruits.
+! What opens and closes stomata? | Guard cells | Roots | Xylem | Petals :: They swell with water.
+! Water reaches the leaves through | xylem | phloem | stomata | bark :: From the roots.
+! A plant in a dark closet dies because it lacks | light energy | soil | nitrogen gas | wind :: No photosynthesis.
+#
+^ I can explain how glucose is made.
+. The green color comes from chlorophyll inside the chloroplasts. | {"params":{"kind":1},"layers":{"inside":true}}
+- **6CO_2 + 6H_2O + light → C_6H_{12}O_6 + 6O_2**.
+- **Chlorophyll** absorbs mostly red and blue light and **reflects green**.
+- Atoms are only **rearranged**. The mass of a tree comes mostly from **carbon dioxide and water**, not soil.
+- Glucose is used for energy, stored as **starch**, or built into **cellulose**.
+- Rate depends on light, CO2 and temperature.
+> Van Helmont's willow gained 74 kg; the soil lost only 57 g. => The mass came from **air and water**.
+~ chlorophyll = the green pigment that absorbs light
+~ glucose = the simple sugar plants make
+? What are the products of photosynthesis? | Glucose and oxygen | Carbon dioxide and water | Starch and nitrogen | Light and heat :: Sugar plus O2.
+? Why are leaves green? | Chlorophyll reflects green light | It absorbs green | Sugar is green | Water is green :: Red and blue are taken in.
+!n How many molecules of CO2 are needed to make one glucose (6 carbon atoms)? | 6 |  | 0 :: 6 ÷ 1 = 6
+! Most of a tree's dry mass comes from | carbon dioxide in air | soil | sunlight itself | fertilizer :: Carbon.
+! Extra glucose is stored in plants as | starch | protein | oxygen | salt :: As in potatoes.
+#
+^ I can explain cellular respiration.
+. Now switch to the animal cell and find the mitochondria. Plant cells have them too. | {"params":{"kind":0},"layers":{"inside":true}}
+- **C_6H_{12}O_6 + 6O_2 → 6CO_2 + 6H_2O + energy (ATP)**. It happens in **mitochondria**, all day and night, in plants **and** animals.
+- It is nearly the **reverse** of photosynthesis.
+- Without oxygen: **fermentation** gives less energy: **lactic acid** in muscles, **alcohol and CO2** in yeast.
+- Breathing brings the oxygen; respiration uses it **in cells**.
+> Do plants use oxygen? => **Yes**, for respiration. In light they make more than they use.
+~ cellular respiration = releasing energy from glucose with oxygen
+~ ATP = the molecule cells use for energy
+~ fermentation = releasing energy without oxygen
+? Where does cellular respiration mainly happen? | Mitochondria | Chloroplasts | Nucleus | Vacuole :: The cell's power source.
+? Which organisms do cellular respiration? | Plants and animals | Only animals | Only plants | Neither :: All need ATP.
+! What makes bread rise? | CO2 from yeast fermentation | Oxygen | Lactic acid | Heat alone :: Bubbles.
+! The reactants of respiration are | glucose and oxygen | CO2 and water | ATP and water | light and sugar :: The products of photosynthesis.
+! In a sprint, muscles short of oxygen make | lactic acid | alcohol | chlorophyll | starch :: Fermentation.
+#
+^ I can trace matter and energy.
+. Think of the two organelles as partners: what one gives off, the other takes in. | {"params":{"kind":1}}
+- **Matter cycles**: carbon goes air → plant → animal → air. **Energy flows** one way: Sun → plant → animal → **heat**.
+- Food molecules are broken and **rebuilt** into new body parts, or used for energy.
+- **Closed jar garden**: can live for years with only light coming in.
+> A snail and a water plant in a sealed, lit jar. => Plant gives **O2 and food**; snail gives **CO2**.
+~ carbon cycle = the movement of carbon through air, life, sea and rock
+? What must keep entering a sealed garden? | Light | Air | Water | Soil :: Matter recycles; energy does not.
+? In the end, the energy in food leaves as | heat | light | oxygen | soil :: Not recycled.
+! Carbon in your body came from | plants, directly or through animals | the soil | sunlight | water only :: By eating.
+! Cutting forests raises CO2 because | less is taken in | trees make CO2 only | soil eats it | oxygen turns to CO2 :: Fewer users.
+! Matter is said to | cycle | flow one way | vanish | be made :: Atoms are reused.
+@g7 Ecosystems | How living things share, compete and change together.
+#
+^ I can link populations to resources.
+- **Population**: one species in an area. **Community**: all species. **Ecosystem**: plus nonliving parts.
+- **Biotic** (living) and **abiotic** (light, water, soil, temperature) factors.
+- **Limiting factor** stops growth. **Carrying capacity**: the most an area can support.
+- **Density-dependent** (food, disease) vs. **independent** (fire, storms).
+> Deer grow to 200, then fall and hover near 120. => Carrying capacity is about **120**.
+~ carrying capacity = the largest population an area can support
+~ limiting factor = something that keeps a population from growing
+? Which is abiotic? | Temperature | Grass | Fungus | Wolf :: Not living.
+? All the trout in a lake make a | population | community | ecosystem | biome :: One species.
+! Food runs short as rabbits increase. Food is | a limiting factor | a producer | a habitat | a species :: It caps the number.
+! Which affects a population no matter how crowded it is? | A wildfire | Disease | Competition | Lack of nests :: Density-independent.
+!n A field feeds 40 rabbits per hectare. How many can 6.5 hectares support? | 260 | rabbits | 0 :: 40 × 6.5 = 260
+#
+^ I can describe relationships between species.
+- **Competition** (−/−). **Predation** (+/−). **Symbiosis**: **mutualism** (+/+; bee and flower), **commensalism** (+/0; barnacle on whale), **parasitism** (+/−; tick on dog).
+- **Niche**: a species' role. Two species with the same niche cannot last together.
+- Predator and prey numbers rise and fall in **cycles**; the predator **lags**.
+> Clownfish and anemone. => **Mutualism**: shelter for one, defense and food scraps for the other.
+~ mutualism = both species gain
+~ commensalism = one gains, the other is not affected
+~ parasitism = one gains, the other is harmed
+? A tapeworm in a dog is | parasitism | mutualism | commensalism | competition :: The dog is harmed.
+? Birds nest in a tree without harming it. | Commensalism | Parasitism | Predation | Competition :: +/0.
+! Two owl species hunt the same mice at the same time and place. | Competition | Mutualism | Commensalism | Symbiosis :: Both lose something.
+! Hares rise, and a year or two later | lynx rise | lynx vanish | hares double | nothing :: Predators lag.
+! What is a niche? | The role of a species | A nest | A food chain | A herd :: Where and how it lives.
+#
+^ I can read food webs and energy pyramids.
+- **Producers → primary → secondary → tertiary consumers**; **decomposers** recycle all.
+- Arrows show **energy** flow: from eaten to eater.
+- About **10%** passes to the next level; the rest is used or lost as heat. So few top predators.
+- **Keystone species**: small numbers, big effect: sea otters, wolves.
+> Grass holds 20,000 kcal. How much reaches the hawk: grass → mouse → snake → hawk? => 2,000 → 200 → **20**
+~ trophic level = a step in a food chain
+~ keystone species = one that many others depend on
+?n Producers have 50,000 kcal. With 10% passed on, how much do primary consumers get? | 5000 | kcal | 0 :: 50000 × 0.1 = 5000
+? Arrows in a food web point to | the eater | the eaten | the Sun | the ground :: Where energy goes.
+! Why are there few top predators? | Little energy reaches them | They are small | They sleep | They eat plants :: 90% lost at each step.
+! Otters are lost. Sea urchins | increase and eat the kelp | vanish | turn into otters | stop eating :: Keystone effect.
+!n A plant level holds 8,000 kcal. How much reaches the third trophic level at 10% each? | 80 | kcal | 0 :: 8000 × 0.1 × 0.1 = 80
+#
+^ I can explain change and biodiversity.
+- **Succession**: **primary** (bare rock, lichens first) and **secondary** (after fire; soil remains), toward a stable community.
+- **Biodiversity**: variety of life. More variety → more **resilient**, plus food, medicine, clean water (**ecosystem services**).
+- Threats: **HIPPO**: **H**abitat loss, **I**nvasive species, **P**ollution, **P**opulation, **O**verharvesting; and climate change.
+- Compare **solutions** by cost, benefit and side effects.
+> A field of one kind of corn gets a blight. => All may die. **Low diversity is risky.**
+~ biodiversity = the variety of life in an area
+~ succession = the gradual change of a community over time
+~ invasive species = a harmful species brought from elsewhere
+? What grows first on bare lava? | Lichens | Oaks | Shrubs | Grass :: Pioneer species.
+? After a forest fire, the regrowth is | secondary succession | primary succession | extinction | invasion :: Soil is still there.
+! Greatest cause of species loss worldwide? | Habitat loss | Zoos | Earthquakes | Predators :: The H in HIPPO.
+! Zebra mussels brought in ships are | invasive | keystone natives | producers | pioneers :: They crowd out others.
+! Which is an ecosystem service? | Wetlands clean water | A bus | A dam's wall | A fence :: Free from nature.
+@g7 Atoms and molecules | The parts that make up everything you can touch.
+#
+^ I can tell elements from compounds.
+. Turn a molecule. Each ball is an atom, and the sticks are bonds. | {"layers":{"atoms":true}}
+- **Atom**: the smallest unit of an **element**. **Element**: one kind of atom (118 known). **Molecule**: 2 or more atoms joined. **Compound**: 2 or more **different** elements joined in a fixed ratio.
+- O_2 is a molecule but not a compound; H_2O is both.
+- Compounds have **new properties**: sodium (explodes in water) + chlorine (poison gas) = table salt.
+> Count the atoms in C_6H_{12}O_6. => 6 + 12 + 6 = **24**
+~ element = a substance made of one kind of atom
+~ compound = a substance of different elements joined
+~ molecule = two or more atoms bonded together
+? Which is a compound? | CO_2 | O_2 | Fe | N_2 :: Two elements.
+?n How many atoms are in one molecule of H_2SO_4? | 7 | atoms | 0 :: 2 + 1 + 4 = 7
+! O_3 is | a molecule, not a compound | a compound | a mixture | an atom :: Only oxygen.
+!n How many hydrogen atoms are in 3 molecules of CH_4? | 12 | atoms | 0 :: 3 × 4 = 12
+! Table salt differs from sodium because | bonding makes a new substance | it is colder | it is a mixture | salt has no atoms :: New properties.
+#
+^ I can use models of molecules.
+. Change the number of bonds and see the shape change. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true}}
+- **Chemical formula** (CO_2), **structural** (O=C=O), **ball-and-stick** (angles), **space-filling** (real sizes).
+- **Extended structures**: salt and diamond repeat without end; no single molecule.
+- **Subscript**: atoms in a molecule. **Coefficient**: number of molecules: 2H_2O.
+- Each model leaves something out.
+> 3CO_2 has how many oxygen atoms? => 3 × 2 = **6**
+~ subscript = the small number that counts atoms in a molecule
+~ coefficient = the number in front that counts molecules
+?n How many atoms in all are in 2H_2O? | 6 | atoms | 0 :: 2 × (2 + 1) = 6
+? Which model shows bond angles? | Ball-and-stick | Formula | Name | Mass :: You can see the shape.
+! A salt crystal is | an extended structure | one big molecule of water | a gas | an element :: Repeats in all directions.
+! What does a ball-and-stick model get wrong? | Atoms look far apart, with sticks | Number of atoms | Kinds of atoms | Order :: There are no sticks.
+!n How many atoms are in Ca(OH)_2? | 5 | atoms | 0 :: 1 + 2 × 2 = 5
+#
+^ I can link states to particle motion.
+. Imagine many of these. In a solid they shake in place, in a gas they fly apart. | {"params":{"bonds":2,"lone":2},"layers":{"atoms":true}}
+- **Solid**: fixed places, vibrate. **Liquid**: touch, slide. **Gas**: far apart, fast.
+- Add energy → faster → may change state. During the change, **temperature stays the same** while attractions are overcome.
+- **Heating curve**: flat parts are melting and boiling.
+- Higher **pressure** when gas is squeezed or heated.
+> Ice and water at 0°C are heated and stay at 0°C. Why? => Energy goes to **break the ice apart**, not to speed particles.
+~ melting point = the temperature at which a solid becomes liquid
+~ attraction = the pull between particles
+? On a heating curve, a flat part means | a change of state | no heat added | cooling | an error :: Energy breaks attractions.
+? In which state are particles farthest apart? | Gas | Liquid | Solid | Ice :: Lots of empty space.
+! A sealed can in a fire bursts because | hotter gas particles hit harder and more often | the can shrinks | air is made | the metal boils :: Pressure rises.
+! Water vapor turns to liquid. The particles | lose energy and move closer | gain energy | split into atoms | vanish :: Condensation.
+! What breaks when water boils? | Attractions between molecules | Bonds inside molecules | Atoms | Nuclei :: Still H2O.
+#
+^ I can identify pure substances.
+. A pure substance has only one kind of molecule, all with the same shape. | {"layers":{"atoms":true}}
+- **Pure substance**: element or compound; fixed properties. **Mixture**: variable; parts keep their properties.
+- Identify by **characteristic properties**: **density, melting and boiling point, solubility**, reactivity. These do not depend on amount.
+- **Density = mass ÷ volume**. Water 1.0 g/cm³. Gold 19.3.
+- **Mass and volume** are not characteristic: they change with size.
+> 54 g and 20 cm³. => 54 ÷ 20 = **2.7 g/cm³**: aluminum.
+~ density = mass divided by volume
+~ characteristic property = one that identifies a substance whatever its size
+?n A block has mass 90 g and volume 12 cm³. What is its density? | 7.5 | g/cm³ | 0 :: 90 ÷ 12 = 7.5
+? Which helps identify a substance? | Boiling point | Mass | Volume | Shape :: Same for any amount.
+!n A liquid has density 0.8 g/mL. What is the mass of 50 mL? | 40 | g | 0 :: 0.8 × 50 = 40
+! You cut a gold bar in half. Its density | stays the same | halves | doubles | is zero :: Mass and volume both halve.
+! Seawater is a | mixture | compound | element | pure substance :: Its saltiness varies.
+@g7 Chemical reactions | Atoms swap partners, but none are lost.
+#
+^ I can use evidence that a reaction happened.
+- Signs: **color** change, **gas** bubbles, **precipitate** (solid from liquids), **heat or light**, **odor**.
+- Best proof: compare **properties before and after** (density, melting point, solubility).
+- **Physical** changes make no new substance.
+> Sugar + sulfuric acid → black foam. Density and solubility differ. => A **new substance** (carbon).
+~ precipitate = a solid that forms when liquids react
+~ reactant = a starting substance
+~ product = a substance formed
+? Two clear liquids make a yellow solid. It is a | precipitate | solvent | catalyst | mixture only :: New substance.
+? In 2H_2 + O_2 → 2H_2O, the product is | water | hydrogen | oxygen | both gases :: After the arrow.
+! Which proves a new substance best? | A different melting point | It got wet | It moved | It broke :: Characteristic property.
+! Boiling water bubbles. This is | physical | chemical | nuclear | a precipitate :: Still water.
+! Milk turning sour is | chemical | physical | a phase change | dissolving :: New acids form.
+#
+^ I can show that mass is conserved.
+- Atoms are **rearranged**, not created or destroyed. **Mass in = mass out** (Lavoisier).
+- **Balanced equation**: same number of each atom on both sides. Change **coefficients**, never subscripts.
+- Open container: gas can escape or join.
+> _N_2 + _H_2 → _NH_3 => **1, 3, 2**
+~ balanced equation = one with equal atoms of each kind on both sides
+~ law of conservation of mass = mass is the same before and after a reaction
+?n 24 g of magnesium reacts with 16 g of oxygen. How many grams of product? | 40 | g | 0 :: 24 + 16 = 40
+? Which is balanced? | 2H_2 + O_2 → 2H_2O | H_2 + O_2 → H_2O | H_2 + O → H_2O_2 | 2H_2 + O_2 → H_2O :: 4 H and 2 O each side.
+!n 50 g of limestone gives 28 g of solid and some gas. How many grams of gas? | 22 | g | 0 :: 50 − 28 = 22
+! Steel wool gains mass when burned in air because | oxygen joins it | it melts | mass is made | iron is lost :: Iron oxide.
+!n In CH_4 + xO_2 → CO_2 + 2H_2O, what is x? | 2 |  | 0 :: (2 + 2) ÷ 2 = 2
+#
+^ I can tell exothermic from endothermic.
+- **Exothermic**: gives off energy; gets **hotter** (burning, hand warmers). **Endothermic**: takes in energy; gets **colder** (cold packs, photosynthesis).
+- **Breaking** bonds needs energy; **forming** bonds releases it.
+- **Activation energy** starts a reaction (a match). **Catalysts** (enzymes) lower it.
+- **Faster**: hotter, more concentrated, more surface area, catalyst.
+> A cold pack falls from 22°C to 4°C. => **Endothermic**
+~ exothermic = releasing energy
+~ endothermic = absorbing energy
+~ catalyst = a substance that speeds a reaction and is not used up
+? Burning wood is | exothermic | endothermic | physical | a phase change :: Heat and light out.
+? Why does powdered sugar burn faster than a cube? | More surface area | More mass | It is colder | It is sweeter :: More contact with oxygen.
+! What does a catalyst do? | Lowers activation energy | Adds mass | Cools it | Stops it :: And is reused.
+! Forming bonds | releases energy | takes energy | needs light | does nothing :: Breaking takes energy.
+!n A beaker goes from 20°C to 47°C. By how many degrees did it rise? | 27 | °C | 0 :: 47 − 20 = 27
+#
+^ I can explain synthetic materials.
+- **Synthetic**: made by people through chemical reactions from **natural resources**: plastic and nylon from **oil**, medicines from plants, glass from sand.
+- **Polymers**: long chains of small units (**monomers**).
+- Weigh **benefits** (cheap, light, saves lives) against **costs** (oil use, waste, energy, microplastics).
+- Engineers choose by properties. Some plastics can be recycled.
+> Aspirin first came from willow bark; now it is made in factories. => **Synthetic**, from natural beginnings
+~ synthetic = made by people through chemistry
+~ polymer = a long chain of repeating units
+? Most plastic is made from | petroleum | sand | cotton | salt :: Crude oil.
+? Which is synthetic? | Nylon | Wool | Silk | Cotton :: First made in 1935.
+! A long chain of repeating units is a | polymer | mixture | catalyst | crystal :: Poly = many.
+! Which is a cost of plastics? | They last for centuries as waste | They are light | They are cheap | They keep food fresh :: The rest are benefits.
+! Synthetic materials all begin with | natural resources | nothing | other plastics only | air only :: Atoms must come from somewhere.
+@g7 Plate tectonics and rock cycle | A slow machine that remakes the ground.
+#
+^ I can explain the rock cycle.
+. Look at the plates. Rock is made, buried, squeezed and melted at their edges. | {"layers":{"plates":true}}
+- **Igneous**: cooled magma. Slow, deep → **large** crystals (granite). Fast → tiny (basalt) or glass (obsidian).
+- **Sedimentary**: weathering → erosion → deposition → **compaction and cementation** (sandstone, limestone).
+- **Metamorphic**: heat and pressure, not melting (limestone → marble, shale → slate).
+- Any type can become any other. Powered by Earth's **inner heat** and the **Sun**.
+> A rock has wavy bands of minerals. => **Metamorphic** (gneiss)
+~ igneous = formed from cooled melted rock
+~ sedimentary = formed from pressed bits of rock or shells
+~ metamorphic = changed by heat and pressure
+? Large crystals show the rock cooled | slowly | quickly | in water | in air :: Time to grow.
+? Which has fossils most often? | Sedimentary | Igneous | Metamorphic | Obsidian :: Gentle burial.
+! Marble forms from | limestone | granite | basalt | sand :: By heat and pressure.
+! What must happen for metamorphic rock to become igneous? | Melt, then cool | Erode | Be pressed | Dissolve :: Magma.
+! What powers erosion at the surface? | The Sun, through weather | Earth's core | The Moon alone | Magnets :: With gravity.
+#
+^ I can give evidence for continental drift.
+. Move back in time. See how the continents fit. | {"params":{"age":150},"layers":{"plates":true}}
+- **Alfred Wegener** (1912): **Pangaea**. Evidence: **fit** of coasts, matching **fossils** (*Mesosaurus*), **rocks and mountains**, **glacier marks** in warm places.
+- He was doubted since he had no **mechanism**.
+- **Harry Hess**: **sea-floor spreading**: rock is **youngest** at mid-ocean ridges; **magnetic stripes** match on both sides.
+- GPS now measures plates moving **2–10 cm** a year.
+> Why is no sea floor older than about 200 million years? => It is **recycled** at trenches.
+~ Pangaea = the ancient supercontinent
+~ sea-floor spreading = new sea floor forming at ridges
+? What did Wegener lack? | An explanation of what moved continents | Fossils | Maps | A name :: No mechanism.
+? Youngest sea floor is | at mid-ocean ridges | at the coast | at trenches | everywhere the same :: New rock comes up there.
+!n A plate moves 4 cm a year. How many meters in 1,000 years? | 40 | m | 0 :: 4 × 1000 ÷ 100 = 40
+! Magnetic stripes on both sides of a ridge are | matching mirror images | random | absent | only on land :: As rock forms and splits.
+! Fossils of one land reptile in Brazil and Africa suggest | they were joined | it swam | it flew | chance :: Pangaea.
+#
+^ I can describe plate boundaries.
+. Follow the plate edges and find where they part, meet and slide. | {"layers":{"plates":true}}
+- **Divergent**: apart → ridges, rift valleys (Iceland, East Africa). **Convergent**: together → **subduction**, trench, volcanoes (Andes, Japan), or **mountains** if two continents (Himalaya). **Transform**: slide past → earthquakes (San Andreas).
+- Denser **oceanic** crust sinks under continental.
+- **Convection** in the mantle, plus **slab pull**, moves plates.
+- **Hot spots** (Hawaii) are away from edges.
+> Deep trench beside a line of volcanoes. => **Convergent**, subduction
+~ subduction = one plate sinking under another
+~ transform boundary = where plates slide past each other
+? San Andreas Fault is | transform | divergent | convergent | a hot spot :: Sliding.
+? What made the Himalaya? | Two continents colliding | A rift | A hot spot | Erosion :: India and Asia.
+! Which plate sinks? | The denser oceanic one | The lighter one | The older continent | Neither ever :: Density.
+! Iceland sits on a | divergent boundary | transform boundary | trench | desert :: It is splitting.
+! Hawaii's volcanoes come from | a hot spot | subduction | a rift | a transform fault :: Middle of the Pacific Plate.
+#
+^ I can explain where resources come from.
+. Compare the plate edges with places known for metals and volcanoes. | {"layers":{"plates":true}}
+- Resources are spread **unevenly** because of past geology.
+- **Oil and gas**: ancient sea life buried under rock. **Coal**: ancient swamps. **Metal ores** (copper): near volcanoes and subduction. **Groundwater**: porous rock. **Fertile soil**: volcanic and river land.
+- **Renewable** vs. **nonrenewable** (takes millions of years).
+> Why does Chile have much copper? => It lies over a **subduction zone**: hot fluids left ore.
+~ ore = rock with enough metal to mine
+~ nonrenewable = not replaced within a human lifetime
+? Coal formed from | swamp plants | sea shells | lava | whales :: Buried and pressed.
+? Why are resources uneven? | Different geologic pasts | Luck of nations | People moved them | The Moon :: Plates and seas.
+! Which is nonrenewable? | Natural gas | Wind | Sunlight | Timber :: Millions of years.
+! Oil is often found where there was once | a sea | a volcano | a glacier only | a desert always :: Tiny sea life.
+! Copper is often near | old volcanic zones | coral reefs | the poles | plains only :: Hot fluids.
+@g7 Earth's history | Read 4.6 billion years in stone.
+#
+^ I can use rock layers.
+- **Superposition**: lower layers are **older**. **Original horizontality**: laid flat; tilting came later. **Cross-cutting**: a fault or magma is **younger** than what it cuts. **Unconformity**: a gap where layers were worn away.
+- **Inclusions**: bits of rock inside another are older than the rock that holds them.
+- This gives **relative** age: order, not years.
+> Layers A (bottom), B, C; a dike cuts A and B but not C. => **A, B, dike, C**
+~ superposition = lower layers are older
+~ unconformity = a gap in the rock record
+? In undisturbed layers, the youngest is | on top | at the bottom | in the middle | the thickest :: Last laid.
+? A fault cuts through three layers. The fault is | younger than them | older | same age | a fossil :: They had to be there first.
+! Relative age tells | the order | exact years | the mass | the depth of the sea :: Older or younger.
+! Tilted layers show that | they moved after they formed | they formed tilted | they are new | they are igneous :: Laid flat first.
+! A missing stretch of time in the rocks is an | unconformity | index fossil | intrusion | aquifer :: Eroded away.
+#
+^ I can use fossils as evidence.
+- Fossils form with **quick burial** and hard parts: molds, casts, amber, traces, petrified wood.
+- They show **past life**, **past environments** and **change** over time.
+- **Index fossil**: lived a **short** time over a **wide** area (trilobites, ammonites): matches layers far apart.
+- The record is **incomplete**.
+> The same ammonite is found in France and Texas. => Those layers are about the **same age**.
+~ index fossil = a fossil used to date layers
+~ trace fossil = a sign of activity, such as a footprint
+? A good index fossil lived | widely and briefly | in one pond for ages | everywhere forever | only today :: It pins the time.
+? A dinosaur footprint is a | trace fossil | cast of bone | index mineral | mold of shell :: Behavior.
+! Coral fossils on a mountain show it was once | a warm shallow sea | a glacier | a desert | the Moon :: Coral needs warm seas.
+! Why are jellyfish fossils rare? | They have no hard parts | They are new | They are huge | They live on land :: They rot.
+! Fossils in younger layers are generally | more like living things today | simpler | larger | absent :: Change over time.
+#
+^ I can use the geologic time scale.
+- Earth: **4.6 billion** years. First life about **3.5–3.8** billion. **Eons → eras → periods**.
+- **Precambrian**: about 88% of time. **Paleozoic** (541–252 million years ago): fish, plants on land. **Mesozoic** (252–66): dinosaurs. **Cenozoic** (66–now): mammals.
+- Boundaries mark **mass extinctions**: 252 million (worst, about 90% of sea species), **66** million (asteroid at Chicxulub).
+- In a one-year calendar, humans come in the last hour or so of **December 31**.
+> Did people live with dinosaurs? => **No**: about 65 million years apart.
+~ era = a long part of geologic time
+~ mass extinction = when a large share of species dies out in a short time
+? Dinosaurs lived in the | Mesozoic | Paleozoic | Cenozoic | Precambrian :: Middle life.
+? How old is Earth? | 4.6 billion years | 4.6 million | 65 million | 14 billion :: From meteorites and old rocks.
+! What likely ended the age of dinosaurs? | An asteroid impact | People | A flood | Mammals :: With volcanic activity too.
+!n The Mesozoic lasted from 252 to 66 million years ago. How many million years is that? | 186 | million years | 0 :: 252 − 66 = 186
+! Which era are we in? | Cenozoic | Mesozoic | Paleozoic | Hadean :: Age of mammals.
+#
+^ I can explain absolute dating.
+- **Radiometric dating**: unstable **parent** atoms decay to **daughter** at a steady rate. **Half-life**: the time for half to change.
+- After 1, 2, 3 half-lives: 50%, 25%, 12.5% left.
+- **Uranium-238 → lead** (4.5 billion years) for old rocks; **carbon-14** (5,730 years) for recent life.
+- Best on **igneous** rock. Date ash layers above and below a fossil.
+> 25% parent left, half-life 100 million years. => 2 half-lives = **200 million years**
+~ half-life = the time for half of the atoms to decay
+~ absolute age = age in years
+?n A half-life is 10 days. You start with 80 g. How many grams are left after 30 days? | 10 | g | 0 :: 80 ÷ 2 ÷ 2 ÷ 2 = 10
+?n 12.5% of the parent is left. The half-life is 704 million years. How old is the rock, in million years? | 2112 | million years | 0 :: 704 × 3 = 2112
+! Why not use carbon-14 on dinosaurs? | Almost none is left after 50,000 years | They had no carbon | It is too slow | It is toxic :: Half-life too short.
+! A fossil lies between ash of 70 and 68 million years. It is | 68 to 70 million years old | 138 million | 2 million | over 70 million :: Between them.
+!n After 2 half-lives, what percent of the parent remains? | 25 | % | 0 :: 100 ÷ 2 ÷ 2 = 25
+@g7 Human body systems | Eleven systems, one steady body.
+#
+^ I can explain circulation and breathing.
+. Follow blood through the four chambers: right side to lungs, left side to body. | {"params":{"heartRate":72},"layers":{"blood":true,"valves":true,"vessels":true}}
+- Body → **right atrium → right ventricle** → lungs → **left atrium → left ventricle** → aorta → body. **Valves** stop backflow.
+- **Alveoli** swap gases by **diffusion**; **hemoglobin** carries oxygen.
+- **Blood pressure**: systolic/diastolic, about 120/80.
+- **Cardiac output** = heart rate × stroke volume.
+> 70 beats × 70 mL => **4,900 mL/min**
+~ ventricle = a lower chamber that pumps blood out
+~ atrium = an upper chamber that receives blood
+~ aorta = the largest artery, from the left ventricle
+? Blood goes from the right ventricle to the | lungs | body | brain only | left ventricle :: For oxygen.
+?n Heart rate 80, stroke volume 65 mL. What is the cardiac output in mL per minute? | 5200 | mL/min | 0 :: 80 × 65 = 5200
+! Which chamber has the thickest wall? | Left ventricle | Right ventricle | Left atrium | Right atrium :: Pumps to the whole body.
+! Oxygen enters blood by | diffusion | pumping | digestion | filtration in kidneys :: High to low.
+! What do valves do? | Stop blood flowing backward | Make blood | Add oxygen | Beat :: One way.
+#
+^ I can explain digestion and excretion.
+. Blood in the vessels carries digested food too. Watch how it reaches every part. | {"layers":{"blood":true,"vessels":true}}
+- **Mechanical** (chewing) and **chemical** digestion (enzymes): **amylase** starch, **protease/pepsin** protein, **lipase** fat. **Bile** from the liver breaks up fat drops.
+- **Villi** in the small intestine: big **surface area** for absorption.
+- **Kidneys**: **nephrons** filter blood, take back water and glucose; waste is **urea** → ureter → bladder → urethra.
+- Lungs and skin excrete too.
+> Why does bread taste sweet if you chew long? => **Amylase** turns starch into sugar.
+~ enzyme = a protein that speeds a reaction in the body
+~ villi = tiny folds that absorb nutrients
+~ nephron = a filtering unit of the kidney
+? Pepsin digests | protein | fat | starch | water :: In the stomach.
+? Where is most food absorbed? | Small intestine | Stomach | Mouth | Large intestine :: Villi.
+! What does bile do? | Breaks fat into small drops | Digests protein | Kills cells | Absorbs water :: Made in the liver.
+! Kidneys remove | urea | oxygen | red cells | bones :: Waste from protein.
+! Villi help because they | increase surface area | make acid | store food | move air :: More contact.
+#
+^ I can explain nerves and hormones.
+. Turn on the nerve signal. It makes the heart muscle squeeze in order. | {"layers":{"nerve":true,"muscle":true}}
+- **Nervous**: fast, electrical, short. **Endocrine**: slower, chemical, longer.
+- **Neuron**: dendrites → cell body → axon → **synapse** (chemical gap).
+- **CNS** = brain + spinal cord. **Reflex**: skips the brain for speed.
+- Glands: **pituitary** (master), **thyroid** (metabolism), **adrenal** (stress), **pancreas** (**insulin** lowers blood sugar, **glucagon** raises it).
+- **Diabetes**: insulin is missing or does not work.
+> You touch a hot pan and pull away before it hurts. => A **reflex** through the spinal cord
+~ neuron = a nerve cell
+~ synapse = the gap between neurons
+~ hormone = a chemical messenger carried in blood
+? Which hormone lowers blood sugar? | Insulin | Glucagon | Adrenaline | Growth hormone :: From the pancreas.
+? Signals cross a synapse by | chemicals | wires | blood cells | bone :: Neurotransmitters.
+! Why are reflexes so fast? | They go through the spinal cord, not the brain first | They use hormones | They are planned | They use blood :: Short path.
+! Which responds more slowly but lasts longer? | Endocrine system | Nervous system | Reflexes | Eyes :: Chemicals in blood.
+! The *master gland* is the | pituitary | thyroid | pancreas | liver :: It controls others.
+#
+^ I can explain how systems keep balance.
+. Raise the heart rate as if you were running, then lower it as you rest. | {"params":{"heartRate":150},"layers":{"blood":true}}
+- **Homeostasis** by **negative feedback**: a change triggers a response that **reverses** it: hot → sweat → cooler → stop.
+- **Positive feedback** pushes further: childbirth, clotting.
+- **Immune system**: skin and mucus first; **white cells** eat invaders; **antibodies** remember. **Vaccines** train it.
+- **Muscles** pull in pairs; bones make blood cells.
+> Blood sugar rises after lunch → insulin → sugar falls → insulin stops. => **Negative feedback**
+~ negative feedback = a response that reverses a change
+~ antibody = a protein that marks a specific germ
+~ vaccine = something that trains the immune system safely
+? Shivering when cold is | negative feedback | positive feedback | digestion | infection :: It warms you.
+? How do vaccines work? | They prepare antibodies and memory cells | They kill all germs at once | They are food | They raise fever forever :: Before you meet the germ.
+! Why do muscles work in pairs? | They can only pull | They push | They rest | They are twins :: One bends, one straightens.
+! Which systems respond when you run? | Respiratory, circulatory, muscular, nervous | Only muscular | Only digestive | None :: Working together.
+! A thermostat is like | negative feedback | positive feedback | a reflex | a synapse :: It turns heat off when warm.

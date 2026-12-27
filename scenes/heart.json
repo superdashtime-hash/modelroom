@@ -1,0 +1,314 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "heart",
+ "model": {
+  "type": "heart",
+  "alt": "A human heart seen from the front, tilted so its tip points down and to the right of the screen. The front is cut away to show four hollow chambers, two above and two below, with a thick wall dividing left from right. Red and blue vessels leave the top. Blood cells move through as it beats.",
+  "note": "Shapes are simplified. “Left” and “right” mean the patient’s, so they are mirrored on screen. Blue marks oxygen-poor blood, which is really dark red."
+ },
+ "look": {
+  "backdrop": "#dccbc3",
+  "tone": "light",
+  "accent": "#a3172a",
+  "exposure": 0.92,
+  "environment": 0.75,
+  "keyLight": 2.3
+ },
+ "params": [
+  {
+   "id": "heartRate",
+   "label": "Heart rate",
+   "min": 40,
+   "max": 190,
+   "step": 1,
+   "default": 70,
+   "unit": "bpm"
+  },
+  {
+   "id": "strokeVolume",
+   "label": "Blood per beat",
+   "min": 40,
+   "max": 110,
+   "step": 1,
+   "default": 70,
+   "unit": "mL"
+  },
+  {
+   "id": "slowmo",
+   "label": "Playback speed",
+   "min": 0.05,
+   "max": 1,
+   "step": 0.05,
+   "default": 0.35,
+   "unit": "×"
+  }
+ ],
+ "layers": [
+  {
+   "id": "muscle",
+   "label": "Muscle",
+   "default": true
+  },
+  {
+   "id": "vessels",
+   "label": "Vessels",
+   "default": true
+  },
+  {
+   "id": "valves",
+   "label": "Valves",
+   "default": true
+  },
+  {
+   "id": "blood",
+   "label": "Blood flow",
+   "default": true
+  },
+  {
+   "id": "nerve",
+   "label": "Electrical system",
+   "default": false
+  }
+ ],
+ "stage": {
+  "explode": {
+   "label": "Pull apart"
+  },
+  "section": {
+   "label": "Cut away",
+   "default": 0.56
+  }
+ },
+ "timeline": {
+  "label": "Heartbeat",
+  "min": 0,
+  "max": 2,
+  "default": 0.6,
+  "rate": 0.4,
+  "loop": true,
+  "autoplay": true,
+  "readout": "beat"
+ },
+ "cameras": {
+  "front": {
+   "azimuth": 8,
+   "elevation": 6,
+   "distance": 5.2,
+   "target": [
+    0,
+    0.1,
+    0
+   ]
+  },
+  "valves": {
+   "azimuth": -6,
+   "elevation": 30,
+   "distance": 3.1,
+   "target": [
+    0,
+    0.2,
+    0.05
+   ]
+  },
+  "left": {
+   "azimuth": 26,
+   "elevation": 4,
+   "distance": 3.5,
+   "target": [
+    0.4,
+    -0.25,
+    0
+   ]
+  },
+  "back": {
+   "azimuth": 170,
+   "elevation": 10,
+   "distance": 5.2,
+   "target": [
+    0,
+    0.1,
+    0
+   ]
+  },
+  "apart": {
+   "azimuth": 14,
+   "elevation": 10,
+   "distance": 7.2,
+   "target": [
+    0,
+    0.15,
+    0
+   ]
+  },
+  "nerve": {
+   "azimuth": 4,
+   "elevation": 6,
+   "distance": 4.3,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "output",
+  "volume",
+  "phase",
+  "inlet",
+  "outlet"
+ ],
+ "hotspots": [
+  {
+   "id": "ra",
+   "part": "ra",
+   "label": "Right atrium",
+   "alt": "Upper chamber on the left side of the screen, thin-walled.",
+   "text": {
+    "simple": "The waiting room for blood coming back from your body. It has given away most of its oxygen.",
+    "formal": "Receives systemic venous return through the venae cavae at only a few mmHg, which is why its wall can be so thin."
+   },
+   "layer": "muscle"
+  },
+  {
+   "id": "rv",
+   "part": "rv",
+   "label": "Right ventricle",
+   "alt": "Lower chamber on the left side of the screen, with a thinner wall than its neighbor.",
+   "text": {
+    "simple": "Pumps blood to the lungs. They are right next door, so it does not need much muscle.",
+    "formal": "Ejects into the low-resistance pulmonary circuit at about 25 mmHg peak, roughly a fifth of left ventricular pressure."
+   },
+   "layer": "muscle"
+  },
+  {
+   "id": "la",
+   "part": "la",
+   "label": "Left atrium",
+   "alt": "Upper chamber on the right side of the screen.",
+   "text": {
+    "simple": "The waiting room for fresh, oxygen-rich blood arriving from the lungs.",
+    "formal": "Receives four pulmonary veins. Its contraction adds the last part of ventricular filling."
+   },
+   "layer": "muscle"
+  },
+  {
+   "id": "lv",
+   "part": "lv",
+   "label": "Left ventricle",
+   "alt": "Lower chamber on the right side of the screen, with the thickest wall.",
+   "text": {
+    "simple": "The powerhouse. It has to push blood all the way to your toes and the top of your head.",
+    "formal": "Generates about 120 mmHg at rest. By Laplace’s law, thicker walls reduce the stress each fiber carries at that pressure."
+   },
+   "layer": "muscle",
+   "measures": [
+    "volume"
+   ]
+  },
+  {
+   "id": "mitral",
+   "part": "mitral",
+   "label": "Mitral valve",
+   "alt": "Two-flap valve between the left atrium and left ventricle.",
+   "text": {
+    "simple": "A one-way door with two flaps. It opens downward, then snaps shut when the ventricle squeezes.",
+    "formal": "Bicuspid atrioventricular valve. Passive: it follows the pressure difference. Chordae tendineae, not drawn here, stop it turning inside out."
+   },
+   "layer": "valves",
+   "measures": [
+    "inlet"
+   ]
+  },
+  {
+   "id": "tricuspid",
+   "part": "tricuspid",
+   "label": "Tricuspid valve",
+   "alt": "Three-flap valve between the right atrium and right ventricle.",
+   "text": {
+    "simple": "Another one-way door, this time with three flaps, on the lung side of the heart.",
+    "formal": "Right atrioventricular valve. Closes with the mitral valve; together they make the first heart sound, “lub”."
+   },
+   "layer": "valves",
+   "measures": [
+    "inlet"
+   ]
+  },
+  {
+   "id": "aorticValve",
+   "part": "aorticValve",
+   "label": "Aortic valve",
+   "alt": "Three-flap valve at the exit of the left ventricle.",
+   "text": {
+    "simple": "The exit door to the body. It opens only when the left ventricle pushes harder than the blood waiting outside.",
+    "formal": "Semilunar valve. Opens when ventricular pressure exceeds aortic pressure, near 80 mmHg. Its closure contributes to the second sound, “dub”."
+   },
+   "layer": "valves",
+   "measures": [
+    "outlet"
+   ]
+  },
+  {
+   "id": "aorta",
+   "part": "aorta",
+   "label": "Aorta",
+   "alt": "Large red vessel that arches over the top of the heart and runs down behind it.",
+   "text": {
+    "simple": "The body’s main pipeline. Every organ gets its blood from a branch of it.",
+    "formal": "Elastic artery. It stretches in systole and recoils in diastole, which smooths pulsatile output into steadier flow."
+   },
+   "layer": "vessels",
+   "measures": [
+    "output"
+   ]
+  },
+  {
+   "id": "pulmonaryArtery",
+   "part": "pulmonaryArtery",
+   "label": "Pulmonary artery",
+   "alt": "Blue vessel crossing in front of the aorta and splitting left and right.",
+   "text": {
+    "simple": "Carries used blood to the lungs. It is an artery even though its blood is low in oxygen.",
+    "formal": "Arteries are defined by direction, away from the heart, and not by oxygen content."
+   },
+   "layer": "vessels"
+  },
+  {
+   "id": "saNode",
+   "part": "saNode",
+   "label": "SA node",
+   "alt": "Small yellow spot at the top of the right atrium.",
+   "text": {
+    "simple": "The heart’s own drummer. It starts every beat without being told.",
+    "formal": "Pacemaker cells drift to threshold on their own, about 60 to 100 times a minute at rest."
+   },
+   "layer": "nerve"
+  },
+  {
+   "id": "avNode",
+   "part": "avNode",
+   "label": "AV node",
+   "alt": "Small yellow spot between the atria and ventricles.",
+   "text": {
+    "simple": "A short pause button. It lets the top chambers finish before the bottom ones squeeze.",
+    "formal": "Delays conduction by about 0.1 s so atrial contraction can complete ventricular filling."
+   },
+   "layer": "nerve"
+  }
+ ],
+ "tutor": {
+  "focus": "Flow follows pressure differences; valves are passive; structure (wall thickness) reveals function.",
+  "misconceptions": [
+   "Valves are opened and closed by their own muscles.",
+   "Oxygen-poor blood is blue.",
+   "Arteries always carry oxygen-rich blood.",
+   "The left side of the screen is the left side of the heart."
+  ],
+  "starters": [
+   "Why is one wall so much thicker?",
+   "What makes the valves close?",
+   "Why are there two pumps?"
+  ]
+ }
+}

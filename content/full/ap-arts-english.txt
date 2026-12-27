@@ -1,0 +1,1311 @@
+@ap AP English Language and Composition > Reading rhetoric | Read nonfiction as a set of choices made for a reason.
+#
+^ I can describe a rhetorical situation.
+- **Parts**: **exigence** (what prompted it), **audience**, **writer**, **purpose**, **context**, **message**.
+- **Exigence** is not the topic: it is the event or problem that made someone speak now.
+- **Audience** has beliefs, values and needs that shape every choice.
+- Start each passage with one sentence that joins them: *After X happened, Y wrote to Z in order to W.* Everything you say later about style should connect to that sentence.
+> Kennedy speaks after rivals threaten to launch first => **exigence**: space race
+~ exigence = the issue or event that prompts a writer to write
+~ audience = the people a text is meant to reach
+? A mayor writes to voters after a flood to win support for a levee. The exigence is the | flood | levee vote's date | voters | mayor :: Prompt.
+? The purpose of a text is what the writer | wants the audience to think, feel or do | knows | looks like | reads :: Goal.
+! A speech on taxes to retired people would most likely stress | effects on fixed incomes | student loans | toys | starting salaries :: Needs.
+! Which belongs to context? | A war going on when the letter was written | The verb choice | The comma | The page number :: Setting.
+! Naming the audience as *the general public* is weak because it | is too vague to explain choices | is always wrong | is too long | names a purpose :: Specific.
+#
+^ I can find claims and evidence.
+- **Claim**: a statement that needs defending. **Evidence**: facts, examples, anecdotes, statistics, expert opinion, personal experience.
+- Good evidence is **relevant, sufficient, credible**. **Thesis**: the main claim, stated or implied.
+- **Qualifiers** (*often, in most cases*) limit a claim.
+- Ask what each piece of evidence does: does it illustrate, clarify, set a mood, or prove? The same story may make a claim vivid without proving that it is generally true.
+> "Teens need more sleep" + a study of 3,000 students => claim + **evidence**
+~ claim = a position that requires support
+~ anecdote = a short personal story used as evidence
+? Which is a claim? | School should start later | School starts at 8 | There are 600 students | The bell rang :: Arguable.
+? One family's story used to prove a national trend is | not sufficient | irrelevant always | a statistic | a claim :: Too little.
+! The word *usually* in a claim | limits it and makes it easier to defend | proves it | is an error | weakens evidence :: Qualify.
+! Quoting a heart surgeon on tax law is a problem of | credibility | length | tone | grammar :: Wrong field.
+! An implied thesis is one that | the reader must work out | is missing | is in the title | is false :: Whole text.
+#
+^ I can trace reasoning and organization.
+- **Line of reasoning**: the logical order of claims that leads to the thesis. **Commentary** explains how evidence supports a claim.
+- **Methods**: narration, cause–effect, comparison, definition, description, process, problem–solution.
+- **Inductive** (cases → general), **deductive** (general → case). **Fallacies**: hasty generalization, false dilemma, ad hominem, slippery slope, post hoc.
+- To map a passage, write next to each paragraph what it does, not only what it says: *gives background, admits an objection, turns to a solution*. That map answers many exam questions.
+> "Either ban phones or fail everyone" => **false dilemma**
+~ line of reasoning = the ordered steps that connect claims to the thesis
+~ fallacy = a flaw in reasoning
+? Attacking the speaker rather than the argument is | ad hominem | slippery slope | induction | definition :: Person.
+? A paragraph showing what a policy led to uses | cause and effect | definition | process | narration only :: Result.
+! *It rained after I washed my car, so washing causes rain* is | post hoc | false dilemma | ad hominem | deduction :: Sequence is not cause.
+! Reasoning from many examples to a rule is | inductive | deductive | circular | ironic :: Up.
+! Commentary in an essay | explains why evidence matters | adds quotations | repeats the claim | lists sources :: Link.
+#
+^ I can analyze style and tone.
+- **Tone**: attitude toward the subject: *reverent, scornful, wistful, wry*. Made by **diction, syntax, imagery, detail, figurative language**.
+- **Connotation** carries judgment: *thrifty* vs. *stingy*. **Irony**: gap between said and meant.
+- A **shift** in tone often marks the turn of the argument.
+- Avoid saying *the writer uses diction*, since every writer does. Name the kind, as in *military diction*, quote a word or two, and say what attitude it builds and why the audience would care.
+> "a parade of excuses" => **mocking** tone
+~ tone = the writer's attitude toward the subject or audience
+~ connotation = the feelings a word carries beyond its meaning
+? Which word has the most negative connotation? | Scheme | Plan | Idea | Proposal :: Dishonest.
+? *What lovely weather*, said in a storm, is | irony | metaphor | anaphora | understated fact :: Opposite.
+! A set of short sentences in a tense scene tends to | speed the pace and add urgency | slow the reader | sound formal | confuse :: Syntax.
+! Which describes a tone? | Resigned | Alliterative | Chronological | Third person :: Attitude.
+! A word like *but* or *yet* in the middle of a passage often signals | a shift | the end | a source | a fallacy :: Turn.
+@ap AP English Language and Composition > Argument essay | Build your own case on a debatable issue.
+#
+^ I can take a position.
+- **Prompt**: read the quotation or idea, find the exact question, decide: **defend, challenge or qualify**.
+- Brainstorm evidence for **both** sides for three minutes; choose the side you can support best, not the one you think the reader wants.
+- **Qualify**: agree in some cases, not in others.
+- There is no correct opinion. Readers score how well you argue. A position with conditions, such as *competition helps skilled workers but harms beginners*, often leads to a richer essay than a plain yes or no.
+> How could you qualify "Failure teaches more than success"? => Agree, but **only when** people can afford to fail
+~ defend = to argue in support of a position
+~ qualify = to agree in part, with conditions
+? *To what extent* in a prompt invites you to | qualify | retell | list | define only :: Degree.
+? Best first step is to | work out exactly what is asked | write the first line | count words | pick big words :: Task.
+! You should choose the side for which you | have the strongest evidence | feel pressure | know a quotation only | have no doubt at all :: Support.
+! *Challenge* means to | argue against | support | define | summarize :: Oppose.
+! Essays are scored on | quality of argument | agreement with the reader | length alone | neat handwriting :: Rubric.
+#
+^ I can write a thesis.
+- **Defensible**: takes a position someone could dispute and answers the prompt. **1 point**.
+- **Not enough**: restating the prompt, a fact, *there are pros and cons*, only a topic.
+- **Model**: *Although A, B because C and D.*
+- A thesis can appear anywhere, but placing it at the end of the first paragraph helps both you and the reader. It may preview your reasons, but it does not have to list three points.
+> "Although solitude can harden into isolation, it is essential to creative work because it frees the mind from judgment." => **defensible**
+~ thesis = the main position of the essay
+~ defensible = able to be argued for with evidence
+? Which would earn the thesis point? | Boredom is valuable since it pushes people to invent | Boredom is a topic many discuss | This essay is about boredom | What is boredom? :: Position + reason.
+? *Technology has good and bad sides* fails because it | takes no position | is too short | is false | has no source :: Vague.
+! The *although* part of a thesis | shows that another view is recognized | is required | removes the claim | gives evidence :: Complexity.
+! A thesis must | respond to the prompt | contain three reasons | be a question | be in line one :: Answer.
+! *Napoleon ruled France* can't be a thesis as it is | a fact | an opinion | too narrow a claim to defend | a quotation :: No dispute.
+#
+^ I can use evidence and commentary.
+- **Sources of evidence**: history, current events, reading, science, personal experience. **Specific**: names, dates, details.
+- **Row B** (0–4): best scores need specific evidence for **every** claim and consistent **explanation**.
+- **Because → this shows → therefore**: two sentences of commentary for each piece of evidence.
+- Two examples explored in depth beat five that are only mentioned. If a reader could ask *so what?* after your example, you still need commentary linking it to the thesis.
+> Rosa Parks trained at Highlander before the boycott => shows that courage is **prepared**, not sudden
+~ commentary = your explanation of how evidence supports the claim
+~ specific evidence = named, detailed examples
+? Which evidence is most specific? | The 1963 march drew about 250,000 people | People protest | Many marched once | History shows it :: Details.
+? After giving an example you should next | explain how it proves your point | give another at once | end | restate the prompt :: Commentary.
+! Row B of the rubric is worth up to | 4 points | 1 | 6 | 9 :: Most.
+! Personal experience is | acceptable when it is relevant and explained | never allowed | always best | worth no points :: Valid.
+! A weak sign in commentary is | repeating the example in new words | linking to the thesis | giving a reason | naming an effect :: Paraphrase.
+#
+^ I can answer counterarguments.
+- **Concede** (admit what is true), **rebut** (show it is wrong or weaker), **refute** (prove false).
+- Choose the **strongest** objection, state it fairly, then turn: *Granted… yet…*
+- Place it where it helps: early to clear the ground, or late before the ending.
+- A straw man, an opponent's view made foolish, harms your credibility. A fair concession shows that you understand the complexity of the issue, which can support the sophistication point.
+> "Granted, tests are efficient; yet efficiency is not learning." => **concession + rebuttal**
+~ concession = admitting that part of the other side is right
+~ straw man = a weak, false version of the other side's view
+? The word *granted* usually begins | a concession | a rebuttal | a thesis | a citation :: Admit.
+? Which objection should you answer? | The strongest one | The silliest | None | All in one line :: Credible.
+! Misstating an opponent's view to beat it easily is | a straw man | a concession | a qualifier | induction :: Fallacy.
+! After conceding, a writer must | explain why the main claim still holds | change sides | stop | cite a law :: Turn.
+! Including a counterargument mainly improves | credibility and depth | length | grammar | speed :: Ethos.
+#
+^ I can build a line of reasoning.
+- **Topic sentences** state claims, each a step toward the thesis; order them on purpose: cause → effect, small → large, weak → strong.
+- **Test**: read only the thesis and topic sentences; they should make a small argument.
+- Transitions show logic: *therefore, however, this same pattern*.
+- Many essays are lists: example one, example two, example three. To make reasoning, let each paragraph answer a question raised by the last one, such as why, for whom, or at what cost.
+> 1 Fear stops risk → 2 risk drives discovery → 3 so fear slows progress => **chain**
+~ topic sentence = the claim that controls a paragraph
+~ coherence = ideas connect in clear order
+? A paragraph should be organized by | a claim | an example's name only | page numbers | a quotation :: Lead.
+? Which transition shows contrast? | However | Therefore | Similarly | In addition :: Turn.
+! The quickest check of your reasoning is to read | the thesis and topic sentences | the ending only | the longest words | the prompt :: Skeleton.
+! Three unrelated examples in three paragraphs lack | a line of reasoning | evidence | a title | verbs :: Connection.
+! A good conclusion | shows why the argument matters more widely | repeats the opening word for word | adds a new proof | apologizes :: Extend.
+@ap AP English Language and Composition > Synthesis essay | Use several sources to support your own view.
+#
+^ I can read sources for synthesis.
+- **Format**: 15 minutes of reading, **6 or 7 sources**, one or more visual; use **at least 3**.
+- For each, note: **claim, evidence, bias, how it could help or challenge me**. Mark one useful quotation.
+- **Visuals**: title, units, trend, source, what is missing.
+- Read the prompt before the sources, so you can sort as you read: for, against, or mixed. Consider who made each source and what they gain, but use that in your reasoning rather than simply rejecting it.
+> Source C from a phone company on screen time => note **interest**
+~ synthesis = joining sources to make your own argument
+~ bias = a leaning that affects how facts are presented
+? You must cite at least how many sources? | 3 | 1 | 6 | 7 :: Rubric.
+? While reading, the most useful note is | how a source fits your argument | its length | its font | every fact :: Purpose.
+! For a graph, check first | the title, axes and units | the colors | the author's age | the paper :: Read.
+! A source against your view should be | used and answered | ignored | hidden | misquoted :: Counter.
+! Reading the prompt first lets you | sort sources by position | skip them | write less | choose the longest :: Focus.
+#
+^ I can join the conversation.
+- **Your argument leads**; sources support. Think of a table where you speak, then invite others: Source A agrees, Source D objects, you decide.
+- **Put sources together** in one paragraph: *While A stresses cost, E's data show…*
+- Build paragraphs around **your claims**, not around sources.
+- If a paragraph begins *Source B says*, you are probably reporting. Begin with your own idea, bring in two sources that speak to it, and end by explaining what follows from putting them side by side.
+> "Libraries survive by changing (Source B), and the visitor data in Source E prove it." => sources in **conversation**
+~ corroborate = to support with another source
+~ perspective = a point of view shaped by background
+? Best way to begin a body paragraph is with | your own claim | a quotation | *Source A says* | a statistic alone :: Lead.
+? Two sources that disagree in one paragraph let you | weigh them and explain your view | confuse the reader | skip commentary | drop the thesis :: Synthesis.
+! An essay with one source per paragraph often | reports instead of argues | scores highest | has too many claims | lacks quotations :: List.
+! *Corroborates* means | supports | copies | attacks | ignores :: Confirms.
+! In synthesis the thesis is | the student's position | taken from Source A | a summary | a list of sources :: Own.
+#
+^ I can cite sources.
+- **Cite each use**: quotation, paraphrase, data: *(Source A)* or *(Garcia)* or *According to Garcia*.
+- **Blend** short quotations into your sentence. Quote striking words, paraphrase facts.
+- Change quotations only with brackets or ellipses, and keep the meaning.
+- A quotation cannot stand alone as a sentence. Introduce it, weave it in, cite it, and then explain it. Even an idea put wholly in your own words needs a citation.
+> The city calls parks "green lungs" (Source D) => **blended**
+~ paraphrase = to restate in your own words
+~ attribution = naming the source of an idea
+? Paraphrased ideas need | a citation | quotation marks | nothing | a footnote only :: Credit.
+? Which is best blended? | Critics fear a "quiet loss" of skills (Source B). | "Quiet loss." (Source B) | Source B: quiet loss. | Quiet loss, he says it. :: Woven.
+! Brackets in a quotation show | a word that you changed or added | an error by you | emphasis | a source letter :: Clarity.
+! Leaving out *not* from a quotation is | dishonest | allowed | a paraphrase | an ellipsis :: Meaning.
+! You should quote exactly when | the wording itself matters | a fact is plain | you need length | unsure :: Words.
+#
+^ I can avoid summary.
+- **Summary** says what a source says; **analysis** says why it matters to your claim.
+- **Test**: cover the citation; does the sentence still push your argument?
+- Follow each source with your own reasoning: *this suggests, the figure ignores, if so then*.
+- The readers have the sources in front of them, so retelling wastes time. Aim for at least as many words of your own explanation as of source material in each paragraph.
+> "Source F shows use fell 12%." + "The fall began before the new rule, so the rule can't be the cause." => **analysis** added
+~ summary = a short retelling of main points
+~ analysis = explaining how and why
+? Which sentence is analysis? | The drop suggests cost matters more than taste | Source A is about cost | The graph has bars | The author is a doctor :: Meaning.
+? Too much summary leaves the rubric's ___ points low. | evidence and commentary | thesis | spelling | title :: Row B.
+! A useful question after each source is | *So what does this prove for my claim?* | *How long is it?* | *Who else read it?* | *Is it blue?* :: So what.
+! A paragraph with four quotations and one line of your own is | unbalanced | ideal | sophisticated | a counterargument :: Voice.
+! Readers do not need a full retelling because | they know the sources | time is endless | it is banned | sources are false :: Shared.
+@ap AP English Language and Composition > Rhetorical analysis essay | Explain how a writer's choices serve a purpose.
+#
+^ I can find exigence, audience and purpose.
+- The short introduction above the passage gives **who, when, where, to whom**. Use it.
+- **Purpose** often double: a eulogy honors the dead **and** calls the living to act.
+- What does the audience already believe? What stands in the way?
+- Write a sentence before planning: *Speaking to grieving miners' families, X seeks to turn sorrow into support for safety laws.* Then each paragraph can show how a choice moves that audience toward that goal.
+> Letter to a proud but hesitant general => needs **respect + push**
+~ purpose = what the writer hopes to achieve
+~ occasion = the event or time when a text is given
+? The best place to find the situation quickly is | the introductory note | the last word | the scoring guide | the longest paragraph :: Given.
+? A graduation speech that criticizes graduates' comfort probably aims to | challenge them to act | insult only | end the day | sell books :: Purpose.
+! An audience hostile to the speaker makes ___ likely early on. | shared ground | threats | jargon | silence :: Win trust.
+! Purpose is best written with | a strong verb: *to persuade, to unsettle* | a noun list | a date | a quotation :: Do.
+! Knowing the date of a speech helps since | events shape what the audience feels | dates score points | it shows age | style is dated :: Context.
+#
+^ I can name rhetorical choices.
+- **Choices, not only devices**: opens with a story, repeats a word, compares, asks, contrasts, addresses *you*, lists, shifts tone.
+- **Appeals**: **ethos** (character), **logos** (reason), **pathos** (emotion). **Devices**: **anaphora**, **antithesis**, **juxtaposition**, **parallelism**, **allusion**, rhetorical question.
+- Use **verbs**: *evokes, concedes, contrasts, warns*.
+- Naming rare terms earns nothing by itself. *Repeats 'we' to bind listeners into one group* is worth more than *uses anaphora* with no reason. Choose two or three choices that matter most.
+> "Ask not what your country can do for you…" => **antithesis**
+~ anaphora = repeating words at the start of clauses
+~ juxtaposition = placing unlike things side by side
+? *We shall fight on the beaches, we shall fight on the landing grounds* uses | anaphora | irony | allusion | understatement :: Repeat start.
+? A scientist who mentions 20 years of research builds | ethos | pathos | antithesis | irony :: Trust.
+! Referring to the good Samaritan is | an allusion | a statistic | anaphora | a concession :: Bible.
+! Which phrase shows a choice and its function? | Contrasts past poverty with present waste to shame the reader | Uses good words | Has imagery | Is long :: Why.
+! A picture of a hungry child in words appeals mainly to | pathos | logos | ethos | syntax :: Feeling.
+#
+^ I can explain effects.
+- **Formula**: choice → words from text → **effect on this audience** → link to purpose.
+- **Empty effects**: *makes it flow, grabs attention, paints a picture*. Ask: attention to **what**, and why for them?
+- Two *because* statements deepen it.
+- Move from the text outward: what does the phrase suggest, what would these listeners feel or realize, and how does that help the speaker's goal? If your sentence would fit any speech, it is too general.
+> Why might a speaker say "your sons" and not "the troops"? => Parents feel each loss as **their own**, so they are more ready to back peace
+~ effect = what a choice does to the audience's thinking or feeling
+~ function = the job a choice performs in the text
+? Which effect is explained best? | The nautical images remind sailors of shared danger, making unity seem natural | It makes readers interested | It flows | It is descriptive :: Specific.
+? *Grabs the reader's attention* is weak as it | fits any text | is false | is too long | names the audience :: Generic.
+! After quoting a phrase, the next move is to | explain what it suggests and does | quote more | name a device only | count words :: Commentary.
+! Good analysis keeps returning to | the purpose and audience | the author's childhood | your opinion of the topic | the title :: Goal.
+! Saying *you agree with the speaker* is | not rhetorical analysis | required | worth 4 points | an effect :: Different task.
+#
+^ I can write the analysis essay.
+- **Thesis**: names the choices **and** the purpose: *By opening with loss and then listing small victories, she urges weary volunteers to go on.*
+- **Order**: follow the passage's movement: beginning, turn, end.
+- Each paragraph: claim about a choice, 2–3 short quotations, commentary, link.
+- **Sophistication** can come from explaining tensions or why the choices suit that moment in history. Working through the passage in order also helps you to notice shifts and keeps you from hunting for devices.
+> Plan: opening story → shift to data → final call => **three paragraphs**
+~ sophistication = insight into complexity, shown throughout
+~ shift = a change in tone, focus or method
+? A thesis for this essay should mention | the writer's choices and purpose | your view on the issue | the score | all devices :: How + why.
+? A natural way to organize the essay is by | the passage's sections | ethos, pathos, logos always | alphabet | sentence length :: Movement.
+! How long should most quotations be? | A few words to one line | A paragraph | Half a page | None at all :: Blend.
+! If time is short, it is best to | develop two choices well | mention ten | skip commentary | copy the passage :: Depth.
+! Which shows sophistication? | Explaining how praise also hides a warning | Using long words | Adding a quotation mark | Praising the author :: Tension.
+@ap AP English Language and Composition > Style and revision | Make sentences clear, varied and right for the reader.
+#
+^ I can vary sentences.
+- **Simple, compound, complex, compound-complex**. **Periodic** (main idea last: suspense); **cumulative** (main idea first, then details).
+- Mix long and short; a short sentence after long ones **stresses**.
+- Change openings: phrase, clause, subject.
+- **Coordination** treats ideas as equal, **subordination** ranks them. Put the more important idea in the main clause: compare *Although it was late, we won* with *Although we won, it was late*.
+> "In spite of rain, fear and hunger, they marched." => **periodic**
+~ periodic sentence = one that keeps its main clause until the end
+~ subordination = making one idea depend on another
+? A short sentence after three long ones gives | emphasis | confusion | an error | a list :: Punch.
+? *Because she trained, she won* is | complex | simple | compound | a fragment :: Dependent + independent.
+! In *Although the plan is costly, it saves lives*, the stress falls on | saving lives | cost | the word although | neither :: Main clause.
+! A cumulative sentence begins with | the main clause | a question | details | a quotation :: Then adds.
+! Which joins two equal ideas? | The sun set, and the crowd left | When the sun set, the crowd left | Leaving at sunset | The sunset crowd :: Coordination.
+#
+^ I can control diction and syntax.
+- **Diction**: concrete over vague, exact verbs, cut waste (*due to the fact that* → *because*). Match **register** to audience.
+- **Syntax**: **parallel** form, active voice, clear pronouns, no **dangling modifier** or **comma splice**.
+- **Punctuation**: semicolon joins complete sentences; colon introduces; dash stresses.
+- Passive voice is not wrong when the doer is unknown or unimportant. Choose it for a reason. Reading your sentences aloud is the fastest way to hear a clumsy one.
+> "Running late, the bus left me." => **dangling modifier**
+~ register = level of formality
+~ parallelism = matching grammatical form
+? Correct the splice *It rained, we stayed*: | It rained; we stayed | It rained we stayed | It rained, stayed | Rained; stayed :: Semicolon.
+? Which is parallel? | To read, to think, and to write | To read, thinking, and wrote | Reading, to think, write | Read, thinking and to write :: Same form.
+! Most concise: | Because it rained | Due to the fact that it rained | In light of the rain that fell | As a result of it being rainy :: Cut.
+! A colon should follow | a complete statement | any verb | *such as* | a comma :: Introduce.
+! Which pronoun is unclear? *When Ana met Eva, she smiled.* | she | Ana | Eva | when :: Two possible.
+#
+^ I can use transitions.
+- Show **relationship**: add (*moreover*), contrast (*yet*), cause (*hence*), example (*for instance*), concede (*admittedly*), time.
+- Stronger: **echo a key word** or idea from the last paragraph: *This same impatience…*
+- The wrong transition breaks logic.
+- Before choosing a word, say in your head how the second idea relates to the first. If *however* and *therefore* seem equally possible, the logic itself is not clear yet, and that needs fixing first.
+> "The law failed. ___, it changed minds." => **Nevertheless**
+~ transition = a word or phrase linking ideas
+~ cohesion = sentences connect smoothly
+? *Prices rose; ___, sales fell.* | consequently | for instance | similarly | meanwhile, by contrast :: Cause.
+? Which introduces an example? | For instance | Nonetheless | Thus | Conversely :: Case.
+! Repeating a key idea at the start of a new paragraph | links the paragraphs | is an error | ends the essay | hides the claim :: Echo.
+! *Likewise* shows | similarity | contrast | result | time :: Same.
+! *She studied hard. However, she passed.* The transition is wrong since the ideas | are cause and effect | contrast | are unrelated | repeat :: Therefore.
+#
+^ I can revise drafts in multiple-choice questions.
+- **Writing questions**: you read a student draft and choose the best change: thesis, evidence, transition, sentence joining, deleting, placing.
+- Look at the **stated goal** in the question: *to best support the claim in sentence 3*.
+- Read a sentence before and after.
+- All four choices may be correct English, so the right one is the one that does the job asked. Remove those that repeat, drift off topic or clash with the writer's position.
+> "Which evidence best supports the claim about cost?" => pick the one with **cost data**
+~ revision = changing content and structure to improve meaning
+~ relevance = connection to the point being made
+? A sentence that is true but off topic should be | deleted | moved to the start | made longer | quoted :: Focus.
+? To choose a transition you must read | the sentences on both sides | only the choices | the title | the last line :: Relation.
+! Best way to answer *most effective thesis for this draft* is to check | what the body paragraphs prove | which is longest | which has a quotation | the first word :: Match.
+! When all choices are grammatical, decide by | the purpose named in the question | length | sound | order :: Job.
+! Combining two sentences is best when it | shows how the ideas relate | adds words | hides one idea | makes a splice :: Logic.
+@ap AP English Language and Composition > Exam strategy for AP Lang | Know the test, use the time, collect the points.
+#
+^ I can describe the exam.
+- **Section I**: **45 questions, 60 minutes, 45%**: reading and writing passages. **Section II**: **3 essays, 2 h 15 min** (15 to read), **55%**: synthesis, rhetorical analysis, argument.
+- Each essay **6 points**.
+- Online in the testing app; no penalty for wrong answers, so answer all.
+- Each essay counts equally, so do not spend most of your time on a favorite. You may write them in any order. Check the College Board site for the current format, as details can change.
+> 60 minutes ÷ 45 questions => about **80 seconds** each
+~ free response = the essay part of the exam
+~ stimulus = the passage or source a question is based on
+?n How many essay points are there in all? | 18 | points | 0 :: 3 × 6 = 18
+? If unsure of an answer you should | guess after removing wrong choices | leave it blank | stop | write a note :: No penalty.
+! The essays make up ___ of the score. | 55% | 45% | 33% | 75% :: More.
+! The extra 15 minutes are meant for | reading the synthesis sources | a break | multiple choice | checking spelling :: Read.
+! The three essays are weighted | equally | by length | by order | by topic :: Same.
+#
+^ I can handle multiple-choice passages.
+- **Reading (about half)**: purpose, claim, function, tone, reasoning. **Writing**: revise a draft.
+- Read the passage once with a pencil idea of each paragraph; then the questions; **return to lines**.
+- Traps: too broad, too strong (*always*), half right, true but not asked.
+- For *function* questions, finish the phrase *in order to*. Predict an answer before you look at the choices, because well-written wrong ones are designed to sound good.
+> "Lines 12–15 primarily serve to…" => say what they **do**
+~ function = the job a part does
+~ distractor = a wrong choice that looks attractive
+? A choice that is true in the world but not in the passage is | wrong | right | half credit | best :: Evidence.
+? Before reading the options, it helps to | predict an answer | guess B | skip | count lines :: Anchor.
+! For a question on line 20 you should read | a few lines around it | only line 20 | the title | the whole test :: Context.
+! Words such as *never* in a choice are often | too strong | correct | about tone | required :: Extreme.
+! A difficult passage should be | left for later and returned to | read five times first | skipped for good | copied :: Time.
+#
+^ I can time the essays.
+- **135 minutes**: read 15, then about **40 each**: plan 5–8, write 28–30, check 2–3.
+- **Order**: start with your strongest; many begin with synthesis while the sources are fresh.
+- Behind? Write a thesis and one full paragraph rather than nothing.
+- Set a clock limit for each essay and move on when it ends. The first few points of a new essay are easier to win than the last point of an old one.
+> You have 40 minutes, plan for 7 and write for 30. How long is left to check? => **3 minutes**
+~ pacing = using time evenly
+~ outline = a short plan of claims and evidence
+?n If reading takes 15 of 135 minutes and the rest is shared equally, how many minutes has each essay? | 40 | minutes | 0 :: (135 − 15) ÷ 3 = 40
+? With 12 minutes left and one essay unwritten, write | a thesis and one developed paragraph | nothing | only a title | a long introduction :: Points.
+! Planning before writing usually | saves time and improves order | wastes time | lowers scores | replaces evidence :: Outline.
+! The last minutes are best used for | fixing unclear sentences | rewriting everything | adding decoration | counting words :: Polish.
+! An introduction should be | short, with the thesis | half the essay | a history of the topic | a quotation only :: Quick.
+#
+^ I can use the rubric.
+- **Row A Thesis 0–1**; **Row B Evidence and commentary 0–4**; **Row C Sophistication 0–1**.
+- **Row B**: 2 = some evidence, thin explanation; 3 = clear reasoning with a few gaps; 4 = specific evidence and commentary **throughout**.
+- **Row C** must be sustained: tension, wider context, strong style.
+- Score your own practice essays by row, then work on the lowest. Most students gain fastest in Row B by adding *because* and *this matters since* after evidence. Small errors in grammar are forgiven.
+> Thesis yes, uneven commentary (3), no Row C => **4 of 6**
+~ rubric = the scoring guide
+~ sustained = present throughout, not in one line
+?n An essay earns the thesis point, 3 for evidence and commentary and the sophistication point. What is its score? | 5 | points | 0 :: 1 + 3 + 1 = 5
+? Moving from 3 to 4 in Row B needs | consistent explanation of evidence | more quotations | longer words | a new thesis :: Commentary.
+! Row C can't be earned by | one fancy sentence | a sustained look at tension | wider context | vivid, consistent style :: Not a phrase.
+! A first draft with some spelling errors will | still score well if the argument is clear | get zero | lose half | be rejected :: Draft.
+! The fastest way to improve is to | compare your essays with scored samples | read the prompt twice | write faster only | learn rare words :: Models.
+@ap AP English Literature and Composition > Short fiction | Read short stories closely, detail by detail.
+#
+^ I can analyze character.
+- **Shown by** speech, acts, thoughts, looks, what others say. **Direct** vs. **indirect** characterization.
+- **Motive**, **values**, **contradictions**. **Foil**: contrast that shows traits. **Dynamic** vs. **static**.
+- A change, or a failure to change, points to meaning.
+- Do not only list traits. Ask what a detail suggests about what the character wants or hides. A gap between what someone says and does is usually the most useful evidence in a story.
+> Says "I don't mind" while folding the letter smaller and smaller => **hidden hurt**
+~ foil = a character who contrasts with another
+~ indirect characterization = showing traits through actions and words
+? *He was stingy* is | direct characterization | indirect | a foil | dialogue :: Told.
+? A cheerful brother beside a bitter one serves as a | foil | narrator | symbol only | setting :: Contrast.
+! The most telling evidence of character is often | a conflict between words and actions | hair color | name length | page count :: Gap.
+! A character who learns nothing by the end is | static | dynamic | round always | a foil :: Same.
+! To explain motive, ask | what does the character want or fear? | what is the plot? | who wrote it? | how long is it? :: Desire.
+#
+^ I can analyze setting.
+- **Time, place, social world**: class, customs. Creates **mood**, limits choices, may act as **symbol** or opponent.
+- **Contrast** of places shows contrast of values (city/farm, inside/outside).
+- Relationship between a character and a place reveals character.
+- Ask why the scene happens here and not somewhere else. A locked garden, a train or a kitchen at dawn each allows some actions and forbids others, and authors choose with that in mind.
+> She keeps the curtains closed all summer => **shutting out change**
+~ setting = the time, place and social surroundings of a story
+~ atmosphere = the feeling a scene creates
+? A story set in a town where all know each other's business may stress | social pressure | freedom | speed | science :: World.
+? Fog that hides the road as a man lies to his wife likely | reflects his dishonesty or confusion | fills space | gives facts | shows summer :: Mood.
+! Moving from a crowded flat to an open field might signal | a sense of freedom | the climax always | bad editing | a new narrator :: Contrast.
+! Social setting includes | class rules and customs | weather only | the font | syllables :: Society.
+! *Atmosphere* is closest in meaning to | mood | plot | theme | dialogue :: Feeling.
+#
+^ I can analyze plot structure.
+- **Exposition, rising action, climax, falling action, resolution**. Many modern stories stop without resolution.
+- **Order**: *in medias res*, **flashback**, **foreshadowing**, frame; **pace**. **Conflict**: inner or outer.
+- **Epiphany**: sudden insight. Repetition and contrast of scenes.
+- Explain the effect of order: why does the writer let us learn this now? Holding back a fact builds suspense, while giving it early lets us watch a character who does not know it.
+> Opens at the funeral, then goes back => we read each joke **knowing** the end
+~ epiphany = a sudden moment of understanding
+~ in medias res = starting in the middle of the action
+? Reader knows of the trap but the hero does not: | dramatic irony | flashback | epiphany | resolution :: Knowledge gap.
+? An ending that leaves the outcome open may suggest | that the problem has no easy answer | a missing page | a lazy writer | a happy life :: Meaning.
+! A gun mentioned early and fired late is | foreshadowing | flashback | a foil | exposition only :: Hint.
+! Slowing the pace at a key moment makes readers | notice and feel its weight | skip it | forget | laugh always :: Stress.
+! A clash between duty and love in one mind is ___ conflict. | internal | external | social | natural :: Self.
+#
+^ I can analyze narrator and perspective.
+- **First person**, **third limited**, **third omniscient**, objective, second. **Unreliable**: bias, youth, guilt, madness.
+- **Distance**: close or far; **free indirect discourse**: narrator's voice takes on the character's thoughts.
+- **Stream of consciousness**. Tone toward characters.
+- Ask what this narrator cannot or will not tell us. *Point of view* names the position, *perspective* the attitudes that color it. A child who reports a quarrel without understanding it makes the reader do the work.
+> "I am perfectly calm. Why do you say that I am mad?" => **unreliable**
+~ unreliable narrator = one whose account we should doubt
+~ free indirect discourse = third person that slips into a character's voice
+? A narrator who knows all characters' thoughts is | omniscient | limited | first person | objective :: All.
+? *She would go. Of course she would; what a fool he was!* is | free indirect discourse | dialogue | objective | second person :: Blend.
+! Doubt about a narrator may arise from | contradictions in the story told | short chapters | past tense | many characters :: Clues.
+! First person limits the reader to | what one character knows | all truth | facts only | the author's view :: One mind.
+! Perspective differs from point of view because it includes | background and attitudes | pronouns only | page order | verbs :: Lens.
+#
+^ I can interpret figurative language.
+- **Simile, metaphor, personification, symbol, imagery, allusion**. Ask: what qualities pass from one thing to the other?
+- **Pattern** beats single use: water images again and again.
+- **Diction** and repetition; **juxtaposition**.
+- Explain both halves of a comparison. *Her voice was a drawer closing* gives not only sound but privacy, order and an ending. Then connect that to the character or theme.
+> "His apologies were small coins." => cheap, **counted out**
+~ symbol = a thing that stands for more than itself
+~ motif = a repeated image or idea
+? Comparing a marriage to a *well-kept museum* suggests that it is | orderly but lifeless | exciting | new | noisy :: Transfer.
+? A broken clock that appears in four scenes is a | motif | simile | foil | climax :: Repeat.
+! When an object is a symbol, it | is still a real object in the story | must be explained by the author | has one fixed meaning | is unreal :: Both.
+! The strongest comment on imagery | explains what it suggests and why here | names the sense only | says it is vivid | counts it :: Function.
+! *The house held its breath* is | personification | simile | allusion | hyperbole only :: Human act.
+@ap AP English Literature and Composition > Poetry | Hear how a poem works, then say what it means.
+#
+^ I can find speaker and structure.
+- **Speaker** ≠ poet. Who speaks, to whom, when, why? **Apostrophe**: addressing something absent.
+- **Structure**: **stanzas, line breaks, enjambment, caesura, shift (volta)**. **Forms**: Shakespearean sonnet (3 quatrains + couplet), Petrarchan (octave + sestet), villanelle, ode, elegy, free verse.
+- Look at the first line, the turn and the last line.
+- Paraphrase sentence by sentence before you analyze, following the punctuation rather than the line ends. Then mark where the speaker's feeling or thinking changes, since most of the meaning is close to that point.
+> *But*, *yet*, a new stanza or tense => **shift**
+~ volta = the turn in a poem's thought or feeling
+~ enjambment = a sentence running over the line end
+? The final couplet of a Shakespearean sonnet often | sums up or turns the idea | starts the topic | is unrhymed | lists names :: Ending.
+? *O Death, be not proud* uses | apostrophe | simile | enjambment | dialect :: Address.
+! A pause in the middle of a line is a | caesura | volta | couplet | foot :: Break.
+! Enjambment can | create surprise or rush | stop the reader | add rhyme | change the speaker :: Flow.
+! The speaker of a poem about being ninety is | not necessarily the poet | the poet always | the reader | a critic :: Voice.
+#
+^ I can analyze imagery and comparison.
+- **Imagery** for any sense. **Extended metaphor** through a poem; **conceit**: surprising, clever comparison. **Metonymy, synecdoche**, **hyperbole**, **paradox**, **oxymoron**.
+- Notice **what kind** of images gather: machines, harvest, war.
+- What is compared, what is shared, what does not fit?
+- When images change, say from warm to cold, the attitude is changing too. Trace the change rather than treating each picture alone, and use it to show development in the poem.
+> Lovers = two legs of a compass (Donne) => **conceit**
+~ conceit = a long, unusual comparison
+~ paradox = a statement that seems to contradict itself but holds truth
+? *All hands on deck* uses | synecdoche | oxymoron | apostrophe | paradox :: Part for whole.
+? *Parting is such sweet sorrow* contains an | oxymoron | allusion | synecdoche | elegy :: Opposites.
+! A poem that treats grief as a house guest for 20 lines has an | extended metaphor | understatement | internal rhyme | ode :: Sustained.
+! *The child is father of the man* is a | paradox | simile | pun only | cliché :: Truth.
+! Images of rust, dust and closed doors together suggest | decay | hope | speed | youth :: Cluster.
+#
+^ I can explain sound and form.
+- **Meter**: iambic pentameter (da-DUM ×5), trochee, anapest. **Rhyme**: end, internal, **slant**. **Alliteration, assonance, consonance, onomatopoeia**.
+- Harsh sounds (k, t, g) vs. soft (l, m, s).
+- A break in pattern draws attention.
+- Never say that sound *makes it flow*. Link it to sense: heavy stresses can slow a line about labor, while a slant rhyme can leave a poem about loss sounding unfinished. Mention form only when you can explain its effect.
+> "The sea beat, beat, beat" => **stresses** copy the waves
+~ slant rhyme = an imperfect rhyme, such as *home* and *come*
+~ meter = a regular pattern of stressed syllables
+? How many syllables are in a line of iambic pentameter? | 10 | 5 | 8 | 12 :: 5 feet.
+? *The moan of doves in immemorial elms* has repeated soft m sounds that | create a gentle, humming mood | sound like battle | speed up | show anger :: Sound.
+! A sudden short line after long ones | stresses its words | is an error | ends the rhyme | shows prose :: Break.
+! Rhyme of vowels only, as in *lake* and *fate*, is | assonance | alliteration | consonance | meter :: Vowel.
+! Free verse has | no regular meter or rhyme | no lines | no images | a fixed form :: Open.
+#
+^ I can handle ambiguity and symbols.
+- **Ambiguity**: more than one reading at once; strong poems invite it. Use *suggests, may, both… and*.
+- **Symbols** gain meaning from context: snow may be peace, death or forgetting.
+- **Tone** can be mixed: love with resentment.
+- The best essays do not solve a poem like a puzzle. They show how two meanings live together and why that tension matters. Always bring quoted words for each reading you suggest.
+> "I have been one acquainted with the night" => night = **loneliness and habit**
+~ ambiguity = having more than one possible meaning
+~ ambivalence = having mixed feelings
+? A road that *wanted wear* and yet was *worn about the same* shows a speaker who | contradicts himself | is lost at sea | hates walking | is happy only :: Frost.
+? A good way to write about ambiguity is | explain both readings with evidence | choose one and hide the other | say it is confusing | skip it :: Both.
+! In a poem a rose means | what the poem's context supports | always love | nothing | spring only :: Context.
+! A speaker who praises a father's hands and recalls fear of them is | ambivalent | neutral | unreliable by law | omniscient :: Mixed.
+! Which phrase shows careful interpretation? | *This may suggest* | *This proves forever* | *Everyone knows* | *The poet lies* :: Hedge.
+@ap AP English Literature and Composition > Longer fiction and drama | Follow people, objects and ideas through whole works.
+#
+^ I can analyze complex characters.
+- **Complexity**: mixed motives, contradictions, change over time, choices under pressure. **Tragic hero**: greatness, error (**hamartia**), fall, recognition (**anagnorisis**).
+- **Minor characters** as foils, witnesses, tempters.
+- **Relationships and power**: who speaks, who is silent.
+- Follow one character by asking three questions at the start, middle and end: what do they want, what do they believe, what do they fear? The differences become an argument about the whole work.
+> Macbeth fears what he does, and does it => **conflict** within
+~ hamartia = the error that leads to a tragic hero's fall
+~ anagnorisis = the moment of recognition
+? Oedipus learns who he is. This moment is | anagnorisis | hamartia | exposition | catharsis :: Recognition.
+? A character is complex when they | act from conflicting motives | appear often | are royal | are kind :: Mixed.
+! Horatio, calm beside Hamlet's turmoil, is a | foil | villain | chorus | narrator :: Contrast.
+! Silence of a servant in every scene may reveal | unequal power | poor writing | a happy home | a new act :: Who speaks.
+! Tracing change requires evidence from | several points in the work | the first page | the cover | one line :: Arc.
+#
+^ I can analyze conflict and structure.
+- **Conflicts** overlap: person vs. self, person, society, fate. Main conflict carries the values at stake.
+- **Drama**: acts, **soliloquy, aside, monologue**, stage directions, **dramatic irony**, subplot. **Novel**: chapters, parallel plots, time jumps, letters.
+- **Climax** and what stays unresolved.
+- When two plots run side by side, compare them: the subplot usually repeats the main question with a different answer. In plays, remember that action on stage is evidence as well as words.
+> Gloucester betrayed by a son, Lear by daughters => **parallel plots**
+~ soliloquy = a speech by a character alone, showing thoughts
+~ subplot = a secondary story line
+? An aside is heard by | the audience but not other characters | everyone | nobody | the enemy :: Private.
+? Letting the audience know a potion is poison before the character drinks makes | dramatic irony | a flashback | comedy always | resolution :: Know more.
+! A novel told in letters is | epistolary | episodic | tragic | in verse :: Letters.
+! The chief purpose of a subplot is often to | mirror or question the main plot | fill time | end the play | name characters :: Echo.
+! *Antigone vs. the law of Creon* is a conflict of the person with | society | nature | self only | machine :: State.
+#
+^ I can trace symbols and motifs.
+- **Motif**: repeats and changes: green light, hands, blindness, storms. **Symbol**: object plus idea.
+- Note **where** each appears, **who** is near, **what** has changed.
+- **Allusion** to myth or Bible adds a layer.
+- Meaning grows through return. Collect three moments for a motif, early, middle and late, and explain the development. That gives you a ready line of reasoning for an essay.
+> Blood on hands: fear → denial → sleepwalking => guilt **grows**
+~ archetype = a pattern of character or story found in many cultures
+~ allusion = an indirect reference to another work or event
+? In *Oedipus* blind Tiresias sees the truth. The motif of sight is | ironic | random | comic only | historical :: Reversal.
+? Best evidence for a motif is | several scenes across the work | one line | a critic's name | the title page :: Pattern.
+! A character named for a biblical betrayer uses | allusion | dialect | parody | meter :: Reference.
+! The meaning of a symbol may change when | the character's situation changes | the page turns | it is large | it is named :: Context.
+! *The journey* and *the wise old guide* are | archetypes | conceits | couplets | foils only :: Universal.
+#
+^ I can state themes and social values.
+- **Theme** = a complete idea about life, not one word: *Ambition* → *Ambition without limits destroys the bonds that give power meaning*.
+- **Social and historical** setting: class, gender, race, empire; does the work **support or question** them?
+- Avoid clichés and commands.
+- Build a theme from the ending: what does it cost the characters, and who is left? Then test it against the whole work. A strong theme allows for exceptions and does not simply praise or blame.
+> Turn the topic "tradition" in *Things Fall Apart* into a theme => Both rigid custom and foreign conquest can **destroy** a community
+~ theme = a work's message or insight about life
+~ social commentary = criticism of society through art
+? Which is a theme statement? | Loyalty can become a form of blindness | Loyalty | A dog's life | Be loyal :: Full idea.
+? A novel in which the poor pay for the rich characters' carelessness | criticizes class privilege | praises wealth | has no theme | is a comedy :: Gatsby.
+! *Never lie* is weak as a theme because it | is a command, not an insight | is too long | is false | has a verb :: Moral.
+! Studying the period of a work helps you to see | which values it accepts or challenges | who printed it | how to spell | the climax date :: Context.
+! Evidence for theme most often comes from | what choices lead to | the font | chapter count | the author's photo :: Consequence.
+@ap AP English Literature and Composition > Poetry analysis essay | Forty minutes from first reading to finished essay.
+#
+^ I can read the prompt.
+- **Question 1**: a poem and a task: *analyze how X uses literary elements to convey **complex** …*. Underline the **what** (attitude, relationship) and the word *complex*.
+- Read the note above the poem.
+- Read the poem **twice**: once for sense, once marking shifts, images, odd words.
+- Turn the prompt into a question and answer it in your own words before you write. *Complex* tells you to find at least two feelings or ideas that pull against each other.
+> "complex attitude toward the city" => **attraction + fear**
+~ prompt = the task you must answer
+~ complex = having several, often opposing, parts
+? The word *complex* asks you to find | tension or mixed feelings | hard words | a long poem | a trick :: Both.
+? The first reading should aim at | understanding who, what and when | counting rhymes | naming devices | writing :: Sense.
+! The prompt asks about the speaker's *relationship to the past*. The essay must focus on | that relationship | rhyme only | the poet's life | the present :: Task.
+! Useful things to mark are | shifts and repeated images | every noun | margins | commas only :: Pattern.
+! The note before the poem may give | date or needed context | the answer | a score | the theme :: Help.
+#
+^ I can write a defensible thesis for a poem.
+- **Answers how + what**: *Through images of machinery that soften into birdsong, the speaker moves from resentment to reluctant wonder.*
+- Offers an **interpretation**, not only devices: *The poet uses imagery, diction and tone* earns nothing.
+- Name **both sides** of the complexity.
+- The rubric wants an interpretation that can be argued. Test yours by asking whether another careful reader might disagree. If not, it is probably only a description.
+> Improve this thesis: "Uses similes to show love." => "By comparing love to debt, the speaker makes tenderness feel **owed**."
+~ interpretation = your reading of what the text means
+~ literary element = a part such as image, structure or speaker
+? Which thesis is strongest? | By shifting from *we* to *I*, the speaker turns a shared memory into private regret | The poem is about memory | The poet uses many devices | Memory is sad :: How + what.
+? Listing three devices with no meaning | does not earn the thesis point | earns full marks | is a sophisticated start | is required :: No claim.
+! A thesis about a complex attitude should mention | two connected feelings | one device | the poet's birth | the rhyme scheme :: Tension.
+! *The poem describes a garden* is | summary | interpretation | evidence | commentary :: Fact.
+! The thesis should appear | clearly, most often in the first paragraph | only at the end | as a question | twice in full :: Find it.
+#
+^ I can use evidence and commentary for poetry.
+- Quote **words and short phrases**; explain **connotation**, sound or position. Follow the poem's order.
+- **Sandwich**: claim, quotation, two sentences of *why it matters*.
+- Refer to *speaker*, use present tense.
+- Four quoted words with real explanation beat a whole copied stanza. Push each idea one step further: what does the word suggest, and what does that show about the attitude named in your thesis?
+> Comment on the phrase "stubborn light" => Light that will not leave suggests hope the speaker finds **unwelcome**
+~ connotation = ideas a word suggests
+~ textual evidence = quoted or described details from the text
+? Best size for most quotations from a poem is | a word or phrase | a stanza | the whole poem | none :: Focus.
+? The correct tense for writing about a poem is | present | past | future | any mix :: *The speaker says*.
+! After quoting *thin smile*, you might explain that *thin* suggests | forced or weak kindness | body weight only | happiness | speed :: Connote.
+! Organizing by the poem's movement helps you to | show development | avoid quotations | skip the thesis | write less :: Progress.
+! *This quotation shows imagery* is poor commentary because it | names without explaining | is too long | is wrong always | uses present tense :: So what.
+#
+^ I can aim for sophistication in poetry essays.
+- **Ways**: explore a **tension** throughout; place the poem in a **wider idea**; discuss **alternative readings**; write with a clear, vivid style.
+- Must run through the essay.
+- **Ending**: what does the poem finally suggest about people?
+- Aim for the thesis and Row B first, since they carry five of the six points. Sophistication usually comes by itself when you take the word *complex* seriously from the first line to the last.
+> "What seems a farewell is also a refusal to leave." => keeps **both** in view
+~ nuance = a small but important difference in meaning
+~ alternative reading = another reasonable interpretation
+? Row C is worth | 1 point | 4 points | 2 points | 6 points :: Small.
+? Which helps earn it? | Showing how two readings work together | Adding Latin words | Longer quotations | Telling the poet's life :: Tension.
+! One thoughtful sentence in the conclusion is | usually not enough for Row C | always enough | worth 2 | required :: Sustain.
+! The best way to end is to | widen the insight gained | copy the thesis | apologize for time | list devices :: Beyond.
+! If time is short, put effort first into | evidence and commentary | sophistication | the title | a second thesis :: 4 points.
+@ap AP English Literature and Composition > Prose analysis essay | Show how a passage of fiction creates its meaning.
+#
+^ I can close read a prose passage.
+- **Question 2**: 500–700 words from a novel or story. Mark **who sees, who wants what, where it turns**.
+- **First sentence and last sentence**: what changed?
+- Notice odd details, repeated words, sentence length, dialogue and silence.
+- Treat the passage as complete in itself; you need not know the book. After reading, write one sentence saying what happens on the surface and one saying what is really going on below it.
+> On the surface a family eats dinner, but the daughter refuses each dish. What lies below? => She is **testing** her freedom
+~ subtext = meaning below the spoken words
+~ close reading = careful study of small details
+? Comparing first and last sentences helps you to see | the movement of the passage | the page count | the author | grammar errors :: Change.
+? Subtext is | what is meant but not said | a footnote | the summary | the title :: Under.
+! If you have never read the novel, you should | rely on the passage given | guess its ending | skip the question | invent facts :: Enough.
+! A character who answers a question with another question may be | avoiding the truth | asleep | the narrator | reliable :: Notice.
+! Long flowing sentences that suddenly break into fragments may show | loss of control | peace | a new chapter | poor style :: Syntax.
+#
+^ I can choose literary elements that matter.
+- **Best for prose**: narration and perspective, characterization, setting, dialogue, imagery, syntax, irony, pacing.
+- Pick **2–3** that work **together** toward the complexity in the prompt.
+- Ask: if this choice were different, what would be lost?
+- Point of view is often the most fruitful element because it controls everything we learn. Do not begin with a device list; begin with an effect that struck you and then find what caused it.
+> We hear only his side of the call => **limited** view builds doubt
+~ narrative distance = how close the narrator is to a character's mind
+~ pacing = speed at which a story moves
+? Which question best tests a choice's importance? | What would change if it were different? | Is it rare? | Is it long? | Is it named in class? :: Function.
+? Dialogue full of interruptions suggests | tension or competition | calm | distance in time | a summary :: Rhythm.
+! It is better to discuss | two or three linked choices in depth | eight devices | one word | the author's other books :: Depth.
+! If the narrator mocks a proud host politely, the element is | irony | setting | flashback | allusion :: Tone.
+! Start your planning from | an effect or tension you noticed | a list of terms | the ending of the novel | the rubric's colors :: Reader.
+#
+^ I can build a line of reasoning for prose.
+- **Thesis** → each paragraph a **step**: first impression → crack → final view.
+- Topic sentences make claims about **meaning**: *Her politeness is a weapon*, not *The author uses dialogue*.
+- Link steps: *This early control makes her later silence more striking.*
+- Following the passage in order usually works better than one paragraph per device, as it lets you show how meaning builds. Make sure that the last paragraph goes further than the first.
+> P1 pride in the house → P2 unease at noise → P3 fear of losing it => **deepens**
+~ line of reasoning = claims that build on each other
+~ topic sentence = a paragraph's controlling claim
+? Which topic sentence is best? | The tidy room reveals her need for control | The author uses setting | There is a room | Next is setting :: Meaning.
+? Organizing by movement shows | development | devices only | page numbers | your opinion :: Build.
+! A final paragraph should | extend the interpretation | repeat paragraph one | add plot | define terms :: Further.
+! *This early control makes…* is a phrase that | connects steps of reasoning | quotes | cites | concedes :: Link.
+! If paragraphs could be put in any order, the essay lacks | a line of reasoning | evidence | length | a title :: Order.
+#
+^ I can write the essay in 40 minutes.
+- **10** read and plan, **26** write, **4** check. Thesis by minute 10.
+- **Plan**: thesis + 3 claims + 2 quotations each.
+- If stuck, describe a detail and ask *why this?*
+- A short introduction of two or three sentences saves time for commentary. Practice with a clock and with past prompts, which the College Board posts freely along with scored sample essays.
+> Minute 36, no conclusion => write **two sentences** that widen the idea
+~ time plan = set minutes for each stage
+~ sample essay = a scored student answer used for study
+?n Reading and planning take 10 minutes and checking takes 4 of 40. How many minutes are left for writing? | 26 | minutes | 0 :: 40 − 10 − 4 = 26
+? The introduction should mainly | give the thesis quickly | retell the story | praise the author | define fiction :: Short.
+! A useful plan includes | claims with chosen quotations | full sentences for all | only devices | the ending first :: Map.
+! When stuck, the best question is | *Why this detail, here?* | *Is it over?* | *What is my grade?* | *Who is next?* :: Curious.
+! Past prompts with scored essays help you to | see what earns each point | learn the coming prompt | copy text | skip reading :: Models.
+@ap AP English Literature and Composition > Literary argument essay | Use a whole work you know to argue an interpretation.
+#
+^ I can choose a work.
+- **Question 3**: an idea plus a list of works; you may choose **any work of literary merit** that fits.
+- Prepare **3–4** works well: a play, a novel from before 1900, a modern one, one by a writer from another culture.
+- Pick for **fit and memory**, not fame.
+- For each prepared work, keep one page: main characters, key scenes, symbols, five short quotations and two themes. A work that you understand deeply can answer many different prompts.
+> Prompt: "a character who keeps a secret" => *The Scarlet Letter*, *Fences*
+~ literary merit = quality and depth worth study
+~ repertoire = the works you are ready to write about
+? If your work is not on the list you may | still use it if it fits | not use it | lose a point | ask first :: Suggestions.
+? Which is the best choice? | A novel you know in detail | A famous one you skimmed | A film | A summary :: Memory.
+! A review page for each work should include | scenes, symbols and themes | the price | only plot | cover art :: Ready.
+! Preparing varied works helps because | prompts differ | lists repeat | graders like length | it is required :: Fit.
+! A poem of ten lines is a poor choice since the task needs | a longer work of fiction or drama | rhyme | a list | a film :: Whole.
+#
+^ I can make an interpretation of the whole work.
+- The prompt asks how an element **contributes to the meaning of the work as a whole**. Answer both parts.
+- **Thesis**: *In Beloved, the house's haunting shows that the past must be faced in company, not alone.*
+- Move from **element → meaning**.
+- The phrase *work as a whole* is where many essays fail: they discuss a scene but never say what it reveals about the larger idea. End every paragraph by returning to that idea.
+> How might a hidden letter lead to the meaning of a whole novel? => It shows a society that values looks over **truth**
+~ meaning of the work as a whole = the central idea that the entire work supports
+~ interpretation = an arguable reading
+? Which part do students most often forget? | The meaning of the whole work | The title | The character's name | The setting :: Link.
+? *Nora leaves her home* is plot; *her leaving shows that a self must be made before a marriage can be* is | interpretation | summary | setting | quotation :: Meaning.
+! A thesis for this essay should name | the work, the element and the idea | only the author | the prompt number | three quotations :: All.
+! Each body paragraph should end by | returning to the central idea | retelling the next scene | asking the reader | listing symbols :: Tie.
+! If the prompt is about a *place*, you should explain | how that place shapes the work's meaning | how to get there | its history only | the weather :: Function.
+#
+^ I can use evidence from memory.
+- No text given: use **specific** scenes, actions, objects, lines you recall. Exact quotations are welcome but not needed.
+- **Beginning, middle, end** evidence shows control of the whole.
+- Avoid **plot summary**: assume the reader knows the book.
+- One detail such as *Biff's flunked math test* or *the yellow wallpaper's bars* is worth more than three sentences of story. Say what happens in half a sentence, then spend the rest explaining it.
+> "Willy plants seeds at night" => **desperate** wish to leave something
+~ plot summary = retelling events without analysis
+~ specific detail = an exact fact from the text
+? Without the book you should use | precise scenes and actions | made-up quotations | general praise | the back cover :: Specific.
+? The best balance is | short event, long explanation | long event, short comment | all plot | all opinion :: Commentary.
+! Evidence taken only from chapter one suggests | weak knowledge of the whole | sophistication | focus | speed :: Range.
+! If you forget a character's name, write | *the elder brother* and go on | nothing | a false name | a new essay :: Role.
+! Inventing a quotation is | dishonest and risky | clever | required | worth a point :: Don't.
+#
+^ I can show complexity in a literary argument.
+- **Consider**: does the character both gain and lose? Does the work question its own answer? How would another view read it?
+- Link to **social or historical** context briefly.
+- Use *yet, although, at the same time*.
+- Complex does not mean complicated. It means that you noticed what does not fit your first idea and included it. A hero's generous act may also be selfish, and saying so makes the argument stronger.
+> Gatsby's dream is noble **and** a lie => the novel mourns both
+~ complexity = several truths held together
+~ counter-reading = an interpretation from another angle
+? Which sentence shows complexity? | Her freedom costs her the only people who knew her | She is free | She is good | It is a long book :: Gain + loss.
+? Historical context should be | short and tied to the claim | the whole essay | avoided always | a list of dates :: Serve.
+! Evidence that seems to go against your thesis should be | included and explained | hidden | denied | footnoted :: Strengthen.
+! *At the same time* is a phrase that helps to | hold two ideas together | end an essay | cite | summarize :: Both.
+! The aim of the sophistication point is to reward | sustained insight | rare vocabulary | length | neatness :: Thinking.
+@ap AP Art History > Unit 1, Global prehistory | The earliest works of art, before writing.
+#
+^ I can discuss Paleolithic works.
+- **Apollo 11 stones** (Namibia, about 25,500 BCE), **Great Hall of the Bulls, Lascaux** (France, about 15,000 BCE), **camelid sacrum** (Mexico), **Running horned woman** (Algeria, Neolithic era).
+- **Lascaux**: animals in **twisted perspective** (body side, horns front), natural pigments, overlapping.
+- Nomadic hunters; animals dominate, few people.
+- The purpose is unknown. Hunting magic, teaching and shaman rituals are theories, so write *may have*. Placement deep in caves suggests that the images were not simple decoration.
+> Bull with horns seen from the front on a side-view body => **twisted perspective**
+~ Paleolithic = Old Stone Age, before farming
+~ twisted perspective = showing parts of a figure from different angles
+? The Lascaux painters used | mineral pigments and charcoal | oil on canvas | mosaic | bronze :: Natural.
+? The Apollo 11 stones were found in | Namibia | France | Mexico | Iraq :: Africa.
+! The camelid sacrum was carved to look like | an animal's face | a house | a ship | a goddess :: Canine.
+! A careful statement about cave art's meaning uses | *may have served* | *certainly was* | *was signed* | *was sold* :: Unknown.
+! Most Paleolithic images show | animals | cities | kings | writing :: Hunters.
+#
+^ I can discuss Neolithic works.
+- **Stonehenge** (England, about 2500–1600 BCE): **post-and-lintel**, lined up with the **solstice**. **Beaker with ibex motifs** (Susa, Iran), **anthropomorphic stele** (Arabia), **jade cong** (China), **Ambum stone** (Papua New Guinea), **Tlatilco figure** (Mexico), **Lapita** pottery.
+- **Settled life**: farming, pottery, large projects, burial goods.
+- **Jade cong**: square outside, round inside; found in graves.
+- Large works such as Stonehenge show planning, shared belief and leaders able to organize many workers. Always connect the size and material to the kind of society needed to make them.
+> 25-ton stones moved many miles => **organized** community
+~ post-and-lintel = two uprights holding a crosspiece
+~ stele = an upright carved stone slab
+? The Beaker with ibex motifs simplifies the animal into | curves and geometric shapes | a portrait | letters | a map :: Stylized.
+? Jade was hard to work, so a cong shows | great labor and high status | poverty | trade with Rome | speed :: Abrasion.
+! Stonehenge is aligned with | the summer and winter solstice | the North Star only | the sea | Lascaux :: Sun.
+! The Neolithic period is marked by | farming and settlement | ice hunting only | iron | printing :: New Stone.
+! The Tlatilco female figure is known for its | two faces or heads | bronze skin | huge size | inscription :: Mexico.
+#
+^ I can link materials and purpose.
+- **Materials**: stone, bone, clay, pigment: what was at hand; hard ones show value. **Technique**: incise, carve, coil, fire.
+- **Purposes**: ritual, burial, status, tracking time, telling stories.
+- **Evidence**: location, wear, comparison with living cultures, dating.
+- On the exam you identify title, culture, date and materials, then explain choices. Link form to function: a tiny figure could be carried by nomads, while a large stone marks a place people came back to.
+> Small carved bone => **portable** for nomads
+~ function = what a work was used for
+~ ethnographic analogy = using living cultures to suggest past meanings
+? Fired clay objects are more common after people | settled down | invented iron | crossed oceans only | wrote :: Heavy, breakable.
+? Objects placed in graves suggest belief in | an afterlife or lasting rank | trade only | democracy | printing :: Burial.
+! Small size in early sculpture may be explained by | a mobile life | lack of stone | law | large tools :: Carry.
+! Which is the best evidence for ritual use? | Placement deep in a cave | Bright color | A museum label | Its beauty :: Location.
+! To identify a work fully, give title, culture or artist, date and | materials | price | owner today | weight :: ID.
+@ap AP Art History > Unit 2, Ancient Mediterranean | Gods, kings and citizens in stone.
+#
+^ I can discuss the ancient Near East.
+- **White Temple and ziggurat** (Uruk), **Statues of votive figures** (Tell Asmar: wide eyes, clasped hands), **Standard of Ur** (war, peace), **Code of Hammurabi**, **Lamassu** (Assyria), **Persepolis** audience hall.
+- **Registers** (bands), **hierarchical scale** (bigger = more important).
+- Art links kings to gods.
+- The **lamassu** has five legs so that it stands still from the front and walks from the side. It guarded gates and impressed visitors, so size, inscription and position all served royal power.
+> King larger than soldiers in the Standard of Ur => **hierarchical scale**
+~ ziggurat = a stepped platform for a temple
+~ hierarchical scale = size shows importance
+? Votive figures were placed in a temple to | pray in the owner's place | guard gates | mark graves | teach writing :: Constant prayer.
+? On Hammurabi's stele the king receives authority from | the sun god Shamash | the people | a general | Egypt :: Law.
+! Persepolis reliefs show people of the empire | bringing gifts in peace | in battle | in chains | farming :: Harmony.
+! A lamassu combines a human head with a | winged bull or lion body | fish tail | ship | tree :: Guard.
+! Registers are | horizontal bands that organize scenes | lists of kings only | towers | tools :: Order.
+#
+^ I can discuss Egypt.
+- **Palette of King Narmer** (unification, about 3000 BCE), **Great Pyramids**, **Seated scribe**, **King Menkaura and queen**, **Temple of Amun-Re at Karnak**, **Hatshepsut's temple**, **Akhenaton, Nefertiti and three daughters**, **Tutankhamun's coffin**, **Book of the Dead of Hunefer**.
+- **Conventions**: composite view, stiff frontal pose, idealized kings; same for 3,000 years.
+- **Ka** (spirit) needs a body or statue. **Hypostyle hall**, pylons.
+- Style shows rank: rulers are perfect and still, while the lower-ranked scribe looks lifelike. Akhenaton's curved figures broke tradition when he changed the religion, and the old style returned after him.
+> Sun disk's rays end in hands => the **Aton**, Akhenaton's one god
+~ ka = the life force that lived on after death
+~ hypostyle hall = a room with a roof held by many columns
+? Narmer's palette shows the joining of | Upper and Lower Egypt | Egypt and Rome | two gods | two rivers :: Crowns.
+? Kings were shown with ideal bodies because they were | seen as divine | always young | athletes | small :: God-king.
+! Hatshepsut had herself shown with a beard and kilt to | claim the traditional signs of kingship | joke | hide | travel :: Legitimacy.
+! In Hunefer's scroll the heart is weighed against | a feather | gold | a scarab only | bread :: Ma'at.
+! The Seated scribe looks more natural since he | was not royal | was a god | is later Roman | is unfinished :: Rank.
+#
+^ I can discuss Greece.
+- **Kouros** (**Archaic** smile, stiff) → **Doryphoros** (Polykleitos: **contrapposto**, canon: **Classical**) → **Hellenistic**: **Winged Victory of Samothrace**, **Seated Boxer**, **Great Altar of Zeus at Pergamon** (emotion, motion).
+- **Athenian agora, Acropolis: Parthenon** (Doric with Ionic frieze, optical corrections), **Temple of Athena Nike**. **Pots**: Niobides Krater. **Grave stele of Hegeso**.
+- **Orders**: Doric, Ionic, Corinthian.
+- Learn the change as a story: from formula, to ideal human balance, to feeling and age. The Parthenon also celebrated Athens itself after victory over Persia, so it is political as well as religious.
+> Weight on one leg, hips tilted => **contrapposto**
+~ contrapposto = a relaxed pose with weight on one leg
+~ frieze = a horizontal band of sculpture
+? The tired, scarred Seated Boxer belongs to the ___ period. | Hellenistic | Archaic | Classical | Geometric :: Emotion.
+? Polykleitos used mathematics to show | ideal proportion | ugliness | speed | grief :: Canon.
+! Columns of the Parthenon swell slightly to | look straight to the eye | hold water | save marble | match Rome :: Optical.
+! An early Greek kouros was influenced by the art of | Egypt | China | Rome | Persia only :: Stance.
+! The Winged Victory once stood | on a stone ship's prow | on a coin | in the Parthenon | in a tomb :: Naval win.
+#
+^ I can discuss the Etruscans and Rome.
+- **Etruscan**: **Sarcophagus of the Spouses** (terracotta, banquet, woman equal), **Temple of Minerva**, **Tomb of the Triclinium**.
+- **Rome**: **veristic** portraits (**Head of a Roman patrician**: age = virtue), **Augustus of Prima Porta** (ideal, propaganda), **House of the Vettii**, **Alexander Mosaic**, **Colosseum**, **Forum and Column of Trajan**, **Pantheon** (concrete dome, oculus), **Ludovisi Battle Sarcophagus**.
+- **Arch, vault, dome, concrete**.
+- Compare Republic and Empire: wrinkles showed experience to voters, while emperors chose ideal youth and links to gods. Roman concrete made huge inside spaces possible, unlike Greek temples, meant to be seen from outside.
+> Scenes wind up a 128-foot shaft => **Trajan's Column**
+~ verism = extreme realism in portraits
+~ oculus = the round opening at the top of a dome
+? The *Head of a Roman patrician* stresses age to show | wisdom and service | weakness | poverty | humor :: Republic.
+? The Cupid at Augustus's leg reminds viewers of his claimed descent from | Venus | Mars only | Zeus | Hercules :: Divine.
+! The Pantheon's dome was made possible by | concrete | marble blocks alone | steel | wood :: Lighter upward.
+! The Sarcophagus of the Spouses surprises scholars by showing | a wife and husband as equals at a meal | a battle | a king alone | gods :: Etruscan women.
+! The Colosseum's structure depends on | arches and vaults | post-and-lintel only | domes | steel :: Crowds.
+@ap AP Art History > Unit 3, Early Europe and colonial Americas | From catacombs to Versailles and Mexico City.
+#
+^ I can discuss late antique and Byzantine art.
+- **Catacomb of Priscilla** (Good Shepherd, orants), **Santa Sabina** (basilica), **San Vitale** in Ravenna (central plan, **Justinian and Theodora** mosaics), **Hagia Sophia** (dome on **pendentives**), **Vienna Genesis**, **Virgin and Child between Saints Theodore and George** (icon).
+- **Style**: flat, gold, frontal, large eyes: spiritual, not natural.
+- **Basilica** plan: nave, aisles, apse.
+- Early Christians borrowed Roman forms and gave them new meaning. In San Vitale, Justinian stands between clergy and soldiers, showing rule over both church and state.
+> Ring of windows makes the dome seem to float => **Hagia Sophia**
+~ icon = a sacred image used in prayer
+~ pendentive = a curved triangle that lets a round dome sit on a square base
+? The early church plan came from the Roman | basilica | bath | temple | arena :: Meeting hall.
+? Gold backgrounds in mosaics suggest | heaven | wealth of artists | daylight only | deserts :: Otherworldly.
+! Theodora is shown bringing | the chalice of wine | a sword | a crown for a rival | bread for soldiers :: Eucharist.
+! Catacomb paintings used the Good Shepherd as an image of | Christ | a farmer | Augustus | David only :: Adapted.
+! Byzantine figures look flat mainly because artists | valued the spiritual over the natural | had no skill | lacked paint | copied Egypt :: Aim.
+#
+^ I can discuss Islamic and medieval European art.
+- **Great Mosque of Córdoba** (horseshoe, double arches), **Alhambra**, **Pyxis of al-Mughira**.
+- **Europe**: **Merovingian fibulae**, **Lindisfarne Gospels** (interlace), **Bayeux Tapestry**; **Romanesque**: **Sainte-Foy** (thick walls, round arches, pilgrims, **Last Judgment** tympanum); **Gothic**: **Chartres** (pointed arch, **rib vault**, **flying buttress**, stained glass); **Arena Chapel** by **Giotto**; **Golden Haggadah**; **Röttgen Pietà**.
+- Church art taught those who could not read.
+- Remember the reason for the Gothic parts: buttresses carry the weight outside, so walls can open into glass, and light stood for God. Giotto's solid, grieving figures look ahead to the Renaissance.
+> Christ sorts the saved and the damned above the door => **Last Judgment tympanum**
+~ flying buttress = an outside arch that supports a high wall
+~ reliquary = a container for a holy relic
+? Pilgrims came to Sainte-Foy to see | relics | mosaics of Justinian | a mosque | windows only :: Saint Foy.
+? The Bayeux Tapestry records | the Norman conquest of England | the Crusades | a wedding | Rome's fall :: 1066.
+! Gothic builders could make large windows due to | flying buttresses and rib vaults | thicker walls | wooden roofs | concrete :: Weight out.
+! Red and white double arches fill the prayer hall at | Córdoba | Chartres | the Alhambra | Ravenna :: Spain.
+! Giotto was admired for figures that show | weight and human feeling | flat gold | patterns only | perfect geometry :: *Lamentation*.
+#
+^ I can discuss the Renaissance.
+- **Italy**: **Pazzi Chapel** (Brunelleschi), **David** (Donatello), **Birth of Venus** (Botticelli), **Last Supper** (Leonardo), **School of Athens** (Raphael), **Sistine Ceiling** (Michelangelo), **Venus of Urbino** (Titian); **Mannerism**: **Entombment** (Pontormo).
+- **North**: **Annunciation Triptych** (Campin), **Arnolfini Portrait** (van Eyck, oil), **Adam and Eve** (Dürer, engraving), **Isenheim altarpiece** (Grünewald), **Allegory of Law and Grace** (Cranach), **Hunters in the Snow** (Bruegel).
+- **Linear perspective, humanism, classical models**; oil glazes for detail.
+- Contrast the two: Italians built ideal bodies and measured space; northerners used oil to show texture and hid symbols in daily things. In the *Last Supper* all lines meet behind Christ's head.
+> Mirror shows two people entering => **Arnolfini Portrait**
+~ linear perspective = lines meeting at one point to give depth
+~ triptych = a painting in three panels
+? In *School of Athens* Plato points up and Aristotle's hand is | level toward the earth | closed | on a book of law only | raised too :: Ideas vs. world.
+? Oil paint allowed van Eyck to show | fine texture and light | perspective only | fresco | sculpture :: Glaze.
+! Cranach's *Allegory of Law and Grace* teaches ideas of | Luther | the pope | Islam | Plato :: Reformation.
+! The Isenheim altarpiece's suffering Christ was made for | a hospital's patients | a palace | a school | a market :: Comfort.
+! Pontormo's crowded space and odd colors are signs of | Mannerism | the High Renaissance | Gothic | Baroque calm :: Unease.
+#
+^ I can discuss the Baroque.
+- **Italy**: **Calling of Saint Matthew** (**Caravaggio**: **tenebrism**), **Ecstasy of Saint Teresa** (**Bernini**), **San Carlo** (Borromini), **Triumph of the Name of Jesus** (Gaulli). **Spain**: **Las Meninas** (**Velázquez**). **France**: **Versailles**.
+- **North**: **Marie de' Medici cycle** (**Rubens**), **Self-Portrait with Saskia** (**Rembrandt**, etching), **Woman Holding a Balance** (**Vermeer**), **Fruit and Insects** (Rachel Ruysch).
+- **Drama, light, diagonals, viewer drawn in**.
+- Tie style to patron: the Catholic Church wanted emotion after Trent, kings wanted glory, and Dutch buyers wanted scenes of home with quiet moral lessons. *Las Meninas* plays with who is looking at whom.
+> Beam of light + pointing hand in a dark tavern => **Calling of Saint Matthew**
+~ tenebrism = strong contrast of dark and spotlight
+~ vanitas = an image reminding us that life is short
+? Bernini's chapel unites | sculpture, architecture and light | print and paint | glass and steel | text and mosaic :: Theater.
+? Louis XIV built Versailles to | show and hold power | house monks | trade | store art only :: Absolutism.
+! Dutch painters sold mostly to | middle-class buyers | the pope | kings | temples :: Market.
+! In Vermeer's painting the empty scales suggest | moral balance | shop trade only | wealth | science :: Judgment behind.
+! *Las Meninas* includes a mirror that reflects | the king and queen | the artist's wife | a window | a saint :: Viewer.
+#
+^ I can discuss the colonial Americas.
+- **Frontispiece of the Codex Mendoza** (founding of Tenochtitlan), **Angel with Arquebus** (Bolivia: European dress, Andean love of cloth), **Screen with the Siege of Belgrade** (Asian form, Mexican **enconchado** shell), **Virgin of Guadalupe** (González), **Spaniard and Indian Produce a Mestizo** (**casta painting**), **Portrait of Sor Juana**.
+- **Hybrid**: European, Indigenous, Asian, African.
+- Made for conversion, rule, pride.
+- Look for which part comes from which tradition and who controlled the message. Casta paintings pretended that a mixed society was neatly ordered, which tells more about Spanish worries than real life.
+> A folding screen was made in Mexico. Where did its form come from? => **Japan**, through Pacific trade
+~ casta painting = images ranking families by racial mixture
+~ hybridity = blending of cultures in one work
+? Pacific trade influenced Mexican art through ships from | Manila | Lagos | London | Istanbul :: Galleons.
+? The Virgin of Guadalupe became a symbol of | Mexican identity | Spanish army | Protestant faith | trade :: Dark-skinned.
+! *Angel with Arquebus* joins a holy figure with | a gun and noble dress | a plow | a ship | a book :: Andean.
+! The eagle on a cactus in the Codex Mendoza marks | the founding of the Aztec capital | a Spanish fort | Belgrade | a harvest :: Tenochtitlan.
+! The portrait of Sor Juana surrounds her with books to show | her learning | her wealth | her kitchen | royal blood :: Scholar nun.
+@ap AP Art History > Unit 4, Later Europe and Americas | Revolutions in politics, industry and ways of seeing.
+#
+^ I can discuss Neoclassicism and Romanticism.
+- **Rococo**: **The Swing** (Fragonard). **Neoclassical**: **Oath of the Horatii** (**David**), **Monticello** (Jefferson), **George Washington** (Houdon), **Self-Portrait** (Vigée Le Brun). **A Philosopher Giving a Lecture on the Orrery** (Wright).
+- **Romantic**: **And There's Nothing to Be Done** (**Goya**), **La Grande Odalisque** (Ingres), **Liberty Leading the People** (**Delacroix**), **The Oxbow** (Cole), **Slave Ship** (**Turner**).
+- **Neoclassical**: clear line, order, duty. **Romantic**: color, feeling, nature, the exotic.
+- Turner's *Slave Ship* uses blazing color to condemn a real crime, the drowning of enslaved people for insurance. Ask what political view a painting supports, not only how it looks.
+> Three arches, straight arms, weeping women aside => **Oath of the Horatii**
+~ Orientalism = Western fantasy images of the East
+~ sublime = beauty mixed with awe and terror
+? Monticello borrows its dome and portico from | Roman and Palladian buildings | Gothic churches | mosques | pyramids :: Republic.
+? Cole's *Oxbow* contrasts wild land with | farmland | a factory | the sea | a city :: Destiny.
+! Goya's print series attacks | the cruelty of war | court fashion | the sea | science :: *Disasters*.
+! Ingres gave the odalisque extra-long back to create | graceful line | accuracy | humor | anger :: Ideal over real.
+! Liberty in Delacroix's painting is | an allegory leading many classes | a real queen | a nurse | asleep :: 1830.
+#
+^ I can discuss Realism to Post-Impressionism.
+- **Realism**: **The Stone Breakers** (**Courbet**), **Olympia** (**Manet**), Daumier, **Muybridge**, **The Horse in Motion**, **Daguerre**. **José María Velasco**'s Valley of Mexico.
+- **Impressionism**: **Saint-Lazare Station** (**Monet**), **The Coiffure** (**Cassatt**: Japanese prints). **Post**: **Starry Night** (**Van Gogh**), **Where Do We Come From?** (**Gauguin**), **Mont Sainte-Victoire** (**Cézanne**). **Burghers of Calais** (**Rodin**), **The Scream** (**Munch**), **The Kiss** (**Klimt**).
+- **Modern life, open brushwork, flatness**; photography.
+- Manet shocked Paris because Olympia was a modern woman who looked straight back, not a goddess. Each later artist moved farther from copying: Monet to light, Cézanne to structure, Van Gogh to feeling.
+> Steam, iron and light in a train shed => **Monet**
+~ Impressionism = painting quick effects of light and modern life
+~ avant-garde = artists ahead of accepted taste
+? Cassatt's flat areas and cropped view came from | Japanese woodblock prints | Greek vases | Gothic glass | Egypt :: Ukiyo-e.
+? Rodin's burghers are shown as | anxious, ordinary men | gods | victors | children :: Sacrifice.
+! Cézanne's mountain led later artists toward | Cubism | Rococo | Realism | Gothic :: Planes.
+! *Olympia* refers to and challenges | Titian's *Venus of Urbino* | the *Kiss* | *The Swing* | *Slave Ship* :: Gaze.
+! Munch's swirling sky expresses | inner fear | weather science | wealth | peace :: Anxiety.
+#
+^ I can discuss early modernism.
+- **Cubism**: **Les Demoiselles d'Avignon** (**Picasso**), **The Portuguese** (Braque). **Fauvism**: **Goldfish** (**Matisse**). **Expressionism**: **Self-Portrait as a Soldier** (Kirchner), **Improvisation 28** (**Kandinsky**), **Memorial Sheet for Karl Liebknecht** (**Kollwitz**). **Dada**: **Fountain** (**Duchamp**). **Surrealism**: **Object** (Oppenheim), **The Two Fridas** (**Kahlo**).
+- **De Stijl**: Mondrian. **Constructivism**: Stepanova. **The Kiss** (**Brancusi**). **Migration of the Negro, Panel 49** (**Lawrence**). **The Jungle** (**Lam**). **Rivera**'s Alameda Park mural.
+- Break with copying nature.
+- Learn one key question for each movement. Cubism: how can we show many views? Dada: what makes something art? Expressionism: how does it feel? Mondrian: what remains when only line and color are left?
+> A signed urinal => art by **choice and idea**
+~ readymade = an ordinary object presented as art
+~ abstraction = moving away from showing visible things
+? Kandinsky compared painting without objects to | music | farming | photography | law :: Tone.
+? Picasso's *Demoiselles* was partly influenced by | African and Iberian sculpture | Roman concrete | Japanese prints only | film :: Masks.
+! Kahlo's two figures are joined by | a shared vein | a rope | a road | a letter :: Dual identity.
+! Lawrence's Panel 49 shows a rope that marks | segregation in the North | a ship | a boxing ring | a farm :: Dining room.
+! Lam's *The Jungle* links masks and sugarcane to | Cuba's African history | Rome | New York | Japan :: Slavery.
+#
+^ I can discuss modern architecture.
+- **Carson, Pirie, Scott Building** (**Sullivan**: *form follows function*, steel frame), **Fallingwater** (**Wright**: cantilevers, nature), **Villa Savoye** (**Le Corbusier**: *machine for living*, pilotis), **Seagram Building** (Mies: glass and steel), **House in New Castle County** (Venturi, Brown: playful **postmodern**), **Palace of Westminster** (Gothic revival, iron).
+- **International Style**: no ornament, open plan, glass skin.
+- New materials change form.
+- Compare Fallingwater and Villa Savoye: both use modern concrete, but one grows out of its rock and stream while the other stands above its lawn like a machine. Postmodern architects answered *less is more* with *less is a bore*.
+> Terraces hang over a waterfall => **cantilever**
+~ cantilever = a beam or slab supported at one end only
+~ International Style = plain modern architecture of glass, steel and concrete
+? Pilotis are | slim columns lifting a building | windows | roof gardens | bricks :: Villa Savoye.
+? Tall buildings became possible through | steel frames and elevators | marble | domes | pendentives :: Chicago.
+! The Seagram Building's outside beams mainly | express the structure visually | hold no cost | keep out rain | copy Rome :: Mies.
+! The Palace of Westminster used Gothic style to stress | British tradition | French taste | machines | Islam :: National.
+! Postmodern buildings often | mix and joke with past styles | reject all color | use no walls | are underground :: Venturi.
+#
+^ I can discuss postwar art.
+- **Woman, I** (**de Kooning**), **Narcissus Garden** (**Kusama**), **The Bay** (**Frankenthaler**: soak-stain), **Marilyn Diptych** (**Warhol**: silkscreen, **Pop**), **Lipstick (Ascending) on Caterpillar Tracks** (**Oldenburg**), **Spiral Jetty** (**Smithson**: **Earth art**).
+- **Abstract Expressionism**: gesture, scale. **Pop**: mass culture. **Performance, installation, land art** leave the gallery.
+- **Vietnam Veterans Memorial** is in Unit 10.
+- Ask how the way a work is made carries its meaning. Repeating Marilyn's face like a product, with fading ink, comments on fame and death; a jetty that sinks and reappears makes time part of the work.
+> Same face printed 50 times => fame as **product**
+~ Pop Art = art using images from ads and mass media
+~ earthwork = large art made in and from the land
+? Frankenthaler poured thin paint onto | raw canvas | glass | copper | marble :: Stain.
+? *Spiral Jetty* is located in | the Great Salt Lake | Paris | New York Harbor | the Sahara :: Utah.
+! Oldenburg's lipstick on tank tracks appeared during protests against | the Vietnam War | women's votes | World War I | Pop :: Yale 1969.
+! Kusama's mirrored balls invited viewers to think about | vanity and the art market | farming | saints | war only :: Sold for $2.
+! De Kooning's *Woman, I* mixes figure with | violent, gestural brushwork | fine outline | gold leaf | print :: Action.
+@ap AP Art History > Unit 5, Indigenous Americas | Cities, textiles and ceremony from the Andes to Alaska.
+#
+^ I can discuss Mesoamerica.
+- **Yaxchilán** (Maya: Structure 40; **Lintel 25**: Lady Xook's vision after bloodletting), **Templo Mayor** (Mexica: twin temples of **Tlaloc** and **Huitzilopochtli**; **Coyolxauhqui stone**; **Calendar Stone**; Olmec-style mask), **Ruler's feather headdress**.
+- **Pyramids** in layers; art makes rulers sacred.
+- **Coyolxauhqui** lies broken at the stairs, as in the myth of her brother's victory.
+- Location carries meaning here: enemies sacrificed at the top fell to where the stone lay, repeating the myth. The feather headdress shows wide trade and tribute, as the feathers came from distant forests.
+> Serpent rises from burning, bloodied paper => **vision** of Lady Xook
+~ bloodletting = ritual offering of one's own blood
+~ tribute = goods paid to a ruler
+? The Templo Mayor honored gods of | rain and war | sea and sleep | love and wine | trade and law :: Farming, conquest.
+? Yaxchilán's lintels show that royal women | took part in key rituals | were excluded | ruled Rome | wove only :: Lady Xook.
+! An Olmec-style mask buried by the Mexica shows | respect for older cultures | trade with Spain | a copy from Greece | chance :: Past.
+! The green feathers of the headdress came from the | quetzal | eagle | parrot of Peru | duck :: Precious.
+! Each Mexica ruler enlarged the Templo Mayor by | building over the old one | moving it | painting only | burning it :: Layers.
+#
+^ I can discuss the Andes.
+- **Chavín de Huántar** (relief, confusing imagery; nose ornament), **City of Cusco** (Inca: Qorikancha, puma shape), **Machu Picchu** (**ashlar** masonry, terraces, Intihuatana), **Maize cobs** (gold and silver), **All-T'oqapu tunic** (cloth more valued than gold).
+- **Inca stone**: fitted without mortar, withstands earthquakes; respects the land.
+- State power through labor (mit'a).
+- The tunic's many small squares show that only a ruler could command such fine weaving and such variety, as if he owned all patterns. After conquest the Spanish built a church on top of the Qorikancha.
+> Stone curves with no mortar still stand after quakes => **ashlar**
+~ ashlar masonry = stones cut to fit exactly without mortar
+~ t'oqapu = small square designs woven in Inca cloth
+? In Inca society the most prized material was | fine textile | iron | paper | glass :: Cloth.
+? The Santo Domingo convent was built over the | Qorikancha | Templo Mayor | Lanzón | Machu Picchu :: Conquest.
+! Terraces at Machu Picchu served for | farming and holding the slope | defense only | games | ships :: Land.
+! Gold maize cobs in a garden honored | the importance of maize and the sun | trade with Spain | a battle | hunting :: Offering.
+! Chavín carvings mix human, bird and jaguar parts to suggest | spiritual transformation | portraits | maps | law :: Shaman.
+#
+^ I can discuss North America.
+- **Mesa Verde cliff dwellings** (Ancestral Puebloan), **Great Serpent Mound** (Ohio: effigy), **Bandolier bag** (Lenape: beads, trade), **Transformation mask** (Kwakwaka'wakw: potlatch), **Painted elk hide** (**Cotsiogo**, Shoshone), **Black-on-black vessel** (**Maria and Julian Martínez**).
+- **Contact changed materials**: glass beads, hides for tourists.
+- Many works were **used**, danced or worn.
+- Avoid speaking of these cultures as vanished. Pueblo potters still work, and masks are still danced. The elk hide mixes the Sun Dance and bison hunt because tourists wanted both, which shows an artist adapting to survive.
+> Pull strings and a bird opens to show a human face => **transformation mask**
+~ effigy mound = an earthwork in the shape of an animal
+~ potlatch = a Northwest Coast ceremony of giving gifts
+? Mesa Verde homes were built under cliffs partly for | shelter and protection | ocean views | tourism | trade with Spain :: Alcove.
+? The Martínez pots get their black color from | smothering the fire | paint only | coal glaze | iron tools :: Less oxygen.
+! Glass beads on the bandolier bag came from | trade with Europeans | local mines | Mexico only | Asia by land :: Contact.
+! The Great Serpent Mound may be linked to | the sun or a comet | a battle | a Spanish map | farming records :: Astronomy.
+! Behind glass, a mask loses the sense of | performance and movement | color | wood | carving :: Danced.
+@ap AP Art History > Unit 6, Africa | Art that is danced, worn, consulted and lived with.
+#
+^ I can discuss power and kingship.
+- **Wall plaque from Oba's palace** (Benin: brass, hierarchical scale), **Golden Stool** (**Sika dwa kofi**, Asante: soul of the nation), **Ndop** (Kuba king: ideal portrait with personal sign), **Conical tower, Great Zimbabwe**, **Veranda post** (**Olowe of Ise**: equestrian king and senior wife).
+- Leaders' art shows **order, wealth, spirit**, not looks.
+- The Golden Stool is never sat on.
+- In 1897 British soldiers took thousands of Benin works, and their return is debated today. Mention such history when you discuss where an object is now and who has a right to it.
+> Oba large, attendants small, Portuguese faces beside => **Benin** plaque
+~ oba = the king of Benin
+~ regalia = objects that show royal power
+? The Golden Stool holds, in Asante belief, | the soul of the nation | a king's bones | gold coins | a map :: 1700.
+? A ndop figure identifies a king by | a personal emblem at its base | exact face | height | signature :: Ibol.
+! Olowe's post makes the queen larger than the king to show | her role in giving power | error | anger | poverty :: Support.
+! Brass for Benin plaques came largely from | trade with the Portuguese | local copper only | Mali's salt | Rome :: Manillas.
+! The cone tower at Great Zimbabwe may stand for | a grain store and royal generosity | a ship | a prison | a mosque :: Symbol.
+#
+^ I can discuss masquerade.
+- **Pwo mask** (Chokwe: honors female ancestors; danced by men), **Portrait mask (Mblo)** (Baule: honors a living woman), **Bundu mask** (Sande society, Mende: **women wear it**; ideal beauty), **Aka elephant mask** (Bamileke: beads, elite).
+- **Masquerade** = mask + costume + music + dance + audience.
+- Dancer **becomes** the spirit.
+- The museum object is only a part. Write about sound, motion and who may take part. The Sande mask's small mouth, rings at the neck and shining black surface teach girls the ideals of a grown woman.
+> Black shining helmet mask worn by a woman => **Bundu**
+~ masquerade = a performance with masks, costume, music and dance
+~ initiation = ceremony marking entry to adulthood or a group
+? What makes the Sande mask unusual in Africa? | Women perform in it | It is gold | It is worn by kings | It is never danced :: Women's society.
+? The Mblo mask was made to honor | a particular respected woman | a god of war | a chief's horse | a dead king :: Portrait.
+! Beads on the elephant mask show | wealth and rank | poverty | sadness | youth :: Trade.
+! Scars and tears carved on the Pwo mask refer to | ideals and suffering of women | battle | animals | rain only :: Ancestor.
+! To understand a mask fully you must consider | its performance | only its wood | its price | the frame :: Context.
+#
+^ I can discuss sculpture and spirit.
+- **Nkisi n'kondi** (Kongo: nails and blades = oaths, disputes; medicine in belly), **Byeri** (Fang: guards ancestors' relics), **Lukasa memory board** (Mbudye, Luba: beads record history), **Ikenga** (personal success).
+- **Enlarged head**, calm face, symmetry: inner strength and wisdom, not failed realism.
+- Power comes from added materials and ritual.
+- Each nail in a nkisi marks an agreement, vow or legal case, so the figure is almost a record of a community's law. Missionaries burned many as *idols* because they misunderstood this use.
+> Touch beads and recite kings' deeds => **lukasa**
+~ nkisi = a container of spiritual power in Kongo culture
+~ reliquary figure = a sculpture that guards ancestors' remains
+? Driving a nail into the n'kondi was done to | seal an oath or call its power | decorate it | destroy it | count money :: Activate.
+? The Byeri figure sat on | a box holding ancestors' bones | a throne | a ship | a drum only :: Guard.
+! A large head in much African sculpture stands for | wisdom and character | poor skill | giants | illness :: Mind.
+! A lukasa is read by | trained members through touch and sight | anyone with a book | children only | sailors :: Memory.
+! Calm expression on many figures shows | self-control | boredom | sleep | fear :: Ideal.
+#
+^ I can discuss African architecture.
+- **Great Zimbabwe** (dry stone, 1000–1400): walls of a royal center. **Great Mosque of Djenné** (Mali: **adobe**, **toron** beams, yearly replastering festival).
+- **Local materials**, community labor, trade links.
+- Djenné joins Islamic use with West African building.
+- Yearly repair at Djenné is part of its meaning: the whole town renews the mosque together. When colonizers saw Great Zimbabwe they claimed that outsiders had built it, a racist myth disproved by archaeology.
+> Wooden beams stick out as scaffolds => **toron**
+~ adobe = sun-dried mud brick
+~ dry stone = building with stones and no mortar
+? The mosque at Djenné must be replastered since | rain wears away the mud | paint fades | walls are wood | it moves :: Every year.
+? The curved walls of Great Zimbabwe chiefly marked | royal status and privacy | a sea port | farm fields | a border with Egypt :: Not defense mainly.
+! Goods from China and Persia found at Great Zimbabwe prove | long-distance trade | Roman rule | recent origin | slavery :: Indian Ocean.
+! Djenné's three tall towers face | toward Mecca | the river | north | the king's house :: Qibla.
+! The community's festival of repair shows that the building is | a living, shared work | a ruin | private | finished in 1300 :: Process.
+@ap AP Art History > Unit 7, West and Central Asia | Crossroads of faith, trade and pattern.
+#
+^ I can discuss Petra and Buddhist sites.
+- **Petra: Treasury and Great Temple** (Nabataean, Jordan): **rock-cut**, mixes Greek, Roman, local; caravan wealth. **Buddhas of Bamiyan** (Afghanistan: 175 and 120 feet, destroyed by the Taliban 2001). **Jowo Rinpoche** (Lhasa: Buddha at age 12).
+- **Silk Road** blending.
+- Water control made Petra possible.
+- The empty niches at Bamiyan raise hard questions: should the statues be rebuilt, shown in light, or left as a reminder? Jowo Rinpoche survives as a living image that pilgrims still visit and offer gold to.
+> Greek columns carved in a cliff in Jordan => **Petra**
+~ rock-cut = carved directly out of living rock
+~ niche = a hollow in a wall for a statue
+? Petra grew rich from | taxing caravans of spice and incense | farming rice | fishing | gold mines :: Trade.
+? The Bamiyan Buddhas were seen by | travelers on the Silk Road | Aztec priests | Roman senators | sailors :: Monks, merchants.
+! The mix of styles at Petra shows | contact with many cultures | Greek conquest only | a lack of skill | modern repair :: Hybrid.
+! Jowo Rinpoche is especially holy as it is believed to | have been blessed by the Buddha himself | be the largest | be solid gold | come from Rome :: Tibet.
+! The Bamiyan statues were once | painted and covered with plaster | made of bronze | moved each year | indoors :: Color.
+#
+^ I can discuss mosques and shrines.
+- **The Kaaba** (Mecca: center of prayer), **Dome of the Rock** (Jerusalem: octagon, mosaics, no figures), **Great Mosque of Isfahan** (four-**iwan** plan), **Mosque of Selim II** (Edirne, **Sinan**: huge dome on eight piers).
+- **Parts**: **qibla** wall, **mihrab** niche, **minbar** pulpit, **minaret**.
+- **Calligraphy, geometry, plants** instead of figures in religious places.
+- The Dome of the Rock borrows Byzantine plan and gold mosaic but uses Arabic writing to state Islamic belief. It stood above rival churches in Jerusalem, so its message was political too.
+> Niche showing the direction of Mecca => **mihrab**
+~ qibla = the direction of prayer, toward Mecca
+~ iwan = a tall vaulted hall open on one side
+? Muslims circle the ___ seven times on pilgrimage. | Kaaba | Dome of the Rock | minaret | mihrab :: Hajj.
+? Sinan aimed at Edirne to surpass the dome of | Hagia Sophia | the Pantheon | Petra | Isfahan :: Ottoman.
+! Religious Islamic art mostly avoids | human figures | writing | color | plants :: No idols.
+! The four-iwan courtyard is most typical of | Persia (Iran) | Mali | Spain | Turkey :: Isfahan.
+! The Dome of the Rock is best called | a shrine over a sacred rock | a palace | a tomb of a king | a market :: Not a mosque.
+#
+^ I can discuss manuscripts, carpets and metalwork.
+- **Folio from a Qur'an** (Kufic script, gold), **Baptistère de Saint Louis** (Mamluk metal basin), **Bahram Gur Fights the Karg** and **The Court of Gayumars** (**Shahnama**, book of kings; **Sultan Muhammad**), **Ardabil Carpet** (Iran: 25 million knots, medallion).
+- **Book arts**: calligraphers most honored.
+- Secular works **do** show people.
+- In the *Court of Gayumars* high viewpoint, bright color and tiny animals hidden in rocks make a jewel-like world, not a window on space. The carpet's two lamps differ in size, perhaps so that they look equal from one end.
+> Black angular letters read right to left => **Kufic**
+~ calligraphy = the art of beautiful writing
+~ folio = a page of a manuscript
+? Calligraphy was highly honored since it | records the word of God | is quick | shows faces | was cheap :: Qur'an.
+? The *Shahnama* tells of | Persian kings and heroes | the Prophet's life | Roman wars | trade laws :: Epic.
+! The Ardabil Carpet was made for | a shrine | a ship | a market stall | a tent of soldiers :: Safavid.
+! The Baptistère later served to | baptize French royal children | cook | hold a Qur'an | crown sultans :: New use.
+! Figures appear in Persian painting because the works were | secular books for rulers | mosque walls | Greek | forbidden copies :: Private.
+@ap AP Art History > Unit 8, South, East and Southeast Asia | Buddhas, gods, emperors and gardens.
+#
+^ I can discuss Buddhist art.
+- **Great Stupa at Sanchi** (dome = world; walk round clockwise; **toranas**), **Longmen Caves** (China; Vairocana, Empress Wu), **Borobudur** (Java: mountain-**mandala**, climb to enlightenment), **Todai-ji** (Nara: Great Buddha), **Gold and jade crown** (Silla Korea).
+- **Signs**: **ushnisha** (head bump), **urna**, long ears, **mudras**. **Bodhisattva**: helps others.
+- Early art used symbols: footprints, empty throne.
+- The visitor's movement completes many of these works. At Borobudur you pass from crowded stories of desire at the base to quiet, open rings at the top, so the body acts out the teaching.
+> Hand touches the ground => **earth witnesses** his enlightenment
+~ stupa = a mound holding Buddhist relics
+~ mudra = a symbolic hand gesture
+? Pilgrims at Sanchi | walk around the stupa | enter its dome | climb its top | swim :: Circumambulate.
+? The long earlobes of the Buddha recall his | early life as a rich prince | age | hearing | travels :: Earrings.
+! Todai-ji's building shows a Japanese emperor using Buddhism to | unify the state | trade with Rome | end war with India | farm :: Shomu.
+! Borobudur's plan is based on a | mandala | cross | ship | star map only :: Cosmos.
+! A bodhisattva differs from a Buddha by | staying to help others reach enlightenment | being a king | being female | teaching war :: Compassion.
+#
+^ I can discuss Hindu temples and South Asian courts.
+- **Lakshmana Temple** (Khajuraho: mountain towers, loving couples), **Shiva as Lord of Dance (Nataraja)** (Chola bronze), **Angkor Wat** (Cambodia: Vishnu, **churning of the ocean**), **Taj Mahal** (Mughal tomb), **Jahangir Preferring a Sufi Shaikh to Kings** (Bichitr).
+- **Darshan**: seeing and being seen by the god. **Garbhagriha**: inner room. **Axis mundi**.
+- Nataraja: drum creates, fire destroys, foot saves.
+- A Hindu temple is the home of a god, not a hall for a large group, so its inner room is small and dark while the outside is full of life. The Taj Mahal uses symmetry, water and white marble to suggest paradise.
+> Ring of flames, four arms, dwarf underfoot => **Nataraja**
+~ darshan = exchanging looks with a deity
+~ garbhagriha = the small inner sanctuary of a Hindu temple
+? The dwarf under Shiva stands for | ignorance | wealth | death of a king | the earth :: Crushed.
+? Angkor Wat was built for the god | Vishnu | Brahma | the Buddha only | Allah :: Later Buddhist.
+! In Bichitr's painting Jahangir honors the Sufi above | a European king and a sultan | his son | an elephant | a poet's book :: Spirit over power.
+! Tall towers on a Hindu temple stand for | mountains, the homes of gods | ships | trees | swords :: Meru.
+! The Taj Mahal was built by Shah Jahan for | his wife Mumtaz Mahal | himself as palace | a battle | Buddhist monks :: Tomb.
+#
+^ I can discuss China.
+- **Terra-cotta warriors** (Qin), **Funeral banner of Lady Dai** (Han silk: heaven, earth, underworld), **Travelers among Mountains and Streams** (**Fan Kuan**, Song), **David Vases** (Yuan blue-and-white), **Portrait of Sin Sukju** (Korea), **Forbidden City** (Ming), **Chairman Mao en Route to Anyuan**.
+- **Daoism**: nature vast, people tiny. **Confucian**: order, axis, rank.
+- **Scholar painting**: brush, ink, silk.
+- In Fan Kuan's scroll look for the mule train at the bottom: its size is the message. The Forbidden City does the reverse, using walls, steps and a strict central line to make the emperor the center of the world.
+> 8,000 soldiers, each face different => **Qin** tomb
+~ literati = scholar-artists who painted for themselves and friends
+~ hanging scroll = a painting mounted to be hung and rolled
+? Lady Dai's banner is divided into | three realms | four seasons | two armies | twelve months :: Heaven, earth, under.
+? Blue-and-white porcelain depended on cobalt from | Persia | Peru | Japan | Rome :: Trade.
+! The Forbidden City's plan follows | a north–south axis of symmetry | a spiral | a circle | a river :: Order.
+! The painting of young Mao uses the style of | heroic religious images | Song landscape | Cubism | calligraphy :: Propaganda.
+! The clay army was meant to | protect the emperor after death | train soldiers | scare farmers | be sold :: Afterlife.
+#
+^ I can discuss Japan and Korea.
+- **Ryoan-ji** (Zen dry garden: 15 rocks), **Night Attack on the Sanjo Palace** (handscroll), **White and Red Plum Blossoms** (**Ogata Korin**, screens), **Under the Wave off Kanagawa** (**Hokusai**, woodblock).
+- **Handscroll**: read right to left, unrolled little by little. **Ukiyo-e**: prints for many buyers.
+- **Zen**: emptiness, thought. **Korean crown**: tree and antler shapes, shaman links.
+- From any seat at Ryoan-ji one rock is hidden, which suggests that nobody sees the whole. Hokusai mixed Japanese design with Western perspective and Prussian blue, and his prints later influenced Van Gogh and Monet.
+> Tiny Mount Fuji under a claw of water => **Hokusai**
+~ ukiyo-e = Japanese prints of the *floating world* of pleasure and travel
+~ Zen = a form of Buddhism stressing meditation
+? In *Night Attack* the story is experienced | in time, as the scroll is unrolled | all at once | from left | in a mirror :: Sequence.
+? Woodblock prints were affordable because | many copies could be made | they were small coins | the state paid | paper was gold :: Mass.
+! Korin's stream of silver and gold shows a taste for | bold decorative pattern | exact science | shadow | crowds :: Rinpa.
+! Raked gravel at Ryoan-ji may suggest | water around islands | farmland | streets | snow only :: Open meaning.
+! The influence of Japanese prints on French art is called | Japonisme | Orientalism only | Rococo | Dada :: 1860s+.
+@ap AP Art History > Unit 9, The Pacific | Islands, voyages and the presence of ancestors.
+#
+^ I can discuss Micronesia and architecture.
+- **Nan Madol** (Pohnpei: 92 man-made islets of **basalt** logs, Saudeleur rulers), **Navigation chart** (Marshall Islands: sticks and shells show **waves**), **Female deity** (Nukuoro: simple, geometric).
+- **Sea = road**; knowledge guarded by navigators.
+- Nan Madol separated rulers from people and controlled them.
+- A navigation chart was studied on land and remembered, not carried in the canoe. It records how swells bend around islands, which shows that a map may describe motion rather than land.
+> What do the parts of a Marshall Islands chart show? => Curved sticks are **ocean swells** and shells are islands
+~ basalt = hard volcanic rock
+~ navigator = an expert who guides voyages by stars and waves
+? Marshallese charts were used mainly for | teaching and memory before a voyage | trade as money | temple walls | cooking :: Learned.
+? Nan Madol is sometimes called the *Venice of the Pacific* for its | canals between islets | glass | painters | carnival :: Water.
+! Which best describes the Nukuoro deity's form? | Simple geometric volumes | Fine realism | Bright mosaic | Baroque motion :: Abstract.
+! Building Nan Madol required | organized labor under strong rulers | machines | European help | bronze :: Power.
+! Pacific settlement was possible due to | great skill in navigation | land bridges to Hawaii | steamships | Roman maps :: Canoes.
+#
+^ I can discuss Polynesia.
+- **Moai on platform (ahu)** (Rapa Nui: ancestors, face inland; *birdman* carved later), **ʻAhu ʻula** (Hawaiian **feather cape**: chiefs, protection), **Staff god** (Rarotonga: wood wrapped in bark cloth), **Hiapo** (Niue: **tapa** bark cloth), **Tamati Waka Nene** (Lindauer: Māori leader with **moko**).
+- **Mana** (spiritual power) and **tapu** (sacred restriction).
+- Missionaries destroyed many god figures.
+- Feathers, tattoo and cloth held mana and family history, so they were not mere decoration. The Lindauer portrait raises questions about a European painter showing a Māori chief, yet families value such portraits as ancestors' presence.
+> Half a million red and yellow feathers => **chief's cape**
+~ mana = spiritual power held by people and objects
+~ tapa = cloth made from beaten bark
+? The moai were set up to | honor ancestors who protect the living | guide ships | guard gold | mark borders with Chile :: Mana.
+? Moko is | Māori facial tattoo | a canoe | a cape | a drum :: Status, descent.
+! Tapa cloth was made mostly by | women | priests only | sailors | kings :: Hiapo.
+! Hawaiian feather capes were worn by | high-ranking men | all people | children | fishermen :: Ali'i.
+! The moai at the British Museum is at the center of a debate about | returning cultural objects | climate | tourism in London | new tools :: Repatriation.
+#
+^ I can discuss Melanesia.
+- **Malagan display and mask** (New Ireland: send off the dead; **destroyed or left after use**), **Buk mask** (Torres Strait: **turtle shell**), **Presentation of Fijian mats and tapa to Queen Elizabeth II** (1953–54).
+- **Performance**: song, dance, exchange matter more than keeping the object.
+- Rights to designs are owned and passed on.
+- The Malagan carving frees the soul and pays debts between families, after which its work is done. This challenges the Western idea that art should be kept forever, and it explains why collectors could buy so many.
+> Carving burned after the ceremony => **Malagan**
+~ malagan = ceremonies for the dead in New Ireland, and their carvings
+~ ephemeral = made to last only a short time
+? The Fijian presentation is considered art because of | the ceremony, cloth and exchange together | the queen's portrait | a painting | gold :: Event.
+? The Buk mask joins a human face with | a bird and turtle shell | a horse | a ship's bell | a crown :: Totem.
+! In Malagan the right to a design is | owned and transferred between people | free to all | held by museums | lost forever :: Copyright-like.
+! Fijian mats are woven by | women | chiefs | soldiers | visitors :: Value.
+! Works meant to be destroyed show that meaning lies in | the process and event | long life | price | size :: Ephemeral.
+@ap AP Art History > Unit 10, Global contemporary | Art since 1980 from every continent.
+#
+^ I can discuss identity and politics.
+- **Trade (Gifts for Trading Land with White People)** (**Jaune Quick-to-See Smith**), **Untitled #228** (**Cindy Sherman**), **Dancing at the Louvre** (**Faith Ringgold**, story quilt), **Darkytown Rebellion** (**Kara Walker**, silhouettes), **The Swing (after Fragonard)** (**Yinka Shonibare**), **En la Barbería no se Llora** (**Pepón Osorio**), **Horn Players** (**Basquiat**), **Rebellious Silence** (**Shirin Neshat**).
+- **Appropriation**: reuse old images to question them.
+- Race, gender, empire, faith.
+- Ask who was left out of the older work and how the new one answers. Shonibare's *African* cloth was in fact made in Holland and inspired by Indonesia, so his headless lady shows how tangled culture and empire are.
+> Black family visits Paris museums on a quilt => **Ringgold**
+~ appropriation = using existing images with a new meaning
+~ stereotype = a fixed, unfair image of a group
+? Quick-to-See Smith hung cheap souvenirs to comment on | unfair trades with Native peoples | sport | fashion only | travel :: Columbus.
+? Kara Walker's silhouettes make viewers face | the violence and stereotypes of slavery | city life | nature | saints :: Projection.
+! Neshat writes Persian poetry on | photographs of women | mosque walls | coins | carpets :: Iran.
+! Osorio's barbershop looks at ideas of | manhood in Latino culture | food | space | religion only :: Machismo.
+! Sherman's photographs show herself | playing different roles | as she really is | in war | with family :: Constructed identity.
+#
+^ I can discuss materials and technology.
+- **Old Man's Cloth** (**El Anatsui**: bottle caps), **Sunflower Seeds** (**Ai Weiwei**: 100 million porcelain seeds), **Electronic Superhighway** (**Nam June Paik**: TVs, neon), **The Crossing** (**Bill Viola**: video), **Stadia II** (**Julie Mehretu**), **Pisupo Lua Afe** (**Michel Tuffery**: corned beef cans), **Shibboleth**.
+- **New media**: video, digital design, waste, mass labor.
+- Material **is** message.
+- In your essay, explain what the substance brings with it. Liquor caps recall the trade of alcohol for people in Africa's past; meat tins in the shape of a bull recall how imported food harmed Pacific diets.
+> Bottle caps wired into shining cloth => trade, waste, **kente**
+~ new media = art using video, computers or electronics
+~ repurpose = use something for a new aim
+? Ai Weiwei's seeds comment on | mass production and the individual in China | farming law | sport | the sea :: Each handmade.
+? Paik outlined the American states in | neon | gold | feathers | clay :: TV culture.
+! Tuffery's bull made of cans criticizes | effects of imported food in the Pacific | bullfights | farming | tin prices :: Health.
+! Viola's *The Crossing* shows a man overcome by | fire and water | a crowd | snow only | animals :: Transform.
+! El Anatsui's works are hung differently each time, which shows | freedom from a fixed form | mistakes | poor glue | haste :: Flexible.
+#
+^ I can discuss installation and site.
+- **Vietnam Veterans Memorial** (**Maya Lin**: black granite, names, cut in earth), **The Gates** (**Christo and Jeanne-Claude**), **Shibboleth** (**Doris Salcedo**: crack in the floor of Tate Modern), **Guggenheim Bilbao** (**Gehry**: titanium), **MAXXI** (**Zaha Hadid**).
+- **Site-specific**: belongs to one place; viewer moves through.
+- Temporary works live in photos and memory.
+- Lin's wall reflects the visitor's own face among the names, and lists the dead in order of loss rather than rank. Many first hated its silence, yet its lack of heroic statues let each visitor grieve privately.
+> A 500-foot crack across a museum floor => **division**, racism
+~ site-specific = made for one particular place
+~ installation = art that fills and changes a space
+? The names on Lin's wall are arranged by | date of death or loss | alphabet | rank | state :: Time.
+? *The Gates* stood in Central Park for | 16 days | 16 years | one night | ever :: Temporary.
+! Gehry could design Bilbao's curves with the help of | computer software | stained glass | flying buttresses | hand carving :: CATIA.
+! *Shibboleth* refers to a word used to | tell insiders from outsiders | open doors | praise kings | count money :: Exclusion.
+! A museum that brings money and tourists to a tired city has the so-called | Bilbao effect | mere exposure effect | halo | Doppler effect :: 1997.
+#
+^ I can discuss global voices.
+- **Earth's Creation** (**Emily Kame Kngwarreye**, Australia), **A Book from the Sky** (**Xu Bing**: invented characters), **Pink Panther** (**Jeff Koons**), **Androgyn III** (**Abakanowicz**), **Preying Mantra** (**Wangechi Mutu**), **Lying with the Wolf** (**Kiki Smith**), **Summer Trees** (**Song Su-nam**, Korean ink).
+- **Globalization**: artists live and show in many countries; biennials.
+- Tradition meets new form.
+- Local meaning still counts: Kngwarreye's dots come from her people's land and ceremonies, not from Western abstraction, although they look alike. Always say what a work means in its own culture before comparing.
+> 4,000 characters nobody can read => **Xu Bing**
+~ globalization = growing links between peoples and markets
+~ kitsch = popular, overly sweet or showy style
+? Xu Bing's invented writing questions | trust in words and authority | color | gravity | the sea :: Meaning.
+? Koons's *Pink Panther* uses porcelain to raise questions about | taste and mass culture | hunger | nature | faith :: Kitsch.
+! Kngwarreye's painting is rooted in | Aboriginal land and Dreaming | French Impressionism | Chinese ink | Pop :: Country.
+! Mutu's collages explore images of | African women's bodies | mountains | machines only | kings :: Kenya.
+! Abakanowicz's headless figures recall | crowds and suffering in 20th-century Poland | sport | dance | farms :: War.
+@ap AP Art History > How to analyze art | Turn looking into clear, scored writing.
+#
+^ I can do visual analysis.
+- **Form**: line, shape, color, light, texture, space, scale, composition, material, technique.
+- **See → name → effect**: *Diagonal bodies lead the eye to…*
+- Use *foreground, focal point, symmetry, contrast*.
+- Describe as if the reader could not see the work, but choose only what matters to the question. Every visual fact should end in an effect: what does it make the viewer notice, feel or believe?
+> Triangle shape of Mary and child => **stable**, calm
+~ composition = how parts of a work are arranged
+~ focal point = the place the eye goes first
+? Which is visual evidence? | Bright light falls on the central figure | The artist was poor | It was made in 1600 | The king paid :: Seen.
+? Strong diagonals usually create | movement | calm | flatness | silence :: Energy.
+! Best full statement: | Heavy shadow hides faces, adding mystery | There is shadow | The painting is dark and nice | It is old :: Effect.
+! A figure larger than the others attracts attention through | scale | texture | date | function :: Size.
+! *Form* does not include | who paid for it | line | color | material :: Context.
+#
+^ I can do contextual analysis.
+- **Context**: patron, function, audience, place, belief, politics, trade, artist's life.
+- **Link**: *Because the patron wanted…, the artist…*
+- **Reception** changes with time and place.
+- Context should explain a choice you can see. A paragraph of history with no link to the object earns little. Use the word *because* to tie a fact about the time to a detail in the work.
+> The Council of Trent asked for art that moves people. How does Bernini answer? => With a **theater of light** around Saint Teresa
+~ patron = one who orders or pays for a work
+~ reception = how audiences respond to a work
+? Which is a contextual fact? | It stood in a pilgrimage church | It is red | It is tall | It has curves :: Setting.
+? The strongest sentence joins | context and a visible choice | two dates | price and size | opinion and praise :: Because.
+! A work's function means | what it was used for | its shape | its style name | its owner now :: Use.
+! Moving an altarpiece into a museum changes its | context and meaning | paint | size | artist :: Setting.
+! Reception of the Vietnam memorial moved from anger to | deep respect | silence | removal | boredom :: Over time.
+#
+^ I can compare and attribute works.
+- **Comparison**: same question to both works; **similarity and difference** with **reasons**.
+- **Attribution**: unknown work: give artist, culture or style **and evidence** from a known work.
+- **Continuity and change**.
+- For attribution say *The deep shadow and spotlight on ordinary people recall Caravaggio's Calling of Saint Matthew*. A correct name without matching evidence earns only part of the credit, so give at least two shared features.
+> Contrapposto + ideal body + marble => **Classical Greek** style
+~ attribution = deciding who made a work or where it is from
+~ continuity = what stays the same over time
+? A good comparison thesis says | how and why the works are alike or different | both are nice | one is older | they are art :: Reason.
+? To attribute an unknown building with pointed arches and flying buttresses, choose | Gothic | Roman | Egyptian | Baroque :: Features.
+! Attribution needs | specific shared features with a known work | a guess | the date only | a signature :: Evidence.
+! Comparing the Pantheon and Hagia Sophia, both use a | dome for a vast inner space | tapestry | spire | minaret from the start :: Continuity.
+! Change over time may be explained by | new beliefs, patrons or materials | luck | size | color names :: Cause.
+#
+^ I can write the exam essays.
+- **Exam**: 80 multiple-choice in 1 hour (50%); **6 free-response in 2 hours (50%)**: 2 long (comparison; visual and contextual), 4 short (visual, contextual, attribution, continuity and change).
+- **250 required works**: know **title, artist/culture, date, materials**; plus form, function, content, context.
+- **Answer every part** of the prompt in order.
+- Make one card for each work with those headings, and mix cards from different units when you review. Correct identification usually needs two pieces of information, so do not lose easy points by leaving it out. Check the current format online.
+> Prompt has parts A–D => label and answer **each**
+~ identification = title, maker, date and materials of a work
+~ content = the subject or story shown
+?n Multiple choice gives 60 minutes for 80 questions. How many seconds is that for each? | 45 | seconds | 0 :: 60 × 60 ÷ 80 = 45
+? Two facts that help to identify a work on the exam are its | artist and materials | price and owner | color and mood | your view and age :: ID.
+! For each required work you should know form, function, content and | context | cost | weight | color code :: Four.
+! Task verbs such as *explain* need | reasons, not just description | one word | a drawing | a list :: How/why.
+! Mixing works from different cultures in review helps with | comparison and attribution | spelling only | speed-reading | drawing :: Links.

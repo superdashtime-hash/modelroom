@@ -1,0 +1,189 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "molecule",
+ "model": {
+  "type": "molecule",
+  "alt": "A ball-and-stick molecule: a red central atom joined to pale outer atoms by gray rods. Clear teal lobes, each holding two dots, show pairs of electrons that belong only to the central atom. A red arc marks the smallest angle between two bonds.",
+  "note": "A simple repulsion model. It gets the shapes right, and the angles right to within a few degrees."
+ },
+ "look": {
+  "backdrop": "#c9d1c4",
+  "tone": "light",
+  "accent": "#b5301d",
+  "exposure": 0.95,
+  "environment": 0.85,
+  "keyLight": 2
+ },
+ "params": [
+  {
+   "id": "bonds",
+   "label": "Bonded atoms",
+   "min": 2,
+   "max": 6,
+   "step": 1,
+   "default": 4,
+   "discrete": true
+  },
+  {
+   "id": "lone",
+   "label": "Lone pairs",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 0,
+   "discrete": true
+  },
+  {
+   "id": "push",
+   "label": "Lone pair push",
+   "min": 1,
+   "max": 1.8,
+   "step": 0.01,
+   "default": 1.25,
+   "unit": "× a bond"
+  }
+ ],
+ "layers": [
+  {
+   "id": "atoms",
+   "label": "Atoms and bonds",
+   "default": true
+  },
+  {
+   "id": "lone",
+   "label": "Lone pairs",
+   "default": true
+  },
+  {
+   "id": "angle",
+   "label": "Bond angle",
+   "default": true
+  },
+  {
+   "id": "cage",
+   "label": "Electron cage",
+   "default": false
+  }
+ ],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "three": {
+   "azimuth": 22,
+   "elevation": 16,
+   "distance": 5.4,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "front": {
+   "azimuth": 38,
+   "elevation": 8,
+   "distance": 5,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "above": {
+   "azimuth": 10,
+   "elevation": 62,
+   "distance": 5.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "near": {
+   "azimuth": 30,
+   "elevation": 22,
+   "distance": 4.4,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "shape",
+  "angle",
+  "example",
+  "domains"
+ ],
+ "hotspots": [
+  {
+   "id": "central",
+   "part": "central",
+   "label": "Central atom",
+   "alt": "Red ball at the center.",
+   "text": {
+    "simple": "Everything here is attached to this atom. Its outer electrons decide the shape.",
+    "formal": "Count its valence-shell electron groups: every bond, single or multiple, counts once, and so does every lone pair."
+   },
+   "measures": [
+    "domains"
+   ]
+  },
+  {
+   "id": "bonds",
+   "part": "bonds",
+   "label": "Bond",
+   "alt": "Gray rod joining the central atom to a pale outer atom.",
+   "text": {
+    "simple": "Two atoms sharing electrons. The shared electrons push on every other pair.",
+    "formal": "A bonding domain. Its electrons are pulled toward two nuclei, so it is narrower than a lone pair."
+   },
+   "layer": "atoms",
+   "measures": [
+    "bonds"
+   ]
+  },
+  {
+   "id": "lone",
+   "part": "lone",
+   "label": "Lone pair",
+   "alt": "Clear teal lobe holding two dots.",
+   "text": {
+    "simple": "Two electrons that are not shared. You cannot see them in most pictures of molecules, but they take up space.",
+    "formal": "Held by one nucleus, so it spreads out more and repels more strongly than a bonding pair."
+   },
+   "layer": "lone",
+   "measures": [
+    "lone"
+   ]
+  },
+  {
+   "id": "angle",
+   "part": "angle",
+   "label": "Bond angle",
+   "alt": "Red arc between two bonds.",
+   "text": {
+    "simple": "How far apart the two closest bonds are.",
+    "formal": "The smallest angle between bonds in this shape."
+   },
+   "layer": "angle",
+   "measures": [
+    "angle"
+   ]
+  }
+ ],
+ "tutor": {
+  "focus": "Shape comes from electron groups avoiding each other in 3D, including the ones that are not drawn.",
+  "misconceptions": [
+   "Molecules are flat, as drawn on paper.",
+   "Lone pairs do not affect shape because there is no atom there.",
+   "Molecular shape and electron-group arrangement are the same thing."
+  ],
+  "starters": [
+   "Why is water bent?",
+   "Why aren’t the angles 90°?",
+   "What is a lone pair really?"
+  ]
+ }
+}

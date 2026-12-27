@@ -1,0 +1,506 @@
+@g9 Short stories | How a few pages can hold a whole life.
+#
+^ I can analyze plot structure.
+- **Freytag's pyramid**: exposition, inciting incident, rising action, climax, falling action, resolution.
+- Writers **manipulate time**: *in medias res*, flashback, foreshadowing, slow or fast pace.
+- **Conflict** drives plot: internal and external. Stories often turn on one **moment of change** or **epiphany**.
+- Ask *why this order?*, not only *what happened?*
+> A story opens with a funeral, then goes back ten years. => We read on to learn **how**, not whether
+~ in medias res = starting in the middle of the action
+~ epiphany = a sudden understanding
+? Starting in the middle of the action is | in medias res | resolution | exposition | epilogue :: Latin: into the middle of things.
+? The inciting incident | sets the main conflict in motion | ends the story | describes the setting | is always a death :: Starts the trouble.
+! *She saw, at last, that her mother had been afraid too.* This is | an epiphany | exposition | a flashback | a frame :: Sudden insight.
+! Skipping five years in one line speeds up | pacing | tone | theme | dialogue :: Time passes fast.
+! An open ending asks readers to | decide what it means | stop thinking | find a sequel | guess the author :: Ambiguity.
+#
+^ I can analyze characterization.
+- **Direct**: told. **Indirect**: **STEAL**: speech, thoughts, effect on others, actions, looks.
+- **Round/flat**, **dynamic/static**, **foil**, **protagonist/antagonist**.
+- **Motivation**: want vs. **need**. Contradictions make people real.
+- Build an inference: detail → what it suggests → why it matters.
+> *He straightened the photograph of the wife he never mentioned.* => **Hidden grief**
+~ indirect characterization = showing traits through behavior
+~ foil = a character who contrasts with another
+? *Marta was cruel* is | direct | indirect | dialogue | symbolic :: Stated.
+? A foil helps readers | see another character more clearly | find the setting | skip ahead | count pages :: Contrast.
+! A character who says *I'm fine* while gripping the table shows | a gap between words and feeling | honesty | direct characterization | a theme :: Action contradicts.
+! Round characters are | complex, with several sides | physically large | minor | always good :: Like real people.
+! Which best explains motivation? | He steals the letter to protect his sister. | He steals the letter. | The letter is blue. | He is tall. :: Why.
+#
+^ I can interpret symbols.
+- A **symbol** is a thing in the story that also means something larger. Clues: repetition, placement (title, ending), strong emotion.
+- **Motif** repeats; **allegory**: the whole story stands for another.
+- Use *suggests, may represent*. Support with **context**.
+- One symbol can hold **opposite** meanings.
+> A caged bird is freed the day the widow sells the house. => **Her own release**
+~ symbol = something concrete that stands for an idea
+~ allegory = a story in which characters and events stand for ideas
+? Which clue most suggests a symbol? | It appears at each key moment | It is old | It is named once | It is cheap :: Repetition.
+? *Animal Farm* is an allegory of | the Russian Revolution | farming | a zoo | the Civil War :: Pigs as leaders.
+! Best sentence: | The locked piano suggests the music she gave up. | The piano is a symbol. | Pianos mean sadness. | There is a piano. :: Object + idea.
+! Saying *green always means envy* is weak because | context decides meaning | green is not a color | it is too long | symbols do not exist :: No fixed code.
+! The title object breaks in the last line. This likely marks | a final change or loss | a printing error | the exposition | comic relief :: Placement.
+#
+^ I can write a literary analysis.
+- **Thesis** = text + technique + meaning: *In "X," Y uses Z to show that …*
+- Paragraph: claim, short embedded quote, analysis of **words**, link to thesis.
+- Present tense; no summary beyond what is needed.
+- Conclusion: *so what?*
+> Topic: setting in "The Lottery." => *Jackson's sunny, ordinary village makes its violence more shocking, **suggesting that cruelty hides in tradition**.*
+~ thesis = the main claim of an essay
+? Which is a thesis? | Poe's short, broken sentences expose a mind falling apart. | Poe wrote many stories. | The story is scary. | A man kills someone. :: Technique + meaning.
+? After a quote you should | explain how its words work | add another quote | start a new paragraph | restate the plot :: Analysis.
+! *The author uses imagery* is weak because it | names no effect or meaning | is too long | is past tense | has no title only :: Toward what?
+! Use which tense for events in a story? | Present | Past | Future | Any mix :: Literary present.
+! A good conclusion | shows why the idea matters | repeats the thesis word for word | adds a new quote | apologizes :: So what.
+@g9 The novel | Follow big ideas across a long book.
+#
+^ I can trace themes.
+- **Theme**: a claim about life the whole novel builds. **Topic**: a word (justice).
+- Track: title, conflicts, changes, symbols, last chapter. **Subplots** echo or question the main theme.
+- *To Kill a Mockingbird*: courage and prejudice; *Of Mice and Men*: dreams, loneliness.
+- State **complex** themes: *Although …, …*
+> Topic: justice => ***Although law promises equal justice, prejudice can decide the case first.***
+~ theme = the insight about life a work develops
+~ subplot = a smaller story within the main one
+? Which is a theme statement? | Loyalty can demand painful choices. | Loyalty | A boy and his dog | Chapter 3 :: A claim.
+? A subplot often | mirrors or contrasts the main theme | has no purpose | ends the book | replaces the hero :: Echo.
+! In *Of Mice and Men*, the dream farm mainly stands for | hope that is out of reach | farming skill | wealth gained | law :: Never owned.
+! Strong evidence of a theme comes from | several parts of the book | one line | the back cover | the length :: Pattern.
+! *Although* in a thesis shows | complexity | doubt about grammar | a list | a summary :: Two sides.
+#
+^ I can use context.
+- **Historical, social, biographical** context shapes a book. *Mockingbird* (1960, set in the 1930s): Jim Crow, the Depression.
+- Use context to **explain**, not to replace the text. Avoid saying the narrator **is** the author.
+- **Critical lenses**: historical, feminist, Marxist (class), psychological, reader-response.
+- Consider **who is silent**.
+> Why does Crooks sleep apart? => **Segregation** in 1930s California
+~ context = the conditions surrounding a work
+~ critical lens = a way of reading that focuses on certain questions
+? Reading a novel for money and power uses a | Marxist lens | feminist lens | psychological lens | formal lens :: Class.
+? Which is good use of context? | 1930s job loss explains the men's fear | The author liked dogs | The book is old | The cover changed :: Explains the text.
+! Asking how women are portrayed is the | feminist lens | historical lens only | Marxist lens | biographical lens :: Gender.
+! A narrator says *I hate the sea.* This means | the narrator hates it; the author may not | the author hates it | readers hate it | nothing :: Separate.
+! A book set in 1935 but written in 1960 reflects | both times | only 1935 | only 1960 | neither :: Two contexts.
+#
+^ I can analyze narrative voice.
+- **First person**: close, limited; perhaps **unreliable**. **Third limited**, **omniscient**, **objective**. **Second** (*you*).
+- **Voice**: diction, syntax, tone. **Adult looking back** (Scout) gives double vision.
+- **Frame** and **multiple narrators**; **free indirect style**: a character's thoughts in third person.
+- Ask what we would lose with another narrator.
+> *Of course they would invite her. They always did, last.* => **Free indirect** sarcasm
+~ unreliable narrator = a narrator whose account we doubt
+~ frame narrative = a story within a story
+? Third person that tells only facts seen and heard is | objective | omniscient | limited | first :: Camera.
+? An adult telling her childhood can show | both what she felt and what she now understands | only the present | nothing new | all minds :: Double vision.
+! Switching narrators each chapter lets readers | compare versions of events | avoid conflict | skip the setting | find the author :: Perspectives.
+! *You push the door. Nobody.* is | second person | first | third | omniscient :: You.
+! Clue to unreliability: | his story keeps changing | he is polite | he is a doctor | he uses *I* :: Contradiction.
+#
+^ I can write an essay on a novel.
+- Read the **prompt**: verbs (*analyze, evaluate, compare*), limits, all parts.
+- Plan: thesis; 3 ideas arranged by **logic**, not by chapter; quotes with pages.
+- **Topic sentences** state ideas, not events. Weave short quotes.
+- Revise: does each paragraph prove the thesis?
+> Weak topic sentence: *In chapter 5, Jem goes outside.* => ***Jem's nighttime dare shows that he still confuses risk with courage.***
+~ topic sentence = the sentence that states a paragraph's point
+? The best way to organize is by | ideas | chapters in order | quote length | characters' ages :: Argument.
+? *Evaluate* asks you to | judge with reasons | list | retell | define :: How well, how far.
+! Which quote use is best? | Atticus asks her to "climb into" another's skin (30). | "Climb into his skin." This is a quote. | Atticus said something on page 30. | Quote: "skin." :: Woven in.
+! A paragraph that only retells events needs | analysis tied to the thesis | more events | a longer quote | a title :: Prove something.
+! Best first step when timed: | plan for five minutes | write the conclusion | count words | copy the prompt :: Map first.
+@g9 Shakespeare: Romeo and Juliet | Love and hate on a bare wooden stage.
+#
+^ I can describe Elizabethan theater.
+- **Globe** (1599), London: open air, **groundlings** standing for a penny, thrust stage, few sets; words paint the scene. **Boys** played women.
+- **Prose** for servants and jokes; **verse** for nobles and strong feeling.
+- **Patriarchy**: fathers arranged marriages. Belief in **fate**, stars, humors, family honor.
+- **Aside**, **soliloquy**, **monologue**.
+> *But soft, what light through yonder window breaks?* => Words **create** the night on a daytime stage
+~ soliloquy = a speech by a character alone, thinking aloud
+~ groundling = a standing audience member
+~ aside = words only the audience hears
+? Who played Juliet in 1597? | A boy | A queen | A nun | Shakespeare's wife :: Women were barred.
+? Alone on stage, a character speaks thoughts: | soliloquy | aside | dialogue | chorus :: Solus = alone.
+! Why do characters say it is dark? | Plays ran in daylight | Fear | Bad eyes | It rhymes :: No lighting.
+! The play's original audience would find Juliet's refusal of Paris | shocking disobedience | normal | funny only | legal :: Father's rule.
+! Servants in the opening mostly speak in | prose | sonnets | Latin | couplets :: Low comic scene.
+#
+^ I can read Shakespeare's language.
+- **Iambic pentameter**: 10 syllables, da-DUM ×5: *But SOFT what LIGHT through YON-der WIN-dow BREAKS*.
+- *thou* (informal you), *thee, thy, thine; art* are; *hath; wherefore* **why**; *anon* soon; *ere* before.
+- Word order flips: *Never was seen so black a day.* Find subject and verb.
+- **Metaphor, oxymoron** (*brawling love*), **pun**, **sonnet** (their first meeting).
+> *Wherefore art thou Romeo?* => **Why** are you Romeo (a Montague)?
+~ iambic pentameter = five unstressed–stressed pairs a line
+~ oxymoron = two opposite words together
+? *Wherefore* means | why | where | when | who :: For what reason.
+? *O brawling love, O loving hate* is | oxymoron | simile | pun | allusion :: Opposites.
+!n How many syllables has a regular iambic pentameter line? | 10 | syllables | 0 :: 5 × 2 = 10
+! *Thou art a villain* means | You are a villain | You draw a villain | Your art is bad | They are villains :: art = are.
+! The lovers' first 14 lines together form a sonnet. This suggests | perfect harmony | a fight | a joke | death only :: Shared poem.
+#
+^ I can follow plot and characters.
+- **Feud** → ball → balcony → secret marriage (**Friar Laurence**) → **Mercutio** killed by **Tybalt**; Romeo kills Tybalt → **banished** → Paris match → sleeping potion → message lost → tomb: poison, dagger → families make peace.
+- **Climax**: Act 3, Scene 1. About **four days**.
+- **Romeo**: impulsive; **Juliet**: practical, grows brave; **Nurse** and **Mercutio**: comic, foils; **Benvolio** peace, **Tybalt** war.
+- Act 5's peace comes too late.
+> What turns comedy into tragedy? => **Mercutio's death**
+~ feud = a long fight between families
+~ banish = force to leave a place
+? Who kills Mercutio? | Tybalt | Romeo | Paris | Benvolio :: Under Romeo's arm.
+? Romeo's punishment is | banishment | death | a fine | prison :: From Verona.
+! Why does the plan fail? | Romeo never gets the letter | The potion is weak | Juliet tells her father | The Nurse lies :: Plague quarantine.
+! Benvolio and Tybalt are foils: | peace and rage | love and law | youth and age | wit and song :: Opposites.
+! Who first proposes a quick marriage? | Juliet | Paris | The Nurse | The Prince :: Balcony scene.
+#
+^ I can discuss themes.
+- **Love vs. hate**; **fate vs. choice** (*star-crossed*, *I defy you, stars*); **haste** (*Too rash, too unadvised, too sudden*); **youth vs. age**; **light and dark**.
+- **Dramatic irony**: the Prologue tells the end.
+- Who is to blame? feud, Friar, parents, chance, haste.
+- Best answers weigh several causes.
+> *These violent delights have violent ends.* => Warns against **haste**
+~ star-crossed = opposed by fate
+~ tragic flaw = a weakness that leads to a hero's fall
+? The Prologue creates | dramatic irony | verbal irony | a flashback | comic relief :: We know they die.
+? *I defy you, stars* shows Romeo | fighting fate | reading maps | giving up | praising night :: Choice.
+! Friar Laurence's line about violent delights fits the theme of | haste | money | friendship | revenge only :: Slow down.
+! Light images around Juliet suggest | love's brightness in a dark world | morning only | her wealth | blindness :: Sun, stars, torches.
+! The strongest blame essay | weighs several causes and argues which matters most | names one and stops | retells the play | blames the author :: Argue.
+@g9 Epic and myth: The Odyssey | A long way home, told for almost 3,000 years.
+#
+^ I can define the epic hero.
+- **Epic**: long narrative poem, serious style, heroic deeds. **Homer**, about 700s BCE, from **oral** tradition.
+- Hero: noble, larger than life, tests, gods help or harm, stands for his culture's values.
+- Features: **invocation** of the Muse, *in medias res*, **epithets** (*rosy-fingered Dawn*), **epic similes**, repetition (memory aid).
+- Values: **xenia** (guest-friendship), **kleos** (glory), cunning, loyalty; **hubris** punished.
+> *Resourceful Odysseus* => **Epithet**
+~ epithet = a descriptive phrase used with a name
+~ xenia = the duty to treat guests and hosts well
+~ hubris = excessive pride
+? *Sing to me of the man, Muse* is | an invocation | an epithet | a simile | a epilogue :: Calls the Muse.
+? Why so many repeated phrases? | They helped singers remember | Printing errors | Rhyme in English | To fill pages :: Oral.
+! The Cyclops eating guests breaks | xenia | kleos | hubris | epithet :: Host's duty.
+! *The Odyssey* starts in the tenth year, so it opens | in medias res | at the birth | at the end | with a map :: Middle.
+! Odysseus is known above all for | cleverness | size | wealth | singing :: Man of twists and turns.
+#
+^ I can retell the journey.
+- After **Troy**, 10 years: Cicones → **Lotus Eaters** (forget home) → **Cyclops** Polyphemus (*Nobody*; brags his name → **Poseidon's** anger) → **Aeolus** (bag of winds) → Laestrygonians → **Circe** (pigs) → **Underworld** (Tiresias) → **Sirens** → **Scylla and Charybdis** → sun god's cattle (all men lost) → **Calypso**, 7 years → Phaeacians → **Ithaca**.
+- Disguised as a beggar; **bow contest**; kills suitors; **Penelope's** bed test.
+- **Telemachus** grows up; **Athena** helps. **Argos** the dog knows him.
+> Why does the voyage take ten years? => Poseidon's revenge, crew's mistakes, **his boast**
+~ suitor = a man seeking to marry a woman
+? What does Odysseus call himself to trick the Cyclops? | Nobody | King | Zeus | Stranger :: *Nobody is hurting me!*
+? What did the crew do with Aeolus's bag? | Opened it, sending them back | Sold it | Sank it | Gave it to Circe :: Greed.
+! How does Penelope delay the suitors? | Unweaving a shroud each night | Hiding | Fighting | Sailing :: Loom trick.
+! How does she test Odysseus? | With the secret of their bed | With gold | By a race | With a song :: Carved from a living tree.
+! *Between Scylla and Charybdis* means | between two dangers | at home | asleep | rich :: Monster and whirlpool.
+#
+^ I can discuss themes.
+- **Homecoming** (*nostos*), **loyalty**, **temptation**, **cleverness over strength**, **hospitality**, **pride**, **fate and gods**.
+- Penelope equals him in cunning.
+- Is the killing of the suitors **justice or revenge**? Values differ by time.
+- *Telemachus's* coming-of-age.
+> Refuses to become immortal with Calypso => Chooses **home** and a mortal life
+~ nostos = the return home
+? The Lotus Eaters episode is about | forgetting one's goal | war | storms | wealth :: Temptation.
+? Shouting his real name at the Cyclops shows | hubris | xenia | loyalty | fear :: Pride costs ten years.
+! Tied to the mast to hear the Sirens, he shows | curiosity with self-control | weakness only | deafness | anger :: Plans ahead.
+! Good and bad hosts are set side by side to teach | xenia | sailing | farming | poetry :: Phaeacians vs. Cyclops.
+! A modern reader may question | killing the maids | sailing | the dog | the weather :: Values change.
+#
+^ I can find modern echoes.
+- *O Brother, Where Art Thou?*; Atwood's ***The Penelopiad***; Miller's ***Circe***; *Percy Jackson*; Joyce's *Ulysses*.
+- Words: *odyssey, mentor, siren song*. Soldiers' homecomings read it today.
+- Retellings give voice to the **silent**: Circe, Penelope, maids.
+- **Hero's journey** pattern in films.
+> *Siren song of easy money* => attractive but **dangerous**
+~ retelling = an old story told again with a new angle
+? *Mentor* comes from | the friend who guided Telemachus | a god of war | a ship | a city :: Athena in disguise.
+? An *odyssey* today means | a long, eventful journey | a short trip | a poem | a ship :: From Odysseus.
+! *The Penelopiad* mainly changes | whose voice tells it | the sea | the century of print | the gods' names :: Penelope and the maids.
+! Why do veterans' groups read *The Odyssey*? | It shows the struggle of coming home | It is short | It is funny | It teaches sailing :: Nostos.
+! Which plot echoes it best? | A lost crew faces strange worlds on the way home | A cook opens a cafe | Two kids find a dog | A trial about land :: *Star Trek: Voyager*.
+@g9 Poetry analysis | Slow down and let each word work.
+#
+^ I can analyze imagery.
+- Images for all **senses**: visual, auditory, tactile, olfactory, gustatory.
+- **Figurative**: simile, metaphor, **extended metaphor**, personification, **synecdoche** (part for whole), **metonymy** (linked thing).
+- Ask what the image makes you **feel** and how images **connect** (patterns).
+- **Connotation** of single words.
+> *Hope is the thing with feathers* => Extended metaphor: hope as a **bird** that keeps singing
+~ extended metaphor = one comparison carried through many lines
+~ metonymy = naming a thing by something linked to it
+? *The White House said no* is | metonymy | simile | onomatopoeia | hyperbole :: Place for president.
+? *All hands on deck* is | synecdoche | allusion | irony | rhyme :: Hands for sailors.
+! *The kitchen's burnt-sugar air* appeals to | smell | sound | touch only | sight only :: Olfactory.
+! Many images of rust and dust build a mood of | decay | joy | speed | wealth :: Pattern.
+! *Slender, skinny, gaunt*: the most negative is | gaunt | slender | both equal | none :: Connotation.
+#
+^ I can analyze meter and form.
+- **Foot**: iamb (da-DUM), trochee (DUM-da), anapest (da-da-DUM), dactyl (DUM-da-da). **Pentameter** 5, **tetrameter** 4.
+- **Sonnet**: 14 lines. **Shakespearean**: ABAB CDCD EFEF GG; **Petrarchan**: octave + sestet; **volta** = turn.
+- **Free verse**, **blank verse** (unrhymed iambic pentameter), **villanelle**, **haiku**, **ode**, **elegy**.
+- **Enjambment** vs. **end-stop**; **caesura**: pause inside. A **break** in pattern marks importance.
+> *Tyger Tyger, burning bright* => **Trochaic** tetrameter: hammer beats
+~ volta = the turn in a sonnet
+~ enjambment = a sentence running past the line end
+~ blank verse = unrhymed iambic pentameter
+? A sonnet has how many lines? | 14 | 10 | 12 | 16 :: Both types.
+? Lines 13–14 rhyme GG in a | Shakespearean sonnet | haiku | villanelle | ballad :: Couplet.
+! *Once upon a midnight dreary* is | trochaic | iambic | anapestic | free verse :: DUM-da.
+! Blank verse differs from free verse in having | a regular meter | rhyme | no lines | 14 lines :: Iambic pentameter.
+! A poem in steady meter breaks its beat at the word *stop*. The effect: | the reader stumbles, feeling the halt | none | a mistake | a joke :: Form follows meaning.
+#
+^ I can analyze tone and shifts.
+- **Tone**: speaker's attitude; from diction, images, syntax, sound. Use **exact** words: *wistful, bitter, reverent, wry*.
+- **Shift** signals: *but, yet, now*; stanza break; change in line length or tense.
+- **Speaker** is not the poet.
+- Two words are better than one: *tender but resigned*.
+> Praise for 8 lines, then *But you are gone.* => Shifts from **joyful to grieving**
+~ tone = the speaker's attitude
+~ shift = a change in tone, time or idea
+? Which names a tone precisely? | Wistful | Good | Interesting | Poetic :: Longing sadness.
+? Where is a shift likely? | At *yet* | In the title | At a comma in a list | On page 1 :: Signal word.
+! *My mistress' eyes are nothing like the sun* sounds | playful and mocking of love poems | furious | grief-stricken | scientific :: Sonnet 130.
+! The person talking in a poem is the | speaker | author always | reader | editor :: May be invented.
+! Harsh sounds (*crack, grit*) support a tone that is | bitter | gentle | sleepy | cheerful :: Cacophony.
+#
+^ I can compare poems.
+- Find a **shared idea**, then **differences** in tone, form and view.
+- Structure: point by point. Verbs: *whereas, both, by contrast*.
+- Thesis: *While both … , A …, but B …*
+- Compare **methods**, not only topics.
+> Two war poems: one a neat sonnet, one broken free verse => Order vs. **chaos** shows their views of war
+~ comparative thesis = a claim about two works together
+? Best thesis: | Both poets mourn, but Owen blames while Brooke honors. | Both are about war. | Owen is better. | They are poems. :: Likeness + difference.
+? Point-by-point means | each paragraph treats both poems | all of A, then all of B | only one poem | a list :: Alternate.
+! Comparing method means asking | how each creates its effect | which is longer | who is famous | what year :: Technique.
+! *Whereas* signals | contrast | cause | time | example :: Unlike.
+! A comparison without quotes lacks | evidence | a title | rhyme | length :: Prove it.
+@g9 Rhetorical analysis | Explain how a speaker moves an audience.
+#
+^ I can identify the rhetorical situation.
+- **SOAPSTone**: speaker, occasion, audience, purpose, subject, tone. Also **exigence**: what made it urgent.
+- **Audience** beliefs shape choices.
+- **Rhetorical triangle**: speaker, audience, subject.
+- Purpose verb: *to urge, to honor, to warn, to criticize*.
+> King, *Letter from Birmingham Jail*, 1963 => Occasion: jail and clergy's criticism. Purpose: **defend direct action**
+~ exigence = the problem or event that prompts a text
+~ audience = the people addressed
+? What prompts a text is its | exigence | tone | syntax | thesis :: Why now.
+? King's letter was first addressed to | eight clergymen | Congress | children | a jury :: Alabama.
+! The same mayor uses jokes with students and data with bankers. He adapts to | audience | exigence | tone only | grammar :: Who listens.
+! *To persuade parents to vaccinate* states | purpose | speaker | occasion | tone :: Goal.
+! Which is the occasion? | The day after the school fire | Angry | The principal | Safety :: When and why.
+#
+^ I can analyze appeals.
+- **Ethos, pathos, logos** in the real text: point to words. **Kairos**: timing.
+- Ethos is built by credentials, fairness, shared values, *we*.
+- Judge: is the appeal **earned**? Too much pathos = manipulation.
+- Do not just label: explain **why it works on this audience**.
+> *We who have lost sons …* => Builds **ethos** (one of us) and **pathos**
+~ ethos = credibility
+~ kairos = the right moment
+? Admitting the other side has a point builds | ethos | pathos | kairos | syntax :: Fairness.
+? *If costs rise 5% a year, the fund is gone by 2031* is | logos | pathos | ethos | anaphora :: Reasoning.
+! Best analysis: | By naming the local river, she makes a global issue personal to her neighbors. | She uses pathos. | It is emotional. | She has logos. :: Why it works.
+! Shared words such as *our children* mainly | create unity | give data | insult | add humor :: We.
+! An ad with only crying children and no facts is likely | manipulative | logical | scientific | neutral :: Unearned pathos.
+#
+^ I can analyze devices.
+- **Anaphora, parallelism, antithesis, tricolon, rhetorical question, juxtaposition, repetition, allusion, asyndeton** (no *and*), **polysyndeton** (many).
+- **Diction** and **syntax**: short sentence after long = punch.
+- Formula: device + quote + **effect on audience** + purpose.
+- Pick 2–3 that matter.
+> *I came, I saw, I conquered.* => **Asyndeton**: speed and certainty
+~ juxtaposition = placing two things side by side for contrast
+~ asyndeton = leaving out conjunctions
+? *With malice toward none, with charity for all* shows | parallelism and antithesis | asyndeton only | irony | a pun :: Lincoln.
+? *And the rain and the mud and the cold* is | polysyndeton | asyndeton | allusion | antithesis :: Many ands: weary.
+! A one-word sentence after a long one | gives emphasis | is an error | hides meaning | is anaphora :: Punch.
+! King quotes the Declaration to | hold the nation to its own words | show off | fill time | tell a joke :: Allusion.
+! The weakest comment is | *This helps the reader read on.* | *The list wears the reader down like the march.* | *The question forces guilt.* | *The echo ties past to present.* :: Says nothing.
+#
+^ I can write a rhetorical analysis.
+- **Thesis**: *[Speaker] uses X and Y to [purpose] [audience].* Do not argue the topic itself.
+- Organize by **moves** in the text: *first … then turns … finally*.
+- Strong verbs: *evokes, contrasts, concedes, urges*. Not *uses* each time.
+- Always connect to **purpose**.
+> Write a thesis about King's letter. => *By contrasting calm waiting with vivid scenes of injustice, King pushes moderate readers to see delay itself as wrong.*
+~ rhetorical analysis = an essay on how a text persuades
+? Which mistake is most common? | Arguing whether the speaker is right | Quoting | Using present tense | Naming the audience :: Analyze, not debate.
+? Organizing by moves means following | the speech's own progression | alphabet order | device lists | your opinion :: Beginning, turn, end.
+! Best verb: | She *concedes* the cost before … | She *says* | She *does* | She *uses uses* :: Precise.
+! Which thesis is best? | Chavez pairs religious allusion with plain facts to win over cautious workers. | Chavez uses rhetoric. | Chavez is right. | This essay will discuss Chavez. :: Choices + purpose + audience.
+! Each body paragraph ends by | tying the effect to the purpose | quoting again | naming a new device | thanking :: Link.
+@g9 Grammar and style | Sentences that are correct, clear and lively.
+#
+^ I can use parallel structure.
+- Items in a list or pair need the **same form**: *hiking, swimming and **biking***.
+- With **correlatives**: *not only … but also, either … or*: same form after each.
+- Comparisons: *Reading is easier than **writing***.
+- Parallelism adds **rhythm**.
+> *She likes to cook, singing and to paint.* => *She likes **to cook, to sing and to paint**.*
+~ parallel structure = matching grammatical form
+? Which is parallel? | He is smart, kind and funny. | He is smart, kind and has humor. | He is smart, with kindness and funny. | He is smart, kind and he jokes. :: Three adjectives.
+? *Not only ___ but also wrote it.* | sang the song | she sang the song | singing the song | the song sang :: Verb after each.
+! Fix: *The job requires patience, skill and being strong.* | patience, skill and strength | patient, skill and strong | patience, skilled, strong | being patient, skill, strength :: Nouns.
+! *I would rather walk than ___.* | drive | driving | to driving | drove :: Same form.
+! Why did Lincoln use *of the people, by the people, for the people*? | Rhythm and stress | Grammar rules only | By accident | To be longer :: Parallel.
+#
+^ I can use phrases and clauses.
+- **Clause**: subject + verb. **Phrase**: not. Types: participial, appositive, prepositional, absolute (*Her hands shaking, she …*).
+- **Adjective clause** (*who, that, which*), **adverb clause** (*because, when*), **noun clause** (*What he said …*).
+- **Dangling modifier**: *Walking home, **the rain** began* → *Walking home, **I felt** the rain*.
+- **Fragment**, **run-on**, **comma splice**: fix.
+> *Because the bridge was out.* => Fragment; attach: *Because the bridge was out, **we turned back**.*
+~ appositive = a noun phrase that renames a noun
+~ dangling modifier = a phrase with nothing logical to describe
+? *My aunt, a pilot, called.* *A pilot* is | an appositive | a verb phrase | an adverb clause | an absolute :: Renames.
+? *It rained, we left.* is a | comma splice | fragment | correct sentence | phrase :: Two sentences.
+! Fix: *Running late, the bus was missed.* | Running late, I missed the bus. | The bus was missed running late. | Running late, the bus left. | Late running, the bus missed. :: Who ran?
+! *What she wants is quiet.* *What she wants* is a | noun clause | adverb clause | phrase | participle :: Subject.
+! *The man who called is here.* The clause *who called* acts as | an adjective | a noun | an adverb | a verb :: Which man.
+#
+^ I can use semicolons and colons.
+- **Semicolon**: joins two **related complete** sentences; before *however, therefore* + comma; in lists with commas.
+- **Colon**: after a **complete** sentence, before a list, quote or explanation. Not after *are* or *such as*.
+- *I have one rule: listen.*
+- Dash for drama.
+> *It was late however we stayed.* => *It was late**; however,** we stayed.*
+~ semicolon = joins closely related complete sentences
+~ conjunctive adverb = a linking word such as however
+? Which is right? | I called; no one answered. | I called; and no one. | Because I called; no one. | I; called no one. :: Two sentences.
+? Which is right? | Bring three things: a pen, a pad and lunch. | Bring: a pen, a pad and lunch. | Things such as: a pen. | You need to: rest. :: Complete before colon.
+! *We visited Rome, Italy; Paris, France; and Bonn, Germany.* Semicolons are there because | items contain commas | cities are far | there are three | it is a quote :: Clear groups.
+! *She was tired; therefore she slept.* needs | a comma after therefore | a colon | no semicolon | a dash :: therefore,
+! Which punctuation fits? *He got what he wanted__silence.* | colon | semicolon | comma only | period :: Names it.
+#
+^ I can write concisely.
+- Cut: *due to the fact that* → because; *at this point in time* → now; *there are … that*; doubled words (*each and every*).
+- Turn nouns to **verbs**: *made a decision* → *decided*. Prefer **active**.
+- Vary length and openings.
+- Exact word beats modifier: *ran quickly* → *sprinted*.
+> *There are many students who are of the opinion that …* => ***Many students think …***
+~ concise = saying much in few words
+~ nominalization = turning a verb into a noun
+? Shorten *in the event that*. | if | when never | so | as :: One word.
+? *conducted an investigation of* → | investigated | investigation | did investigating | was investigative :: Verb.
+! Most concise: | She apologized. | She made an apology. | An apology was made by her. | There was an apology that she made. :: Two words.
+! *Completely finished* repeats because | finished is already complete | finished is a noun | it is passive | it is a cliché only :: Redundant.
+! Five short sentences in a row feel | choppy; combine some | elegant always | concise | parallel :: Vary.
+@g9 Argument and research | Build a case that survives a hard look.
+#
+^ I can write a thesis.
+- **Arguable, specific, supportable**; answers a question.
+- Template: *Although [counter], [claim] because [reasons].*
+- Not a fact, announcement (*This paper will …*) or question.
+- Refine after research.
+> *Social media is bad.* => *Although it connects teens, **unlimited social media harms sleep, so apps should default to nighttime limits**.*
+~ thesis statement = the main claim of an argument
+? Which is a thesis? | Cities should make buses free because it cuts traffic. | Buses carry people. | This paper is about buses. | Are buses free? :: Claim + reason.
+? *Although* clause gives | the counterview | the evidence | the source | the title :: Concession.
+! Too broad: | Technology changed everything. | Schools should teach coding in grade 6. | The town should close Main Street to cars on Sundays. | Zoos should end elephant shows. :: No focus.
+! If evidence goes against your thesis, | revise it | hide it | drop the sources | shout :: Honest.
+! A thesis usually sits | at the end of the introduction | in the last line of the paper only | in the title | in a footnote :: Early map.
+#
+^ I can choose and use evidence.
+- **Relevant, sufficient, credible, current**. Kinds: statistics, studies, expert views, examples.
+- **Claim – evidence – reasoning**. Reasoning is **your** job.
+- **Primary** vs. **secondary** sources; peer review.
+- Watch sample, funding, date.
+> *68% of 2,000 teens slept under 7 hours (CDC).* Reasoning? => *If most are short of sleep, **late starts would help most students**.*
+~ sufficient = enough to support the claim
+~ primary source = an original document or first-hand account
+? One friend's story as proof is | insufficient | peer-reviewed | current | primary data for all :: One case.
+? A soldier's 1863 letter is | primary | secondary | tertiary | fiction :: First-hand.
+! A soda company's study says soda is healthy. First concern? | Funding bias | Length | Font | Date only :: Interest.
+! Reasoning is | the link between evidence and claim | another quote | the citation | the hook :: Therefore.
+! Best evidence on current teen sleep: | a 2023 national survey | a 1970 book | a blog comment | an ad for beds :: Current, credible.
+#
+^ I can answer counterarguments.
+- **Steel man**: state the best opposing view. Then **refute**, **limit**, or **outweigh**.
+- *Critics argue … This overlooks … Even so …*
+- Tone: respectful. Raises **ethos**.
+- Do not raise one you cannot answer.
+> *Critics argue late starts disrupt buses. **Yet** districts that changed schedules in stages reported few problems.*  => Concede, then answer with **evidence**
+~ counterargument = a reason against your claim
+~ rebuttal = your answer to it
+? A steel man is | the strongest form of the other view | a weak version | a fallacy | your thesis :: Fair.
+? *Even so* leads into | your rebuttal | their claim | a citation | the title :: Turn back.
+! Outweighing means | your benefits matter more than their costs | they lie | there is no cost | you repeat :: Balance.
+! Including a counterargument makes readers | trust you more | lose interest | doubt grammar | agree with them :: Ethos.
+! *Only an idiot would disagree* | hurts your credibility | is a rebuttal | is evidence | is concise :: Ad hominem.
+#
+^ I can cite in MLA.
+- In-text: **(Author page)**: (Lee 24). If named in the sentence: (24). No author: (*Title* or "Title").
+- **Works Cited**: alphabetical, hanging indent, double-spaced: Author. "Title." *Container*, date, location.
+- Cite **quotes, paraphrases and ideas**; not common knowledge.
+- **Plagiarism**, even by accident, breaks trust. **Patchwriting** (swapping words) counts.
+> Lee says teens need sleep, p. 24. => *Lee argues that teens need nine hours **(24)**.*
+~ parenthetical citation = a source in parentheses in your text
+~ plagiarism = using others' work without credit
+? Which is right MLA? | (Garcia 45) | (Garcia, p. 45) | (Garcia, 2020, 45) | [45 Garcia] :: Author page.
+? What needs no citation? | Water freezes at 0°C | A survey result | A paraphrased idea | A quote :: Common knowledge.
+! The Works Cited is ordered by | author's last name | date | page | order used :: Alphabetical.
+! Changing a few words of a source without credit is | plagiarism | paraphrase | summary | synthesis :: Patchwriting.
+! Article titles go in | quotation marks | italics | bold | capitals :: Containers in italics.
+@g9 Media literacy | Read the message, the maker and the money.
+#
+^ I can tell news from opinion.
+- **News**: facts, several sources, neutral words. **Opinion/editorial/column**: argues. **Sponsored content**: an ad that looks like news.
+- **Fact** can be checked; **opinion** judges; **claims** need checking.
+- Labels: *Opinion, Analysis, Sponsored*.
+- Good news corrects its errors.
+> *The council's foolish vote* => *foolish* is **opinion**
+~ editorial = an article giving the paper's opinion
+~ sponsored content = paid material made to look like an article
+? Which is a fact? | The bill passed 52–48. | The bill is a disaster. | Voters deserve better. | It was a brave vote. :: Checkable.
+? *Paid partnership* means | advertising | news | satire | analysis :: Money.
+! A signed column titled *Why We Must Ban Cars* is | opinion | news | a study | an ad :: Argues.
+! News reports show fairness by | quoting several sides | one source | jokes | capital letters :: Balance.
+! An outlet that prints corrections is | more trustworthy | less trustworthy | fake | biased always :: Accountable.
+#
+^ I can detect bias.
+- **Selection** (what is covered, left out), **placement**, **word choice** (*protest/riot, undocumented/illegal*), **photo**, **source**, **framing**.
+- **Confirmation bias**: we believe what fits. **Filter bubble**: apps feed more of the same.
+- Compare outlets on the **same event**.
+- Bias does not always mean false.
+> *Crowd demands justice* vs. *Mob disrupts traffic* => **Framing**
+~ framing = presenting facts so as to suggest a view
+~ confirmation bias = favoring what we already believe
+? Leaving out a key fact is bias by | omission | placement | photo | headline :: Selection.
+? A feed that shows only views you like is a | filter bubble | byline | headline | primary source :: Algorithm.
+! Best way to see framing: | compare several outlets | read one twice | skip headlines | check font :: Side by side.
+! You trust a post since it agrees with you. This is | confirmation bias | fact-checking | satire | sampling :: Pause.
+! Using a scowling photo of only one candidate is bias by | photo choice | byline | statistics | omission of date :: Image.
+#
+^ I can fact-check.
+- **SIFT**: **S**top, **I**nvestigate source, **F**ind better coverage, **T**race to the original.
+- **Lateral reading**: leave the page. Sites: Snopes, PolitiFact, FactCheck.org, Reuters.
+- **Misinformation** (mistake) vs. **disinformation** (on purpose).
+- Strong emotion = signal to slow down.
+> Shocking quote with no source => **Trace**: did they say it, when, in what context?
+~ disinformation = false information spread on purpose
+~ lateral reading = checking what others say about a source
+? The first step in SIFT is | Stop | Share | Search | Save :: Before reacting.
+? Sharing a false story you believed is | misinformation | disinformation | satire | news :: No intent.
+! A quote is real but cut so the meaning flips. This is caught by | tracing the original context | checking spelling | counting likes | the font :: T.
+! Professional fact-checkers mostly | open new tabs | read the About page only | trust .org | reread :: Lateral.
+! Which should slow you down most? | A post that makes you furious | A weather chart | A recipe | A bus schedule :: Emotion.
+#
+^ I can analyze images and persuasion.
+- **Camera angle, crop, color, text, celebrity, music, symbols**. Every media message is **constructed**.
+- **Propaganda** techniques: bandwagon, fear, name-calling, card stacking, testimonial, transfer (flag).
+- **AI images**: hands, text, light, too-perfect; check the source; reverse search.
+- Who made it? For whom? What is missing? Who gains?
+> A politician before a huge flag => **Transfer** of patriotism
+~ propaganda = one-sided material made to influence
+~ transfer = linking a product or person to a respected symbol
+? Showing only good facts is | card stacking | transfer | bandwagon | testimonial :: Hides the rest.
+? A tight crop can make a crowd look | larger than it is | silent | older | official :: Edges hidden.
+! Slow music and gray color over an opponent's face aim at | fear or distrust | joy | logic | humor :: Mood.
+! *Who gains if I believe this?* asks about | purpose | grammar | layout | date :: Motive.
+! Best check on a dramatic photo: | reverse image search | zoom | like count | ask a friend :: Find the first use.

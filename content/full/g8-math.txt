@@ -1,0 +1,549 @@
+@g8 Exponents and scientific notation | Handle the huge and the tiny with a few rules.
+#
+^ I can use the laws of exponents.
+- **Multiply** same base: add: x^{3} · x^{4} = x^{7}. **Divide**: subtract: x^{9} ÷ x^{2} = x^{7}. **Power of a power**: multiply: (x^{3})^{4} = x^{12}.
+- **Power of a product**: (2x)^{3} = 8x^{3}.
+- The **base must match**. 2^{3} · 3^{2} stays as it is.
+- Why: x^{3} · x^{4} is three x's and four x's.
+> (3^{2} · 3^{5}) ÷ 3^{4} => 3^{7−4} = 3^{3} = **27**
+~ base = the number being multiplied by itself
+~ exponent = how many times the base is a factor
+? 5^{6} · 5^{2} = | 5^{8} | 5^{12} | 25^{8} | 10^{8} :: Add the exponents.
+? (y^{5})^{3} = | y^{15} | y^{8} | 3y^{5} | y^{2} :: Multiply.
+! 7^{10} ÷ 7^{5} = | 7^{5} | 7^{2} | 1 | 7^{15} :: Subtract.
+! (4a^{2})^{2} = | 16a^{4} | 4a^{4} | 8a^{4} | 16a^{2} :: Square both parts.
+!n What is 2^{3} · 2^{4}? | 128 |  | 0 :: 2 × 2 × 2 × 2 × 2 × 2 × 2 = 128
+#
+^ I can use zero and negative exponents.
+- x^{0} = **1** (x not 0). x^{−n} = **1/x^{n}**.
+- Pattern: 2^{2} = 4, 2^{1} = 2, 2^{0} = 1, 2^{−1} = 1/2: halve each time.
+- A negative exponent does **not** make the answer negative.
+- 1/x^{−n} = x^{n}.
+> 4^{−2} => 1/16
+~ reciprocal = one divided by the number
+? 9^{0} = | 1 | 0 | 9 | −9 :: Any nonzero base.
+? 5^{−2} = | 1/25 | −25 | −10 | 1/10 :: 1 over 5 squared.
+! 3^{2} · 3^{−5} = | 1/27 | 27 | −27 | 1/3^{7} :: 3^{−3}.
+!n What is 2^{−3} as a decimal? | 0.125 |  | 0 :: 1 ÷ (2 × 2 × 2) = 0.125
+! x^{4} ÷ x^{6} = | 1/x^{2} | x^{2} | x^{10} | −x^{2} :: x^{−2}.
+#
+^ I can write scientific notation.
+- **a × 10^{n}**, with 1 ≤ a < 10. Big number → positive n. Small → negative.
+- 93,000,000 = 9.3 × 10^{7}. 0.00052 = 5.2 × 10^{−4}.
+- Count how many places the point moves.
+- Compare exponents first, then a.
+> 6.02 × 10^{5} => 602,000
+~ scientific notation = a number from 1 to 10 times a power of 10
+? 45,000 = | 4.5 × 10^{4} | 45 × 10^{3} | 4.5 × 10^{3} | 0.45 × 10^{5} :: Moved 4 places.
+? 0.0071 = | 7.1 × 10^{−3} | 7.1 × 10^{3} | 71 × 10^{−4} | 7.1 × 10^{−2} :: Moved 3 places.
+! Which is largest? | 2 × 10^{6} | 9 × 10^{5} | 8.7 × 10^{4} | 5 × 10^{−7} :: Greatest exponent.
+!n Write 3.08 × 10^{4} in standard form. | 30800 |  | 0 :: 3.08 × 10000 = 30800
+! Which is in correct scientific notation? | 6.1 × 10^{8} | 61 × 10^{7} | 0.61 × 10^{9} | 6.1 × 8^{10} :: a from 1 to 10, base 10.
+#
+^ I can calculate in scientific notation.
+- **Multiply**: multiply a's, add exponents. **Divide**: divide, subtract. Fix a if it is not 1–10.
+- **Add/subtract**: make exponents the **same** first.
+- *How many times larger?* → divide.
+- Calculators show 3.2E7 = 3.2 × 10^{7}.
+> (4 × 10^{5})(3 × 10^{2}) => 12 × 10^{7} = **1.2 × 10^{8}**
+~ order of magnitude = the power of ten of a number
+? (2 × 10^{3})(4 × 10^{6}) = | 8 × 10^{9} | 6 × 10^{9} | 8 × 10^{18} | 8 × 10^{3} :: Add exponents.
+?n How many times larger is 6 × 10^{8} than 2 × 10^{5}? | 3000 | times | 0 :: 6 ÷ 2 × 1000 = 3000
+! 3 × 10^{4} + 5 × 10^{3} = | 3.5 × 10^{4} | 8 × 10^{7} | 8 × 10^{4} | 3.5 × 10^{7} :: 3 + 0.5.
+! (8 × 10^{−2}) ÷ (2 × 10^{3}) = | 4 × 10^{−5} | 4 × 10^{1} | 6 × 10^{−5} | 4 × 10^{5} :: −2 − 3.
+! (5 × 10^{4})(6 × 10^{3}) = | 3 × 10^{8} | 30 × 10^{12} | 3 × 10^{7} | 1.1 × 10^{8} :: 30 × 10^{7}.
+@g8 Roots and irrational numbers | Undo powers and meet numbers that never settle.
+#
+^ I can find square and cube roots.
+- √49 = **7** since 7² = 49. ∛27 = **3** since 3³ = 27.
+- x² = 49 has **two** solutions: ±7. x³ = 27 has **one**: 3. ∛(−8) = −2.
+- Learn squares to 15² = 225 and cubes to 5³ = 125, 10³.
+- √(4/9) = 2/3. √0.25 = 0.5.
+> x² = 121 => x = **±11**
+~ perfect square = the square of a whole number
+~ square root = a number that multiplied by itself gives the number
+?n What is √144? | 12 |  | 0 :: 144 ÷ 12 = 12
+? Solve x² = 36. | 6 and −6 | 6 only | 18 | −6 only :: Both squares are 36.
+!n What is ∛125? | 5 |  | 0 :: 125 ÷ 5 ÷ 5 = 5
+!n A square has area 196 m². What is its side? | 14 | m | 0 :: 196 ÷ 14 = 14
+! √(−9) in real numbers | does not exist | is −3 | is 3 | is 81 :: No real number squares to −9.
+#
+^ I can tell rational from irrational.
+- **Rational**: can be a fraction of integers: 5, −0.75, 0.333…, √16. **Irrational**: decimal never ends or repeats: π, √2, √7.
+- The root of a whole number that is **not** a perfect square is irrational.
+- All together: **real** numbers.
+- Rational + irrational = irrational.
+> Sort: √25, √5, 22/7, π. => Rational: **√25, 22/7**. Irrational: **√5, π**
+~ irrational number = a number that cannot be written as a fraction of integers
+? Which is irrational? | √10 | √100 | 0.121212… | 4.5 :: 10 is not a perfect square.
+? 0.131313… is | rational | irrational | not real | an integer :: 13/99.
+! Which is rational? | √81 | √8 | π | √3 :: 9.
+! 3.14 is | rational | irrational | equal to π | not real :: It ends; π does not.
+! 2 + √3 is | irrational | rational | 5 | an integer :: Adding 2 does not fix it.
+#
+^ I can approximate irrational numbers.
+- Find the perfect squares on both sides: 49 < 53 < 64, so √53 is between **7 and 8**, nearer 7.
+- Test tenths: 7.3² = 53.29, 7.2² = 51.84 → about **7.3**.
+- Place on a number line, then compare.
+> Compare √30 and 5.5 => 5.5² = 30.25 → √30 is **slightly less**
+~ approximate = find a close value
+? √20 is between | 4 and 5 | 5 and 6 | 19 and 21 | 9 and 11 :: 16 and 25.
+? To the nearest tenth, √90 is about | 9.5 | 9.1 | 45 | 9.9 :: 9.5² = 90.25.
+! Order: √15, 4, 3.5 | 3.5, √15, 4 | √15, 3.5, 4 | 4, √15, 3.5 | 3.5, 4, √15 :: About 3.87.
+! Which is closest to √68? | 8.2 | 8.8 | 34 | 7.9 :: 8.2² = 67.24.
+! π² is closest to | 10 | 6 | 9 | 12 :: 3.14² is about 9.87.
+#
+^ I can turn repeating decimals into fractions.
+- Let x = 0.777… Then 10x = 7.777… Subtract: 9x = 7 → **x = 7/9**.
+- Two repeating digits → multiply by 100: 0.454545… = 45/99 = 5/11.
+- 0.1666…: 10x = 1.666…, 100x = 16.666… → 90x = 15 → 1/6.
+- 0.999… = 1.
+> 0.363636… => 36/99 = **4/11**
+~ repeating decimal = a decimal with a block that repeats forever
+? 0.444… = | 4/9 | 4/10 | 44/100 | 2/5 :: 9x = 4.
+? For 0.272727…, first multiply by | 100 | 10 | 27 | 9 :: Two digits repeat.
+! 0.272727… = | 3/11 | 27/100 | 2/7 | 27/90 :: 27/99.
+! 0.8333… = | 5/6 | 83/99 | 8/9 | 4/5 :: 90x = 75.
+! 1.222… = | 11/9 | 12/9 | 122/100 | 6/5 :: 1 + 2/9.
+@g8 Linear equations | Balance both sides until one x remains.
+#
+^ I can solve with variables on both sides.
+- Move variables to **one** side, numbers to the other. 7x − 4 = 3x + 12 → 4x = 16 → x = 4.
+- Move the **smaller** x term to avoid negatives.
+- **Check** in the original.
+> 5 − 2x = x − 7 => 12 = 3x; **x = 4**
+~ inverse operation = one that undoes another
+?n Solve 6x + 5 = 2x + 29. | 6 |  | 0 :: (29 − 5) ÷ (6 − 2) = 6
+?n Solve 3x − 8 = 5x + 2. | -5 |  | 0 :: (0 − 8 − 2) ÷ (5 − 3) = -5
+!n Solve 9 − x = 3x − 7. | 4 |  | 0 :: (9 + 7) ÷ 4 = 4
+!n Solve 0.5x + 3 = 2x − 6. | 6 |  | 0 :: (3 + 6) ÷ (2 − 0.5) = 6
+!n Solve x/2 − 1 = x/3 + 2. | 18 |  | 0 :: 3 ÷ (0.5 − 0.3333333333333333) = 18
+#
+^ I can distribute and combine first.
+- Steps: **distribute → combine like terms → move x → divide**.
+- 3(x − 2) + 4 = 2x + 9 → 3x − 2 = 2x + 9 → x = 11.
+- **Clear fractions**: multiply every term by the LCD.
+- Watch −(x − 5) = −x + 5.
+> 2(3x + 1) − x = 17 => 5x + 2 = 17; **x = 3**
+~ distribute = multiply each term in parentheses
+?n Solve 4(x − 3) = 20. | 8 |  | 0 :: 20 ÷ 4 + 3 = 8
+?n Solve 5x − 2(x + 4) = 7. | 5 |  | 0 :: (7 + 8) ÷ 3 = 5
+!n Solve 3(2x − 1) = 4x + 11. | 7 |  | 0 :: (11 + 3) ÷ (6 − 4) = 7
+!n Solve 8 − (x + 2) = 2x. | 2 |  | 0 :: (8 − 2) ÷ 3 = 2
+! To clear fractions in x/4 + 1/6 = 2, multiply by | 12 | 24 only | 10 | 4 :: The least common denominator.
+#
+^ I can find when there is no solution or many.
+- End with **x = a** → one. **5 = 5** (true) → **infinitely many**. **3 = 8** (false) → **none**.
+- Do not stop when x disappears: look at what is left and decide true or false.
+- Same x terms on both sides: same constant → infinite; different → none.
+> 2(x + 3) = 2x + 6 => 6 = 6: **all numbers**
+~ identity = an equation that is always true
+? 4x + 1 = 4x − 5 has | no solution | one | infinitely many | x = 0 :: 1 = −5 is false.
+? 3(x − 2) = 3x − 6 has | infinitely many solutions | none | one | two :: Same both sides.
+! 5x + 2 = 3x + 2 has | one solution, x = 0 | none | infinitely many | x = 2 :: 2x = 0.
+!n For what a does ax + 4 = 7x + 1 have no solution? | 7 |  | 0 :: 7 + 0 = 7
+! For what b does 2x + b = 2x + 9 hold for all x? | 9 | 0 | 2 | −9 :: The same constant.
+#
+^ I can write equations from words.
+- Define x. Write two expressions that are **equal**.
+- *Plan A $20 + $5 a visit, plan B $8 a visit. When equal?* 20 + 5v = 8v.
+- **Consecutive** integers: x, x + 1, x + 2; odd or even: x, x + 2.
+- Answer the question asked, with units.
+> 20 + 5v = 8v => v = 20/3 ≈ 6.7: from **7 visits** on, A is cheaper
+~ define a variable = say what the letter stands for
+?n Phone A costs $30 plus $10 a month. B costs $90 plus $5 a month. After how many months are they equal? | 12 | months | 0 :: (90 − 30) ÷ (10 − 5) = 12
+?n Three consecutive integers add to 72. What is the smallest? | 23 |  | 0 :: 72 ÷ 3 − 1 = 23
+!n A rectangle's length is 4 more than twice its width. Its perimeter is 44. What is its width? | 6 |  | 0 :: (44 ÷ 2 − 4) ÷ 3 = 6
+!n Ann has $200 and spends $15 a week. Ben has $80 and saves $9 a week. After how many weeks are they equal? | 5 | weeks | 0 :: (200 − 80) ÷ (15 + 9) = 5
+!n Mia is 3 times as old as Leo. In 8 years she will be twice as old. How old is Leo? | 8 | years | 0 :: 2 × 8 − 8 = 8
+@g8 Systems of equations | Two conditions, one shared answer.
+#
+^ I can solve by graphing.
+. Picture a second line on this graph. Where they cross, one x and y fit both. | {"params":{"kind":0}}
+- A **system**: two equations. **Solution**: the point on **both** lines.
+- Cross once → one. **Parallel** (same slope, different intercept) → none. **Same line** → infinite.
+- Graphs may be rough; check the point in both.
+> y = x + 1, y = −x + 5 => meet at **(2, 3)**
+~ system of equations = two or more equations solved together
+? y = 2x + 3 and y = 2x − 1 have | no solution | one | infinitely many | (0, 3) :: Parallel.
+? Is (1, 4) on both y = 3x + 1 and y = −x + 5? | Yes | Only the first | Only the second | Neither :: 4 and 4.
+! y = x and y = −x + 6 cross at | (3, 3) | (6, 0) | (0, 6) | (2, 4) :: x = −x + 6.
+! 2x + 2y = 8 and x + y = 4 have | infinitely many solutions | none | one | two :: The same line.
+!n y = 3x − 2 and y = x + 4 cross. What is x? | 3 |  | 0 :: (4 + 2) ÷ (3 − 1) = 3
+#
+^ I can solve by substitution.
+. Read y for a given x. Substitution puts that expression into the other equation. | {"params":{"kind":0}}
+- Best when a variable is already **alone**.
+- y = 2x and x + y = 12 → x + 2x = 12 → x = 4, y = 8.
+- Use **parentheses** when you put it in.
+- Find **both** values.
+> x = y + 3; 2x + y = 9 => 2y + 6 + y = 9; y = 1, **x = 4**
+~ substitution = replacing a variable with an equal expression
+?n y = x + 2 and 3x + y = 14. What is x? | 3 |  | 0 :: (14 − 2) ÷ 4 = 3
+?n x = 4y and x + y = 25. What is y? | 5 |  | 0 :: 25 ÷ 5 = 5
+!n y = 3x − 1 and 2x + y = 9. What is y? | 5 |  | 0 :: 3 × 2 − 1 = 5
+!n x = 2y − 5 and 3x − y = 5. What is y? | 4 |  | 0 :: (5 + 15) ÷ 5 = 4
+! After substituting you get 0 = 7. The system has | no solution | infinitely many | x = 7 | x = 0 :: False statement.
+#
+^ I can solve by elimination.
+. Think of adding the two lines' equations so that one variable is gone. | {"params":{"kind":0}}
+- **Add or subtract** equations to remove a variable.
+- If needed, multiply first so the coefficients are **opposites**.
+- 3x + 2y = 16 and x − 2y = 0 → add: 4x = 16.
+- Multiply **every** term.
+> 2x + 3y = 13; 4x − y = 5 => second × 3: 12x − 3y = 15; 14x = 28; **x = 2, y = 3**
+~ elimination = adding equations to remove a variable
+?n x + y = 11 and x − y = 3. What is x? | 7 |  | 0 :: (11 + 3) ÷ 2 = 7
+?n 3x + y = 11 and x + y = 5. What is x? | 3 |  | 0 :: (11 − 5) ÷ (3 − 1) = 3
+!n 2x + 5y = 19 and 2x + y = 7. What is y? | 3 |  | 0 :: (19 − 7) ÷ (5 − 1) = 3
+!n 3x + 2y = 12 and 5x − 2y = 4. What is y? | 3 |  | 0 :: (12 − 3 × 2) ÷ 2 = 3
+! To eliminate x in 2x + y = 5 and 3x + 4y = 10, multiply by | 3 and −2 | 2 and 3 | 1 and 4 | 5 and 10 :: 6x and −6x.
+#
+^ I can solve word problems with systems.
+. The crossing point is where two plans, prices or speeds match. | {"params":{"kind":0}}
+- **Two unknowns, two facts.** Often **count** and **value**: a + c = 50; 8a + 5c = 340.
+- **Mixtures**, **rates** (with and against the wind), **break-even**.
+- Check in the story.
+> a + c = 50; 8a + 5c = 340 => 3a = 90; **30 adults, 20 children**
+~ break-even point = where cost equals income
+?n 20 coins, nickels and dimes, make $1.60. How many dimes? | 12 | dimes | 0 :: (160 − 20 × 5) ÷ (10 − 5) = 12
+?n Two numbers add to 41 and differ by 7. What is the larger? | 24 |  | 0 :: (41 + 7) ÷ 2 = 24
+!n 3 tacos and 2 drinks cost $13. 1 taco and 2 drinks cost $7. How many dollars is a taco? | 3 | dollars | 0 :: (13 − 7) ÷ 2 = 3
+!n A boat goes 24 km/h with the current and 16 km/h against it. What is the current's speed in km/h? | 4 | km/h | 0 :: (24 − 16) ÷ 2 = 4
+!n Shirts cost $6 each to make plus $180 setup, and sell for $15. How many to break even? | 20 | shirts | 0 :: 180 ÷ (15 − 6) = 20
+@g8 Functions | One input, one output, many ways to show it.
+#
+^ I can tell whether a relation is a function.
+. Slide x. Each x gives exactly one y. | {}
+- **Function**: each **input** has **exactly one** output. Two inputs may share an output.
+- **Vertical line test**: a vertical line hits the graph at most once.
+- **Domain**: inputs; **range**: outputs.
+- Table: a repeated x with different y → not a function.
+> {(1, 2), (2, 2), (3, 5)} => **Function**
+~ function = a rule giving one output for each input
+~ domain = the set of inputs
+~ range = the set of outputs
+? Which is not a function? | {(1, 2), (1, 3)} | {(1, 2), (2, 2)} | {(0, 0)} | {(3, 1), (4, 1)} :: 1 has two outputs.
+? A circle's graph is | not a function | a function | linear | a line :: Vertical line hits twice.
+! The range of {(1, 4), (2, 6), (3, 4)} is | {4, 6} | {1, 2, 3} | {4} | {1, 6} :: Outputs.
+! Student → birthday is | a function | not a function | linear | a line :: One birthday each.
+! Birthday → student is generally | not a function | a function | always one to one | linear :: Twins or shared days.
+#
+^ I can move between tables, graphs and rules.
+. Match a point on the graph to a row in a table. | {"params":{"x":2}}
+- y = mx + b: **m** = change in y ÷ change in x; **b** = y when x = 0.
+- From a table: find m, then work back to x = 0.
+- **Compare** functions shown in different ways by finding m and b of each.
+> x: 2, 4, 6; y: 7, 11, 15 => m = 4/2 = 2; b = 7 − 4 = **3**; y = 2x + 3
+~ rate of change = change in output for each unit of input
+~ initial value = the output when the input is 0
+?n x: 1, 3, 5; y: 10, 4, −2. What is the rate of change? | -3 |  | 0 :: (4 − 10) ÷ (3 − 1) = -3
+?n A line has slope 4 and passes through (3, 17). What is b? | 5 |  | 0 :: 17 − 4 × 3 = 5
+! A: y = 5x + 2. B: goes through (0, 9) and (1, 12). Which grows faster? | A | B | Same | Neither :: 5 > 3.
+!n For f(x) = 2x − 7, what is f(10)? | 13 |  | 0 :: 2 × 10 − 7 = 13
+!n A tank has 80 L and drains 6 L a minute. How many liters after 9 minutes? | 26 | L | 0 :: 80 − 6 × 9 = 26
+#
+^ I can tell linear from nonlinear.
+. Try other graph kinds. Only the straight one has a constant rate. | {"params":{"kind":1}}
+- **Linear**: constant rate; straight; y = mx + b. **Nonlinear**: curves: x², 2^{x}, 1/x.
+- Table: equal x steps → **equal y differences** means linear.
+- A = s² is not linear: (1, 1), (2, 4), (3, 9).
+> x: 0, 1, 2, 3; y: 1, 2, 4, 8 => differences 1, 2, 4: **nonlinear**
+~ linear function = one with a constant rate of change
+? Which is linear? | y = 3 − x/2 | y = x² | y = 4/x | y = 2^{x} :: Slope −1/2.
+? y: 5, 8, 11, 14 for x: 1, 2, 3, 4 is | linear | nonlinear | not a function | constant :: +3 each time.
+! The area of a circle as a function of r is | nonlinear | linear | constant | not a function :: πr².
+! y = 6 is | linear with slope 0 | nonlinear | not a function | vertical :: Flat line.
+! Which table is nonlinear? | x 1, 2, 3; y 2, 5, 10 | x 1, 2, 3; y 4, 6, 8 | x 0, 2, 4; y 1, 2, 3 | x 1, 2, 3; y 9, 6, 3 :: +3 then +5.
+#
+^ I can describe and sketch graphs of stories.
+. Move along the graph and say where it rises, falls or stays flat. | {"params":{"kind":3}}
+- **Increasing**: up to the right. **Decreasing**: down. **Constant**: flat. Steeper = faster.
+- **Distance–time**: flat = stopped; down = coming back. **Speed–time**: flat = steady speed.
+- **Curved**: rate is changing.
+> Walk to school, wait, run home. => **up, flat, steeply down to 0**
+~ interval = a stretch of the horizontal axis
+? On a distance–time graph, a flat part means | standing still | constant speed | speeding up | going back :: Distance does not change.
+? A bath fills, sits, then drains. The graph goes | up, flat, down | down, flat, up | flat, up, flat | up, up, down :: Water level.
+! On a speed–time graph, a flat line above 0 means | steady speed | stopped | speeding up | turning :: Speed unchanged.
+! Which part of a distance graph is fastest? | The steepest | The flattest | The highest | The lowest :: Rate = slope.
+! Water poured steadily into a cone-shaped cup (point down) rises | fast, then slower | steadily | slowly, then faster | not at all :: It widens.
+@g8 Transformations | Slide, turn, flip and scale on the grid.
+#
+^ I can translate figures.
+- **Translation**: slide. (x, y) → (x + a, y + b). Right/up = +; left/down = −.
+- **Rigid motion**: size and shape stay → image is **congruent**.
+- Image points are marked A′ (A prime).
+> A(2, 5) moved left 6, up 1 => **(−4, 6)**
+~ translation = a slide
+~ congruent = same size and shape
+~ image = the figure after a transformation
+? (3, −1) moved right 4, down 2 is | (7, −3) | (−1, 1) | (7, 1) | (5, 3) :: +4, −2.
+? The rule (x − 5, y + 3) moves | left 5, up 3 | right 5, up 3 | left 5, down 3 | up 5, left 3 :: Minus x is left.
+! P(1, 4) → P′(−2, 9). The rule is | (x − 3, y + 5) | (x + 3, y − 5) | (x − 1, y + 5) | (x − 3, y + 13) :: −2 − 1 and 9 − 4.
+! A translation changes | position only | size | angles | direction it faces :: Rigid.
+! After (x + 2, y − 7), the image is (6, 0). The original was | (4, 7) | (8, −7) | (4, −7) | (8, 7) :: Undo it.
+#
+^ I can rotate figures.
+- About the origin, **counterclockwise**: **90°**: (x, y) → (−y, x). **180°**: (−x, −y). **270°**: (y, −x).
+- 90° clockwise = 270° counterclockwise.
+- Distance to the center stays the same.
+> (3, 5), 90° counterclockwise => **(−5, 3)**
+~ rotation = a turn about a point
+~ center of rotation = the point that does not move
+? (4, −2) turned 180° is | (−4, 2) | (2, 4) | (−2, −4) | (4, 2) :: Both signs.
+? (1, 6) turned 90° counterclockwise is | (−6, 1) | (6, −1) | (−1, −6) | (6, 1) :: (−y, x).
+! (2, 7) turned 90° clockwise is | (7, −2) | (−7, 2) | (−2, −7) | (2, −7) :: (y, −x).
+! Rotating 90° four times gives | the original | a reflection | 90° more | a larger figure :: 360°.
+! Which rule is a 270° counterclockwise turn? | (y, −x) | (−y, x) | (−x, −y) | (x, −y) :: Same as 90° clockwise.
+#
+^ I can reflect figures.
+- Over **x-axis**: (x, −y). **y-axis**: (−x, y). **y = x**: (y, x). **y = −x**: (−y, −x).
+- The mirror line is the **perpendicular bisector** of each point and image.
+- Orientation **flips** (clockwise order reverses).
+- **Sequences** matter: order may change the result.
+> (−3, 8) over the y-axis => **(3, 8)**
+~ reflection = a flip over a line
+? (5, −4) over the x-axis is | (5, 4) | (−5, −4) | (−4, 5) | (−5, 4) :: y changes.
+? (2, 9) over y = x is | (9, 2) | (−2, 9) | (2, −9) | (−9, −2) :: Swap.
+! Which changes orientation? | Reflection | Rotation | Translation | None :: Mirror image.
+! (3, 1) over the x-axis, then over the y-axis is | (−3, −1) | (3, 1) | (−3, 1) | (1, 3) :: Same as 180°.
+! (4, 6) reflected over the line x = 1 is | (−2, 6) | (4, −4) | (−4, 6) | (1, 6) :: 3 right becomes 3 left.
+#
+^ I can dilate and show similarity.
+- **Dilation** about the origin, scale k: (kx, ky). k > 1 larger; 0 < k < 1 smaller.
+- Angles stay; sides × k; area × k².
+- **Similar**: one maps to the other by rigid motions **and** a dilation.
+- **Congruent**: rigid motions alone.
+> (6, −4), k = 1/2 => **(3, −2)**
+~ dilation = a resizing from a center
+~ similar = same shape, sides in proportion
+? (2, 5) with k = 3 is | (6, 15) | (5, 8) | (2/3, 5/3) | (6, 5) :: Multiply both.
+?n A side of 8 becomes 20. What is the scale factor? | 2.5 |  | 0 :: 20 ÷ 8 = 2.5
+! A dilation keeps | angle measures | side lengths | area | position always :: Shape.
+!n A figure has area 10. It is dilated by 4. What is the new area? | 160 | square units | 0 :: 10 × 4 × 4 = 160
+! Two figures match after a flip and a dilation by 2. They are | similar, not congruent | congruent | neither | identical :: Sizes differ.
+@g8 Pythagorean theorem | The rule that links the sides of every right triangle.
+#
+^ I can state the theorem and its converse.
+. The radius is the hypotenuse, and the two dashed sides are the legs. | {"params":{"angle":37},"layers":{"triangle":true}}
+- In a **right** triangle: **a² + b² = c²**; c is the **hypotenuse**: longest, across from the right angle.
+- **Converse**: if a² + b² = c², it is a right triangle.
+- If c² is greater, obtuse; if less, acute.
+- **Triples**: 3-4-5, 5-12-13, 8-15-17, 7-24-25 and multiples.
+> 6, 8, 10? => 36 + 64 = 100: **right**
+~ hypotenuse = the side opposite the right angle
+~ converse = the statement with its parts switched
+? Which is a right triangle? | 9, 12, 15 | 4, 5, 6 | 7, 8, 12 | 10, 10, 10 :: 81 + 144 = 225.
+? The hypotenuse is always | the longest side | the bottom side | a leg | the shortest :: Across from 90°.
+! 5, 6, 7 is | not right | right | a triple | impossible :: 25 + 36 = 61, not 49.
+! Which set is a multiple of 5-12-13? | 10, 24, 26 | 15, 24, 39 | 5, 24, 13 | 10, 12, 13 :: Times 2.
+! 4, 5, 8 has 64 > 41, so it is | obtuse | acute | right | equilateral :: The big side opens wide.
+#
+^ I can explain a proof.
+. Change the angle. The longest side stays the radius, and the squares on the legs always add to its square. | {"params":{"angle":50},"layers":{"triangle":true}}
+- Big square with side **a + b**, holding 4 copies of the triangle and a tilted square of side c.
+- (a + b)² = 4(½ab) + c² → a² + 2ab + b² = 2ab + c² → **a² + b² = c²**.
+- Rearranged, the same 4 triangles leave squares a² and b².
+- One case is not a proof; this works for all a, b.
+> a = 3, b = 4: big square 49, triangles 4 × 6 = 24 => c² = 25; **c = 5**
+~ proof = an argument that shows a statement is always true
+?n Legs are 5 and 12. The big square has side 17. What is its area minus the four triangles? | 169 |  | 0 :: 17 × 17 − 4 × 5 × 12 ÷ 2 = 169
+? In the proof, the four triangles have total area | 2ab | ab | 4ab | c² :: 4 × ½ab.
+! What cancels on both sides? | 2ab | a² | c² | b² :: Leaves the theorem.
+! Why is checking 3-4-5 not a proof? | It shows only one case | It is wrong | It has no angles | 5 is odd :: A proof covers all.
+! The inner tilted shape is a square because | its angles are 90° and sides are c | it looks it | it is small | a = b :: The two acute angles add to 90°.
+#
+^ I can find a missing side.
+. Read the two legs and check that their squares add to the radius squared. | {"params":{"angle":30},"layers":{"triangle":true}}
+- Find **c**: √(a² + b²). Find a **leg**: √(c² − b²).
+- Subtract when you know the hypotenuse.
+- Ladders, screens (diagonal), ramps, shortcuts.
+- **3-D**: diagonal of a box = √(l² + w² + h²).
+> c = 13, a = 5 => √(169 − 25) = √144 = **12**
+~ leg = a side that forms the right angle
+?n Legs are 9 and 40. What is the hypotenuse? | 41 |  | 0 :: (9 × 9 + 40 × 40) ÷ 41 = 41
+?n A 10 ft ladder has its foot 6 ft from a wall. How high does it reach? | 8 | ft | 0 :: (10 × 10 − 6 × 6) ÷ 8 = 8
+! Legs are 2 and 3. The hypotenuse is | √13 | 5 | √5 | 13 :: 4 + 9.
+!n A box is 3 by 4 by 12. How long is its inside diagonal? | 13 |  | 0 :: (3 × 3 + 4 × 4 + 12 × 12) ÷ 13 = 13
+!n A field is 60 m by 80 m. How many meters shorter is the diagonal than two sides? | 40 | m | 0 :: 60 + 80 − 100 = 40
+#
+^ I can find distance on a grid.
+. The point on the circle has an x and a y. Its distance from the center is the radius. | {"params":{"angle":127},"layers":{"triangle":true}}
+- Draw a right triangle: legs are |x_2 − x_1| and |y_2 − y_1|.
+- **d = √((x_2 − x_1)² + (y_2 − y_1)²)**.
+- Order does not matter: it is squared.
+- **Midpoint**: average the x's and the y's.
+> (1, 2) to (4, 6) => √(9 + 16) = **5**
+~ distance formula = the Pythagorean theorem on coordinates
+?n How far is (−2, 1) from (4, 9)? | 10 | units | 0 :: (6 × 6 + 8 × 8) ÷ 10 = 10
+? The distance from (0, 0) to (1, 1) is | √2 | 1 | 2 | 1/2 :: 1 + 1.
+!n How far is (−5, −3) from (7, 2)? | 13 | units | 0 :: (12 × 12 + 5 × 5) ÷ 13 = 13
+! The midpoint of (2, 3) and (8, −1) is | (5, 1) | (6, −4) | (3, 2) | (10, 2) :: Averages.
+! A(0, 0), B(3, 4), C(6, 0). Triangle ABC is | isosceles | equilateral | right | scalene :: 5, 5, 6.
+@g8 Volume of cylinders, cones and spheres | Fill round things with one idea: base times height.
+#
+^ I can find the volume of a cylinder.
+. Set a cylinder. Its base is a circle, and the height stacks that circle up. | {"params":{"shape":1,"width":4,"height":6}}
+- **V = πr²h**: base area × height, as for any prism.
+- Diameter given? **Halve** it.
+- Exact: leave π. Double r → 4 times; double h → 2 times.
+- 1 mL = 1 cm³.
+> r = 3, h = 10 => 90π ≈ **282.6**
+~ cylinder = a solid with two equal circular bases
+?n Use 3.14. What is the volume of a cylinder with r = 5 cm and h = 4 cm? | 314 | cm³ | 0.5 :: 3.14 × 5 × 5 × 4 = 314
+? With d = 8 and h = 3 the exact volume is | 48π | 192π | 24π | 12π :: r = 4.
+! Doubling a cylinder's radius makes the volume | 4 times | 2 times | 8 times | the same :: r is squared.
+!n Volume 200π, r = 5. What is the height? | 8 |  | 0 :: 200 ÷ 25 = 8
+!n Use 3.14. How many cm³ are in a can 6 cm wide and 10 cm tall? | 282.6 | cm³ | 0.5 :: 3.14 × 3 × 3 × 10 = 282.6
+#
+^ I can find the volume of a cone.
+. Switch to a cone with the same base and height. It holds a third as much. | {"params":{"shape":2,"width":4,"height":6}}
+- **V = ⅓πr²h**. A **pyramid** too: ⅓ × base × height.
+- Three cones fill one cylinder with the same base and height.
+- Use the **height**, not the **slant height** l; h² + r² = l².
+> r = 6, h = 5 => ⅓ × 36 × 5π = **60π**
+~ slant height = the length down the side of a cone
+? r = 3, h = 7. V = | 21π | 63π | 7π | 147π :: 9 × 7 ÷ 3.
+?n A cylinder holds 90 mL. How many mL does the cone with the same base and height hold? | 30 | mL | 0 :: 90 ÷ 3 = 30
+!n A cone has r = 5 and measures 13 down its side. What is its height? | 12 |  | 0 :: (13 × 13 − 5 × 5) ÷ 12 = 12
+!n Use 3.14. What is the volume of a cone with r = 2 and h = 9? | 37.68 | cubic units | 0.05 :: 3.14 × 2 × 2 × 9 ÷ 3 = 37.68
+! A cone has volume 48π and r = 4. Its height is | 9 | 3 | 12 | 16 :: 48 × 3 ÷ 16.
+#
+^ I can find the volume of a sphere.
+. Choose the sphere. Picture it sitting tightly in a cylinder: it fills two thirds. | {"params":{"shape":4,"width":4}}
+- **V = 4/3 πr³**. **Hemisphere**: half: 2/3 πr³.
+- **Cube** the radius: r × r × r, not 3r.
+- Double r → **8** times the volume.
+- Sphere = ⅔ of the cylinder around it.
+> r = 3 => 4/3 × 27π = **36π**
+~ sphere = a perfectly round ball
+~ hemisphere = half a sphere
+? r = 6. V = | 288π | 144π | 72π | 216π :: 4/3 × 216.
+?n Use 3.14. What is the volume of a sphere with r = 3? | 113.04 | cubic units | 0.1 :: 4 × 3.14 × 3 × 3 × 3 ÷ 3 = 113.04
+! Tripling a sphere's radius makes the volume | 27 times | 9 times | 3 times | 6 times :: 3³.
+!n A hemisphere has r = 3. Its volume is how many times π? | 18 |  | 0 :: 2 × 27 ÷ 3 = 18
+! A sphere fits exactly in a cylinder of volume 150. The sphere's volume is | 100 | 75 | 50 | 150 :: Two thirds.
+#
+^ I can solve problems with round solids.
+. Try each shape with the same width and height. Order them by volume. | {"params":{"shape":1,"width":4,"height":4}}
+- **Combine** or **subtract**: ice cream = cone + hemisphere. Empty space = can − balls.
+- Units: convert before you multiply. 1 L = 1,000 cm³.
+- Round sensibly at the **end**.
+> Cone r = 3, h = 8 + hemisphere r = 3 => 24π + 18π = **42π**
+~ composite solid = one made from simpler solids
+?n Three balls of radius 3 fill a can of radius 3 and height 18. The empty space is how many times π? | 54 |  | 0 :: 9 × 18 − 3 × 36 = 54
+? A silo is a cylinder (r = 5, h = 12) with a hemisphere on top. Its volume is | 300π + 250π/3 | 300π + 500π/3 | 60π + 25π | 300π :: ⅔ × 125 = 250/3.
+!n Water in a cylinder with r = 10 cm rises 2 cm when a stone goes in. The stone's volume is how many times π cm³? | 200 |  | 0 :: 10 × 10 × 2 = 200
+!n How many full cone cups (r = 3, h = 10) fill from a jug of 90π × 5 cm³? | 15 | cups | 0 :: 90 × 5 ÷ (9 × 10 ÷ 3) = 15
+! Cylinder, cone and sphere each have r = 3; the first two have h = 6. From least to most volume: | cone, sphere, cylinder | sphere, cone, cylinder | cone, cylinder, sphere | all equal :: 18π, 36π, 54π.
+@g8 Angles, parallel lines and triangles | Angle facts that unlock whole diagrams.
+#
+^ I can name angles made by a transversal.
+- A **transversal** crosses two lines. If they are **parallel**: **corresponding** equal; **alternate interior** equal; **alternate exterior** equal; **same-side interior** add to **180°**.
+- Only two sizes of angle appear.
+- **Converse**: if those are equal, the lines are parallel.
+> Alternate interior: 3x + 5 and 65 => **x = 20**
+~ transversal = a line that crosses two others
+~ corresponding angles = angles in the same position at each crossing
+? With parallel lines, alternate interior angles are | equal | supplementary | complementary | unrelated :: Z shape.
+?n Same-side interior angles are 118° and x. What is x? | 62 | ° | 0 :: 180 − 118 = 62
+!n Corresponding angles are 4x − 10 and 70. What is x? | 20 |  | 0 :: (70 + 10) ÷ 4 = 20
+!n Same-side interior angles are 2x and 3x. What is x? | 36 |  | 0 :: 180 ÷ 5 = 36
+! Corresponding angles are 81° and 80°. The lines are | not parallel | parallel | perpendicular | the same :: They must be equal.
+#
+^ I can use the angle sum of a triangle.
+- Angles add to **180°**. Proof: draw a line through one corner **parallel** to the other side; alternate angles make a straight line.
+- **Polygon** sum: (n − 2) × 180°. Quadrilateral 360°.
+- **Isosceles**: base angles equal. **Equilateral**: 60° each.
+> x, 2x, 3x => 6x = 180; **30°, 60°, 90°**
+~ interior angle = an angle inside a polygon
+?n Angles are x, x + 10 and x + 20. What is x? | 50 | ° | 0 :: (180 − 30) ÷ 3 = 50
+?n What is the sum of the angles of a hexagon? | 720 | ° | 0 :: (6 − 2) × 180 = 720
+!n An isosceles triangle has a top angle of 40°. What is each base angle? | 70 | ° | 0 :: (180 − 40) ÷ 2 = 70
+!n What is each angle of a regular octagon? | 135 | ° | 0 :: (8 − 2) × 180 ÷ 8 = 135
+! A triangle can have at most | one obtuse angle | two obtuse | three obtuse | two right :: The sum would pass 180°.
+#
+^ I can use exterior angles.
+- **Exterior angle** = extend one side. It equals the **sum of the two remote interior** angles.
+- Exterior + its neighbor = 180°.
+- Exterior angles of any convex polygon add to **360°**.
+> Remote angles 50° and 65° => **115°**
+~ exterior angle = the angle between a side and the next side extended
+~ remote interior angles = the two not next to the exterior angle
+?n Remote interior angles are 48° and 77°. What is the exterior angle? | 125 | ° | 0 :: 48 + 77 = 125
+?n An exterior angle is 130° and one remote angle is 70°. What is the other? | 60 | ° | 0 :: 130 − 70 = 60
+!n What is each exterior angle of a regular pentagon? | 72 | ° | 0 :: 360 ÷ 5 = 72
+!n Remote angles are x and 2x; the exterior is 96°. What is x? | 32 | ° | 0 :: 96 ÷ 3 = 32
+!n Each exterior angle of a regular polygon is 30°. How many sides has it? | 12 | sides | 0 :: 360 ÷ 30 = 12
+#
+^ I can use similar triangles.
+- **AA**: two pairs of equal angles → similar (the third must match).
+- Then sides are in **proportion**.
+- A line **parallel** to one side makes a similar triangle.
+- **Slope** is constant along a line because of similar triangles.
+> Triangles 3-4-5 and x-12-15 => scale 3; **x = 9**
+~ AA similarity = two equal angle pairs make triangles similar
+? Two triangles have angles 40°, 60° and 40°, 80°. They are | similar | not similar | congruent for sure | right :: Both are 40, 60, 80.
+?n A 5 ft person casts a 3 ft shadow; a pole casts a 12 ft shadow. How tall is the pole? | 20 | ft | 0 :: 5 ÷ 3 × 12 = 20
+!n Similar triangles have sides 6 and 15 that match. A side of 8 in the smaller matches what? | 20 |  | 0 :: 15 ÷ 6 × 8 = 20
+! In triangle ABC, DE is parallel to BC, AD = 4, DB = 2, DE = 6. BC = | 9 | 12 | 8 | 3 :: Scale 6/4.
+! Equal angles alone guarantee | similarity | congruence | equal sides | equal area :: Sizes may differ.
+@g8 Scatter plots and two-way tables | Find links between two things and measure them.
+#
+^ I can describe association.
+. Imagine points scattered around this line, close or far. | {"params":{"kind":0}}
+- **Scatter plot**: one point per pair. **Positive**: both rise. **Negative**: one rises, one falls. **None**: no pattern.
+- **Linear** or **nonlinear**; **strong** (tight) or **weak**.
+- Note **clusters** and **outliers**.
+- **Association is not cause.**
+> Car age and value => **negative**
+~ scatter plot = a graph of paired data as points
+~ association = a link between two variables
+? Hours studied and test score usually show | positive association | negative | none | a circle :: Both rise.
+? Shoe size and favorite color show | no association | strong positive | strong negative | a curve :: Unrelated.
+! Points close to a falling line show | strong negative association | weak positive | none | strong positive :: Tight and down.
+! Sales of ice cream and drownings rise together because | hot weather affects both | ice cream causes drowning | drowning sells ice cream | chance :: A hidden variable.
+! A point far from the rest is | an outlier | a cluster | the mean | the slope :: Check it.
+#
+^ I can draw a line of fit.
+. Think of moving this line until about half the points are on each side. | {"params":{"kind":0}}
+- The **line of best fit** follows the trend, with points balanced above and below. It need not touch any.
+- **Residual** = actual − predicted. Small = good.
+- **Interpolate** (inside the data): fairly safe. **Extrapolate** (outside): risky.
+- Do not force it through (0, 0).
+> Line y = 2x + 10; actual at x = 5 is 23 => residual 23 − 20 = **3**
+~ line of best fit = a line that shows the trend of data
+~ residual = the actual value minus the predicted one
+?n Line y = 3x + 4. What is predicted at x = 6? | 22 |  | 0 :: 3 × 6 + 4 = 22
+? A good line has points | on both sides, close by | all above | all on it always | only at the ends :: Balanced.
+!n Predicted 50, actual 46. What is the residual? | -4 |  | 0 :: 46 − 50 = -4
+! Data covers ages 5–12. Predicting height at 40 is | extrapolation and unreliable | interpolation | exact | a residual :: Growth stops.
+! If data curve strongly, a line | is a poor model | is best | is exact | is vertical :: Choose a curve.
+#
+^ I can explain slope and intercept in context.
+. Increase x by 1 and watch y change by the slope. | {"params":{"kind":0,"x":1}}
+- **Slope**: change in y for **each 1** more x, with units. **Intercept**: y when x = 0; may make no sense.
+- Say: *For each extra ___, the ___ goes up by about ___.*
+- Predict with the equation; solve for x too.
+> Score = 5h + 60 => each **hour** adds about **5 points**; 60 with no study
+~ slope in context = the rate, with units
+? Plant height = 1.5d + 3 (cm, days). The slope means it grows | 1.5 cm a day | 3 cm a day | 1.5 days | 4.5 cm a day :: Per day.
+? In that model, 3 is | the height at the start | growth per day | days | the final height :: d = 0.
+!n Value = −1200a + 18000. What is a car worth in dollars after 6 years? | 10800 | dollars | 0 :: 18000 − 1200 × 6 = 10800
+!n Score = 5h + 60. How many hours for 85? | 5 | h | 0 :: (85 − 60) ÷ 5 = 5
+!n A line passes through (2, 14) and (8, 32). What is its slope? | 3 |  | 0 :: (32 − 14) ÷ (8 − 2) = 3
+#
+^ I can use two-way tables.
+. Not all data are numbers on axes. Categories need a table, not a graph like this one. | {"params":{"kind":0}}
+- For two **categorical** variables: rows and columns of counts. **Joint**: inside; **marginal**: totals.
+- **Relative frequency**: row, column or whole-table percents.
+- **Association** if row percents **differ** a lot.
+> 30 of 50 athletes and 10 of 50 others eat breakfast => 60% vs. 20%: **associated**
+~ two-way table = a table of counts for two categories
+~ relative frequency = a count divided by a total
+?n Of 80 students, 48 have a pet. What percent is that? | 60 | % | 0 :: 48 ÷ 80 × 100 = 60
+?n 40 girls: 26 play a sport. How many do not? | 14 |  | 0 :: 40 − 26 = 14
+! 45% of drivers and 44% of non-drivers like tea. This shows | no clear association | strong association | driving causes tea | an error :: Nearly the same.
+!n A table shows 12 left-handed among 60 artists and 9 among 90 others. How many percentage points higher is the artists' rate? | 10 | points | 0 :: 12 ÷ 60 × 100 − 9 ÷ 90 × 100 = 10
+! To see if grade level affects lunch choice, compare | percents within each grade | total counts only | the largest number | row names :: Groups may differ in size.

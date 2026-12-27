@@ -1,0 +1,674 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "atoms",
+ "title": "Atoms and the periodic table",
+ "subject": "Science",
+ "grade": "middle",
+ "level": "grade-8",
+ "scene": "atom",
+ "summary": "Build any of the first twenty elements and learn to read the periodic table.",
+ "standards": [
+  "NGSS MS-PS1-1",
+  "MS-PS1-2",
+  "MS-PS1-5"
+ ],
+ "chapters": [
+  {
+   "id": "inside-the-atom",
+   "title": "Inside the atom",
+   "goal": "I can describe protons, neutrons and electrons.",
+   "activity": {
+    "text": "Turn the atom. Find the red, gray and blue parts. Which ones sit together in the middle?",
+    "camera": "near",
+    "set": {
+     "params": {
+      "protons": 6,
+      "neutrons": 6,
+      "electrons": 6
+     }
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click a particle that has a negative charge.",
+     "accept": [
+      "electrons"
+     ],
+     "wrong": {
+      "protons": "Protons are positive.",
+      "neutrons": "Neutrons have no charge."
+     },
+     "hints": [
+      "It is outside the nucleus.",
+      "It is small and blue."
+     ],
+     "success": "Negative electrons are attracted to the positive nucleus."
+    }
+   },
+   "notes": [
+    "An **atom** is the smallest piece of an element.",
+    "**Protons**: charge +1, mass 1 unit, in the **nucleus**.",
+    "**Neutrons**: no charge, mass 1 unit, in the nucleus.",
+    "**Electrons**: charge −1, almost no mass, outside the nucleus.",
+    "Nearly all the **mass** is in the nucleus, but nearly all the **space** is outside it.",
+    "Models changed with evidence: Dalton (solid ball), Thomson (electrons), Rutherford (nucleus), Bohr (energy levels), and today's electron **cloud**."
+   ],
+   "example": {
+    "q": "Rutherford shot tiny particles at gold foil. Most went through, but a few bounced back. What did that show?",
+    "a": "Atoms are **mostly empty space** with a **tiny, dense, positive nucleus**."
+   },
+   "words": [
+    [
+     "atom",
+     "the smallest piece of an element"
+    ],
+    [
+     "nucleus",
+     "the dense center of an atom, with protons and neutrons"
+    ],
+    [
+     "electron",
+     "a tiny negative particle outside the nucleus"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Where is most of an atom's mass?",
+     "options": [
+      "In the nucleus",
+      "In the electrons",
+      "Spread evenly",
+      "In the empty space"
+     ],
+     "why": "Protons and neutrons are about 1,800 times heavier than electrons."
+    },
+    {
+     "q": "Which particle has no charge?",
+     "options": [
+      "Neutron",
+      "Proton",
+      "Electron",
+      "Nucleus"
+     ],
+     "why": "Neutral, like its name."
+    }
+   ],
+   "test": [
+    {
+     "q": "Who discovered the nucleus with a gold foil experiment?",
+     "options": [
+      "Rutherford",
+      "Dalton",
+      "Thomson",
+      "Bohr"
+     ],
+     "why": "A few particles bounced back."
+    },
+    {
+     "q": "What is the charge of a nucleus?",
+     "options": [
+      "Positive",
+      "Negative",
+      "Neutral",
+      "It changes daily"
+     ],
+     "why": "It holds protons and neutrons."
+    },
+    {
+     "q": "What fills most of an atom's volume?",
+     "options": [
+      "Space where the electrons are",
+      "Protons",
+      "Neutrons",
+      "Air"
+     ],
+     "why": "The nucleus is tiny."
+    }
+   ]
+  },
+  {
+   "id": "atomic-number-and-mass-number",
+   "title": "Atomic number and mass number",
+   "goal": "I can find protons, neutrons and electrons from an element's numbers.",
+   "activity": {
+    "text": "Change only the protons. The element's name changes every time.",
+    "camera": "near",
+    "set": {
+     "params": {
+      "protons": 8,
+      "neutrons": 8,
+      "electrons": 8
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Build a neutral sodium-23 atom.",
+     "goal": {
+      "all": [
+       {
+        "param": "protons",
+        "op": "==",
+        "value": 11.0
+       },
+       {
+        "param": "neutrons",
+        "op": "==",
+        "value": 12.0
+       },
+       {
+        "param": "electrons",
+        "op": "==",
+        "value": 11.0
+       }
+      ]
+     },
+     "watch": "isotope",
+     "hold": 0.6,
+     "hints": [
+      "Sodium has atomic number 11.",
+      "23 is protons plus neutrons."
+     ],
+     "success": "The proton count gives the name; the mass number gives the neutrons."
+    }
+   },
+   "notes": [
+    "**Atomic number** = number of **protons**. It decides the **element**.",
+    "**Mass number** = protons + neutrons.",
+    "**Neutrons = mass number − atomic number**.",
+    "In a **neutral** atom, electrons = protons.",
+    "The symbol ²³₁₁Na shows the mass number on top and the atomic number below."
+   ],
+   "example": {
+    "q": "How many protons, neutrons and electrons are in neutral ²⁷₁₃Al?",
+    "a": "Protons **13**. Neutrons 27 − 13 = **14**. Electrons **13**."
+   },
+   "words": [
+    [
+     "atomic number",
+     "the number of protons"
+    ],
+    [
+     "mass number",
+     "protons plus neutrons"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What decides which element an atom is?",
+     "options": [
+      "Its protons",
+      "Its neutrons",
+      "Its electrons",
+      "Its mass"
+     ],
+     "why": "Change the protons and you change the element."
+    },
+    {
+     "q": "An atom has 9 protons and 10 neutrons. What is its mass number?",
+     "options": [
+      "19",
+      "9",
+      "10",
+      "1"
+     ],
+     "why": "9 + 10."
+    }
+   ],
+   "test": [
+    {
+     "q": "How many neutrons are in potassium-39 (atomic number 19)?",
+     "number": 20.0,
+     "unit": "neutrons",
+     "tolerance": 0.0,
+     "why": "39 − 19."
+    },
+    {
+     "q": "A neutral atom has 15 protons. How many electrons does it have?",
+     "number": 15.0,
+     "unit": "electrons",
+     "tolerance": 0.0,
+     "why": "Charges must balance."
+    },
+    {
+     "q": "An atom has 17 protons, 18 neutrons and 17 electrons. It is…",
+     "options": [
+      "chlorine-35",
+      "argon-35",
+      "chlorine-18",
+      "sulfur-34"
+     ],
+     "why": "17 protons is chlorine, and 17 + 18 = 35."
+    }
+   ]
+  },
+  {
+   "id": "isotopes-and-ions",
+   "title": "Isotopes and ions",
+   "goal": "I can explain isotopes and ions.",
+   "activity": {
+    "text": "This is carbon-14. Change the neutrons and it is still carbon. Now change the electrons and watch the charge.",
+    "camera": "mid",
+    "set": {
+     "params": {
+      "protons": 6,
+      "neutrons": 8,
+      "electrons": 6
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make a chloride ion: chlorine with a charge of 1−.",
+     "goal": {
+      "all": [
+       {
+        "param": "protons",
+        "op": "==",
+        "value": 17.0
+       },
+       {
+        "measure": "charge",
+        "op": "==",
+        "value": -1.0
+       }
+      ]
+     },
+     "watch": "charge",
+     "hold": 0.6,
+     "hints": [
+      "Chlorine has 17 protons.",
+      "It needs one extra electron."
+     ],
+     "success": "One extra electron gives 1− and a full outer shell."
+    }
+   },
+   "notes": [
+    "**Isotopes** are atoms of the same element with different numbers of **neutrons**: carbon-12, carbon-13, carbon-14.",
+    "Some isotopes are **radioactive**: their nuclei break down. Carbon-14 is used to date old remains.",
+    "**Average atomic mass** on the periodic table is a weighted average of the isotopes.",
+    "An **ion** has a charge. **Losing** electrons makes a **positive** ion (cation). **Gaining** makes a **negative** ion (anion).",
+    "**Charge = protons − electrons.**"
+   ],
+   "example": {
+    "q": "An ion has 12 protons and 10 electrons. What is its charge?",
+    "a": "12 − 10 = **2+**. It is Mg²⁺."
+   },
+   "words": [
+    [
+     "isotope",
+     "an atom of the same element with a different number of neutrons"
+    ],
+    [
+     "ion",
+     "an atom with a charge because it lost or gained electrons"
+    ],
+    [
+     "radioactive",
+     "having a nucleus that breaks down and gives off radiation"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Carbon-12 and carbon-14 have different numbers of…",
+     "options": [
+      "neutrons",
+      "protons",
+      "electrons",
+      "shells"
+     ],
+     "why": "Both have 6 protons."
+    },
+    {
+     "q": "An atom loses one electron. Its charge becomes…",
+     "options": [
+      "1+",
+      "1−",
+      "0",
+      "2+"
+     ],
+     "why": "It now has one more proton than electrons."
+    }
+   ],
+   "test": [
+    {
+     "q": "An ion has 8 protons and 10 electrons. What is its charge? Use − for negative.",
+     "number": -2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "8 − 10 = −2, the oxide ion."
+    },
+    {
+     "q": "An element is 75% mass 35 and 25% mass 37. What is its average atomic mass?",
+     "options": [
+      "35.5",
+      "36",
+      "36.5",
+      "37"
+     ],
+     "why": "0.75 × 35 + 0.25 × 37 = 35.5."
+    },
+    {
+     "q": "What happens when an atom gains a proton?",
+     "options": [
+      "It becomes a different element",
+      "It becomes an isotope",
+      "It becomes a negative ion",
+      "Nothing changes"
+     ],
+     "why": "Protons decide the element. This takes a nuclear reaction."
+    }
+   ]
+  },
+  {
+   "id": "electron-shells",
+   "title": "Electron shells",
+   "goal": "I can draw electron shells and find valence electrons.",
+   "activity": {
+    "text": "This is sodium. Count the electrons on each ring. How many are on the last one?",
+    "camera": "all",
+    "set": {
+     "params": {
+      "protons": 11,
+      "neutrons": 12,
+      "electrons": 11
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Build a neutral atom with exactly 7 outer electrons.",
+     "goal": {
+      "all": [
+       {
+        "measure": "valence",
+        "op": "==",
+        "value": 7.0
+       },
+       {
+        "measure": "charge",
+        "op": "==",
+        "value": 0.0
+       }
+      ]
+     },
+     "watch": "valence",
+     "hold": 0.6,
+     "hints": [
+      "Fluorine and chlorine work.",
+      "Protons and electrons must match."
+     ],
+     "success": "Seven outer electrons means one short of full, which makes it very reactive."
+    }
+   },
+   "notes": [
+    "Electrons fill **shells** from the inside out. For the first 20 elements: **2, 8, 8, 2**.",
+    "Electrons in the outer shell are **valence electrons**. They control how an atom reacts.",
+    "A **full** outer shell (8, or 2 for helium) is very stable. This is the **octet rule**.",
+    "Atoms lose, gain or share electrons to get a full outer shell."
+   ],
+   "example": {
+    "q": "Write the electron arrangement of phosphorus (15).",
+    "a": "2 in the first, 8 in the second, 5 left: **2, 8, 5**. It has **5 valence electrons**."
+   },
+   "words": [
+    [
+     "shell",
+     "an energy level where electrons are found"
+    ],
+    [
+     "valence electron",
+     "an electron in the outer shell"
+    ],
+    [
+     "octet rule",
+     "atoms tend to react so as to have eight outer electrons"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "How many electrons fit in the first shell?",
+     "options": [
+      "2",
+      "8",
+      "1",
+      "18"
+     ],
+     "why": "Then the second shell starts."
+    },
+    {
+     "q": "What is the electron arrangement of oxygen (8)?",
+     "options": [
+      "2, 6",
+      "8",
+      "6, 2",
+      "2, 4, 2"
+     ],
+     "why": "Fill the first shell with 2, then 6 are left."
+    }
+   ],
+   "test": [
+    {
+     "q": "How many valence electrons does silicon (14) have?",
+     "number": 4.0,
+     "unit": "electrons",
+     "tolerance": 0.0,
+     "why": "2, 8, 4."
+    },
+    {
+     "q": "Which element has a full outer shell?",
+     "options": [
+      "Neon (10)",
+      "Sodium (11)",
+      "Oxygen (8)",
+      "Carbon (6)"
+     ],
+     "why": "2, 8 is full."
+    },
+    {
+     "q": "Magnesium (12) reacts. It will most likely…",
+     "options": [
+      "lose 2 electrons",
+      "gain 2 electrons",
+      "gain 6 electrons",
+      "lose 8 electrons"
+     ],
+     "why": "2, 8, 2 becomes 2, 8."
+    }
+   ]
+  },
+  {
+   "id": "reading-the-periodic-table",
+   "title": "Reading the periodic table",
+   "goal": "I can use groups and periods to predict properties.",
+   "activity": {
+    "text": "Build lithium (3), sodium (11) and potassium (19). What do their outer shells have in common?",
+    "camera": "all",
+    "set": {
+     "params": {
+      "protons": 3,
+      "neutrons": 4,
+      "electrons": 3
+     }
+    }
+   },
+   "notes": [
+    "Elements are in order of **atomic number**.",
+    "**Groups** are columns. Elements in a group have the same number of valence electrons and **similar properties**.",
+    "**Periods** are rows. The period number tells how many shells are used.",
+    "**Metals** (left and center) are shiny, bend, and conduct. **Nonmetals** (right) are dull or gases and conduct poorly. **Metalloids**, like silicon, are in between.",
+    "Group 1 **alkali metals** are very reactive. Group 17 **halogens** are reactive nonmetals. Group 18 **noble gases** hardly react.",
+    "Alkali metals get **more** reactive going down. Halogens get **less** reactive going down."
+   ],
+   "example": {
+    "q": "Element X has the arrangement 2, 8, 7. Where is it on the table, and how does it react?",
+    "a": "3 shells: **period 3**. 7 valence electrons: **group 17**. It is chlorine and it **gains 1 electron**."
+   },
+   "words": [
+    [
+     "group",
+     "a column of the periodic table"
+    ],
+    [
+     "period",
+     "a row of the periodic table"
+    ],
+    [
+     "metalloid",
+     "an element with some properties of metals and some of nonmetals"
+    ],
+    [
+     "noble gas",
+     "a group 18 element that rarely reacts"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Elements in the same group have the same number of…",
+     "options": [
+      "valence electrons",
+      "shells",
+      "neutrons",
+      "protons"
+     ],
+     "why": "So they react in similar ways."
+    },
+    {
+     "q": "Which group hardly reacts?",
+     "options": [
+      "Noble gases",
+      "Halogens",
+      "Alkali metals",
+      "Transition metals"
+     ],
+     "why": "Their outer shells are full."
+    }
+   ],
+   "test": [
+    {
+     "q": "An element is shiny, bends without breaking and conducts electricity. It is probably…",
+     "options": [
+      "a metal",
+      "a nonmetal",
+      "a noble gas",
+      "a halogen"
+     ],
+     "why": "Those are properties of metals."
+    },
+    {
+     "q": "Which is most reactive?",
+     "options": [
+      "Potassium",
+      "Sodium",
+      "Lithium",
+      "Argon"
+     ],
+     "why": "Alkali metals get more reactive going down."
+    },
+    {
+     "q": "An element has the electrons 2, 8, 2. It is in…",
+     "options": [
+      "period 3, group 2",
+      "period 2, group 3",
+      "period 2, group 2",
+      "period 3, group 8"
+     ],
+     "why": "Three shells and two valence electrons."
+    }
+   ]
+  },
+  {
+   "id": "compounds-and-reactions",
+   "title": "Compounds and reactions",
+   "goal": "I can explain ionic and covalent bonds and balance a simple equation.",
+   "activity": {
+    "text": "This sodium has lost one electron, so it is Na⁺. Look: its outer shell is now full.",
+    "camera": "mid",
+    "set": {
+     "params": {
+      "protons": 11,
+      "neutrons": 12,
+      "electrons": 10
+     }
+    }
+   },
+   "notes": [
+    "An **element** has one kind of atom. A **compound** has two or more kinds **bonded** in a fixed ratio. A **mixture** is not bonded.",
+    "**Ionic bond**: electrons **move** from a metal to a nonmetal, and the ions attract. Example: NaCl.",
+    "**Covalent bond**: nonmetals **share** electrons. Example: H₂O.",
+    "In a chemical reaction atoms are rearranged, never made or destroyed: **conservation of mass**.",
+    "**Balance** equations by changing the big numbers (coefficients), never the small ones: 2H₂ + O₂ → 2H₂O."
+   ],
+   "example": {
+    "q": "Balance: N₂ + H₂ → NH₃.",
+    "a": "2 N on the left needs 2 NH₃. That uses 6 H, so 3 H₂: **N₂ + 3H₂ → 2NH₃**."
+   },
+   "words": [
+    [
+     "compound",
+     "a substance of two or more elements bonded in a fixed ratio"
+    ],
+    [
+     "ionic bond",
+     "the attraction between positive and negative ions"
+    ],
+    [
+     "covalent bond",
+     "a bond made by sharing electrons"
+    ],
+    [
+     "conservation of mass",
+     "the total mass does not change in a reaction"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "In an ionic bond, electrons are…",
+     "options": [
+      "transferred",
+      "shared",
+      "destroyed",
+      "made"
+     ],
+     "why": "One atom gives and the other takes."
+    },
+    {
+     "q": "How many atoms are in one molecule of CO₂?",
+     "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "why": "One carbon and two oxygens."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which has covalent bonds?",
+     "options": [
+      "H₂O",
+      "NaCl",
+      "MgO",
+      "KBr"
+     ],
+     "why": "Both elements are nonmetals."
+    },
+    {
+     "q": "4 g of hydrogen reacts completely with 32 g of oxygen. How many grams of water form?",
+     "number": 36.0,
+     "unit": "g",
+     "tolerance": 0.0,
+     "why": "Mass is conserved."
+    },
+    {
+     "q": "Which equation is balanced?",
+     "options": [
+      "2Mg + O₂ → 2MgO",
+      "Mg + O₂ → MgO",
+      "Mg + O₂ → 2MgO",
+      "2Mg + 2O₂ → 2MgO"
+     ],
+     "why": "Two Mg and two O on each side."
+    }
+   ]
+  }
+ ]
+}

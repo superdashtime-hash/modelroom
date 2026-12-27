@@ -1,0 +1,298 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "geometry-similarity",
+ "title": "Congruence and similarity",
+ "subject": "Math",
+ "grade": "high",
+ "level": "grade-10",
+ "scene": "page",
+ "summary": "Prove triangles match, then use scale to find lengths you cannot measure.",
+ "standards": [
+  "CCSS HSG-SRT.B.5",
+  "CCSS HSG-CO.B.8"
+ ],
+ "chapters": [
+  {
+   "id": "congruent-triangles",
+   "title": "Congruent triangles",
+   "goal": "I can prove triangles congruent.",
+   "activity": {},
+   "notes": [
+    "**Congruent** figures have the same size and shape.",
+    "Enough to prove it: **SSS, SAS, ASA, AAS**, and **HL** for right triangles.",
+    "Not enough: **AAA** (only the same shape) and **SSA** (two triangles may fit).",
+    "Once congruent, matching parts are equal (**CPCTC**).",
+    "A shared side is equal to itself: the **reflexive property**."
+   ],
+   "example": {
+    "q": "AB = CD, ∠ABD = ∠CDB, and BD is shared. Which rule?",
+    "a": "Side, included angle, side: **SAS**."
+   },
+   "words": [
+    [
+     "congruent",
+     "same size and shape"
+    ],
+    [
+     "included angle",
+     "the angle between two given sides"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which does NOT prove triangles congruent?",
+     "options": [
+      "AAA",
+      "SSS",
+      "ASA",
+      "AAS"
+     ],
+     "why": "It fixes shape but not size."
+    },
+    {
+     "q": "Two angles and the side between them match. Which rule?",
+     "options": [
+      "ASA",
+      "AAS",
+      "SAS",
+      "SSA"
+     ],
+     "why": "The side is between the angles."
+    }
+   ],
+   "test": [
+    {
+     "q": "Two right triangles have equal hypotenuses and one equal leg. Which rule?",
+     "options": [
+      "HL",
+      "AAA",
+      "SSA is never enough",
+      "ASA"
+     ],
+     "why": "HL is the special case for right triangles."
+    },
+    {
+     "q": "After proving △ABC ≅ △DEF, why is ∠C = ∠F?",
+     "options": [
+      "CPCTC",
+      "SSS",
+      "Reflexive property",
+      "Vertical angles"
+     ],
+     "why": "Matching parts of congruent triangles."
+    },
+    {
+     "q": "Why is SSA not a proof?",
+     "options": [
+      "Two different triangles can fit",
+      "It has too many sides",
+      "It only works for circles",
+      "The angle is included"
+     ],
+     "why": "The free side can swing to two places."
+    }
+   ]
+  },
+  {
+   "id": "similar-triangles",
+   "title": "Similar triangles",
+   "goal": "I can prove similarity and find missing sides.",
+   "activity": {},
+   "notes": [
+    "**Similar** figures have the same shape: equal angles, **proportional** sides.",
+    "Prove with **AA**, **SAS~** or **SSS~**. AA is the most common.",
+    "Match corresponding vertices in order: △ABC ~ △DEF means AB/DE = BC/EF.",
+    "A line parallel to one side of a triangle cuts the other two sides **proportionally**."
+   ],
+   "example": {
+    "q": "A 6 ft person casts a 4 ft shadow. A tree casts 30 ft.",
+    "a": "6/4 = h/30, h = **45 ft**."
+   },
+   "words": [
+    [
+     "similar",
+     "same shape, sizes in proportion"
+    ],
+    [
+     "scale factor",
+     "the number every length is multiplied by"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Similar triangles have sides 5 and 15. Another side of the small one is 8. What is the matching side?",
+     "number": 24.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "15 ÷ 5 × 8 = 24"
+    },
+    {
+     "q": "What is the quickest way to prove triangles similar?",
+     "options": [
+      "Two pairs of equal angles",
+      "One pair of equal angles",
+      "One pair of equal sides",
+      "Equal areas"
+     ],
+     "why": "That is AA."
+    }
+   ],
+   "test": [
+    {
+     "q": "△ABC ~ △DEF, AB = 6, DE = 9, BC = 10. Find EF.",
+     "number": 15.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "10 × 9 ÷ 6 = 15"
+    },
+    {
+     "q": "DE is parallel to BC in △ABC. AD = 4, DB = 6, AE = 6. Find EC.",
+     "number": 9.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "6 × 6 ÷ 4 = 9"
+    },
+    {
+     "q": "A map scale is 1 : 50,000. Two towns are 8 cm apart. What is the real distance in km?",
+     "number": 4.0,
+     "unit": "km",
+     "tolerance": 0.0,
+     "why": "8 × 50000 ÷ 100000 = 4"
+    }
+   ]
+  },
+  {
+   "id": "area-and-volume-under-scaling",
+   "title": "Area and volume under scaling",
+   "goal": "I can use scale factors for area and volume.",
+   "activity": {},
+   "notes": [
+    "Lengths scale by k, **areas by k^{2}**, **volumes by k^{3}**.",
+    "To go back, take a square or cube root.",
+    "Perimeter is a length, so it scales by k."
+   ],
+   "example": {
+    "q": "Two similar cones have heights 2 and 6. The small volume is 5.",
+    "a": "k = 3, 5 × 27 = **135**."
+   },
+   "words": [
+    [
+     "k²",
+     "the factor for areas"
+    ],
+    [
+     "k³",
+     "the factor for volumes"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Lengths are doubled. By what factor does area grow?",
+     "number": 4.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × 2 = 4"
+    },
+    {
+     "q": "Similar triangles have perimeters 12 and 30. What is the scale factor?",
+     "number": 2.5,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "30 ÷ 12 = 2.5"
+    }
+   ],
+   "test": [
+    {
+     "q": "A photo of area 40 cm² is enlarged by a factor of 3. What is the new area?",
+     "number": 360.0,
+     "unit": "cm²",
+     "tolerance": 0.0,
+     "why": "40 × 3 × 3 = 360"
+    },
+    {
+     "q": "Two similar shapes have areas 16 and 100. What is the ratio of large to small lengths?",
+     "number": 2.5,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "10 ÷ 4 = 2.5"
+    },
+    {
+     "q": "A model car is 1/10 scale. The real car's volume is how many times the model's?",
+     "number": 1000.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "10 × 10 × 10 = 1000"
+    }
+   ]
+  },
+  {
+   "id": "right-triangle-similarity",
+   "title": "Right triangle similarity",
+   "goal": "I can use altitudes, special triangles and proofs.",
+   "activity": {},
+   "notes": [
+    "The **altitude to the hypotenuse** makes two triangles similar to the whole and to each other.",
+    "If it splits the hypotenuse into p and q, then **h^{2} = pq**.",
+    "45-45-90 sides: 1, 1, √2. 30-60-90 sides: 1, √3, 2.",
+    "Similar triangles prove the Pythagorean theorem: a^{2} + b^{2} = c^{2}."
+   ],
+   "example": {
+    "q": "The altitude splits the hypotenuse into 4 and 9.",
+    "a": "h = √36 = **6**."
+   },
+   "words": [
+    [
+     "altitude",
+     "a perpendicular segment from a vertex to the opposite side"
+    ],
+    [
+     "geometric mean",
+     "√(pq)"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The altitude splits the hypotenuse into 2 and 8. Find the altitude.",
+     "number": 4.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "√(2 × 8) is √16."
+    },
+    {
+     "q": "A 45-45-90 triangle has legs of 7. What is the hypotenuse?",
+     "options": [
+      "7√2",
+      "7√3",
+      "14",
+      "7"
+     ],
+     "why": "Multiply a leg by √2."
+    }
+   ],
+   "test": [
+    {
+     "q": "A 30-60-90 triangle has a hypotenuse of 18. How long is the shortest side?",
+     "number": 9.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "18 ÷ 2 = 9"
+    },
+    {
+     "q": "Legs are 9 and 12. How long is the hypotenuse?",
+     "number": 15.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "81 + 144 is 225, and its square root is 15."
+    },
+    {
+     "q": "The legs are 6 and 8 and the hypotenuse is 10. How long is the altitude to the hypotenuse?",
+     "number": 4.8,
+     "unit": "",
+     "tolerance": 0.01,
+     "why": "6 × 8 ÷ 10 = 4.8"
+    }
+   ]
+  }
+ ]
+}

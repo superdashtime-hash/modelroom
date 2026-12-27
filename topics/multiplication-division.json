@@ -1,0 +1,373 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "multiplication-division",
+ "title": "Multiplying and dividing",
+ "subject": "Math",
+ "grade": "elementary",
+ "level": "grade-3",
+ "scene": "counters",
+ "summary": "See multiplication as rows, learn the facts, and undo them with division.",
+ "standards": [
+  "CCSS 3.OA.A.1",
+  "CCSS 3.OA.B.5",
+  "CCSS 3.OA.C.7"
+ ],
+ "chapters": [
+  {
+   "id": "equal-groups",
+   "title": "Equal groups",
+   "goal": "I can use rows and equal groups to multiply.",
+   "activity": {
+    "text": "Each row has the same number of cubes. The first number is how many rows. The second is how many in each row.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "a": 3,
+      "b": 4,
+      "view": 2
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make 5 rows of 6.",
+     "goal": {
+      "all": [
+       {
+        "param": "a",
+        "op": "==",
+        "value": 5.0
+       },
+       {
+        "param": "b",
+        "op": "==",
+        "value": 6.0
+       }
+      ]
+     },
+     "watch": "equation",
+     "hold": 0.6,
+     "hints": [
+      "Rows come first.",
+      "Then set how many are in each row."
+     ],
+     "success": "5 rows of 6 is 30 cubes."
+    }
+   },
+   "notes": [
+    "**Multiplying** counts equal groups. 3 × 4 means 3 groups of 4.",
+    "3 × 4 = 4 + 4 + 4 = 12.",
+    "Rows and columns make an **array**.",
+    "The answer is the **product**. The numbers you multiply are **factors**."
+   ],
+   "example": {
+    "q": "There are 6 bags with 3 apples in each. How many apples?",
+    "a": "6 groups of 3: 6 × 3 = **18 apples**."
+   },
+   "words": [
+    [
+     "factor",
+     "a number you multiply"
+    ],
+    [
+     "product",
+     "the answer when you multiply"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 4 × 5?",
+     "number": 20.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "4 × 5 = 20"
+    },
+    {
+     "q": "Which is the same as 3 × 7?",
+     "options": [
+      "7 + 7 + 7",
+      "3 + 7",
+      "7 + 7",
+      "3 + 3 + 3"
+     ],
+     "why": "Three groups of seven."
+    }
+   ],
+   "test": [
+    {
+     "q": "8 spiders have 8 legs each. How many legs?",
+     "number": 64.0,
+     "unit": "legs",
+     "tolerance": 0.0,
+     "why": "8 × 8 = 64"
+    },
+    {
+     "q": "What is 7 × 6?",
+     "number": 42.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "7 × 6 = 42"
+    },
+    {
+     "q": "In 4 × 9 = 36, what is 36?",
+     "options": [
+      "The product",
+      "A factor",
+      "The sum",
+      "The remainder"
+     ],
+     "why": "The answer to a multiplication is the product."
+    }
+   ]
+  },
+  {
+   "id": "rules-that-help",
+   "title": "Rules that help",
+   "goal": "I can use properties to work out facts I do not know.",
+   "activity": {
+    "text": "Make 3 rows of 8. Now swap: 8 rows of 3. The shape turns, but the number of cubes stays the same.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "a": 3,
+      "b": 8,
+      "view": 2
+     }
+    }
+   },
+   "notes": [
+    "**Order does not matter**: 3 × 8 = 8 × 3.",
+    "Anything times **1** stays the same. Anything times **0** is 0.",
+    "**Break a factor apart**: 7 × 8 = 5 × 8 + 2 × 8 = 40 + 16 = 56.",
+    "Group in any way: 2 × 3 × 5 = 2 × 5 × 3 = 30."
+   ],
+   "example": {
+    "q": "Work out 6 × 7 from 5 × 7.",
+    "a": "5 × 7 = 35. One more 7 makes 35 + 7 = **42**."
+   },
+   "words": [
+    [
+     "commutative",
+     "the order can change and the answer stays the same"
+    ],
+    [
+     "distributive",
+     "you can break a factor into parts and add the products"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 9 × 0?",
+     "number": 0.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "9 × 0 = 0"
+    },
+    {
+     "q": "5 × 6 = 30. What is 6 × 6?",
+     "number": 36.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "30 + 6 = 36"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 4 × 7, using 2 × 7 = 14?",
+     "number": 28.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "14 + 14 = 28"
+    },
+    {
+     "q": "Which equals 8 × 6?",
+     "options": [
+      "5 × 6 + 3 × 6",
+      "5 × 6 + 3",
+      "8 + 6",
+      "4 × 6 + 2 × 6"
+     ],
+     "why": "8 is 5 + 3, and each part is times 6."
+    },
+    {
+     "q": "What is 2 × 9 × 5?",
+     "number": 90.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × 5 × 9 = 90"
+    }
+   ]
+  },
+  {
+   "id": "dividing",
+   "title": "Dividing",
+   "goal": "I can divide by sharing or by making groups.",
+   "activity": {
+    "text": "24 cubes sit in 4 rows. So 24 shared into 4 rows gives 6 in each.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "a": 4,
+      "b": 6,
+      "view": 2
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Show 35 cubes in 5 equal rows.",
+     "goal": {
+      "all": [
+       {
+        "param": "a",
+        "op": "==",
+        "value": 5.0
+       },
+       {
+        "param": "b",
+        "op": "==",
+        "value": 7.0
+       }
+      ]
+     },
+     "watch": "equation",
+     "hold": 0.6,
+     "hints": [
+      "Five rows first.",
+      "5 times what is 35?"
+     ],
+     "success": "35 ÷ 5 = 7, because 5 × 7 = 35."
+    }
+   },
+   "notes": [
+    "**Dividing** splits a number into equal groups. 24 ÷ 4 = 6.",
+    "It can ask \"how many in each group?\" or \"how many groups?\"",
+    "Division undoes multiplication. If 4 × 6 = 24, then 24 ÷ 4 = 6 and 24 ÷ 6 = 4.",
+    "You cannot divide by 0."
+   ],
+   "example": {
+    "q": "28 children make teams of 7. How many teams?",
+    "a": "7 × ? = 28. 7 × 4 = 28, so there are **4 teams**."
+   },
+   "words": [
+    [
+     "divide",
+     "split into equal groups"
+    ],
+    [
+     "quotient",
+     "the answer when you divide"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 18 ÷ 3?",
+     "number": 6.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "18 ÷ 3 = 6"
+    },
+    {
+     "q": "Which fact helps with 45 ÷ 9?",
+     "options": [
+      "9 × 5 = 45",
+      "45 + 9 = 54",
+      "45 − 9 = 36",
+      "9 + 5 = 14"
+     ],
+     "why": "Think: 9 times what is 45?"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 56 ÷ 8?",
+     "number": 7.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "56 ÷ 8 = 7"
+    },
+    {
+     "q": "36 cards are shared by 4 friends. How many does each get?",
+     "number": 9.0,
+     "unit": "cards",
+     "tolerance": 0.0,
+     "why": "36 ÷ 4 = 9"
+    },
+    {
+     "q": "? × 6 = 54. What is missing?",
+     "number": 9.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "54 ÷ 6 = 9"
+    }
+   ]
+  },
+  {
+   "id": "word-problems",
+   "title": "Word problems",
+   "goal": "I can choose to multiply or divide, and solve two-step problems.",
+   "activity": {},
+   "notes": [
+    "Know the **groups** and the **size of each group**? Multiply to find the total.",
+    "Know the **total**? Divide to find the groups or the size.",
+    "For two steps, write one step at a time.",
+    "Check: does the answer make sense?"
+   ],
+   "example": {
+    "q": "Pens come in packs of 8. Lea buys 3 packs and gives away 5 pens. How many are left?",
+    "a": "3 × 8 = 24 pens. 24 − 5 = **19 pens**."
+   },
+   "words": [
+    [
+     "total",
+     "how many in all"
+    ],
+    [
+     "two-step problem",
+     "a problem that needs two calculations"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Tickets cost $6 each. How much do 7 tickets cost?",
+     "number": 42.0,
+     "unit": "dollars",
+     "tolerance": 0.0,
+     "why": "7 × 6 = 42"
+    },
+    {
+     "q": "30 chairs go in 5 equal rows. Which finds the chairs in each row?",
+     "options": [
+      "30 ÷ 5",
+      "30 × 5",
+      "30 − 5",
+      "30 + 5"
+     ],
+     "why": "You know the total, so divide."
+    }
+   ],
+   "test": [
+    {
+     "q": "A box holds 9 eggs. How many boxes hold 72 eggs?",
+     "number": 8.0,
+     "unit": "boxes",
+     "tolerance": 0.0,
+     "why": "72 ÷ 9 = 8"
+    },
+    {
+     "q": "Sam buys 4 packs of 6 stickers and finds 3 more. How many stickers?",
+     "number": 27.0,
+     "unit": "stickers",
+     "tolerance": 0.0,
+     "why": "4 × 6 + 3 = 27"
+    },
+    {
+     "q": "20 cookies: 2 are broken. The rest go on 3 plates equally. How many on each plate?",
+     "number": 6.0,
+     "unit": "cookies",
+     "tolerance": 0.0,
+     "why": "(20 − 2) ÷ 3 = 6"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "maps-and-continents",
+ "title": "Continents, oceans and maps",
+ "subject": "Social studies",
+ "grade": "elementary",
+ "level": "grade-3",
+ "scene": "globe-world",
+ "summary": "Travel the globe and learn to find any place on Earth.",
+ "standards": [
+  "C3 D2.Geo.1.3-5",
+  "C3 D2.Geo.2.3-5"
+ ],
+ "chapters": [
+  {
+   "id": "seven-continents",
+   "title": "Seven continents",
+   "goal": "I can name and find the seven continents.",
+   "activity": {
+    "text": "Spin the globe. Tap each dot on the land. Can you find all seven?",
+    "camera": "africa",
+    "set": {},
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the dot on Africa.",
+     "accept": [
+      "africa"
+     ],
+     "wrong": {
+      "europe": "This is Europe. Look south.",
+      "asia": "This is Asia. Look west and south.",
+      "southAmerica": "This one is across the Atlantic."
+     },
+     "hints": [
+      "The equator goes through it.",
+      "It is south of Europe."
+     ],
+     "success": "Africa is the second-largest continent."
+    }
+   },
+   "notes": [
+    "A **continent** is a very large area of land.",
+    "From largest to smallest: **Asia, Africa, North America, South America, Antarctica, Europe, Australia**.",
+    "**Asia** has the most people. **Antarctica** is covered in ice and has no countries.",
+    "A continent is not a **country**. Africa is a continent with more than 50 countries."
+   ],
+   "example": {
+    "q": "Is Brazil a continent?",
+    "a": "No. Brazil is a **country** in the continent of **South America**."
+   },
+   "words": [
+    [
+     "continent",
+     "one of Earth's seven very large areas of land"
+    ],
+    [
+     "country",
+     "a land with its own government"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "How many continents are there?",
+     "options": [
+      "Seven",
+      "Five",
+      "Six",
+      "Eight"
+     ],
+     "why": "Asia, Africa, North America, South America, Antarctica, Europe and Australia."
+    },
+    {
+     "q": "Which continent is the largest?",
+     "options": [
+      "Asia",
+      "Africa",
+      "North America",
+      "Europe"
+     ],
+     "why": "Asia has the most land and the most people."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which continent is the smallest?",
+     "options": [
+      "Australia",
+      "Europe",
+      "Antarctica",
+      "South America"
+     ],
+     "why": "Europe is a little larger."
+    },
+    {
+     "q": "Which of these is a country, not a continent?",
+     "options": [
+      "Mexico",
+      "Africa",
+      "Asia",
+      "Europe"
+     ],
+     "why": "Mexico is a country in North America."
+    },
+    {
+     "q": "Which continent is covered in ice and has no countries?",
+     "options": [
+      "Antarctica",
+      "Asia",
+      "Europe",
+      "South America"
+     ],
+     "why": "Only scientists and visitors stay there."
+    }
+   ]
+  },
+  {
+   "id": "five-oceans",
+   "title": "Five oceans",
+   "goal": "I can name and find the five oceans.",
+   "activity": {
+    "text": "Now look at the water. Turn the globe all the way around. How much of it is blue?",
+    "camera": "atlantic",
+    "set": {},
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the dot on the Pacific Ocean.",
+     "accept": [
+      "pacific"
+     ],
+     "wrong": {
+      "atlanticOcean": "This is the Atlantic. Keep turning.",
+      "indian": "This is the Indian Ocean. Go farther east."
+     },
+     "hints": [
+      "It is the largest ocean.",
+      "Turn the globe to the other side of the Americas."
+     ],
+     "success": "The Pacific is bigger than all the land put together."
+    }
+   },
+   "notes": [
+    "About **71%** of Earth's surface is water. That is a little less than three quarters.",
+    "From largest to smallest: **Pacific, Atlantic, Indian, Southern, Arctic**.",
+    "Ocean water is **salt water**. Lakes and rivers are mostly **fresh water**.",
+    "The oceans are all joined together."
+   ],
+   "example": {
+    "q": "You sail from Europe to North America. Which ocean do you cross?",
+    "a": "The **Atlantic Ocean**."
+   },
+   "words": [
+    [
+     "ocean",
+     "one of the five largest areas of salt water"
+    ],
+    [
+     "fresh water",
+     "water without much salt, as in rivers and lakes"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which ocean is the largest?",
+     "options": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+     ],
+     "why": "It covers about a third of Earth."
+    },
+    {
+     "q": "About how much of Earth's surface is water?",
+     "options": [
+      "Almost three quarters",
+      "About a half",
+      "About a quarter",
+      "Almost all"
+     ],
+     "why": "About 71%."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which ocean is around the North Pole?",
+     "options": [
+      "Arctic",
+      "Southern",
+      "Indian",
+      "Pacific"
+     ],
+     "why": "It is also the smallest."
+    },
+    {
+     "q": "Which ocean is between Africa and Australia?",
+     "options": [
+      "Indian",
+      "Atlantic",
+      "Arctic",
+      "Pacific"
+     ],
+     "why": "It is south of India."
+    },
+    {
+     "q": "Which ocean goes all the way around Antarctica?",
+     "options": [
+      "Southern",
+      "Arctic",
+      "Atlantic",
+      "Indian"
+     ],
+     "why": "The Southern Ocean circles it."
+    }
+   ]
+  },
+  {
+   "id": "reading-a-map",
+   "title": "Reading a map",
+   "goal": "I can use a compass rose, a key and a scale.",
+   "activity": {
+    "text": "A globe is a tiny round Earth. A map is flat. Tilt the globe until north is at the top.",
+    "camera": "asia",
+    "set": {}
+   },
+   "notes": [
+    "A **globe** shows true shapes. A **map** is flat, so it stretches some places.",
+    "A **compass rose** shows directions: **north, east, south, west**. In between are northeast, southeast, southwest and northwest.",
+    "A **key**, or legend, tells what the symbols mean.",
+    "A **scale** tells how far real distances are. For example, 1 cm stands for 100 km.",
+    "**Political maps** show countries and cities. **Physical maps** show mountains, rivers and deserts."
+   ],
+   "example": {
+    "q": "The scale says 1 cm = 50 km. Two towns are 4 cm apart. How far is it really?",
+    "a": "4 × 50 = **200 km**."
+   },
+   "words": [
+    [
+     "compass rose",
+     "the map symbol that shows directions"
+    ],
+    [
+     "map key",
+     "the box that explains a map's symbols"
+    ],
+    [
+     "scale",
+     "what tells you real distances on a map"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does a map key do?",
+     "options": [
+      "Explains the symbols",
+      "Shows directions",
+      "Opens the map",
+      "Tells the time"
+     ],
+     "why": "It is also called a legend."
+    },
+    {
+     "q": "If you face north, what is on your right?",
+     "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+     ],
+     "why": "North, east, south, west goes clockwise."
+    }
+   ],
+   "test": [
+    {
+     "q": "A scale says 1 cm = 20 km. Two cities are 6 cm apart. How many km is that?",
+     "number": 120.0,
+     "unit": "km",
+     "tolerance": 0.0,
+     "why": "6 × 20 = 120."
+    },
+    {
+     "q": "Which map would best show mountains and rivers?",
+     "options": [
+      "A physical map",
+      "A political map",
+      "A bus map",
+      "A seating map"
+     ],
+     "why": "Physical maps show the land itself."
+    },
+    {
+     "q": "What direction is opposite northeast?",
+     "options": [
+      "Southwest",
+      "Southeast",
+      "Northwest",
+      "South"
+     ],
+     "why": "Turn halfway around."
+    }
+   ]
+  },
+  {
+   "id": "latitude",
+   "title": "Latitude",
+   "goal": "I can use latitude and name the special lines.",
+   "activity": {
+    "text": "The yellow ring is the equator. The number shows the latitude at the middle of your view.",
+    "camera": "zero",
+    "set": {},
+    "challenge": {
+     "type": "reach",
+     "prompt": "Tilt the globe until you are looking at 60° north or higher.",
+     "goal": {
+      "measure": "lat",
+      "op": ">=",
+      "value": 60.0
+     },
+     "watch": "lat",
+     "hold": 0.6,
+     "hints": [
+      "Drag the globe down.",
+      "Look toward the North Pole."
+     ],
+     "success": "The bigger the number, the closer you are to a pole."
+    }
+   },
+   "notes": [
+    "Lines of **latitude** run side to side, like the rungs of a ladder. They tell how far **north or south** you are.",
+    "The **equator** is 0°. The North Pole is 90° N. The South Pole is 90° S.",
+    "The equator splits Earth into the **Northern** and **Southern Hemispheres**.",
+    "Near the equator it is **hot** all year. Near the poles it is **cold**.",
+    "The **Tropic of Cancer** and **Tropic of Capricorn** mark the hot zone. The **Arctic** and **Antarctic Circles** mark the cold zones."
+   ],
+   "example": {
+    "q": "Which is colder: a place at 10° N or a place at 80° N?",
+    "a": "**80° N**. It is much closer to the North Pole."
+   },
+   "words": [
+    [
+     "latitude",
+     "how far north or south of the equator a place is"
+    ],
+    [
+     "equator",
+     "the line at 0° latitude around the middle of Earth"
+    ],
+    [
+     "hemisphere",
+     "half of Earth"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does latitude tell you?",
+     "options": [
+      "How far north or south you are",
+      "How far east or west you are",
+      "How high you are",
+      "How hot the Sun is"
+     ],
+     "why": "Latitude is like a ladder."
+    },
+    {
+     "q": "What is the latitude of the equator?",
+     "options": [
+      "0°",
+      "90°",
+      "45°",
+      "180°"
+     ],
+     "why": "Counting starts at the equator."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which place is probably hottest?",
+     "options": [
+      "5° S",
+      "50° N",
+      "70° N",
+      "85° S"
+     ],
+     "why": "It is closest to the equator."
+    },
+    {
+     "q": "What is the latitude, in degrees north, of the North Pole?",
+     "number": 90.0,
+     "unit": "°",
+     "tolerance": 0.0,
+     "why": "The poles are at 90°."
+    },
+    {
+     "q": "Which continent lies completely in the Southern Hemisphere?",
+     "options": [
+      "Australia",
+      "Africa",
+      "Asia",
+      "Europe"
+     ],
+     "why": "Africa and Asia cross the equator."
+    }
+   ]
+  },
+  {
+   "id": "longitude-and-finding-places",
+   "title": "Longitude and finding places",
+   "goal": "I can find a place using latitude and longitude.",
+   "activity": {
+    "text": "The white line is the prime meridian. Put the two numbers together and you can find any place.",
+    "camera": "asia",
+    "set": {},
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find the place at about 0° latitude and 0° longitude.",
+     "goal": {
+      "all": [
+       {
+        "measure": "lat",
+        "op": "between",
+        "value": [
+         -6.0,
+         6.0
+        ]
+       },
+       {
+        "measure": "lon",
+        "op": "between",
+        "value": [
+         -6.0,
+         6.0
+        ]
+       }
+      ]
+     },
+     "watch": "lon",
+     "hold": 0.6,
+     "hints": [
+      "Put the white line in the middle.",
+      "Then put the yellow line in the middle too."
+     ],
+     "success": "You are looking at the sea just off the coast of Africa."
+    }
+   },
+   "notes": [
+    "Lines of **longitude** run from pole to pole. They tell how far **east or west** you are.",
+    "The **prime meridian** is 0°. It passes through Greenwich in London, England.",
+    "Longitude goes up to 180° east or west.",
+    "A place's **address** is latitude first, then longitude. Cairo, Egypt, is about 30° N, 31° E.",
+    "Longitude also helps set **time zones**, because Earth spins from west to east."
+   ],
+   "example": {
+    "q": "A ship is at 20° S, 40° W. Which hemispheres is it in?",
+    "a": "**S** means the Southern Hemisphere and **W** means the Western Hemisphere."
+   },
+   "words": [
+    [
+     "longitude",
+     "how far east or west of the prime meridian a place is"
+    ],
+    [
+     "prime meridian",
+     "the line at 0° longitude, through London"
+    ],
+    [
+     "coordinates",
+     "the two numbers that give a place's address"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does longitude tell you?",
+     "options": [
+      "How far east or west you are",
+      "How far north or south you are",
+      "How cold it is",
+      "How deep the sea is"
+     ],
+     "why": "Long lines run pole to pole."
+    },
+    {
+     "q": "Where is the prime meridian?",
+     "options": [
+      "It goes through London",
+      "It goes around the middle of Earth",
+      "It goes through New York",
+      "It goes around the Arctic"
+     ],
+     "why": "It is 0° longitude."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which comes first in coordinates?",
+     "options": [
+      "Latitude",
+      "Longitude",
+      "Time zone",
+      "Scale"
+     ],
+     "why": "Latitude, then longitude."
+    },
+    {
+     "q": "A place is at 40° N, 75° W. Which way is it from the point 0°, 0°?",
+     "options": [
+      "North and west",
+      "North and east",
+      "South and west",
+      "South and east"
+     ],
+     "why": "N means north and W means west."
+    },
+    {
+     "q": "Which two lines cross at 0°, 0°?",
+     "options": [
+      "The equator and the prime meridian",
+      "The two tropics",
+      "The poles",
+      "The Arctic Circle and the equator"
+     ],
+     "why": "They cross in the Atlantic, off Africa."
+    }
+   ]
+  },
+  {
+   "id": "land-water-and-people",
+   "title": "Land, water and people",
+   "goal": "I can name landforms and explain how people live with them.",
+   "activity": {
+    "text": "Look at the coasts. Many big cities are near water. Why might that be?",
+    "camera": "americas",
+    "set": {}
+   },
+   "notes": [
+    "**Landforms** are natural shapes of land: **mountain, hill, valley, plain, plateau, island, peninsula, canyon**.",
+    "An **island** has water all around. A **peninsula** has water on three sides.",
+    "A river starts at its **source** and flows to its **mouth**.",
+    "**Weather** is what it is like today. **Climate** is what it is usually like over many years.",
+    "People **adapt** to places, with warm coats or stilt houses. They also **change** places, with dams, roads and farms.",
+    "People often settle near water for drinking, farming, food and travel."
+   ],
+   "example": {
+    "q": "Is building a dam adapting to a place or changing it?",
+    "a": "**Changing** it. The dam changes how the river flows. Wearing a raincoat would be adapting."
+   },
+   "words": [
+    [
+     "landform",
+     "a natural shape of the land"
+    ],
+    [
+     "peninsula",
+     "land with water on three sides"
+    ],
+    [
+     "climate",
+     "the usual weather of a place over many years"
+    ],
+    [
+     "adapt",
+     "to change how you live to fit a place"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Land with water on three sides is a…",
+     "options": [
+      "peninsula",
+      "island",
+      "plain",
+      "valley"
+     ],
+     "why": "Florida and Italy are peninsulas."
+    },
+    {
+     "q": "What is climate?",
+     "options": [
+      "Usual weather over many years",
+      "Today's weather",
+      "A kind of map",
+      "A tall mountain"
+     ],
+     "why": "Weather is one day. Climate is a long pattern."
+    }
+   ],
+   "test": [
+    {
+     "q": "Why did many cities start near rivers?",
+     "options": [
+      "For water, food and travel",
+      "Rivers are always warm",
+      "Rivers have no bugs",
+      "Land there is always high"
+     ],
+     "why": "Rivers gave people what they needed."
+    },
+    {
+     "q": "Which is an example of people changing the land?",
+     "options": [
+      "Digging a canal",
+      "Wearing a hat",
+      "Using an umbrella",
+      "Swimming in a lake"
+     ],
+     "why": "A canal reshapes the land."
+    },
+    {
+     "q": "What is the mouth of a river?",
+     "options": [
+      "Where it flows into a sea or lake",
+      "Where it starts",
+      "Its deepest part",
+      "A waterfall"
+     ],
+     "why": "The start is called the source."
+    }
+   ]
+  }
+ ]
+}

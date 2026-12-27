@@ -1,0 +1,648 @@
+@g12 Precalculus functions | The toolbox calculus expects you to own.
+#
+^ I can compose functions.
+. Read f from this line, then feed its output into another rule. | {"params":{"kind":0,"a":2,"h":0,"k":1}}
+- **(f ∘ g)(x) = f(g(x))**: g first. Usually f∘g ≠ g∘f.
+- **Domain**: x in domain of g **and** g(x) in domain of f.
+- **Decompose**: √(x² + 1) = f(g(x)), f = √u, g = x² + 1 (chain rule skill).
+- **Piecewise**, absolute value, step functions.
+- **Difference quotient**: (f(x + h) − f(x))/h.
+> f = 1/x, g = x − 3 => f(g) = 1/(x − 3), domain **x ≠ 3**
+~ composition = using one function's output as another's input
+~ difference quotient = the slope of a line through two points of a graph
+?n f(x) = x² − 2x and g(x) = x + 4. What is f(g(1))? | 15 |  | 0 :: 5 × 5 − 2 × 5 = 15
+? The domain of √(5 − x) composed after g(x) = x + 2, √(5 − (x + 2)), is | x ≤ 3 | x ≤ 5 | x ≥ 3 | x ≤ 7 :: 3 − x ≥ 0.
+! The difference quotient of x² simplifies to | 2x + h | 2x | x² + h | h :: (2xh + h²)/h.
+! sin³(x) as f(g(x)) uses | f = u³, g = sin x | f = sin u, g = x³ | f = 3u, g = sin x | f = u, g = 3 sin x :: Cube last.
+!n f(x) = |x − 4| + 1 for all x. What is f(f(1))? | 1 |  | 0 :: 4 − 4 + 1 = 1
+#
+^ I can use inverses of all kinds.
+. An exponential rises ever faster; its mirror image across y = x is the logarithm. | {"params":{"kind":3}}
+- Swap, solve; reflect in y = x; one-to-one.
+- **e^{x} ↔ ln x**; **sin⁻¹** range [−π/2, π/2]; **cos⁻¹** [0, π]; **tan⁻¹** (−π/2, π/2).
+- cos(sin⁻¹ x) = √(1 − x²): draw a triangle.
+- f(f⁻¹(x)) = x on the right domain; sin⁻¹(sin 3π/4) = π/4.
+> f(x) = e^{2x} + 1 => f⁻¹(x) = **½ ln(x − 1)**
+~ one-to-one = each y comes from one x
+~ principal value = the one angle an inverse trig function returns
+? tan(sin⁻¹(3/5)) = | 3/4 | 4/3 | 4/5 | 3/5 :: 3-4-5.
+? The inverse of (2x − 1)/(x + 3) is | (3x + 1)/(2 − x) | (x + 3)/(2x − 1) | (3x − 1)/(x − 2) | (2x + 1)/(x − 3) :: xy + 3x = 2y − 1.
+! cos⁻¹(−1/2) = | 2π/3 | −π/3 | π/3 | 4π/3 :: In [0, π].
+! The range of tan⁻¹ is | (−π/2, π/2) | [0, π] | all reals | [−1, 1] :: Open.
+!n f is one-to-one, f(2) = 7 and f(7) = 10. What is f⁻¹(7) + f(7)? | 12 |  | 0 :: 2 + 10 = 12
+#
+^ I can analyze rational functions.
+. End behavior is about size: for large x only leading terms matter. | {"params":{"kind":0,"a":1,"h":0,"k":0}}
+- **Holes, vertical, horizontal, slant** asymptotes; intercepts; sign chart.
+- **End behavior** = ratio of leading terms.
+- **Limits language**: x → 2⁺, f → ∞.
+- **Partial fractions**: 5/((x − 1)(x + 4)) = 1/(x − 1) − 1/(x + 4).
+> (2x² − 8)/(x² − x − 6) => cancel x + 2: hole **x = −2**, VA **3**, HA **2**
+~ partial fractions = splitting one fraction into simpler ones
+~ sign chart = a number line showing where a function is + or −
+? As x → 3⁺, 1/(x − 3) → | ∞ | −∞ | 0 | 1/3 :: Small +.
+? (x² + 3x)/(x − 1) has slant asymptote | y = x + 4 | y = x + 3 | y = x | y = 1 :: Divide.
+! 1/(x(x + 1)) = | 1/x − 1/(x + 1) | 1/x + 1/(x + 1) | 1/(x + 1) − 1/x | 2/x − 1 :: Check at x = 1: ½.
+! (x − 1)²/(x − 1) near x = 1 has | a hole at (1, 0) | an asymptote | a hole at (1, 1) | a zero value there :: Cancel.
+!n (ax² + 1)/(3x² − x) has horizontal asymptote y = 4. What is a? | 12 |  | 0 :: 3 × 4 = 12
+#
+^ I can model with functions.
+. Choose the curve whose shape matches: line, parabola or exponential. | {"params":{"kind":3}}
+- **Linear**: equal differences; **quadratic**: equal second differences; **exponential**: equal ratios; **power** y = ax^{b}: log–log line; **log**; **sinusoidal** y = A sin(B(x − C)) + D; **logistic** L/(1 + ae^{−kt}).
+- **Residuals** patternless → good fit.
+- B = 2π/period. D midline, A amplitude.
+- Interpolate freely; extrapolate with care.
+> High tide 9 ft, low 1, 12 h apart cycle => A **4**, D **5**, B = **π/6**
+~ sinusoidal = shaped like a sine wave
+~ logistic growth = growth that slows toward a limit
+? Outputs 3, 6, 12, 24 at equal steps suggest | exponential | linear | quadratic | logistic :: Ratio 2.
+? A curved pattern in residuals means | the model form is wrong | perfect fit | no data | r = 1 :: Try another.
+!n A Ferris wheel is 60 ft across with its center 35 ft up. What is the greatest height? | 65 | ft | 0 :: 35 + 60 ÷ 2 = 65
+! If log y against log x is a straight line, the model is | power | exponential | linear | logistic :: b = slope.
+!n A population is 800/(1 + 9e^{−0.5t}). What is it at t = 0? | 80 |  | 0 :: 800 ÷ (1 + 9) = 80
+@g12 Vectors and parametric equations | Describe direction and motion with pairs of rules.
+#
+^ I can use vectors.
+- **⟨a, b⟩**, |v| = √(a² + b²), θ = tan⁻¹(b/a) (check quadrant). From P to Q: Q − P. **Unit vector** v/|v|; i, j.
+- Add, scale by components. v = |v|⟨cos θ, sin θ⟩.
+- **Resultant**; wind, current, forces.
+- 3-D: ⟨a, b, c⟩ the same.
+> 100 N at 30° + 100 N at 150° => ⟨0, 100⟩: **100 N up**
+~ unit vector = a vector of length 1
+~ resultant = the sum of vectors
+?n What is the length of ⟨−9, 12⟩? | 15 |  | 0 :: (81 + 144) ÷ 15 = 15
+? From (2, 5) to (−1, 9): | ⟨−3, 4⟩ | ⟨3, −4⟩ | ⟨1, 14⟩ | ⟨−3, 14⟩ :: End − start.
+! The unit vector along ⟨6, 8⟩: | ⟨0.6, 0.8⟩ | ⟨6, 8⟩ | ⟨3, 4⟩ | ⟨0.8, 0.6⟩ :: ÷ 10.
+! 3⟨1, −2⟩ − ⟨4, 1⟩ = | ⟨−1, −7⟩ | ⟨7, −5⟩ | ⟨−1, −5⟩ | ⟨1, −7⟩ :: ⟨3, −6⟩ − ⟨4, 1⟩.
+!n What is the length of ⟨2, 3, 6⟩? | 7 |  | 0 :: (4 + 9 + 36) ÷ 7 = 7
+#
+^ I can use the dot product.
+- **u · v = u₁v₁ + u₂v₂ = |u||v| cos θ** (a number). **0 → perpendicular**. + acute, − obtuse.
+- **Projection** of u on v: (u·v/|v|²)v. **Work** W = F·d.
+- u·u = |u|².
+- Cross product (3-D): vector ⟂ both; |u × v| = area.
+> ⟨1, 2⟩·⟨3, 4⟩ = 11 => cos θ = 11/(√5·5) ≈ 0.984: **10.3°**
+~ dot product = the sum of products of matching parts
+~ projection = the shadow of one vector on another
+?n What is ⟨3, −1⟩ · ⟨2, 5⟩? | 1 |  | 0 :: 3 × 2 − 1 × 5 = 1
+?n For what k is ⟨4, k⟩ perpendicular to ⟨3, −6⟩? | 2 |  | 0 :: 4 × 3 ÷ 6 = 2
+!n A force ⟨10, 4⟩ N moves a box ⟨5, 0⟩ m. How much work? | 50 | J | 0 :: 10 × 5 + 4 × 0 = 50
+! u · v < 0 means the angle is | obtuse | acute | right | 0 :: cos negative.
+!n |u| = 6, |v| = 5 and the angle is 60°. What is u · v? | 15 |  | 0 :: 6 × 5 × 0.5 = 15
+#
+^ I can graph parametric curves.
+- **x = f(t), y = g(t)**: position with **direction**. **Eliminate** t: solve or use sin² + cos² = 1.
+- **Circle**: x = h + r cos t, y = k + r sin t. **Ellipse**: a, b. **Line**: P + t·v. **Cycloid**.
+- Watch the domain: x = t², x ≥ 0.
+- Same curve, many speeds.
+> x = 2t − 1, y = t² => y = **((x + 1)/2)²**
+~ parameter = a third variable that controls x and y
+? x = 3 cos t, y = 5 sin t is | an ellipse | a circle | a line | a parabola :: x²/9 + y²/25.
+? x = t + 2, y = 3t: the line is | y = 3x − 6 | y = 3x + 2 | y = x/3 | y = 3x + 6 :: t = x − 2.
+! x = cos t, y = sin t moves, as t grows, | counterclockwise | clockwise | left to right | not at all :: (1, 0) → (0, 1).
+! The line from (1, 2) toward (4, 8), arriving at t = 1: | (1 + 3t, 2 + 6t) | (4t, 8t) | (3 + t, 6 + 2t) | (1 + 4t, 2 + 8t) :: P + t(Q − P).
+! x = t², y = t⁴ traces | the right half of y = x² | all of y = x² | y = √x | a line :: x ≥ 0.
+#
+^ I can model motion.
+- Projectile: **x = (v₀ cos θ)t, y = h + (v₀ sin θ)t − ½gt²** (g = 32 ft/s² or 9.8 m/s²).
+- **Collide** (same t) vs. **paths cross** (different t).
+- **Velocity** ⟨x', y'⟩; speed its length. Average velocity: Δposition/Δt.
+- Position r(t) = r₀ + tv.
+> r = ⟨1 + 2t, 5 − t⟩ => velocity **⟨2, −1⟩**, speed √5
+~ position vector = a vector from the origin to the object
+?n v₀ = 64 ft/s at 30° (sin 30° = 0.5) from the ground, y = 32t − 16t². When does it land? | 2 | s | 0 :: 32 ÷ 16 = 2
+? A is at (t, 2t) and B at (6 − t, t + 3). They | collide at t = 3 | never meet | collide at t = 6 | cross but miss :: (3, 6) both.
+!n In that launch, what is the greatest height in feet? | 16 | ft | 0 :: 32 × 1 − 16 × 1 = 16
+!n r = ⟨3t, 10 − 4t⟩. What is the speed? | 5 |  | 0 :: (9 + 16) ÷ 5 = 5
+! Two paths cross but at different times. The objects | do not collide | collide | stop | are parallel :: Same t needed.
+@g12 Polar coordinates and complex numbers | Distance and angle instead of across and up.
+#
+^ I can use polar points.
+. The arm's angle is θ; its length is r. | {"params":{"angle":120},"layers":{"triangle":true}}
+- **(r, θ)**. x = r cos θ, y = r sin θ; r² = x² + y², tan θ = y/x (quadrant!).
+- **Many names**: (r, θ + 2πk), (−r, θ + π).
+- Convert equations: r = 4 cos θ → x² + y² = 4x.
+- Pole = origin.
+> (−1, √3) => r = 2, θ = **2π/3**
+~ polar coordinates = distance and angle from the origin
+~ pole = the origin in polar form
+? (4, π/2) in rectangular form: | (0, 4) | (4, 0) | (0, −4) | (−4, 0) :: Up.
+? Same point as (3, π/6): | (−3, 7π/6) | (−3, π/6) | (3, 7π/6) | (3, −π/6) :: Opposite, negative r.
+! r = 6 is | a circle | a line | a ray | a spiral :: x² + y² = 36.
+! θ = π/4 is | the line y = x | a circle | y = 1 | a point :: All r.
+! r = 3/cos θ is | x = 3 | y = 3 | a circle | x = 1/3 :: r cos θ = 3.
+#
+^ I can graph polar curves.
+. As the arm turns, let its length change by a rule: that draws a polar graph. | {"params":{"angle":45},"layers":{"sine":true}}
+- **Circle**: r = a cos θ (diameter a). **Rose** r = a cos nθ: n odd → **n** petals; even → **2n**. **Limaçon** r = a + b cos θ: **cardioid** a = b; loop if a < b. **Spiral** r = aθ. **Lemniscate** r² = a² cos 2θ.
+- Symmetry: cos → x-axis; sin → y-axis.
+- Table at key angles; r = 0 gives tangent lines.
+- Negative r: plot opposite.
+> r = 3 sin 2θ => **4** petals length 3
+~ cardioid = a heart-shaped polar curve
+~ rose curve = a petal-shaped polar curve
+?n How many petals has r = 5 cos 3θ? | 3 | petals | 0 :: 3 × 1 = 3
+? r = 2 + 2 cos θ is a | cardioid | rose | circle | line :: a = b.
+!n How many petals has r = 4 sin 6θ? | 12 | petals | 0 :: 2 × 6 = 12
+!n What is the greatest r on r = 3 + 5 cos θ? | 8 |  | 0 :: 3 + 5 = 8
+! r = 8 sin θ is a circle with center | (0, 4) | (4, 0) | (0, 8) | (0, 0) :: Diameter 8 up.
+#
+^ I can use De Moivre's theorem.
+. Doubling the angle while squaring the length: that is z². | {"params":{"angle":60}}
+- **z = r cis θ = re^{iθ}** (Euler). Multiply: r₁r₂ cis(θ₁ + θ₂); divide: r₁/r₂ cis(θ₁ − θ₂).
+- **De Moivre**: zⁿ = rⁿ cis nθ.
+- e^{iπ} + 1 = 0.
+- Gives multiple-angle formulas.
+> (1 + i)⁸ => (√2)⁸ cis 360° = **16**
+~ cis θ = cos θ + i sin θ
+~ De Moivre's theorem = the rule for powers of a complex number
+? (cis 20°)⁹ = | −1 | 1 | i | −i :: 180°.
+? 6 cis 80° ÷ 2 cis 50° = | 3 cis 30° | 3 cis 130° | 4 cis 30° | 12 cis 130° :: Divide, subtract.
+!n What is the modulus of (3 + 4i)³? | 125 |  | 0 :: 5 × 5 × 5 = 125
+! e^{iπ/2} = | i | −1 | 1 | −i :: 90°.
+! (2 cis 30°)³ = | 8i | 6i | 8 | 8 cis 33° :: 90°.
+#
+^ I can find roots of complex numbers.
+. Cube roots of 1 sit at 0°, 120° and 240°: an equilateral triangle. | {"params":{"angle":120}}
+- n-th roots: **r^{1/n} cis((θ + 360°k)/n)**, k = 0 … n − 1. n of them, evenly spaced by 360°/n on a circle.
+- **Roots of unity** add to 0 (n ≥ 2).
+- Solves xⁿ = c fully.
+- Real polynomial: conjugate pairs.
+> Cube roots of 8 => **2, −1 ± i√3**
+~ root of unity = a number whose n-th power is 1
+? Square roots of −9: | ±3i | ±3 | 3 ± i | −3 only :: i² = −1.
+?n How many degrees apart are the sixth roots of 64? | 60 | ° | 0 :: 360 ÷ 6 = 60
+!n What is the modulus of each fourth root of 81? | 3 |  | 0 :: 81 ÷ 27 = 3
+! The sum of all fifth roots of 1 is | 0 | 1 | 5 | i :: Balanced.
+! One cube root of 8i is 2 cis 30°. Another is | 2 cis 150° | 2 cis 60° | 2 cis 90° | 8 cis 150° :: + 120°.
+@g12 Limits and continuity | What a function is heading for, even if it never arrives.
+#
+^ I can explain the idea of a limit.
+. Slide x toward 1 from both sides and read the height. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":1}}
+- **lim_{x→a} f(x) = L**: f gets as close as we like to L near a. **f(a) does not matter**.
+- **One-sided** a⁻, a⁺: both must agree. DNE: jump, unbounded, oscillation (sin 1/x).
+- Estimate from table or graph.
+- Limit laws: sums, products, quotients.
+> f(x) = x + 1 except f(2) = 10: limit at 2 => **3**
+~ limit = the value a function approaches
+~ one-sided limit = the approach from only the left or right
+? Left limit 4, right limit 5: the limit | does not exist | is 4.5 | is 4 | is 5 :: Must match.
+?n lim f = 3 and lim g = 5 at a. What is lim (2f + g²)? | 31 |  | 0 :: 2 × 3 + 5 × 5 = 31
+! f(1) = 7 while the graph heads to 2 from both sides at x = 1. The limit is | 2 | 7 | 4.5 | none :: Ignore the dot.
+! lim_{x→0} |x|/x | does not exist | is 1 | is 0 | is −1 :: −1, 1.
+! lim_{x→0} sin(1/x) fails to exist by | oscillation | a jump | a hole | infinity :: No settling.
+#
+^ I can find limits algebraically.
+. A limit of the slope between two points is where calculus begins. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":2},"layers":{"tangent":true}}
+- **Substitute** first. **0/0** → factor, rationalize (conjugate), common denominator.
+- **lim_{x→0} sin x/x = 1**; lim (1 − cos x)/x = 0. sin 5x/x → 5.
+- **Squeeze theorem**.
+- nonzero/0 → ±∞ or DNE.
+> (√(x + 9) − 3)/x at 0 => 1/(√9 + 3) = **1/6**
+~ indeterminate form = a form such as 0/0 that needs more work
+~ squeeze theorem = trapping a function between two with one limit
+?n What is lim as x → 3 of (x² − 9)/(x − 3)? | 6 |  | 0 :: 3 + 3 = 6
+?n What is lim as x → 0 of sin(4x)/x? | 4 |  | 0 :: 4 × 1 = 4
+!n What is lim as x → 2 of (x² + x − 6)/(x − 2)? | 5 |  | 0 :: 2 + 3 = 5
+! lim_{x→4} (√x − 2)/(x − 4) = | 1/4 | 0 | 1/2 | does not exist :: 1/(√x + 2).
+! lim_{x→0} x² cos(1/x) = | 0 | 1 | does not exist | ∞ :: Squeezed by ±x².
+#
+^ I can explain continuity.
+. This curve can be drawn without lifting the pencil: continuous. | {"params":{"kind":1,"a":-1,"h":0,"k":4}}
+- Continuous at a: **f(a) exists, limit exists, they are equal**.
+- **Removable** (hole), **jump**, **infinite** discontinuity.
+- **IVT**: continuous on [a, b] → takes every value between. Roots.
+- Polynomials, sin, cos, e^{x} everywhere; rational on domain.
+> f = x² (x < 2), kx (x ≥ 2) => 4 = 2k: **k = 2**
+~ continuous = without breaks at a point
+~ removable discontinuity = a hole that one value would fill
+? (x² − 1)/(x − 1) at x = 1 has | a removable discontinuity | a jump | an infinite one | none :: Hole.
+?n f = 3x + c for x ≤ 1 and x² + 5 for x > 1. What c makes it continuous? | 3 |  | 0 :: 1 + 5 − 3 = 3
+! f is continuous, f(0) = −1, f(4) = 6. There must be a c with f(c) = | 3 | 7 | −2 | 10 :: Between.
+! tan x at π/2 has | an infinite discontinuity | a hole | a jump | none :: Asymptote.
+! Which can fail while the limit still exists? | f(a) equals the limit | the two sides agree | x is near a | f is defined nearby :: Hole.
+#
+^ I can use limits at infinity.
+. Let x run left on this curve: it hugs a height without reaching it. | {"params":{"kind":3}}
+- Divide by the highest power of the **denominator**. Horizontal asymptotes.
+- Growth: ln x ≪ x^{n} ≪ e^{x}. (1 + 1/n)^{n} → **e**.
+- √(x²) = |x|: watch x → −∞.
+- **Infinite limit** → vertical asymptote.
+> (3x² − x)/(5x² + 2) => **3/5**
+~ e = the number (1 + 1/n)ⁿ approaches, about 2.718
+? lim_{x→∞} (4x + 1)/(x² − 3) = | 0 | 4 | ∞ | −1/3 :: Bottom wins.
+? lim_{x→∞} x⁵/e^{x} = | 0 | ∞ | 1 | 5 :: e wins.
+! lim_{x→−∞} e^{x} + 3 = | 3 | ∞ | 0 | −∞ :: e → 0.
+! lim_{x→−∞} √(x² + 1)/x = | −1 | 1 | 0 | ∞ :: |x|/x.
+!n What is lim as x → ∞ of (6x³ + x)/(2x³ − 7)? | 3 |  | 0 :: 6 ÷ 2 = 3
+@g12 Applications of derivatives | Slopes that solve real problems.
+#
+^ I can find extrema.
+. Move x to where the tangent is flat. | {"params":{"kind":1,"a":-1,"h":1,"k":4,"x":1},"layers":{"tangent":true}}
+- **Critical**: f' = 0 or undefined. **1st derivative test**: + to − max; − to + min. **2nd**: f'' > 0 min; < 0 max; = 0 no news.
+- **Closed interval**: test critical + **endpoints**.
+- **EVT** guarantees them. **Mean value theorem**: f'(c) = average slope.
+- f' = 0 need not be an extremum: x³.
+> f = x³ − 3x on [0, 2] => f(0) 0, f(1) **−2 min**, f(2) **2 max**
+~ critical point = where f' is 0 or does not exist
+~ mean value theorem = somewhere the slope equals the average slope
+? f' goes from negative to positive at 4: | local minimum | local maximum | inflection | hole :: Down then up.
+?n f = x² − 8x + 3. Where is its critical point? | 4 |  | 0 :: 8 ÷ 2 = 4
+!n What is the maximum of 12x − x² ? | 36 |  | 0 :: 12 × 6 − 6 × 6 = 36
+!n f = x² on [1, 5]. What c satisfies the mean value theorem? | 3 |  | 0 :: (25 − 1) ÷ (5 − 1) ÷ 2 = 3
+! f'(2) = 0 and f''(2) = −5. At 2 there is a | local maximum | local minimum | zero | asymptote :: Concave down.
+#
+^ I can solve optimization problems.
+. The top of this curve is the best value. | {"params":{"kind":1,"a":-1,"h":2,"k":6,"x":2},"layers":{"tangent":true}}
+- Draw → **objective** → **constraint** to one variable → domain → f' = 0 → check max/min → answer with units.
+- Fence on 3 sides; box from cut corners; least-surface can (h = 2r); closest point (minimize distance²).
+- Justify it.
+- Profit max: **MR = MC**.
+> 100 m fence, 3 sides => A = x(100 − 2x): x = 25: **1,250 m²**
+~ objective function = the quantity to make largest or smallest
+~ constraint = a condition the variables must meet
+?n Two positive numbers add to 20. What is their greatest product? | 100 |  | 0 :: 10 × 10 = 100
+?n A rectangle has perimeter 48. What is its largest area? | 144 |  | 0 :: 12 × 12 = 144
+!n Profit is −2x² + 80x − 300. What x gives the most? | 20 |  | 0 :: 80 ÷ 4 = 20
+!n Three sides of a pen by a river use 60 m of fence. What is the largest area? | 450 | m² | 0 :: 15 × 30 = 450
+! To find the closest point, minimize distance squared because | it has the same minimum and is easier | it is smaller | units match | distance is negative :: Root grows.
+#
+^ I can solve related rates.
+. When x changes, y changes too; the slope links the two rates. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":2},"layers":{"tangent":true}}
+- Draw, name; **equation true at all times**; differentiate by **t** (chain rule); then plug in.
+- Ladder: x² + y² = L². Sphere: dV/dt = 4πr² dr/dt. Cone: use similar triangles first.
+- Shrinking → negative.
+- Never plug changing values in early.
+> 10 ft ladder, x = 6, dx/dt = 2 => 2·6·2 + 2·8·y' = 0: **−1.5 ft/s**
+~ related rates = rates linked by an equation
+?n A square's side grows 3 cm/s. How fast does its area grow when the side is 5 cm? | 30 | cm²/s | 0 :: 2 × 5 × 3 = 30
+? A circle's area grows at dA/dt = | 2πr dr/dt | πr² | 2πr | 2r dr/dt :: Chain.
+!n A 13 ft ladder has its foot 5 ft out, sliding at 3 ft/s. How fast is the top moving, in ft/s (down is negative)? | -1.25 | ft/s | 0 :: 0 − 5 × 3 ÷ 12 = -1.25
+!n A cube's edge grows 0.1 cm/s. How fast does the volume grow when the edge is 10 cm? | 30 | cm³/s | 0 :: 3 × 100 × 0.1 = 30
+! When should you put in r = 5? | After differentiating | Before | Never | At the start :: r changes.
+#
+^ I can sketch curves.
+. Watch how the tangent tilts as x moves: rising, flat, falling. | {"params":{"kind":1,"a":1,"h":0,"k":-3},"layers":{"tangent":true}}
+- **f' > 0** increasing; **f'' > 0** concave up. **Inflection**: concavity changes.
+- Checklist: domain, intercepts, asymptotes, f', f'', points.
+- Read f from f' graph: f' zero crossing = extremum; f' extremum = inflection.
+- **L'Hôpital**: 0/0, ∞/∞ → f'/g'.
+> f = x³ − 3x² => f'' = 6x − 6: inflection **x = 1**
+~ concave up = curving like a cup
+~ inflection point = where concavity changes
+? f' > 0 and f'' < 0: f is | rising, bending down | falling, bending down | rising, bending up | flat :: Slowing growth.
+?n f = x³ − 12x² + 5. Where is the inflection point? | 4 |  | 0 :: 24 ÷ 6 = 4
+! The graph of f' has a maximum at 3. Then f has at 3 | an inflection point | a maximum | a zero | a minimum :: f'' changes sign.
+!n Use L'Hôpital: lim as x → 0 of (e^{3x} − 1)/x. | 3 |  | 0 :: 3 × 1 = 3
+! f'' = 0 at c but does not change sign. Then c is | not an inflection point | an inflection point | a max | a min always :: x⁴.
+@g12 Integrals | Add up infinitely many slivers.
+#
+^ I can find area with sums and integrals.
+. Turn on the area and imagine thin rectangles under the curve. | {"params":{"kind":1,"a":-1,"h":0,"k":4,"x":2},"layers":{"area":true}}
+- **Riemann sum** Σf(x_i)Δx: left, right, midpoint; **trapezoid**. Limit → **∫_{a}^{b} f dx**: **signed** area.
+- Increasing f: left under, right over. Concave up: trapezoid over.
+- Properties: split, reverse sign, constants.
+- **Units**: product: m/s × s.
+> v = 2, 5, 6 at 0, 1, 2 s: trapezoid => (2 + 5)/2 + (5 + 6)/2 = **9 m**
+~ Riemann sum = area estimated by rectangles
+~ definite integral = the exact signed area
+?n Left sum for f = x² on [0, 3] with 3 rectangles? | 5 |  | 0 :: 0 + 1 + 4 = 5
+?n What is ∫ from 0 to 4 of (4 − x) dx, by geometry? | 8 |  | 0 :: 4 × 4 ÷ 2 = 8
+! ∫_{1}^{5} f = 10 and ∫_{1}^{3} f = 4. ∫_{3}^{5} f = | 6 | 14 | −6 | 40 :: Subtract.
+!n A right sum for f = 2x on [0, 4] with 2 rectangles is what? | 24 |  | 0 :: 2 × 4 + 2 × 8 = 24
+! A graph is below the axis on [2, 6]. The integral there is | negative | positive | 0 | undefined :: Signed.
+#
+^ I can use the Fundamental Theorem.
+. The area so far, as x moves, grows at a rate equal to the height. | {"params":{"kind":1,"a":-1,"h":0,"k":6,"x":1},"layers":{"area":true}}
+- **Part 1**: d/dx ∫_a^{x} f(t) dt = f(x). With g(x) on top: f(g(x))g'(x). **Part 2**: ∫_{a}^{b} f = F(b) − F(a).
+- **Antiderivatives**: x^{n+1}/(n + 1), ln|x|, e^{x}, −cos x, sin x, tan x. **+ C**.
+- **Net change**: ∫rate. Displacement ∫v; distance ∫|v|. **Average value** (1/(b − a))∫f.
+> ∫_{1}^{2} (3x² + 1) dx => [x³ + x] = 10 − 2 = **8**
+~ antiderivative = a function whose derivative is f
+~ average value = the integral divided by the interval's length
+?n What is ∫ from 0 to 3 of 2x dx? | 9 |  | 0 :: 3 × 3 − 0 = 9
+? d/dx ∫_0^{x} cos(t²) dt = | cos(x²) | sin(x²) | 2x cos(x²) | −sin(x²) :: Part 1.
+!n What is the average value of f = 3x² on [0, 2]? | 4 |  | 0 :: 8 ÷ 2 = 4
+! ∫ 1/x dx = | ln|x| + C | −1/x² + C | x⁰ + C | e^{x} + C :: Special.
+!n Water flows in at 6t L/min. How many liters from t = 0 to 5? | 75 | L | 0 :: 3 × 5 × 5 = 75
+#
+^ I can use substitution.
+. Stretching the x-axis changes width; du/dx keeps the area honest. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":1},"layers":{"area":true}}
+- **u = inside**; du = u' dx; rewrite **all**; integrate; back-substitute. Definite: **change limits**.
+- Adjust constants only.
+- ∫f'/f = ln|f|. ∫tan x = −ln|cos x|.
+- **By parts**: ∫u dv = uv − ∫v du.
+> ∫2x(x² + 1)⁴ dx => u⁵/5 = **(x² + 1)⁵/5 + C**
+~ u-substitution = undoing the chain rule
+~ integration by parts = undoing the product rule
+? ∫cos(3x) dx = | sin(3x)/3 + C | 3 sin(3x) + C | −sin(3x)/3 + C | sin(3x) + C :: ÷ 3.
+? For ∫x e^{x²} dx choose u = | x² | x | e^{x} | x e :: du = 2x dx.
+! ∫x/(x² + 4) dx = | ½ ln(x² + 4) + C | ln(x² + 4) + C | 2 ln x + C | x²/2 + C :: Half.
+!n ∫ from 0 to 1 of 6x(x² + 1)² dx equals | 7 |  | 0 :: 8 − 1 = 7
+! ∫x e^{x} dx = | xe^{x} − e^{x} + C | xe^{x} + C | x²e^{x}/2 + C | e^{x} + C :: By parts.
+#
+^ I can find areas between curves and volumes.
+. Spin this region around the axis in your mind: slices become disks. | {"params":{"kind":1,"a":-1,"h":0,"k":4,"x":2},"layers":{"area":true}}
+- **Between**: ∫(top − bottom) dx; or (right − left) dy. Find intersections.
+- **Disk** π∫R² dx; **washer** π∫(R² − r²); **shell** 2π∫(radius)(height). **Cross-sections** ∫A(x) dx: squares s².
+- Around y = k: radius = |f − k|.
+- Sketch!
+> y = x and y = x² => ∫_{0}^{1} (x − x²) = **1/6**
+~ washer method = volume from slices with a hole
+~ cross-section = the shape of a slice
+? y = √x, 0 ≤ x ≤ 4, around the x-axis: volume | 8π | 4π | 16π | 2π :: π∫x dx.
+?n What is the area between y = 2x and y = x²? | 1.333 |  | 0.01 :: 4 − 8 ÷ 3 = 1.333
+!n A solid has square slices of side x for 0 ≤ x ≤ 3. What is its volume? | 9 |  | 0 :: 27 ÷ 3 = 9
+! y = x² and y = x around the x-axis: V = | π∫(x² − x⁴) dx | π∫(x − x²)² dx | π∫(x⁴ − x²) dx | 2π∫x³ dx :: Outer² − inner².
+! Around y = −1, the radius for y = f(x) is | f(x) + 1 | f(x) − 1 | f(x) | 1 :: Distance.
+@g12 Differential equations | Equations about how things change.
+#
+^ I can read slope fields.
+. The tangent shows one little slope; a slope field shows many. | {"params":{"kind":3,"x":0},"layers":{"tangent":true}}
+- **dy/dx = f(x, y)**: at each point draw that slope. A solution **follows** them.
+- Same along columns → depends on x only; along rows → y only.
+- **Initial condition** picks one curve. **Verify** by plugging in.
+- **Euler**: y_{new} = y + slope·Δx.
+> dy/dx = x − y at (2, 2) => slope **0**
+~ differential equation = an equation with derivatives
+~ slope field = a grid of short lines showing slopes
+? dy/dx = y has slopes that are equal along | horizontal rows | vertical columns | diagonals | circles :: Only y.
+?n Euler: dy/dx = x + y, y(0) = 1, Δx = 0.5. What is y(0.5)? | 1.5 |  | 0 :: 1 + 0.5 × (0 + 1) = 1.5
+!n Do one more step of Euler. What is y(1)? | 2.5 |  | 0 :: 1.5 + 0.5 × (0.5 + 1.5) = 2.5
+! Which solves y' = 3y? | e^{3x} | 3e^{x} | x³ | 3x :: Check.
+! For dy/dx = −x/y, solution curves are | circles | lines | parabolas | exponentials :: x² + y² = c.
+#
+^ I can solve separable equations.
+. Different constants C give a family of curves like this one, shifted or stretched. | {"params":{"kind":1,"a":1,"h":0,"k":2}}
+- **Separate** y with dy, x with dx; integrate both sides; **+ C once**; use the condition; solve for y.
+- ln|y| = … → y = Ae^{…}.
+- Lost solutions: y = 0.
+- Not separable: y' = x + y.
+> dy/dx = 2xy, y(0) = 3 => **y = 3e^{x²}**
+~ separable = able to put all y on one side and all x on the other
+~ particular solution = the one that fits the given point
+? dy/dx = x/y becomes | y dy = x dx | dy/y = x dx | y dx = x dy | dy = x dx :: Multiply.
+? dy/dx = 2x, y(1) = 5: y = | x² + 4 | x² + 5 | 2x + 3 | x² :: C = 4.
+! dy/dx = y², y(0) = 1: y = | 1/(1 − x) | e^{x} | 1/(1 + x) | x + 1 :: −1/y = x − 1.
+! Which is not separable? | y' = x + y | y' = xy | y' = x/y | y' = e^{x + y} :: Sum.
+!n dy/dx = x/y with y(0) = 3 and y > 0. What is y(4)? | 5 |  | 0 :: (16 + 9) ÷ 5 = 5
+#
+^ I can model growth and decay.
+. Growth in proportion to size: the higher the curve, the steeper. | {"params":{"kind":3,"x":1},"layers":{"tangent":true}}
+- **dy/dt = ky → y = y₀e^{kt}**. Double: **ln 2/k**; half-life ln 2/|k|.
+- **Newton's cooling**: dT/dt = −k(T − T_a) → T = T_a + (T₀ − T_a)e^{−kt}.
+- k from two data points.
+- Continuous interest Pe^{rt}.
+> 200 → 600 in 5 h => k = ln 3/5; at 10 h **1,800**
+~ exponential growth = growth at a rate proportional to size
+? y' = −0.2y is | decay | growth | linear | constant :: k < 0.
+?n Doubling every 3 h from 50, what is the count at 12 h? | 800 |  | 0 :: 50 × 2 × 2 × 2 × 2 = 800
+!n ln 2 = 0.693 and k = 0.0693 a year. What is the doubling time? | 10 | y | 0 :: 0.693 ÷ 0.0693 = 10
+! Coffee at 90°C in a 20°C room ends near | 20°C | 0°C | 55°C | 90°C :: T_a.
+!n Coffee is 70° above room temperature and halves the gap every 10 min. How far above is it after 20 min? | 17.5 | ° | 0 :: 70 ÷ 4 = 17.5
+#
+^ I can use the logistic model.
+. Imagine this growth bending over as it nears a ceiling. | {"params":{"kind":3}}
+- **dP/dt = kP(1 − P/L)**. L = **carrying capacity**. P = L/(1 + Ae^{−kt}), A = (L − P₀)/P₀.
+- **Fastest growth at P = L/2** (inflection).
+- P > L → falls to L. Equilibria 0 (unstable), L (stable).
+- Populations, rumors, epidemics.
+> dP/dt = 0.4P(1 − P/500) => L **500**, fastest at **250**
+~ carrying capacity = the largest size an environment can support
+? As t → ∞, P → | L | ∞ | 0 | L/2 :: Ceiling.
+?n dP/dt = 0.1P(1 − P/80). At what P is growth fastest? | 40 |  | 0 :: 80 ÷ 2 = 40
+!n For that equation what is the greatest growth rate? | 2 |  | 0 :: 0.1 × 40 × 0.5 = 2
+! If P₀ > L the population | declines to L | grows | is constant | explodes :: Negative.
+! dP/dt = 3P − 0.01P². L = | 300 | 3 | 0.01 | 100 :: 3/0.01.
+@g12 Infinite series | Endless sums that still reach a number.
+#
+^ I can explain convergence.
+- **Sequence** limit; **series** = limit of **partial sums** S_n.
+- **Geometric**: |r| < 1 → a/(1 − r). **Telescoping**: Σ1/(n(n + 1)) = 1. **Harmonic** Σ1/n **diverges**.
+- **n-th term test**: a_n ↛ 0 → diverges. a_n → 0 proves **nothing**.
+- Repeating decimals.
+> Σ_{n≥0} (2/3)ⁿ => **3**
+~ partial sum = the sum of the first n terms
+~ diverge = not approach a finite number
+? Σ n/(n + 1) | diverges | converges to 1 | converges to 0 | equals e :: Terms → 1.
+?n What is Σ from n = 0 of 5(1/2)ⁿ? | 10 |  | 0 :: 5 ÷ (1 − 0.5) = 10
+! Terms go to 0. The series | may converge or diverge | converges | diverges | equals 0 :: Harmonic.
+!n What is Σ from n = 1 of 4/3ⁿ? | 2 |  | 0 :: 4 ÷ 3 ÷ (1 − 1 ÷ 3) = 2
+! S_n = 3 − 1/n. The series sum is | 3 | 0 | 2 | infinite :: Limit.
+#
+^ I can choose a test.
+- **p-series** Σ1/n^{p}: converges if **p > 1**. **Comparison**, **limit comparison**. **Integral** test. **Alternating**: terms fall to 0 → converges; error ≤ next term.
+- **Ratio**: L < 1 converges, > 1 diverges, = 1 no answer: for factorials, powers.
+- **Absolute** vs. **conditional**.
+- Order: n-th term → geometric/p → alternating → ratio → compare.
+> Σ(−1)ⁿ/n => converges **conditionally**
+~ absolutely convergent = converging even with all signs made positive
+~ ratio test = comparing each term to the one before
+? Σ1/n^{1.5} | converges | diverges | is alternating | is geometric :: p > 1.
+? Σ n!/3ⁿ by the ratio test | diverges | converges | equals 3 | fails :: (n + 1)/3 → ∞.
+! Σ1/(n² + 5) converges by comparison with | 1/n² | 1/n | n² | 5 :: Smaller.
+! Σ(−1)ⁿ/n²: converges | absolutely | conditionally | not at all | only by luck :: p = 2.
+! With Σ(−1)ⁿ⁺¹/n, stopping after 9 terms gives error at most | 1/10 | 1/9 | 1/100 | 9 :: Next.
+#
+^ I can use power series.
+- **Σc_n(x − a)ⁿ** converges for |x − a| < **R**. Ratio test; **check endpoints**.
+- 1/(1 − x) = Σxⁿ, |x| < 1. Substitute, differentiate, integrate term by term (same R).
+- 1/(1 + x²) = Σ(−1)ⁿx^{2n} → tan⁻¹x.
+- R = 0, finite, or ∞.
+> Σ xⁿ/(n·2ⁿ) => R = 2; interval **[−2, 2)**
+~ radius of convergence = how far from the center a power series works
+~ interval of convergence = all x where the series converges
+? 1/(1 − 3x) = Σ(3x)ⁿ for | |x| < 1/3 | |x| < 3 | |x| < 1 | all x :: |3x| < 1.
+? Σ xⁿ/n! has R = | ∞ | 1 | 0 | n :: Factorial.
+!n Σ (x − 5)ⁿ/4ⁿ: what is the radius of convergence? | 4 |  | 0 :: 4 × 1 = 4
+! Differentiating Σxⁿ gives | Σn xⁿ⁻¹ | Σxⁿ⁺¹/(n + 1) | Σn xⁿ⁺¹ | 0 :: Term by term.
+! A series centered at 3 converges at 7. It must converge at | 0 | −2 | 8 | −1.5 :: Distance 3 < 4.
+#
+^ I can use Taylor series.
+- **f(x) = Σf⁽ⁿ⁾(a)/n!·(x − a)ⁿ**; a = 0 **Maclaurin**.
+- **e^{x}** = 1 + x + x²/2! + …; **sin x** = x − x³/3! + …; **cos x** = 1 − x²/2! + …
+- **Lagrange error**: |R_n| ≤ M|x − a|^{n+1}/(n + 1)!.
+- Uses: limits, integrals (e^{−x²}), calculators.
+> Coefficient of x³ in e^{2x} => 8/6 = **4/3**
+~ Taylor polynomial = a polynomial matching f's derivatives at a point
+~ Maclaurin series = a Taylor series centered at 0
+? 1 − x²/2 + x⁴/24 − … = | cos x | sin x | e^{−x} | ln x :: Even.
+?n f(0) = 2, f'(0) = 3, f''(0) = 8. What is the degree-2 Maclaurin polynomial at x = 1? | 9 |  | 0 :: 2 + 3 + 8 ÷ 2 = 9
+! x − x³/6 approximates | sin x | cos x | eˣ | tan x :: Odd.
+! 1 + 1 + 1/2! + 1/3! + … = | e | 3 | ∞ | 2 :: x = 1.
+!n Estimate e^{0.2} with 1 + x + x²/2. | 1.22 |  | 0 :: 1 + 0.2 + 0.04 ÷ 2 = 1.22
+@g12 Exploring data | Describe, model and question data like a statistician.
+#
+^ I can describe distributions.
+. A normal curve is one model shape; real data may lean to a side. | {"params":{"kind":1,"a":-1,"h":0,"k":6}}
+- **SOCS**: shape, outliers, center, spread, **in context**. **Skew** right: tail right, mean > median.
+- **Resistant**: median, IQR. Not: mean, SD, range. **1.5 × IQR** rule.
+- **Transform**: +c shifts center only; × c scales center and spread.
+- Compare: use *higher than*. Categorical: two-way tables, bar charts. **Simpson's paradox**.
+> Which center suits household incomes? => The **median**; a few huge incomes pull the mean up
+~ skewed right = having a long tail to the right
+~ resistant = not changed much by outliers
+? Add 5 to every score. The SD | stays the same | rises 5 | doubles | is 0 :: Shift.
+?n Q1 = 20 and Q3 = 32. Above what value is a point an outlier? | 50 |  | 0 :: 32 + 1.5 × (32 − 20) = 50
+! Mean 40, median 52: likely shape | skewed left | skewed right | symmetric | uniform :: Pulled low.
+!n Data with SD 4 are multiplied by 3. What is the new SD? | 12 |  | 0 :: 4 × 3 = 12
+! A drug looks better in each hospital but worse overall. This is | Simpson's paradox | skew | blocking | correlation :: Group sizes.
+#
+^ I can use the normal model.
+. Think of area under a bell as a share of the data. | {"params":{"kind":1,"a":-1,"h":0,"k":4,"x":0},"layers":{"area":true}}
+- **z = (x − μ)/σ**; 68–95–99.7; table/normalcdf; **invNorm** for value from percent.
+- Common z: 90% **1.645**, 95% **1.96**, 99% **2.576**.
+- Check: histogram, **normal probability plot** ≈ line.
+- Total area 1; density curves.
+> Top 10%: z = 1.28; μ 500, σ 100 => **628**
+~ density curve = a curve whose total area is 1
+~ percentile = percent of values at or below
+?n μ = 70 and σ = 8. What value has z = −1.5? | 58 |  | 0 :: 70 − 1.5 × 8 = 58
+? P(z < 0) = | 0.5 | 0 | 1 | 0.34 :: Half.
+!n P(z < 1.5) = 0.9332 and P(z < −1) = 0.1587. What is P(−1 < z < 1.5)? | 0.7745 |  | 0 :: 0.9332 − 0.1587 = 0.7745
+!n The 90th percentile is 86 and z = 1.28 with σ = 12.5. What is μ? | 70 |  | 0 :: 86 − 1.28 × 12.5 = 70
+! A curved normal probability plot means the data are | not normal | normal | uniform for sure | bad :: Bend.
+#
+^ I can use regression.
+. The line's slope is the predicted change in y for one more x. | {"params":{"kind":0,"a":1,"h":0,"k":2}}
+- **ŷ = a + bx**, b = r·s_y/s_x, passes (x̄, ȳ). **r**: −1 to 1, no units. **r²**: % of variation in y explained.
+- **Interpret**: *For each additional …, predicted … increases by …*
+- **Extrapolation**; correlation ≠ cause.
+- Swap x, y: same r, different line.
+> r = 0.8 => r² = **64%**
+~ least-squares line = the line with the smallest sum of squared residuals
+~ extrapolation = predicting outside the data's range
+?n ŷ = 12 + 3.5x. What is the prediction at x = 10? | 47 |  | 0 :: 12 + 3.5 × 10 = 47
+?n r = 0.6, s_y = 10, s_x = 4. What is the slope? | 1.5 |  | 0 :: 0.6 × 10 ÷ 4 = 1.5
+! Changing inches to centimeters makes r | stay the same | 2.54 times | smaller | 0 :: No units.
+! r² = 0.81 and the slope is negative. r = | −0.9 | 0.9 | 0.81 | −0.81 :: Sign of slope.
+!n x̄ = 8, ȳ = 30 and b = 2. What is a? | 14 |  | 0 :: 30 − 2 × 8 = 14
+#
+^ I can use residuals.
+. If the real points bend like this around a line, residuals show it. | {"params":{"kind":1,"a":1,"h":0,"k":0}}
+- **Residual = actual − predicted**; sum 0. **Residual plot**: random → linear OK; curve or fan → not.
+- **s**: typical size of residual.
+- **Outlier** (big residual), **high leverage** (far x), **influential** (changes line).
+- Transform: log y, log–log.
+> actual 50, ŷ = 47 => residual **+3**: line too low
+~ residual = actual minus predicted value
+~ influential point = one that changes the line a lot when removed
+?n ŷ = 5 + 2x; the point is (6, 14). What is the residual? | -3 |  | 0 :: 14 − (5 + 2 × 6) = -3
+? A U-shaped residual plot says | a line is a poor model | great fit | r = 1 | no outliers :: Curve.
+! A point far right that lies on the line has | high leverage, little influence | big residual | low leverage | no meaning :: On line.
+!n Predicted 80, residual −4. What was the actual value? | 76 |  | 0 :: 80 − 4 = 76
+! log y against x is straight. The original relation is | exponential | linear | power | none :: log y = a + bx.
+@g12 Probability and random variables | Predict the long run and measure its wobble.
+#
+^ I can use probability rules.
+- P(A ∪ B) = P(A) + P(B) − P(A ∩ B). P(A | B) = P(A ∩ B)/P(B). Independent: product.
+- **Tree + Bayes**: P(D | +) = P(D ∩ +)/P(+).
+- **Law of large numbers**: long run, no *due*. **Simulation** steps.
+- Mutually exclusive ≠ independent.
+> 1% ill, test 95% right both ways => .0095/(.0095 + .0495) = **16%**
+~ Bayes' theorem = a rule for reversing a conditional probability
+~ law of large numbers = averages settle down over many trials
+?n P(A) = 0.6, P(B) = 0.5, independent. What is P(A or B)? | 0.8 |  | 0 :: 0.6 + 0.5 − 0.6 × 0.5 = 0.8
+?n P(at least one 6) in 2 rolls, as a decimal to 3 places? | 0.306 |  | 0.001 :: 1 − 25 ÷ 36 = 0.3056
+!n Machine A makes 60% of parts, 2% bad; B 40%, 5% bad. What is P(bad)? | 0.032 |  | 0 :: 0.6 × 0.02 + 0.4 × 0.05 = 0.032
+!n From those, what is the chance that a bad part came from B? | 0.625 |  | 0 :: 0.4 × 0.05 ÷ 0.032 = 0.625
+! *We've lost 6 in a row, we're due* is | a fallacy | the law of large numbers | Bayes | true :: Independent.
+#
+^ I can use discrete random variables.
+- **E(X) = Σx·p**; **Var = Σ(x − μ)²p**. Probabilities sum to 1.
+- **E(aX + b) = aμ + b; SD(aX + b) = |a|σ**. **E(X ± Y)** = μ_X ± μ_Y; independent: **variances add** (even for −).
+- **Fair game**: E = 0.
+- Continuous: area.
+> Win $10 w.p. 0.1, else lose $2 => 1 − 1.8 = **−$0.80**
+~ expected value = the long-run average
+~ random variable = a number set by chance
+?n X is 0, 1, 2 with chances 0.2, 0.5, 0.3. What is E(X)? | 1.1 |  | 0 :: 0 × 0.2 + 1 × 0.5 + 2 × 0.3 = 1.1
+?n X has SD 3 and Y has SD 4, independent. What is SD(X − Y)? | 5 |  | 0 :: (9 + 16) ÷ 5 = 5
+!n E(X) = 12. What is E(3X − 4)? | 32 |  | 0 :: 3 × 12 − 4 = 32
+!n A $5 ticket wins $1,000 with chance 0.003. What is the expected net gain? | -2 | $ | 0 :: 0.003 × 1000 − 5 = -2
+! SD(2X + 7) when SD(X) = 5: | 10 | 17 | 5 | 20 :: |2|·5.
+#
+^ I can use the binomial model.
+- **BINS**: Binary, Independent, Number fixed, Same p. **P(X = k) = C(n, k)p^{k}(1 − p)^{n−k}**. **μ = np, σ = √(np(1 − p))**.
+- **Geometric**: trials to first success: (1 − p)^{k−1}p; mean 1/p.
+- **10% condition**. ≈ Normal if np, n(1 − p) ≥ 10.
+- At least one: 1 − (1 − p)ⁿ.
+> n = 5, p = .5, k = 2 => 10/32 = **0.3125**
+~ binomial distribution = counts of successes in fixed independent trials
+~ geometric distribution = the wait for the first success
+?n n = 80 and p = 0.25. What is the mean? | 20 |  | 0 :: 80 × 0.25 = 20
+?n n = 100 and p = 0.5. What is the SD? | 5 |  | 0 :: 100 × 0.5 × 0.5 ÷ 5 = 5
+!n P(X = 2) for n = 3 and p = 0.4? | 0.288 |  | 0 :: 3 × 0.4 × 0.4 × 0.6 = 0.288
+!n A 20% prize chance per box. On average how many boxes until the first prize? | 5 | boxes | 0 :: 1 ÷ 0.2 = 5
+! Drawing 5 cards without replacing and counting hearts is not binomial since | trials are not independent | there are two outcomes | n is fixed | p is 1/4 :: Changing p.
+#
+^ I can use sampling distributions.
+- Statistic varies from sample to sample. **p̂**: mean p, SD **√(p(1 − p)/n)**. **x̄**: mean μ, SD **σ/√n**.
+- **CLT**: x̄ ≈ normal for **n ≥ 30**, whatever the population.
+- Unbiased: centered on truth. Bigger n → less spread, not less bias.
+- z = (x̄ − μ)/(σ/√n).
+> μ 100, σ 20, n 25 => SD **4**; P(x̄ > 108): z = 2: 2.5%
+~ sampling distribution = all values a statistic takes over all samples of a size
+~ central limit theorem = sample means are about normal for large n
+?n σ = 30 and n = 36. What is the SD of x̄? | 5 |  | 0 :: 30 ÷ 6 = 5
+? To cut the SD of x̄ in half, make n | 4 times | 2 times | half | 16 times :: √n.
+!n p = 0.5 and n = 400. What is the SD of p̂? | 0.025 |  | 0 :: 0.5 ÷ 20 = 0.025
+!n μ = 60, σ = 12, n = 16. What is z for x̄ = 66? | 2 |  | 0 :: (66 − 60) ÷ (12 ÷ 4) = 2
+! The CLT is about the shape of the distribution of | sample means | the population | one sample | residuals :: x̄.
+@g12 Financial math | The math adults use every month.
+#
+^ I can calculate compound interest.
+- **A = P(1 + r/n)^{nt}**; continuous **Pe^{rt}**. **APY** = (1 + r/n)ⁿ − 1 > APR.
+- **Rule of 72**: years ≈ 72/rate. **Present value**: divide.
+- **Annuity** (monthly saving): FV = PMT·((1 + i)ⁿ − 1)/i.
+- **Inflation**: real ≈ nominal − inflation. Start early.
+> $200 a month, 7%, 40 y => about **$525,000** from $96,000 put in
+~ APY = the true yearly rate with compounding
+~ present value = what a future amount is worth now
+?n $1,000 at 10% a year for 3 years becomes | 1331 | $ | 0 :: 1000 × 1.1 × 1.1 × 1.1 = 1331
+?n At 8%, about how many years to double? | 9 | y | 0 :: 72 ÷ 8 = 9
+!n Savings earn 5% and inflation is 3%. About what is the real rate in percent? | 2 | % | 0 :: 5 − 3 = 2
+!n What is worth $1,210 in 2 years at 10%, today? | 1000 | $ | 0 :: 1210 ÷ (1.1 × 1.1) = 1000
+! For the same rate, more frequent compounding gives | slightly more | less | the same | double :: APY.
+#
+^ I can understand loans.
+- **Payment** = P·i/(1 − (1 + i)^{−n}), i = monthly rate. **Amortization**: early mostly interest.
+- **Total interest** = payments − principal. Extra to principal saves much.
+- **Fixed vs. adjustable**; **down payment**, PMI, **credit score**. **28/36** rule.
+- Cards ~20%+ APR: pay in full. Payday loans: 400%.
+> $250,000, 30 y, 6.5% => **$1,580** a month; ~$319,000 interest
+~ amortization = paying a loan in equal parts of interest and principal
+~ principal = the amount borrowed
+?n A car loan is $400 a month for 60 months on $20,000. What is the total interest? | 4000 | $ | 0 :: 400 × 60 − 20000 = 4000
+?n A $1,500 card balance has 24% APR. What is one month's interest? | 30 | $ | 0 :: 1500 × 0.24 ÷ 12 = 30
+!n A $180,000 loan at 6%: how much of the first month's payment is interest? | 900 | $ | 0 :: 180000 × 0.06 ÷ 12 = 900
+! A 15-year loan compared with a 30-year at the same rate has | higher payments, less interest | lower payments | more interest | no interest :: Shorter.
+!n By the 28% rule, what is the most housing should cost on $5,000 a month? | 1400 | $ | 0 :: 5000 × 0.28 = 1400
+#
+^ I can explain investing.
+- **Stocks** (own), **bonds** (lend), **funds** (**index**, ETF), real estate, cash. **Risk ↔ return**. **Diversify**; **expense ratio** low; **dollar-cost averaging**.
+- **401(k)** match = free money; **IRA/Roth**. Long horizon → more stocks.
+- US stocks ~10% a year average before inflation, with crashes of 30–50%.
+- Scams: guaranteed high return.
+> Fee 1% vs. 0.05% over 40 years => loses about **a quarter** of the final sum
+~ index fund = a fund holding a whole market
+~ diversification = spreading money over many investments
+?n You buy at $40 and sell at $46 with a $1 dividend. What is the return in percent? | 17.5 | % | 0 :: (46 − 40 + 1) ÷ 40 × 100 = 17.5
+? The best first step in a 401(k) is to | get the full employer match | buy one stock | borrow | wait :: 100% gain.
+! Money needed in one year belongs in | savings | stocks | crypto | options :: No time to recover.
+! When interest rates rise, prices of existing bonds | fall | rise | stay | double :: New ones pay more.
+!n A fund charges 0.5% on $20,000. What is the yearly fee? | 100 | $ | 0 :: 20000 × 0.005 = 100
+#
+^ I can handle insurance and taxes.
+- **Insurance**: **premium, deductible, copay, coinsurance, out-of-pocket max**. Auto, health, renters, life (term). Share risk.
+- **Federal income tax**: **progressive, marginal**. Gross − deductions = taxable. **W-2, W-4, 1099, 1040**. **FICA 7.65%**.
+- **Credit** (off tax) beats **deduction** (off income). Sales, property tax.
+- File by mid-April.
+> A raise into the 22% bracket => only the **extra** dollars taxed at 22%
+~ marginal tax rate = the rate on your next dollar
+~ deductible = what you pay before insurance does
+?n Tax is 10% on the first $10,000 and 12% on the rest. What is the tax on $30,000? | 3400 | $ | 0 :: 1000 + 20000 × 0.12 = 3400
+?n A $5,000 bill, $1,000 deductible, then 20% coinsurance. What do you pay? | 1800 | $ | 0 :: 1000 + (5000 − 1000) × 0.2 = 1800
+!n What is 7.65% FICA on $2,000? | 153 | $ | 0 :: 2000 × 0.0765 = 153
+! For someone in the 22% bracket, a $1,000 credit saves | $1,000 | $220 | $780 | $0 :: Straight off.
+! A higher deductible usually means a premium that is | lower | higher | zero | the same :: More risk on you.

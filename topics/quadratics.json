@@ -1,0 +1,351 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "quadratics",
+ "title": "Quadratic functions and equations",
+ "subject": "Math",
+ "grade": "high",
+ "level": "grade-9",
+ "scene": "graph",
+ "summary": "Graph parabolas and solve quadratics by factoring, completing the square and the formula.",
+ "standards": [
+  "CCSS HSF-IF.C.7a",
+  "CCSS HSA-REI.B.4"
+ ],
+ "chapters": [
+  {
+   "id": "parabolas-and-vertex-form",
+   "title": "Parabolas and vertex form",
+   "goal": "I can graph y = a(x − h)² + k.",
+   "activity": {
+    "text": "Slide the shift and height. The lowest point follows (h, k).",
+    "camera": "front",
+    "set": {
+     "params": {
+      "kind": 1,
+      "a": 1,
+      "h": 0,
+      "k": 0,
+      "x": 1
+     },
+     "layers": {
+      "tangent": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Move the vertex to (2, −3) and make the parabola open down.",
+     "goal": {
+      "all": [
+       {
+        "param": "kind",
+        "op": "==",
+        "value": 1.0
+       },
+       {
+        "param": "h",
+        "op": "==",
+        "value": 2.0
+       },
+       {
+        "param": "k",
+        "op": "==",
+        "value": -3.0
+       },
+       {
+        "param": "a",
+        "op": "<",
+        "value": 0.0
+       }
+      ]
+     },
+     "watch": "equation",
+     "hold": 0.6,
+     "hints": [
+      "Shift right is 2, height is −3.",
+      "A negative stretch flips it."
+     ],
+     "success": "The vertex is (2, −3), and a negative a opens down."
+    }
+   },
+   "notes": [
+    "**Vertex form**: y = a(x − h)^{2} + k has vertex **(h, k)**.",
+    "a > 0 opens up (minimum); a < 0 opens down (maximum). Larger |a| is narrower.",
+    "Watch the sign: (x + 3)^{2} means h = −3.",
+    "The **axis of symmetry** is x = h."
+   ],
+   "example": {
+    "q": "Give the vertex of y = −2(x + 1)^{2} + 5.",
+    "a": "h = −1, k = 5: **(−1, 5)**, a maximum."
+   },
+   "words": [
+    [
+     "vertex",
+     "the turning point of a parabola"
+    ],
+    [
+     "axis of symmetry",
+     "the line that splits a parabola into mirror halves"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the vertex of y = (x − 4)² − 7?",
+     "options": [
+      "(4, −7)",
+      "(−4, −7)",
+      "(4, 7)",
+      "(−7, 4)"
+     ],
+     "why": "h = 4, k = −7."
+    },
+    {
+     "q": "What is the maximum value of y = −3(x − 2)² + 10?",
+     "number": 10.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "−3 × 0 + 10 = 10"
+    }
+   ],
+   "test": [
+    {
+     "q": "Which parabola is narrowest?",
+     "options": [
+      "y = 4x²",
+      "y = x²",
+      "y = 0.5x²",
+      "y = −2x²"
+     ],
+     "why": "The largest |a| is narrowest."
+    },
+    {
+     "q": "How does y = (x + 5)² compare with y = x²?",
+     "options": [
+      "Shifted 5 left",
+      "Shifted 5 right",
+      "Shifted 5 up",
+      "Shifted 5 down"
+     ],
+     "why": "h = −5."
+    },
+    {
+     "q": "For y = 2(x − 3)² + 1, what is y when x = 5?",
+     "number": 9.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × (5 − 3) × (5 − 3) + 1 = 9"
+    }
+   ]
+  },
+  {
+   "id": "factoring-to-solve",
+   "title": "Factoring to solve",
+   "goal": "I can solve quadratics by factoring.",
+   "activity": {},
+   "notes": [
+    "**Zero product property**: if AB = 0, then A = 0 or B = 0. So first set the equation equal to **0**.",
+    "x^{2} + bx + c: find two numbers that multiply to c and add to b.",
+    "**Difference of squares**: x^{2} − 25 = (x − 5)(x + 5).",
+    "Take out a common factor first: 3x^{2} − 12x = 3x(x − 4)."
+   ],
+   "example": {
+    "q": "x^{2} − 5x = 14",
+    "a": "x^{2} − 5x − 14 = 0, (x − 7)(x + 2) = 0, so **x = 7 or −2**."
+   },
+   "words": [
+    [
+     "zero (root)",
+     "an x-value where the function equals 0"
+    ],
+    [
+     "factor",
+     "an expression that multiplies to give another"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Factor x² + 7x + 12.",
+     "options": [
+      "(x + 3)(x + 4)",
+      "(x + 2)(x + 6)",
+      "(x + 1)(x + 12)",
+      "(x − 3)(x − 4)"
+     ],
+     "why": "3 × 4 = 12 and 3 + 4 = 7."
+    },
+    {
+     "q": "x² − 9x = 0. What is the solution that is not 0?",
+     "number": 9.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "x(x − 9) is 0 at 0 and 9."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the positive solution of x² + 2x − 15 = 0?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(x + 5)(x − 3) is 0 at 3 and −5."
+    },
+    {
+     "q": "Solve x² = 6x − 8.",
+     "options": [
+      "2 and 4",
+      "−2 and −4",
+      "1 and 8",
+      "−2 and 4"
+     ],
+     "why": "x² − 6x + 8 = (x − 2)(x − 4)."
+    },
+    {
+     "q": "Factor 2x² + 5x − 3.",
+     "options": [
+      "(2x − 1)(x + 3)",
+      "(2x + 1)(x − 3)",
+      "(2x − 3)(x + 1)",
+      "(x − 1)(2x + 3)"
+     ],
+     "why": "6x − x = 5x and −1 × 3 = −3."
+    }
+   ]
+  },
+  {
+   "id": "completing-the-square-and-the-formula",
+   "title": "Completing the square and the formula",
+   "goal": "I can solve any quadratic and use the discriminant.",
+   "activity": {},
+   "notes": [
+    "**Complete the square**: add (b/2)^{2}. x^{2} + 6x + 9 = (x + 3)^{2}.",
+    "**Quadratic formula**: x = (−b ± √(b^{2} − 4ac)) / 2a.",
+    "**Discriminant** D = b^{2} − 4ac: D > 0 two real roots, D = 0 one, D < 0 none.",
+    "If D is a perfect square, the quadratic factors with integers or fractions."
+   ],
+   "example": {
+    "q": "2x^{2} + 3x − 2 = 0",
+    "a": "D = 9 + 16 = 25. x = (−3 ± 5) / 4 = **1/2 or −2**."
+   },
+   "words": [
+    [
+     "discriminant",
+     "b² − 4ac, which tells how many real roots there are"
+    ],
+    [
+     "completing the square",
+     "rewriting a quadratic as a perfect square plus a number"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What must be added to x² + 10x to make a perfect square?",
+     "number": 25.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(10 ÷ 2) × (10 ÷ 2) = 25"
+    },
+    {
+     "q": "Find the discriminant of x² − 4x + 1.",
+     "number": 12.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "4 × 4 − 4 × 1 × 1 = 12"
+    }
+   ],
+   "test": [
+    {
+     "q": "How many real roots has x² + 2x + 5 = 0?",
+     "options": [
+      "None",
+      "One",
+      "Two",
+      "Five"
+     ],
+     "why": "D = 4 − 20 = −16."
+    },
+    {
+     "q": "Solve x² − 6x + 4 = 0.",
+     "options": [
+      "3 ± √5",
+      "6 ± √5",
+      "3 ± √13",
+      "−3 ± √5"
+     ],
+     "why": "(x − 3)² = 5."
+    },
+    {
+     "q": "For what value of c does x² − 8x + c = 0 have exactly one root?",
+     "number": 16.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "8 × 8 ÷ 4 = 16"
+    }
+   ]
+  },
+  {
+   "id": "quadratic-models",
+   "title": "Quadratic models",
+   "goal": "I can use quadratics to solve real problems.",
+   "activity": {},
+   "notes": [
+    "In y = ax^{2} + bx + c, the vertex is at **x = −b / 2a**. The y-intercept is c.",
+    "Falling objects: h = −16t^{2} + v_0t + h_0 (feet) or −4.9t^{2} + … (meters).",
+    "\"When does it land?\" means h = 0. \"How high?\" means the vertex.",
+    "Throw out answers that make no sense, such as negative time."
+   ],
+   "example": {
+    "q": "h = −16t^{2} + 64t. Greatest height?",
+    "a": "t = 64 / 32 = 2 s; h = −64 + 128 = **64 ft**."
+   },
+   "words": [
+    [
+     "maximum",
+     "the greatest value of a function"
+    ],
+    [
+     "initial velocity",
+     "the speed at the start"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "h = −16t² + 48t. After how many seconds does it land?",
+     "number": 3.0,
+     "unit": "s",
+     "tolerance": 0.0,
+     "why": "48 ÷ 16 = 3"
+    },
+    {
+     "q": "What is the x-coordinate of the vertex of y = x² − 10x + 3?",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "10 ÷ 2 = 5"
+    }
+   ],
+   "test": [
+    {
+     "q": "h = −5t² + 20t + 1 in meters. What is the greatest height?",
+     "number": 21.0,
+     "unit": "m",
+     "tolerance": 0.0,
+     "why": "−5 × 2 × 2 + 20 × 2 + 1 = 21"
+    },
+    {
+     "q": "A rectangle has a perimeter of 40. What is its largest possible area?",
+     "number": 100.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "10 × 10 = 100"
+    },
+    {
+     "q": "The product of two consecutive positive integers is 72. What is the smaller one?",
+     "number": 8.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "n(n + 1) is 72 when n is 8."
+    }
+   ]
+  }
+ ]
+}

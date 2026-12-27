@@ -1,0 +1,540 @@
+@ dna-to-protein | biology | g9 | dna | DNA, genes and proteins | Unzip a gene, read it into a protein, then break it and see what happens.
+@std NGSS HS-LS1-1, HS-LS3-1, HS-LS3-2, HS-LS3-3
+## The structure of DNA | front | {"params":{"twist":100,"open":0,"mutation":0},"layers":{"rna":false,"protein":false}}
+^ I can describe the structure of DNA and use base-pairing rules.
+. Untwist the helix with the slider. Under the twist it is a ladder. Check which colors always sit together on a rung.
+%pick Click a part that carries the genetic code. | bases | The code is in the order of something that varies. ; The outer strands are the same all the way down. | The order of the bases is the information. | backbone=The sugar–phosphate backbone is identical all along, so it can't store a message.
+- A **nucleotide** is a phosphate, a **deoxyribose** sugar and one nitrogenous base.
+- Bases pair by hydrogen bonds: **A–T** (two bonds) and **G–C** (three bonds). A and G are **purines** (two rings); C and T are **pyrimidines** (one ring).
+- The strands are **antiparallel**: one runs 5′→3′, the other 3′→5′.
+- **Chargaff's rule**: in double-stranded DNA, %A = %T and %G = %C.
+- Franklin's X-ray images, with Wilkins's work, supported Watson and Crick's double-helix model in 1953.
+- DNA wraps around **histone** proteins to form chromatin and **chromosomes**. A **gene** is a segment that codes for a functional product.
+> A DNA sample is 22% adenine. What percentage is guanine? => T is also 22%, so A + T = 44%. The remaining 56% is split equally between G and C: **28%**.
+~ nucleotide = the monomer of DNA: phosphate, sugar and base
+~ antiparallel = running in opposite 5′→3′ directions
+~ gene = a DNA segment that codes for a functional product
+? What holds the two DNA strands together? | Hydrogen bonds between bases | Covalent bonds between sugars | Ionic bonds between phosphates | Peptide bonds :: Each is weak, so the strands can separate for copying.
+? What is complementary to 5′-ATGC-3′? | 3′-TACG-5′ | 3′-ATGC-5′ | 5′-TACG-3′ | 3′-UACG-5′ :: Pair the bases and reverse the direction.
+!n A DNA sample contains 30% thymine. What percentage is cytosine? | 20 | % | 0 :: A = T = 30%, leaving 40% for G and C together.
+! Which DNA segment takes the most energy to separate? | GCGCGC | ATATAT | GATATC | AATTAA :: G–C pairs have three hydrogen bonds.
+! Which component differs from one DNA nucleotide to another? | The nitrogenous base | The phosphate | The deoxyribose | The hydrogen bond :: Sugar and phosphate are always the same.
+## Replication | front | {"params":{"twist":40,"open":70,"mutation":0},"layers":{"rna":false,"protein":false}}
+^ I can explain semiconservative replication and the enzymes involved.
+. Slide "Unzip". Each open strand is a template. If you had only one side, could you rebuild the other?
+- DNA replicates in **S phase**, before cell division.
+- It is **semiconservative**: each new molecule has one old strand and one new one, as Meselson and Stahl showed with ¹⁵N.
+- **Helicase** unwinds the helix. **Primase** adds an RNA primer. **DNA polymerase** adds nucleotides only to a **3′ end**, so it builds 5′→3′.
+- The **leading strand** is made continuously. The **lagging strand** is made in **Okazaki fragments**, joined by **ligase**.
+- DNA polymerase **proofreads**, leaving about one error per billion bases after repair.
+> One DNA molecule made of ¹⁵N replicates twice in ¹⁴N. What fraction of the molecules contain ¹⁵N? => Four molecules form. The two original strands end up in two of them, so **2/4 = 50%**.
+~ semiconservative = each copy keeps one original strand
+~ helicase = the enzyme that unwinds DNA
+~ DNA polymerase = the enzyme that builds a DNA strand 5′→3′
+~ Okazaki fragment = a short piece of the lagging strand
+? Which enzyme joins Okazaki fragments? | Ligase | Helicase | Primase | RNA polymerase :: Ligase seals the gaps in the backbone.
+? Why is one strand made in fragments? | Polymerase only builds 5′→3′ | Helicase stops often | One strand has no template | Primers are missing :: The lagging template faces the other way.
+!n One DNA molecule replicates 4 times. How many molecules are there? | 16 | molecules | 0 :: 2⁴.
+! In S phase, a cell with 46 chromosomes copies its DNA. At the end it has… | 46 chromosomes, each with two sister chromatids | 92 chromosomes | 23 chromosomes | 46 chromosomes, each with one chromatid :: Sister chromatids stay joined at the centromere.
+! A drug blocks helicase. What fails first? | Separation of the strands | Joining of fragments | Proofreading | Translation :: Nothing can be copied until the helix opens.
+## Transcription | wide | {"params":{"twist":15,"open":80,"mutation":0},"layers":{"rna":true,"protein":false}}
+^ I can transcribe DNA and explain RNA processing.
+. A purple strand has appeared beside the open DNA. Compare its bases with the readouts of the gene. What is different?
+- **Transcription** makes RNA from DNA in the **nucleus**. **RNA polymerase** binds a **promoter** and reads the **template strand** 3′→5′.
+- RNA has **ribose**, is usually **single-stranded**, and uses **uracil** in place of thymine.
+- mRNA matches the **coding strand**, with U for T.
+- Types: **mRNA** (message), **tRNA** (brings amino acids), **rRNA** (builds ribosomes).
+- In eukaryotes pre-mRNA is processed: a **5′ cap** and **poly-A tail** are added, **introns** are removed and **exons** are spliced.
+- **Alternative splicing** lets one gene make several proteins.
+> The template strand reads 3′-TACGGA-5′. Write the mRNA. => Pair each base, using U for A: **5′-AUGCCU-3′**.
+~ transcription = making RNA from a DNA template
+~ promoter = the DNA sequence where RNA polymerase binds
+~ intron = a non-coding section removed from pre-mRNA
+~ exon = a section kept in mature mRNA
+? Which base is found in RNA but not DNA? | Uracil | Thymine | Adenine | Guanine :: U pairs with A.
+? Where does transcription happen in a eukaryote? | Nucleus | Ribosome | Golgi | Cell membrane :: The DNA stays there.
+! Template DNA is 3′-CGTAAT-5′. The mRNA is… | 5′-GCAUUA-3′ | 5′-GCATTA-3′ | 5′-CGUAAU-3′ | 3′-GCAUUA-5′ :: Complementary, antiparallel, with U.
+! What are removed during RNA splicing? | Introns | Exons | Codons | Promoters :: Introns stay in the nucleus; exons are expressed.
+! How can about 20,000 human genes make far more than 20,000 proteins? | Alternative splicing | Extra chromosomes | Replication errors | Reading DNA backward :: Exons are joined in different combinations.
+## Translation | wide | {"params":{"twist":15,"open":80,"mutation":0},"layers":{"rna":true,"protein":true}}
+^ I can use the genetic code and describe translation.
+. Seven codons, but only six beads. Read the protein line. What does the last codon do?
+%pick Click the molecule that is read three bases at a time by a ribosome. | rna | It is a single strand. ; It is a working copy of the gene. | A ribosome reads mRNA codon by codon. | bases=DNA stays in the nucleus. Its copy goes to the ribosome. ; protein=This is what gets made, not what is read. ; backbone=That is the DNA backbone.
+- **Translation** happens at a **ribosome** in the cytoplasm or on rough ER.
+- A **codon** is three mRNA bases. There are 64 codons for 20 amino acids, so the code is **redundant** but not ambiguous.
+- **AUG** is the start codon (methionine). **UAA, UAG, UGA** are stop codons.
+- Each **tRNA** has an **anticodon** that pairs with a codon and carries the matching amino acid.
+- Stages: **initiation, elongation** (peptide bonds form) and **termination**.
+- The amino acid sequence determines folding: primary, secondary, tertiary and quaternary structure. Shape determines function.
+> A mature mRNA has a coding region of 303 bases, including the stop codon. How many amino acids? => 303 ÷ 3 = 101 codons. The stop codon adds none, so **100 amino acids**.
+~ codon = three mRNA bases that code for an amino acid or stop
+~ anticodon = three tRNA bases that pair with a codon
+~ peptide bond = the covalent bond between amino acids
+? What does a tRNA carry? | An amino acid | A codon | A gene | A lipid :: Its anticodon matches the codon.
+? Which is the start codon? | AUG | UAA | UGA | GGG :: It also codes for methionine.
+!n How many mRNA bases code for a protein of 150 amino acids, including a stop codon? | 453 | bases | 0 :: (150 + 1) × 3.
+! An mRNA codon is 5′-GCU-3′. The anticodon, written 3′→5′, is… | CGA | GCU | CGT | UCG :: Complementary RNA bases.
+! "Redundant" means… | several codons can code for one amino acid | one codon codes for several amino acids | every codon is used twice | the code differs in each cell :: Many third-position changes have no effect.
+## Mutations | near | {"params":{"twist":15,"open":80,"mutation":0},"layers":{"rna":true,"protein":true}}
+^ I can classify mutations and predict their effects.
+. Slide "Mutation" through all four. Compare the protein each time.
+%reach Find the mutation that cuts the protein short by creating an early stop codon. | m:mutation == 3 | protein | Look for STOP appearing early. ; Check that the rest of the sequence has not shifted. | UGG became UGA: one changed base turned tryptophan into STOP.
+- **Point (substitution) mutations**: **silent** (same amino acid), **missense** (different amino acid), **nonsense** (early stop).
+- **Frameshift**: inserting or deleting bases that are not a multiple of three shifts every codon after it. It is usually severe.
+- **Sickle cell disease** is a missense mutation: GAG → GTG, glutamic acid → valine in β-globin.
+- **Chromosomal** mutations: deletion, duplication, inversion, translocation. **Nondisjunction** gives an extra or missing chromosome, as in Down syndrome (trisomy 21).
+- Only mutations in **germ cells** are inherited. **Somatic** mutations can lead to cancer.
+- Mutations may be harmful, neutral or helpful. They are the source of new variation.
+> In the model, UUC (Phe) becomes UUU. What type of mutation is it if UUU also codes for Phe? => The amino acid is unchanged: a **silent** mutation.
+~ missense mutation = a substitution that changes one amino acid
+~ nonsense mutation = a substitution that creates a stop codon
+~ frameshift mutation = an insertion or deletion that shifts the reading frame
+~ nondisjunction = failure of chromosomes to separate in meiosis
+? Which mutation is likely to change the most amino acids? | Deleting one base near the start | Deleting three bases | A silent mutation | Swapping one base near the end :: Every codon after it is misread.
+? Sickle cell disease is caused by which kind of mutation? | Missense | Nonsense | Frameshift | Silent :: One amino acid is replaced.
+! Codon UAC (Tyr) becomes UAA. This is… | nonsense | missense | silent | frameshift :: UAA is a stop codon.
+! Which mutation can be passed to children? | One in an egg cell | One in a skin cell | One in a liver cell | One in a neuron :: Only gametes contribute DNA to offspring.
+! Three bases in a row are deleted from the middle of an exon. The most likely result is… | one amino acid lost with the frame kept | a frameshift | no protein at all | a silent change :: Three bases is one whole codon.
+## Regulation, inheritance and biotechnology | front | {"params":{"twist":100,"open":0,"mutation":0},"layers":{"rna":false,"protein":false}}
+^ I can explain gene regulation, solve genetics problems and describe key biotechnologies.
+. Every cell in your body has this same kind of helix with nearly the same sequence. So why is a nerve cell not a skin cell?
+- **Gene expression** is controlled. **Transcription factors** turn genes on or off, so cells with the same DNA become different.
+- In the bacterial **lac operon**, lactose removes the repressor and the genes are transcribed. **Epigenetic** marks such as DNA methylation also change expression without changing sequence.
+- **Mendel**: alleles **segregate** into gametes, and genes on different chromosomes **assort independently**. Aa × Aa gives a **3:1** phenotype ratio; AaBb × AaBb gives **9:3:3:1**.
+- **Incomplete dominance** blends; **codominance** shows both (type AB blood). **X-linked recessive** traits, like color blindness, are more common in males.
+- **Meiosis** makes four different haploid cells. **Crossing over**, independent assortment and fertilization create variation.
+- Tools: **PCR** copies DNA; **gel electrophoresis** separates fragments by size (small ones travel farther); **restriction enzymes** and plasmids make recombinant DNA; **CRISPR-Cas9** edits a chosen sequence.
+> A color-blind man and a woman with no color-blind allele have children. What are the chances for a son? => A son gets Y from his father and X from his mother. Her X alleles are normal, so **0%** of sons are affected. All daughters are carriers.
+~ allele = one version of a gene
+~ transcription factor = a protein that controls transcription of a gene
+~ PCR = a method that makes many copies of a DNA segment
+~ CRISPR-Cas9 = a guided tool for cutting and editing DNA
+? Why do nerve cells and skin cells differ? | They express different genes | They have different DNA | One has more chromosomes | One lost its genes :: Expression, not sequence, makes the difference.
+? In gel electrophoresis, which fragments travel farthest? | The smallest | The largest | The positive ones | The ones with most guanine :: Small pieces move through the gel more easily.
+!n Aa × Aa: what percentage of offspring are expected to be aa? | 25 | % | 0 :: AA, Aa, Aa, aa.
+! A carrier mother (XᴮXᵇ) and an unaffected father have a son. What is the chance he has the X-linked recessive trait? | 50% | 25% | 0% | 100% :: Half of her eggs carry Xᵇ, and he gets Y from his father.
+!n AaBb × AaBb with independent assortment: out of 160 offspring, how many are expected to be aabb? | 10 | offspring | 0 :: 1/16 of 160.
+
+@ gravity-orbits | physics | g11 | orbit | Gravity and orbits | Launch a planet and work out the laws that keep it in orbit.
+@std NGSS HS-ESS1-4, HS-PS2-1, HS-PS2-4
+## Universal gravitation | =orbit/throw
+^ I can use Newton's law of universal gravitation.
+. Watch the pull arrow grow and shrink as the planet moves. Where is it longest?
+- Every mass attracts every other: **F = GMm/r²**, with G = 6.67 × 10⁻¹¹ N·m²/kg².
+- r is measured **between centers**, not surfaces.
+- It is an **inverse-square law**: double r and the force falls to ¼; triple it and it falls to 1/9.
+- The forces on the two bodies are **equal and opposite** (Newton's third law). The lighter body accelerates more.
+- **Field strength**: g = GM/r². At Earth's surface g ≈ 9.8 m/s².
+> Astronauts orbit 400 km above Earth (radius 6,400 km). Find g there. => r goes from 6,400 to 6,800 km. g = 9.8 × (6400/6800)² = 9.8 × 0.886 = **8.7 m/s²**. They feel weightless because they are falling, not because gravity is gone.
+~ inverse-square law = a quantity that falls with the square of distance
+~ gravitational field strength = force per kilogram at a point, GM/r²
+? The distance between two masses triples. The force becomes… | 1/9 as large | 1/3 as large | 3 times larger | 1/6 as large :: 1/3² = 1/9.
+? Earth pulls the Moon with force F. The Moon pulls Earth with… | F | F/81 | 81F | zero :: Newton's third law.
+!n Both masses are doubled and the distance is doubled. The new force is how many times the old one? | 1 |  | 0 :: 2 × 2 ÷ 4 = 1.
+!n Planet X has twice Earth's mass and twice its radius. What is g at its surface, in m/s²? Use 9.8. | 4.9 | m/s² | 0.05 :: 2/2² = ½ of 9.8.
+! Why do astronauts on the space station float? | They and the station are in free fall together | There is no gravity there | The air holds them up | They are beyond Earth's field :: g is still about 8.7 m/s².
+## Falling around | =orbit/fall
+^ I can explain orbital motion with velocity and centripetal force.
+. Look at the two arrows. The velocity points along the path, and gravity points at the star.
+- An orbit is **free fall with sideways motion**. The planet keeps missing the star.
+- Velocity is **tangent** to the path. If gravity vanished, the planet would continue in a **straight line** (Newton's first law).
+- For a circle, acceleration points to the center: **a = v²/r**.
+- **Centripetal force** is not a new force. In an orbit it **is** gravity.
+- In a circular orbit speed is constant but velocity is not, because direction changes. Gravity does **no work** there.
+> A 1,000 kg satellite moves at 7,500 m/s in a circle of radius 7.0 × 10⁶ m. Find the net force. => F = mv²/r = 1000 × (7500)² ÷ 7.0 × 10⁶ = **8.0 × 10³ N**, toward Earth.
+~ centripetal force = the net force toward the center that keeps an object in a circle
+~ tangent = touching a curve at one point, along its direction there
+? In a circular orbit, acceleration points… | toward the center | along the velocity | away from the center | nowhere; it is zero :: Direction is changing toward the center.
+? What provides the centripetal force on a planet? | Gravity | Its engine | Inertia | Air pressure :: Centripetal is a role; gravity fills it.
+!n An object moves in a circle of radius 4 m at 6 m/s. What is its acceleration? | 9 | m/s² | 0 :: 36 ÷ 4.
+! How much work does gravity do on a satellite in a circular orbit in one lap? | Zero | mgh | GMm/r | ½mv² :: The force is always at right angles to the motion.
+! Speed doubles at the same radius. The centripetal force needed is… | 4 times larger | 2 times larger | the same | half as large :: F ∝ v².
+## Circular orbit speed | =orbit/circle
+^ I can derive and use v = √(GM/r).
+. Balance the star's mass against the planet's speed until the path is a perfect circle.
+- Set gravity equal to the centripetal force: GMm/r² = mv²/r, so **v = √(GM/r)**.
+- The satellite's own mass **cancels**. A bus and a bolt orbit at the same speed.
+- **Higher orbits are slower**.
+- Period: T = 2πr/v.
+- A **geostationary** satellite is above the equator with T = 24 h, at r ≈ 42,200 km.
+> Find the speed of a satellite at r = 7.0 × 10⁶ m. GM for Earth is 4.0 × 10¹⁴ m³/s². => v = √(4.0 × 10¹⁴ ÷ 7.0 × 10⁶) = √(5.7 × 10⁷) = **7.6 × 10³ m/s**.
+~ orbital speed = the speed for a circular orbit, √(GM/r)
+~ geostationary orbit = a 24-hour orbit that stays above one point on the equator
+? Satellite A is in a higher circular orbit than B. A moves… | slower | faster | at the same speed | only if it is heavier :: v ∝ 1/√r.
+? A satellite's mass doubles. For the same circular orbit its speed must be… | the same | doubled | halved | √2 times larger :: Its mass cancels.
+!n A satellite's orbital radius becomes 4 times larger. Its circular speed becomes what fraction of the old one? | 0.5 |  | 0.001 :: 1/√4.
+!n GM = 4.0 × 10¹⁴ m³/s² and r = 1.0 × 10⁷ m. What is the circular speed in m/s? | 6325 | m/s | 40 :: √(4.0 × 10⁷) ≈ 6,325.
+! A star's mass is 4 times larger. At the same radius, the circular speed is… | 2 times larger | 4 times larger | the same | 16 times larger :: v ∝ √M.
+## Kepler's first and second laws | =orbit/slices
+^ I can describe ellipses and equal areas.
+. The colored slices all took the same time. Compare a short fat one with a long thin one.
+- **First law**: orbits are **ellipses** with the star at one **focus**, not the center.
+- **Eccentricity** e: 0 is a circle; between 0 and 1 is an ellipse.
+- **Perihelion** is the closest point, **aphelion** the farthest. The semi-major axis is a = (r_p + r_a)/2.
+- **Second law**: a line from star to planet sweeps **equal areas in equal times**, so planets move **fastest at perihelion**.
+- This follows from conservation of **angular momentum**: r_p v_p = r_a v_a.
+> A comet has r_p = 1 AU and v_p = 40 km/s. Find its speed at r_a = 5 AU. => v_a = 1 × 40 ÷ 5 = **8 km/s**.
+~ focus = one of the two fixed points that define an ellipse
+~ eccentricity = a measure of how stretched an ellipse is
+~ perihelion = the closest point to the Sun
+~ aphelion = the farthest point from the Sun
+? Where is the star in an elliptical orbit? | At one focus | At the center | At both foci | On the ellipse :: The other focus is empty.
+? A planet moves fastest at… | perihelion | aphelion | the end of the minor axis | the same speed everywhere :: Close in, it must move faster to sweep equal area.
+!n Perihelion is 2 AU and aphelion is 6 AU. What is the semi-major axis? | 4 | AU | 0 :: The average of the two.
+!n A planet moves at 30 km/s at 1.0 AU (perihelion). What is its speed at 1.5 AU (aphelion)? | 20 | km/s | 0.1 :: 30 × 1.0 ÷ 1.5.
+! Which quantity is conserved throughout an elliptical orbit? | Angular momentum | Speed | Kinetic energy | Gravitational force :: Gravity exerts no torque about the star.
+## Kepler's third law | =orbit/kepler
+^ I can relate orbital period and distance.
+. Change only the launch speed. Every number moves except one.
+- **Third law**: **T² ∝ a³**. For the Sun, in years and AU, **T² = a³**.
+- Newton's form: **T² = 4π²a³/(GM)**. It depends on the **star's** mass, not the planet's.
+- It works for any system with the same central body: moons of Jupiter, or satellites of Earth.
+- Rearranged, it lets us **weigh** stars and planets from an orbiting object.
+> Jupiter is 5.2 AU from the Sun. Find its period. => T² = 5.2³ = 140.6, so T = **11.9 years**.
+~ semi-major axis = half the longest diameter of an ellipse
+~ astronomical unit = the average Earth–Sun distance, about 1.5 × 10¹¹ m
+? Kepler's third law says… | T² ∝ a³ | T ∝ a | T³ ∝ a² | T² ∝ a :: Period squared, distance cubed.
+?n A planet orbits the Sun at 4 AU. What is its period in years? | 8 | years | 0 :: 4³ = 64 and √64 = 8.
+!n A planet has a period of 27 years around the Sun. How far away is it, in AU? | 9 | AU | 0 :: 27² = 729 and ∛729 = 9.
+! Two planets orbit the same star at the same distance, but one is 10 times heavier. Their periods are… | the same | 10 times different | √10 times different | 100 times different :: The planet's mass cancels.
+!n A star has 4 times the Sun's mass. A planet orbits it at 1 AU. What is its period in years? | 0.5 | years | 0.001 :: T² = a³/M = ¼.
+## Energy and escape | =orbit/escape
+^ I can use energy to find escape speed and compare orbits.
+. Launch faster and faster. At some speed the path stops closing. The planet never comes back.
+- **Gravitational potential energy**: U = −GMm/r. It is zero at infinity and negative closer in.
+- Total energy E = ½mv² − GMm/r is **conserved**.
+- **E < 0** is bound (circle or ellipse); **E = 0** just escapes (parabola); **E > 0** escapes with speed left (hyperbola).
+- **Escape speed**: v = √(2GM/r) = **√2 × circular speed**. From Earth's surface it is **11.2 km/s**.
+- In a circular orbit K = −E and U = 2E. To move to a higher orbit you must **add** energy, even though the final speed is lower.
+> At 1 AU, Earth's circular speed is 29.8 km/s. Find the escape speed from the Sun there. => √2 × 29.8 = **42.1 km/s**.
+~ escape speed = the minimum speed to leave without returning
+~ bound orbit = an orbit with negative total energy
+? An object launched at exactly escape speed has total energy… | zero | negative | positive | infinite :: Its kinetic energy just cancels its potential energy.
+? Escape speed is how many times the circular speed at the same radius? | √2 | 2 | ½ | 4 :: √(2GM/r) ÷ √(GM/r).
+!n The circular speed at some radius is 10 km/s. What is the escape speed there? | 14.1 | km/s | 0.1 :: 10 × 1.414.
+! A satellite moves to a higher circular orbit. Its kinetic energy and total energy… | decrease; increase | increase; increase | decrease; decrease | increase; decrease :: It is slower, but less tightly bound.
+! A planet has the same radius as Earth and 4 times its mass. Its escape speed is about… | 22.4 km/s | 11.2 km/s | 44.8 km/s | 5.6 km/s :: v ∝ √M, so 2 × 11.2.
+
+@ molecular-shape | chemistry | g10 | molecule | Bonds and molecular shape | Push electron pairs around an atom and predict the shape and polarity of any small molecule.
+@std NGSS HS-PS1-1, HS-PS1-2, HS-PS1-3
+## Ionic, covalent and metallic bonds | three | {"params":{"bonds":4,"lone":0,"push":1.25},"layers":{"atoms":true,"lone":true,"angle":false,"cage":false}}
+^ I can predict bond type from electronegativity.
+. This is one methane-like molecule. Each stick is a shared pair of electrons.
+- **Electronegativity** is an atom's pull on shared electrons. It increases **up and to the right**; fluorine is highest (4.0).
+- **Ionic**: electrons are transferred, metal + nonmetal, difference greater than about 1.7–2.0. Forms a crystal lattice.
+- **Polar covalent**: unequal sharing, about 0.4–1.7. **Nonpolar covalent**: below about 0.4.
+- **Metallic**: positive ions in a "sea" of delocalized electrons.
+- Ionic compounds have high melting points and conduct when **molten or dissolved**. Metals conduct as solids. Most molecular substances do not conduct.
+- **Triple bonds** are shorter and stronger than double, and double than single.
+> Classify the bond in H–Cl (2.1 and 3.0). => Difference 0.9: **polar covalent**, with Cl partly negative (δ−).
+~ electronegativity = the ability of an atom to attract shared electrons
+~ polar covalent bond = a bond with unequal sharing of electrons
+~ metallic bond = attraction between metal ions and delocalized electrons
+? Which bond is most polar? | H–F | H–Cl | H–Br | H–H :: Fluorine has the highest electronegativity.
+? Solid X does not conduct, but molten X does. X is most likely… | ionic | metallic | molecular | a noble gas :: Its ions can move only when melted.
+! Which bond is shortest? | N≡N | N=N | N–N | They are equal :: More shared pairs pull the atoms closer.
+! Which pair forms an ionic compound? | K and Br | C and O | N and H | S and F :: A metal and a nonmetal with a large difference.
+! Why can copper be hammered flat without shattering? | Its ions can slide within the electron sea | Its bonds are ionic | Its atoms share electron pairs | It has no bonds :: Delocalized electrons keep holding the ions together.
+## Lewis structures | above | {"params":{"bonds":3,"lone":0,"push":1.25},"layers":{"atoms":true,"lone":true,"angle":false,"cage":false}}
+^ I can draw Lewis structures with multiple bonds, resonance and formal charge.
+. You can only predict a shape after you know the electron pairs. Set 3 bonds and 1 lone pair: that is ammonia.
+- **Steps**: (1) add valence electrons, adjusting for charge; (2) put the least electronegative atom in the center (never H); (3) connect with single bonds; (4) fill outer octets; (5) put leftovers on the center; (6) make double or triple bonds if the center lacks an octet.
+- **Exceptions**: H has 2; B often has 6; period 3 and below can have more than 8 (PCl₅, SF₆).
+- **Formal charge** = valence − nonbonding − ½(bonding). The best structure has charges closest to zero.
+- **Resonance**: O₃, NO₃⁻ and CO₃²⁻ have more than one valid structure. The real molecule is an **average**, not a flip between them.
+> Draw CO₂. => 4 + 6 + 6 = 16 electrons. Single bonds leave C short, so use two double bonds: **O=C=O**, with two lone pairs on each O.
+~ Lewis structure = a diagram of bonds and lone pairs
+~ lone pair = a pair of electrons not shared in a bond
+~ formal charge = the charge an atom would have if bonds were shared equally
+~ resonance = when one Lewis structure is not enough to describe a molecule
+?n How many valence electrons are in H₂O? | 8 | electrons | 0 :: 1 + 1 + 6.
+? Which atom is central in NF₃? | N | F | Any of them | Neither :: The least electronegative atom goes in the center.
+!n How many valence electrons are in the nitrate ion, NO₃⁻? | 24 | electrons | 0 :: 5 + 18 + 1.
+! Which molecule contains a triple bond? | HCN | CO₂ | H₂O | O₂ :: H–C≡N.
+! In carbonate, CO₃²⁻, the three C–O bonds are… | all the same length | two short and one long | one short and two long | constantly flipping :: Resonance gives three equal bonds of order 4/3.
+## VSEPR with no lone pairs | =molecule/flat
+^ I can predict shape and angle from the number of electron domains.
+. Four bonds. Press the pairs apart and watch them leave the flat page.
+- **VSEPR**: electron domains around an atom repel and get as **far apart** as possible.
+- A **domain** is a lone pair or a bond. A double or triple bond counts as **one** domain.
+- 2 domains: **linear, 180°**. 3: **trigonal planar, 120°**. 4: **tetrahedral, 109.5°**.
+- 5: **trigonal bipyramidal, 90° and 120°**. 6: **octahedral, 90°**.
+- Examples: CO₂, BF₃, CH₄, PCl₅, SF₆.
+> What is the shape of formaldehyde, H₂C=O? => Carbon has 3 domains (two single bonds and one double) and no lone pairs: **trigonal planar, about 120°**.
+~ VSEPR = valence shell electron pair repulsion theory
+~ electron domain = a lone pair, or a single, double or triple bond
+? What is the shape of CH₄? | Tetrahedral | Square planar | Trigonal planar | Pyramidal :: Four domains, no lone pairs.
+? How many electron domains are around C in CO₂? | 2 | 4 | 3 | 1 :: Each double bond is one domain.
+! What is the bond angle in BF₃? | 120° | 109.5° | 90° | 180° :: Three domains lie flat.
+! Which molecule is octahedral? | SF₆ | PCl₅ | CCl₄ | CO₂ :: Six bonding domains.
+! What angles are found in a trigonal bipyramid? | 90° and 120° | 109.5° only | 90° only | 60° and 120° :: 120° around the middle and 90° to the ends.
+## Lone pairs change shapes | =molecule/invisible
+^ I can predict molecular geometry when there are lone pairs.
+. The pale lobes are lone pairs. You can't see them in the name of the shape, but you can see what they do.
+- **Electron geometry** counts all domains. **Molecular geometry** names only where the **atoms** are.
+- Lone pairs repel **more** than bonds, so they squeeze bond angles: CH₄ 109.5°, NH₃ about 107°, H₂O 104.5°.
+- 3 domains, 1 lone pair: **bent** (SO₂). 4 domains: 1 lone pair **trigonal pyramidal** (NH₃), 2 lone pairs **bent** (H₂O).
+- 5 domains: **seesaw** (SF₄), **T-shaped** (ClF₃), **linear** (XeF₂). Lone pairs go in the **equatorial** positions.
+- 6 domains: **square pyramidal** (BrF₅), **square planar** (XeF₄).
+> Find the shape of PCl₃. => 5 + 21 = 26 electrons. P has 3 bonds and 1 lone pair: 4 domains. Electron geometry tetrahedral, molecular geometry **trigonal pyramidal**.
+~ molecular geometry = the arrangement of atoms only
+~ electron geometry = the arrangement of all electron domains
+? What is the molecular geometry of water? | Bent | Linear | Tetrahedral | Trigonal planar :: Two bonds and two lone pairs.
+? Which has the smallest bond angle? | H₂O | NH₃ | CH₄ | BF₃ :: Two lone pairs squeeze the most.
+! What is the electron geometry of NH₃? | Tetrahedral | Trigonal pyramidal | Bent | Trigonal planar :: Four domains in total.
+! What is the shape of XeF₄? | Square planar | Tetrahedral | Seesaw | Octahedral :: Six domains with two lone pairs opposite each other.
+! SO₂ is bent but CO₂ is linear because… | S has a lone pair | O is larger than C | S has no double bonds | CO₂ is ionic :: Three domains against two.
+## Hybridization and bond types | =molecule/predict
+^ I can identify hybridization and count sigma and pi bonds.
+. Compare 2, 3 and 4 domains. Each needs a different number of equal orbitals.
+- **Hybridization** matches the number of domains: 2 → **sp**, 3 → **sp²**, 4 → **sp³**.
+- A **sigma (σ)** bond overlaps end to end. A **pi (π)** bond overlaps side by side.
+- Single = 1σ. Double = 1σ + 1π. Triple = 1σ + 2π.
+- Pi bonds prevent rotation, which is why C=C bonds can have cis and trans forms.
+> Count bonds in ethyne, H–C≡C–H. => Two C–H (2σ) and one triple (1σ + 2π): **3σ and 2π**. Each carbon has 2 domains: **sp**.
+~ hybridization = mixing atomic orbitals into equal new ones
+~ sigma bond = a bond formed by end-to-end overlap
+~ pi bond = a bond formed by side-to-side overlap
+? What is the hybridization of carbon in CH₄? | sp³ | sp² | sp | s :: Four domains.
+? A double bond contains… | one σ and one π | two σ | two π | one σ and two π :: The first bond is always sigma.
+! What is the hybridization of N in NH₃? | sp³ | sp² | sp | p :: Three bonds and a lone pair are four domains.
+!n How many sigma bonds are in ethene, C₂H₄? | 5 | bonds | 0 :: Four C–H and one from the C=C.
+!n How many pi bonds are in N₂? | 2 | bonds | 0 :: A triple bond is one σ and two π.
+## Polarity and intermolecular forces | front | {"params":{"bonds":2,"lone":2,"push":1.25},"layers":{"atoms":true,"lone":true,"angle":true,"cage":false}}
+^ I can decide if a molecule is polar and predict its properties.
+. This is water. Both bonds pull toward oxygen. Would the pulls cancel if the molecule were straight?
+- A molecule is **polar** if its bond dipoles **do not cancel**. Shape decides: CO₂ is nonpolar, H₂O is polar.
+- Symmetrical shapes with identical outer atoms are **nonpolar** (CCl₄, BF₃, SF₆).
+- **Intermolecular forces**, weak to strong: **London dispersion** (all; larger molecules have more), **dipole–dipole** (polar), **hydrogen bonding** (H on N, O or F).
+- Stronger forces mean **higher boiling point**, viscosity and surface tension, and **lower vapor pressure**.
+- **Like dissolves like**: polar in polar, nonpolar in nonpolar.
+- IMFs are between molecules. Boiling breaks **them**, not covalent bonds.
+> Rank by boiling point: CH₄, H₂O, H₂S. => CH₄ has only dispersion, H₂S has dipole–dipole, H₂O has hydrogen bonds: **CH₄ < H₂S < H₂O**.
+~ dipole = a separation of partial charges
+~ intermolecular force = an attraction between molecules
+~ hydrogen bond = a strong attraction between H on N, O or F and a lone pair on N, O or F
+~ London dispersion force = a weak attraction from temporary dipoles
+? Which molecule is nonpolar? | CCl₄ | CHCl₃ | NH₃ | H₂O :: Four equal dipoles cancel in a tetrahedron.
+? Which has hydrogen bonding? | CH₃OH | CH₄ | HCl | CH₃F :: It has H bonded to O.
+! Why does I₂ boil at a higher temperature than F₂? | It has more electrons, so stronger dispersion | Its covalent bond is stronger | It is polar | It has hydrogen bonds :: Larger electron clouds are easier to distort.
+! Which will dissolve best in hexane, a nonpolar liquid? | Oil | Salt | Sugar | Water :: Like dissolves like.
+! When water boils, what is overcome? | Attractions between molecules | O–H covalent bonds | The nuclei | Ionic bonds :: Steam is still H₂O.
+
+@ plate-tectonics | history-geography | g9 | globe-plates | Plate tectonics and hazards | Read Earth's moving plates to explain mountains, earthquakes and volcanoes.
+@std NGSS HS-ESS1-5, HS-ESS2-1, HS-ESS2-3, HS-ESS3-1
+## Inside Earth | cut | {"section":0.95,"layers":{"plates":true},"params":{"age":0}}
+^ I can describe Earth's layers and how we know about them.
+. Earth is cut open. No one has drilled past about 12 km, so how could we know what is down there?
+%pick Click the layer that is liquid metal. | outerCore | S waves cannot pass through it. ; It is between the mantle and the center. | Its flow makes the magnetic field. | mantle=The mantle is solid rock that flows very slowly. ; innerCore=The inner core is solid because the pressure is so high.
+- By **composition**: crust, mantle, core. **Continental crust** is thick (30–70 km), granitic and less dense (2.7 g/cm³). **Oceanic crust** is thin (about 7 km), basaltic and denser (3.0).
+- By **behavior**: rigid **lithosphere** (crust and uppermost mantle), weak **asthenosphere**, lower mantle, **liquid outer core**, **solid inner core**.
+- Evidence is from **seismic waves**. **P waves** pass through solids and liquids; **S waves** only through solids. The S-wave shadow zone shows the outer core is liquid.
+- Internal heat comes from **radioactive decay** and heat left from Earth's formation.
+> S waves from an earthquake are not detected on the far side of Earth. What does that show? => Something in between stops them. S waves can't cross a **liquid**, so the outer core must be liquid.
+~ lithosphere = the rigid outer shell broken into plates
+~ asthenosphere = the weak, slowly flowing layer beneath the lithosphere
+~ seismic wave = a wave of energy from an earthquake
+? Which layer is liquid? | Outer core | Mantle | Inner core | Lithosphere :: Iron and nickel, moving.
+? Which crust is denser? | Oceanic | Continental | They are equal | It depends on the season :: Basalt is denser than granite, so it sinks at trenches.
+! Tectonic plates are pieces of… | lithosphere | crust only | asthenosphere | outer core :: Crust plus the rigid upper mantle.
+! Why is the inner core solid even though it is hotter than the outer core? | Pressure is greater | It is made of rock | It has no heat | It is ice :: Pressure raises the melting point.
+! Which wave cannot travel through liquid? | S wave | P wave | Sound wave | Both P and S :: Liquids do not resist sideways shaking.
+## Evidence for moving plates | atlantic | {"section":0,"layers":{"plates":true},"params":{"age":0,"rate":2.5}}
+^ I can give evidence for continental drift and sea-floor spreading.
+. Look at South America and Africa. Then use the two sliders to see how much sea floor could form.
+%reach The Atlantic near here is about 4,500 km wide. At 2.5 cm a year, how long did it take to open? | m:spread between 4450 4550 & p:rate == 2.5 | spread | Keep the rate at 2.5. ; Raise the time until the new floor is 4,500 km. | About 180 million years, which matches the oldest Atlantic rocks.
+- **Wegener** (1912) proposed **continental drift** from Pangaea. Evidence: the fit of coastlines, matching **fossils** (Mesosaurus, Glossopteris), matching rocks and mountains, and glacial marks in warm places. He had no convincing mechanism.
+- **Hess** proposed **sea-floor spreading** in the 1960s.
+- **Magnetic stripes** are symmetrical on both sides of ridges, because rock records Earth's field reversals as it cools.
+- Sea floor is **youngest at ridges** and gets older away from them. No ocean floor is much older than 200 million years.
+- **GPS** now measures plates moving about 1–10 cm a year.
+> Rock 300 km from a ridge is 12 million years old. How fast has this plate moved, in cm a year? => 300 km = 30,000,000 cm. ÷ 12,000,000 years = **2.5 cm a year**.
+~ Pangaea = the supercontinent that began to break up about 200 million years ago
+~ sea-floor spreading = the making of new ocean crust at mid-ocean ridges
+~ paleomagnetism = the record of Earth's magnetic field in rocks
+? Where is the youngest ocean floor? | At mid-ocean ridges | At trenches | Along beaches | Under continents :: New crust forms there.
+? What was the main weakness of Wegener's idea? | He could not explain how continents move | He had no fossils | The coastlines do not fit | He denied Pangaea :: The mechanism came later.
+!n A plate moves 5 cm a year. How many kilometers does it move in 10 million years? | 500 | km | 0 :: 5 × 10,000,000 = 50,000,000 cm = 500 km.
+! What do symmetrical magnetic stripes show? | New crust spreads both ways from a ridge | Earth has no magnetic field | Continents are sinking | The core is solid :: Each side records the same reversals.
+! Fossils of Mesosaurus, a freshwater reptile, are found in Brazil and southern Africa. This suggests… | the continents were once joined | it swam across the Atlantic | it evolved twice | the ocean was fresh :: It could not have crossed a salt ocean.
+## Plate boundaries | asia | {"section":0,"layers":{"plates":true},"params":{"age":0}}
+^ I can match boundary types to landforms and events.
+. Visit the dots in Iceland, Japan, the Himalaya, the Andes and California. Sort them by how the plates move.
+- **Divergent** (apart): mid-ocean ridges and rift valleys; shallow quakes and gentle basalt eruptions. Mid-Atlantic Ridge, East African Rift.
+- **Convergent, ocean–continent**: the ocean plate **subducts**; trench, volcanic mountain range. Andes, Cascades.
+- **Convergent, ocean–ocean**: trench and **volcanic island arc**. Japan, Aleutians, Mariana.
+- **Convergent, continent–continent**: neither sinks far; high mountains, few volcanoes. Himalaya.
+- **Transform** (sliding past): strong shallow quakes, no volcanoes. San Andreas.
+- Deep earthquakes happen only in **subduction zones**.
+> A coast has a deep trench offshore and a line of explosive volcanoes 200 km inland. Which boundary is it? => **Ocean–continent convergence**. The sinking plate releases water, which lowers the melting point of the mantle and makes magma.
+~ subduction = the sinking of one plate beneath another
+~ divergent boundary = where plates move apart
+~ convergent boundary = where plates move together
+~ transform boundary = where plates slide past each other
+? The Himalaya formed at which kind of boundary? | Continent–continent convergent | Divergent | Transform | Ocean–ocean convergent :: India pushes into Eurasia.
+? Which boundary has earthquakes but usually no volcanoes? | Transform | Divergent | Ocean–ocean convergent | Ocean–continent convergent :: No magma is made there.
+! Why does the oceanic plate sink under the continental plate? | It is denser | It is thicker | It moves faster | It is hotter :: Old oceanic plate is cold and dense.
+! What produces magma above a subducting plate? | Water released from the plate lowers the mantle's melting point | Friction alone | The core heats it | Sunlight :: This is called flux melting.
+! Where are the deepest earthquakes found? | Subduction zones | Mid-ocean ridges | Transform faults | Hotspots :: Down to about 700 km, inside sinking plates.
+## What drives the plates | pacific | {"section":0.5,"layers":{"plates":true},"params":{"age":0}}
+^ I can explain the forces that move plates and how hotspots work.
+. The Pacific Plate is ringed by trenches. Plates with long trenches move fastest. What might be pulling?
+- **Mantle convection**: hot rock rises, cools, spreads and sinks. The mantle is **solid** but flows over long times.
+- **Slab pull**: a cold, dense plate sinks and drags the rest. This is probably the **strongest** force.
+- **Ridge push**: plates slide away from raised ridges.
+- **Hotspots** are plumes that stay nearly still while plates move over them. The **Hawaiian chain** gets older to the northwest.
+- Island ages give a plate's **speed and direction**.
+> Kauai is about 5.1 million years old and 500 km from the active volcano on Hawaii. Estimate the speed of the Pacific Plate. => 500 km = 5 × 10⁷ cm; ÷ 5.1 × 10⁶ years ≈ **9.8 cm a year**, to the northwest.
+~ convection = heat transfer by rising warm and sinking cool material
+~ slab pull = the force from a sinking plate dragging the plate behind it
+~ hotspot = a source of magma that stays almost fixed below a moving plate
+? Which force is thought to contribute most to plate motion? | Slab pull | Tides | Wind | Earth's spin :: Fast plates have long subducting edges.
+? The Hawaiian Islands formed because of… | a hotspot | a divergent boundary | a transform fault | two continents colliding :: They are far from any plate edge.
+! Hawaiian islands get older to the northwest. The plate is moving… | northwest | southeast | northeast | it is not moving :: Older islands have been carried farther.
+!n A volcano 240 km from a hotspot is 4 million years old. How fast is the plate moving, in cm a year? | 6 | cm a year | 0 :: 24,000,000 cm ÷ 4,000,000 years.
+! Mantle rock moves by… | slow flow while solid | melting completely | breaking into plates | blowing like wind :: Solid rock can creep over millions of years.
+## Earthquakes and volcanoes | americas | {"section":0,"layers":{"plates":true},"params":{"age":0}}
+^ I can explain how earthquakes are measured and why volcanoes differ.
+. Trace the orange lines around the Pacific. About 80–90% of earthquakes happen along the edges of this ocean: the Ring of Fire.
+- **Elastic rebound**: rocks bend, store energy, then snap along a **fault**. The **focus** is underground; the **epicenter** is on the surface above it.
+- **Magnitude** measures energy. Each whole step is **10 times** the ground motion and about **32 times** the energy. **Intensity** (Mercalli) measures the effects at a place.
+- P and S arrival times give **distance**; **three** stations locate the epicenter.
+- Faults: **normal** (pulling apart), **reverse/thrust** (pushing together), **strike-slip** (sliding).
+- **Shield volcanoes**: runny, low-silica basalt, gentle eruptions. **Composite volcanoes**: thick, high-silica, gas-rich magma, explosive.
+- Subduction quakes that lift the sea floor can cause **tsunamis**.
+> How much more energy does a magnitude 7 release than a magnitude 5? => Two steps: 32 × 32 ≈ **1,000 times**.
+~ epicenter = the point on the surface above an earthquake's focus
+~ magnitude = a measure of an earthquake's size on a logarithmic scale
+~ tsunami = a series of waves caused by a sudden movement of the sea floor
+~ composite volcano = a steep, explosive volcano of layered lava and ash
+? Ground motion in a magnitude 6 is how many times that in a magnitude 4? | 100 | 2 | 20 | 1,000 :: 10 × 10.
+? How many seismic stations are needed to find an epicenter? | 3 | 1 | 2 | 10 :: Three circles meet at one point.
+! Explosive eruptions come from magma that is… | thick with much gas and silica | runny with little gas | cold and solid | low in silica :: Gas gets trapped and pressure builds.
+! The longer the time between P and S waves, the… | farther the earthquake | closer the earthquake | deeper the ocean | weaker the building :: P waves pull ahead with distance.
+! Which fault type forms where rocks are pulled apart? | Normal | Reverse | Thrust | Strike-slip :: The block above the fault slides down.
+## Living with hazards, and Earth's history | africa | {"section":0,"layers":{"plates":true},"params":{"age":0}}
+^ I can evaluate risk and use rocks to tell time.
+. Millions of people live near these lines. Why stay?
+- **Risk = hazard × exposure × vulnerability.** A smaller earthquake can kill more people where buildings are weak. Compare Haiti in 2010 (magnitude 7.0) with Chile in 2010 (8.8).
+- **Reduce risk** with building codes, base isolation, land-use planning, tsunami warnings and drills. Earthquakes can be **forecast** as probabilities, not predicted by date.
+- **Benefits** of plate activity: fertile soil, **geothermal energy**, minerals.
+- The **supercontinent cycle** repeats about every 400–600 million years.
+- **Relative dating**: superposition (oldest at the bottom), cross-cutting, index fossils. **Radiometric dating** uses half-lives. Earth is about **4.6 billion** years old.
+- Plate tectonics affects **climate** by moving continents, changing ocean currents, and through volcanic CO₂ and rock weathering.
+> A mineral has ¼ of its original uranium-235 (half-life 704 million years). How old is it? => ¼ is two half-lives: 2 × 704 = **1,408 million years**.
+~ vulnerability = how easily people and buildings are harmed
+~ half-life = the time for half of a radioactive sample to decay
+~ superposition = in undisturbed layers, the oldest is at the bottom
+? Which is most useful for reducing earthquake deaths? | Strong building codes | Predicting the exact day | Moving every city | Stopping plates :: Most deaths come from collapsing buildings.
+? In undisturbed layers, the oldest rock is… | at the bottom | at the top | in the middle | at the surface :: The law of superposition.
+!n A sample has 1/8 of its parent isotope left. How many half-lives have passed? | 3 | half-lives | 0 :: ½ × ½ × ½.
+! A fault cuts through layers A and B but not C. The fault is… | younger than A and B, older than C | older than A | younger than C | the same age as A :: Cross-cutting relationships.
+! Iceland makes much of its heat from geothermal energy because it is… | on a spreading ridge and hotspot | in a cold climate | on a transform fault | on old crust :: Hot rock is close to the surface.
+
+@ trig-functions | math | g11 | circle | Trigonometric functions | Turn a point around a circle and watch it draw every sine and cosine graph.
+@std CCSS HSF-TF.A, HSF-TF.B, HSF-TF.C, HSG-SRT.C, HSG-SRT.D
+## Right triangles | front | {"params":{"angle":37,"amp":1,"freq":1,"shift":0},"layers":{"triangle":true,"sine":false,"cosine":false,"helix":false}}
+^ I can use sine, cosine and tangent to solve right triangles.
+. The three arrows make a right triangle with a hypotenuse of 1. Turn the angle and watch the two legs trade length.
+- **SOH-CAH-TOA**: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent.
+- To find an **angle**, use an inverse: θ = tan⁻¹(opposite/adjacent).
+- **Special triangles**: 45-45-90 has sides 1 : 1 : √2; 30-60-90 has 1 : √3 : 2.
+- **Cofunctions**: sin θ = cos(90° − θ).
+- An **angle of elevation** is measured up from horizontal.
+> From 50 m away, the angle of elevation to a tower's top is 32°. How tall is it? => tan 32° = h/50, so h = 50 × 0.6249 = **31.2 m**.
+~ sine = opposite ÷ hypotenuse
+~ cosine = adjacent ÷ hypotenuse
+~ tangent = opposite ÷ adjacent, or sine ÷ cosine
+? In a 3-4-5 triangle, θ is opposite the side of length 3. What is sin θ? | 3/5 | 4/5 | 3/4 | 5/3 :: Opposite over hypotenuse.
+? sin 25° equals… | cos 65° | cos 25° | sin 65° | tan 65° :: 25° + 65° = 90°.
+!n A ladder 10 m long makes a 60° angle with the ground. How high does it reach, in meters? | 8.66 | m | 0.02 :: 10 sin 60°.
+!n A right triangle has legs of 5 (opposite θ) and 12 (adjacent). Find θ in degrees. | 22.6 | ° | 0.1 :: tan⁻¹(5/12).
+! In a 30-60-90 triangle the shortest side is 7. The hypotenuse is… | 14 | 7√3 | 7√2 | 21 :: 1 : √3 : 2.
+## Radians and arc length | front | {"params":{"angle":60},"layers":{"triangle":true,"sine":false,"cosine":false,"helix":false}}
+^ I can convert between degrees and radians and find arc lengths.
+. The circle has radius 1, so the distance walked along it equals the angle in radians. How far is halfway around?
+%reach Turn the point through exactly π/2 radians. | m:deg between 89.5 90.5 | rad | π radians is 180°. ; Half of 180° is 90°. | A quarter turn: π/2 ≈ 1.571 radians.
+- One **radian** is the angle whose arc equals the radius. **2π rad = 360°**, so **π rad = 180°**.
+- Degrees to radians: × π/180. Radians to degrees: × 180/π.
+- Know: 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2.
+- With θ in radians: **arc length s = rθ**, **sector area A = ½r²θ**.
+- **Angular speed** ω = θ/t and linear speed v = rω.
+> Find the arc length for a 135° angle in a circle of radius 8. => 135° = 3π/4. s = 8 × 3π/4 = **6π ≈ 18.8**.
+~ radian = the angle whose arc length equals the radius
+~ sector = a slice of a circle
+? 150° in radians is… | 5π/6 | 2π/3 | 3π/4 | 5π/3 :: 150 × π/180.
+?n Convert π/5 radians to degrees. | 36 | ° | 0 :: 180 ÷ 5.
+!n A circle has a radius of 6 and an angle of 2 radians. What is the arc length? | 12 | units | 0 :: s = rθ.
+!n Find the area of a sector with r = 4 and θ = 1.5 radians. | 12 | square units | 0 :: ½ × 16 × 1.5.
+! 7π/4 radians equals… | 315° | 270° | 225° | 330° :: 7 × 45°.
+## The unit circle | front | {"params":{"angle":45},"layers":{"triangle":true,"sine":false,"cosine":false,"helix":false}}
+^ I can find exact trig values in every quadrant.
+. Go past 90°. The triangle flips but the definitions still work. Watch the signs.
+%reach Find an angle where sine is positive and cosine is negative, with sine equal to 0.5. | m:sin between 0.49 0.51 & m:cos < 0 | sin | Which quadrant is up and to the left? ; The reference angle is 30°. | 150° has a reference angle of 30° in quadrant II.
+- For any θ, the point on the unit circle is **(cos θ, sin θ)**, and tan θ = sin θ / cos θ.
+- **First quadrant**: 0° (1, 0); 30° (√3/2, ½); 45° (√2/2, √2/2); 60° (½, √3/2); 90° (0, 1).
+- The **reference angle** is the acute angle to the x-axis. Use it with the quadrant's signs: **A**ll, **S**ine, **T**angent, **C**osine are positive in I, II, III, IV.
+- **Coterminal** angles differ by 360°, or 2π.
+- **Reciprocals**: csc = 1/sin, sec = 1/cos, cot = 1/tan.
+> Find cos 240° exactly. => Quadrant III, reference angle 60°. Cosine is negative there: **−½**.
+~ unit circle = a circle of radius 1 centered at the origin
+~ reference angle = the acute angle between the terminal side and the x-axis
+~ coterminal = sharing the same terminal side
+? What is sin 270°? | −1 | 0 | 1 | Undefined :: The point is (0, −1).
+? In which quadrant are sine and cosine both negative? | III | I | II | IV :: Left and down.
+! What is sin(5π/4)? | −√2/2 | √2/2 | −½ | −√3/2 :: 225° is in QIII with a reference angle of 45°.
+! tan θ is undefined at… | 90° | 0° | 45° | 180° :: cos 90° = 0.
+! sin θ = 3/5 and θ is in quadrant II. What is cos θ? | −4/5 | 4/5 | −3/5 | 5/4 :: cos²θ = 1 − 9/25 = 16/25, and cosine is negative in QII.
+## Graphs of sine and cosine | wave | {"params":{"angle":90,"amp":1,"freq":1,"shift":0},"layers":{"triangle":true,"sine":true,"cosine":false,"helix":false}}
+^ I can graph and write y = A sin(B(x − C)) + D.
+. The height of the point is carried back to the red curve. Turn the angle and watch it trace the wave.
+%reach Make a sine wave with amplitude 1.5 and a period of 180°. | p:amp between 1.47 1.53 & m:period between 178 182 | period | Amplitude is A. ; The period is 360° ÷ B. | B = 2 fits two full waves in 360°.
+- **Amplitude** = |A|. **Period** = 2π/|B| (or 360°/|B|). **Phase shift** = C, to the right if positive. **Midline** y = D.
+- Amplitude = (max − min)/2 and midline = (max + min)/2.
+- Factor out B first: sin(2x − π) = sin(2(x − π/2)), so the shift is **π/2**.
+- cos x = sin(x + π/2): cosine is sine shifted left by a quarter period.
+- **Tangent** has period π, with vertical asymptotes at odd multiples of π/2.
+- Domain of sine and cosine: all reals. Range: [−1, 1].
+> A tide goes from 2 m to 8 m and back every 12 hours, and is highest at t = 0. Write a model. => A = 3, D = 5, B = 2π/12 = π/6: **h = 3 cos(πt/6) + 5**.
+~ amplitude = half the distance between maximum and minimum
+~ period = the length of one full cycle
+~ midline = the horizontal line halfway between max and min
+~ phase shift = the horizontal shift of a wave
+? What is the amplitude of y = −4 sin 3x? | 4 | −4 | 3 | 2π/3 :: Amplitude is never negative.
+? What is the period of y = cos 4x? | π/2 | 4 | 8π | 2π :: 2π/4.
+! What is the phase shift of y = sin(3x − π)? | π/3 to the right | π to the right | π/3 to the left | 3π to the right :: Factor out 3.
+! A sine curve has a maximum of 11 and a minimum of 3. Its amplitude and midline are… | 4 and y = 7 | 8 and y = 7 | 4 and y = 8 | 7 and y = 4 :: Half the difference, and the average.
+!n A Ferris wheel turns once in 40 seconds. For h = A cos(Bt) + D, what is B in radians per second? Round to 3 decimals. | 0.157 | rad/s | 0.001 :: 2π/40.
+## Identities and equations | front | {"params":{"angle":30},"layers":{"triangle":true,"sine":false,"cosine":false,"helix":false}}
+^ I can use identities to simplify and solve equations.
+. The two legs and the radius are a right triangle at every angle. That gives you one identity that is always true.
+- **Pythagorean**: **sin²θ + cos²θ = 1**; 1 + tan²θ = sec²θ; 1 + cot²θ = csc²θ.
+- **Even/odd**: cos(−θ) = cos θ; sin(−θ) = −sin θ.
+- **Sum**: sin(a ± b) = sin a cos b ± cos a sin b; cos(a ± b) = cos a cos b ∓ sin a sin b.
+- **Double angle**: sin 2θ = 2 sin θ cos θ; cos 2θ = cos²θ − sin²θ = 1 − 2sin²θ.
+- **Solving**: isolate the function, find the reference angle, list **all** solutions in the interval, then add multiples of the period.
+- sin⁻¹ gives only [−90°, 90°] and cos⁻¹ only [0°, 180°]. Use symmetry for the rest.
+> Solve 2 sin²x − sin x − 1 = 0 on [0, 2π). => (2 sin x + 1)(sin x − 1) = 0. sin x = 1: x = π/2. sin x = −½: x = 7π/6, 11π/6. So **π/2, 7π/6, 11π/6**.
+~ identity = an equation that is true for every allowed value
+~ double-angle formula = a formula for a trig function of 2θ
+? sin²θ + cos²θ equals… | 1 | 0 | tan²θ | 2 :: Pythagoras on the unit circle.
+? Simplify (1 − cos²x)/sin x. | sin x | cos x | tan x | 1 :: 1 − cos²x = sin²x.
+! Solve cos x = −½ on [0°, 360°). | 120° and 240° | 60° and 300° | 120° only | 150° and 210° :: Reference angle 60° in quadrants II and III.
+! sin θ = 3/5 in quadrant I. What is sin 2θ? | 24/25 | 6/5 | 12/25 | 7/25 :: 2 × 3/5 × 4/5.
+! Which is sin 75° exactly? | (√6 + √2)/4 | (√6 − √2)/4 | √3/2 | (√3 + 1)/2 :: sin(45° + 30°).
+## Any triangle | front | {"params":{"angle":110},"layers":{"triangle":true,"sine":false,"cosine":false,"helix":false}}
+^ I can use the laws of sines and cosines and the area formula.
+. At 110° the triangle has an obtuse angle. The cosine is negative there, and that is just what the law of cosines needs.
+- **Law of sines**: a/sin A = b/sin B = c/sin C. Use with ASA, AAS and SSA.
+- **Law of cosines**: c² = a² + b² − 2ab cos C. Use with SAS and SSS. When C = 90° it becomes the Pythagorean theorem.
+- **Area** = ½ab sin C.
+- **SSA is ambiguous**: there may be 0, 1 or 2 triangles. Check if 180° − B also works.
+> Two sides are 7 and 10 with an angle of 60° between them. Find the third side and the area. => c² = 49 + 100 − 2(70)(½) = 79, so c = **8.89**. Area = ½ × 70 × sin 60° = **30.3**.
+~ law of sines = the ratio of a side to the sine of its opposite angle is constant
+~ law of cosines = c² = a² + b² − 2ab cos C
+~ ambiguous case = SSA, which can give two different triangles
+? You know two sides and the angle between them. Which should you use first? | Law of cosines | Law of sines | SOH-CAH-TOA | None works :: SAS.
+? Which information may give two triangles? | SSA | SAS | SSS | ASA :: The ambiguous case.
+!n In triangle ABC, A = 30°, B = 45° and a = 10. Find b. | 14.14 | units | 0.05 :: 10 sin 45° ÷ sin 30°.
+!n Sides 5 and 8 meet at a 30° angle. What is the area? | 10 | square units | 0 :: ½ × 5 × 8 × ½.
+!n A triangle has sides 3, 5 and 7. Find the largest angle in degrees. | 120 | ° | 0.1 :: cos C = (9 + 25 − 49)/30 = −½.

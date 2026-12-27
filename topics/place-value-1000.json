@@ -1,0 +1,367 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "place-value-1000",
+ "title": "Numbers to 1,000",
+ "subject": "Math",
+ "grade": "elementary",
+ "level": "grade-2",
+ "scene": "place-value",
+ "summary": "Build numbers from hundreds, tens and ones, then compare them.",
+ "standards": [
+  "CCSS 2.NBT.A.1",
+  "CCSS 2.NBT.A.4"
+ ],
+ "chapters": [
+  {
+   "id": "hundreds-tens-and-ones",
+   "title": "Hundreds, tens and ones",
+   "goal": "I can say what each digit in a number is worth.",
+   "activity": {
+    "text": "A flat square is 100. A stick is 10. A small cube is 1. Slide the number and watch the pieces change.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "n": 124
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Build the number with 3 hundreds, 5 tens and 2 ones.",
+     "goal": {
+      "param": "n",
+      "op": "==",
+      "value": 352.0
+     },
+     "watch": "words",
+     "hold": 0.6,
+     "hints": [
+      "Hundreds come first.",
+      "Write 3, then 5, then 2."
+     ],
+     "success": "3 hundreds, 5 tens and 2 ones make 352."
+    }
+   },
+   "notes": [
+    "We build numbers from **hundreds**, **tens** and **ones**.",
+    "10 ones make 1 ten. 10 tens make 1 hundred. 10 hundreds make 1 thousand.",
+    "The place of a **digit** tells its value. In 462, the 4 means 400, the 6 means 60 and the 2 means 2.",
+    "A **0** holds an empty place. 305 has no tens."
+   ],
+   "example": {
+    "q": "What is the value of the 7 in 274?",
+    "a": "It is in the tens place. 7 tens = **70**."
+   },
+   "words": [
+    [
+     "digit",
+     "one of the symbols 0 to 9"
+    ],
+    [
+     "place value",
+     "what a digit is worth because of where it is"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the value of the 5 in 538?",
+     "number": 500.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "5 × 100 = 500"
+    },
+    {
+     "q": "How many tens are in 806?",
+     "options": [
+      "0",
+      "8",
+      "6",
+      "80"
+     ],
+     "why": "The middle digit is 0 (in the tens place)."
+    }
+   ],
+   "test": [
+    {
+     "q": "What number is 6 hundreds, 0 tens and 9 ones?",
+     "number": 609.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "600 + 9 = 609"
+    },
+    {
+     "q": "What is the value of the 4 in 941?",
+     "number": 40.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "4 × 10 = 40"
+    },
+    {
+     "q": "10 tens are the same as…",
+     "options": [
+      "1 hundred",
+      "1 ten",
+      "1 thousand",
+      "10 ones"
+     ],
+     "why": "Ten sticks make one flat."
+    }
+   ]
+  },
+  {
+   "id": "reading-and-writing-numbers",
+   "title": "Reading and writing numbers",
+   "goal": "I can write a number in three ways.",
+   "activity": {
+    "text": "Read the number out loud as you slide. Say the hundreds first.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "n": 248
+     }
+    }
+   },
+   "notes": [
+    "**Digits**: 248.",
+    "**Words**: two hundred forty-eight.",
+    "**Expanded form**: 200 + 40 + 8.",
+    "Careful: four hundred six is 406, not 46 or 4006."
+   ],
+   "example": {
+    "q": "Write 517 in expanded form.",
+    "a": "5 hundreds, 1 ten, 7 ones. **500 + 10 + 7**."
+   },
+   "words": [
+    [
+     "expanded form",
+     "a number written as hundreds + tens + ones"
+    ],
+    [
+     "word form",
+     "a number written in words"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Write in digits: three hundred twenty.",
+     "number": 320.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "300 + 20 = 320"
+    },
+    {
+     "q": "Which is 700 + 5?",
+     "options": [
+      "705",
+      "75",
+      "750",
+      "7005"
+     ],
+     "why": "No tens, so a zero goes in the middle."
+    }
+   ],
+   "test": [
+    {
+     "q": "Write in digits: nine hundred fourteen.",
+     "number": 914.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "900 + 14 = 914"
+    },
+    {
+     "q": "What number is 800 + 30 + 6?",
+     "number": 836.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "800 + 30 + 6 = 836"
+    },
+    {
+     "q": "Which is 260 in words?",
+     "options": [
+      "Two hundred sixty",
+      "Twenty-six",
+      "Two hundred six",
+      "Two thousand sixty"
+     ],
+     "why": "2 hundreds and 6 tens."
+    }
+   ]
+  },
+  {
+   "id": "counting-by-5s-10s-and-100s",
+   "title": "Counting by 5s, 10s and 100s",
+   "goal": "I can skip-count and find 10 or 100 more or less.",
+   "activity": {
+    "text": "Start at 170. Add one stick at a time: 180, 190, then 200. Ten sticks turned into a flat.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "n": 170
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make the number that is 100 more than 170.",
+     "goal": {
+      "param": "n",
+      "op": "==",
+      "value": 270.0
+     },
+     "watch": "words",
+     "hold": 0.6,
+     "hints": [
+      "Only the hundreds change.",
+      "Add one flat."
+     ],
+     "success": "270 is 100 more than 170."
+    }
+   },
+   "notes": [
+    "**10 more** changes the tens. 10 more than 342 is 352.",
+    "**100 more** changes the hundreds. 100 more than 342 is 442.",
+    "Crossing a hundred: 10 more than 295 is 305.",
+    "Counting by 5s ends in 0 or 5: 85, 90, 95, 100, 105."
+   ],
+   "example": {
+    "q": "What is 10 less than 403?",
+    "a": "403 is 40 tens and 3 ones. Take one ten away: 39 tens and 3 ones = **393**."
+   },
+   "words": [
+    [
+     "skip-count",
+     "count by a number bigger than 1"
+    ],
+    [
+     "ten more",
+     "add one ten"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 10 more than 458?",
+     "number": 468.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "458 + 10 = 468"
+    },
+    {
+     "q": "What comes next: 235, 240, 245, …?",
+     "number": 250.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "245 + 5 = 250"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 100 less than 731?",
+     "number": 631.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "731 − 100 = 631"
+    },
+    {
+     "q": "What is 10 more than 596?",
+     "number": 606.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "596 + 10 = 606"
+    },
+    {
+     "q": "Which list counts by 100s?",
+     "options": [
+      "150, 250, 350",
+      "150, 160, 170",
+      "150, 155, 160",
+      "150, 151, 152"
+     ],
+     "why": "Only the hundreds digit changes."
+    }
+   ]
+  },
+  {
+   "id": "comparing-numbers",
+   "title": "Comparing numbers",
+   "goal": "I can use > , < and = with three-digit numbers.",
+   "activity": {
+    "text": "Build 365, then 356. Which one has more sticks?",
+    "camera": "front",
+    "set": {
+     "params": {
+      "n": 365
+     }
+    }
+   },
+   "notes": [
+    "Look at the **hundreds** first. The bigger hundreds digit wins.",
+    "If they are the same, look at the **tens**, then the **ones**.",
+    "**>** means greater than. **<** means less than. The open side faces the bigger number."
+   ],
+   "example": {
+    "q": "Compare 429 and 492.",
+    "a": "Hundreds are the same, 4. Tens: 2 is less than 9. So **429 < 492**."
+   },
+   "words": [
+    [
+     "greater than",
+     "bigger, written >"
+    ],
+    [
+     "less than",
+     "smaller, written <"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is true?",
+     "options": [
+      "512 > 498",
+      "498 > 512",
+      "512 < 498",
+      "512 = 498"
+     ],
+     "why": "5 hundreds is more than 4 hundreds."
+    },
+    {
+     "q": "Which number is the smallest?",
+     "options": [
+      "307",
+      "370",
+      "703",
+      "730"
+     ],
+     "why": "3 hundreds and 0 tens is least."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which sign goes here? 640 ___ 604",
+     "options": [
+      ">",
+      "<",
+      "=",
+      "+"
+     ],
+     "why": "Same hundreds, but 4 tens is more than 0 tens."
+    },
+    {
+     "q": "Which list goes from smallest to biggest?",
+     "options": [
+      "189, 198, 819",
+      "198, 189, 819",
+      "819, 198, 189",
+      "189, 819, 198"
+     ],
+     "why": "Check hundreds, then tens."
+    },
+    {
+     "q": "What is the biggest number you can make with 2, 9 and 5?",
+     "number": 952.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "900 + 50 + 2 = 952"
+    }
+   ]
+  }
+ ]
+}

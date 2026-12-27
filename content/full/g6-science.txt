@@ -1,0 +1,422 @@
+@g6 Cells and body systems | From one tiny cell to a whole working body.
+#
+^ I can state the cell theory.
+. Look at the cell surface, then inside. Every living thing is built from units like this. | {"params":{"kind":0},"layers":{"surface":true,"inside":true}}
+- **Cell theory**: 1 All living things are made of one or more cells. 2 The cell is the basic unit of life. 3 Cells come only from other cells.
+- **Robert Hooke** named cells in 1665 after looking at cork. **Leeuwenhoek** first saw living ones.
+- **Unicellular**: one cell (bacteria, amoeba). **Multicellular**: many (you have about 30 trillion).
+- **Prokaryotes** (bacteria) have no nucleus. **Eukaryotes** (plants, animals, fungi) do.
+> Is a virus alive by cell theory? => It has **no cells** and cannot copy itself alone, so most scientists say **no**.
+~ cell theory = the idea that all life is made of cells that come from cells
+~ prokaryote = a cell without a nucleus
+~ eukaryote = a cell with a nucleus
+? Where do new cells come from? | Existing cells | Dust | Water | Air :: Cells divide.
+? Which is unicellular? | A bacterium | A moss | An ant | A mushroom :: One cell does it all.
+! Who first used the word *cell*? | Robert Hooke | Charles Darwin | Isaac Newton | Marie Curie :: The cork looked like small rooms.
+! A cell has no nucleus. It is from a | bacterium | maple | dog | yeast :: It is a prokaryote.
+! Which is not part of cell theory? | All cells have chlorophyll | Cells come from cells | All living things have cells | Cells are the basic unit of life :: Only some plant cells and algae do.
+#
+^ I can name cell parts and their jobs.
+. Switch to the plant cell. Look for the wall, the green chloroplasts and the big vacuole. | {"params":{"kind":1},"layers":{"inside":true}}
+- **Nucleus**: holds DNA, controls the cell. **Mitochondria**: release energy from food. **Ribosomes**: make proteins. **Cell membrane**: controls what goes in and out. **Cytoplasm**: jelly. **ER** and **Golgi**: make, pack and ship.
+- **Plants also have**: a **cell wall** (support), **chloroplasts** (make sugar with light), one **large vacuole** (water).
+- Structure fits function: muscle cells have **many mitochondria**.
+> A cell has a wall and chloroplasts. What is it from? => A **plant** (or alga).
+~ organelle = a cell part with its own job
+~ mitochondrion = the part that releases energy from food
+~ chloroplast = the part where plants make sugar
+? Which part controls what enters the cell? | Cell membrane | Nucleus | Ribosome | Vacuole :: Like a gate.
+? Which is found in plants but not animals? | Cell wall | Nucleus | Mitochondria | Membrane :: It keeps plants stiff.
+! Which part releases energy from food? | Mitochondria | Golgi | Nucleus | Vacuole :: Both plant and animal cells have them.
+! Why does a plant wilt? | Its vacuoles lose water | It loses its nucleus | It gets a wall | It has no DNA :: Water pressure holds it up.
+! Ribosomes make | proteins | light | water | walls :: They follow instructions from DNA.
+#
+^ I can explain tissues, organs and systems.
+. One cell cannot do much alone. Picture many of these joined as one tissue. | {"params":{"kind":0}}
+- **Cells → tissues → organs → organ systems → organism.**
+- **Tissue**: like cells doing one job. Four kinds in animals: **muscle, nerve, connective, epithelial** (covering).
+- **Organ**: different tissues together. The stomach has muscle, lining and nerves.
+- Plants: roots, stems, leaves are organs.
+> Order: heart, muscle cell, circulatory system, heart muscle. => **Cell → heart muscle (tissue) → heart (organ) → system.**
+~ tissue = a group of similar cells doing one job
+~ organ = tissues working together on a job
+? Which is an organ? | Lung | Red blood cell | Muscle tissue | Digestive system :: Made of several tissues.
+? Skin's outer layer is which tissue? | Epithelial | Nerve | Muscle | Bone :: It covers.
+! Which is the largest level here? | Organ system | Organ | Tissue | Cell :: Then the whole organism.
+! A leaf is a plant | organ | cell | tissue | system :: It has several tissues.
+! Which tissue carries signals? | Nerve | Muscle | Epithelial | Fat :: Fast messages.
+#
+^ I can explain how systems work together.
+. Every cell in the body needs oxygen and food delivered to it. Look at the mitochondria that use them. | {"params":{"kind":0},"layers":{"inside":true}}
+- No system works alone. **Digestive** gets food, **respiratory** gets oxygen, **circulatory** delivers, **excretory** removes waste, **nervous** and **endocrine** (hormones) control.
+- **Homeostasis**: keeping the inside steady. Too hot → sweat. Too cold → shiver.
+- When one fails, others suffer.
+- Use evidence: after running, heart rate **and** breathing go up together.
+> Why does your heart beat faster when you run? => Muscles need more **oxygen and sugar**, brought by blood.
+~ homeostasis = keeping conditions inside the body steady
+? Sweating is an example of | homeostasis | digestion | growth | infection :: It cools you.
+? Which two systems supply cells with oxygen? | Respiratory and circulatory | Digestive and skeletal | Muscular and excretory | Nervous and digestive :: Take in and deliver.
+! Which system removes waste from the blood? | Excretory | Skeletal | Nervous | Muscular :: The kidneys.
+! If the lungs work badly, which others suffer? | All of them | None | Only bones | Only skin :: Every cell needs oxygen.
+! Hormones are sent by the | endocrine system | skeletal system | digestive tube | skin :: Glands release them into blood.
+@g6 Thermal energy | Where heat goes and how to steer it.
+#
+^ I can tell temperature from heat.
+. Raise the temperature and watch the speed of the particles. | {"params":{"temp":80,"space":80}}
+- **Temperature**: the **average** kinetic energy of the particles. **Thermal energy**: the **total** energy of all of them. **Heat**: energy **moving** from hot to cold.
+- A bathtub of warm water has more thermal energy than a cup of boiling water, because it has far more particles.
+- Heat flows until both are the same: **thermal equilibrium**.
+- "Cold" does not flow in. Heat flows **out**.
+> Ice cools your drink. What moves? => **Heat moves from the drink to the ice.**
+~ temperature = the average energy of motion of particles
+~ thermal energy = the total energy of all the particles
+~ heat = thermal energy that moves from hot to cold
+? Heat always flows from | hot to cold | cold to hot | big to small | up to down :: Until they match.
+? What does temperature measure? | Average particle energy | Total mass | Color | Number of particles :: How fast on average.
+! Which has more thermal energy? | A lake at 20°C | A cup at 90°C | A drop at 100°C | A spoon at 50°C :: It has vastly more particles.
+! Two objects at the same temperature touch. What happens? | No net heat flow | One gets hotter | Both freeze | Heat flows up :: They are in equilibrium.
+! When you hold a cold can, your hand feels cold because | heat leaves your hand | cold enters your hand | the can is wet | metal makes cold :: Energy goes to the can.
+#
+^ I can explain conduction, convection and radiation.
+. Watch hot, fast particles bump slower ones. That is conduction. | {"params":{"temp":120,"space":50}}
+- **Conduction**: by **touch**, particle to particle. Best in metals.
+- **Convection**: by **flow** in liquids and gases. Warm fluid is less dense, so it rises; cool fluid sinks.
+- **Radiation**: by **waves**; needs no matter. That is how the Sun warms Earth.
+- A campfire does all three: a poker gets hot, smoke rises, your face feels warm.
+> Which way does heat travel through the pan, through the soup, and from the broiler? => **Conduction, convection, radiation.**
+~ conduction = heat passed by touch
+~ convection = heat carried by moving liquid or gas
+~ radiation = heat carried by waves
+? How does the Sun's heat reach Earth? | Radiation | Conduction | Convection | Wind :: Space is almost empty.
+? A metal spoon in hot tea gets hot by | conduction | convection | radiation | evaporation :: Touch.
+! Why is the upstairs often warmer? | Warm air rises | It is nearer the Sun | Walls are thin | Cold air rises :: Convection.
+! Which can happen in empty space? | Radiation | Conduction | Convection | All three :: Waves need no matter.
+! Sea breezes and boiling soup both show | convection | conduction | radiation | insulation :: Fluids in motion.
+#
+^ I can choose insulators and conductors.
+. Spread the particles out. In a gas they touch less, so heat passes more slowly. | {"params":{"temp":40,"space":100}}
+- **Conductor**: heat moves fast (copper, aluminum). **Insulator**: slow (wood, foam, wool, **trapped air**).
+- Metal and wood in one room are at the **same temperature**. Metal feels colder because it takes heat from your hand faster.
+- Insulators work both ways: a thermos keeps hot things hot **and** cold things cold.
+- **Shiny** surfaces reflect radiation. **Dark** ones absorb it.
+> Will a wool coat keep a snowman from melting? => It will melt **more slowly**. Wool slows heat going in.
+~ conductor = a material that lets heat pass easily
+~ insulator = a material that slows heat
+? Which is the best insulator? | Foam | Copper | Steel | Water :: Full of trapped air.
+? Why do birds fluff their feathers in winter? | To trap air | To look big only | To fly | To cool off :: Air is a good insulator.
+! Why does tile feel colder than a rug in the same room? | It conducts heat away faster | It is colder | It is wet | It is lower :: Same temperature.
+! Why are pot handles plastic or wood? | They conduct poorly | They are pretty | They are heavy | They melt :: So you do not get burned.
+! A shiny emergency blanket reduces heat loss by | reflecting radiation | conduction | making heat | adding water :: Like a mirror for heat.
+#
+^ I can design and test a thermal device.
+. Lower the temperature and imagine keeping it there. What would you put around it? | {"params":{"temp":5,"space":60}}
+- **Define**: criteria (what success means) and constraints (limits). **Research. Build. Test. Improve.**
+- **Fair test**: change one thing. Same amount of water, same start temperature, same time. Have a **control** (no insulation).
+- Block all three ways: foam (conduction), **lid** (convection), foil (radiation).
+- Compare **temperature change**, not only the end temperature.
+> Cup A falls 80 → 62°C. Cup B falls 80 → 48°C. Which is better? => A lost **18**, B lost 32. **A.**
+~ criteria = what a design must do
+~ constraint = a limit on a design
+?n Water cools from 85°C to 67°C. How many degrees did it lose? | 18 | °C | 0 :: 85 − 67 = 18
+? What does a lid mostly stop? | Convection and evaporation | Gravity | Radiation from the Sun | Conduction in the table :: Warm air and steam stay in.
+! In testing cups, what should be the same? | Amount of water | The insulation | The results | The design :: Change only the insulation.
+! Why include a bare cup? | It is the control | To waste water | To look nice | To drink :: You compare with it.
+!n Cup A lost 12°C and cup B lost 30°C in the same time. How many more degrees did B lose? | 18 | °C | 0 :: 30 − 12 = 18
+@g6 Weather | Read the sky and the map, and know what comes next.
+#
+^ I can explain air masses and fronts.
+- An **air mass** is a huge body of air with even temperature and humidity: **maritime** (wet), **continental** (dry), **polar** (cold), **tropical** (warm).
+- A **front** is where two meet. **Cold front**: cold air pushes under warm; quick, heavy storms, then cooler. **Warm front**: warm slides over cold; long, steady rain, then warmer. **Stationary**: days of rain. **Occluded**: a cold front catches a warm one.
+- On maps: cold = **blue triangles**, warm = **red half circles**.
+> The map shows blue triangles moving toward you. What is coming? => **Storms, then cooler, drier air.**
+~ air mass = a large body of air with the same temperature and humidity
+~ front = the boundary between two air masses
+? Which air mass forms over a warm ocean? | Maritime tropical | Continental polar | Continental tropical | Maritime polar :: Wet and warm.
+? Red half circles show a | warm front | cold front | high | hurricane :: They point where it moves.
+! Which brings short, heavy storms? | Cold front | Warm front | High pressure | Dry air mass :: Warm air is lifted fast.
+! Why does warm air rise over cold air at a front? | It is less dense | It is heavier | It is wetter always | Wind pushes down :: Light floats.
+! A front that hardly moves is | stationary | cold | warm | polar :: Rain can last for days.
+#
+^ I can link pressure and wind.
+- **Air pressure**: the weight of air above you, measured with a **barometer** in millibars.
+- **Wind** blows from **high** to **low** pressure. A bigger difference makes stronger wind.
+- **High**: air sinks, clear skies. **Low**: air rises, clouds and storms.
+- Earth's spin bends wind (**Coriolis effect**). In the Northern Hemisphere, lows turn **counterclockwise**.
+- **Sea breeze**: by day land heats faster, so wind blows in from the sea. At night it reverses.
+> The barometer falls quickly. What do you expect? => **Stormy weather** as a low comes in.
+~ air pressure = the push of the air's weight
+~ barometer = a tool that measures air pressure
+? Wind moves from | high to low pressure | low to high pressure | cold to hot always | sea to land always :: Air spreads out.
+? High pressure usually means | fair weather | storms | snow | fog :: Sinking air dries out.
+! On a hot day at the beach, wind blows | from sea to land | from land to sea | straight up only | nowhere :: Cooler sea air moves in.
+! Isobars close together on a map show | strong wind | no wind | heat | snow :: Pressure changes fast.
+! What curves winds on a turning Earth? | The Coriolis effect | Gravity | The Moon | Mountains only :: To the right in the north.
+#
+^ I can explain humidity and clouds.
+- **Relative humidity**: how full the air is with water vapor, as a percent. Warm air can hold **more**.
+- **Dew point**: the temperature where it is full (100%) and water condenses.
+- Clouds: **cirrus** (high, wispy, ice), **cumulus** (puffy), **stratus** (low sheet), **nimbus** = rain. **Cumulonimbus** = thunderstorm.
+- They form when air **rises, cools** and condenses on dust.
+> Air is at 20°C and the dew point is 19°C. What is likely tonight? => **Fog or dew**, since it only has to cool one degree.
+~ relative humidity = how full of water vapor the air is, in percent
+~ dew point = the temperature at which water vapor starts to condense
+? What is relative humidity at the dew point? | 100% | 0% | 50% | 10% :: The air is full.
+? Which cloud brings thunder? | Cumulonimbus | Cirrus | Stratus | Fair-weather cumulus :: Tall and dark.
+! Why do clouds form when air rises? | It cools | It heats | It dries | It sinks :: Cooler air holds less vapor.
+! Cirrus clouds are made of | ice crystals | dust only | smoke | big drops :: They are very high.
+! A low gray sheet that covers the sky is | stratus | cumulus | cirrus | nimbus only :: It may drizzle.
+#
+^ I can use data to forecast.
+- Tools: **thermometer, barometer, anemometer** (wind speed), **hygrometer** (humidity), **rain gauge**, **radar** (rain), **satellites**, **weather balloons**.
+- **Computer models** use laws of physics and millions of readings.
+- In the U.S. weather usually moves **west to east**.
+- Forecasts for 1–3 days are good. Past about 10 days they are weak, because small errors **grow**.
+- *30% chance of rain*: in days like this, it rains here 3 times in 10.
+> A storm is 300 miles west, moving 50 mph toward you. When will it arrive? => 300 ÷ 50 = **6 hours**
+~ forecast = a prediction of weather
+~ model = a computer program that predicts how the air will move
+? What does an anemometer measure? | Wind speed | Pressure | Rain | Heat :: The cups spin.
+?n A front is 240 miles away and moves 40 miles an hour. In how many hours will it arrive? | 6 | h | 0 :: 240 ÷ 40 = 6
+! Which shows where rain is falling now? | Radar | A thermometer | A barometer | A calendar :: It bounces waves off drops.
+! Why are 14-day forecasts poor? | Small errors grow with time | No one tries | Air stops | Satellites sleep :: Weather is chaotic.
+! Pressure is falling, humidity is rising and wind is picking up. Predict | rain | clear sky | no change | drought :: Signs of a low.
+@g6 Climate and climate change | Why places differ, and what is changing.
+#
+^ I can explain how latitude and altitude set climate.
+. Turn the globe. Light strikes the equator straight on, but the poles at a slant. | {"layers":{"lines":true}}
+- **Latitude**: near the equator sunlight is **direct**, so it is hot. Near the poles it is **spread out**, so it is cold.
+- **Altitude**: about **6.5°C cooler** for every 1,000 m up. That is why there is snow on Kilimanjaro, near the equator.
+- Also: distance from the sea, winds, mountains (**rain shadow**).
+- **Zones**: tropical, dry, temperate, continental, polar.
+> Sea level is 25°C. What is it at 2,000 m? => 25 − 2 × 6.5 = **12°C**
+~ latitude = distance north or south of the equator
+~ altitude = height above sea level
+? Why is it hot at the equator? | Sunlight hits it most directly | It is closest to the Moon | It has no wind | It is highest :: Energy is packed in a small area.
+?n It is 30°C at sea level. At 6.5°C cooler for each 1,000 m, what is it at 4,000 m? | 4 | °C | 0 :: 30 − 4 × 6.5 = 4
+! Which place is likely coldest? | 80° N | 10° N | 30° S | the equator :: Closest to a pole.
+! A mountain at the equator can have snow because of | altitude | latitude | oceans | volcanoes :: Higher is colder.
+! The dry side of a mountain range is in a | rain shadow | front | tide | season :: The air has dropped its rain.
+#
+^ I can explain the ocean's role in climate.
+. Compare coasts and inland areas as you spin the globe. | {}
+- Water heats and cools **slowly** (high specific heat), so coasts are **mild**.
+- **Surface currents** are driven by wind and spread heat. The **Gulf Stream** warms Europe.
+- **Deep currents** are driven by cold, salty, dense water sinking. The whole loop is the **global conveyor belt**.
+- **El Niño**: warm water in the Pacific shifts weather around the world.
+> London is farther north than Montreal, but has milder winters. Why? => Warm water carried by the **Gulf Stream**.
+~ surface current = a wind-driven flow at the ocean's top
+~ El Niño = a warming of the Pacific that shifts weather worldwide
+? What mainly drives surface currents? | Wind | Fish | Earthquakes | Moonlight :: It drags the water.
+? Why does deep water sink near the poles? | It is cold and salty, so dense | It is warm | It is fresh | It is blue :: Dense water goes down.
+! Which city has the smallest yearly change in temperature? | One on the coast | One in mid-continent | One in a desert | One on the plains :: The sea evens it out.
+! El Niño begins in the | Pacific Ocean | Atlantic | Arctic | Indian Ocean only :: Near the equator.
+! If the Gulf Stream slowed, Europe would likely get | cooler | hotter | saltier | drier only :: Less heat would arrive.
+#
+^ I can explain the greenhouse effect.
+. Sunlight reaches the surface, and heat tries to leave. Gases hold some of it back. | {}
+- Sunlight passes through the air and warms the ground. The ground gives off **infrared** (heat). **Greenhouse gases** absorb some and send part back.
+- Gases: **water vapor, carbon dioxide, methane, nitrous oxide**.
+- Without it Earth would average about **−18°C**. With it, about **15°C**. So it is natural and needed; **too much** is the problem.
+- It is **not** the ozone hole.
+> How is Venus so hot? => A thick **carbon dioxide** atmosphere traps heat: about 465°C.
+~ greenhouse effect = the warming caused by gases that hold heat
+~ greenhouse gas = a gas that absorbs heat, such as carbon dioxide
+? Which is a greenhouse gas? | Methane | Nitrogen | Oxygen | Argon :: So are water vapor and CO2.
+?n Without the greenhouse effect Earth would be −18°C on average. With it, 15°C. How many degrees warmer is that? | 33 | °C | 0 :: 15 + 18 = 33
+! What do greenhouse gases absorb? | Infrared heat from the ground | Rain | Sound | Moonlight only :: And send some back.
+! Is the greenhouse effect natural? | Yes, but people are making it stronger | No, it is fake | No, only from cars | Yes, and it never changes :: More gas traps more heat.
+! Which planet shows a runaway greenhouse effect? | Venus | Mars | Mercury | Neptune :: Hotter than Mercury.
+#
+^ I can use evidence about today's climate change.
+. Think of ice at the poles and low coasts as you turn the globe. | {}
+- **Evidence**: Earth is more than **1°C** (about 2°F) warmer than in the late 1800s; seas are up about **20 cm**; ice sheets and glaciers shrink; seasons shift.
+- **Carbon dioxide** rose from about **280** to over **420** parts per million since 1750. **Ice cores** show it is the highest in at least 800,000 years.
+- **Cause**: mainly burning **fossil fuels**, plus cutting forests and farming. The Sun has not gotten brighter in that time.
+- **Solutions**: cut emissions (wind, solar, efficiency), protect forests, adapt.
+> How do scientists know CO2 levels from long ago? => **Bubbles of old air** in ice cores.
+~ fossil fuel = coal, oil or gas formed from ancient life
+~ ice core = a long tube of ice that holds a record of past air
+? What is the main cause of warming since 1950? | Burning fossil fuels | Volcanoes | The Sun | Earth's core :: It adds CO2.
+? What do ice cores contain? | Bubbles of ancient air | Oil | Fish | Gold :: We can measure the CO2.
+!n CO2 rose from 280 to 420 parts per million. What percent increase is that? | 50 | % | 0 :: (420 − 280) ÷ 280 × 100 = 50
+! A cold week in January shows that climate change is | not disproved; weather is not climate | false | over | worse :: Climate is the long-term pattern.
+! Which cuts emissions? | Solar power | More coal plants | Clearing forest | Leaving engines on :: No burning.
+@g6 Water cycle | The loop that sunlight and gravity keep turning.
+#
+^ I can explain evaporation and transpiration.
+- **Evaporation**: surface water turns to vapor. **Transpiration**: plants release vapor through leaf openings (**stomata**). Together: **evapotranspiration**. **Sublimation**: ice straight to vapor.
+- Faster when it is **hot, dry, windy**, and with more **surface area**.
+- Salt is left behind, so rain is **fresh**.
+- A large oak can release about 40,000 gallons a year.
+> Why does a puddle dry faster than a bucket with the same water? => It has more **surface area**.
+~ transpiration = water vapor given off by plants
+~ sublimation = a solid turning straight into a gas
+~ stomata = tiny openings in leaves
+? Which day dries laundry fastest? | Hot, dry and windy | Cool and humid | Foggy | Cold and still :: All three speed evaporation.
+? Water vapor leaves a plant mostly through | leaves | roots | flowers | bark :: Through stomata.
+! Why is rain not salty? | Salt stays behind when water evaporates | Clouds filter it | Fish eat it | The Sun burns it :: Only water rises.
+! Snow shrinks on a cold sunny day without melting. This is | sublimation | condensation | runoff | transpiration :: Solid to gas.
+! Cutting a rain forest reduces local rain because there is less | transpiration | gravity | salt | wind always :: Trees feed the clouds.
+#
+^ I can explain condensation and precipitation.
+- Air rises and **cools**. Vapor **condenses** on tiny **dust or salt** bits (condensation nuclei) into droplets.
+- They bump, join and grow. When too heavy they fall: **rain, snow, sleet, hail, freezing rain**.
+- **Snow** forms as crystals. **Sleet** is rain that freezes on the way down. **Hail** grows in layers in thunderstorms.
+- It takes about a million cloud droplets to make one raindrop.
+> You cut a hailstone and see rings. Why? => Winds **tossed it up again and again**, and each trip added ice.
+~ condensation nuclei = tiny bits that water condenses on
+~ precipitation = water falling from clouds
+? What must vapor have to make droplets? | Something to condense on | Salt water | Light | Sound :: Dust or salt.
+? Rain that freezes before it lands is | sleet | snow | hail | dew :: Small ice pellets.
+! Where does hail form? | In thunderstorms | In fog | On lakes | Underground :: Strong updrafts.
+! Why do cloud droplets stay up? | They are tiny, and rising air holds them | They have no mass | They are hot | They are gas :: Until they grow.
+! Water on the inside of a cold window is | condensation | evaporation | runoff | infiltration :: Room vapor cools on the glass.
+#
+^ I can explain groundwater.
+- Rain that lands either **runs off**, **evaporates** or **infiltrates** (soaks in).
+- **Permeable** ground (sand, gravel) lets water through. **Impermeable** (clay, pavement) does not.
+- Below the **water table**, all gaps are full. An **aquifer** stores it.
+- A **watershed** is all the land that drains to one river.
+- Pumping faster than rain refills lowers the table. The ground can even sink. Pollution can seep in and stay for years.
+> A town paves a field. What happens after storms? => More **runoff**, more floods, less groundwater.
+~ water table = the top of the zone where the ground is full of water
+~ permeable = lets water pass through
+~ watershed = the land that drains to one body of water
+? Which lets water soak in best? | Gravel | Clay | Asphalt | Glass :: Big gaps.
+? All the land that drains to a river is its | watershed | aquifer | delta | table :: Also called a basin.
+! What happens to a well if the water table drops below it? | It runs dry | It overflows | It turns salty at once | Nothing :: It no longer reaches water.
+! Oil spilled on a hill can reach a river far away because of the | watershed | Moon | ozone | tide :: It flows downhill.
+! More pavement means more | runoff | groundwater | evaporation from soil | springs :: It cannot soak in.
+#
+^ I can explain what powers the cycle.
+- **The Sun** supplies energy for evaporation and wind. **Gravity** pulls down rain, rivers and groundwater.
+- Evaporating water **stores** energy; condensing **releases** it. That is what powers hurricanes.
+- Total water stays about the same. It moves between **reservoirs**: oceans, ice, ground, lakes, air, life.
+- Water stays about **9 days** in the air, but thousands of years in deep ice.
+> Take away the Sun. What would stop first? => **Evaporation**, then clouds and rain. Water would freeze.
+~ reservoir = a place where water is stored
+? What pulls water down through the cycle? | Gravity | Sunlight | Salt | Plants :: Always downhill.
+? What powers a hurricane? | Heat released as vapor condenses | The Moon | Cold water | Wind farms :: From warm seas.
+! Where is most of Earth's water stored? | Oceans | Ice | Lakes | Air :: About 97%.
+! The amount of water on Earth is | about constant | growing fast | nearly gone | doubled each year :: It is recycled.
+! The first cause of wind and evaporation is | the Sun | the core | gravity | tides :: Uneven heating.
+@g6 Growth and reproduction | How living things make more of themselves and grow up.
+#
+^ I can compare sexual and asexual reproduction.
+- **Asexual**: one parent, offspring are **clones** (same genes). Fast. Examples: bacteria split (**binary fission**), hydra **bud**, starfish **regenerate**, strawberries send **runners**.
+- **Sexual**: two parents, an **egg** and **sperm** join (**fertilization**). Offspring get half their genes from each, so they **vary**.
+- Variation helps some survive when conditions change.
+> A disease kills one banana plant in a field of clones. What then? => It can kill **all**: they have the same weakness.
+~ asexual reproduction = one parent making identical offspring
+~ sexual reproduction = two parents each giving half the genes
+~ fertilization = when sperm and egg join
+? Which gives identical offspring? | Asexual | Sexual | Both | Neither :: Clones.
+? A strawberry runner is an example of | asexual reproduction | fertilization | pollination | mating :: One plant.
+! What is the main benefit of sexual reproduction? | Variety | Speed | One parent | Less energy :: Some may survive a change.
+! One cell splits into two every 20 minutes. After 1 hour one cell becomes | 8 | 6 | 3 | 4 :: Doubles three times.
+! What fraction of a child's genes comes from each parent? | One half | One quarter | All | None :: One set from each.
+#
+^ I can explain how behavior helps animals reproduce.
+- **Courtship**: songs, dances, bright colors (peacocks, frogs) attract a mate.
+- **Nests**, guarding and feeding help young live.
+- **Herding** and schooling protect the young.
+- Two plans: **many** young with little care (fish, frogs), or **few** with much care (elephants, humans).
+- Some behavior is **innate** (inborn) and some is **learned**.
+> A cod lays millions of eggs. An elephant has one calf. Why do both plans work? => Few cod live, but **enough** do. The elephant puts **years of care** into one.
+~ courtship = behavior that attracts a mate
+~ innate = inborn, not learned
+? Why does a peacock show its tail? | To attract a mate | To fly | To keep warm | To hide :: Females choose.
+? A spider spins a web without being taught. This is | innate | learned | courtship | a mistake :: Instinct.
+! Which animal likely gives the most care to each young one? | Elephant | Cod | Frog | Oyster :: It has few.
+! How do bright male colors carry a cost? | Predators see them too | They weigh a lot | They scare females | No cost :: A trade-off.
+! Musk oxen form a ring around calves. This helps | the young survive | find food | keep cool | attract mates :: Horns face out.
+#
+^ I can explain how plant structures aid reproduction.
+- A flower: **stamen** (male: anther makes **pollen**), **pistil** (female: stigma, style, **ovary** with ovules), **petals** attract.
+- **Pollination**: pollen to stigma, by wind, insects, birds, bats. Then **fertilization**. Then ovule → **seed**, ovary → **fruit**.
+- **Match**: bright and sweet for bees; red tubes for hummingbirds; white and night-smelling for moths; dull and light pollen for **wind**.
+- **Seed dispersal**: wind, water, animals, bursting.
+> A flower is small, green, with no smell and lots of dry pollen. Who pollinates it? => **Wind.**
+~ stamen = the male part of a flower
+~ pistil = the female part of a flower
+~ ovary = the part that holds ovules and becomes the fruit
+? Pollen is made in the | anther | stigma | ovary | petal :: The top of the stamen.
+? What does the ovary become? | Fruit | Leaf | Root | Petal :: The ovules become seeds.
+! A flower that smells sweet at night is likely visited by | moths | bees | wind | hummingbirds :: They fly at night.
+! Which seed is spread by an animal's fur? | One with hooks | One with wings | One that floats | One with a parachute :: Burrs.
+! What happens right after pollination, if all goes well? | Fertilization | Germination | Dispersal | Fruit rots :: Then seeds form.
+#
+^ I can explain how genes and environment shape growth.
+- **Genes** set what is possible. **Environment** (food, light, water, space, care) decides how much of it happens.
+- Plants from the same seeds grow taller in good soil.
+- Hydrangeas can bloom **blue in acidic** soil and **pink in basic** soil.
+- Large breeds of dog grow bigger with any food than small ones, but poor food stunts both.
+- Goldfish stay small in poor, crowded water.
+> Identical twins, one well fed, one not. Who is taller? => The **well-fed** one, though their genes are the same.
+~ gene = a piece of DNA that carries instructions
+~ environmental factor = something around an organism that affects it
+? Which is an environmental factor? | Amount of light | Eye-color gene | Blood type | Breed :: It comes from outside.
+? Two clones of a plant differ in height. The cause is | environment | genes | both parents | nothing :: Their genes are the same.
+! Which is set mostly by genes? | Blood type | A scar | A language | A haircut :: You are born with it.
+! How would you test the effect of soil on height? | Same seeds, different soils, all else equal | Different seeds and soils | One plant | Change water and soil :: Fair test.
+! Human height is shaped by | both genes and food | genes only | food only | neither :: Both matter.
+@g6 Scientific method | Ask, test, measure and decide.
+#
+^ I can write a testable question and hypothesis.
+- A **testable** question can be answered by **measuring**: *Does warm water dissolve sugar faster?* Not: *Which candy is best?*
+- **Hypothesis**: *If (I change this), then (this will happen), because (reason).*
+- It must be possible to prove it **wrong** (falsifiable).
+- Do **background research** first.
+> Write one for plants and music. => ***If** plants hear music 3 hours a day, **then** they will grow taller, **because** sound may move the air around the leaves.*
+~ hypothesis = a testable explanation or prediction
+~ falsifiable = able to be shown wrong
+? Which question is testable? | Does salt make ice melt faster? | Is ice pretty? | Why is ice fun? | Should we like ice? :: You can time it.
+? Which part of a hypothesis gives the reason? | Because | If | Then | When :: If, then, because.
+! Which hypothesis is falsifiable? | Taller ramps make cars go farther. | Ghosts hide when measured. | Red is the nicest color. | Something may happen. :: It can fail.
+! If your hypothesis turns out wrong, you | learned something | failed | must change the data | hide it :: Report it.
+! What comes before a hypothesis? | A question and research | A conclusion | A graph | Results :: Know what is known.
+#
+^ I can name variables.
+- **Independent** (manipulated): what **you change**. **Dependent** (responding): what **you measure**. **Controlled** (constants): what you **keep the same**.
+- **Control group**: gets no treatment; you compare with it.
+- Trick: *The effect of **[independent]** on **[dependent]**.*
+- On a graph: independent on the **x-axis**, dependent on **y** (**DRY MIX**).
+> *How does light affect plant height?* => Independent: **light**. Dependent: **height**. Controlled: water, soil, pot, kind of plant.
+~ independent variable = what the scientist changes
+~ dependent variable = what the scientist measures
+~ control group = the group that gets no treatment
+? *Does fertilizer change the number of tomatoes?* The dependent variable is | number of tomatoes | fertilizer | water | sunlight :: You count it.
+? In the same test, the control group gets | no fertilizer | extra fertilizer | no water | no sun :: Only the one thing is missing.
+! On which axis is the independent variable? | x | y | z | either, it does not matter :: Horizontal.
+! Testing which ball bounces highest, what should be the same? | Drop height | The ball | The bounce | The result :: It is a controlled variable.
+! *The effect of temperature on dissolving time.* The independent variable is | temperature | time | sugar | the cup :: You set it.
+#
+^ I can run a fair test.
+- Change **one** variable. Use **several trials** and take the **mean**. Use a large enough **sample**.
+- **Accurate**: close to the true value. **Precise**: readings close to each other.
+- Write a **procedure** others can follow (**replicate**).
+- Watch for **bias**: a **blind** test hides which is which.
+> Trials: 12.1, 11.9, 12.0, 18.4 s. What about 18.4? => An **outlier**. Check for a mistake, repeat, and report it.
+~ trial = one run of a test
+~ precise = giving nearly the same result each time
+~ accurate = close to the true value
+?n Three trials give 24, 27 and 30 cm. What is the mean? | 27 | cm | 0 :: (24 + 27 + 30) ÷ 3 = 27
+? Why do several trials? | To reduce the effect of chance | To use up time | To change the rule | To get the answer you want :: One could be a fluke.
+! A scale reads 5.01, 5.02, 5.01 kg for a 6 kg mass. It is | precise but not accurate | accurate but not precise | both | neither :: Close together, but wrong.
+! In a taste test, cups are marked only A and B. This avoids | bias | trials | data | controls :: No one knows which is which.
+! Another lab repeats your test and gets the same result. It was | replicated | biased | an outlier | a variable :: That builds trust.
+#
+^ I can use graphs and write conclusions.
+- **Line** graph: change over a number scale. **Bar**: groups. **Scatter**: link between two measures.
+- **CER**: **Claim** (answer), **Evidence** (numbers), **Reasoning** (why, using science).
+- Say if the data **support** or **do not support** the hypothesis. Never say *prove*.
+- **Correlation is not causation.**
+- A **theory** is a well-tested explanation. A **law** describes a pattern.
+> Claim: *Warm water dissolves sugar faster.* Evidence? => *It took **20 s at 60°C and 75 s at 20°C**.* Reasoning: faster particles hit the sugar more.
+~ evidence = data that support a claim
+~ theory = a well-tested explanation of many observations
+? What should a conclusion say about a hypothesis? | Whether data support it | That it is proven forever | Nothing | That it was fun :: New tests could change it.
+? Which graph fits plant height each day? | Line | Pie | Pictograph only | Map :: Over time.
+! *It took 20 s in hot water and 75 s in cold.* This is | evidence | a claim | reasoning | a question :: Measured numbers.
+! In science, a theory is | a well-supported explanation | a wild guess | a law's father | an opinion :: Like cell theory.
+! Shoe size and reading skill rise together in children. Why? | Both grow with age | Big feet help reading | Reading grows feet | Chance only :: A third factor.

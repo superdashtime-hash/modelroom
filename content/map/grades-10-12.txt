@@ -1,0 +1,175 @@
+# g10
+## Math
+=geometry-similarity
+Reasoning and proof: conjecture; conditionals; two-column proofs; angle proofs
+Parallel lines and triangles: transversals; triangle sums; congruence; isosceles triangles
+Quadrilaterals and polygons: parallelograms; special quadrilaterals; polygon angles; coordinate proofs
+Right triangles and trigonometry: Pythagorean theorem; special triangles; sine, cosine and tangent; elevation problems | circle
+Circles: arcs and central angles; inscribed angles; tangents and chords; equation of a circle | circle
+Area and volume: polygon area; sectors; surface area; volume and density | solids
+Transformations and constructions: rigid motions; symmetry; dilations; compass constructions
+Probability: sample spaces; conditional probability; independence; permutations and combinations
+## English
+World literature: context; themes across cultures; translation; comparative essay
+Shakespeare: Macbeth and Julius Caesar: tragedy; ambition; language; staging
+Dystopian and political fiction: allegory; satire; Orwell; society and power
+Persuasive speeches: structure; repetition and rhythm; historic speeches; writing one
+Literary analysis essays: thesis; close reading; integrating quotes; revising
+Informational and argumentative reading: reasoning; seminal documents; fallacies; synthesis
+Grammar for writers: sentence variety; parallelism; punctuation; diction
+Creative writing: character; scene; poetry; workshopping
+## Chemistry
+=stoichiometry
+=molecular-shape
+Atomic structure: subatomic particles; isotopes; electron configuration; light and spectra | atom
+Periodic table and trends: groups and periods; atomic radius; ionization energy; electronegativity | atom
+Bonding: ionic; covalent; metallic; polarity | lattice
+Naming and formulas: ionic compounds; covalent compounds; acids; polyatomic ions
+Reactions and equations: balancing; types; precipitation; redox basics
+Gases: pressure and volume; Charles's law; ideal gas law; partial pressure | particles
+Solutions: molarity; dilution; solubility; colligative properties | particles
+Acids and bases: pH; strong and weak; titration; buffers
+Thermochemistry: heat and temperature; calorimetry; enthalpy; Hess's law
+Rates and equilibrium: collision theory; rate factors; equilibrium constant; Le Châtelier's principle
+Nuclear chemistry: decay; half-life; fission; fusion | atom
+## Social studies
+Enlightenment and revolutions: ideas; American; French; Haitian and Latin American
+Industrial Revolution: why Britain; factories; social change; socialism and reform
+Imperialism: motives; Africa; India; China and Japan | globe-world
+World War I: causes; trenches; home front; Versailles
+Russian Revolution and dictators: 1917; Stalin; Mussolini; Hitler
+World War II: causes; major turning points; the Pacific; the atomic bomb
+The Holocaust: antisemitism; persecution; genocide; remembrance and justice
+Cold War: superpowers; Korea and Vietnam; Cuba; the collapse of the USSR
+Decolonization and globalization: India; Africa; Middle East; global economy | globe-world
+## Arts and health
+Painting and printmaking: watercolor; acrylic; print techniques; developing a portfolio
+Music theory II: seventh chords; modulation; four-part writing; analysis
+Dance: technique; choreography; styles; anatomy for dancers
+Mental health and relationships: healthy relationships; warning signs; stress; support
+## Computing
+Object-oriented programming: classes; methods; inheritance; encapsulation
+Web development: HTML and CSS; JavaScript; events; responsive design
+Cybersecurity basics: threats; encryption; passwords; ethics
+## Languages
+Spanish II: preterite and imperfect; object pronouns; commands; travel and health
+French II: past tenses; pronouns; future and conditional; travel and health
+German II: past tense; dative; modal verbs; subordinate clauses
+Mandarin II: aspect particles; complements; comparisons; reading short texts
+Latin II: subjunctive; participles; indirect speech; Caesar
+# g11
+## Math
+=trig-functions
+=logs-exponentials
+Polynomial functions: division and remainder theorem; zeros; end behavior; graphing | graph
+Rational functions: simplifying; asymptotes; solving; modeling
+Complex numbers: i and powers of i; operations; quadratic formula; complex plane | circle
+Radicals and inverse functions: rational exponents; inverse functions; graphing roots; solving | graph
+Sequences and series: arithmetic; geometric; sigma notation; binomial theorem
+Trigonometric identities and equations: Pythagorean identities; sum and double angle; proving; solving | circle
+Normal distribution and sampling: z-scores; empirical rule; surveys and experiments; margin of error
+Conic sections: circles; ellipses; parabolas; hyperbolas | orbit
+Matrices: operations; determinants; inverses; solving systems
+## English
+American literature: early voices: Native and colonial writing; Puritans; revolutionary writing; slave narratives
+Romanticism and transcendentalism: Emerson and Thoreau; Poe and Hawthorne; Whitman and Dickinson; essay
+Realism to modernism: Twain; Fitzgerald; Harlem Renaissance; Hemingway
+Modern and contemporary voices: postwar; civil rights writing; immigrant stories; contemporary poetry
+Rhetorical analysis and synthesis: rhetorical situation; line of reasoning; synthesis essay; argument essay
+Research paper: question; annotated bibliography; drafting; MLA style
+SAT and ACT reading and writing: evidence questions; words in context; grammar rules; pacing
+College essay: choosing a topic; voice; structure; revising
+## Physics
+=gravity-orbits
+=electric-circuits
+Kinematics: displacement and velocity; acceleration; equations of motion; projectiles | graph
+Newton's laws: inertia; F = ma; action and reaction; friction and inclines
+Work, energy and power: work; kinetic and potential; conservation; power
+Momentum: impulse; conservation; collisions; center of mass
+Rotation: torque; angular motion; rotational inertia; angular momentum
+Oscillations and waves: simple harmonic motion; wave speed; interference; sound | wave
+Light and optics: reflection; refraction; lenses; diffraction | wave
+Electrostatics: Coulomb's law; electric field; potential; capacitors
+Magnetism and induction: magnetic force; fields from currents; Faraday's law; generators
+Modern physics: photons; atomic spectra; nuclear physics; relativity | atom
+Heat and thermodynamics: temperature; heat transfer; gas laws; laws of thermodynamics | particles
+## Social studies
+Colonies to Constitution: colonial society; revolution; Constitution; early parties
+Expansion, slavery and Civil War: Manifest Destiny; sectional crisis; war; Reconstruction
+Gilded Age and Progressives: industry; labor; immigration; reform
+World War I and the 1920s: neutrality to war; home front; culture; boom
+Depression and New Deal: causes; daily life; New Deal; legacy
+World War II and home front: entry; mobilization; Japanese American incarceration; outcome
+Cold War America: containment; McCarthyism; Vietnam; détente
+Civil rights movement: segregation; key campaigns; laws; other movements
+Modern America: Reagan era; end of Cold War; 9/11; twenty-first century
+Sociology: culture; socialization; inequality; institutions
+## Arts and health
+Art history: ancient to medieval: Egypt and Greece; Rome; Islamic art; Gothic
+Music history: Baroque; Classical; Romantic; twentieth century
+Film studies: shots; editing; sound; genre
+## Computing
+Java and data structures: classes; arrays; ArrayLists; recursion
+Databases: tables; SQL queries; joins; design
+## Languages
+Spanish III: subjunctive; perfect tenses; literature; debate and opinion
+French III: subjunctive; relative pronouns; literature; debate and opinion
+# g12
+## Math
+=derivatives
+=statistical-inference
+Precalculus functions: composition; inverses; rational functions; modeling | graph
+Vectors and parametric equations: vectors; dot product; parametric curves; motion
+Polar coordinates and complex numbers: polar points; polar graphs; De Moivre; roots | circle
+Limits and continuity: idea of a limit; algebraic limits; continuity; limits at infinity | graph
+Applications of derivatives: extrema; optimization; related rates; curve sketching | graph
+Integrals: area; Fundamental Theorem; substitution; volumes | graph
+Differential equations: slope fields; separable; growth and decay; logistic | graph
+Infinite series: convergence; tests; power series; Taylor series
+Exploring data: distributions; normal model; regression; residuals | graph
+Probability and random variables: rules; discrete variables; binomial; sampling distributions
+Financial math: compound interest; loans; investing; insurance and taxes
+## English
+British literature: Beowulf to Chaucer; Renaissance; Romantics; Victorians and after
+Shakespeare: Hamlet: plot; soliloquies; themes; critical essay
+Modernism and postmodernism: fragmentation; stream of consciousness; absurdism; metafiction
+Postcolonial and global voices: Achebe; identity; language and power; comparative essay
+Poetry for advanced study: form; ambiguity; close reading; timed essay
+Critical lenses: feminist; Marxist; psychoanalytic; historical
+Academic writing: scholarly sources; argument; citation styles; abstracts
+## Biology and environment
+Advanced biology: cells and energetics: enzymes; cell signaling; respiration; photosynthesis | cell
+Advanced biology: genetics and evolution: gene expression; biotechnology; Hardy–Weinberg; phylogeny | dna
+Anatomy and physiology: tissues; skeletal and muscular; nervous; cardiovascular | heart
+Environmental science: ecosystems; population; land and water; energy
+Pollution and climate change: air; water; waste; global change
+Astronomy and cosmology: stellar evolution; galaxies; expansion; exoplanets | orbit
+## Chemistry and physics
+Advanced chemistry: bonding and intermolecular forces: Lewis structures; hybridization; intermolecular forces; solids | molecule
+Advanced chemistry: kinetics and equilibrium: rate laws; mechanisms; equilibrium; acid–base equilibria
+Advanced chemistry: thermodynamics and electrochemistry: entropy; Gibbs energy; galvanic cells; electrolysis
+Organic chemistry basics: hydrocarbons; functional groups; isomers; polymers | molecule
+Physics with calculus: mechanics: motion; energy; rotation; oscillation | orbit
+Physics with calculus: electricity and magnetism: Gauss's law; circuits; magnetic fields; induction
+## Social studies
+=supply-demand
+U.S. government: foundations; Congress; president and bureaucracy; courts
+Civil liberties and elections: rights; landmark cases; voting; interest groups and media
+Comparative government: regimes; UK and EU; China and Russia; Mexico, Iran and Nigeria
+Macroeconomics: GDP; unemployment and inflation; fiscal policy; monetary policy | graph
+Psychology: brain and behavior; learning and memory; development; disorders and treatment
+International relations: states and power; UN and NGOs; conflict; global challenges | globe-world
+Philosophy: knowledge; ethics; free will; political philosophy
+Law: criminal; civil; constitutional; court process
+Careers and money: résumés; interviews; paying for college; credit and investing
+## Arts and health
+Portfolio and studio practice: theme; process; artist's statement; presenting
+Modern and contemporary art: Impressionism; Cubism; abstract; installation
+Life skills and adult health: healthcare; cooking; relationships; workplace safety
+## Computing
+Algorithms and complexity: searching; sorting; recursion; Big O | graph
+Machine learning introduction: data; classification; evaluation; ethics
+App development: design; state; testing; publishing
+## Languages
+Spanish IV: advanced grammar; literature; current events; essays
+French IV: advanced grammar; literature; current events; essays

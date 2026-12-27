@@ -1,0 +1,445 @@
+@g11 American literature: early voices | Many peoples, one contested story.
+#
+^ I can discuss Native and colonial writing.
+- **Oral tradition**: creation stories (Iroquois *The World on Turtle's Back*), **trickster** tales (Coyote), passed by telling. Values: balance with nature, community.
+- **Colonial**: **John Smith** promotes; **Bradford** *Of Plymouth Plantation*: plain style, Providence; **Olaudah Equiano** (1789): Middle Passage.
+- Ask: Who writes, for whom, what is missing?
+- Translators shaped Native texts.
+> Smith writes of himself as hero, in third person => **Promotion**, check with other sources
+~ oral tradition = stories passed by speaking
+~ trickster = a clever character who breaks rules
+? *The World on Turtle's Back* is | an Iroquois creation story | a sermon | a diary | a play :: Haudenosaunee.
+? Equiano wrote to | turn readers against slavery | sell ships | praise planters | attract settlers :: Abolition.
+! Bradford saw events as | signs of God's will | luck | the king's plan | science :: Providence.
+! A caution with written Native stories: | outsiders recorded and changed them | they are too long | they are all the same | they are recent :: Mediation.
+! John Smith's reports aimed to | draw settlers and praise himself | end the colony | teach Latin | free slaves :: Purpose.
+#
+^ I can explain Puritan writing.
+- **Beliefs**: original sin, **predestination**, *city upon a hill* (**Winthrop**, 1630), hard work, the Bible.
+- **Plain style**. **Anne Bradstreet**: love, faith, doubt (*To My Dear and Loving Husband*). **Edward Taylor**. **Jonathan Edwards** *Sinners in the Hands of an Angry God* (1741): fear, **imagery** (spider over fire). **Great Awakening**.
+- Later critics: Hawthorne, **Miller** *The Crucible* (1692 trials ≈ McCarthyism).
+> *The God that holds you over the pit of hell, much as one holds a spider* => **Simile + fear** to convert
+~ predestination = the belief that God has already chosen who is saved
+~ jeremiad = a long warning about moral decline
+? *City upon a hill* means the colony | would be watched as a model | was high | was rich | had castles :: Winthrop.
+? Edwards's main appeal is | pathos (fear) | logos | humor | statistics :: Images.
+! Bradstreet is notable as | the first published poet of the English colonies | a judge | a preacher | a spy :: 1650.
+! *The Crucible* uses Salem to criticize | McCarthyism | slavery | Britain | the draft :: Allegory.
+! Puritan plain style avoided | ornament | the Bible | verbs | truth :: Clear.
+#
+^ I can analyze revolutionary writing.
+- **Paine** *Common Sense* (1776): plain, angry; *The Crisis*: *times that try men's souls*. **Jefferson**: logic: claim → grievances → conclusion. **Franklin**: wit, *Autobiography*, self-made. **Patrick Henry**: *Give me liberty …*
+- **Abigail Adams**: *Remember the ladies*. **Phillis Wheatley**: first African American book of poems (1773).
+- **Reason** (Enlightenment), rhetoric, parallelism, rhetorical questions.
+> *Is life so dear, or peace so sweet, as to be purchased at the price of chains …?* => **Rhetorical question**
+~ grievance = a complaint against unfair treatment
+~ aphorism = a short, wise saying
+? *Common Sense* reached many because it was | plain and passionate | in Latin | long | free of opinion :: 1776.
+? *Early to bed …* is Franklin's | aphorism | sonnet | sermon | allegory :: Poor Richard.
+! The long list of *He has …* in the Declaration builds | proof by repetition | humor | setting | rhyme :: Anaphora.
+! Wheatley's poems challenged the claim that | Black people could not create literature | tea was taxed | poets were men in France | war was near :: 1773.
+! Abigail Adams asked John to | consider women in new laws | stay home | free Boston | sell land :: 1776.
+#
+^ I can analyze slave narratives.
+- **Frederick Douglass** *Narrative* (1845): reading → freedom; fight with Covey: *You have seen how a man was made a slave; you shall see how a slave was made a man.* (**chiasmus**). **Harriet Jacobs** *Incidents* (1861): women's danger, 7 years hidden. 
+- **Conventions**: *I was born*, cruelty, literacy, escape, letters proving truth.
+- Purpose: **abolition**; irony of Christian slaveholders. Spirituals: hidden meaning.
+> Mrs. Auld stops teaching Douglass => He learns that **education = power**
+~ slave narrative = a true account by a formerly enslaved person
+~ abolition = ending slavery
+? Douglass's line about man and slave is | chiasmus | simile | onomatopoeia | understatement :: ABBA.
+? Letters from white supporters were printed to | prove the author was real and truthful | sell ads | fill pages | honor masters :: Doubt.
+! Harriet Jacobs adds to the genre | the special abuse of enslaved women | sea adventure | comedy | a master's view :: 1861.
+! For Douglass, reading was | the pathway from slavery to freedom | a hobby | useless | forbidden by his mother :: Theme.
+! A spiritual about crossing *Jordan* could also mean | escaping north | a dance | a crop | a wedding :: Code.
+@g11 Romanticism and transcendentalism | Trust feeling, nature and yourself; or fear what lies inside.
+#
+^ I can explain Emerson and Thoreau.
+- **Romanticism** (~1820–65): emotion, imagination, nature, individual. **Transcendentalism**: **intuition**, divinity in nature and self (**Over-Soul**), nonconformity.
+- **Emerson**: *Self-Reliance*: *Whoso would be a man must be a nonconformist*; *A foolish consistency is the hobgoblin of little minds.*
+- **Thoreau**: *Walden* (simplify); *Civil Disobedience* (1849) → Gandhi, King. Fuller.
+> *Most men lead lives of quiet desperation.* => He urges **simple, deliberate** living
+~ transcendentalism = the belief that truth is found by intuition and in nature
+~ nonconformist = one who does not follow the crowd
+? Thoreau went to jail for refusing to | pay a tax supporting war and slavery | work | vote | leave Walden :: One night.
+? Emerson values above all | trusting oneself | tradition | wealth | armies :: Self-Reliance.
+! *Simplify, simplify* warns against | clutter and hurry | nature | reading | friends :: Walden.
+! *Civil Disobedience* later influenced | King and Gandhi | Edwards | Stalin | Poe :: Nonviolence.
+! A transcendentalist finds truth chiefly by | intuition and nature | the Bible alone | experiments | law :: Inner light.
+#
+^ I can analyze Poe and Hawthorne.
+- **Dark Romantics**: sin, guilt, madness, evil. **Gothic**: gloom, decay, supernatural.
+- **Poe**: *The Raven* (trochaic octameter, *Nevermore*), *Tell-Tale Heart* (**unreliable** narrator), *Usher*; **single effect**. First detective story.
+- **Hawthorne**: *The Scarlet Letter*: Hester, Dimmesdale, Chillingworth; **symbol** A changes; *Young Goodman Brown*. **Melville** *Moby-Dick*.
+> *True! nervous, very, very dreadfully nervous I had been and am; but why will you say that I am mad?* => **Unreliable**
+~ Gothic = a style with dark settings and terror
+~ single effect = one mood that every detail serves
+? The scarlet A comes to mean | able, as well as adultery | anger only | apple | America :: Shift.
+? Which hides his guilt until it kills him? | Dimmesdale | Hester | Pearl | Usher :: Contrast.
+! Poe believed a story should | create one strong effect | teach morals first | be a novel | avoid mood :: Unity.
+! Dark Romantics differ from Emerson in seeing human nature as | flawed and sinful | divine | simple | reasonable :: Pessimism.
+! Goodman Brown's forest is a symbol for | moral darkness | peace | farming | wealth :: Night journey.
+#
+^ I can analyze Whitman and Dickinson.
+- **Whitman** *Leaves of Grass* (1855): **free verse**, **cataloging**, anaphora, long lines: *I celebrate myself … every atom belonging to me as good belongs to you.* Democracy, body. *O Captain!* (Lincoln).
+- **Dickinson**: ~1,800 poems; short lines, **slant rhyme**, **dashes**, capitals, **hymn meter** (8-6). Death, nature, mind: *Because I could not stop for Death –*.
+- Opposite styles; both broke rules.
+> *I hear America singing, the varied carols I hear …* => **Catalog**
+~ free verse = poetry without regular meter or rhyme
+~ cataloging = long lists in poetry
+? Which is Dickinson's? | short lines, dashes, slant rhyme | long lists | blank verse plays | epic similes :: Compact.
+? In Dickinson's poem Death is | a polite gentleman driving a carriage | a wolf | a king | a storm :: Personification.
+! *O Captain! My Captain!* mourns | Lincoln | Washington | Whitman's father | a sailor :: Metaphor.
+! Whitman's long lists suggest | the variety and equality of people | poor editing | greed | fear :: Democracy.
+! *Hope is the thing with feathers* is a | metaphor | simile | pun | paradox :: Bird.
+#
+^ I can write a comparison essay on the era.
+- Prompt: *How do two writers view the individual?* Thesis with tension: *Emerson trusts the self; Hawthorne fears what it hides.*
+- Organize by **idea**: self, nature, sin. Cite lines; name **techniques**.
+- Context in one sentence, not a page.
+- Conclude with *so what* today.
+> *Nature heals (Emerson) / nature tempts (Hawthorne's forest)* => a strong **contrast** paragraph
+~ tension = two ideas pulling against each other in an argument
+? The best thesis: | Whitman widens the self to hold a nation; Dickinson finds a universe inside one room. | Both are poets. | Whitman is better. | They lived in the 1800s. :: Contrast + insight.
+? Best evidence for Dickinson's style: | a quoted line with its dash explained | her birthday | a photo | a review :: Form.
+! Period background should be | brief and tied to the claim | the longest part | left out always | a list of dates :: Serve.
+! To link paragraphs on nature and sin use | If Emerson's woods reveal God, Hawthorne's reveal the devil. | Next. | Also. | In paragraph three. :: Bridge.
+! Conclusion should | extend the meaning | add a new author | repeat word for word | apologize :: So what.
+@g11 Realism to modernism | From how life is to how life breaks.
+#
+^ I can analyze Twain and realism.
+- **Realism** (1865–1900): ordinary people, plain speech, **regionalism**. **Naturalism**: fate, environment (Crane, London, Chopin *The Awakening*).
+- ***Adventures of Huckleberry Finn***: **vernacular** first person; **satire** of slavery, feuds, *sivilization*; river vs. shore; Huck's choice: *All right, then, I'll **go** to hell*: **irony**: right act, thinks it sin.
+- Debate: racist language, portrayal of **Jim**; read with context. Everett's *James*.
+> Huck tears up the letter => Conscience beats **corrupt society**
+~ vernacular = everyday speech of a region
+~ naturalism = writing that shows people ruled by nature and society
+? The river stands for | freedom | money | law | school :: Shore corrupts.
+? Huck believes that helping Jim is | a sin, though we see it is right | legal | easy | funny :: Dramatic irony.
+! Naturalist characters are often | trapped by forces beyond control | heroes of fate-free choice | magical | kings :: London.
+! Twain writes in dialect to | show real voices | save space | mock grammar books only | rhyme :: Realism.
+! The Grangerford feud satirizes | senseless honor and violence | farming | rivers | church music :: No one recalls why.
+#
+^ I can analyze The Great Gatsby.
+- **1925**, **Fitzgerald**; Nick narrates (biased?). **Jazz Age**: parties, bootlegging; **old money** (Buchanans, East Egg) vs. **new** (Gatsby, West Egg).
+- **Symbols**: **green light** (hope), **Valley of Ashes**, **eyes of T. J. Eckleburg**, clothes, cars. **American Dream** corrupted.
+- End: *So we beat on, boats against the current, borne back ceaselessly into the past.*
+- Lost Generation.
+> *They were careless people, Tom and Daisy …* => Wealth without **responsibility**
+~ American Dream = the belief that anyone can rise by effort
+~ Lost Generation = writers disillusioned by World War I
+? The green light mainly stands for | Gatsby's longing for Daisy and the future | jealousy of Tom | money only | traffic :: Across the bay.
+? Nick calls himself honest, yet he | judges and hides things | never speaks | is Gatsby's son | writes letters only :: Unreliable.
+! The Valley of Ashes shows | the poor side of wealth | a farm | Gatsby's home | war :: Wilsons.
+! *Boats against the current* suggests | striving that the past pulls back | easy travel | fishing | success :: Last line.
+! East Egg stands for | inherited wealth | new riches | poverty | crime :: Buchanans.
+#
+^ I can discuss the Harlem Renaissance.
+- 1920s Harlem; **Great Migration**. **Langston Hughes**: jazz, blues rhythm (*The Weary Blues; Harlem: What happens to a dream deferred?*). **Zora Neale Hurston** *Their Eyes Were Watching God* (1937): Janie's voice, dialect, **horizon**. **Claude McKay** *If We Must Die*: sonnet of resistance. **Countee Cullen**. Alain Locke *The New Negro*.
+- Themes: pride, racism, art and identity.
+- **Double consciousness** (Du Bois).
+> *Does it dry up / like a raisin in the sun?* => **Simile**; question warns
+~ double consciousness = seeing oneself through others' eyes as well as one's own
+~ Great Migration = the move of Black Americans from South to North
+? Hughes built poems on | jazz and blues | sonnets only | hymns only | epic verse :: Music.
+? McKay used the sonnet form for | a call to fight back | a love letter | a joke | a menu :: 1919 riots.
+! Hurston was criticized by some for using | dialect | French | statistics | footnotes :: Yet praised later.
+! *Double consciousness* comes from | W. E. B. Du Bois | Twain | Poe | Emerson :: 1903.
+! Janie's horizon symbolizes | possibility and selfhood | danger | farming | death :: Quest.
+#
+^ I can analyze Hemingway and modernism.
+- **Modernism** (1914–45): broken forms, **stream of consciousness**, doubt, alienation; *Make it new*. **Eliot** *Prufrock, The Waste Land*; **Faulkner**; **Steinbeck**; **Frost** (plain surface).
+- **Hemingway**: **iceberg theory**: 7/8 below; short sentences, dialogue. *Hills Like White Elephants*; code hero: **grace under pressure**. *A Farewell to Arms*.
+- **Imagism**: *In a Station of the Metro*.
+> *For sale: baby shoes, never worn.* (often credited to him, unproven) => what is **unsaid** hurts
+~ iceberg theory = leaving most meaning below the surface
+~ stream of consciousness = writing that follows a character's flow of thought
+? Hemingway's sentences are mostly | short and plain | long and ornate | rhymed | in dialect :: Iceberg.
+? *I have measured out my life with coffee spoons* shows | a small, timid life | love of coffee | wealth | war :: Prufrock.
+! Modernists broke with old forms after | World War I shook beliefs | the Civil War | 1776 | the internet :: 1914–18.
+! Faulkner often uses | many narrators and streams of thought | simple fables | satire of kings | only dialogue :: Difficult.
+! In *Hills Like White Elephants* the couple never names | their real subject | the train | their drinks | the heat :: Unsaid.
+@g11 Modern and contemporary voices | After 1945: question everything.
+#
+^ I can discuss postwar writing.
+- **Drama**: **Miller** *Death of a Salesman* (common man tragedy), **Williams** *Streetcar*, **Hansberry** *A Raisin in the Sun*. **Salinger** Holden: *phony*. **Beats**: Ginsberg *Howl*, Kerouac. **Confessional**: **Plath**, Sexton, Lowell. **Postmodern**: **Vonnegut** *Slaughterhouse-Five* (nonlinear, *So it goes*), Pynchon; **metafiction**. **Morrison** *Beloved*: slavery's memory as a ghost. **O'Brien**.
+- Themes: conformity, war trauma, suburbs.
+- When time is broken or the narrator interrupts, ask what that form says about memory.
+> Willy Loman is no king, yet tragic => Miller: **the common man** can be a hero
+~ confessional poetry = poetry about the writer's own private pain
+~ metafiction = fiction that shows it knows it is fiction
+? Vonnegut tells the bombing of Dresden | out of order | in strict order | in verse | as a letter :: Trauma.
+? The Beats rebelled against | 1950s conformity | the king | realism only | jazz :: Howl.
+! Willy Loman believes in | being well liked as the key to success | hard study | poetry | the army :: False dream.
+! The Younger family's dream is | a house and dignity | a ship | fame | war :: Hansberry.
+! *A true war story is never moral* fits | Tim O'Brien | Emerson | Bradford | Whitman :: The Things They Carried.
+#
+^ I can analyze civil rights writing.
+- **King** *Letter from Birmingham Jail*: ethos (Bible, Socrates), logos (just/unjust law), pathos (*when you have seen vicious mobs …*: one long **periodic sentence**). **Malcolm X** *The Ballot or the Bullet*. **Baldwin** *The Fire Next Time, Notes of a Native Son*. **Ellison** *Invisible Man*. **Angelou**. **Brooks** *We Real Cool*.
+- Compare tone and strategy: King reasons with moderates; Malcolm X warns; Baldwin confesses and indicts.
+- Note who each writer calls *we* and *you*.
+> *Injustice anywhere is a threat to justice everywhere.* => **Parallelism**, antithesis
+~ epistle = a letter, often meant for the public
+~ invisibility = Ellison's image for being unseen as a person
+? King wrote to answer | clergy who called protests untimely | the president | Malcolm X | students :: *Wait*.
+? In *We Real Cool* the last line's shortness stresses | early death | joy | school | jazz clubs :: We / die soon.
+! Ellison's narrator is invisible because | others refuse to see him | he is a ghost | he hides in a play | he drinks a potion :: Racism.
+! King's sentence with many *when you …* clauses makes readers | feel the long wait | laugh | skip | agree by law :: Form = meaning.
+! Baldwin's essays often mix | personal story and social analysis | maps and data | myths and rhyme | recipes :: Memoir + argument.
+#
+^ I can discuss immigrant and bicultural stories.
+- **Amy Tan**, **Sandra Cisneros** *The House on Mango Street* (**vignettes**), **Junot Díaz**, **Jhumpa Lahiri**, **Maxine Hong Kingston**, **Julia Alvarez**, **Viet Thanh Nguyen**, **Tommy Orange** (*There There*, urban Native).
+- Themes: two languages, parents vs. children, names, belonging, home.
+- **Code-switching** in text without translating.
+- Statue: Lazarus *The New Colossus*.
+> *In English my name means hope. In Spanish it means too many letters.* => **Identity** caught between
+~ vignette = a short, vivid scene
+~ assimilation = taking on the culture of a new country
+? Leaving Spanish untranslated can | place the reader outside for once | confuse for no reason | break rules | save space :: Power.
+? A common conflict: | parents' traditions vs. children's new world | farmers vs. ranchers | North vs. South | man vs. shark :: Generations.
+! *Mango Street* is built from | vignettes | acts | cantos | letters :: Short pieces.
+! *Give me your tired, your poor* is from | Emma Lazarus | Whitman | Lincoln | Frost :: 1883.
+! Best theme statement: | Belonging sometimes means making a home between two worlds. | Immigration. | She moved. | English is hard. :: Full idea.
+#
+^ I can read contemporary poetry.
+- **Joy Harjo, Ocean Vuong, Tracy K. Smith, Claudia Rankine** (*Citizen*: prose poem, *you*), **Natasha Trethewey, Billy Collins, Amanda Gorman, Li-Young Lee**. **Spoken word**.
+- Forms: prose poem, erasure, **contrapuntal**, visual.
+- Method: read aloud 2×; note speaker, turn, breaks, white space; ask; do not *solve*.
+- Difficulty is an invitation.
+> Rankine writes *You* => puts the reader **inside** the moment
+~ prose poem = a poem in paragraph form
+~ white space = empty page area used for meaning
+? A poem written as a paragraph is a | prose poem | sonnet | haiku | ballad :: No line breaks.
+? Amanda Gorman read *The Hill We Climb* at | the 2021 inauguration | the Oscars | a school | the UN in 1948 :: Youth laureate.
+! Large gaps between words may suggest | silence or loss | printing errors | humor | lists :: Space means.
+! Spoken word is made mainly for | performance | silent reading | court | exams :: Voice.
+! On first reading a hard poem you should | notice and ask | find the one answer | quit | look up the author's grades :: Open.
+@g11 Rhetorical analysis and synthesis | Take apart an argument; then make one.
+#
+^ I can describe the rhetorical situation.
+- **SPACE CAT**: Speaker, Purpose, Audience, Context, **Exigence** (what sparks it); Choices, Appeals, Tone.
+- Who is **not** addressed? What does the audience already believe?
+- Purpose verbs: *challenge, justify, rally, console*.
+- Everything follows from situation.
+> Reagan after *Challenger* 1986 → kids watched => exigence: **grief**; purpose: **console**, keep faith in exploration
+~ exigence = the problem or event that calls for a response
+~ audience = the people a text is meant to reach
+? Exigence is | what prompts the text | its title | its length | its tone :: Spark.
+? Best purpose statement: | to persuade weary voters to reject the cut | to talk about taxes | to inform | to write :: Specific.
+! A speech to supporters can assume | shared beliefs | hostility | ignorance of English | silence :: Values.
+! A shift in audience usually changes | tone and evidence | the facts of history | the date | spelling :: Fit.
+! Lincoln at Gettysburg spoke at | the dedication of a cemetery | a trial | a wedding | Congress :: Context.
+#
+^ I can trace a line of reasoning.
+- **Line of reasoning**: the order in which claims build to the main claim. Paragraph jobs: define, concede, compare, refute, call.
+- Analyze **choice → effect → purpose**; not *uses ethos*.
+- Verbs: *contrasts, concedes, juxtaposes, amplifies*.
+- Thesis: *X does A, then B, in order to C.*
+> Writer opens with own mistake => **Concession** builds trust before criticism
+~ concession = admitting a point to the other side
+~ juxtaposition = placing things side by side for contrast
+? Weak analysis: | She uses logos to persuade. | She stacks costs year by year so delay feels reckless. | She concedes risk to seem fair. | She shifts to *we* to share blame. :: Names only.
+? A paragraph's *job* is | what it does for the argument | its topic | its length | its first word :: Function.
+! Moving from *they* to *we* | joins speaker and audience | adds facts | cites a source | ends the speech :: Pronoun.
+! Best thesis: | By conceding failure and then listing small wins, Diaz turns shame into resolve. | Diaz uses pathos, ethos, logos. | The speech is good. | Diaz talks about failure. :: Choices + purpose.
+! Placing a palace photo beside a slum photo is | juxtaposition | concession | allusion | syntax :: Contrast.
+#
+^ I can write a synthesis essay.
+- Read 6–7 sources: mark position, best line. Take **your** stance; use **≥3** sources as support, not summary. Cite (Source C).
+- **Conversation**: *While Source A warns …, Source D's data shows …*
+- Include a visual. Address the counterargument.
+- Time: 15 read, 5 plan, 40 write.
+> Stance: libraries should lend tools => A (cost), C (community), E (objection answered)
+~ synthesis essay = an argument built from several given sources
+? At least how many sources does the AP synthesis essay ask for? | 3 | 1 | 7 | 10 :: Minimum.
+? A paragraph should begin with | your claim | Source A says | a quote | a statistic :: Control.
+! Best link of two sources: | Both the graph in B and Lee's story in D show who is left out. | B is a graph. | D is a story. | I used B and D. :: Relation.
+! A source that disagrees with you should be | answered | ignored | misquoted | cut out :: Fair.
+!n With 60 minutes in total, 15 reading and 5 planning, how many remain to write? | 40 | min | 0 :: 60 − 15 − 5 = 40
+#
+^ I can write an argument essay.
+- Prompt: a claim to **defend, challenge or qualify**. **Qualify**: *true when …, but …*.
+- Evidence: history, reading, current events, **experience**: specific. **CHORES**: Current, History, Outside, Reading, Experience, Science.
+- Define key terms. Two deep examples beat five thin.
+- Concede + rebut; end wider.
+> *Failure teaches more than success.* => *Only when we have the safety to try again* = **qualify**
+~ qualify = to limit a claim to where it holds
+~ evidence = specific facts or examples that support a claim
+? To say *yes, but only if* is to | qualify | defend | challenge | concede all :: Limits.
+? Best evidence: | Edison's team tested thousands of filaments in 1879 | Many inventors failed | People say so | It is well known :: Specific.
+! Two well-developed examples are | better than five one-line ones | too few | forbidden | the same :: Depth.
+! Defining *success* early helps because | the whole claim depends on it | it fills space | it is required by law | it quotes a dictionary :: Terms.
+! The weakest opening: | Since the beginning of time, … | A direct claim | A sharp scene | A precise question :: Vague.
+@g11 Research paper | From a question to an honest, documented answer.
+#
+^ I can form a research question.
+- **Focused, debatable, researchable, matters**. Narrow: topic → place, time, group. *How/why/to what extent*.
+- Background read → question → **working thesis**.
+- Test: Can I answer it in 8 pages? Are there sources on more than one side?
+- Keep a log.
+> *Social media* → *To what extent does Instagram use affect sleep in US teens?* => **Focused**
+~ working thesis = a first answer that may change
+~ scope = how much a paper covers
+? Best question: | How did streetcars shape Los Angeles suburbs, 1900–1930? | What is a streetcar? | Are cities good? | Everything about LA? :: Narrow.
+? If you find no disagreement among sources, the topic may be | a report, not an argument | perfect | too narrow for a poem | illegal :: Debatable.
+! Too broad: | The causes of war | Why Hampton, VA, flooded in 2003 | One poem's drafts | Bus fares in Tulsa :: Scope.
+! A working thesis should | change if evidence does | never change | be a fact | be a question :: Working.
+! *To what extent* invites | degrees of judgment | yes or no | a date | a list :: Nuance.
+#
+^ I can make an annotated bibliography.
+- Databases: **JSTOR, EBSCO, Google Scholar**; keywords, AND/OR/NOT, quotes. **Peer-reviewed**. Follow **citations**.
+- Each entry: citation + **summary, evaluate, use** (100–150 words).
+- Balance types and views; mark bias.
+- **Lateral reading**.
+> *Lee (2021), survey of 900 teens, self-reported → supports my sleep claim but cannot show cause.* => good **evaluation**
+~ annotated bibliography = a source list with notes on each
+~ peer-reviewed = checked by experts before publishing
+? An annotation should | summarize, judge and say how you'll use it | copy the abstract | list the price | quote a page :: Three jobs.
+? To search an exact phrase, use | quotation marks | OR | NOT | capitals :: "sleep loss".
+! A source found in many papers' lists is likely | important in the field | wrong | plagiarized | new :: Citation trail.
+! NOT in a search | removes results with a word | adds more | sorts | saves :: Boolean.
+! Which is peer-reviewed? | an article in *Pediatrics* | a blog | a TV ad | a wiki :: Journal.
+#
+^ I can draft with sources.
+- **Outline by claims**. **Quote** (rare), **paraphrase** (mostly), **summarize**. **Signal phrases** with credentials.
+- **Patchwriting** is plagiarism: read, look away, write.
+- **MEAL**: Main idea, Evidence, Analysis, Link. Present a **counterargument**.
+- Intro last if stuck. AI tools: follow school rules, cite, verify.
+> *According to sleep researcher M. Ito, …* => **Credential** gives weight
+~ patchwriting = changing only a few words of a source
+~ signal phrase = words that introduce a source
+? Which must be cited? | A paraphrase of a study's finding | Water boils at 100°C | Your own survey | Paris is in France :: Ideas too.
+? Quote directly when | the exact words matter | you are in a rush | always | the source is long :: Rare.
+! Changing three words in a sentence and citing it is | still patchwriting | fine | a summary | a quote :: Structure copied.
+! In MEAL, the A is | Analysis | Author | Appendix | Abstract :: Explain.
+! An AI tool gives you a source. First | check that it exists and says that | cite it | trust it | delete it :: Can be invented.
+#
+^ I can use MLA style.
+- 12-pt Times, double spaced, 1″ margins, header (last name, page), centered title.
+- **In text**: (Smith 45); two (Lee and Ruiz 12); 3+ (Kim et al. 7); no author ("Title" 3).
+- **Works Cited**: *Author. "Article." Container, vol., no., year, pp. DOI.* Alphabetical, **hanging indent**.
+- **Block quote**: over 4 lines: indent ½″, no quotation marks.
+> Smith, Ana. *Night Cities*. Norton, 2020. => **Book**
+~ Works Cited = the MLA list of sources used
+~ hanging indent = every line after the first is indented
+? Three or more authors in text: | (Kim et al. 7) | (Kim, Lee, Wu, Ito 7) | (Kim+ 7) | (Many 7) :: et al.
+? If the author is named in your sentence, the parentheses hold | the page only | nothing | the name again | the year :: (45).
+! Article titles go in | quotation marks | italics | bold | capitals :: Part.
+! A six-line quote needs | a block without quotation marks | quotation marks | italics | a footnote :: Over 4.
+! Works Cited entries are ordered | alphabetically | by date | by importance | as they appear :: Last name.
+@g11 SAT and ACT reading and writing | Know the question types and the clock.
+#
+^ I can answer evidence questions.
+- **SAT**: 54 questions, 64 min, two **modules** (second adapts); short passages, one question each. **ACT**: longer passages.
+- **Main idea, purpose, inference, command of evidence** (text, chart), cross-text.
+- Predict → match → eliminate: **too broad, too narrow, extreme, not in text, half right**.
+- For *support/weaken*: restate the claim first.
+> *Which finding would most support the hypothesis …?* => choose data **directly** testing it
+~ command of evidence = choosing proof that fits a claim
+~ module = a separately timed part of the digital SAT
+? An answer that is true but not in the passage is | wrong | right | half right | a guess :: Text only.
+? First step on a *support the claim* question: | restate the claim simply | read choices | skip | time it :: Know target.
+! A choice with *proves that all* is probably | too extreme | right | too narrow | off topic :: Absolute.
+!n The SAT gives 64 minutes for 54 questions. About how many seconds is that each? | 71 | s | 1 :: 64 × 60 ÷ 54 = 71.11
+! For a chart question, check that the choice is | both true of the chart and relevant to the claim | long | recent | numerical :: Two tests.
+#
+^ I can handle words in context.
+- Cover the choices; put in **your own word**; match. Look for **clue words**: contrast, cause, definition.
+- Common words with **second meanings**: *check* (limit), *yield, qualify, novel, temper, champion*.
+- Roots and tone (+/−).
+- Learn **precise** verbs: *undermine, underscore, posit, concede*.
+> *The critic's praise was ___: he added three complaints.* => **qualified** (limited)
+~ undermine = to weaken
+~ underscore = to stress
+? *The senator* championed *the bill.* She | supported it | won it | delayed it | wrote about it :: Second meaning.
+? *Though usually* taciturn, *he spoke for an hour.* It means | quiet | loud | funny | tired :: Contrast.
+! *The new data* tempered *their excitement.* | reduced | heated | proved | copied :: Moderate.
+! *Scholars* posit *that the wall was a calendar.* | suggest | deny | prove | forget :: Put forward.
+! *The findings ___ the old theory, forcing a rewrite.* | undermined | underscored | echoed | adorned :: Weaken.
+#
+^ I can apply grammar rules.
+- **Boundaries**: period = semicolon = comma + FANBOYS. **Colon** after a complete sentence. **Two dashes or two commas**.
+- **Agreement**, tense, pronoun case, **apostrophes**, **modifiers**, parallelism.
+- **Transitions**: decide relation: *however, therefore, moreover, for instance, meanwhile*.
+- **Shortest correct** answer; no redundancy. **Notes** questions: match the **goal**.
+> If two choices do the same job (period, semicolon) => **neither** is right
+~ transition = a word that shows how ideas relate
+~ redundancy = repeating the same meaning
+? *The box of old letters ___ in the attic.* | sits | sit | are sitting | have sat :: Box.
+? *She trained for years; ___, she won.* | eventually | however | for example | similarly :: Time/result.
+! *annual yearly event* is | redundant | parallel | precise | correct :: Cut one.
+! *He had one goal___ to finish.* | : | ; | , and | . :: Colon.
+! *Hiking the trail, ___.* | Mia saw a bear | a bear was seen by Mia | a bear appeared | the bear saw Mia :: Who hiked.
+#
+^ I can pace myself.
+- Two passes: easy first, **flag**, return. **Never leave blank**: no penalty.
+- **Bluebook** app: practice tests, annotate, calculator (math), timer.
+- Error log: *content, misread, trap, time*. Fix the biggest group.
+- Week before: sleep, one test, gear: device charged, ID, snack.
+- Scores: SAT 400–1600; ACT 1–36. One part of an application; many schools are test-optional.
+> 5 min left, 6 blank => **guess all**, then check flags
+~ pacing = using time evenly across questions
+~ error log = a record of mistakes and their causes
+? For a question you cannot solve, | guess and flag | leave blank | stop | cry :: No penalty.
+? Best use of a practice test: | study the mistakes | file the score | take five in a day | skip review :: Log.
+!n With four choices, what is the chance in percent of a blind guess being right? | 25 | % | 0 :: 100 ÷ 4 = 25
+! Your log shows mostly *misread*. You should | slow down and underline the task | learn new words | study algebra | sleep in class :: Match cure.
+! The night before you should | rest | take three tests | learn Latin | stay up :: Brain.
+@g11 College essay | 650 words that sound like you.
+#
+^ I can choose a topic.
+- **Common App**: 650 max, 250 min. Not a résumé; a **window**. Small moments beat big trophies.
+- Brainstorm: objects, places, arguments, changes of mind, what you do for fun.
+- Avoid unless fresh: big game, mission trip, hero grandparent.
+- Test: *Could anyone else write this?*
+> *My award* vs. *Why I repair broken umbrellas* => **Umbrellas**
+~ personal statement = an essay about who you are
+~ prompt = the question you answer
+? The essay mainly shows | who you are and how you think | grades | your parents' jobs | test scores :: Voice.
+?n The Common App limit is 650 words and you have 712. How many must go? | 62 | words | 0 :: 712 − 650 = 62
+! Best topic: | the bus driver who taught me chess in ten-minute rides | my GPA | world peace | how hard I work :: Specific.
+! If a friend could sign your essay as theirs, it is | too general | perfect | too personal | too short :: Unique.
+! Writing about hardship should focus on | what you did and learned | only the pain | blame | statistics :: You.
+#
+^ I can find my voice.
+- Sound like a **thoughtful you**: natural words; no thesaurus. **Specific** nouns, honest humor.
+- Show: scene, dialogue. Then **reflect**: *what I now see*.
+- Avoid clichés, bragging, lessons on a plate (*This taught me that …*).
+- Read aloud: would you say it?
+- AI-written essays lose your voice and break many schools' rules.
+> *I utilized my perseverance* => ***I tried again. Then again.***
+~ reflection = thinking on what an experience means
+~ authentic = real and true to yourself
+? Most natural: | I hated losing to my sister. | I possessed a disdain for defeat. | Losing was unenjoyable. | Defeat is a teacher to all. :: Voice.
+? Reflection should answer | So what? What changed in me? | Who won? | When? | How long? :: Meaning.
+! *This taught me never to give up* is weak because it is | a cliché anyone could write | false | long | rude :: Show it.
+! Humor works when | it is honest and kind | it mocks others | it is copied | it fills space :: You.
+! Best check for voice: | read it aloud to someone who knows you | spell check | word count | font :: Sounds like you?
+#
+^ I can shape structure.
+- **Narrative arc**: hook in action → context → turn → growth → look ahead. **Montage**: several small scenes on one thread (keys, soups).
+- ~1/3 story, 1/3 what you did, 1/3 insight.
+- Start **in the scene**; end open or circling back; no summary.
+- One thread; cut the rest.
+> Thread: *five kitchens I've cooked in* => **Montage**
+~ montage = linked scenes around one theme
+~ hook = an opening that pulls the reader in
+? Strong opening: | The smoke alarm sang harmony. | I am a hard worker. | Webster's defines courage … | In this essay I will … :: Scene.
+? A montage needs | one connecting thread | one long scene | dates | a villain :: Unity.
+! The best ending | returns to an image with new meaning | thanks the reader | lists goals | repeats the opening word for word :: Circle.
+! Too much of the essay is about your coach. You should | bring the focus back to you | add more coach | change coach | cut yourself :: Subject.
+! Insight should take | a real share, not one line | none | all | a footnote :: Think.
+#
+^ I can revise and finish.
+- Drafts 1–5 over weeks. **2–3 readers**: *What did you learn about me? Where were you bored?*
+- Cut throat-clearing: often the first paragraph. Strong verbs.
+- **Supplements**: *Why us?*: specific class, professor, group + why **you**.
+- Check name of school! Proof in print. Keep your voice after help.
+> *Your beautiful campus* → => ***Prof. Lin's estuary lab, since I log frogs in my creek***
+~ supplement = a school's extra short essay
+~ draft = one version of a piece of writing
+? *Why us?* should show | a specific match between you and the school | flattery | ranking | weather :: Fit.
+? Ask readers | What did you learn about me? | Is it good? | Do you like me? | Is it long? :: Useful.
+! Twenty readers' edits may | erase your voice | improve it always | be required | add words :: 2–3.
+! Which is a deadly mistake? | the wrong college's name | a short sentence | humor | a question :: Proofread.
+! *I am a very hardworking person* is best | replaced by a scene that shows it | bolded | repeated | moved to the top :: Show.

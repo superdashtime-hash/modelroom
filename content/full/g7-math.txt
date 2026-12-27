@@ -1,0 +1,480 @@
+@g7 Proportional relationships | One constant that links two quantities.
+#
+^ I can find unit rates with fractions.
+- A **unit rate** is the amount for **1**. Divide: 1/2 mile in 1/4 hour → 1/2 ÷ 1/4 = **2 miles per hour**.
+- A fraction over a fraction is a **complex fraction**. Rewrite it as a division.
+- Choose the order by the unit you want: *miles per hour* = miles ÷ hours; *hours per mile* is the reciprocal.
+> 3/4 cup of oil for 1 1/2 batches. Cups per batch? => 3/4 ÷ 3/2 = 3/4 × 2/3 = **1/2 cup**
+~ unit rate = a rate for one of something
+~ complex fraction = a fraction with a fraction in its top or bottom
+?n You walk 1/2 mile in 1/5 hour. What is your speed in miles per hour? | 2.5 | mph | 0 :: 0.5 ÷ 0.2 = 2.5
+?n 6 pounds cost $15. What is the cost per pound in dollars? | 2.5 | dollars | 0 :: 15 ÷ 6 = 2.5
+!n A tap fills 3/4 of a tank in 1/2 hour. How many tanks in one hour? | 1.5 | tanks | 0 :: 0.75 ÷ 0.5 = 1.5
+!n 2.5 gallons of paint cover 900 ft². How many ft² per gallon? | 360 | ft² | 0 :: 900 ÷ 2.5 = 360
+! Which is the better buy? | 12 oz for $3.00 | 8 oz for $2.40 | 20 oz for $5.60 | 5 oz for $1.50 :: 25 cents an ounce beats 30, 28 and 30.
+#
+^ I can find the constant of proportionality.
+. On the line, compare y with x at a few points. If the line goes through the origin, y ÷ x stays the same. | {}
+- **Proportional**: y ÷ x is always the same number, **k**. Then **y = kx**.
+- In a **table**, test every pair. On a **graph**, it must be a **straight line through (0, 0)**. The point **(1, k)** shows the unit rate.
+- y = 3x + 2 is a line but **not** proportional.
+> x: 2, 5, 8; y: 7, 17.5, 28. => All give 3.5. **k = 3.5**, y = 3.5x
+~ constant of proportionality = the number y ÷ x in a proportional relationship
+? Which is proportional? | y = 5x | y = 5x + 1 | y = x − 2 | y = x² :: Only a multiple of x.
+?n y is proportional to x. When x = 4, y = 18. What is k? | 4.5 |  | 0 :: 18 ÷ 4 = 4.5
+! Table: x 1, 2, 3 and y 4, 8, 13. Is it proportional? | No, 13 ÷ 3 is not 4 | Yes, k = 4 | Yes, k = 13 | It cannot be tested :: Every pair must match.
+! A graph passes through (0, 0) and (1, 6). What does (1, 6) show? | The unit rate is 6 | The start is 6 | x is 6 | Nothing :: 6 for each 1.
+!n y = kx and y = 21 when x = 6. What is y when x = 10? | 35 |  | 0 :: 21 ÷ 6 × 10 = 35
+#
+^ I can use graphs and equations of proportions.
+. Steeper lines have a bigger k. Move x and read y. | {}
+- **Steeper** = larger unit rate.
+- **Solve a proportion**: 3/4 = x/20 → cross products 4x = 60 → x = 15. Or use a scale factor.
+- Set it up with the **same units in the same place**.
+- **(0, 0)** means zero of one gives zero of the other.
+> 5 pens cost $4. What do 12 cost? => 4/5 = c/12 → c = **$9.60**
+~ proportion = an equation saying two ratios are equal
+?n Solve 7/x = 35/20. | 4 |  | 0 :: 7 × 20 ÷ 35 = 4
+?n A car goes 150 miles on 6 gallons. How far on 11 gallons? | 275 | miles | 0 :: 150 ÷ 6 × 11 = 275
+!n A 6-foot person casts a 4-foot shadow. A tree casts an 18-foot shadow. How tall is the tree? | 27 | feet | 0 :: 6 ÷ 4 × 18 = 27
+!n Solve 9/12 = x/32. | 24 |  | 0 :: 9 × 32 ÷ 12 = 24
+! Line A passes through (2, 10) and line B through (2, 6), both from the origin. Which has the greater unit rate? | A | B | Equal | Cannot tell :: 5 against 3.
+#
+^ I can solve percent problems with proportions.
+. Think of a proportional line where the whole sits at 100. | {}
+- **part/whole = percent/100**. Or **part = percent × whole**, with percent as a decimal.
+- **Percent change** = change ÷ **original** × 100.
+- Increase by 20% → × 1.20. Decrease by 20% → × 0.80.
+- Up 50% then down 50% is **not** the start: 100 → 150 → 75.
+> 18 is what percent of 45? => 18 ÷ 45 = 0.4 = **40%**
+~ percent change = the change compared with the original, as a percent
+?n What is 35% of 80? | 28 |  | 0 :: 0.35 × 80 = 28
+?n 24 is 60% of what number? | 40 |  | 0 :: 24 ÷ 0.6 = 40
+!n A price goes from $50 to $62. What is the percent increase? | 24 | % | 0 :: (62 − 50) ÷ 50 × 100 = 24
+!n A town of 8,000 loses 5% of its people. How many are left? | 7600 | people | 0 :: 8000 × 0.95 = 7600
+!n $200 rises 10%, then falls 10%. What is the final amount in dollars? | 198 | dollars | 0 :: 200 × 1.1 × 0.9 = 198
+@g7 Percent in real life | Taxes, sales, savings and mistakes.
+#
+^ I can find tax and tips.
+- **Tax** and **tip**: percent of the price, then **add**. One step: price × (1 + rate).
+- 8% tax → × 1.08. 20% tip: find 10% and double it.
+- **Commission**: a percent of sales paid to the seller.
+> $45 meal, 20% tip => 0.2 × 45 = $9 → **$54**
+~ commission = pay that is a percent of what you sell
+~ gratuity = a tip
+?n A $30 shirt has 7% tax. What is the total in dollars? | 32.1 | dollars | 0 :: 30 × 1.07 = 32.1
+?n A meal costs $64. What is a 15% tip in dollars? | 9.6 | dollars | 0 :: 64 × 0.15 = 9.6
+!n A seller gets 6% commission on $2,500. How many dollars? | 150 | dollars | 0 :: 2500 × 0.06 = 150
+!n The total with 5% tax is $84. What was the price before tax in dollars? | 80 | dollars | 0 :: 84 ÷ 1.05 = 80
+!n A $20 meal has 10% tax and an 18% tip on the $20. What is the total in dollars? | 25.6 | dollars | 0 :: 20 + 2 + 3.6 = 25.6
+#
+^ I can find discounts and markups.
+- **Discount** d% → pay (100 − d)%. 25% off → × 0.75.
+- **Markup**: a store adds a percent to its **cost** to get the price.
+- Two discounts **multiply**: 20% off then 10% off = 0.8 × 0.9 = 0.72 → **28%** off, not 30%.
+- Find the original: sale price ÷ (1 − rate).
+> $60 jeans at 30% off => 60 × 0.7 = **$42**
+~ markup = the amount added to a store's cost
+~ discount = the amount taken off a price
+?n A $90 jacket is 40% off. What is the sale price in dollars? | 54 | dollars | 0 :: 90 × 0.6 = 54
+?n A store buys a lamp for $24 and marks it up 50%. What is the price in dollars? | 36 | dollars | 0 :: 24 × 1.5 = 36
+!n A sale price is $51 after 15% off. What was the original price in dollars? | 60 | dollars | 0 :: 51 ÷ 0.85 = 60
+!n A $100 item is 20% off, then 25% off the new price. What is the final price in dollars? | 60 | dollars | 0 :: 100 × 0.8 × 0.75 = 60
+! 50% off and then another 50% off is the same as | 75% off | 100% off | 50% off | 25% off :: You pay a quarter.
+#
+^ I can find simple interest.
+- **I = P × r × t**: principal × rate (decimal) × time in **years**.
+- 6 months = 0.5 year.
+- Total = P + I.
+- You **earn** interest on savings and **pay** it on loans.
+> $400 at 3% for 2 years => 400 × 0.03 × 2 = **$24**; total $424
+~ principal = the amount you start with
+~ interest = money paid for using money
+?n What is the simple interest in dollars on $600 at 5% for 3 years? | 90 | dollars | 0 :: 600 × 0.05 × 3 = 90
+?n What is the interest in dollars on $1,000 at 4% for 6 months? | 20 | dollars | 0 :: 1000 × 0.04 × 0.5 = 20
+!n You borrow $500 at 8% simple interest for 2 years. How many dollars do you repay in all? | 580 | dollars | 0 :: 500 + 500 × 0.08 × 2 = 580
+!n $800 earns $96 in 3 years. What is the yearly rate in percent? | 4 | % | 0 :: 96 ÷ (800 × 3) × 100 = 4
+!n How many years for $250 to earn $50 at 5%? | 4 | years | 0 :: 50 ÷ (250 × 0.05) = 4
+#
+^ I can find percent error.
+- **Percent error** = |estimate − actual| ÷ **actual** × 100.
+- Always divide by the **true** value.
+- Small percent error = accurate. 1 cm off matters more on a pencil than on a room.
+> Guess 45, true 50 => 5 ÷ 50 = **10%**
+~ percent error = how far off a value is, as a percent of the true value
+?n You guess 180 jelly beans; there are 200. What is the percent error? | 10 | % | 0 :: (200 − 180) ÷ 200 × 100 = 10
+?n You measure 26 cm; the true length is 25 cm. What is the percent error? | 4 | % | 0 :: (26 − 25) ÷ 25 × 100 = 4
+!n A scale reads 7.6 kg for an 8 kg bag. What is the percent error? | 5 | % | 0 :: (8 − 7.6) ÷ 8 × 100 = 5
+! What do you divide by? | The actual value | The estimate | 100 | The larger one :: Truth is the base.
+! Two guesses are each off by 3. True values are 30 and 300. Which is more accurate? | The one for 300 | The one for 30 | Same | Neither :: 1% against 10%.
+@g7 Rational numbers | Work with every positive and negative number.
+#
+^ I can add and subtract signed numbers.
+- **Same signs**: add, keep the sign: −4 + (−3) = −7. **Different**: subtract the absolute values, keep the sign of the **larger** one: −9 + 5 = −4.
+- **Subtract** = **add the opposite**: 3 − 8 = 3 + (−8) = −5. 6 − (−2) = 8.
+- **Distance** between a and b is |a − b|.
+- **Additive inverse**: a + (−a) = 0.
+> −2.5 − (−4) => −2.5 + 4 = **1.5**
+~ rational number = any number that can be written as a fraction of integers
+~ additive inverse = the opposite; together they make 0
+?n What is −15 + 8? | -7 |  | 0 :: 8 − 15 = -7
+?n What is 4 − (−9)? | 13 |  | 0 :: 4 + 9 = 13
+!n What is −3.2 − 1.8? | -5 |  | 0 :: 0 − 3.2 − 1.8 = -5
+!n It is −6°F at dawn and 17°F at noon. How many degrees did it rise? | 23 | °F | 0 :: 17 + 6 = 23
+! −1/2 + 3/4 = | 1/4 | −1/4 | −5/4 | 2/6 :: −2/4 + 3/4.
+#
+^ I can multiply and divide signed numbers.
+- **Same signs → positive. Different → negative.**
+- An **even** count of negatives gives positive, an odd count negative.
+- −(a/b) = (−a)/b = a/(−b). You cannot divide by **0**.
+- (−3)^{2} = 9, but −3^{2} = −9.
+> (−2)(−3)(−4) => 6 × (−4) = **−24**
+~ product = the answer to a multiplication
+?n What is −7 × 6? | -42 |  | 0 :: 0 − 7 × 6 = -42
+?n What is −48 ÷ (−8)? | 6 |  | 0 :: 48 ÷ 8 = 6
+!n What is (−5)(−2)(−3)? | -30 |  | 0 :: 0 − 5 × 2 × 3 = -30
+! Which is negative? | (−2)³ | (−2)² | (−2)(−5) | −6 ÷ (−3) :: Three negatives.
+! −3/4 × 8/9 = | −2/3 | 2/3 | −24/13 | −27/32 :: −24/36.
+#
+^ I can turn fractions into decimals.
+- Divide top by bottom. The decimal either **ends** (3/8 = 0.375) or **repeats** (1/3 = 0.333…, written 0.3 with a bar).
+- It ends only if the simplest denominator has **only 2s and 5s** as factors.
+- Learn: 1/3 = 0.33…, 2/3 = 0.66…, 1/6 = 0.166…, 1/9 = 0.11…, 1/11 = 0.0909…
+> 5/11 => 5 ÷ 11 = 0.4545… = **0.45 with a bar over 45**
+~ terminating decimal = one that ends
+~ repeating decimal = one with digits that repeat forever
+?n What is 7/8 as a decimal? | 0.875 |  | 0 :: 7 ÷ 8 = 0.875
+? Which fraction repeats? | 5/6 | 3/20 | 7/25 | 9/16 :: 6 has a factor of 3.
+! 7/9 as a decimal is | 0.777… | 0.79 | 0.7 | 7.9 :: Ninths repeat the digit.
+!n What is −9/4 as a decimal? | -2.25 |  | 0 :: 0 − 9 ÷ 4 = -2.25
+! Why does 3/40 end? | 40 has only 2s and 5s as factors | 3 is odd | 40 is even | It is small :: 40 = 2 × 2 × 2 × 5.
+#
+^ I can solve problems with all operations.
+- Order: parentheses, exponents, × and ÷ left to right, + and − left to right.
+- Up, gain, deposit = **+**. Down, loss, withdraw = **−**. A repeated loss is a **product**.
+- Change forms to suit: 1/4 = 0.25 = 25%.
+- **Estimate** to check.
+> A diver goes down 6 m each minute for 4 minutes, then up 9 m. => −24 + 9 = **−15 m**
+~ net change = the total of all rises and falls
+?n A stock falls $3 a day for 5 days, then rises $4. What is the net change in dollars? | -11 | dollars | 0 :: 4 − 3 × 5 = -11
+?n What is −4 + 6 × (−2)? | -16 |  | 0 :: 0 − 4 − 6 × 2 = -16
+!n What is (−3)² − 4 × 5? | -11 |  | 0 :: 3 × 3 − 4 × 5 = -11
+!n Temperatures are −4, 2, −7 and 1. What is the mean? | -2 | degrees | 0 :: (2 + 1 − 4 − 7) ÷ 4 = -2
+!n A towel bar 9 3/4 in long goes in the middle of a door 27 1/2 in wide. How far is it from each edge, in inches? | 8.875 | in | 0 :: (27.5 − 9.75) ÷ 2 = 8.875
+@g7 Algebraic expressions | Rewrite expressions without changing their value.
+#
+^ I can combine like terms.
+- **Like terms** have the same variable part: 5x and −2x; not 5x and 5, not x and x².
+- Add the **coefficients**: 5x − 2x = 3x. x = 1x, −x = −1x.
+- Move each term **with its sign**.
+> 7a − 4 − 9a + 10 => **−2a + 6**
+~ like terms = terms with the same variables and powers
+~ coefficient = the number in front of a variable
+? 6x − 10x + 3 = | −4x + 3 | 4x + 3 | −x | 16x + 3 :: 6 − 10 = −4.
+? Which are like terms? | 3y and −y | 3y and 3 | y and y² | 2x and 2y :: Same letter and power.
+! 2.5m + 4 − 0.5m − 7 = | 2m − 3 | 3m − 3 | 2m + 11 | 2m + 3 :: Combine each kind.
+! 1/2 k + 3/4 k = | 5/4 k | 4/6 k | 3/8 k | k :: 2/4 + 3/4.
+! −x − x = | −2x | 0 | x² | 2x :: −1 − 1.
+#
+^ I can expand expressions.
+- a(b + c) = ab + ac. A **negative** outside changes **every** sign: −3(x − 4) = −3x + 12.
+- −(2x − 5) = −2x + 5.
+- Expand first, then combine.
+> 5 − 2(3x − 4) => 5 − 6x + 8 = **13 − 6x**
+~ expand = multiply out the parentheses
+? −4(y + 3) = | −4y − 12 | −4y + 3 | −4y + 12 | 4y − 12 :: −4 times both.
+? −(6 − n) = | −6 + n | −6 − n | 6 + n | 6 − n :: Both signs change.
+! 3(2x − 1) + 4x = | 10x − 3 | 10x − 1 | 6x + 1 | 9x − 3 :: 6x − 3 + 4x.
+! 8 − 5(a − 2) = | 18 − 5a | 3a − 6 | −2 − 5a | 3a + 2 :: 8 − 5a + 10.
+! 1/2(8x − 6) = | 4x − 3 | 4x − 6 | 8x − 3 | 16x − 12 :: Half of each.
+#
+^ I can factor expressions.
+- **Factor**: find the **GCF** and pull it out: 18x + 24 = 6(3x + 4).
+- With negatives: −10x − 15 = −5(2x + 3).
+- With a variable: 6xy + 9x = 3x(2y + 3).
+- **Check** by expanding.
+> 14m − 21 => **7(2m − 3)**
+~ factor completely = pull out the greatest common factor
+? 20x + 8 = | 4(5x + 2) | 2(10x + 8) | 8(2x + 1) | 4(5x + 8) :: GCF 4.
+? −6y + 12 = | −6(y − 2) | −6(y + 2) | 6(y + 2) | −6(y − 12) :: −6 × −2 = 12.
+! Factor 27a − 36b. | 9(3a − 4b) | 3(9a − 36b) | 9(3a − 36b) | 9ab(3 − 4) :: GCF 9.
+! Which is not equal to 16x + 40? | 8(2x + 8) | 8(2x + 5) | 4(4x + 10) | 2(8x + 20) :: 8 × 8 is 64.
+! 5p + 5 = | 5(p + 1) | 5p(1 + 1) | 10p | 5(p + 5) :: Leave a 1.
+#
+^ I can rewrite expressions to see more.
+- Different forms show different things: p + 0.08p = **1.08p**: tax means × 1.08.
+- x − 0.25x = 0.75x: 25% off means paying 75%.
+- Perimeter 2l + 2w = 2(l + w).
+- **Test** equality with a value.
+> A price p is raised 15%. Two forms? => p + 0.15p = **1.15p**
+~ equivalent expressions = expressions equal for every value
+? n + 0.3n = | 1.3n | 0.3n² | 1.03n | 0.7n :: 1 + 0.3.
+? *Pay 85% of the price* matches | p − 0.15p | p + 0.15p | p − 0.85p | 0.15p :: 15% off.
+! A square of side s grows by 2 on each side length. Its perimeter is | 4s + 8 | 4s + 2 | s + 8 | 4s + 4 :: 4(s + 2).
+! Which means *a number decreased by 6%*? | 0.94n | 0.06n | 1.06n | n − 6 :: 100 − 6 = 94.
+! Three consecutive integers n, n + 1, n + 2 sum to | 3(n + 1) | 3n | 3n + 1 | n + 3 :: 3n + 3: three times the middle.
+@g7 Circles | Pi, all the way around and all the way across.
+#
+^ I can use radius, diameter and pi.
+. Go once around, 360 degrees. The path is a bit more than 6 radius lengths. | {"params":{"angle":360}}
+- **Radius r**: center to edge. **Diameter d = 2r**. **Circumference C**: distance around.
+- **π = C ÷ d**, the same for every circle: about **3.14** or 22/7. It never ends or repeats (irrational).
+- A **chord** joins two points on the circle; the diameter is the longest.
+> A circle has d = 14. What is r? => **7**
+~ pi = the circumference of any circle divided by its diameter
+~ chord = a segment joining two points on a circle
+?n A radius is 4.5 cm. What is the diameter? | 9 | cm | 0 :: 4.5 × 2 = 9
+? π is the ratio of | circumference to diameter | area to radius | radius to diameter | circumference to radius :: C ÷ d.
+! A bigger circle has a π that is | the same | bigger | smaller | doubled :: It is constant.
+!n A wheel is 62.8 cm around and 20 cm across. What is C ÷ d? | 3.14 |  | 0 :: 62.8 ÷ 20 = 3.14
+! The longest chord is the | diameter | radius | arc | tangent :: It passes through the center.
+#
+^ I can find circumference.
+. A full turn traces the circumference. Half a turn traces half of it. | {"params":{"angle":180}}
+- **C = πd = 2πr**.
+- Backward: d = C ÷ π.
+- **Exact** answers keep π: 10π. **Approximate**: 31.4.
+- One turn of a wheel rolls one circumference.
+> r = 5 => C = 2 × 3.14 × 5 = **31.4**
+~ circumference = the distance around a circle
+?n Use 3.14. What is the circumference of a circle with diameter 10 m? | 31.4 | m | 0.05 :: 3.14 × 10 = 31.4
+? The exact circumference with r = 6 is | 12π | 6π | 36π | 3π :: 2πr.
+!n Use 3.14. A wheel has radius 0.5 m. How far does it roll in 10 turns? | 31.4 | m | 0.05 :: 2 × 3.14 × 0.5 × 10 = 31.4
+!n Use 3.14. A pond is 94.2 ft around. What is its diameter? | 30 | ft | 0.05 :: 94.2 ÷ 3.14 = 30
+! Doubling the radius makes the circumference | double | four times | the same | half :: It is proportional to r.
+#
+^ I can find the area of a circle.
+. Cut the circle into thin slices and line them up: a shape about πr long and r tall. | {"params":{"angle":45}}
+- **A = πr²**. Square the radius **first**.
+- Given the diameter? **Halve** it first.
+- Slices make a near-rectangle: ½C × r = πr × r.
+- Double r → **four** times the area.
+> d = 12 => r = 6. A = 3.14 × 36 = **113.04**
+~ area of a circle = pi times the radius squared
+?n Use 3.14. What is the area of a circle with radius 3 cm? | 28.26 | cm² | 0.05 :: 3.14 × 3 × 3 = 28.26
+?n Use 3.14. What is the area of a circle with diameter 20 in? | 314 | in² | 0.5 :: 3.14 × 10 × 10 = 314
+! The exact area with r = 8 is | 64π | 16π | 8π | 32π :: 8² = 64.
+! A 16-inch pizza has how many times the area of an 8-inch one? | 4 | 2 | 8 | 16 :: Double the width, four times the area.
+!n A circle has area 25π. What is its radius? | 5 | units | 0 :: 25 ÷ 5 = 5
+#
+^ I can work with combined shapes.
+. Half a turn is a semicircle. | {"params":{"angle":180}}
+- **Semicircle**: area ½πr²; its perimeter is πr **+ the diameter**. **Quarter circle**: ¼πr².
+- **Shaded** area = big − small.
+- Do not count inside lines in a perimeter.
+> A 10 × 4 rectangle with a semicircle on a side of 4. Area? => 40 + ½ × 3.14 × 4 = **46.28**
+~ semicircle = half a circle
+~ composite figure = a shape made from simpler ones
+?n Use 3.14. What is the area of a semicircle with radius 10? | 157 | square units | 0.5 :: 3.14 × 10 × 10 ÷ 2 = 157
+?n Use 3.14. A circle of radius 2 is cut from a square of side 4. What area is left? | 3.44 | square units | 0.02 :: 4 × 4 − 3.14 × 2 × 2 = 3.44
+!n Use 3.14. What is the perimeter of a semicircle with diameter 10, including the straight side? | 25.7 | units | 0.05 :: 3.14 × 10 ÷ 2 + 10 = 25.7
+!n Use 3.14. A ring has outer radius 5 and inner radius 3. What is its area? | 50.24 | square units | 0.05 :: 3.14 × (25 − 9) = 50.24
+!n Use 3.14. A track has two 100 m straights and two semicircles of diameter 60 m. How far is one lap? | 388.4 | m | 0.5 :: 2 × 100 + 3.14 × 60 = 388.4
+@g7 Angles and scale drawings | Find missing angles and read plans to scale.
+#
+^ I can use complementary and supplementary angles.
+- **Complementary**: sum **90°**. **Supplementary**: sum **180°**. **Adjacent**: share a side and vertex.
+- **Linear pair**: adjacent on a straight line, so 180°.
+- Write an equation and solve.
+> x and 3x are supplementary. => 4x = 180; **x = 45**
+~ complementary = two angles that add to 90°
+~ supplementary = two angles that add to 180°
+?n What is the complement of 37°? | 53 | ° | 0 :: 90 − 37 = 53
+?n What is the supplement of 112°? | 68 | ° | 0 :: 180 − 112 = 68
+!n Angles x and x + 20 are complementary. What is x? | 35 | ° | 0 :: (90 − 20) ÷ 2 = 35
+!n A linear pair measures 2x and 7x. What is x? | 20 | ° | 0 :: 180 ÷ 9 = 20
+! Two acute angles can be | complementary | supplementary | a straight line | a full turn :: They are each under 90°.
+#
+^ I can use vertical angles.
+- Two crossing lines make two pairs of **vertical** (opposite) angles. They are **equal**.
+- Neighbors are supplementary.
+- Around a point: **360°**.
+- Triangle angles add to **180°**.
+> Vertical angles are 3x + 10 and 70. => 3x = 60; **x = 20**
+~ vertical angles = opposite angles made by two crossing lines
+?n Two lines cross. One angle is 48°. What is the angle next to it? | 132 | ° | 0 :: 180 − 48 = 132
+? Vertical angles are always | equal | 90° | supplementary | different :: Opposite each other.
+!n Vertical angles are 5x − 15 and 2x + 30. What is x? | 15 |  | 0 :: (30 + 15) ÷ (5 − 2) = 15
+!n Three angles around a point are 120°, 95° and x. What is x? | 145 | ° | 0 :: 360 − 120 − 95 = 145
+!n A triangle has angles 64° and 71°. What is the third? | 45 | ° | 0 :: 180 − 64 − 71 = 45
+#
+^ I can use scale factor.
+- **Scale** 1 in : 4 ft. **Scale factor** = drawing ÷ actual in the **same units**: 1/48.
+- Lengths × k. **Areas × k²**. Angles do not change.
+- Set up a proportion for any length.
+> Scale 1 cm : 5 m. A room is 3 cm by 4 cm. Actual area? => 15 × 20 = **300 m²**
+~ scale factor = the number every length is multiplied by
+~ scale drawing = a drawing with all lengths in proportion
+?n Scale 1 in : 6 ft. A wall is 2.5 in on the plan. How long is it in feet? | 15 | ft | 0 :: 2.5 × 6 = 15
+?n A map scale is 2 cm : 15 km. Two towns are 7 cm apart. How many km is that? | 52.5 | km | 0 :: 7 ÷ 2 × 15 = 52.5
+!n A shape is enlarged by scale factor 3. Its area was 8 cm². What is the new area? | 72 | cm² | 0 :: 8 × 3 × 3 = 72
+!n A model car is 1/24 scale and 7.5 in long. How many inches is the real car? | 180 | in | 0 :: 7.5 × 24 = 180
+! When a figure is scaled by 2, its angles | stay the same | double | halve | add 2 :: Only lengths change.
+#
+^ I can tell when three measures make a triangle.
+- **Triangle inequality**: two sides together must be **longer** than the third. Check the two shortest.
+- **Three sides (SSS)**, two sides and the angle between (SAS), or two angles and a side fix **one** triangle.
+- **Three angles**: many triangles, all similar.
+- Slices of solids: a plane cutting a box parallel to its base makes a rectangle.
+> 3, 4, 8? => 3 + 4 = 7 < 8. **No triangle.**
+~ triangle inequality = the sum of two sides is more than the third
+? Which can be a triangle? | 5, 7, 10 | 2, 3, 6 | 4, 4, 8 | 1, 5, 7 :: 5 + 7 is more than 10.
+? Angles of 40°, 60°, 80° make | many triangles of different size | one triangle | no triangle | a square :: They add to 180°.
+! Two sides are 6 and 9. The third could be | 14 | 15 | 3 | 2 :: Between 3 and 15.
+! Angles of 50°, 60° and 80° make | no triangle | one | many | two :: They add to 190°.
+! Slice a square pyramid parallel to its base. The cut is a | square | triangle | circle | pentagon :: Smaller than the base.
+@g7 Probability | Put numbers on chance and test them.
+#
+^ I can place chance from 0 to 1.
+- **Probability** = favorable ÷ total, from **0** (impossible) to **1** (certain). 0.5 = even chance.
+- **Complement**: P(not A) = 1 − P(A).
+- **Sample space**: all outcomes. The probabilities add to 1.
+> A bag has 3 red, 5 blue. P(red)? => **3/8**
+~ probability = a number from 0 to 1 for how likely something is
+~ sample space = the set of all possible outcomes
+? P(rolling more than 4 on a die) = | 1/3 | 1/2 | 2/3 | 1/6 :: 5 or 6.
+?n The chance of rain is 0.35. What is the chance of no rain? | 0.65 |  | 0 :: 1 − 0.35 = 0.65
+! A probability of 0.02 means | unlikely | certain | even | impossible :: Close to 0.
+! From MISSISSIPPI, P(choosing S) is | 4/11 | 1/11 | 4/10 | 2/11 :: Four of eleven letters.
+! Which cannot be a probability? | 1.2 | 0 | 0.99 | 1/7 :: More than 1.
+#
+^ I can compare experimental and theoretical probability.
+- **Theoretical**: what should happen. **Experimental** (relative frequency): what **did**: times it happened ÷ trials.
+- **Law of large numbers**: more trials → closer to theory.
+- **Predict**: probability × trials.
+- The coin has **no memory**: after 5 heads, the next is still 1/2.
+> 200 rolls. About how many 6s? => 200 ÷ 6 ≈ **33**
+~ experimental probability = what happened divided by the number of trials
+~ theoretical probability = what is expected from equally likely outcomes
+?n A spinner lands on red 18 times in 60. What is the experimental probability? | 0.3 |  | 0 :: 18 ÷ 60 = 0.3
+?n A coin is flipped 80 times. How many heads do you expect? | 40 | heads | 0 :: 80 ÷ 2 = 40
+!n A player makes 45 of 60 free throws. How many of the next 20 would you predict? | 15 | shots | 0 :: 45 ÷ 60 × 20 = 15
+! A coin lands heads 6 times in a row. P(heads) next is | 1/2 | 1/64 | 0 | 6/7 :: Each flip is new.
+! A die shows 6 on 90 of 200 rolls. It is probably | unfair | fair | broken in half | too small a test :: 33 were expected.
+#
+^ I can find compound probability.
+- **Compound**: two or more events. List with a **tree, table or list**. **Counting principle**: multiply choices.
+- **Independent** events: P(A and B) = P(A) × P(B).
+- **Dependent**: without putting back, the second total changes.
+> Two coins. P(two heads)? => HH, HT, TH, TT: **1/4**
+~ compound event = two or more events together
+~ independent events = events that do not affect each other
+?n 4 shirts, 3 pants, 2 hats. How many outfits? | 24 | outfits | 0 :: 4 × 3 × 2 = 24
+? P(6 on a die and heads on a coin) = | 1/12 | 1/8 | 2/3 | 1/6 :: 1/6 × 1/2.
+! Two dice: P(sum is 7) = | 1/6 | 1/12 | 7/36 | 1/7 :: 6 of 36.
+! A bag has 2 red and 3 blue. You take two without putting back. P(both red) = | 1/10 | 4/25 | 2/5 | 1/5 :: 2/5 × 1/4.
+! Three coins. P(at least one head) = | 7/8 | 3/8 | 1/2 | 1/8 :: All but TTT.
+#
+^ I can use a simulation.
+- A **simulation** copies a random event with coins, dice, spinners or a computer.
+- Match the **chances**: 40% → digits 0–3 mean yes, 4–9 no.
+- Define **one trial**, do many, find the fraction.
+- Good when the real thing is slow, costly or dangerous.
+> 1 in 6 cereal boxes has a prize. How many boxes to buy? => **Roll a die** until you get a 6. Repeat many times and average.
+~ simulation = a model that uses random numbers to copy a real event
+? How can you simulate a 50% chance? | Flip a coin | Roll a die for a 1 | Draw one of 4 cards | Always say yes :: Two equal outcomes.
+? For a 30% chance with digits 0–9, how many digits mean yes? | 3 | 30 | 7 | 1 :: 3 out of 10.
+! In 50 simulated weeks, it rained on 3 or more days in 12. The estimate is | 0.24 | 0.12 | 0.5 | 4.2 :: 12 ÷ 50.
+! Why run more trials? | The estimate gets steadier | To change the chance | To finish sooner | For luck :: Law of large numbers.
+! Which models a 1 in 3 chance? | Roll a die; 1 or 2 means yes | Flip a coin | Roll a die; 1 means yes | Flip two coins; both heads :: 2/6 = 1/3.
+@g7 Sampling and comparing data | Learn about many by asking a few.
+#
+^ I can choose a random sample.
+- **Population**: the whole group. **Sample**: the part you ask.
+- **Random sample**: every member has the same chance. It tends to be **representative**.
+- **Biased**: **convenience** (friends), **voluntary response** (online polls).
+- Bigger random samples are better; a big biased one is still bad.
+> Favorite sport, asked at a basketball game. => **Biased** toward basketball.
+~ population = the entire group you want to know about
+~ sample = the part of the group you study
+~ biased sample = one that does not represent the population
+? Which is a random sample? | Names drawn from a hat with all students | The first 20 in line | Your friends | The chess club :: Equal chance.
+? People who choose to answer an online poll are a | voluntary response sample | random sample | population | control :: Strong views reply more.
+! To learn about a school's lunch views, ask | 60 students picked at random from the roll | all who buy lunch today | the cooks | one class :: Everyone could be picked.
+! Why sample at all? | Asking everyone takes too long | It is always exact | To hide data | It is a law :: Time and cost.
+! A poll of 10,000 magazine readers chosen because they mailed in a card is | biased | random | perfect | a census :: Size does not fix bias.
+#
+^ I can make inferences from a sample.
+- Use a **proportion**: sample part/sample = x/population.
+- Samples **vary**. Take several to see how much, and use a range.
+- Say *about*, never *exactly*.
+> 12 of 50 like tennis. School has 800. => 12/50 × 800 = **about 192**
+~ inference = a conclusion about a population from a sample
+?n 18 of 60 sampled students walk. The school has 900. About how many walk? | 270 | students | 0 :: 18 ÷ 60 × 900 = 270
+?n 4 of 200 bulbs tested are bad. How many bad in 5,000? | 100 | bulbs | 0 :: 4 ÷ 200 × 5000 = 100
+!n You tag 40 fish. Later 5 of 50 caught have tags. About how many fish are in the lake? | 400 | fish | 0 :: 40 × 50 ÷ 5 = 400
+! Three samples give 38%, 42% and 41%. The best estimate is | about 40% | exactly 38% | 121% | 50% :: Near their average.
+! Which sample size gives the steadiest estimate? | 500 | 10 | 50 | 100 :: If all are random.
+#
+^ I can compare centers.
+- Compare **means** or **medians** and say what it **means** in context.
+- Use the median if there are outliers or skew.
+- Look at **overlap**: if two dot plots overlap a lot, the difference may not matter.
+> Team A mean 175 cm, B 168. => A is **7 cm taller on average**, though some on B are taller than some on A.
+~ measure of center = one number for a typical value, such as mean or median
+?n Data A: 4, 6, 8. Data B: 7, 9, 14. How much greater is B's mean? | 4 |  | 0 :: (7 + 9 + 14) ÷ 3 − (4 + 6 + 8) ÷ 3 = 4
+? One set has a huge outlier. Compare with the | median | mean | max | range :: It resists outliers.
+! Class A's median score is 82 and B's is 74. So | a typical A student scored higher | every A student beat every B student | B is larger | A had no low scores :: Typical, not all.
+!n What is the median of 12, 5, 9, 20, 7? | 9 |  | 0 :: 5 + 4 = 9
+! Two dot plots overlap almost fully. The groups are | not very different | very different | the same people | wrong :: Hard to tell apart.
+#
+^ I can compare spread.
+- **Range, IQR, MAD** measure spread.
+- Compare the **difference of means** in units of **MAD**: 2 or more MADs apart = a clear difference.
+- Smaller spread = more consistent.
+> Means 70 and 76, both MAD 3. => 6 ÷ 3 = **2 MADs** apart: clear.
+~ mean absolute deviation = the average distance from the mean
+?n Means are 50 and 62; the MAD of each is 4. How many MADs apart? | 3 | MADs | 0 :: (62 − 50) ÷ 4 = 3
+? Two bus lines each average 10 minutes late. Line 1 has MAD 1, line 2 MAD 7. Which is easier to plan for? | Line 1 | Line 2 | Same | Neither :: More steady.
+!n Q1 = 34, Q3 = 51. What is the IQR? | 17 |  | 0 :: 51 − 34 = 17
+! Means differ by 2 and each MAD is 8. The difference is | small compared with the spread | huge | certain proof | impossible :: A quarter of a MAD.
+!n What is the MAD of 2, 4, 9? | 2.67 |  | 0.01 :: (3 + 1 + 4) ÷ 3 = 2.667
+@g7 Inequalities | Solve for a whole range of answers.
+#
+^ I can write inequalities from words.
+- *at least, minimum, no less than* → **≥**. *at most, maximum, no more than* → **≤**. *more than* → >. *fewer than* → <.
+- Pick a variable; write the total.
+- Two steps: *$20 to spend, $8 entry, $3 a ride*: 8 + 3r ≤ 20.
+> *I need at least $90. I have $30 and save $12 a week.* => **30 + 12w ≥ 90**
+~ inequality = a statement comparing with <, >, ≤ or ≥
+? *No more than 15 people* | p ≤ 15 | p ≥ 15 | p < 15 | p > 15 :: 15 is allowed.
+? *A minimum of 5 hours* | h ≥ 5 | h ≤ 5 | h < 5 | h = 5 :: 5 or more.
+! You have $50. Shirts cost $11 and shipping is $6. | 11s + 6 ≤ 50 | 11s + 6 ≥ 50 | 17s ≤ 50 | 11s − 6 ≤ 50 :: Shipping once.
+! *Twice a number, less 3, is more than 9.* | 2n − 3 > 9 | 3 − 2n > 9 | 2(n − 3) > 9 | 2n − 3 < 9 :: Take away 3 from 2n.
+! *The elevator holds under 2,000 pounds.* | w < 2000 | w > 2000 | w ≥ 2000 | w = 2000 :: Under means less than.
+#
+^ I can solve two-step inequalities.
+- Same steps as equations: undo + and −, then × and ÷.
+- 3x + 4 < 19 → 3x < 15 → x < 5.
+- The answer is a **range**. For things you count, use **whole numbers** and round sensibly.
+> 8 + 3r ≤ 20 => 3r ≤ 12; **r ≤ 4** rides
+~ solution set = all the values that make it true
+? Solve 2x − 5 > 7. | x > 6 | x > 1 | x < 6 | x > 12 :: 2x > 12.
+? Solve x/4 + 1 ≤ 3. | x ≤ 8 | x ≤ 16 | x ≥ 8 | x ≤ 2 :: x/4 ≤ 2.
+! Solve 5x + 2 ≥ 27. | x ≥ 5 | x ≤ 5 | x ≥ 5.8 | x > 5 :: 5x ≥ 25.
+!n 30 + 12w ≥ 90. What is the least whole number of weeks? | 5 | weeks | 0 :: (90 − 30) ÷ 12 = 5
+!n You have $40. Each game costs $7 and you must keep $5. What is the most games you can buy? | 5 | games | 0 :: (40 − 5) ÷ 7 = 5
+#
+^ I can explain when to flip the sign.
+- **Multiply or divide by a negative → flip the sign.**
+- Why: 2 < 5, but −2 > −5.
+- Adding or subtracting never flips. Dividing a negative number by a **positive** does not flip.
+> −3x > 12 => x **<** −4
+~ flip = turn < into >, or > into <
+? Solve −2x ≤ 10. | x ≥ −5 | x ≤ −5 | x ≥ 5 | x ≤ 5 :: Divide by −2 and flip.
+? When do you flip? | Dividing by a negative | Adding a negative | Subtracting | Any time there is a minus sign :: Only × or ÷ by a negative.
+! Solve 7 − x < 3. | x > 4 | x < 4 | x > −4 | x < −4 :: −x < −4.
+! Solve 4x < −20. | x < −5 | x > −5 | x < 5 | x > 5 :: 4 is positive: no flip.
+! Solve −x/3 ≥ 2. | x ≤ −6 | x ≥ −6 | x ≤ 6 | x ≥ 6 :: Multiply by −3.
+#
+^ I can graph and check solutions.
+- **Open** circle: < >. **Closed**: ≤ ≥. Shade toward the solutions.
+- **Check** a value from the shaded side in the **original**.
+- If the variable is on the right, read it backward: 5 > x means x < 5.
+> x ≥ −2 => closed at −2, shade **right**
+~ boundary = the number where the solutions begin
+? The graph of x < 3 has | an open circle, shaded left | a closed circle, shaded left | an open circle, shaded right | a closed circle, shaded right :: 3 not included.
+? 4 ≤ x is the same as | x ≥ 4 | x ≤ 4 | x < 4 | x = 4 :: Turn it around.
+! Which is a solution of −2x + 1 > 7? | −4 | −3 | 0 | 5 :: 8 + 1 = 9 > 7.
+! A closed circle at −1, shaded left, shows | x ≤ −1 | x < −1 | x ≥ −1 | x > −1 :: −1 included.
+! Which inequality has 0 as a solution? | 3x + 2 < 5 | x > 1 | −x > 2 | 2x ≥ 4 :: 2 < 5.

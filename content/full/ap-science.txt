@@ -1,0 +1,1269 @@
+@ap AP Biology > Unit 1, Chemistry of life | Atoms, water and the four kinds of big molecules that make living things.
+#
+^ I can explain how water's structure supports life.
+. This is water: bent, with the oxygen side slightly negative. Turn on the lone pairs. | {"params":{"bonds":2,"lone":2},"layers":{"atoms":true,"lone":true,"angle":true}}
+- Water is **polar**; its molecules join by **hydrogen bonds**.
+- **Cohesion** (water–water), **adhesion** (water–other), **surface tension**: water climbs in plants.
+- **High specific heat** and **heat of vaporization**: steady temperatures, cooling by sweat.
+- **Ice floats** because its hydrogen bonds hold molecules apart.
+- To answer free-response questions, always connect three steps: the molecule's structure, the property it causes, and why the property helps life. For example, polarity causes hydrogen bonding, which lets water rise in tall plants.
+> Water moves up a xylem tube => **cohesion** pulls the column, **adhesion** clings to the wall
+~ polar = having a slightly positive and a slightly negative end
+~ hydrogen bond = a weak pull between a slightly positive H and a slightly negative O or N
+? Sweating cools you because evaporating water | takes much heat with it | is cold | is salty | adds oxygen :: High heat of vaporization.
+? An insect walks on a pond due to | surface tension | low density of air | adhesion to air | ice :: Cohesion at the surface.
+! If ice were denser than water, lakes would | freeze from the bottom up | never freeze | boil | stay salty :: Life below would suffer.
+! Hydrogen bonds form between | neighboring water molecules | the O and H inside one molecule | two oxygens only | protons :: Between, not within.
+! Which property best keeps coastal climates mild? | High specific heat | Polarity of salt | Low mass | Color :: Slow to warm and cool.
+#
+^ I can describe the elements of life.
+. Carbon can make four bonds, so it builds chains, branches and rings. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true}}
+- **Carbon** is the backbone. **C, H, O** in all; **N** in proteins and nucleic acids; **P** in nucleic acids and phospholipids; **S** in some proteins.
+- Organisms take in elements to **build new molecules, grow and store energy**.
+- Matter cycles; energy flows.
+- Isotopes trace where atoms go.
+- Living things rearrange atoms they take in; they never make atoms. Plants get carbon from the air and nitrogen from the soil, while animals get both by eating, so a missing element limits what can be built.
+> Label phosphorus in a virus => the **DNA** is marked, not the protein
+~ organic molecule = one built on carbon, usually with hydrogen
+~ isotope = a form of an element with a different number of neutrons
+? Which element is in nucleic acids but not in typical proteins? | P | N | C | O :: Phosphate.
+? Which marks proteins but not DNA? | S | P | N | H :: Some amino acids have sulfur.
+! A plant lacking nitrogen has most trouble making | proteins and DNA | starch | cellulose | fats :: N.
+! Carbon is versatile because it forms | four covalent bonds | one ionic bond | no bonds | only rings :: Many shapes.
+! Food's carbon atoms may end up as | your own molecules or CO₂ | energy that vanishes | nitrogen | nothing :: Conserved.
+#
+^ I can compare the macromolecules.
+. Monomers link like beads. The bond forms when a water molecule leaves. | {"params":{"bonds":3,"lone":1},"layers":{"atoms":true,"lone":true}}
+- **Dehydration synthesis** joins and releases water; **hydrolysis** splits using water.
+- **Carbohydrates**: sugars → starch, glycogen (store), cellulose (structure). **Lipids**: nonpolar; fats, phospholipids, steroids; saturated (no double bonds, solid) vs. unsaturated.
+- **Nucleic acids**: nucleotides; 5′ → 3′; DNA double, RNA single.
+- **Proteins**: amino acids; peptide bonds.
+- Each class has its own building block: sugars for carbohydrates, amino acids for proteins, nucleotides for nucleic acids. Lipids are different because they are not true chains. Small changes in how the units join, as in starch and cellulose, change what can be digested.
+> 5 sugars joined in a chain => **4** waters released
+~ monomer = a small unit that joins into a chain
+~ hydrolysis = breaking a bond by adding water
+?n A chain of 100 amino acids forms. How many water molecules are released? | 99 |  | 0 :: 100 − 1 = 99
+? Starch and cellulose differ in | how their glucose units are linked | their element types | their monomer atoms | color only :: Bond orientation.
+! A phospholipid in water puts its | heads toward the water | tails toward the water | both in | heads together inside :: Amphipathic.
+! Oils are liquid because their tails | have double bonds that bend them | are saturated | are polar | are proteins :: Can't pack.
+! New nucleotides join a strand at its | 3′ end | 5′ end | middle | base :: 5′ to 3′.
+#
+^ I can link protein structure to function.
+. Shape is set by how groups push and pull on one another. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true,"cage":true}}
+- **Primary**: order. **Secondary**: helices and sheets, backbone H bonds. **Tertiary**: R-group interactions (hydrophobic, ionic, H, disulfide). **Quaternary**: several chains.
+- **R groups**: hydrophobic, polar, charged.
+- Heat or pH change **denatures**: shape lost, order kept.
+- One amino acid can matter: sickle cell.
+- The order of amino acids decides how the chain folds, and the folded shape decides the job. A change to one amino acid matters most when it swaps a water-loving side group for a water-fearing one or falls at the active site.
+> Where do nonpolar R groups sit in a protein dissolved in the cell? => Mostly **inside**, away from water
+~ R group = the side chain that makes amino acids different
+~ denature = to lose shape and so function
+? A mutation swaps a charged amino acid for a nonpolar one inside an active site. Most likely the protein | works less well | is unchanged | becomes DNA | gets longer :: Shape and charge.
+? Boiling an egg changes proteins' | folding, not their amino acid order | order | number of atoms | elements :: Denature.
+! Hydrogen bonds between backbone atoms make ___ structure. | secondary | primary | quaternary | no :: Helix, sheet.
+! Hemoglobin's four chains show ___ structure. | quaternary | tertiary only | primary | secondary :: Several chains.
+! A protein that spans a membrane has in the middle mostly ___ R groups. | hydrophobic | charged | polar | acidic :: Like the lipid tails.
+@ap AP Biology > Unit 2, Cells | The parts of cells, how things cross membranes, and where cells came from.
+#
+^ I can link organelles to functions.
+. Click through this animal cell's parts. | {"params":{"kind":0},"layers":{"surface":true,"inside":true}}
+- **Ribosomes** make protein; **rough ER** makes and moves it; **smooth ER** lipids, detox; **Golgi** folds, sorts, ships; **lysosomes** digest.
+- **Mitochondria** ATP: folded inner membrane; **chloroplasts** sugar: thylakoids, stroma. **Vacuole** stores. Nucleus.
+- **Secretion**: rough ER → Golgi → vesicle → membrane.
+- Ribosomes in all life: common ancestry.
+- Follow a protein that will leave the cell: it is made on ribosomes of the rough ER, folded, sent by vesicle to the Golgi, sorted, and released at the membrane. A cell with many of one organelle shows what that cell does.
+> Pancreas cells that export enzymes => much **rough ER and Golgi**
+~ organelle = a cell part with its own job
+~ Golgi complex = stacked sacs that finish and ship proteins
+? Muscle cells have many | mitochondria | chloroplasts | cell walls | vacuoles :: ATP.
+? A cell that can't form lysosomes will | pile up undigested waste | make no protein | lose its nucleus | stop breathing at once :: Tay–Sachs like.
+! The folds in the inner mitochondrial membrane | add area for making ATP | store DNA | digest fat | hold chlorophyll :: Surface.
+! Which is found in plant cells and not animal cells? | Chloroplast | Ribosome | Mitochondrion | Golgi :: Also wall.
+! That all cells have ribosomes is evidence for | common ancestry | no evolution | recent origin | viruses :: Shared.
+#
+^ I can explain why cells are small.
+. Compare the outside surface with all the space it must serve inside. | {"params":{"kind":0},"layers":{"surface":true}}
+- **Surface area : volume** falls as size grows. Cube: 6s²/s³ = **6/s**. Sphere 3/r.
+- Small cells exchange better; folds, flat or long shapes raise SA:V.
+- Bigger animals lose heat slower.
+- As a cell grows, its volume rises faster than its surface, so exchange cannot keep up. Folds, flat shapes and thin extensions add surface without adding much volume, as in the lining of the intestine.
+> Cube 2 → 4 => ratio 3 → **1.5**
+~ surface area to volume ratio = outside area per unit of inside space
+~ microvilli = tiny folds that add absorbing surface
+?n What is the SA:V ratio of a cube with sides of 3? | 2 |  | 0 :: 54 ÷ 27 = 2
+? Which cell exchanges materials fastest for its size? | The one with the largest SA:V | The largest | The roundest big one | The oldest :: Ratio.
+!n A 1 × 1 × 8 block: what is its surface area to volume ratio? | 4.25 |  | 0 :: (4 × 8 + 2) ÷ 8 = 4.25
+! Root hairs help roots by | adding surface area | storing water | making sugar | blocking salt :: Absorb.
+! A mouse needs more food per gram than an elephant since it | has more surface per volume and loses heat faster | is slower | is cold-blooded | has bigger cells :: Heat.
+#
+^ I can explain membranes and transport.
+. The outer sheet lets some things through and not others. | {"params":{"kind":0},"layers":{"surface":true,"inside":true}}
+- **Fluid mosaic**: phospholipids, proteins, cholesterol. Small **nonpolar** (O₂, CO₂) pass freely; ions and large polar need proteins.
+- **Passive**: diffusion, **facilitated** (channels, aquaporins): down the gradient, no energy. **Active**: against, ATP; **Na⁺/K⁺ pump**; cotransport.
+- Small nonpolar molecules slip straight through the membrane; ions and large polar molecules need proteins. Movement down a gradient is passive even when it goes through a protein; only movement up a gradient costs energy.
+> Glucose enters by a carrier from high to low => **facilitated diffusion**
+~ selectively permeable = letting only some substances through
+~ concentration gradient = a difference in amount across a space
+? Which crosses the lipid part most easily? | O₂ | Na⁺ | glucose | a protein :: Small, nonpolar.
+? Moving ions from low to high concentration needs | energy | nothing | only a channel | osmosis :: Active.
+! A poison that stops ATP production would first stop | the sodium–potassium pump | diffusion of CO₂ | osmosis | aquaporins :: Active.
+! White blood cells take in bacteria by | endocytosis | exocytosis | osmosis | facilitated diffusion :: Engulf.
+! Facilitated diffusion levels off at high concentration because | carriers are all busy | ATP runs out | the membrane melts | the gradient flips :: Saturation.
+#
+^ I can predict water movement.
+. Imagine salty water outside this cell: which way would water go? | {"params":{"kind":1},"layers":{"surface":true,"inside":true}}
+- Water moves to **higher solute / lower water potential**. **Hypertonic** outside: cell shrinks; **hypotonic**: swells; isotonic.
+- **Ψ = Ψ_p + Ψ_s; Ψ_s = −iCRT** (R = 0.0831, T in K). Open beaker: Ψ_p = 0.
+- Plant: turgor vs. plasmolysis.
+- **Osmoregulation**: contractile vacuole, kidneys.
+- Water moves toward lower water potential, which usually means toward more solute. Compare the two sides first, then say what happens to the cell: animal cells may burst or shrivel, while plant cells become firm or pull from their walls.
+> 1.0 M sucrose, 295 K => **−24.5 bars**
+~ water potential = the tendency of water to leave a place
+~ turgor pressure = the push of water against a cell wall
+?n Ψ_p = 3 bars and Ψ_s = −8 bars. What is Ψ? | -5 | bars | 0 :: 3 − 8 = -5
+?n NaCl (i = 2) at 0.1 M and 300 K, R = 0.0831. What is Ψ_s in bars, to 2 decimals? | -4.99 | bars | 0.01 :: 0 − 2 × 0.1 × 0.0831 × 300 = -4.986
+! Potato pieces gain mass in distilled water because water moves | in, toward lower water potential | out | nowhere | in, toward higher potential :: Solutes inside.
+! Red blood cells in very salty water | shrink | burst | stay | divide :: Hypertonic.
+! A freshwater protist's contractile vacuole | pumps out water | stores food | takes in salt | moves DNA :: Constant inflow.
+#
+^ I can explain compartments and cell origins.
+. Each inner membrane makes a small room with its own conditions. | {"params":{"kind":1},"layers":{"inside":true}}
+- **Compartments** separate reactions and add surface.
+- **Endosymbiosis**: mitochondria and chloroplasts came from free prokaryotes: **own circular DNA, own ribosomes, double membrane, divide on their own**.
+- Lysosome: acidic inside, safe outside.
+- Compartments let reactions that need different conditions happen at once and add membrane surface. The evidence that mitochondria and chloroplasts were once free-living includes their own circular DNA, their own ribosomes and their double membranes.
+> Mitochondrial DNA is circular like bacteria's => **endosymbiosis**
+~ endosymbiosis = one cell living inside another, becoming part of it
+~ prokaryote = a cell with no nucleus or membrane-bound organelles
+? Antibiotics that hit bacterial ribosomes can harm mitochondria because | their ribosomes are similar | they are viruses | they lack DNA | they make sugar :: Shared origin.
+? Lysosome enzymes that leak do little harm since the cytosol is | not acidic enough | too hot | dry | full of DNA :: pH 7.2.
+! Which came first in the usual account? | Mitochondria, then chloroplasts | Chloroplasts | Nucleus from chloroplast | Both from animals :: Nearly all eukaryotes have mitochondria.
+! Keeping hydrogen ions between two membranes lets cells | make ATP | divide | see | store fat :: Gradient.
+! Bacteria carry out respiration on | their cell membrane | mitochondria | Golgi | the nucleus :: Folds.
+@ap AP Biology > Unit 3, Cellular energetics | How cells capture energy and spend it.
+#
+^ I can explain enzymes.
+- **Lower activation energy**; not used up; don't change ΔG. **Active site** fits the substrate by shape and charge.
+- **Temperature, pH**: optimum; beyond it denature. More substrate: faster until saturated.
+- **Competitive** inhibitor (active site; more substrate helps) vs. **noncompetitive** (allosteric).
+- Rate = slope at the start. Controls.
+- Enzymes lower the energy needed to start a reaction but do not change how much energy it releases. When a graph levels off as substrate is added, all the active sites are busy, so only more enzyme would speed it further.
+> Product 12 μmol in 3 min => **4 μmol/min**
+~ activation energy = the push needed to start a reaction
+~ active site = where the substrate binds
+?n O₂ rises from 2 mL to 14 mL in 4 minutes. What is the rate in mL/min? | 3 | mL/min | 0 :: (14 − 2) ÷ 4 = 3
+? Adding lots of substrate restores the rate. The inhibitor is | competitive | noncompetitive | a cofactor | a product of DNA :: Same site.
+! Cooling an enzyme slows it because | there are fewer collisions | it denatures | the site changes for good | pH falls :: Reversible.
+! An enzyme makes a reaction faster but does not change | the overall free energy change | the speed | the activation energy | the path :: ΔG.
+! The best negative control for an enzyme test is | the same mix with boiled enzyme or none | more enzyme | no substrate color | another enzyme :: Baseline.
+#
+^ I can explain energy and ATP.
+- Life needs a constant **energy input** more than it uses; order inside costs disorder outside. No break of the 2nd law.
+- **Coupling**: ATP → ADP + P drives uphill reactions, often by phosphorylation.
+- **Autotrophs** (photo, chemo), **heterotrophs**.
+- Pathways are shared by all life: glycolysis.
+- Cells link reactions that release energy to ones that need it, mostly through ATP. No energy is created: ATP simply carries it from one place to the other, and some is always lost as heat.
+> Building protein (+) with ATP splitting (−) => together **negative**: goes
+~ exergonic = releasing free energy
+~ energy coupling = using a downhill reaction to push an uphill one
+? A cell that stops taking in energy will | die | gain order | make its own | stay the same :: Loss exceeds input.
+?n A reaction needs +20 kJ/mol; ATP gives −30.5. What is the net in kJ/mol? | -10.5 | kJ/mol | 0 :: 20 − 30.5 = -10.5
+! Glycolysis in bacteria, plants and people is evidence of | common ancestry | separate origins | recent change | symbiosis only :: Conserved.
+! Bacteria at deep-sea vents that use H₂S are | chemoautotrophs | photoautotrophs | herbivores | parasites :: Chemical energy.
+! ATP releases energy when | a phosphate is removed | it is made | it binds sugar | it freezes :: ADP.
+#
+^ I can explain photosynthesis.
+- 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. **Light reactions** (thylakoid): water split → **O₂**, electrons PSII → ETC → PSI → **NADPH**; H⁺ gradient → **ATP synthase**.
+- **Calvin cycle** (stroma): CO₂ + ATP + NADPH → sugar.
+- **Pigments** absorb red, blue; reflect green.
+- Limiting: light, CO₂, temperature. Leaf disks, DCPIP.
+- The light reactions need light and water and make ATP, NADPH and oxygen; the Calvin cycle uses that ATP and NADPH to build sugar from carbon dioxide. Stop either one and the other soon stops too.
+> Block the thylakoid H⁺ leak path (ATP synthase) => no **ATP**, Calvin stops
+~ chemiosmosis = making ATP from an ion gradient
+~ stroma = the fluid of a chloroplast around the thylakoids
+? The oxygen given off comes from | water | CO₂ | sugar | air :: Split at PSII.
+? Heavy oxygen in CO₂ supplied to a plant ends up mostly in | sugar and water | O₂ gas | chlorophyll | ATP only :: O₂ is from water.
+! Turn off the lights and the Calvin cycle soon stops as it lacks | ATP and NADPH | CO₂ | water | enzymes :: Products of light.
+! H⁺ builds up in the | thylakoid space | stroma | cytosol | nucleus :: Then flows out.
+! Under green light alone a leaf photosynthesizes | slowly, as green is mostly reflected | fastest | not affected | only at night :: Spectrum.
+#
+^ I can explain cellular respiration.
+- **Glycolysis** (cytosol): glucose → 2 pyruvate, 2 ATP, NADH. **Krebs** (matrix): CO₂, NADH, FADH₂. **ETC** (inner membrane): electrons → **O₂ final acceptor** → water; H⁺ into intermembrane space; **ATP synthase**.
+- **Fermentation** frees NAD⁺: lactate, or alcohol + CO₂.
+- **Uncoupling**: heat (brown fat).
+- Most ATP comes from the last stage, where electrons pass along a chain, pump protons and let them flow back through ATP synthase. Without oxygen to take the electrons the chain stops, and fermentation only frees NAD⁺ so glycolysis can go on.
+> No O₂ => ETC backs up, NAD⁺ short: **fermentation**
+~ fermentation = remaking NAD⁺ without oxygen so glycolysis goes on
+~ matrix = the inner fluid of a mitochondrion
+? Cyanide blocks the last electron carrier. First, | the H⁺ gradient and ATP fall | glycolysis stops | O₂ is used faster | CO₂ rises :: ETC stops.
+? Most ATP in aerobic respiration is made by | ATP synthase | glycolysis | Krebs directly | fermentation :: Chemiosmosis.
+! Germinating seeds use more O₂ than dry seeds because they | respire more | photosynthesize | are dead | are bigger :: Growth.
+! A protein that lets H⁺ leak back without ATP synthase makes | heat | sugar | more ATP | O₂ :: Uncoupled.
+! The CO₂ you breathe out was released mainly in | the Krebs cycle and pyruvate step | glycolysis | the ETC | fermentation in the lung :: Carbon leaves.
+@ap AP Biology > Unit 4, Cell communication and cell cycle | How cells talk, and how they decide to divide.
+#
+^ I can compare kinds of signaling.
+. Signals meet the cell at its surface or pass inside. | {"params":{"kind":0},"layers":{"surface":true,"inside":true}}
+- **Direct contact** (gap junctions, plasmodesmata, antigen presentation); **local** (paracrine, synapse); **long distance** (hormones).
+- **Quorum sensing** in bacteria.
+- The same signal can do different things in different cells.
+- Only cells with the **receptor** respond.
+- Distance decides the method: touching cells use direct contact, neighbors use local signals, and far-off cells need hormones carried by the blood. Only cells with the matching receptor respond, however widely the signal travels.
+> Insulin travels in blood => **endocrine**
+~ ligand = a signal molecule that binds a receptor
+~ paracrine = signaling to nearby cells
+? A nerve releases a chemical onto the next cell across a tiny gap. This is | local signaling | endocrine | contact | quorum sensing :: Synaptic.
+? Plant cells share signals straight through | plasmodesmata | blood | gap in the wall of animals | stomata :: Channels.
+! A hormone reaches all cells but affects only some since only some have | the receptor | blood | DNA | ATP :: Target.
+! Quorum sensing lets bacteria act | once there are enough of them | alone | as viruses | when dead :: Density.
+! Epinephrine relaxes some muscle and tightens other because cells | have different receptors and pathways | have different DNA | get different hormones | are damaged :: Context.
+#
+^ I can trace signal transduction.
+. Follow a message from the surface to the nucleus. | {"params":{"kind":0},"layers":{"surface":true,"inside":true}}
+- **Reception → transduction → response**. **Nonpolar** (steroid) signals enter; **polar** bind outside.
+- **GPCR** → G protein → enzyme → **cAMP** (second messenger) → **kinase cascade**: **amplifies**.
+- Response: gene expression, enzyme activity, cell death.
+- Mutations or drugs anywhere change the result.
+- A signal passes through three stages: reception, transduction and response. Each step can switch on many molecules in the next, so one signal molecule can have a huge effect. A mutation in any step can block it or leave it always on.
+> 1 receptor → 100 cAMP → each kinase 100 => **10,000**×
+~ second messenger = a small molecule that spreads the signal inside
+~ phosphorylation cascade = kinases switching on kinases
+? A steroid hormone's receptor is usually | inside the cell | on the outside | in blood | absent :: Crosses lipid.
+? A toxin keeps the G protein always on. The cell will | respond with no signal | not respond | lose receptors at once | divide :: Cholera.
+! A drug blocks a kinase in mid pathway. Earlier steps | still happen; later ones do not | stop | reverse | speed up all :: Downstream.
+!n Each of 3 steps activates 10 molecules per molecule. How many are active at the end from 1 signal? | 1000 |  | 0 :: 10 × 10 × 10 = 1000
+! A mutant receptor that can't bind ligand causes | no response | constant response | faster response | a new hormone :: Reception fails.
+#
+^ I can explain feedback.
+. The cell adjusts what it does by the result of what it did. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Negative**: returns to set point: blood sugar (**insulin, glucagon**), temperature.
+- **Positive**: moves further: childbirth (oxytocin), ripening (ethylene), clotting.
+- Parts: stimulus, receptor, control, effector.
+- Predict what happens if a part fails: diabetes.
+- Negative feedback brings a value back toward its set point, as with blood sugar or body temperature. Positive feedback pushes it farther the same way until an event ends it, as with birth or fruit ripening.
+> Trace the loop after a meal => Sugar up → insulin up → cells take in sugar → sugar down → insulin **down**
+~ homeostasis = keeping inside conditions steady
+~ positive feedback = a response that increases its own cause
+? One ripe apple speeds ripening in the bowl: | positive feedback | negative feedback | homeostasis | osmosis :: Ethylene.
+? After fasting, the pancreas releases | glucagon | insulin | oxytocin | ethylene :: Raise glucose.
+! Type 1 diabetes results from a lack of | insulin | glucagon | receptors in plants | glucose :: Cells destroyed.
+! Shivering stops when you warm up because of | negative feedback | positive feedback | adaptation in genes | quorum :: Set point.
+! In a graph, a variable that wavers around a level shows | negative feedback | positive feedback | no control | death :: Steady.
+#
+^ I can describe mitosis.
+. In division the nucleus sorts its chromosomes into two equal sets. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Interphase**: G₁ grow, **S** copy DNA, G₂ prepare. **M**: prophase, metaphase, anaphase, telophase; **cytokinesis** (furrow; cell plate).
+- Result: **2 identical** cells: growth, repair, asexual.
+- **Sister chromatids** part in anaphase.
+- DNA amount doubles in S.
+- Mitosis gives two nuclei with the same DNA, for growth and repair. Remember that DNA is copied before mitosis starts, in S phase, so each chromosome enters already doubled as two joined sister chromatids.
+> 2n = 8: anaphase => **16** chromosomes for a moment, 8 per end
+~ sister chromatids = two copies of a chromosome, joined
+~ cytokinesis = splitting the cytoplasm
+?n A cell with 46 chromosomes finishes mitosis. How many does each new cell have? | 46 |  | 0 :: 92 ÷ 2 = 46
+?n In a root tip, 20 of 200 cells are in mitosis and the cycle takes 24 h. About how many hours is mitosis? | 2.4 | h | 0 :: 20 ÷ 200 × 24 = 2.4
+! DNA is copied in | S phase | G₁ | metaphase | cytokinesis :: Synthesis.
+! A drug that stops spindle fibers holds cells at | metaphase | S | G₀ | telophase :: Can't separate.
+! Plant cells divide the cytoplasm with a | cell plate | cleavage furrow | spindle | flagellum :: Wall.
+#
+^ I can explain how the cycle is regulated.
+. Checkpoints read signals and DNA condition before going on. | {"params":{"kind":0},"layers":{"surface":true,"inside":true}}
+- **Checkpoints** G₁, G₂, M. **Cyclins** rise and fall; bind **CDKs**.
+- Damaged DNA: stop, repair or **apoptosis** (p53).
+- **Cancer**: growth genes stuck on, brake genes lost.
+- Checkpoints stop the cycle when DNA is damaged or chromosomes are not attached. Cyclins rise and fall and switch on kinases that push the cell forward. Cancer follows when several of these controls fail together.
+> p53 broken => damaged cells **keep dividing**
+~ cyclin = a protein whose level times the cell cycle
+~ apoptosis = programmed cell death
+? Cyclin is present but its CDK is missing. The cell | stalls at the checkpoint | divides faster | becomes a gamete | grows forever :: Needs both.
+? Cancer usually needs | several mutations | one cell dying | a virus always | no DNA :: Accumulate.
+! Apoptosis shapes fingers by | removing the cells between | adding bone | melting DNA only | mitosis :: Development.
+! The M checkpoint checks that | chromosomes are attached to the spindle | DNA is copied | the cell is large | ATP is gone :: Before anaphase.
+! Mature nerve cells mostly sit in | G₀ | S | M | G₂ :: Not dividing.
+@ap AP Biology > Unit 5, Heredity | How traits pass from parents to young.
+#
+^ I can explain meiosis.
+- **Meiosis I**: homologs pair, **cross over**, separate. **II**: sister chromatids separate. 1 diploid → **4 haploid**, all different.
+- Mitosis: 1 division, identical.
+- **Nondisjunction**: extra or missing: trisomy 21.
+- DNA once copied, twice divided.
+- Meiosis has one round of copying and two of dividing. The first division separates matching pairs and halves the chromosome number; the second separates sister chromatids, much like mitosis. Failure to separate gives cells with too many or too few.
+> 2n = 6 => gametes with **3**
+~ homologous chromosomes = a matched pair, one from each parent
+~ haploid = having one set of chromosomes
+?n A species has 2n = 20. How many chromosomes are in a sperm cell? | 10 |  | 0 :: 20 ÷ 2 = 10
+? Homologous pairs separate in | anaphase I | anaphase II | mitosis | S phase :: First.
+! If homologs fail to part in meiosis I, how many of the 4 gametes are abnormal? | 4 | 2 | 1 | 0 :: Two n + 1, two n − 1.
+! Meiosis II is most like | mitosis | fertilization | crossing over | S phase :: Sisters part.
+! All life uses DNA, ribosomes and glycolysis: these shared parts show | common ancestry | chance | meiosis | mutation only :: Conserved.
+#
+^ I can explain sources of genetic diversity.
+- **Crossing over** (prophase I), **independent assortment** (2ⁿ), **random fertilization**; mutation.
+- **Recombinant** gametes: new allele mixes.
+- Diversity feeds natural selection.
+- Three things mix genes: crossing over trades parts between partners, independent assortment lines pairs up at random, and fertilization joins any two gametes. Together they make nearly every offspring different, which gives natural selection something to act on.
+> n = 3 => **8** kinds from assortment alone
+~ independent assortment = each pair lines up without regard to others
+~ crossing over = swapping matching pieces between homologs
+?n A species has n = 4. How many gamete types come from independent assortment alone? | 16 |  | 0 :: 2 × 2 × 2 × 2 = 16
+? Crossing over happens in | prophase I | metaphase II | G₁ | anaphase of mitosis :: Tetrads.
+! Two brothers differ mainly because of | meiosis and fertilization | mitosis | different parents' cells | food only :: Shuffled.
+!n n = 2 in each parent. How many zygote combinations, without crossing over? | 16 |  | 0 :: 4 × 4 = 16
+! When the environment changes, a sexually reproducing population has the edge because it | varies | is larger always | grows faster | never mutates :: Selection.
+#
+^ I can solve Mendelian problems.
+- **Segregation; independent assortment**. Aa × Aa 3:1; AaBb × AaBb **9:3:3:1**. Multiply for *and*, add for *or*.
+- **Test cross** with aa. **Pedigrees**: skip generation → recessive.
+- **χ²** = Σ(o − e)²/e; df = classes − 1; critical 3.84 (df 1), 7.82 (df 3) at .05.
+- Below critical: fail to reject.
+- For independent genes solve each one alone, then multiply the probabilities. Use chi-square to decide whether counts differ from the expected ratio by more than chance; if the value is under the critical value, you fail to reject the null hypothesis.
+> AaBb × AaBb: P(aabb) => ¼ × ¼ = **1/16**
+~ genotype = the alleles an organism has
+~ test cross = crossing with a homozygous recessive to learn a genotype
+?n AaBbCc × AaBbCc: what is the chance of aabbcc, to 4 decimals? | 0.0156 |  | 0.0001 :: 0.25 × 0.25 × 0.25 = 0.0156
+?n Expected 75 : 25, observed 65 : 35. What is χ², to 2 decimals? | 5.33 |  | 0.01 :: (10 × 10) ÷ 75 + (10 × 10) ÷ 25 = 5.33
+! With χ² = 5.33, df = 1 and critical value 3.84 you | reject the 3:1 model | accept it | need more classes | can't decide :: Larger.
+! Two unaffected parents have an affected child. The allele is | recessive | dominant | on Y | mitochondrial :: Carriers.
+!n Aa × aa gives 80 young. How many aa are expected? | 40 |  | 0 :: 80 ÷ 2 = 40
+#
+^ I can solve non-Mendelian problems.
+- **Linked genes**: too many parental types. **Recombination % = map units**.
+- **Sex-linked**: X^{a}Y shows; fathers pass X to daughters.
+- **Incomplete, codominant, multiple alleles, polygenic, pleiotropy**.
+- **Mitochondrial, chloroplast**: from the mother.
+- Suspect a pattern beyond Mendel when ratios look wrong: more males affected suggests a sex-linked gene, parents' types appearing far more often than mixtures suggests linked genes, and traits passed only by the mother suggest mitochondrial genes.
+> 41, 9, 9, 41 => 18/100 = **18 map units**
+~ linked genes = close together on one chromosome
+~ map unit = 1% recombination
+?n Offspring: 430, 420 parental and 70, 80 recombinant. How many map units apart are the genes? | 15 |  | 0 :: (70 + 80) ÷ 1000 × 100 = 15
+? A colorblind father and a mother with no colorblind allele: their sons are | all with normal vision | all colorblind | half colorblind | carriers :: X from mother.
+! All children of an affected mother and none of an affected father show a trait. It is likely | mitochondrial | X-linked | Y-linked | dominant :: Maternal.
+! Red × white gives pink. Pink × pink gives white in | 1/4 | 1/2 | 3/4 | none :: Incomplete.
+! Type A (AO) × type B (BO) may have a child of type | any of A, B, AB, O | AB only | A or B only | O only :: Codominant.
+#
+^ I can explain environment and phenotype.
+- **Phenotypic plasticity**: same genes, different results: hydrangea and soil pH, Siamese fur and temperature, sun and skin.
+- Environment changes gene expression.
+- Test: same genotype in different conditions.
+- The same genes can give different results in different conditions, as when soil acidity changes flower color. To show this in an experiment, raise genetically identical organisms in different environments and keep all else the same.
+> Clones grown high and low differ in height => **environment**
+~ phenotypic plasticity = one genotype giving different forms in different conditions
+~ norm of reaction = the range of forms from one genotype
+? A Siamese cat's cold paws grow dark fur since the pigment enzyme works | only when cool | only when hot | in light | in water :: Temperature.
+? The best test of environment's effect uses | cloned plants in different soils | different species | one plant | random seeds in one soil :: Control genes.
+! Identical twins raised apart who differ in weight show | environmental effect | mutation in all cells | linkage | meiosis :: Same DNA.
+! Hydrangea flowers change color with soil | pH | depth | color | weight :: Aluminum.
+! Winter-white fur in hares is set off by | day length | choice | food color | new genes :: Expression.
+@ap AP Biology > Unit 6, Gene expression and regulation | From DNA to trait, and how cells control it.
+#
+^ I can explain DNA structure and replication.
+. Open the helix and see the two strands that each serve as a pattern. | {"params":{"open":50}}
+- **Antiparallel**; A–T (2 H bonds), G–C (3); purine with pyrimidine. Sugar–phosphate backbone.
+- **Semiconservative**. **Helicase, topoisomerase, primase, DNA polymerase (5′→3′), ligase**. **Leading, lagging** (Okazaki).
+- Prokaryote: circular, plasmids; eukaryote: linear.
+- DNA, RNA differences: U, ribose.
+- The two strands run in opposite directions and each serves as a pattern for a new one. DNA polymerase adds only to the 3′ end, so one strand is made in one piece and the other in short pieces joined by ligase.
+> 5′-ATGC-3′ => partner **3′-TACG-5′**
+~ semiconservative = each new molecule keeps one old strand
+~ ligase = the enzyme that joins DNA pieces
+?n DNA has 22% A. What percent is C? | 28 | % | 0 :: (100 − 2 × 22) ÷ 2 = 28
+? The lagging strand is made in pieces because polymerase | adds only to the 3′ end | is slow | lacks energy | runs both ways :: Direction.
+! After heavy DNA is copied twice in light nucleotides, what fraction of molecules still has a heavy strand? | 1/2 | 1/4 | 0 | all :: 2 of 4.
+! Which enzyme unwinds DNA? | Helicase | Ligase | Primase | Polymerase :: Opens.
+! DNA rich in G–C needs more heat to separate since each pair has | 3 hydrogen bonds | 2 | covalent links | uracil :: Stronger.
+#
+^ I can explain transcription and RNA processing.
+. Turn on the RNA: it is built along one strand. | {"params":{"open":70},"layers":{"rna":true}}
+- **RNA polymerase** reads the **template 3′→5′**, makes RNA 5′→3′; promoter. U for T.
+- Eukaryotes: **5′ cap, poly-A tail, introns cut, exons joined**. **Alternative splicing**: many proteins per gene.
+- RNA polymerase reads one strand and builds a matching RNA with U in place of T. In eukaryotes the first copy is cut and joined, and joining the exons in different ways lets one gene make several proteins.
+> Template 3′-TAC-5′ => mRNA **5′-AUG-3′**
+~ intron = a piece cut out of the first RNA
+~ promoter = where RNA polymerase starts
+? Humans make far more proteins than they have genes largely by | alternative splicing | more ribosomes | extra DNA copies | mutation :: Exon choice.
+? A cap and tail help mRNA | last longer and get translated | replicate | become DNA | stay in the nucleus :: Protect.
+! Template 3′-GGATCA-5′ gives mRNA | 5′-CCUAGU-3′ | 5′-CCTAGT-3′ | 5′-GGAUCA-3′ | 5′-UGAUCC-3′ :: Pair with U.
+!n Exons are 120, 90 and 60 bases; introns 200 and 300. How long is the spliced mRNA, without cap and tail? | 270 |  | 0 :: 120 + 90 + 60 = 270
+! Transcription in bacteria and translation can happen together since they have | no nucleus | no ribosomes | no mRNA | introns :: Same space.
+#
+^ I can explain translation.
+. Three bases at a time call for one amino acid. | {"params":{"open":60},"layers":{"rna":true,"protein":true}}
+- **Initiation** (AUG, Met), **elongation**, **termination** (stop). **tRNA** anticodon; ribosome makes peptide bonds.
+- Code: nearly universal, redundant.
+- **Retroviruses**: reverse transcriptase RNA → DNA.
+- Read the codon chart 5′→3′.
+- Read the mRNA three letters at a time beginning at AUG. Each tRNA matches a codon and brings its amino acid, and the ribosome joins them until a stop codon. The nearly universal code is strong evidence of common ancestry.
+> AUG-GCU-UAA => **Met–Ala**, stop
+~ codon = three mRNA bases that name an amino acid
+~ reverse transcriptase = the enzyme that makes DNA from RNA
+?n A coding part of 303 bases including the stop codon gives how many amino acids? | 100 |  | 0 :: 303 ÷ 3 − 1 = 100
+? Bacteria can make human insulin since | the genetic code is shared | they have human cells | insulin is small | they lack ribosomes :: Universal.
+! HIV carries reverse transcriptase to turn its | RNA into DNA | DNA into RNA | protein into RNA | sugar into ATP :: Retrovirus.
+! The anticodon pairing with codon 5′-GCA-3′ is | 3′-CGU-5′ | 3′-GCA-5′ | 5′-CGU-3′ | 3′-CGT-5′ :: Antiparallel.
+! A tRNA's job is to | bring the matching amino acid | cut introns | copy DNA | make ATP :: Adapter.
+#
+^ I can explain gene regulation.
+. All your cells hold this same DNA; which parts are read differs. | {"params":{"open":30},"layers":{"rna":true}}
+- **Operons**: *lac* (inducible: lactose removes repressor), *trp* (repressible).
+- Eukaryotes: **transcription factors**, enhancers; **epigenetic**: acetyl loosens, methyl silences; **small RNAs**.
+- **Cell specialization** = different genes on. Development timing.
+- Every cell holds the same genes, so cells differ in which ones they use. Bacteria switch groups of genes with operons, while eukaryotes control access to DNA, transcription factors, RNA processing and more.
+> No lactose => repressor on operator: **off**
+~ operon = bacterial genes switched together
+~ epigenetic change = altering gene use without changing the sequence
+? A mutant *lac* repressor that can't bind DNA leaves the operon | always on | always off | lactose-only | deleted :: Nothing blocks.
+? Liver and brain cells differ because they | express different genes | have different DNA | come from different parents | lack ribosomes :: Regulation.
+! Adding methyl groups to a gene's DNA usually | turns it down | turns it up | mutates it | copies it :: Silence.
+! Small interfering RNA lowers a protein by | destroying its mRNA | cutting DNA | blocking ATP | adding codons :: RNAi.
+! High tryptophan makes the *trp* operon | shut off | turn on | mutate | move :: Repressible.
+#
+^ I can predict effects of mutations.
+. Slide the mutation control and see which pair changes. | {"params":{"mutation":3,"open":40},"layers":{"rna":true,"protein":true}}
+- **Substitution**: silent, missense, nonsense; **frameshift** from insertion/deletion (not ×3).
+- Causes: copying errors, radiation, chemicals. Effect can be good, bad or none: **depends on environment**.
+- **Horizontal transfer** in bacteria: transformation, transduction, conjugation. Viral recombination.
+- Adding or removing one base shifts every codon after it, so it usually does more harm than swapping one base. Whether a mutation is harmful, neutral or helpful depends on the environment, and only those in gametes are inherited.
+> Delete 1 base early => **frameshift**, most codons change
+~ frameshift = a change in how the bases are grouped into threes
+~ transformation = taking up DNA from outside
+? A substitution that changes nothing in the protein is possible because the code is | redundant | overlapping | universal | random :: Several codons.
+? Bacteria pass resistance plasmids by cell contact in | conjugation | transduction | transcription | mitosis :: Horizontal.
+! Which likely harms a protein most? | One base deleted near the start | One base changed in the third position | Three bases deleted at the end | A change in an intron's middle :: Frameshift.
+! Only mutations in ___ can pass to children. | sperm or egg cells | skin cells | liver cells | any cell :: Germ line.
+! A mutation is *beneficial* depending on | the environment | its length | the lab | its age :: Selection.
+#
+^ I can explain biotechnology.
+. Scientists can cut, copy, sort and read this molecule. | {"params":{"open":20}}
+- **PCR** copies: doubles per cycle. **Gel electrophoresis**: DNA negative → + end; **small farther**. **Restriction enzymes**, ligase, plasmids: **transformation**. **Sequencing**. **CRISPR**.
+- Uses: forensics, insulin, phylogeny, GMOs.
+- Read a gel with a ladder.
+- On a gel, DNA moves toward the positive end and small pieces travel farthest. PCR makes many copies of a chosen piece, plasmids carry genes into bacteria, and CRISPR cuts DNA at a chosen place.
+> 5 cycles from 1 => **32**
+~ PCR = copying a chosen DNA piece many times
+~ restriction enzyme = a protein that cuts DNA at a set sequence
+?n A PCR starts with 10 copies. How many after 4 cycles? | 160 |  | 0 :: 10 × 2 × 2 × 2 × 2 = 160
+?n A circular plasmid is cut at 3 sites. How many pieces form? | 3 |  | 0 :: 3 + 0 = 3
+! In a gel the band farthest from the wells is | the shortest fragment | the longest | the most positive | protein :: Moves easiest.
+! Bacteria that grow on ampicillin after a plasmid lab | took up the plasmid | are dead | lack DNA | are viruses :: Selection.
+!n A linear DNA is cut at 3 sites. How many fragments form? | 4 |  | 0 :: 3 + 1 = 4
+@ap AP Biology > Unit 7, Natural selection | How populations change over time.
+#
+^ I can explain natural and artificial selection.
+- **Variation + inherited + more young than survive + some do better** ⇒ change. **Fitness** = reproductive success.
+- Selects **phenotypes** in an **environment**; populations evolve, not individuals.
+- **Artificial**: people choose: dogs, corn.
+- **Directional, stabilizing, disruptive**. Convergent evolution.
+- Selection acts on individuals but only populations evolve. It needs variation that is inherited and affects how many offspring survive. Organisms do not change because they need to; useful variants already present simply become more common.
+> Drought leaves only hard seeds => finch beaks **deeper** next generation
+~ fitness = how many surviving young an organism leaves
+~ selective pressure = something in the environment that affects survival
+? Antibiotics cause resistance to spread because they | kill the nonresistant, leaving the rest to breed | create the mutation | teach bacteria | feed them :: Selection.
+? Human birth weight in the past, with both extremes at risk, shows ___ selection. | stabilizing | directional | disruptive | artificial :: Middle.
+! Sharks and dolphins look alike through | convergent evolution | close relation | drift | gene flow :: Same pressures.
+! Which statement is right? | Populations evolve | Individuals evolve | Need creates genes | Evolution has a goal :: Generations.
+! If the environment changes back, the formerly favored trait may | become less common | stay best forever | vanish at once | turn dominant :: Context.
+#
+^ I can explain population genetics.
+- **Mutation** (raw), **gene flow** (makes groups alike), **genetic drift** (chance, small populations): **bottleneck, founder**. Nonrandom mating.
+- Drift can fix harmful alleles.
+- Low diversity ⇒ risk.
+- Selection is not random; drift is.
+- Chance matters most in small populations: a disaster or a few founders can remove alleles no matter how useful they are. Moving individuals makes populations more alike, and mutation is the only source of wholly new alleles.
+> 20 settlers, 1 with a rare allele => common later: **founder effect**
+~ genetic drift = random change in allele frequency
+~ bottleneck = a sharp drop in population size
+? Cheetahs' low diversity is best explained by | a past bottleneck | gene flow | large population | strong mutation :: Few survivors.
+? Building a road that splits a frog population will reduce | gene flow | mutation | drift | selection to zero :: Isolation.
+! Drift matters most when a population is | small | huge | moving | old :: Chance.
+! New alleles arise by | mutation | selection | drift | mating choice :: Source.
+! Pollen blown between two fields makes the fields' gene pools | more alike | more different | smaller | fixed :: Flow.
+#
+^ I can use Hardy-Weinberg equilibrium.
+- **p + q = 1; p² + 2pq + q² = 1**. Conditions: **large, no mutation, no migration, random mating, no selection**.
+- Start with recessives: **q = √(q²)**.
+- A null model: differences ⇒ evolving.
+- Count alleles from genotypes.
+- Begin with the recessive phenotype, because its frequency is q². Take the root for q, subtract from 1 for p, and then find 2pq for carriers. If real numbers differ from the prediction, at least one of the five conditions is not met.
+> 9% recessive => q .3, p .7, carriers **42%**
+~ allele frequency = share of all copies of a gene that are one allele
+~ equilibrium = no change from one generation to the next
+?n 16% of a population shows the recessive trait. What percent are heterozygous? | 48 | % | 0 :: 2 × 0.6 × 0.4 × 100 = 48
+?n 50 AA, 30 Aa, 20 aa. What is the frequency of A? | 0.65 |  | 0 :: (2 × 50 + 30) ÷ 200 = 0.65
+!n p = 0.8. In 500 individuals, how many are expected to be aa? | 20 |  | 0 :: 0.2 × 0.2 × 500 = 20
+! Finding far fewer heterozygotes than 2pq suggests | nonrandom mating or selection | perfect equilibrium | p + q ≠ 1 | no alleles :: Condition broken.
+! Which breaks Hardy–Weinberg? | Females choosing bright males | A very large population | No mutations | No migration :: Selection and mating.
+#
+^ I can use evidence for common ancestry.
+- **Fossils** (dating by layers, isotopes), **homologous, vestigial** structures, **embryos**, **DNA and protein** comparison, biogeography.
+- **Shared by all**: DNA, code, ribosomes. **Eukaryotes**: membrane organelles, linear chromosomes, introns.
+- **Continuing**: resistance, new diseases.
+- The best arguments join several kinds of evidence. Similar bones used for different jobs show shared ancestry; similar jobs with different structures show similar pressures. DNA differences are the most direct measure of how closely two species are related.
+> Bat wing, whale fin, human arm: same bones => **homologous**
+~ homologous structures = same origin, maybe different use
+~ vestigial structure = a reduced leftover, such as hip bones in whales
+?n Carbon-14 has a half-life of 5,700 years. A sample has 1/4 of its original. How old is it? | 11400 | years | 0 :: 5700 × 2 = 11400
+? Butterfly and bird wings are | analogous | homologous | vestigial | identical :: Convergent.
+! Species A and B differ by 3 amino acids in a protein; A and C by 20. A is closest to | B | C | both | neither :: Fewer changes.
+! Fossils in lower undisturbed layers are usually | older | younger | bigger | plants :: Superposition.
+! Introns and linear chromosomes shared by plants, fungi and animals show | a common eukaryote ancestor | convergence | recent transfer | no relation :: Shared.
+#
+^ I can read and build phylogenies.
+- **Node** = common ancestor; **shared derived characters**; **outgroup**. Relatedness = how recent the shared node, not tips side by side.
+- Cladogram (order) vs. tree (time scaled).
+- **Parsimony**: fewest changes. Molecular data preferred. A hypothesis; can change.
+- Two species are closest if they share the most recent branching point, not if their names stand next to each other. Turning a branch around its point changes nothing. Choose the tree that needs the fewest changes.
+> Lizard–bird node newer than lizard–frog => lizard closer to **bird**
+~ outgroup = a relative just outside the group, for comparison
+~ derived character = a trait that is new in a lineage
+? On a tree, two species are most closely related if they | share the most recent common ancestor | are drawn next to each other | look alike | live together :: Node.
+? A trait found in the ingroup but not the outgroup is | derived | ancestral | analogous | lost :: New.
+! Of two possible trees, one needs 5 changes and one 8. Parsimony picks | 5 | 8 | either | neither :: Simplest.
+! Spinning a branch around its node changes | nothing about relationships | the ancestors | the time | the outgroup :: Rotation.
+! DNA and appearance disagree about a tree. Usually trust more | DNA | appearance | size | color :: Convergence misleads.
+#
+^ I can explain speciation, extinction and life's origins.
+- **Species**: can breed and have fertile young. **Allopatric** (barrier), **sympatric** (same place, polyploidy). **Prezygotic** (time, behavior, place, mechanical), **postzygotic** (sterile mule). **Gradual/punctuated**; **adaptive radiation**; extinction opens niches.
+- **Origins**: Earth 4.6 bya, life by ~3.5; organic molecules (Miller–Urey), **RNA world**.
+- Diversity guards against extinction.
+- New species form when gene flow stops for long enough, often because of a physical barrier. After a mass extinction many places are open, so survivors may spread into new forms quickly. Early Earth probably had RNA before DNA.
+> Two frogs breed in different months => **prezygotic**, temporal
+~ allopatric speciation = new species after geographic separation
+~ adaptive radiation = one lineage quickly filling many niches
+? A mule is an example of | a postzygotic barrier | a prezygotic barrier | a species | drift :: Sterile.
+? RNA may have come before DNA since RNA can | store information and speed reactions | form a double helix only | make cells | resist water :: Ribozymes.
+! After the dinosaurs died out, mammals | radiated into open niches | died too | stayed the same | became birds :: Adaptive radiation.
+! A plant doubles its chromosomes and can't breed with its parents. This is | sympatric speciation | allopatric | drift | stabilizing :: Polyploidy.
+! Fossil records of long sameness and sudden change support | punctuated equilibrium | gradualism | no evolution | founder effect :: Bursts.
+@ap AP Biology > Unit 8, Ecology | How living things interact with each other and their surroundings.
+#
+^ I can explain responses to the environment.
+- Organisms sense change and respond by behavior or physiology: **phototropism**, photoperiod, migration, warning calls.
+- **Communication**: sight, sound, touch, chemical (pheromones), electrical.
+- **Innate/learned**; cooperation; **kin selection**. Favored if fitness rises.
+- Taxis (directed) vs. kinesis (random).
+- Behavior is shaped by selection when it affects survival or offspring. Describe the signal, the response and the benefit. Helping relatives can spread shared genes even if the helper has no offspring.
+> Squirrel calls alarm mostly near relatives => **kin selection**
+~ pheromone = a chemical signal between members of a species
+~ kinesis = a change in random movement caused by a stimulus
+? Plants bend toward light because auxin gathers on the | shaded side | lit side | roots only | leaves :: Longer cells.
+? Pill bugs in a choice chamber: 9 of 10 on the damp side suggests | preference for moisture | chance for sure | learning | migration :: Test with χ².
+! Bright color on a poisonous frog is a | warning signal | camouflage | mating error | tropism :: Predators learn.
+! Helping close relatives can evolve since | they carry many of the same genes | it is polite | it costs nothing | they are strangers :: Inclusive.
+! A bee's dance tells others | direction and distance of food | the time | its age | danger only :: Learned/innate mix.
+#
+^ I can trace energy flow.
+- **Producers → consumers → decomposers**. ~**10%** passes to each level.
+- **Endotherms** vs. ectotherms; smaller = higher metabolic rate per gram. Net gain ⇒ grow, store; loss ⇒ mass falls, death.
+- Reproductive strategy tied to energy.
+- Change in sunlight changes all levels.
+- Only about a tenth of energy passes on because most is lost as heat or never eaten. A change at the bottom limits everyone above, while the loss of a top predator can release its prey and change the whole community.
+> 20,000 kcal plants => hawk (level 4) **20**
+~ trophic level = a step in a food chain
+~ endotherm = an animal that makes its own body heat
+?n Producers hold 50,000 kJ. How much reaches secondary consumers at 10% per step? | 500 | kJ | 0 :: 50000 × 0.1 × 0.1 = 500
+? Food chains are usually short because | energy is lost at each step | animals are slow | space is short | plants are few :: Heat.
+! A lizard's oxygen use rises with air temperature while a mouse's falls. The lizard is an | ectotherm | endotherm | autotroph | producer :: Outside heat.
+! Volcanic ash blocks sun for a year. First to drop is | producer biomass | top predators | decomposers | bacteria at vents :: Bottom.
+!n Plants fix 8,000 kJ and respire 3,000. What is net primary productivity? | 5000 | kJ | 0 :: 8000 − 3000 = 5000
+#
+^ I can model populations.
+- **dN/dt = B − D**; **exponential r_maxN**; **logistic r_maxN(K − N)/K**.
+- **Density-dependent**: disease, food; **independent**: storms, fire.
+- **K- vs. r-selected**; survivorship.
+- Units: individuals per time.
+- Growth starts fast when resources are plenty and slows as the population nears the carrying capacity. Crowding, food and disease press harder as numbers rise; storms and fires act the same at any density.
+> r .5, N 100, K 400 => 50 × ¾ = **37.5**
+~ carrying capacity = the most a habitat can support
+~ density-dependent factor = one whose effect grows with crowding
+?n N = 200, r_max = 0.3. What is exponential dN/dt? | 60 |  | 0 :: 0.3 × 200 = 60
+?n N = 400, K = 500, r_max = 0.2. What is logistic dN/dt? | 16 |  | 0 :: 0.2 × 400 × (500 − 400) ÷ 500 = 16
+! Which is density independent? | A freeze | A contagious disease | Competition for nests | Predators that follow crowds :: Any density.
+! When N is above K the population | declines | grows fast | stays | doubles :: Negative.
+!n 40 births and 25 deaths a year in a population of 300. What is dN/dt? | 15 | per year | 0 :: 40 − 25 = 15
+#
+^ I can analyze communities.
+- **Interactions**: competition (−/−), predation, parasitism (+/−), mutualism (+/+), commensalism (+/0). **Niche** partitioning.
+- **Simpson's index D = 1 − Σ(n/N)²**: higher = more diverse.
+- **Trophic cascade**; structure by species mix and numbers.
+- Name each relationship by who gains and who loses. When two species need exactly the same resource, one is driven out unless they divide it. A keystone species has an effect far greater than its numbers suggest.
+> 5, 5 => 1 − (.25 + .25) = **.5**
+~ niche = how a species lives and what it uses
+~ trophic cascade = effects running down a food web from the top
+?n Counts are 6, 3 and 1. What is Simpson's diversity index 1 − Σ(n/N)²? | 0.54 |  | 0 :: 1 − (0.36 + 0.09 + 0.01) = 0.54
+? Warblers feeding in different parts of one tree show | niche partitioning | mutualism | parasitism | cascade :: Share.
+! Removing sea otters lets urchins eat all the kelp: | a trophic cascade | succession | commensalism | drift :: Top-down.
+! Barnacles on a whale that is not harmed show | commensalism | mutualism | parasitism | competition :: +/0.
+! With equal species counts, the more diverse place has | more even numbers | one dominant species | fewer total | bigger animals :: Evenness.
+#
+^ I can explain biodiversity and disruption.
+- **More diversity ⇒ more resilience**. **Keystone** species: large effect for its number.
+- **Invasive** species: no natural controls. **Human**: habitat loss, climate, disease, pollution. Geology, weather.
+- Gene, species, ecosystem levels.
+- Predict: change one → effects.
+- Diverse communities recover better, because if one species fails another may take its place. Invasive species, habitat loss and climate change reduce that safety net, and the loss of one keystone species may spread through the whole web.
+> Zebra mussels spread fast => **no predators**, outcompete
+~ keystone species = one on which many others depend
+~ resilience = recovering after a disturbance
+? A field of one crop is at more risk from a new fungus as it | lacks genetic diversity | is large | has pollinators | is green :: All alike.
+? Wolves brought back to Yellowstone affected willows by | changing elk numbers and behavior | eating them | planting | shading :: Indirect.
+! An invasive species succeeds mostly as it | escapes its natural enemies | is weaker | needs rare food | has low birth rate :: Unchecked.
+! Loss of which would change a tide pool most, per individual? | The keystone sea star | One mussel | One snail | Plankton cell :: Paine.
+! Which human act most directly lowers biodiversity? | Clearing habitat | Planting corridors | Counting birds | Making parks :: Leading cause.
+@ap AP Chemistry > Unit 1, Atomic structure and properties | From counting atoms to explaining the periodic table.
+#
+^ I can use moles and molar mass.
+. Each element's average mass in atomic units equals its grams per mole. | {"params":{"protons":6,"neutrons":6,"electrons":6},"layers":{"nucleus":true,"electrons":true}}
+- **n = m/M**; 1 mol = **6.022 × 10²³**.
+- Dimensional analysis; particles ↔ moles ↔ grams.
+- Count atoms inside formulas.
+- The mole joins the scale of grams to the scale of particles. Nearly every calculation starts by changing to moles and ends by changing out of them, so write units at every step and let them cancel.
+> 9.0 g H₂O => 0.50 mol, **3.0 × 10²³** molecules
+~ mole = 6.022 × 10²³ particles
+~ molar mass = grams in one mole
+?n How many moles are in 11 g of CO₂ (44 g/mol)? | 0.25 | mol | 0 :: 11 ÷ 44 = 0.25
+?n How many moles of H atoms are in 0.5 mol of C₂H₆? | 3 | mol | 0 :: 0.5 × 6 = 3
+! Which 10 g sample has the most atoms? | He | Ne | Ar | Fe :: Lowest molar mass.
+!n What is the mass of 2 mol of NaOH (40 g/mol)? | 80 | g | 0 :: 2 × 40 = 80
+! 1 mol of O₂ and 1 mol of O₃ have equal numbers of | molecules | atoms | grams | electrons :: Particles named.
+#
+^ I can use mass spectra and composition.
+. Change the neutrons: same element, new isotope, different mass. | {"params":{"protons":17,"neutrons":18,"electrons":17},"layers":{"nucleus":true}}
+- **Average mass** = Σ(mass × share). Mass spectrum: peaks = isotopes, height = share.
+- **% composition**; **empirical formula**: % → g → mol → ÷ smallest → whole; molecular = multiple.
+- **Pure vs. mixture**: element % shows purity.
+- Law of definite proportions.
+- In a mass spectrum each peak is an isotope and its height shows how common it is; the average mass lies nearest the tallest peak. For an empirical formula, turn percents into grams, then moles, then divide by the smallest.
+> 40% C, 6.7% H, 53.3% O => **CH₂O**
+~ isotope = same element, different number of neutrons
+~ empirical formula = the simplest whole-number ratio of atoms
+?n 75% of atoms have mass 35 and 25% mass 37. What is the average? | 35.5 | amu | 0 :: 0.75 × 35 + 0.25 × 37 = 35.5
+?n The empirical formula CH₂ has mass 14 and the molar mass is 56. What is the multiplier? | 4 |  | 0 :: 56 ÷ 14 = 4
+! A sample has 2 mol N and 5 mol O atoms. Its empirical formula is | N₂O₅ | NO₂ | N₅O₂ | NO :: Ratio.
+! Pure NaCl is 60.7% Cl. A sample is 55% Cl. It may be mixed with | something with less chlorine | pure Cl₂ | more NaCl | HCl :: Lower %.
+!n What is the mass percent of C in CH₄ (12 of 16 g)? | 75 | % | 0 :: 12 ÷ 16 × 100 = 75
+#
+^ I can use electron configurations and PES.
+. Add electrons and watch shells fill from the inside. | {"params":{"protons":11,"neutrons":12,"electrons":11},"layers":{"nucleus":true,"electrons":true}}
+- **Aufbau, Pauli, Hund**: 1s 2s 2p 3s 3p 4s 3d. **Ions**: lose highest n first (4s before 3d).
+- **PES**: peak position = binding energy (left = tighter), height = electrons.
+- **Coulomb F ∝ q₁q₂/r²**: closer and more protons ⇒ harder to remove.
+- In photoelectron spectra, a peak farther toward high energy comes from electrons closer to the nucleus, and its height shows how many electrons are there. Remember that atoms lose their outer s electrons before d electrons when they form ions.
+> Peaks 2, 2, 6, 1 => **Na**
+~ photoelectron spectroscopy = measuring energy to remove each electron
+~ valence electrons = those in the outermost shell
+?n PES peaks have heights 2, 2, 6, 2 and 3. What is the atomic number? | 15 |  | 0 :: 2 + 2 + 6 + 2 + 3 = 15
+? Fe²⁺ has the configuration | [Ar]3d⁶ | [Ar]4s²3d⁴ | [Ar]3d⁵4s¹ | [Ar]4s² :: 4s leaves first.
+! The 1s peak of neon is at higher energy than that of oxygen because Ne has | more protons | more shells | fewer electrons | a full shell only :: Stronger pull.
+! Ground-state oxygen has how many unpaired electrons? | 2 | 0 | 4 | 6 :: 2p⁴.
+! Which electrons are easiest to remove from Mg? | 3s | 1s | 2s | 2p :: Farthest.
+#
+^ I can explain periodic trends.
+. Compare atoms with more protons and the same shell. | {"params":{"protons":9,"neutrons":10,"electrons":10},"layers":{"nucleus":true,"electrons":true}}
+- **Across**: Z_{eff} up → smaller, higher IE, more electronegative. **Down**: more shells → larger, lower IE.
+- **Cations smaller, anions larger**. Isoelectronic: more protons = smaller.
+- Dips: B < Be (p), O < N (pairing). **Big IE jump** shows valence count.
+- Explain with charge & distance, never *wants an octet*.
+- Explain every trend with two ideas: how strongly the nucleus pulls and how far away the outer electrons are. Never write that an atom *wants* a full shell; say how charge, distance and shielding change the attraction.
+> IE: 578, 1817, 2745, 11577 => 3 valence: **Al**
+~ ionization energy = energy to remove an electron from a gas atom
+~ effective nuclear charge = the pull felt after inner electrons shield
+? Which is largest? | K | Na | Li | Cl :: Most shells.
+? Of Na⁺, Mg²⁺, F⁻ and O²⁻ (all 10 electrons) the smallest is | Mg²⁺ | Na⁺ | F⁻ | O²⁻ :: 12 protons.
+! IE₁ 738, IE₂ 1451, IE₃ 7733 kJ/mol belongs to group | 2 | 1 | 3 | 17 :: Jump after 2.
+! Cl has a higher ionization energy than S because it has | more protons with the same shells | more shells | a full shell | less charge :: Z.
+! The best explanation of why K is larger than Na: its valence electron is | in a farther shell | more attracted | unshielded | paired :: n = 4.
+@ap AP Chemistry > Unit 2, Compound structure and properties | Bonds, shapes and what they mean for matter.
+#
+^ I can tell bond types.
+. Shared pairs join these atoms. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true}}
+- **Ionic** (metal + nonmetal, large ΔEN), **polar covalent**, **nonpolar**, **metallic**.
+- **Properties decide**: ionic: high mp, conducts melted/dissolved; molecular: low mp; network: very hard; metallic: conducts solid.
+- Partial charges toward the more electronegative.
+- Electronegativity difference decides how evenly electrons are shared: small gives nonpolar covalent, medium polar, and large, between a metal and a nonmetal, ionic. Properties such as melting point and conducting are the best proof of the type.
+> Solid doesn't conduct, melted does => **ionic**
+~ electronegativity = pull on shared electrons
+~ polar bond = unequal sharing
+? The most polar bond is | H–F | H–Cl | C–H | N–O :: ΔEN.
+? A shiny solid that conducts and bends is | metallic | ionic | molecular | network :: Sea of electrons.
+! SiO₂ melts at a very high temperature as it is | a covalent network | ionic salt | molecular | metallic :: Break bonds.
+! In C–O the partial negative charge is on | O | C | both | neither :: More electronegative.
+! Sugar water does not conduct since sugar | stays as neutral molecules | is ionic | is a metal | reacts :: No ions.
+#
+^ I can read potential energy curves.
+. Push the bonds longer or shorter: there is one best distance. | {"params":{"bonds":2,"lone":0,"push":1.2},"layers":{"atoms":true}}
+- **Minimum**: x = **bond length**, depth = **bond energy**. Left: repulsion; right: atoms apart.
+- **Order**: triple shorter and stronger than double, single.
+- Bigger atoms: longer, weaker.
+- The lowest point of the curve gives the usual bond length and the energy needed to break the bond. Shorter bonds are stronger, and double and triple bonds are shorter and deeper than single ones between the same atoms.
+> Curve min at 74 pm, −436 kJ/mol => **H₂**
+~ bond energy = energy to pull a mole of bonds apart
+~ bond length = distance between nuclei at lowest energy
+? Which has the deepest well? | N≡N | N=N | N–N | all equal :: Triple.
+? At distances shorter than the minimum, energy rises due to | repulsion of nuclei | attraction | heat | no electrons :: Like charges.
+! C–C 154 pm, C=C 134 pm; C≡C is about | 120 pm | 145 pm | 160 pm | 200 pm :: Shorter.
+! HI vs. HCl: HI has a bond that is | longer and weaker | shorter and stronger | equal | ionic :: Larger atom.
+! Reading a curve, the bond energy is | the depth of the well | the x-value | the slope | where it crosses 0 :: To zero.
+#
+^ I can explain ionic solids and metals.
+. Ions repeat like this lattice, plus next to minus. | {"params":{"bonds":6,"lone":0},"layers":{"atoms":true,"cage":true}}
+- **Lattice**: strength ∝ **charges/distance**: MgO > NaCl > KBr. Brittle: layers shift, like charges meet.
+- **Metals**: cations in mobile electrons: malleable, conduct. **Alloys**: **interstitial** (small atoms fit: steel), **substitutional** (similar size: brass).
+- Draw particles with right sizes.
+- Hard steel: C blocks sliding.
+- Ionic solids are hard and brittle and conduct only when melted or dissolved, because their ions must be free to move. Metals bend and conduct because their outer electrons are shared by all the atoms.
+> MgO vs. NaF => charges 2×2: **higher** mp
+~ lattice energy = energy holding ions in a solid
+~ interstitial alloy = small atoms in the gaps between larger ones
+? Highest melting point: | CaO | NaCl | KCl | KBr :: 2+ and 2−.
+? Brass, copper with zinc of similar size, is | substitutional | interstitial | ionic | network :: Swap.
+! Salt shatters when hit because | shifted layers put like charges together | bonds are weak | it is a metal | electrons flow :: Repel.
+! LiF melts higher than LiI since | F⁻ is smaller, so ions are closer | F is heavier | I is charged more | LiI is covalent only :: 1/r.
+! Carbon atoms make steel harder by | blocking layers from sliding | adding electrons | making it ionic | lowering mass :: Interstitial.
+#
+^ I can draw Lewis diagrams and resonance.
+. Pairs may be shared or alone. Count them all. | {"params":{"bonds":3,"lone":1},"layers":{"atoms":true,"lone":true}}
+- **Count valence e⁻, skeleton, octets, multiple bonds**. Expanded octets from period 3; B, Be less.
+- **Formal charge** = V − (lone e⁻ + bonds): smallest best, negative on the more electronegative.
+- **Resonance**: average bonds: O₃, NO₃⁻, CO₃²⁻; equal lengths.
+- Count all valence electrons first, then place bonds and lone pairs. If several structures are possible, choose the one with formal charges nearest zero. With resonance the real molecule is one blend, with bonds of equal length.
+> NO₃⁻ => 3 forms, bond order **4/3**
+~ formal charge = valence electrons minus those assigned in the diagram
+~ resonance = several valid diagrams for one molecule
+?n How many valence electrons are in SO₄²⁻? | 32 |  | 0 :: 6 + 4 × 6 + 2 = 32
+?n In CO (triple bond, one lone pair each), what is oxygen's formal charge? | 1 |  | 0 :: 6 − (2 + 3) = 1
+! The three C–O bonds in CO₃²⁻ are | equal, between single and double | one short, two long | all single | all double :: Resonance.
+! Best CO₂ structure: | O=C=O | O–C≡O | O≡C–O | C=O=O :: Zero formal charges.
+! Which can hold more than 8 electrons around it? | S | N | O | F :: Period 3.
+#
+^ I can use VSEPR and hybridization.
+. Trade a bond for a lone pair and watch the angle shrink. | {"params":{"bonds":3,"lone":1},"layers":{"atoms":true,"lone":true,"angle":true}}
+- **Domains**: 2 linear 180° **sp**; 3 trigonal 120° **sp²**; 4 tetrahedral 109.5° **sp³**; 5, 6 (no hybrid asked).
+- Lone pairs push more: NH₃ 107, H₂O 104.5.
+- **σ and π**: double = 1σ + 1π; triple = 1σ + 2π.
+- **Molecular polarity**: dipoles cancel by symmetry.
+- Count groups of electrons around the center atom to get the arrangement, then ignore lone pairs to name the shape. Lone pairs push harder and make angles smaller. A molecule can have polar bonds and still be nonpolar if they cancel.
+> SO₂: 3 domains, 1 lone => **bent**, sp², polar
+~ electron domain = a bond of any order or a lone pair
+~ dipole moment = a measure of uneven charge
+? PCl₃ has the shape | trigonal pyramid | trigonal planar | T | tetrahedral :: 3 bonds, 1 lone.
+?n How many sigma bonds are in HC≡N? | 2 |  | 0 :: 1 + 1 = 2
+! Which is nonpolar? | CF₄ | CHF₃ | NF₃ | H₂S :: Symmetric.
+! Carbon in H₂C=O is | sp² | sp | sp³ | unhybridized :: 3 domains.
+! XeF₄, with 4 bonds and 2 lone pairs, is | square planar | tetrahedral | see-saw | octahedral :: Lone pairs opposite.
+@ap AP Chemistry > Unit 3, Substances and mixtures | How particles attract, move, mix and absorb light.
+#
+^ I can rank intermolecular forces.
+. Cool these particles: weaker motion lets attractions win. | {"params":{"temp":-40,"space":60}}
+- **London dispersion** (all; more electrons = more **polarizable**), **dipole–dipole**, **H bonding** (H on N, O, F), **ion–dipole**.
+- Stronger IMF ⇒ higher bp, lower vapor pressure, higher viscosity.
+- Say *polarizable*, not *heavier*.
+- Large molecules' LDF can beat H bonds.
+- All molecules have dispersion forces, and these grow with the number of electrons, so a large nonpolar molecule may boil higher than a small polar one. State which forces are present and compare their strength, not just their names.
+> CH₃OCH₃ vs. C₂H₅OH => ethanol **higher** bp
+~ polarizability = how easily an electron cloud is distorted
+~ hydrogen bonding = strong attraction of H bonded to N, O or F with another N, O or F
+? I₂ is solid and F₂ a gas at room temperature because I₂ | is more polarizable | is polar | has H bonds | is ionic :: LDF.
+? Highest boiling point: | H₂O | H₂S | CH₄ | HCl :: H bonds.
+! Na⁺ in water is held by | ion–dipole forces | London forces only | covalent bonds | H bonds :: δ− O.
+! Lower vapor pressure at the same temperature means | stronger attractions | weaker | smaller molecules | more gas :: Stay liquid.
+! Of C₃H₈ and C₈H₁₈ the higher boiling is | C₈H₁₈: more electrons | C₃H₈ | equal | neither boils :: LDF.
+#
+^ I can explain solids and liquids.
+. Slide temperature from cold to hot and watch order break down. | {"params":{"temp":-60,"space":50}}
+- **Solids**: ionic, molecular, network, metallic; crystalline vs. amorphous.
+- Solid ↔ liquid volumes similar; gas far larger.
+- **Vapor pressure** rises with T; boil when = outside pressure.
+- Particle drawings: spacing, order, motion.
+- Strong forces between particles raise the boiling point and surface tension and lower the vapor pressure. Boiling separates molecules from each other; it does not break the covalent bonds inside them.
+> Dry ice => **molecular** solid
+~ amorphous = with no long-range order, like glass
+~ vapor pressure = pressure of gas above its liquid at balance
+? Diamond is a ___ solid. | network covalent | molecular | ionic | metallic :: C–C bonds.
+? A drawing of boiling water should show | whole H₂O molecules spreading apart | H and O atoms | smaller molecules | ions :: IMF break.
+! A soft solid that melts at 40 °C and never conducts is | molecular | ionic | metallic | network :: Weak IMF.
+! Water boils at a lower temperature on a mountain since | air pressure is lower | it is colder | water changes | IMF vanish :: Match pressure.
+! Glass softens over a range because it is | amorphous | crystalline | ionic | metallic :: Uneven attractions.
+#
+^ I can use ideal gases and kinetic theory.
+. Turn up the heat: particles hit harder and more often. | {"params":{"temp":100,"space":95}}
+- **PV = nRT** (0.08206), **P_{A} = X_{A}P**; density d = PM/RT.
+- **KE_{avg} = 3/2 RT**: depends only on T. Lighter = faster; **Maxwell–Boltzmann** spread.
+- **Deviate**: high P, low T: attractions lower P, volume raises it.
+- Real gases differ most from the ideal at high pressure and low temperature, when molecules are close and slow and their attraction matters. At one temperature all gases have the same average kinetic energy.
+> 2.0 mol, 300 K, 24.6 L => **2.0 atm**
+~ mole fraction = moles of one part over total moles
+~ Maxwell–Boltzmann distribution = the spread of particle speeds
+?n 1 mol N₂ and 3 mol He at 8 atm total. What is the partial pressure of N₂? | 2 | atm | 0 :: 1 ÷ 4 × 8 = 2
+?n 0.5 mol at 246 K in 10.09 L with R = 0.08206. What is P in atm, to 1 decimal? | 1 | atm | 0.05 :: 0.5 × 0.08206 × 246 ÷ 10.09 = 1.000
+! At the same temperature He and O₂ have equal average | kinetic energy | speed | mass | density :: T.
+! Which gas acts least ideally? | NH₃ at low T, high P | He at high T | Ne at 1 atm | H₂ at 500 K :: H bonding.
+! Heating a gas makes the Maxwell–Boltzmann curve | lower and wider, shifted right | taller | narrower | shifted left :: Same area.
+#
+^ I can use solutions and chromatography.
+. Mixing works when new attractions match the old ones. | {"params":{"temp":30,"space":70}}
+- **M = n/V**; M₁V₁ = M₂V₂. **Like dissolves like**. Draw ions with right water orientation.
+- **Separate**: filter, **distill** (bp), **chromatography** (polarity): R_{f} = spot/solvent distance.
+- Polar paper + nonpolar solvent: nonpolar goes farther.
+- Dissolving works when new attractions make up for the ones broken, so substances with similar forces mix. In chromatography a substance that is more attracted to the moving liquid travels farther up the paper.
+> 250 mL of 0.20 M from 2.0 M => **25 mL**
+~ molarity = moles of solute per liter of solution
+~ R_{f} = how far a spot moved compared with the solvent
+?n How many mL of 6.0 M acid make 300 mL of 1.0 M? | 50 | mL | 0 :: 300 × 1 ÷ 6 = 50
+?n A spot moves 3 cm and the solvent 5 cm. What is R_f? | 0.6 |  | 0 :: 3 ÷ 5 = 0.6
+! Around Cl⁻ in water, molecules point their | H toward it | O toward it | sides only | electrons in :: δ+.
+! On polar paper with a nonpolar solvent the most polar dye | moves least | moves most | evaporates | isn't seen :: Sticks.
+! Best for separating two liquids that boil at 60 and 110 °C: | distillation | filtration | a magnet | chromatography only :: bp.
+#
+^ I can use spectroscopy and the Beer-Lambert law.
+. Particles take in only light of the right energy. | {"params":{"temp":25,"space":80}}
+- **UV/visible**: electrons; **IR**: bond vibration; **microwave**: rotation. E = hν, c = λν.
+- **A = εbc**: line of A vs. c. Use λ of largest A.
+- **Errors**: fingerprint or dirty cuvette → A high; water left in → A low.
+- Different light does different things: microwaves turn molecules, infrared makes bonds vibrate, visible and ultraviolet move electrons. Absorbance rises in step with concentration, so a straight calibration line gives an unknown.
+> A .60, slope 3.0 => **0.20 M**
+~ absorbance = how much light a sample takes in
+~ calibration curve = absorbance of known samples against concentration
+?n ε = 50, b = 1 cm, A = 0.40. What is c in M? | 0.008 | M | 0 :: 0.4 ÷ 50 = 0.008
+? To learn which bonds a molecule has use | infrared | microwave | visible | X-ray only :: Vibrate.
+! Rinsing the cuvette with water and not drying it makes measured A | too low | too high | exact | negative :: Diluted.
+! A blue solution is best measured with light that is | orange | blue | invisible | white :: Absorbs complement.
+! Higher frequency photons have | more energy, shorter wavelength | less energy | longer wavelength | more speed :: hν.
+@ap AP Chemistry > Unit 4, Chemical reactions | Write, balance, measure and classify reactions.
+#
+^ I can write net ionic equations.
+- **Split** strong acids, strong bases, soluble salts; keep solids, gases, weak acids, water whole. **Cancel spectators**.
+- **Soluble always**: Na⁺, K⁺, NH₄⁺, NO₃⁻.
+- Balance atoms and charge.
+- Physical vs. chemical change.
+- Split only strong acids, strong bases and soluble salts into ions; leave solids, gases, water and weak acids whole. Then cross out ions that are the same on both sides, and check that atoms and charge both balance.
+> AgNO₃ + NaCl => **Ag⁺ + Cl⁻ → AgCl(s)**
+~ spectator ion = an ion unchanged by the reaction
+~ net ionic equation = only what actually changes
+? HF + NaOH in water, net: | HF + OH⁻ → F⁻ + H₂O | H⁺ + OH⁻ → H₂O | HF + NaOH → NaF | Na⁺ + F⁻ → NaF :: Weak acid whole.
+? Mixing Na₂SO₄ and Ba(NO₃)₂ the spectators are | Na⁺ and NO₃⁻ | Ba²⁺, SO₄²⁻ | all | none :: BaSO₄ forms.
+! Mixing KNO₃ and NaCl solutions gives | no reaction | KCl solid | gas | NaNO₃ solid :: All soluble.
+! CaCO₃(s) with HCl gives net products | Ca²⁺, CO₂ and H₂O | CaCl₂(s) | H₂ | Cl₂ :: Gas.
+!n Balance: Al + H⁺ → Al³⁺ + H₂ with 2 Al. How many H⁺? | 6 |  | 0 :: 2 × 3 = 6
+#
+^ I can do reaction stoichiometry.
+- g → mol → **ratio** → mol → g. **Limiting** reactant sets the yield. Gases PV = nRT; solutions MV.
+- **% yield** = actual/theoretical.
+- Find the moles of each reactant and see which gives less product; that one is limiting. The numbers in front in the equation compare moles, never grams. Percent yield compares what you got with what you worked out.
+> 2H₂ + O₂: 4 mol H₂, 3 mol O₂ => 4 mol water, **1** O₂ left
+~ limiting reactant = the one that runs out first
+~ theoretical yield = the most product possible
+?n N₂ + 3H₂ → 2NH₃. From 6 mol H₂ with extra N₂, how many mol NH₃? | 4 | mol | 0 :: 6 × 2 ÷ 3 = 4
+?n Theoretical 25 g, actual 20 g. What is the percent yield? | 80 | % | 0 :: 20 ÷ 25 × 100 = 80
+!n CaCO₃ → CaO + CO₂. How many grams of CO₂ (44 g/mol) from 50 g CaCO₃ (100 g/mol)? | 22 | g | 0 :: 50 ÷ 100 × 44 = 22
+! 5 A₂ molecules and 6 B₂ react as A₂ + 3B₂ → 2AB₃. How many AB₃ form? | 4 | 10 | 6 | 2 :: B₂ limits.
+!n 100 mL of 0.30 M Ag⁺ needs how many mL of 0.60 M Cl⁻? | 50 | mL | 0 :: 100 × 0.3 ÷ 0.6 = 50
+#
+^ I can analyze titrations.
+- **Equivalence**: moles match by the equation. **M_{a}V_{a}n = …**; indicator **end point**.
+- Read buret from the top down; swirl; slow near the end.
+- **Errors**: past the end → too much titrant → analyte too high; rinse buret with water → titrant weak → more used.
+- At the equivalence point the moles match the ratio in the equation, and the indicator changes color at the end point close to it. If a buret is not rinsed with its solution, the result will come out wrong.
+> 25.0 mL HCl, 20.0 mL of 0.100 M NaOH => **0.0800 M**
+~ equivalence point = exactly enough titrant has been added
+~ titrant = the solution of known strength in the buret
+?n 20 mL of H₂SO₄ needs 40 mL of 0.10 M NaOH. What is the acid's molarity? | 0.1 | M | 0 :: 40 × 0.1 ÷ 2 ÷ 20 = 0.1
+? Adding extra water to the acid flask before titrating | does not change the result | raises it | lowers it | ruins it :: Moles same.
+! Overshooting the end point makes the acid seem | more concentrated | less | unchanged | basic :: More base.
+! A water-wet buret (not rinsed with titrant) makes the unknown acid's molarity come out | too high | too low | exact | zero :: Weak titrant, more volume.
+!n Buret readings: 2.30 and 27.30 mL. What volume was used? | 25 | mL | 0 :: 27.3 − 2.3 = 25
+#
+^ I can classify acid-base and precipitation reactions.
+- **Brønsted**: acid gives H⁺, base takes. **Conjugate pairs** differ by one H⁺. Water is both.
+- **Precipitation**: ions → solid. **Redox**: oxidation numbers change; combustion.
+- H⁺ = H₃O⁺.
+- Look at what moves: ions joining into a solid means precipitation, a proton moving means acid–base, and electrons moving means redox. In each acid–base pair, the acid has just one more H⁺ than its base.
+> NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ => pairs **NH₄⁺/NH₃**, H₂O/OH⁻
+~ conjugate base = what is left when an acid gives up H⁺
+~ precipitate = a solid formed from solution
+? The conjugate acid of HPO₄²⁻ is | H₂PO₄⁻ | PO₄³⁻ | H₃PO₄ | HPO₄ :: Add H⁺.
+? 2Na + Cl₂ → 2NaCl is | redox | acid–base | precipitation | none :: 0 → +1.
+! In HCO₃⁻ + H₂O → H₂CO₃ + OH⁻, water is | an acid | a base | a catalyst | a salt :: Gives H⁺.
+! Which reaction is not redox? | HCl + NaOH → NaCl + H₂O | Zn + 2H⁺ → Zn²⁺ + H₂ | CH₄ + 2O₂ → CO₂ + 2H₂O | 2H₂O₂ → 2H₂O + O₂ :: No change of number.
+! Mixing Pb²⁺ and I⁻ gives yellow solid. This is | precipitation | combustion | neutralization | decomposition :: PbI₂.
+#
+^ I can balance oxidation-reduction reactions.
+- **Oxidation numbers**: element 0; O −2; H +1; sum = charge. **OIL RIG**.
+- **Half-reactions**: atoms, O with H₂O, H with H⁺, charge with e⁻; match e⁻; add.
+- Oxidizing agent is reduced.
+- Assign oxidation numbers to see which atom loses electrons and which gains. Write two half-reactions, balance atoms with water and H⁺, balance charge with electrons, and multiply so that the electrons cancel.
+> Balance MnO₄⁻ → Mn²⁺ in acid => MnO₄⁻ + 8H⁺ + **5e⁻** → Mn²⁺ + 4H₂O
+~ oxidation = losing electrons
+~ half-reaction = only the losing or only the gaining part
+?n What is the oxidation number of Cr in Cr₂O₇²⁻? | 6 |  | 0 :: (2 × 7 − 2) ÷ 2 = 6
+?n Balance MnO₄⁻ (5e⁻) with Fe²⁺ (1e⁻). How many Fe²⁺ per MnO₄⁻? | 5 |  | 0 :: 5 ÷ 1 = 5
+! In Zn + Cu²⁺ → Zn²⁺ + Cu, the oxidizing agent is | Cu²⁺ | Zn | Cu | Zn²⁺ :: Gains.
+! S goes from −2 in H₂S to 0. It is | oxidized | reduced | unchanged | neutralized :: Loses 2.
+!n Al → Al³⁺ + 3e⁻ and Cu²⁺ + 2e⁻ → Cu. How many electrons in the balanced whole? | 6 |  | 0 :: 2 × 3 = 6
+@ap AP Chemistry > Unit 5, Kinetics | How fast reactions go and the steps they take.
+#
+^ I can describe reaction rates.
+- Rate = −Δ[reactant]/Δt = +Δ[product]/Δt; **divide by coefficients** to compare. Units M/s.
+- **Faster**: concentration, temperature, surface area, catalyst.
+- Instantaneous = slope.
+- Rates fall as reactants run out.
+- Rate is how fast a concentration changes, so reactants and products change in the ratio of their coefficients. Heat, more surface, higher concentration and a catalyst all raise the rate, most of them through more frequent or stronger collisions.
+> 2N₂O₅ → 4NO₂ + O₂: O₂ at .01 => NO₂ **.04**
+~ reaction rate = change in concentration per time
+~ initial rate = slope at time zero
+?n [A] falls from 0.80 to 0.50 M in 60 s. What is the average rate of loss in M/s? | 0.005 | M/s | 0 :: (0.8 − 0.5) ÷ 60 = 0.005
+?n N₂ + 3H₂ → 2NH₃. N₂ is used at 0.2 M/s. How fast is H₂ used? | 0.6 | M/s | 0 :: 0.2 × 3 = 0.6
+! Powdered zinc reacts faster than a lump because it has more | surface area | mass | energy | electrons :: Contact.
+! The slope of [product] against time | levels off to 0 | grows | stays | turns negative :: Runs out.
+! Which would not speed the reaction of a gas? | Lowering its pressure | Heating | A catalyst | Compressing it :: Fewer collisions.
+#
+^ I can find rate laws from data.
+- **Rate = k[A]^{m}[B]^{n}**: from **experiments**, not coefficients. Compare two trials changing one.
+- ×2 → ×1, 2, 4 = order 0, 1, 2.
+- **Units of k**: 1st s⁻¹; 2nd M⁻¹s⁻¹; 3rd M⁻²s⁻¹.
+- k changes only with T (and catalyst).
+- Compare two trials in which only one reactant changes. If doubling it doubles the rate, the order is 1; if the rate becomes four times as large, it is 2. Orders come from data, not from the overall equation's coefficients.
+> [A] ×3, rate ×9 => **2nd** order
+~ rate constant = k, fixed at one temperature
+~ overall order = the sum of the exponents
+?n Rate = k[A]²[B]. A doubles and B triples. By what factor does the rate rise? | 12 |  | 0 :: 2 × 2 × 3 = 12
+?n Rate 0.08 M/s when [A] = 0.2 and [B] = 0.4; rate = k[A][B]. What is k? | 1 | 1/(M·s) | 0 :: 0.08 ÷ (0.2 × 0.4) = 1
+! Doubling [B] leaves the rate the same. Order in B is | 0 | 1 | 2 | −1 :: No effect.
+! k in units of M⁻¹s⁻¹ means overall order | 2 | 1 | 0 | 3 :: M/s ÷ M².
+! Raising [A] changes the rate but not | k | the slope | collisions | the time :: Constant.
+#
+^ I can use concentration over time.
+- **Linear plot tells the order**: [A] vs. t → 0; **ln[A]** → 1; **1/[A]** → 2. Slope ∓k.
+- **First order half-life** t½ = **0.693/k**, constant. Decay.
+- ln[A] = ln[A]₀ − kt.
+- Zero: t½ shrinks; second: grows.
+- See which graph is a straight line: concentration for zero order, its natural log for first, its inverse for second. Only a first-order reaction has a half-life that stays the same throughout, and nuclear decay is an example.
+> First order, half-life 20 s. How long from 0.80 M to 0.10 M? => Three halvings: **60 s**
+~ integrated rate law = concentration as a function of time
+~ half-life = time to fall to half
+?n k = 0.0231 1/min, first order. What is the half-life in minutes? | 30 | min | 0.01 :: 0.693 ÷ 0.0231 = 30
+?n After 4 half-lives what percent remains? | 6.25 | % | 0 :: 100 ÷ 16 = 6.25
+! A straight line of 1/[A] against time means the reaction is | second order | first | zero | not a reaction :: Plot.
+! Half-lives of 10, 10 and 10 min in a row show | first order | zero | second | equilibrium :: Constant.
+!n Zero order, k = 0.02 M/s, start 1.0 M. What is [A] after 20 s? | 0.6 | M | 0 :: 1 − 0.02 × 20 = 0.6
+#
+^ I can explain collisions and energy profiles.
+- **Collision model**: enough energy (≥ E_{a}) and **right orientation**. Higher T: larger share above E_{a} (Maxwell–Boltzmann).
+- **Profile**: reactants, transition state, products; E_{a} forward and reverse; ΔH.
+- **Arrhenius** ln k vs. 1/T: slope −E_{a}/R.
+- Elementary steps: molecularity gives rate law.
+- A collision must have enough energy and the right direction. A little more heat raises the rate greatly because many more molecules then have enough energy, not mainly because they collide more often.
+> E_{a} 80, ΔH −30 => reverse **110**
+~ activation energy = the least energy for a successful collision
+~ transition state = the highest-energy arrangement
+?n E_a forward is 60 kJ and ΔH is +25 kJ. What is E_a for the reverse? | 35 | kJ | 0 :: 60 − 25 = 35
+? Raising T by 10 °C often doubles the rate mainly because | many more collisions exceed E_a | E_a falls | molecules grow | ΔH changes :: Tail.
+! A steep line on ln k vs. 1/T means | large E_a | small E_a | zero order | a catalyst :: Slope.
+! NO + O₃ molecules collide with enough energy but don't react. Likely | wrong orientation | too cold | too few | no catalyst exists :: Geometry.
+! The rate law of the elementary step 2A → B is | k[A]² | k[A] | k[B] | k[A]²[B] :: Molecularity.
+#
+^ I can use mechanisms and catalysts.
+- Steps **add to the overall**; **intermediate**: made then used; **catalyst**: used then made.
+- **Slow step** sets the rate law. **Fast equilibrium first**: replace the intermediate.
+- Catalyst: new path, **lower E_{a}**, same ΔH and K. Acid, surface, enzyme.
+- The steps must add up to the overall equation, and the slowest step sets the rate law. A catalyst is used and then made again; an intermediate is made and then used. A catalyst gives another path with a lower barrier.
+> NO₂ + NO₂ → NO₃ + NO (slow) => rate **k[NO₂]²**
+~ intermediate = made in one step and used in a later one
+~ rate-determining step = the slowest step
+? Step 1: A + X → AX. Step 2: AX + B → AB + X. X is | a catalyst | an intermediate | a product | a reactant only :: Returns.
+? In that mechanism AX is | an intermediate | a catalyst | a product | the slow step :: Made, used.
+! Fast A ⇌ 2B, then slow B + C → D gives rate ∝ | [A]^{1/2}[C] | [B][C] | [A][C] | [A]²[C] :: Replace B.
+! A profile with two humps means | two steps | two products | a catalyst always | no reaction :: One intermediate.
+! A catalyst changes | activation energy | ΔH | K | the products' energy :: Path.
+@ap AP Chemistry > Unit 6, Thermochemistry | Keep track of heat in physical and chemical change.
+#
+^ I can use heat and energy diagrams.
+- **System vs. surroundings**. **Endothermic** ΔH > 0: feels cold; **exothermic** < 0: warm. Diagram up or down.
+- **Breaking takes energy; forming releases**.
+- Heat flows hot → cold until equal T (**thermal equilibrium**): equal average KE.
+- Always name the system first. If it gives heat to the surroundings the sign is negative, and the surroundings warm. Breaking attractions takes in energy, and forming attractions gives it out.
+> Cold pack => beaker cools: **endothermic**
+~ endothermic = taking in heat from the surroundings
+~ thermal equilibrium = both at the same temperature
+? Bond forming | releases energy | absorbs energy | does neither | needs a catalyst :: Always.
+? A solid dissolves and the water warms. The process is | exothermic | endothermic | adiabatic | nuclear :: Releases.
+! Two metals reach thermal equilibrium when they have equal | temperature | heat | mass | heat capacity :: Average KE.
+! On an energy diagram for an exothermic reaction the products are | lower | higher | level | missing :: Lost energy.
+! A hot block in cool water: q for the block is | negative | positive | zero | unknown :: Loses.
+#
+^ I can use calorimetry.
+- **q = mcΔT**. Lost = gained. Coffee cup: q_{rxn} = −q_{water}; **ΔH = q/n**.
+- Total solution mass; ΔT size same in K or °C.
+- **Errors**: heat lost → |ΔH| too small.
+- Higher c: smaller ΔT.
+- Use the mass and temperature change of the water, not of the reacting solid alone, then divide by moles for the energy per mole. Heat lost to the air makes the measured value smaller than the true one.
+> 100 g, +5 °C => 2,090 J; 0.05 mol => **−41.8 kJ/mol**
+~ specific heat = heat to warm 1 g by 1 °C
+~ calorimeter = a device to measure heat flow
+?n How many joules warm 50 g of water by 10 °C (c = 4.18)? | 2090 | J | 0 :: 50 × 4.18 × 10 = 2090
+?n 0.02 mol reacts and releases 1,000 J. What is ΔH in kJ/mol? | -50 | kJ/mol | 0 :: 0 − 1 ÷ 0.02 = -50
+! Equal masses of Al (c = 0.90) and Pb (0.13) get equal heat. The one that warms more is | Pb | Al | same | neither :: Small c.
+! A lid left off a calorimeter during an exothermic reaction makes the measured ΔT | too small | too big | exact | negative :: Heat lost.
+!n 100 g water at 20 °C is mixed with 100 g at 60 °C. What is the final temperature? | 40 | °C | 0 :: (20 + 60) ÷ 2 = 40
+#
+^ I can use phase change energy.
+- During melting or boiling **T is constant**; heat breaks attractions: **q = nΔH_{fus}** or nΔH_{vap}.
+- ΔH_{vap} ≫ ΔH_{fus}. Reverse signs.
+- **Heating curve**: add each part.
+- Steeper = smaller c.
+- Temperature stays flat during melting or boiling because the energy goes into separating particles rather than speeding them up. Boiling needs more than melting, since particles must be pulled completely apart.
+> 36 g ice at 0 → water => 2 × 6.01 = **12.0 kJ**
+~ heat of fusion = energy to melt one mole
+~ heating curve = temperature against heat added
+?n How many kJ boil 0.5 mol of water (40.7 kJ/mol)? | 20.35 | kJ | 0 :: 0.5 × 40.7 = 20.35
+? On a flat part of the heating curve the energy goes into | separating particles | faster motion | breaking covalent bonds | nothing :: PE.
+! Steam at 100 °C burns worse than water at 100 °C since it | also releases heat of condensation | is hotter | is faster only | has less mass :: ΔH_vap.
+! ΔH_vap is larger than ΔH_fus as boiling | separates particles fully | is hotter only | breaks O–H bonds | takes longer :: All attractions.
+!n Cooling releases 6.01 kJ per mol frozen. How much for 3 mol, in kJ (give the size)? | 18.03 | kJ | 0 :: 3 × 6.01 = 18.03
+#
+^ I can use bond enthalpy.
+- **ΔH ≈ Σ broken − Σ formed**. Estimate; gases.
+- Draw Lewis structures and count bonds.
+- Stronger bonds formed ⇒ exothermic.
+- Add the energies of bonds broken and subtract those of bonds formed. The answer is an estimate because the tables give averages. Draw the structures first so that you count every bond correctly.
+> H₂ + Cl₂ → 2HCl with H–H 436, Cl–Cl 242, H–Cl 431 => 436 + 242 − 2·431 = **−184 kJ**
+~ bond enthalpy = energy to break a mole of a bond in the gas
+~ average bond energy = a mean over many molecules
+?n Bonds broken total 1,500 kJ and formed total 1,850 kJ. What is ΔH? | -350 | kJ | 0 :: 1500 − 1850 = -350
+?n N₂ + 3H₂ → 2NH₃ with N≡N 945, H–H 436, N–H 391. What is ΔH in kJ? | -93 | kJ | 0 :: 945 + 3 × 436 − 6 × 391 = -93
+! The answer from bond enthalpies differs a little from the true value because | they are averages | energy is lost | ΔH changes sign | gases vanish :: Mean.
+! In 2H₂ + O₂ → 2H₂O how many O–H bonds form? | 4 | 2 | 1 | 6 :: 2 each.
+! If ΔH < 0, the bonds formed are, in total, | stronger than those broken | weaker | equal | ionic :: More released.
+#
+^ I can use enthalpy of formation and Hess's law.
+- **ΔH° = Σn ΔH_{f}°(products) − Σ(reactants)**; elements in standard state **0**.
+- **Hess**: flip → sign; multiply → multiply; add.
+- Units kJ/mol_{rxn}.
+- Products minus reactants, each multiplied by its coefficient, gives the change; elements in their standard form count as zero. With Hess's law, reversing an equation changes the sign, and multiplying it multiplies the energy.
+> Burn CH₄ (ΔHf −75) to CO₂ (−394) and 2H₂O (−286) => −394 + 2(−286) − (−75) = **−891 kJ**
+~ enthalpy of formation = heat change making one mole from elements
+~ Hess's law = heat of steps adds to the heat of the whole
+?n A → B is −40 kJ and C → B is −100 kJ. What is A → C? | 60 | kJ | 0 :: 100 − 40 = 60
+?n ΔHf: CaCO₃ −1207, CaO −635, CO₂ −394. What is ΔH for CaCO₃ → CaO + CO₂? | 178 | kJ | 0 :: 1207 − 635 − 394 = 178
+! ΔHf° is 0 for | O₂(g) | H₂O(l) | O₃(g) | CO(g) :: Standard form.
+!n A₂ + B₂ → 2AB has ΔH = −50 kJ. What is it for AB → ½A₂ + ½B₂? | 25 | kJ | 0 :: 50 ÷ 2 = 25
+! Hess's law works because enthalpy is | a state function | always negative | heat only | constant :: Path free.
+@ap AP Chemistry > Unit 7, Equilibrium | When forward and reverse run at the same rate.
+#
+^ I can describe reversible reactions.
+- **Dynamic**: rates equal, concentrations constant (not equal). Closed system.
+- Starting from either side reaches equilibrium.
+- Graph: curves go flat.
+- Equilibrium means that the two rates are equal, not that the amounts are. Both reactions keep going, so labeled atoms would still move between the two sides even though nothing appears to change.
+> Water in a sealed bottle => evaporation = **condensation**
+~ dynamic equilibrium = both directions go on at equal rates
+~ reversible reaction = one that can run both ways
+? At equilibrium | rates are equal | concentrations are equal | reactions stop | only products exist :: Dynamic.
+? On a graph of concentrations, equilibrium begins when | all curves become flat | curves cross | one hits zero | time ends :: Constant.
+! Radioactive I₂ added to a solution at equilibrium with I⁻ and I₃⁻ soon appears in | all iodine species | I₂ only | none | the glass :: Still exchanging.
+! If the forward rate is greater than the reverse | more products are forming | equilibrium holds | products fall | K changes :: Net right.
+! The change in A and in B before equilibrium for A ⇌ 2B is in the ratio | 1 : 2 | 2 : 1 | 1 : 1 | unknown :: Stoichiometry.
+#
+^ I can use Q and K.
+- **K = [products]^{coeff}/[reactants]^{coeff}**; no solids, pure liquids. K_{p} with pressures.
+- **Q < K → right; Q > K → left**.
+- Reverse 1/K; add → multiply; ×n → Kⁿ.
+- Large K: mostly products.
+- Leave out pure solids and liquids. If Q is smaller than K the reaction goes forward, and if larger it goes backward. Reversing an equation inverts K, and adding two equations multiplies their constants.
+> 2A ⇌ B, K 9; B ⇌ 2A => **1/9**
+~ equilibrium constant = the fixed ratio at one temperature
+~ reaction quotient = the same ratio with amounts right now
+?n A ⇌ 2B with [A] = 0.5 and [B] = 2 at equilibrium. What is K? | 8 |  | 0 :: 2 × 2 ÷ 0.5 = 8
+? K = 10 and Q = 50. The reaction | shifts left | shifts right | is at equilibrium | stops :: Q > K.
+! CaCO₃(s) ⇌ CaO(s) + CO₂(g): K_p = | P of CO₂ | P/CaCO₃ | 1 | CaO·P :: Solids out.
+!n K₁ = 4 and K₂ = 5 for two reactions that add up to a third. What is its K? | 20 |  | 0 :: 4 × 5 = 20
+! If you double all coefficients, K becomes | K² | 2K | K/2 | √K :: Powers.
+#
+^ I can calculate at equilibrium.
+- **ICE**: initial, change (by coefficients), equilibrium. Perfect squares; small x if K tiny.
+- Find K from one equilibrium value.
+- Pressures work the same.
+- Set up a table of initial, change and equilibrium amounts, using the coefficients for the changes. When K is very small, you may often treat the starting amount as unchanged, then check that this was fair.
+> H₂ + I₂ ⇌ 2HI, K 49, 1 M each => 2x/(1 − x) = 7: x = **.78**
+~ ICE table = initial, change, equilibrium
+~ small-x approximation = ignoring x next to a much bigger number
+?n A ⇌ B, K = 3, starting with 1.0 M A. What is [B] at equilibrium? | 0.75 | M | 0 :: 3 ÷ (3 + 1) = 0.75
+?n N₂O₄ ⇌ 2NO₂. N₂O₄ falls from 1.0 to 0.8 M. What is [NO₂]? | 0.4 | M | 0 :: 2 × (1 − 0.8) = 0.4
+!n With those amounts (0.8 and 0.4 M), what is K? | 0.2 |  | 0 :: 0.4 × 0.4 ÷ 0.8 = 0.2
+! For K = 1 × 10⁻⁸ and 0.5 M start, x can be neglected since | very little reacts | all reacts | K > 1 | it is a gas :: Tiny.
+!n X₂ ⇌ 2X, K = 4, [X₂] = 1. What is [X]? | 2 | M | 0 :: 4 ÷ 2 = 2
+#
+^ I can use Le Châtelier's principle.
+- **Add → shift away; remove → toward**. **Volume ↓** → fewer gas moles. **Heat** as reactant (endo) or product (exo): **only T changes K**.
+- Inert gas at fixed V, catalyst, more solid: **no shift**.
+- Explain with **Q vs. K** and rates.
+- Adding or removing something changes Q but not K, and the system moves until Q equals K again. Only a change of temperature changes K itself. A catalyst brings balance sooner but does not move it.
+> Exothermic, heat it => left, **K falls**
+~ shift = net reaction until Q = K again
+~ stress = a change that disturbs equilibrium
+? N₂ + 3H₂ ⇌ 2NH₃: halving the volume shifts | right | left | nowhere | K up :: 4 → 2 moles.
+? 2NO₂ (brown) ⇌ N₂O₄ (clear) gets browner when heated. The forward reaction is | exothermic | endothermic | neutral | catalyzed :: Heat goes left.
+! Adding helium at constant volume | causes no shift | shifts right | shifts left | changes K :: Partial pressures same.
+! Diluting Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺ shifts it | left, to more ions | right | nowhere | to solid :: Q > K.
+! Which changes the value of K? | Temperature | Pressure | A catalyst | More product :: Only T.
+#
+^ I can use solubility equilibria.
+- **K_{sp}** = ion product. MX: s²; MX₂: **4s³**. Compare s only for the same type; else calculate.
+- **Q > K_{sp}** → precipitate. **Common ion** lowers s; acid dissolves basic salts.
+- Remember to halve concentrations on equal mixing.
+- Units mol/L.
+- Write how the solid splits, then put s, 2s or 3s in the K expression. A shared ion already in the water lowers solubility. Compare solubilities by K alone only when the salts split in the same ratio.
+> MX₂, s = .01 => K = **4 × 10⁻⁶**
+~ molar solubility = moles that dissolve per liter
+~ common ion effect = less dissolves when an ion is already there
+?n AgX has K_sp = 1.6 × 10⁻⁹ (that is 16 × 10⁻¹⁰). What is s in units of 10⁻⁵ M? | 4 | ×10⁻⁵ M | 0 :: 16 ÷ 4 = 4
+? PbCl₂ is least soluble in | 0.1 M NaCl | water | 0.1 M NaNO₃ | hot water :: Common ion.
+!n s of MX₂ is 0.1 M. What is K_sp? | 0.004 |  | 0 :: 4 × 0.1 × 0.1 × 0.1 = 0.004
+! Mg(OH)₂ dissolves better in acid because H⁺ | removes OH⁻ | adds Mg²⁺ | is a common ion | heats it :: Shift.
+! Q = 2 × 10⁻⁷ and K_sp = 5 × 10⁻⁹: | a precipitate forms | nothing | more dissolves | K rises :: Q > K.
+@ap AP Chemistry > Unit 8, Acids and bases | pH, weak acids, titration curves and buffers.
+#
+^ I can find pH of strong acids and bases.
+- **pH = −log[H₃O⁺]**, pH + pOH = 14 (25 °C), **K_{w} = 10⁻¹⁴**.
+- Strong: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄; NaOH, KOH, **Ba(OH)₂ gives 2**.
+- 10× dilute → +1 pH.
+- Neutral: [H⁺] = [OH⁻], pH 7 only at 25 °C.
+- Each step of one on the pH scale is a tenfold change. A strong acid splits completely, so its concentration gives H⁺ directly. For a base find pOH first and subtract it from 14 at 25 °C.
+> .010 M NaOH => pOH 2, **pH 12**
+~ pH = the negative log of the hydronium concentration
+~ strong acid = one that ionizes completely
+?n What is the pH of 0.001 M HCl? | 3 |  | 0 :: 1 + 1 + 1 = 3 (0.001 is 10 to the −3)
+?n [OH⁻] = 0.1 M. What is the pH? | 13 |  | 0 :: 14 − 1 = 13
+!n 10 mL of HCl at pH 1 is diluted to 100 mL. What is the new pH? | 2 |  | 0 :: 1 + 1 = 2
+! At 50 °C pure water has pH 6.6. It is | neutral | acidic | basic | impure :: Equal ions.
+!n What is [OH⁻] in 0.05 M Ba(OH)₂? | 0.1 | M | 0 :: 2 × 0.05 = 0.1
+#
+^ I can handle weak acids and bases.
+- **K_{a} = [H⁺][A⁻]/[HA]**; [H⁺] ≈ √(K_{a}C). **% ionized** = [H⁺]/C, rises on dilution.
+- **K_{a}K_{b} = K_{w}**. pK_{a}. **Salts**: conj. of weak acid → basic; NH₄⁺ → acidic.
+- Smaller pK_{a} = stronger.
+- Particle view: mostly HA.
+- A weak acid splits only slightly, so its H⁺ is far less than its concentration. The stronger the acid, the weaker its conjugate base. Use a small-change estimate and check that less than about 5 percent has split.
+> .10 M, K_{a} 10⁻⁵ => [H⁺] 10⁻³, **pH 3**
+~ percent ionization = share of acid molecules that split
+~ pKa = −log Ka
+?n A 0.20 M acid has [H⁺] = 0.004 M. What is its percent ionization? | 2 | % | 0 :: 0.004 ÷ 0.2 × 100 = 2
+? A solution of NaF is | slightly basic | neutral | acidic | strongly basic :: F⁻ takes H⁺.
+! Equal 0.1 M HCl and CH₃COOH differ in | pH and conductivity | moles of base needed | volume | total acid :: Ionization.
+! pK_a 3.2 vs. 4.7: the stronger acid has | 3.2 | 4.7 | same | neither :: Larger Ka.
+!n pK_b = 4.8 for a base. What is pK_a of its conjugate acid at 25 °C? | 9.2 |  | 0 :: 14 − 4.8 = 9.2
+#
+^ I can read titration curves.
+- **Strong–strong**: equiv. pH 7. **Weak acid–strong base**: starts higher, **buffer region**, **half-equivalence pH = pK_{a}**, equiv. **> 7**. Weak base: < 7.
+- Indicator pK_{a} near equiv. pH.
+- What's in the flask at each point.
+- Halfway to the equivalence point pH equals pKa, a fact asked on nearly every exam. A weak acid with a strong base ends above 7, because the conjugate base that is left makes the water basic.
+> Equiv. at 30 mL, pH at 15 mL is 4.8 => **pK_{a} 4.8**
+~ half-equivalence point = half the acid turned into its conjugate base
+~ indicator = a weak acid whose two forms have different colors
+? At equivalence of acetic acid with NaOH the solution is basic because of | acetate ions | extra NaOH | acetic acid | water only :: Conjugate base.
+?n An acid is neutralized at 24 mL of base. At what volume does pH equal pKa? | 12 | mL | 0 :: 24 ÷ 2 = 12
+! For an equivalence pH near 8.8 choose an indicator with pKa | 9 | 4 | 7 | 1 :: Match.
+! At half-equivalence, [HA] is | equal to [A⁻] | zero | twice [A⁻] | the largest :: Ratio 1.
+! A curve with two steep rises belongs to | a diprotic acid | HCl | a strong base | a buffer :: Two H⁺.
+#
+^ I can link structure to acid strength.
+- **Stronger if the conjugate base is more stable**: more **electronegative** atoms nearby (induction), more O (HClO₄ > HClO), resonance; **weaker/longer H–X bond** (HI > HF).
+- Carboxylic acids; amines are bases.
+- Compare by one feature.
+- Protonation: pH < pK_{a} mostly HA.
+- An acid is stronger when its conjugate base is more stable. Electron-pulling atoms nearby spread out the charge and help, as do more oxygen atoms; among the hydrogen halides, a longer and weaker bond gives a stronger acid.
+> CF₃COOH vs. CH₃COOH => **CF₃** stronger
+~ inductive effect = pull of electrons through bonds
+~ oxyacid = an acid with H on an oxygen
+? Strongest acid: | HClO₄ | HClO₃ | HClO₂ | HClO :: Most O.
+? HI is stronger than HF mainly due to | a weaker H–I bond | iodine's electronegativity | smaller size | H bonds :: Length.
+! At pH 7, an acid with pK_a 4 is mostly | A⁻ | HA | half | solid :: pH > pKa.
+! H₂SO₃ and H₂SeO₃: the stronger is H₂SO₃ since S is | more electronegative than Se | larger | a metal | heavier :: Pull.
+! Which is a weak base? | CH₃NH₂ | NaOH | HNO₂ | KCl :: Amine.
+#
+^ I can design and use buffers.
+- **Weak acid + conjugate base**. **pH = pK_{a} + log([A⁻]/[HA])**. Added acid → A⁻ takes it; base → HA.
+- **Capacity**: more moles. Best near pK_{a} ± 1. Dilution: same pH.
+- Not HCl + NaCl.
+- A buffer needs a weak acid and its conjugate base in similar amounts. Added acid reacts with the base and added base reacts with the acid. Larger amounts of both mean it can take more before the pH jumps.
+> pK_{a} 4.7, equal => pH **4.7**; ratio 10 → 5.7
+~ buffer = a mix that resists pH change
+~ buffer capacity = how much acid or base it can take
+?n pKa = 6.4 and [A⁻]/[HA] = 0.1. What is the pH? | 5.4 |  | 0 :: 6.4 − 1 = 5.4
+? Which makes a buffer? | HF and NaF | HCl and NaCl | NaOH and NaCl | HNO₃ and KNO₃ :: Weak pair.
+!n 1.0 mol HA and 1.0 mol A⁻ get 0.2 mol NaOH. How many mol HA are left? | 0.8 | mol | 0 :: 1 − 0.2 = 0.8
+! 0.5 mol NaOH added to 1.0 mol weak acid HA gives | a buffer at pH = pKa | a strong base | pure salt | no reaction :: Half.
+! For a buffer at pH 9.2 pick an acid with pKa | 9.3 | 4.7 | 7.2 | 2.1 :: Near.
+@ap AP Chemistry > Unit 9, Thermodynamics and electrochemistry | Will it go, and can it make electricity?
+#
+^ I can predict and calculate entropy.
+- **S rises**: s → l → g, more gas moles, dissolving (usually), higher T, bigger molecules.
+- **ΔS° = ΣnS°(prod) − ΣnS°(react)**; J/K.
+- Spread of matter and energy.
+- Elements' S° ≠ 0.
+- Entropy measures how many ways matter and energy can be spread out. Look at moles of gas first: more gas means more entropy. Then look for melting, boiling, dissolving or heating, which usually raise it too.
+> 2SO₃(g) → 2SO₂ + O₂ => **+**
+~ entropy = how spread out matter and energy are
+~ microstate = one way to arrange particles and energy
+? Which has ΔS < 0? | N₂ + 3H₂ → 2NH₃ | ice melting | CaCO₃ → CaO + CO₂ | water boiling :: Fewer gas moles.
+?n S°: A 50, B 80 J/(mol·K). For A → 2B, what is ΔS°? | 110 | J/K | 0 :: 2 × 80 − 50 = 110
+! Highest S° at 25 °C: | C₂H₆(g) | CH₄(g) | H₂O(l) | Fe(s) :: Bigger gas.
+! Heating a gas raises its entropy because energies are | more spread | lower | equal | zero :: Maxwell–Boltzmann.
+! Which has higher entropy: 1 mol gas in 10 L or in 20 L? | 20 L | 10 L | same | depends on color :: More room.
+#
+^ I can use Gibbs free energy.
+- **ΔG° = ΔH° − TΔS°**: < 0 thermodynamically favored. Convert J ↔ kJ.
+- (−, +) always; (+, −) never; (−, −) low T; (+, +) high T. Crossover **T = ΔH/ΔS**.
+- **Kinetic control**: favored but slow (diamond).
+- A negative value means that the change can happen on its own, though perhaps very slowly. When enthalpy and entropy have the same sign, temperature decides. Change joules to kilojoules before joining them in one equation.
+> +40 kJ, +100 J/K => T > **400 K**
+~ thermodynamically favored = ΔG is negative
+~ kinetic control = favored but too slow to see
+?n ΔH = −100 kJ, ΔS = −200 J/K, T = 300 K. What is ΔG in kJ? | -40 | kJ | 0 :: 0 − 100 + 300 × 0.2 = -40
+?n ΔH = 60 kJ and ΔS = 150 J/K. Above what temperature in K is it favored? | 400 | K | 0 :: 60000 ÷ 150 = 400
+! Freezing water is favored only at low T as | ΔH < 0 and ΔS < 0 | both > 0 | ΔH > 0, ΔS < 0 | ΔG = ΔH :: T small.
+! ΔG < 0 but nothing happens at room temperature: | high activation energy | low K | wrong sign | equilibrium :: Kinetic.
+! At a melting point ΔG is | 0 | negative | positive | ΔS :: Equilibrium.
+#
+^ I can connect free energy and K.
+- **ΔG° = −RT ln K** (8.314 J). ΔG° < 0 ⇔ **K > 1**.
+- ΔG = ΔG° + RT ln Q; 0 at equilibrium.
+- **Coupling**: add reactions with a shared intermediate; external energy (light, electricity).
+- Dissolving: ΔH and ΔS of ions and water.
+- A large K goes with a strongly negative free energy change. An unfavorable reaction can be driven by linking it to a favorable one that shares a substance, or by adding energy from outside.
+> ΔG° 0 => K = **1**
+~ standard free energy = ΔG with all at standard conditions
+~ coupled reactions = a favored one driving an unfavored one
+? K = 1 × 10⁻⁵ means ΔG° is | positive | negative | 0 | −5 :: Reactants favored.
+?n Reaction 1 has ΔG° = +25 kJ and reaction 2 has −40 kJ. What is the coupled total? | -15 | kJ | 0 :: 25 − 40 = -15
+! As a reaction goes toward equilibrium ΔG | approaches 0 | grows | equals ΔG° | is constant :: Then stops.
+! ΔG° very negative gives K | very large | small | 0 | negative :: Exponential.
+! If Q < K then ΔG is | negative | positive | 0 | K :: Forward.
+#
+^ I can analyze galvanic cells.
+- **Anode = oxidation**, **cathode = reduction**; e⁻ anode → cathode; salt bridge: **anions to anode**. **E°_{cell} = E°_{cat} − E°_{an}** > 0.
+- **ΔG° = −nFE°**. Don't multiply E° by coefficients.
+- **Nonstandard**: Q < 1 ⇒ E > E°; dead at Q = K.
+- Electrons flow from anode to cathode, oxidation happens at the anode, and the salt bridge keeps charge balanced. As a cell runs, its voltage falls to zero, because the reaction nears equilibrium.
+> Zn (−.76), Cu (+.34) => **1.10 V**
+~ galvanic cell = a favored reaction that makes current
+~ salt bridge = keeps charge balanced between half-cells
+?n E° cathode 0.80 V and anode −0.25 V. What is E°cell? | 1.05 | V | 0 :: 0.8 + 0.25 = 1.05
+?n n = 2, E° = 0.50 V, F = 96,500. What is ΔG° in kJ? | -96.5 | kJ | 0 :: 0 − 2 × 96.5 × 0.5 = -96.5
+! In a Zn–Cu cell, raising [Cu²⁺] makes the voltage | rise | fall | stay | reverse :: Q falls.
+! Electrons in the wire move from | anode to cathode | cathode to anode | salt bridge to wire | + to − inside metal :: Always.
+! Without the salt bridge, the current | stops quickly | doubles | reverses | is steady :: Charge builds.
+#
+^ I can use electrolysis and Faraday's law.
+- Power **forces** an unfavored reaction. **I = q/t**; mol e⁻ = It/F (F = 96,485); then ratio, grams.
+- Molten NaCl: Na at cathode, Cl₂ at anode; in water, water may react.
+- Oxidation still at the anode.
+- Electrolysis uses electrical energy to force a reaction that would not go by itself. Go in steps: current times time gives charge, divide by Faraday's constant for moles of electrons, then use the half-reaction.
+> 10 A, 9,650 s => 1.0 mol e⁻ => **0.50 mol Cu**
+~ electrolysis = using electricity to drive a reaction
+~ Faraday constant = charge on one mole of electrons
+?n 5 A flows for 1,930 s. How many moles of electrons (F = 96,500)? | 0.1 | mol | 0 :: 5 × 1930 ÷ 96500 = 0.1
+?n 0.6 mol of electrons plate how many mol of Al from Al³⁺? | 0.2 | mol | 0 :: 0.6 ÷ 3 = 0.2
+! For the same charge, which gives the most moles of metal? | Ag⁺ | Cu²⁺ | Al³⁺ | Zn²⁺ :: 1 electron.
+! To double the mass plated in the same time | double the current | halve it | cool it | change the wire :: It.
+! Electrolysis of water gives twice as much | H₂ as O₂ | O₂ as H₂ | water | OH⁻ :: 2H₂O.

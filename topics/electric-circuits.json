@@ -1,0 +1,296 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "electric-circuits",
+ "title": "Electric circuits",
+ "subject": "Physics",
+ "grade": "high",
+ "level": "grade-11",
+ "scene": "page",
+ "summary": "Work out current, voltage and power in series and parallel circuits.",
+ "standards": [
+  "NGSS HS-PS3-3"
+ ],
+ "chapters": [
+  {
+   "id": "current-voltage-and-resistance",
+   "title": "Current, voltage and resistance",
+   "goal": "I can use Ohm's law.",
+   "activity": {},
+   "notes": [
+    "**Current** I is the flow of charge, in amperes: I = Q/t.",
+    "**Voltage** V is the energy per charge, in volts. **Resistance** R is in ohms (Ω).",
+    "**Ohm's law: V = IR**.",
+    "R = ρL/A: longer wires resist more, thicker wires resist less.",
+    "Conventional current goes from + to −. Electrons move the other way."
+   ],
+   "example": {
+    "q": "A 12 V battery drives 0.5 A through a lamp.",
+    "a": "R = 12 ÷ 0.5 = **24 Ω**."
+   },
+   "words": [
+    [
+     "current",
+     "the rate of flow of charge"
+    ],
+    [
+     "resistance",
+     "how much something opposes current"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What current flows through 6 Ω at 9 V?",
+     "number": 1.5,
+     "unit": "A",
+     "tolerance": 0.0,
+     "why": "9 ÷ 6 = 1.5"
+    },
+    {
+     "q": "30 C of charge passes in 10 s. What is the current?",
+     "number": 3.0,
+     "unit": "A",
+     "tolerance": 0.0,
+     "why": "30 ÷ 10 = 3"
+    }
+   ],
+   "test": [
+    {
+     "q": "What voltage pushes 0.2 A through 150 Ω?",
+     "number": 30.0,
+     "unit": "V",
+     "tolerance": 0.0,
+     "why": "0.2 × 150 = 30"
+    },
+    {
+     "q": "A wire is replaced by one twice as long and twice the area. Its resistance…",
+     "options": [
+      "stays the same",
+      "doubles",
+      "halves",
+      "is 4 times larger"
+     ],
+     "why": "ρL/A: 2/2 = 1."
+    },
+    {
+     "q": "A wire's radius is doubled. Its resistance becomes what fraction of the old one?",
+     "number": 0.25,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "1 ÷ (2 × 2) = 0.25"
+    }
+   ]
+  },
+  {
+   "id": "series-circuits",
+   "title": "Series circuits",
+   "goal": "I can solve series circuits.",
+   "activity": {},
+   "notes": [
+    "One path. The **current is the same** everywhere.",
+    "Resistances add: **R = R_1 + R_2 + …**",
+    "Voltages across the parts add up to the battery's. The larger resistor gets **more voltage**.",
+    "One break stops everything."
+   ],
+   "example": {
+    "q": "4 Ω and 8 Ω in series on 12 V.",
+    "a": "R = 12 Ω, I = 1 A. Voltages: **4 V and 8 V**."
+   },
+   "words": [
+    [
+     "series",
+     "connected one after another on a single path"
+    ],
+    [
+     "voltage drop",
+     "the voltage across one part"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the total of 5 Ω, 10 Ω and 15 Ω in series?",
+     "number": 30.0,
+     "unit": "Ω",
+     "tolerance": 0.0,
+     "why": "5 + 10 + 15 = 30"
+    },
+    {
+     "q": "One lamp in a series string burns out. The others…",
+     "options": [
+      "all go out",
+      "get brighter",
+      "stay the same",
+      "get dimmer"
+     ],
+     "why": "The only path is broken."
+    }
+   ],
+   "test": [
+    {
+     "q": "20 Ω and 30 Ω are in series on 10 V. What is the current?",
+     "number": 0.2,
+     "unit": "A",
+     "tolerance": 0.0,
+     "why": "10 ÷ (20 + 30) = 0.2"
+    },
+    {
+     "q": "20 Ω and 30 Ω are in series on 10 V. What is the voltage across the 30 Ω?",
+     "number": 6.0,
+     "unit": "V",
+     "tolerance": 0.0,
+     "why": "10 × 30 ÷ 50 = 6"
+    },
+    {
+     "q": "Adding another resistor in series makes the battery current…",
+     "options": [
+      "smaller",
+      "larger",
+      "unchanged",
+      "zero"
+     ],
+     "why": "Total resistance goes up."
+    }
+   ]
+  },
+  {
+   "id": "parallel-circuits",
+   "title": "Parallel circuits",
+   "goal": "I can solve parallel and mixed circuits.",
+   "activity": {},
+   "notes": [
+    "Several paths. The **voltage is the same** across each branch.",
+    "Branch currents **add up** to the total.",
+    "**1/R = 1/R_1 + 1/R_2**. For two: R_1R_2/(R_1 + R_2). The total is **less than the smallest**.",
+    "Homes are wired in parallel, so each device gets full voltage and works alone.",
+    "**Kirchhoff**: current into a junction = current out; voltages around a loop add to zero."
+   ],
+   "example": {
+    "q": "6 Ω and 3 Ω in parallel.",
+    "a": "18 ÷ 9 = **2 Ω**."
+   },
+   "words": [
+    [
+     "parallel",
+     "connected across the same two points"
+    ],
+    [
+     "junction",
+     "a point where paths meet"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the total of 10 Ω and 10 Ω in parallel?",
+     "number": 5.0,
+     "unit": "Ω",
+     "tolerance": 0.0,
+     "why": "10 × 10 ÷ 20 = 5"
+    },
+    {
+     "q": "Why are homes wired in parallel?",
+     "options": [
+      "Each device gets full voltage",
+      "It uses less wire",
+      "Current is the same in all",
+      "Resistance is higher"
+     ],
+     "why": "And one can be switched off alone."
+    }
+   ],
+   "test": [
+    {
+     "q": "12 Ω and 4 Ω are in parallel on 12 V. What is the total current?",
+     "number": 4.0,
+     "unit": "A",
+     "tolerance": 0.0,
+     "why": "12 ÷ 12 + 12 ÷ 4 = 4"
+    },
+    {
+     "q": "A 2 Ω resistor is in series with 6 Ω and 3 Ω in parallel. What is the total?",
+     "number": 4.0,
+     "unit": "Ω",
+     "tolerance": 0.0,
+     "why": "2 + 6 × 3 ÷ 9 = 4"
+    },
+    {
+     "q": "Adding another branch in parallel makes the battery current…",
+     "options": [
+      "larger",
+      "smaller",
+      "unchanged",
+      "zero"
+     ],
+     "why": "Total resistance falls."
+    }
+   ]
+  },
+  {
+   "id": "power-and-safety",
+   "title": "Power and safety",
+   "goal": "I can calculate power, energy and cost.",
+   "activity": {},
+   "notes": [
+    "**P = IV = I^{2}R = V^{2}/R**, in watts.",
+    "Energy = power × time. A **kilowatt-hour** is 1 kW for 1 hour = 3.6 × 10^{6} J.",
+    "A **short circuit** has almost no resistance, so the current is huge. Fuses and breakers open the circuit.",
+    "An ammeter goes **in series**, a voltmeter **in parallel**."
+   ],
+   "example": {
+    "q": "A 1,500 W heater runs 4 h at $0.15 per kWh.",
+    "a": "6 kWh × 0.15 = **$0.90**."
+   },
+   "words": [
+    [
+     "power",
+     "energy used per second"
+    ],
+    [
+     "kilowatt-hour",
+     "the energy used by 1,000 W in one hour"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What power does a device use at 120 V and 5 A?",
+     "number": 600.0,
+     "unit": "W",
+     "tolerance": 0.0,
+     "why": "120 × 5 = 600"
+    },
+    {
+     "q": "How is a voltmeter connected?",
+     "options": [
+      "In parallel",
+      "In series",
+      "In place of the battery",
+      "Either way"
+     ],
+     "why": "It compares two points."
+    }
+   ],
+   "test": [
+    {
+     "q": "What current does a 60 W lamp draw at 120 V?",
+     "number": 0.5,
+     "unit": "A",
+     "tolerance": 0.0,
+     "why": "60 ÷ 120 = 0.5"
+    },
+    {
+     "q": "What power is lost in 3 Ω carrying 2 A?",
+     "number": 12.0,
+     "unit": "W",
+     "tolerance": 0.0,
+     "why": "2 × 2 × 3 = 12"
+    },
+    {
+     "q": "A 2,000 W oven runs 3 hours at $0.20 per kWh. What does it cost?",
+     "number": 1.2,
+     "unit": "dollars",
+     "tolerance": 0.0,
+     "why": "2 × 3 × 0.2 = 1.2"
+    }
+   ]
+  }
+ ]
+}

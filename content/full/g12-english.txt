@@ -1,0 +1,385 @@
+@g12 British literature | A thousand years of English, from mead hall to modern doubt.
+#
+^ I can discuss Beowulf to Chaucer.
+- **Anglo-Saxon**: ***Beowulf***: **alliterative verse**, **caesura**, **kenning** (*whale-road*), **comitatus** (loyalty), wyrd (fate); Grendel, mother, dragon.
+- **Medieval**: **Chaucer** *Canterbury Tales* (c. 1390s, Middle English): **frame story**, **estates satire**: Pardoner, Wife of Bath, Knight; heroic couplets. ***Sir Gawain***: chivalry test.
+- 1066 Normans bring French words.
+> *bone-house* for body => **Kenning**
+~ kenning = a two-word poetic nickname
+~ frame story = a story that holds other stories
+? Beowulf's code rewards | courage and loyalty to a lord | wit | romance | thrift :: Comitatus.
+? The Pardoner preaches against greed while | being greedy | sleeping | fighting | fasting :: Irony.
+! The Canterbury pilgrims travel to the shrine of | Thomas Becket | King Arthur | Beowulf | St. Peter :: Canterbury.
+! Beowulf's lines are linked by | alliteration | end rhyme | syllable count | refrain :: Old English.
+! After 1066 English gained many words from | French | Greek only | Spanish | Dutch :: Beef, court.
+#
+^ I can discuss the Renaissance and beyond.
+- **Sonnets**: Wyatt, Spenser, **Shakespeare**. **Metaphysical**: **Donne**: **conceit** (compass), paradox (*Death, be not proud*); Herbert; **Marvell** *To His Coy Mistress*: **carpe diem**.
+- **Milton** *Paradise Lost* (1667): blank verse epic; Satan: *Better to reign in Hell*.
+- **18th c.**: **Pope**, **Swift**; novel: **Defoe**, **Austen** (**free indirect style**, irony).
+> *It is a truth universally acknowledged …* => Austen's **irony**: mothers think so
+~ metaphysical conceit = a long, surprising comparison
+~ carpe diem = seize the day
+? Donne compares two lovers to | a drawing compass | roses | ships | the sun only :: Valediction.
+? Milton's aim was to | justify the ways of God to men | praise the king | mock epics | sell maps :: Book 1.
+! *Had we but world enough, and time* argues for | love now | patience | travel | study :: Marvell.
+! Austen's free indirect style lets us | hear a character's thoughts in the narrator's voice | read letters | see maps | hear a chorus :: Blend.
+! *Death, be not proud* uses | personification and paradox | simile only | dialect | free verse :: *Death, thou shalt die*.
+#
+^ I can discuss the Romantics.
+- **1785–1830**: vs. industry and reason: **nature, imagination, child, common speech, sublime**. **Blake** (*Songs of Innocence and of Experience*; *The Tyger; London*). **Wordsworth**: *spontaneous overflow of powerful feelings … recollected in tranquility*; **Coleridge** *Ancient Mariner*. **Byron** (hero), **Shelley** *Ozymandias*, **Keats** (odes; **negative capability**).
+- **Mary Shelley** *Frankenstein* (1818).
+- Look for a mind meeting a scene: the poem often moves outward to nature, then back to the self, changed.
+> *Look on my Works, ye Mighty, and despair!* beside ruins => **Irony** of power
+~ sublime = awe mixed with fear before greatness
+~ negative capability = being content with doubt and mystery
+? *Lyrical Ballads* used | common language | Latin | heroic couplets | dialect plays :: 1798.
+? In *Ode on a Grecian Urn* the lovers never kiss but | never grow old | die | part | speak :: Frozen art.
+! Blake's *London* attacks | poverty and mind-forged manacles | nature | France | farming :: Social.
+! *Frankenstein* warns about | ambition without responsibility | electricity bills | ghosts | travel :: Creator.
+! A Byronic hero is | dark, proud, rebellious | cheerful | obedient | comic :: Byron.
+#
+^ I can discuss Victorians and after.
+- **1837–1901**: empire, industry, class, doubt (Darwin). **Dickens**, **Charlotte Brontë** *Jane Eyre*, **Emily** *Wuthering Heights*, **George Eliot**, **Hardy** (fate). **Dramatic monologue**: **Browning** *My Last Duchess*. **Tennyson** *Ulysses*; **Arnold** *Dover Beach*. **Wilde** *Earnest*.
+- **WWI poets**: **Owen** *Dulce et Decorum Est* (*old Lie*). Then **Woolf, Joyce, Yeats, Eliot**, Orwell.
+- In a dramatic monologue, ask what the speaker lets slip without meaning to.
+> *That's my last Duchess painted on the wall, / Looking as if she were alive.* => he had her **killed**; reveals himself
+~ dramatic monologue = a poem in which a speaker reveals himself to a silent listener
+~ epigram = a short, witty saying
+? Owen's *old Lie* is that | it is sweet to die for one's country | war is hell | gas is safe | soldiers sleep :: Horace.
+? *Dover Beach* mourns the loss of | faith | a ship | a king | summer :: Sea of Faith.
+! Wilde mainly mocks | upper-class manners | farmers | soldiers | science :: Earnest.
+! The Duke in Browning is revealed as | jealous and controlling | kind | poor | wise :: Possession.
+! *Reader, I married him* shows Jane's | active choice | silence | defeat | dream :: Subject.
+@g12 Shakespeare: Hamlet | Thought against action.
+#
+^ I can trace the plot.
+- **1**: Ghost: Claudius poured poison in King Hamlet's ear. **2**: *antic disposition*; players. **3**: *To be*; **Mousetrap**; spares Claudius praying; kills **Polonius**; closet scene. **4**: England; **Ophelia** mad, drowns; Laertes. **5**: graveyard (Yorick); **duel**: Gertrude, Laertes, Claudius, Hamlet die; **Fortinbras**; Horatio tells.
+- **Foils**: Laertes, Fortinbras.
+- c. 1600; **revenge tragedy** turned inward.
+> Why not kill Claudius at prayer? => He might go to **heaven**
+~ revenge tragedy = a play driven by avenging a murder
+~ play within a play = a play performed by characters
+? *The Mousetrap* aims to | test Claudius's guilt | entertain Ophelia | trap Polonius | honor Fortinbras :: Conscience of the king.
+? Whom does Hamlet kill behind the curtain? | Polonius | Claudius | Laertes | Rosencrantz :: Rash.
+! Laertes and Fortinbras contrast with Hamlet as | sons who act | cowards | clowns | ghosts :: Foils.
+! Who is left to tell the story? | Horatio | Ophelia | Gertrude | Osric :: Friend.
+! Gertrude dies by | drinking poisoned wine | a sword | drowning | age :: Cup.
+#
+^ I can analyze the soliloquies.
+- **1.2** *O, that this too too solid flesh would melt*: grief, disgust. **2.2** *O, what a rogue and peasant slave am I*. **3.1** *To be, or not to be*: death as sleep; fear of *the undiscovered country*. **3.3** Claudius: *O, my offence is rank*. **4.4** *How all occasions do inform against me*.
+- Watch: infinitives, questions, disease and garden images, shifts, broken meter (**feminine endings**).
+- *Conscience does make cowards of us all.*
+> *To die, to sleep— / To sleep, perchance to dream* => dash shows thought **turning**
+~ feminine ending = an extra unstressed syllable at a line's end
+~ conscience = here, also awareness or thinking
+? *To be, or not to be* weighs | living with pain or dying | love or war | crown or exile | truth or lies :: Existence.
+? The image *an unweeded garden* stands for | a corrupt world | a farm | Ophelia's flowers | victory :: 1.2.
+! After seeing an actor weep for Hecuba, Hamlet feels | shame at his own delay | joy | bored | sleepy :: 2.2.
+! *The undiscovered country* is | death | England | Norway | madness :: No traveler returns.
+! Claudius's soliloquy makes him | more human and guilty | innocent | comic | a ghost :: Cannot repent.
+#
+^ I can discuss themes.
+- **Appearance vs. reality** (*Seems, madam? Nay, it is*), **action vs. thought**, **mortality** (Yorick's skull), **corruption** (*Something is rotten …*; poison, ears), **madness** (feigned/real), **women** (*Frailty, thy name is woman*), **surveillance**.
+- Readings: Oedipal (Freud), political, feminist, religious (purgatory).
+- *There is a special providence in the fall of a sparrow … the readiness is all.*
+> Poison in the ear → lies in ears of all => **Motif** of corrupted hearing
+~ feigned = pretended
+~ motif = an idea or image that returns
+? Yorick's skull leads Hamlet to think that | death makes all equal | he is king | war is good | jokes last :: Alexander → clay.
+? *The readiness is all* suggests Hamlet has | accepted fate | gone mad | given up on truth | fallen in love :: Act 5.
+! Polonius, Rosencrantz and Guildenstern show the theme of | spying | love | faith | nature :: Court.
+! Ophelia's madness, unlike Hamlet's, is | real | pretended | comic | brief :: Contrast.
+! *One may smile, and smile, and be a villain* fits | appearance vs. reality | mortality | revenge law | nature :: Claudius.
+#
+^ I can write a critical essay on Hamlet.
+- Move past *Why does he delay?* → claim: *Hamlet delays not from weakness but because he demands certainty a corrupt court cannot give.*
+- Cite act.scene.line; analyze **verse, image, staging**; use one critic (Coleridge, A. C. Bradley, Showalter on Ophelia).
+- Counterclaim: he acts fast at times (Polonius, pirates).
+- Quote briefly.
+> (3.1.56–60) => act 3, scene 1, **lines 56–60**
+~ critic = a scholar who interprets literature
+~ certainty = being sure beyond doubt
+? Best thesis: | By staging a play to find truth, Hamlet shows that only pretending can expose pretenders. | Hamlet is sad. | Hamlet is about revenge. | Hamlet delays. :: Insight.
+? Good counter-evidence to *Hamlet cannot act* is | he kills Polonius at once | he talks | he is a student | he loves Ophelia :: Rash.
+! Citing a critic, you should | respond to the view | let it replace yours | hide the name | quote a page :: Conversation.
+! Best evidence for the poison motif: | *into the porches of my ears* | *Good night, sweet prince* | *Words, words, words* | *Alas, poor Yorick* :: 1.5.
+! The weakest paragraph would | retell Act 4 | analyze one image | compare two speeches | test a critic :: Summary.
+@g12 Modernism and postmodernism | When stories stopped behaving.
+#
+^ I can analyze fragmentation.
+- **Modernism**: WWI, cities, Freud, Einstein → broken order, **allusion**, many voices. **Eliot** *The Waste Land* (1922): *These fragments I have shored against my ruins*. **Pound**. **Faulkner** *As I Lay Dying*: 15 narrators.
+- **Collage**, white space, shifts without warning; reader builds meaning.
+- **Mythic method**: *Ulysses* on the *Odyssey*.
+> *April is the cruellest month* reverses Chaucer's sweet April => **Allusion** by contrast
+~ fragmentation = breaking a work into disconnected parts
+~ allusion = a reference to another work
+? Eliot's fragments reflect | a shattered postwar culture | lazy writing | farm life | comedy :: 1922.
+? Joyce's *Ulysses* parallels | Homer | Dante only | the Bible only | Chaucer :: One day, Dublin.
+! In a fragmented text the reader must | make links | wait for a moral | skip | rhyme :: Active.
+! Fifteen narrators suggest truth is | partial and personal | simple | official | absent always :: Perspective.
+! Modernists borrowed from old myths to | give shape to chaos | copy | avoid reading | teach Greek :: Order.
+#
+^ I can analyze stream of consciousness.
+- William **James**'s term. **Woolf** *Mrs Dalloway* (one day; Big Ben; Septimus), *To the Lighthouse*; **Joyce**: Molly's unpunctuated ending; Faulkner's Benjy.
+- **Interior monologue** (direct) vs. **free indirect**. Time by **memory**, not clock. **Epiphany** (Joyce *Araby, The Dead*). 
+- Woolf *A Room of One's Own*: money and a room.
+- Track triggers: sound → memory.
+> A squeak of hinges → she is eighteen again => **association** moves time
+~ interior monologue = a character's thoughts given directly
+~ epiphany = a sudden moment of insight
+? Clock time vs. mind time is central to | Mrs Dalloway | Beowulf | Hamlet | Earnest :: Big Ben.
+? Missing punctuation in Molly's monologue shows | thought flowing | printer's error | anger | silence :: Yes.
+! In *Araby* the boy's epiphany is that | he has been foolish and vain | he is rich | love is found | the shop is open :: Dark hall.
+! Woolf says a woman needs, to write fiction, | money and a room of her own | a husband | a degree | fame :: 1929.
+! Septimus Smith shows | the hidden wounds of war | wealth | politics | farming :: Shell shock.
+#
+^ I can discuss absurdism.
+- **Camus**: life lacks given meaning; we must imagine **Sisyphus** happy. **Kafka** *The Metamorphosis, The Trial*. **Theater of the Absurd**: **Beckett** *Waiting for Godot* (1953): *Nothing to be done*; circular, broken talk; **Ionesco**; **Pinter**; **Stoppard** *Rosencrantz and Guildenstern Are Dead*.
+- **Existentialism**: Sartre: *existence precedes essence*.
+- Comic and tragic together.
+> *They do not move.* after *Yes, let's go.* => word and act **split**
+~ absurd = the clash between our wish for meaning and a silent world
+~ existentialism = the view that we create our own meaning
+? Godot | never comes | arrives in Act 2 | dies | is a tree :: Waiting.
+? Gregor Samsa wakes as | an insect | a king | a judge | a boy :: Kafka.
+! Camus's Sisyphus is a hero because he | accepts his task with scorn and joy | escapes | dies | rules :: Revolt.
+! The two acts of *Godot* nearly repeat to suggest | endless sameness | progress | victory | time travel :: Circle.
+! *Existence precedes essence* means | we exist first, then define ourselves | God defines us | nothing exists | names matter :: Choice.
+#
+^ I can explain metafiction.
+- **Postmodern** (1945–): **play**, irony, **pastiche**, doubt of **grand narratives** (Lyotard), high + low culture, unreliable history. **Metafiction**: Calvino *If on a winter's night a traveler* (*you*), **Borges** labyrinths, **Fowles**, **Atwood**, **Rushdie** (historiographic).
+- **Intertextuality**. **Fourth wall**.
+- vs. modernism: mourns lost order; postmodernism **plays** with it.
+> *You are about to begin reading Italo Calvino's new novel* => book names **itself**
+~ pastiche = a mix or imitation of styles
+~ intertextuality = the way texts echo other texts
+? Metafiction draws attention to | the story as made up | the weather | morals | grammar :: Self-aware.
+? Rushdie's narrators get dates wrong to show | history is shaped by memory | poor research | jokes | laziness :: Midnight's Children.
+! A *grand narrative* is | a big story said to explain all history | a long novel | a play | a poem :: Progress.
+! Postmodern attitude to broken order: | playful | grieving | angry only | silent :: Contrast.
+! A character turning to speak to the audience breaks the | fourth wall | caesura | frame rate | rhyme :: Stage.
+@g12 Postcolonial and global voices | The empire writes back.
+#
+^ I can analyze Achebe.
+- ***Things Fall Apart*** (1958): 3 parts: Umuofia; exile; missionaries. **Okonkwo**: strength, fear of being like Unoka; exile, killing of **Ikemefuna**; suicide. Title from **Yeats**.
+- **Igbo** words, proverbs (*palm-oil with which words are eaten*), justice (egwugwu), complex society. End: Commissioner's *The Pacification …*: one **paragraph**: **irony**.
+- *An Image of Africa*: Conrad.
+> A whole novel vs. one paragraph => **who** tells history
+~ proverb = a short traditional saying
+~ pacification = here, a mild word for conquest
+? Okonkwo is driven by fear of | seeming weak like his father | ghosts | the sea | yams :: Unoka.
+? The District Commissioner's planned book shows | colonial blindness | respect | poetry | fairness :: Paragraph.
+! Achebe shows Igbo society as | complex, with strengths and faults | perfect | savage | silent :: Balance.
+! The title line comes from a poem by | Yeats | Eliot | Owen | Donne :: *The Second Coming*.
+! Nwoye joins the missionaries partly because of | pain over Ikemefuna | gold | war | hunger :: Questions.
+#
+^ I can discuss identity.
+- **Hybridity** (Bhabha), **mimicry**, **diaspora**, **exile**, **double colonization** of women (Spivak: *subaltern*). **Fanon**. **Said**: ***Orientalism***: West invents an exotic East.
+- **Jean Rhys** *Wide Sargasso Sea* answers *Jane Eyre*; **Adichie** *Americanah*; **Kincaid**; **Naipaul**; **Marjane Satrapi** *Persepolis*; **Zadie Smith**.
+- Names, hair, food, accent as signs.
+> Antoinette renamed *Bertha* => loss of **self** by naming
+~ diaspora = people spread from a homeland
+~ hybridity = a mixed identity formed between cultures
+? Said's *Orientalism* describes | the West's false image of the East | a map | a religion | silk trade :: 1978.
+? *Wide Sargasso Sea* gives a voice to | Rochester's first wife | Jane | Heathcliff | Ophelia :: Bertha.
+! *Mimicry* means the colonized | copy the colonizer, but not quite | paint | fight | sail :: Uneasy.
+! *Subaltern* refers to people | shut out of power and voice | in armies only | in schools | on ships :: Spivak.
+! In *Americanah* Ifemelu says she became Black | on coming to America | at birth in Nigeria | in London only | in a dream :: Race is social.
+#
+^ I can discuss language and power.
+- **Ngũgĩ** *Decolonising the Mind*: write in Gikuyu; **Achebe**: bend English to African use. **Walcott** *A Far Cry from Africa*: *how choose / Between this Africa and the English tongue I love?*
+- **Creole**, dialect: **Louise Bennett, Selvon**. **Untranslated** words, glossary or not.
+- *Whose English?* **Anzaldúa**.
+- Standard language is a **choice of power**.
+> No italics for foreign words => they are **not** foreign to the speaker
+~ creole = a full language born from the mix of others
+~ code-switching = moving between languages or dialects
+? Ngũgĩ chose to write in Gikuyu since language | carries culture | is cheap | sells | is short :: Mind.
+? Achebe's approach was to | reshape English | give up writing | use only French | avoid proverbs :: New English.
+! Walcott's poem expresses | a divided self | love of war | a sea trip | comedy :: Poisoned with the blood of both.
+! Leaving out a glossary asks readers to | work and accept not knowing | quit | buy another | laugh :: Reversal.
+! Calling a dialect *broken* reveals | a power judgment | a fact | a rule of nature | grammar :: Attitude.
+#
+^ I can write a comparative essay on global texts.
+- Choose a **lens**: e.g. **who names whom**. Thesis: *Achebe and Rhys both … yet …*
+- Integrate **context** lightly, **form**, **language**. Point by point. Avoid treating author = nation.
+- Use one critical term **exactly**.
+- End: what does pairing reveal that one book cannot?
+> *Both texts answer a canon novel; Achebe replies with a whole society, Rhys with one silenced mind.* => **scale** as insight
+~ canon = the works a culture treats as great
+~ writing back = answering a colonial text with a new one
+? Best comparative claim | names likeness, difference and why | lists plots | rates books | gives dates :: Insight.
+? To use *hybridity* well you must | define and apply it to a passage | drop it in | avoid it | bold it :: Precision.
+! *This proves that all Nigerians …* is wrong because | one novel is not a nation | it is long | it is past | it has no quote :: Single story.
+! Pairing *Heart of Darkness* with Achebe shows | how viewpoint changes the story | that rivers are long | who sells more | nothing :: Reply.
+! A transition for contrast: | Where Achebe widens, Rhys narrows: … | Also | Then | Next :: Built-in idea.
+@g12 Poetry for advanced study | Hold a poem to the light from every side.
+#
+^ I can analyze form.
+- **Closed**: sonnet (**Petrarchan** 8+6; Shakespearean 4-4-4-2), **villanelle** (19 lines, 2 refrains), **sestina** (6 end words), **ode, elegy, aubade, pastoral, ghazal, terza rima**. **Open**.
+- **Meter**: iamb, trochee, anapest, dactyl, **spondee**; count; **substitution** marks feeling. **Enjambment**, caesura.
+- Ask: how does form **help or fight** content?
+> A villanelle on grief => refrains = thoughts that **return**
+~ villanelle = a 19-line poem with two repeating lines
+~ elegy = a poem of mourning
+? *Do Not Go Gentle into That Good Night* is a | villanelle | sonnet | sestina | haiku :: Thomas.
+? A trochee at the start of an iambic line gives | emphasis | rhyme | silence | error :: Jolt.
+! The turn in a Petrarchan sonnet comes after line | 8 | 12 | 4 | 14 :: Octave.
+! A poem of lovers parting at dawn: | aubade | elegy | ode | epic :: Morning.
+! A strict form about chaos may suggest | an effort to control it | laziness | joy | nothing :: Fight.
+#
+^ I can work with ambiguity.
+- **Ambiguity** = more than one meaning **at once**, on purpose; not *anything goes*. **Pun, syntax, pronoun, tone, line break**. Empson.
+- Say: *both … and*, *while it seems …, it also …*. **Irony, paradox, tension**.
+- Weigh by evidence; name what is left open.
+- *The Road Not Taken*: roads *really about the same*; *sigh*.
+> *I will be telling this with a sigh* => regret **or** satisfaction **or** self-mockery
+~ ambiguity = having two or more possible meanings
+~ tension = a pull between opposite meanings
+? In Frost's poem the roads are | about equally worn | very different | closed | both paved :: Stanza 2.
+? Best sentence: | The *sigh* may regret or enjoy the myth he makes. | The sigh is unclear. | It means anything. | He is tired. :: Exact.
+! A line break after *I left* before *nothing* first suggests | leaving, then loss | arrival | speed | rhyme :: Double.
+! A reading is weak if | the text gives no support | it is new | it has two sides | it uses irony :: Evidence.
+! *Still life* as a poem's title could mean | a painting and ongoing life | only fruit | a photo | death :: Pun.
+#
+^ I can read closely.
+- **Order**: read ×3 (aloud) → literal sense → speaker/situation → **shift** → diction, image, sound, syntax → **complexity** → claim.
+- **TPCASTT**; mark verbs, odd words, repeats, first/last lines, title.
+- Write notes as *detail → effect → idea*.
+- Tone in **two words**: *tender but wary*.
+> *The hand that whirled the water in the pool / Stirs the quicksand* (Thomas) => one force **creates and destroys**
+~ shift = a change in tone, time or thought
+~ complexity = mixed or conflicting attitudes
+? A strong tone phrase: | affectionate yet guilty | good | interesting | poetic :: Complex.
+? Shifts are often marked by | but, yet, stanza breaks, tense | names | titles only | rhyme :: Signals.
+! First goal in reading is | the literal sense | the theme | the critic | the rhyme name :: Ground.
+! *Detail → effect → idea*: which is *effect*? | the soft *s* sounds slow and hush the line | three *s* words | death is gentle | line 4 :: Sound.
+! A poem's title should be reread at the end because | its meaning may have changed | it is short | it is bold | rules :: Return.
+#
+^ I can write a timed poetry essay.
+- **40 min**: 8–10 read/plan, 27 write, 3 check. Prompt: *how the poet uses … to convey complex …*
+- Thesis: *Through A and B, [poet] shows speaker's X yet Y.* Organize by **shift/movement**, not device list.
+- 2–3 body paragraphs; short quotes; line of reasoning.
+- One subtle point > five devices.
+- No hook needed; clear hand.
+> *Dove uses imagery and tone* → => ***Dove's crowded kitchen images turn love into duty***
+~ line of reasoning = claims in logical order that support a thesis
+? Best body plan: | by the poem's movement of thought | simile, metaphor, rhyme | by line length | random :: Argument.
+?n With 40 minutes, 9 to plan and 3 to check, how long to write? | 28 | min | 0 :: 40 − 9 − 3 = 28
+! A thesis must | interpret, not restate the prompt | list devices | praise | quote four lines :: Claim.
+! If you do not know a term's name, | describe what it does | skip it | invent one | leave :: Effect.
+! Running out of time, you should | finish the point in a sentence and conclude | stop mid-word | copy the poem | erase :: Complete.
+@g12 Critical lenses | Change the question and the text changes.
+#
+^ I can use a feminist lens.
+- Asks: How are gender and **power** shown? Who speaks, acts, is looked at? Stereotypes (**angel/madwoman**: Gilbert & Gubar)? **Male gaze** (Mulvey). Woolf, **de Beauvoir** (*One is not born, but becomes, a woman*), **hooks**, **Butler** (gender as performance).
+- Gilman *The Yellow Wallpaper*; Ibsen *A Doll's House*.
+- Intersectional: race, class too. Men as well.
+> Nora shuts the door => refuses **doll** role
+~ patriarchy = a system in which men hold most power
+~ male gaze = showing women as objects for a male viewer
+? A feminist critic asks of *Hamlet*: | Why do men speak for Ophelia? | Who built the castle? | What is the meter? | How much is a crown? :: Voice.
+? In *The Yellow Wallpaper* the woman behind the paper suggests | the narrator's own trapped self | a ghost story only | a thief | her sister-in-law :: Double.
+! De Beauvoir's line says womanhood is | socially made | purely biological | illegal | a role in plays only :: Becomes.
+! *Angel in the house* names | the ideal selfless wife | a ghost | a maid | a statue :: Victorian.
+! This lens applies to texts by men | too | never | only if old | only plays :: Any.
+#
+^ I can use a Marxist lens.
+- Asks: Who owns, works, profits? **Class**, **ideology**, **hegemony** (Gramsci), **commodity**, **alienation**. **Base/superstructure**. Does the text **support or question** the order?
+- *Gatsby*, *Hard Times*, *Death of a Salesman*, *Parasite*.
+- Look at money, objects, servants, silences about work.
+- Reading ≠ being Marxist.
+> Gatsby's servants appear only as *eight servants … with mops* on Monday => hidden **labor**
+~ ideology = beliefs that make a social order seem natural
+~ alienation = being cut off from one's work and self
+? A Marxist reading of *Cinderella* might note | escape from labor only by marrying wealth | glass is fragile | mice are cute | midnight :: Class.
+? *Hegemony* is rule by | getting people to accept it as normal | war | votes | luck :: Gramsci.
+! Willy Loman says *You can't eat the orange and throw the peel away*. He protests being | used up as labor | hungry | late | old-fashioned :: Commodity.
+! The lens looks closely at | who works unseen | rhyme | dreams | God :: Silence.
+! *Anyone can be rich if they try* is, for this lens, | ideology | fact | alienation | base :: Hides structure.
+#
+^ I can use a psychoanalytic lens.
+- **Freud**: unconscious; **id, ego, superego**; **repression**, projection, **Oedipus**, dreams, slips; **the uncanny**. **Jung**: archetypes, **shadow**. **Lacan**: mirror stage, desire as lack.
+- Ask: What is wanted, feared, hidden? Doubles, symbols, repeated acts.
+- *Jekyll and Hyde, Turn of the Screw, Frankenstein*.
+- Limits: speculative; treat **characters as text**.
+> In *Jekyll and Hyde*, what might Hyde stand for? => The **id** let loose
+~ repression = pushing painful thoughts out of awareness
+~ archetype = a universal pattern such as hero or shadow
+? The part that wants pleasure now is the | id | ego | superego | shadow :: Drive.
+? The creature as Victor's double suggests | his own hidden desires | science | twins | a dream only :: Shadow.
+! *The uncanny* is | the familiar made strange | a joke | a monster | darkness :: Dolls.
+! A character accuses others of his own fault: | projection | repression | archetype | ego :: Outward.
+! A limit of this lens is | claims may be hard to prove | it is new | it ignores dreams | it is too factual :: Speculative.
+#
+^ I can use a historical lens.
+- **Biographical/historical** (what was happening?) and **New Historicism** (Greenblatt): text shapes and is shaped by power; read beside letters, laws, maps.
+- **Formalism/New Criticism**: text alone. **Reader-response**: meaning made by readers. **Postcolonial, ecocriticism, queer, disability, critical race**.
+- Beware the **intentional fallacy**.
+- Combine 1–2 lenses; choose what reveals most.
+> *The Tempest* beside 1609 shipwreck reports => **colonial** encounter
+~ New Historicism = reading literature with other documents of its time
+~ formalism = studying only the text's form and language
+? A formalist would ignore | the author's life | imagery | meter | irony :: Text only.
+? Reading *Macbeth* with King James's book on witches is | New Historicist | formalist | Freudian | reader-response :: Power.
+! Ecocriticism studies | nature and humans in texts | money | grammar | dreams :: Green.
+! Thinking a poem means only what its author said it means is the | intentional fallacy | male gaze | hegemony | id :: Text says more.
+! The best reason to choose a lens is that it | shows something others miss | is easy | is new | has long words :: Reveal.
+@g12 Academic writing | Join a scholarly conversation.
+#
+^ I can use scholarly sources.
+- **Peer review**, journals, monographs, **primary/secondary/tertiary**. Read: **abstract → intro → conclusion → figures → body**.
+- **Literature review**: group by view, find a **gap**.
+- Check: method, sample, funding, citations, **predatory** journals, retractions, **preprints**.
+- Note-taking: quote/paraphrase/own thought separated. Zotero.
+> 12 subjects, one lab, sponsor sells the pill => **weak**: small, biased
+~ literature review = a survey of what scholars have found
+~ gap = a question research has not answered
+? In what order should you skim a study? | abstract, conclusion, figures, then body | last page only | references first | start to end word by word :: Efficient.
+? A preprint has | not yet been peer-reviewed | been reviewed twice | been retracted | no authors :: Early.
+! A literature review is organized by | themes or debates | author's birthday | length | color :: Conversation.
+! A predatory journal | takes fees with little real review | is free | is old | hunts plagiarists :: Beware.
+! Best use of an encyclopedia: | background, then follow its sources | main evidence | never | the quote :: Tertiary.
+#
+^ I can build a scholarly argument.
+- **They say / I say** (Graff): *Many hold X; however, I argue Y because Z.* **CARS**: territory → niche → occupy.
+- **Claim types**: fact, value, policy, cause, definition. **Warrant** made clear. **Hedging**: *suggests, likely*.
+- **Counterargument** in its strongest form (**steelman**).
+- Precise terms; avoid *obviously*, *always*. *I* is fine in many fields.
+> *Studies show* → => ***Two randomized trials suggest …***
+~ hedging = wording claims with proper caution
+~ steelman = the strongest version of an opposing view
+? Which is well hedged? | The data suggest a modest link. | This proves it forever. | Obviously true. | Maybe something. :: Measured.
+? *Establishing a niche* means | showing what is missing in past work | praising others | ending | citing yourself :: CARS.
+! *Schools should start later* is a claim of | policy | fact | definition | cause :: Should.
+! Answering the weakest version of a view is a | straw man | steelman | warrant | hedge :: Unfair.
+! *They say / I say* helps a writer | place an argument in a conversation | rhyme | count words | hide sources :: Context.
+#
+^ I can use citation styles.
+- **MLA** (humanities): (Lee 45). **APA 7** (social science): (Lee, 2021, p. 45); **References**. **Chicago** (history): **footnotes** + bibliography. **IEEE/AMA**: numbers [3].
+- APA: 3+ authors: (Lee et al., 2021). DOI as link. Sentence-case titles.
+- Cite data, images, AI use. **Self-plagiarism**.
+- Consistency; check generators.
+> Lee, A. (2021). Sleep and teens. *Health Journal, 14*(2), 33–40. => **APA**: vol. 14, issue 2
+~ DOI = a permanent code for an online article
+~ footnote = a note at the bottom of the page
+? Which style stresses the year? | APA | MLA | Chicago notes | none :: How recent.
+? Historians mostly use | Chicago | APA | IEEE | AMA :: Notes.
+! APA in-text for one author, 2020: | (Diaz, 2020) | (Diaz 45) | [1] | Diaz (p. 45) only :: Author, year.
+! Handing in one paper to two classes without asking is | self-plagiarism | fine | synthesis | a review :: Policy.
+! *et al.* means | and others | and so on | the same place | edited by :: Latin.
+#
+^ I can write abstracts and polish.
+- **Abstract** 150–250 words: **background, gap/purpose, method, results, meaning**. Written last; stands alone; no citations.
+- **IMRaD**: Introduction, Methods, Results, Discussion. **Keywords**.
+- Concise: cut *the fact that*, nominalizations (*make a decision → decide*). Active where useful.
+- Present: poster, slides, Q&A.
+> *We surveyed 412 teens … Later start times were linked to 34 more minutes of sleep …* => **results** with numbers
+~ abstract = a short summary of a whole paper
+~ nominalization = a verb turned into a noun
+? The abstract is written | last | first and never changed | by the editor | after grading :: Whole known.
+? In IMRaD, what the data mean belongs in | Discussion | Results | Methods | Title :: Interpret.
+! *Conducted an analysis of* → | analyzed | did an analysis | was analyzing of | analysis :: Verb.
+! An abstract should include | the main finding | suspense | quotes | thanks :: Stand alone.
+! Which is most concise? | Because it rained | Due to the fact that it rained | In light of the fact of rain | Owing to there being rain :: Two words.

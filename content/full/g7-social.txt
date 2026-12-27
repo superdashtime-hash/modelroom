@@ -1,0 +1,530 @@
+@g7 Fall of Rome and Byzantium | One half fell; the other lasted a thousand years more.
+#
+^ I can explain how the western empire ended.
+- Causes: civil wars, **inflation**, heavy taxes, plague, a costly army, and **Germanic** peoples pushed by the **Huns**.
+- **Diocletian** split rule (285). **Constantine** built **Constantinople** (330).
+- **410** Visigoths sack Rome; **455** Vandals; **476** Odoacer removes **Romulus Augustulus**.
+- The west broke into kingdoms: Franks, Ostrogoths, Visigoths.
+> Why did the east survive? => **Richer cities, trade, strong walls**, shorter borders.
+~ sack = to rob and destroy a captured city
+? Which event marks the end of the western empire? | 476, the last emperor removed | 330, a new capital | 410 | 1453 :: Odoacer.
+? Who pushed Germanic peoples toward Rome? | The Huns | The Greeks | The Mongols | The Arabs :: From the steppe.
+! Which was an economic cause? | Inflation | Plague | Huns | Civil war :: Coins lost silver.
+! Why was Constantinople well placed? | Between Europe and Asia, with water on three sides | In a desert | In Italy | Far from trade :: Easy to defend and rich.
+! After 476 western Europe became | many small kingdoms | one empire | Muslim | empty :: Germanic rulers.
+#
+^ I can describe Justinian's rule.
+- **Justinian** (527–565) and Empress **Theodora**, who saved his throne in the **Nika riots** (532).
+- **Justinian's Code** organized Roman law: basis for law in much of Europe.
+- **Hagia Sophia**: a church with a vast dome.
+- General **Belisarius** won back Italy and North Africa, at great cost. **Plague** struck in 541.
+> What of his work lasted longest? => The **Code**
+~ Justinian's Code = Roman laws collected and organized
+? What did Justinian's Code do? | Organized Roman law | Banned trade | Split the church | Freed serfs :: Still influential.
+? Hagia Sophia was built as a | church | palace | fort | market :: Later a mosque.
+! Who urged Justinian to stay and fight the riots? | Theodora | Belisarius | The pope | Constantine :: She refused to flee.
+! Justinian hoped to | rebuild the Roman Empire | end Christianity | move to China | free Persia :: He retook much of it.
+! Why did his gains not last? | War and plague drained the empire | He gave them back | A flood | No army :: Too costly.
+#
+^ I can explain the Orthodox church and the split.
+- In the east, the **emperor** had power over the church; the **patriarch** led it. In the west, the **pope** claimed to lead all.
+- Quarrels: pope's power, **icons**, Greek vs. Latin, bread, married priests.
+- **Great Schism, 1054**: **Eastern Orthodox** and **Roman Catholic** split.
+- **Iconoclasts** smashed icons in the 700s.
+> Which is Orthodox: Greek, patriarch, priests may marry? => **All three.**
+~ schism = a split in a church
+~ icon = a holy picture
+~ patriarch = the head of the eastern church
+? The Great Schism was in | 1054 | 476 | 1453 | 313 :: East and west.
+? Who claimed authority over all Christians? | The pope | The patriarch | The emperor | The caliph :: In Rome.
+! An iconoclast | destroyed holy images | painted them | sold them | prayed to them :: "Image breaker".
+! The language of the eastern church was | Greek | Latin | Arabic | French :: The west used Latin.
+! Who had more say over the church in Byzantium? | The emperor | The pope | Knights | Merchants :: Church and state were joined.
+#
+^ I can explain Byzantine legacy.
+- Kept **Greek and Roman** books, law and learning.
+- **Cyril and Methodius** made an alphabet (→ **Cyrillic**) and brought Orthodox faith to **Slavs** and **Russia** (Prince Vladimir, 988).
+- **Silk**, mosaics, **Greek fire**, and a buffer that shielded Europe.
+- Weakened by the **Fourth Crusade** (1204). Fell to the **Ottoman Turks** in **1453** under **Mehmed II**; scholars fled to Italy and fed the **Renaissance**.
+> Why did 1453 push Europeans to sea? => The Ottomans **controlled the land routes** to Asia.
+~ Greek fire = a Byzantine weapon that burned on water
+~ Cyrillic = the alphabet used for Russian and other languages
+? Who took Constantinople in 1453? | Ottoman Turks | Mongols | Crusaders | Franks :: It became Istanbul.
+? Russia's alphabet came from work by | Cyril and Methodius | Justinian | Homer | Vladimir alone :: Missionaries.
+! Who sacked Constantinople in 1204? | Crusaders | Turks | Vikings | Huns :: Fellow Christians.
+! Byzantium helped later Europe by | preserving ancient learning | inventing printing | finding America | ending trade :: Greek texts.
+! Which weapon burned on water? | Greek fire | Gunpowder | Crossbow | Catapult :: Its recipe is lost.
+@g7 Islamic civilizations | An empire of faith, trade and science.
+#
+^ I can describe the caliphates.
+. Look at the lands from Spain to Central Asia linked under Muslim rule. | {"layers":{"empire":true}}
+- **Caliph**: Muhammad's successor. **Rashidun** (632–661): Abu Bakr, Umar, Uthman, Ali. **Umayyad** (661–750): Damascus, to Spain. **Abbasid** (750–1258): **Baghdad**. **Fatimid** Egypt, **Córdoba** in Spain.
+- **Sunni**: choose a leader. **Shia**: he should come from **Ali's** family.
+- **1258**: Mongols destroy Baghdad. Later: **Ottoman, Safavid, Mughal**.
+> Why did Islam spread quickly by war? => Skilled armies, **weak Byzantine and Persian** rivals, and fair terms for the conquered.
+~ caliph = a successor to Muhammad as leader
+~ Sunni and Shia = the two main branches of Islam
+? The Abbasid capital was | Baghdad | Damascus | Mecca | Cairo :: Built in 762.
+? Shia Muslims thought the leader should be | from Ali's family | elected yearly | a Persian king | the pope :: Muhammad's relative.
+! Which caliphate reached Spain? | Umayyad | Rashidun | Abbasid | Ottoman :: In 711.
+! Who destroyed Baghdad in 1258? | Mongols | Crusaders | Franks | Turks :: Under Hulagu.
+! Order: Abbasid, Rashidun, Umayyad. | Rashidun, Umayyad, Abbasid | Umayyad, Rashidun, Abbasid | Abbasid, Umayyad, Rashidun | Rashidun, Abbasid, Umayyad :: 632, 661, 750.
+#
+^ I can explain Muslim trade.
+. Turn on the routes. Baghdad and Cairo sit where they meet. | {"layers":{"routes":true}}
+- At the **center** of routes by land and sea: China, India, Africa, Europe.
+- Shared **language** (Arabic), **law** and **coins** made trade safe. **Checks** (*sakk*), credit, partnerships.
+- Goods: silk, spices, gold, glass, paper, sugar, cotton.
+- Trade spread **crops** and **Islam**. **Caravanserais**: inns for caravans.
+> Why use a check, not gold? => **Safer** on long roads.
+~ caravan = a group of traders traveling together
+? Our word *check* comes from | Arabic | Greek | Latin | Chinese :: *sakk*.
+? What helped trade across the empire? | A common language and law | One river | No taxes ever | Trains :: Trust.
+! How did Islam reach Indonesia? | Through merchants | By Roman roads | By conquest from Spain | By Vikings :: Indian Ocean trade.
+! A caravanserai was | an inn | a camel | a coin | a ship :: A day's trip apart.
+! Paper reached Baghdad from | China | Rome | Mali | Spain :: Then Europe.
+#
+^ I can name advances in science and learning.
+- **House of Wisdom** in Baghdad: scholars of many faiths **translated** Greek, Persian and Indian works.
+- **Al-Khwarizmi**: **algebra**; *algorithm* comes from his name. **Ibn Sina** (Avicenna): *Canon of Medicine*. **Al-Razi**: smallpox. **Ibn al-Haytham**: optics, tests. **Al-Biruni**: Earth's size. **Astrolabe** for direction.
+- **Hindu–Arabic numerals** spread west.
+- Hospitals and **universities** (al-Qarawiyyin, 859, founded by Fatima al-Fihri).
+> Why did Muslims study astronomy? => To find **prayer times and the direction of Mecca**, and to travel.
+~ algebra = the math of unknowns, named from an Arabic title
+~ astrolabe = a tool to find position by the stars
+? *Algorithm* comes from | Al-Khwarizmi | Ibn Sina | Saladin | Harun :: A mathematician.
+? What was the House of Wisdom? | A center of learning and translation | A mosque in Spain | A palace jail | A market :: In Baghdad.
+! Who wrote a medical book used in Europe for centuries? | Ibn Sina | Al-Biruni | Ibn Battuta | Rumi :: *The Canon of Medicine*.
+! Why did translating Greek books matter? | It saved and spread knowledge | It hid it | It ended science | It was a law :: Europe later got them back.
+! Ibn al-Haytham studied | light and vision | whales | coins | poetry :: Eyes take in light.
+#
+^ I can describe Islamic art and law.
+- **Sharia**: law from the Qur'an and **Hadith** (Muhammad's sayings).
+- Religious art avoids pictures of people: **calligraphy, geometric patterns, arabesque** (vines).
+- **Mosques**: dome, **minaret** (call to prayer), arches. Córdoba, Alhambra, Dome of the Rock.
+- **Literature**: *A Thousand and One Nights*, poets **Rumi** and Omar Khayyam.
+- In **al-Andalus** Muslims, Christians and Jews often lived and learned together, though not as equals.
+> Why patterns, not portraits, in mosques? => To avoid **worship of images**.
+~ minaret = a tower for the call to prayer
+~ calligraphy = beautiful writing
+~ sharia = Islamic law
+? The call to prayer is given from a | minaret | dome | gate | well :: A tower.
+? Arabesque is a design of | vines and curves | animals | battles | faces :: Endless plants.
+! Sharia is based on | Qur'an and Hadith | Roman law | the Vedas | Greek plays :: Sacred sources.
+! The Alhambra is in | Spain | Iraq | Egypt | India :: Granada.
+! Al-Andalus was | Muslim Spain | a caliph | a book | a tax :: Until 1492.
+@g7 West African kingdoms | Gold, salt and books at the edge of the desert.
+#
+^ I can describe Ghana.
+. See the routes across the Sahara. Ghana sat between the salt and the gold. | {"layers":{"routes":true}}
+- **Ghana** (about 500–1200s), between the Senegal and Niger rivers; the **Soninke** people. Not the same place as modern Ghana.
+- Grew rich by **taxing** trade: **gold** from the south, **salt** from the north.
+- **Camels** (from about 300) made crossing the **Sahara** possible.
+- The king kept the source of gold secret and held **nuggets**, so gold stayed rare.
+- Weakened by **Almoravid** attacks, drought and overgrazing.
+> Why keep nuggets for the king? => If gold were common, its **value would fall**.
+~ trans-Saharan trade = trade across the Sahara Desert
+~ Soninke = the people who founded Ghana
+? How did Ghana's kings get rich? | Taxing goods that passed through | Mining diamonds | Fishing | Selling tea :: In and out.
+? Why was salt so valuable? | It preserves food and the body needs it | It was pretty | It was rare in the desert | It was money only :: Hot climates.
+! What animal opened the Sahara? | Camel | Horse | Elephant | Ox :: Days without water.
+! Where was gold mined? | South of Ghana | In the desert | In Spain | In Egypt only :: Wangara.
+! Which hurt Ghana? | Almoravid attacks | Vikings | Rome | The plague of 541 :: 1076 or so.
+#
+^ I can describe Mali and Mansa Musa.
+. Find the routes to Cairo and Mecca that Mansa Musa used. | {"layers":{"routes":true}}
+- **Sundiata** founded **Mali** (about 1235).
+- **Mansa Musa** (1312–1337), maybe the richest person ever. His **hajj** (**1324**) with thousands of people and tons of gold **lowered gold's price in Cairo** for years.
+- He built mosques and brought scholars and the architect al-Sahili. **Timbuktu** became a center of learning.
+- **Ibn Battuta** visited in 1352 and praised its safety and justice.
+> How did Europe learn of Mali? => The **Catalan Atlas** (1375) shows Musa holding gold.
+~ mansa = a Mali word for ruler
+~ hajj = pilgrimage to Mecca
+? Who founded Mali? | Sundiata | Mansa Musa | Askia | Sunni Ali :: The "Lion King".
+? What did Mansa Musa's gold do in Cairo? | Lowered its value | Raised its value | Nothing | Ended trade :: Too much at once.
+! Why did Musa go to Mecca? | Pilgrimage | War | Trade in salt | To study in China :: A pillar of Islam.
+! Who wrote about his travels in Mali? | Ibn Battuta | Marco Polo | Homer | Cortés :: In 1352.
+! Timbuktu was known for | books and learning | ships | silk farms | vineyards :: Sankore.
+#
+^ I can describe Songhai.
+- **Songhai**, capital **Gao**, on the Niger. **Sunni Ali** (1464–1492) built the empire with cavalry and war canoes; took Timbuktu.
+- **Askia Muhammad** (1493–1528): devout Muslim; provinces, taxes, judges, one set of weights.
+- The largest of the three.
+- **1591**: **Morocco** won at **Tondibi** with **guns** against spears.
+> Why did a huge army lose to 4,000 Moroccans? => **Gunpowder weapons**
+~ cavalry = soldiers on horses
+? What was Songhai's capital? | Gao | Timbuktu | Cairo | Kumbi Saleh :: On the Niger.
+? Who defeated Songhai? | Morocco | Portugal | Mali | Egypt :: In 1591.
+! Order of the empires? | Ghana, Mali, Songhai | Mali, Ghana, Songhai | Songhai, Mali, Ghana | Ghana, Songhai, Mali :: 500s, 1200s, 1400s.
+! Askia Muhammad is known for | a well-run government | losing to Morocco | founding Ghana | sailing :: Provinces and laws.
+! What gave Morocco the edge? | Guns | Numbers | Ships | Elephants :: Songhai had none.
+#
+^ I can explain gold, salt and learning.
+. Trace gold going north and salt and books coming south. | {"layers":{"routes":true}}
+- **Gold for salt**, sometimes weight for weight by some accounts; also copper, ivory, cloth, **enslaved people**.
+- **Silent barter**: traders left goods and withdrew.
+- **Islam** came with merchants; many kept older beliefs too. Arabic writing helped rule.
+- **Sankore** in Timbuktu; **manuscripts** on law, medicine, stars survive. **Griots** kept history by memory (*Epic of Sundiata*).
+- Other African powers: **Great Zimbabwe**, **Swahili** cities, **Axum**, **Benin**.
+> Two ways West Africa kept its history? => **Manuscripts** and **griots**
+~ griot = a West African storyteller and historian
+~ manuscript = a handwritten book
+? A griot | keeps history through story and song | mines salt | rules a town | sells cloth :: Oral tradition.
+? In silent barter, traders | never speak | pay in coins | write contracts | shout prices :: Leave goods, step back.
+! What came into West Africa from the north? | Salt and books | Gold | Rice | Ivory :: Gold went north.
+! Timbuktu's manuscripts prove that | West Africa had rich scholarship | no one could read | Rome ruled it | it was poor :: Hundreds of thousands of pages.
+! Swahili cities traded across the | Indian Ocean | Atlantic | Arctic | Black Sea :: Kilwa, Mombasa.
+@g7 Medieval China and Japan | Exams, emperors, horsemen and samurai.
+#
+^ I can describe the Tang and Song.
+- **Sui** (581–618): reunited China, **Grand Canal**. **Tang** (618–907): golden age, Chang'an, **Empress Wu**, Silk Road, poetry (Li Bai, Du Fu).
+- **Song** (960–1279): world's richest; fast **rice** from Champa, population over 100 million, **paper money**, big cities, trade by sea.
+- **Civil service exams** on Confucius chose **scholar-officials** by merit, though few poor could study.
+- **Foot binding** harmed women.
+> Why did population jump under the Song? => New **rice** gave two harvests a year.
+~ merit = ability, not birth
+~ scholar-official = an educated member of the Chinese government
+? What linked north and south China? | The Grand Canal | The Great Wall | The Silk Road | A bridge :: Built by the Sui.
+? How were officials chosen? | By exams | By birth only | By lottery | By war :: Confucian texts.
+! Which dynasty first used paper money widely? | Song | Qin | Zhou | Shang :: Coins were heavy.
+! Who was the only woman to rule China as emperor in her own name? | Wu Zetian | Cixi | Theodora | Hatshepsut :: 690–705.
+! Tang and Song are often called | a golden age | the dark ages | the warring states | the Stone Age :: Art, trade, invention.
+#
+^ I can explain Mongol rule.
+- **Genghis Khan** (Temujin) united the Mongols in **1206**: fast horsemen, bows, discipline, terror.
+- The **largest land empire** ever. **Kublai Khan** took China: **Yuan** dynasty (**1271/1279–1368**), capital near **Beijing**.
+- Kept Mongols on top, gave jobs to foreigners; **Marco Polo** visited.
+- ***Pax Mongolica***: safe Silk Road; spread goods, gunpowder and maybe **plague**.
+- **Ming** (1368) drove them out; **Zheng He** sailed to Africa (1405–33).
+> Why did the Mongols fail to take Japan? => Strong defense and **typhoons** ("kamikaze") in 1274 and 1281.
+~ khan = a Mongol ruler
+~ Pax Mongolica = peace and trade across Mongol lands
+? Who united the Mongols? | Genghis Khan | Kublai Khan | Marco Polo | Zheng He :: In 1206.
+? Which dynasty did Kublai found? | Yuan | Ming | Tang | Song :: Foreign rule.
+! What was a benefit of Mongol rule? | Safe trade across Asia | No taxes | Democracy | Peace in every city taken :: Pax Mongolica.
+! Zheng He is known for | great sea voyages | the Great Wall | poems | Mongol wars :: Ming treasure ships.
+! What saved Japan from invasion? | Storms and defense | A treaty | Snow | A wall across the sea :: Kamikaze = divine wind.
+#
+^ I can describe feudal Japan.
+- Islands; borrowed writing, **Buddhism** and ideas from China and Korea. Own faith: **Shinto** (spirits, *kami*).
+- **Heian** (794–1185): court life; **Murasaki Shikibu** wrote ***The Tale of Genji***.
+- **Feudal**: emperor (figurehead) → **shogun** (real power) → **daimyo** (lords) → **samurai** (warriors) → peasants, artisans, merchants.
+- **Bushido**: honor, loyalty. **Zen** Buddhism, tea, gardens, Noh.
+- **Tokugawa** (1603–1868): peace, and closed Japan to most foreigners.
+> Who had real power? => The **shogun**
+~ shogun = the military ruler of Japan
+~ daimyo = a powerful landowning lord
+~ bushido = the samurai code
+? Samurai served | daimyo | merchants | peasants | China :: For land or rice.
+? Who wrote *The Tale of Genji*? | Murasaki Shikibu | Tokugawa | Li Bai | Basho :: Often called the first novel.
+! Shinto honors | spirits in nature | one God | the shogun | karma only :: Kami.
+! Under the Tokugawa, Japan | limited contact with outsiders | conquered China | became a democracy | was ruled by Mongols :: About 250 years.
+! The emperor in feudal Japan was mostly | a symbol | a general | a merchant | a prisoner :: The shogun ruled.
+#
+^ I can name inventions and their effects.
+- China: **woodblock printing** (700s), **movable type** (Bi Sheng, about 1040), **gunpowder** (800s), **magnetic compass**, **porcelain**, paper money, canal locks, mechanical clocks.
+- They moved west by Silk Road and Mongols. In Europe they changed **war, sailing and learning**.
+- Japan: fine **steel swords**, folding fans, castles.
+> Which helped exam takers most? => **Printing**: cheaper books.
+~ movable type = separate letters or characters that can be used again
+? Movable type was first made in | China | Germany | Italy | Japan :: Bi Sheng.
+? Gunpowder was first found by people seeking | long life | gold mines | fuel | food :: Alchemists.
+! The compass mattered most for | sailors | painters | farmers | monks :: Out of sight of land.
+! Why did paper money help trade? | It was light to carry | It was gold | It never lost value | It was round :: Though too much caused inflation.
+! Which spread Chinese inventions west? | Mongol peace and trade | Tokugawa rule | The Crusades to China | The pope :: Roads were safe.
+@g7 Medieval Europe | Castles, cathedrals, crusades and catastrophe.
+#
+^ I can explain feudalism.
+- After Rome, attacks (Vikings, Magyars) made people seek **protection**. **Charlemagne** was crowned emperor in **800**.
+- **King → lords (nobles) → knights → peasants**. A lord gives a **fief** (land); a **vassal** gives loyalty and soldiers.
+- **Manor**: self-sufficient estate. **Serfs** were tied to the land and owed work.
+- **Three-field system** and heavy plow raised harvests.
+- **Magna Carta** (1215): even the king must follow the law.
+> A knight gets land for 40 days of service. => He is a **vassal**; the land is a **fief**.
+~ fief = land given for service
+~ vassal = one who serves a lord in return for land
+~ serf = a peasant bound to the land
+? What did lords give vassals? | Land | Votes | Ships | Gold only :: A fief.
+? Magna Carta limited the power of | the king | the pope | serfs | knights :: Signed by John.
+! Could a serf leave the manor freely? | No | Yes | On Sundays | If rich :: Bound to the land.
+! Why did feudalism grow? | Weak kings and constant danger | Too much money | Sea trade | Printing :: Local protection.
+! In the three-field system, one field | rested | was sold | was flooded | held cattle barns :: Fallow.
+#
+^ I can explain the power of the church.
+- The **Catholic Church** was the richest landowner; it **crowned** kings, taxed (**tithe**, one tenth), ran courts, schools, care.
+- **Excommunication** cut a person off. **Pope Gregory VII** vs. **Henry IV** (Canossa, 1077) over who names bishops.
+- **Monks and nuns** copied books. **Gothic cathedrals**: pointed arches, stained glass, **flying buttresses**.
+- **Universities**: Bologna, Paris, Oxford. **Thomas Aquinas** joined faith and reason.
+- Jews were often blamed, taxed and driven out.
+> Why did stained glass tell Bible stories? => Most people **could not read**.
+~ tithe = one tenth of income paid to the church
+~ excommunicate = shut out of the church
+? What were flying buttresses for? | To support high walls | Decoration only | Bells | Defense :: So windows could be huge.
+? Who kept books alive in Europe? | Monks | Serfs | Knights | Merchants :: Copying by hand.
+! Henry IV and Gregory VII fought over | appointing bishops | land in Spain | trade | a crown of France :: Lay investiture.
+! A tithe was | a tenth | a half | a prayer | a castle :: Of crops or income.
+! Excommunication frightened kings because | subjects might no longer obey | it cost gold | it was painful | they had to move :: And fear for the soul.
+#
+^ I can explain the Crusades.
+. Find Jerusalem and the sea routes from Italy. | {"layers":{"routes":true}}
+- **1095**: Pope **Urban II** called for war to take **Jerusalem** from Muslim Turks.
+- **First** (1096–99): took Jerusalem with a massacre. **Third**: **Saladin** (retook it in 1187) vs. **Richard**; pilgrims allowed. **Fourth** (1204): sacked **Constantinople**.
+- By **1291** crusaders had lost all.
+- Results: more **trade** (Venice), new goods and ideas, stronger **kings**, weaker feudal lords, and lasting **hatred**; attacks on Jews.
+> Did the Crusades meet their goal? => **No**, not for long. Trade was the bigger effect.
+~ crusade = a holy war called by the pope
+? Who began the Crusades? | Urban II | Saladin | Richard I | Charlemagne :: At Clermont, 1095.
+? Who retook Jerusalem in 1187? | Saladin | Mehmed | Genghis | Urban :: Known for mercy.
+! Which city was sacked in the Fourth Crusade? | Constantinople | Rome | Mecca | Paris :: Christian against Christian.
+! Which cities gained most? | Venice and Genoa | London and Oslo | Moscow and Kyiv | Madrid and Lisbon :: Ships and trade.
+! How did kings gain? | Many nobles sold land or died | They won Asia | The pope crowned them all | They stopped taxes :: Feudal lords weakened.
+#
+^ I can explain the Black Death.
+. Trace the trade routes from Central Asia to the Black Sea and Italy. | {"layers":{"routes":true}}
+- **1347–1351**: **bubonic plague**, bacteria carried by **fleas** (rats, perhaps people), along trade routes. Killed about **a third to a half** of Europe, 25–50 million.
+- People blamed God, bad air, **Jews** (massacred).
+- Effects: too few workers → **higher wages**, revolts (England, 1381), **serfdom fades**; church loses trust.
+- **Hundred Years' War** (1337–1453): longbow, cannon, **Joan of Arc**; stronger nations.
+> How could a disaster help peasants? => Labor was **scarce**, so they could demand pay.
+~ plague = a deadly disease that spreads widely
+? How did the plague reach Europe? | Along trade routes | By birds | From America | In wine :: Black Sea to Sicily.
+? Peasants who lived often | earned more | became kings | paid more | were freed by the pope :: Fewer workers.
+! About how much of Europe died? | A third to a half | A tenth | Nearly all | 1% :: In about four years.
+! Joan of Arc led the | French | English | Spanish | Germans :: At Orléans, 1429.
+! Which helped end feudalism? | Labor shortage, wages and stronger kings | More serfs | More castles | The Crusades winning :: Old ties broke.
+@g7 Renaissance and Reformation | New ways to see people, beauty and God.
+#
+^ I can explain humanism.
+- **Renaissance** = rebirth (about **1350–1600**), began in **Italy**: rich trading cities (**Florence**), Roman ruins, Greek scholars, patrons (**Medici**).
+- **Humanism**: study of human worth, reason, classics. **Petrarch**. **Secular** = worldly.
+- **Machiavelli's** *The Prince*: it is safer to be feared than loved.
+- *Renaissance man*: good at many things.
+- **Northern**: Erasmus, Thomas More, **Shakespeare**.
+> Why Italy first? => **Trade wealth, city-states, patrons, Roman heritage**
+~ humanism = a focus on human ability and classical learning
+~ patron = one who pays artists
+~ secular = not religious
+? Which family backed art in Florence? | Medici | Tudor | Habsburg | Borgia of France :: Bankers.
+? Humanists studied | Greek and Roman classics | only law | magic | Chinese only :: Grammar, history, poetry.
+! Machiavelli wrote about | how rulers keep power | painting | the stars | farming :: *The Prince*.
+! *Renaissance* means | rebirth | war | church | sea :: Of classical ideas.
+! A secular painting shows | everyday life or a portrait | a saint | the Bible | heaven :: Worldly.
+#
+^ I can describe Renaissance art and science.
+- **Perspective** (Brunelleschi), shading, real anatomy, emotion.
+- **Leonardo da Vinci** (*Mona Lisa*, *Last Supper*, notebooks), **Michelangelo** (*David*, Sistine Chapel), **Raphael** (*School of Athens*), **Botticelli**. North: **Dürer**, **van Eyck** (oil paint). **Artemisia Gentileschi** later.
+- **Vesalius** drew the body; **Copernicus** moved the Sun to the center (1543).
+> Medieval saints look flat and gold. Renaissance ones? => **Solid, shaded, in real space**
+~ linear perspective = showing depth with lines that meet at a point
+? Who painted the Sistine ceiling? | Michelangelo | Leonardo | Raphael | Dürer :: 1508–1512.
+? Who painted the *Mona Lisa*? | Leonardo da Vinci | Botticelli | Raphael | Titian :: About 1503.
+! What new tool gave depth? | Linear perspective | Gold leaf | Mosaic | Print :: A vanishing point.
+! Vesalius improved knowledge of | the human body | planets | plants | maps :: Dissection.
+! Van Eyck is linked with | oil paint | marble | fresco | film :: Fine detail.
+#
+^ I can explain the effect of printing.
+- **Gutenberg**, about **1450**, Mainz: movable metal type + press; **Bible** (1455).
+- Books became **cheap** and many; by 1500 about 20 million.
+- **Literacy** rose; writing in the **vernacular** (Dante, Luther); ideas spread fast; harder to censor; same text for all scholars.
+- It made the Reformation and science possible.
+> Before: a monk copies a Bible in a year or more. After? => About **180 copies** in one run
+~ vernacular = the everyday language of a place
+~ literacy = the ability to read and write
+? What did Gutenberg develop in Europe? | A press with movable metal type | Paper | Ink | Glasses :: About 1450.
+? Writing in the vernacular helped | ordinary people read | only priests | kings hide laws | Latin grow :: Not Latin.
+! Why did rulers fear the press? | Ideas spread beyond control | It was loud | It used iron | It was slow :: Hard to stop.
+! What was the first major book printed with it? | The Bible | *The Prince* | The Qur'an | *Hamlet* :: Gutenberg Bible.
+! A good modern comparison is | the internet | a castle | a coin | a sword :: Fast, cheap spread of ideas.
+#
+^ I can explain religious change.
+- **Martin Luther**, **1517**, **95 Theses** against **indulgences** (paying for forgiveness). Faith alone; Bible alone. **Protestant**.
+- **Calvin** (Geneva; predestination). **Henry VIII** (1534): **Church of England**, to end his marriage. **Elizabeth I** settled it.
+- **Counter-Reformation**: **Council of Trent**, **Jesuits** (Ignatius Loyola).
+- Wars of religion; **Thirty Years' War** (1618–48) → **Peace of Westphalia**.
+> Why did German princes back Luther? => Faith, and **freedom from the pope's taxes and power**
+~ indulgence = a pardon sold by the church
+~ Protestant = a Christian who broke from the Catholic Church
+~ Reformation = the movement that split western Christianity
+? What did Luther protest in 1517? | The sale of indulgences | Printing | The Crusades | Taxes on tea :: 95 Theses.
+? Why did Henry VIII leave the Catholic Church? | The pope would not end his marriage | He was a monk | He loved Luther | War with Spain :: He wanted a son.
+! Who founded the Jesuits? | Ignatius Loyola | Calvin | Erasmus | Luther :: Schools and missions.
+! The Council of Trent | reformed and defended Catholic teaching | joined Luther | ended the church | crowned Henry :: 1545–63.
+! What spread Luther's ideas so fast? | The printing press | Knights | Radio | The pope :: In weeks.
+@g7 Age of Exploration | Ships that joined the world, and what it cost.
+#
+^ I can explain why Europeans explored.
+. Turn on the routes. The land road to Asia was long and controlled by others. | {"layers":{"routes":true}}
+- **Gold, God, glory**: spices, silk, converts, fame. Ottomans and Italians controlled old routes.
+- New tools: **caravel** with **lateen sail**, **compass**, **astrolabe**, better maps, cannon.
+- **Prince Henry** of Portugal backed voyages down Africa.
+- **Mercantilism**: a nation's wealth = gold + exports; colonies supply raw materials.
+> Why did spices matter? => **Flavor, medicine**, high profit, and small to carry
+~ caravel = a fast, easily steered ship
+~ mercantilism = the idea that nations grow rich by exporting more than they import
+? The three G's are | gold, God, glory | grain, guns, gods | gulls, gates, goods | gold, goats, glass :: Motives.
+? What does an astrolabe find? | Latitude | Speed | Depth | Time zones :: From stars or Sun.
+! Which country led early down Africa's coast? | Portugal | England | France | Russia :: Prince Henry.
+! In mercantilism, colonies exist to | enrich the home country | be free | rule it | teach :: Raw goods in, finished out.
+! Why seek a sea route? | To avoid middlemen | To see whales | To escape taxes at home | It was shorter :: Cheaper spices.
+#
+^ I can trace the great voyages.
+. Follow each route on the globe. | {"layers":{"routes":true}}
+- **Dias** (1488) Cape of Good Hope. **Columbus** (**1492**, for Spain) Caribbean. **Da Gama** (1498) India. **Cabral** (1500) Brazil. **Magellan's** crew (**1519–22**) first around the world; he died in the Philippines, **Elcano** finished.
+- **Treaty of Tordesillas** (1494) split new lands: Spain west, Portugal east.
+- **Cortés** beat the Aztec (1521), **Pizarro** the Inca (1533): guns, horses, **allies**, and **smallpox**.
+> Why do Brazilians speak Portuguese? => The **Tordesillas** line gave it to Portugal.
+~ circumnavigate = sail all the way around
+~ conquistador = a Spanish conqueror
+? Who first reached India by sea around Africa? | Da Gama | Columbus | Magellan | Cabral :: 1498.
+? What helped Cortés most? | Smallpox and Native allies | A huge Spanish army | Snow | Ships on land :: Tlaxcalans.
+! Magellan's voyage proved | Earth could be circled by sea | the world was flat | Asia was near | gold was common :: 1522.
+! Tordesillas divided lands between | Spain and Portugal | England and France | Spain and France | Portugal and the Inca :: With the pope's backing.
+! Who conquered the Inca? | Pizarro | Cortés | Cabral | Dias :: 1530s.
+#
+^ I can explain the Columbian Exchange.
+. Look at the routes across the Atlantic. Name what moved each way. | {"layers":{"routes":true}}
+- **To Europe, Africa, Asia**: **maize, potatoes, tomatoes, cacao, tobacco**, peppers, cassava. **To the Americas**: **wheat, sugar, coffee, horses, cattle, pigs**, and **diseases**: smallpox, measles.
+- Disease killed perhaps **90%** of Native people in many areas.
+- Potatoes and maize made populations **grow** in Europe, Africa and China.
+- **Horses** changed the Great Plains.
+> Italian tomato sauce before 1492? => **Impossible.** Tomatoes are American.
+~ Columbian Exchange = the movement of plants, animals, people and diseases after 1492
+? Which came from the Americas? | Potatoes | Wheat | Horses | Coffee :: Andes.
+? What killed the most Native people? | Disease | Swords | Hunger alone | Horses :: No immunity.
+! Which crop helped Europe's population grow? | Potato | Sugar | Tobacco | Coffee :: Many calories per acre.
+! Horses in the Americas came from | Europe | the Andes | Canada | Asia by land then :: The Spanish.
+! Why had Native Americans no immunity? | They had never met those diseases | They were weak | Cold weather | Diet :: Isolated for thousands of years.
+#
+^ I can explain the Atlantic slave trade.
+. Trace the triangle: Europe to West Africa, across the Atlantic, and back. | {"layers":{"routes":true}}
+- Sugar plantations needed labor; Native people were dying; planters turned to **enslaved Africans** (from the early 1500s).
+- **12.5 million** taken; about **10.7** million survived the **Middle Passage**. Most to **Brazil and the Caribbean**.
+- **Race-based**, for life, passed to children: harsher than many earlier forms.
+- Africa lost young people; wars grew for captives. Some rulers sold captives; **Afonso I** of Kongo protested.
+- **Resistance**: ship revolts, **maroons** (free communities), culture kept alive. The **Haitian Revolution** came later.
+> About what share died at sea? => 1.8 ÷ 12.5 ≈ **14%**
+~ Middle Passage = the voyage of enslaved Africans to the Americas
+~ maroon = a person who escaped slavery and lived free in a hidden community
+? What crop drove most demand for enslaved labor? | Sugar | Wheat | Rice only | Tea :: Brazil and Caribbean.
+?n 12.5 million were taken and 10.7 million survived the voyage. How many million died? | 1.8 | million | 0 :: 12.5 − 10.7 = 1.8
+! Who wrote to Portugal's king to protest? | Afonso I of Kongo | Mansa Musa | Cortés | Prince Henry :: In 1526.
+! What was new about Atlantic slavery? | It was based on race and passed to children | It was the first slavery | It was paid | It lasted a year :: Hereditary.
+! Maroons were | people who escaped and formed free towns | sailors | traders | planters :: In Jamaica, Brazil.
+@g7 Scientific Revolution and Enlightenment | From measuring the heavens to questioning kings.
+#
+^ I can trace ideas from Copernicus to Newton.
+. Watch a planet speed up near the Sun. Kepler found this rule. | {"layers":{"path":true,"areas":true}}
+- **Geocentric** (Ptolemy, church) → **heliocentric** (**Copernicus**, 1543).
+- **Kepler**: orbits are **ellipses**; faster near the Sun. **Galileo**: telescope: Jupiter's moons, phases of Venus; **put on trial** in 1633.
+- **Newton** (*Principia*, **1687**): laws of motion and **universal gravitation**: one rule for apple and Moon.
+- **Vesalius** (body), **Harvey** (blood circulates), **Boyle** (gases), **Leeuwenhoek** (microbes).
+> Why did Jupiter's moons matter? => They showed **not everything circles Earth**.
+~ heliocentric = with the Sun at the center
+~ geocentric = with Earth at the center
+? Who said planets move in ellipses? | Kepler | Copernicus | Ptolemy | Newton :: Not circles.
+? Who was tried by the church for backing a moving Earth? | Galileo | Kepler | Newton | Harvey :: House arrest.
+! Newton showed that the Moon is held by | gravity | magnets | wind | angels :: The same as the apple.
+! Harvey discovered that | blood circulates | germs cause disease | cells divide | planets move :: The heart is a pump.
+! Order: Newton, Copernicus, Galileo. | Copernicus, Galileo, Newton | Galileo, Copernicus, Newton | Newton, Galileo, Copernicus | Copernicus, Newton, Galileo :: 1543, 1610, 1687.
+#
+^ I can explain the scientific method's rise.
+. Change the planet's speed and see the path change. A rule makes a prediction, then a test checks it. | {"params":{"speed":30},"layers":{"path":true}}
+- Before: trust **ancient authority**. After: **observe, test, measure, repeat, share**.
+- **Francis Bacon**: **inductive**: from observations to general rules (**empiricism**). **René Descartes**: **deductive**, doubt everything: *I think, therefore I am* (**rationalism**).
+- New tools: telescope, microscope, thermometer, barometer. **Royal Society** (1660).
+> Aristotle said heavy things fall faster. Galileo? => **Tested it** with ramps: no.
+~ empiricism = the view that knowledge comes from observation
+~ inductive reasoning = going from examples to a general rule
+? Who pushed learning from observation and experiment? | Bacon | Ptolemy | Aristotle | Luther :: Empiricism.
+? *I think, therefore I am* is by | Descartes | Locke | Newton | Bacon :: Start from doubt.
+! What replaced ancient authority? | Evidence from tests | A new king | Luck | Older books :: Check for yourself.
+! From many falling objects to one law is | inductive | deductive | circular | secular :: Specific to general.
+! Why publish results? | Others can test and build on them | To earn a crown | To hide them | By church law :: Shared knowledge grows.
+#
+^ I can compare Enlightenment thinkers.
+- **Enlightenment** (1700s): use **reason** to improve society.
+- **Hobbes**: people are selfish; need a strong ruler. **Locke**: **natural rights** to life, liberty, property; government by **consent**; right to **overthrow**. **Montesquieu**: **separation of powers**. **Rousseau**: **social contract**, general will. **Voltaire**: free speech, religious tolerance. **Beccaria**: no torture. **Wollstonecraft**: women's equal education.
+- **Adam Smith**: free markets. **Diderot**: *Encyclopedia*. **Salons** in Paris.
+> *Power should check power.* => **Montesquieu**
+~ natural rights = rights all people are born with
+~ social contract = an agreement between people and their government
+? Who said government rests on consent and natural rights? | Locke | Hobbes | Louis XIV | Bacon :: Life, liberty, property.
+? Who argued for women's education? | Mary Wollstonecraft | Voltaire | Montesquieu | Smith :: 1792.
+! Who wanted a strong ruler to stop chaos? | Hobbes | Locke | Rousseau | Voltaire :: *Leviathan*.
+! Three branches come from | Montesquieu | Smith | Descartes | Diderot :: Separation of powers.
+! Voltaire defended | freedom of speech and religion | the king's power | torture | slavery :: Tolerance.
+#
+^ I can explain the effect on government.
+- **Glorious Revolution** (1688) and **English Bill of Rights** (1689): Parliament over king.
+- **Declaration of Independence** (1776): Locke. **Constitution**: Montesquieu, checks. **Bill of Rights**: Voltaire, Beccaria.
+- **French Revolution** (1789): *Declaration of the Rights of Man*. **Haiti** (1791–1804), Latin America (Bolívar).
+- **Enlightened despots** (Catherine, Frederick) made some reforms, kept power.
+- Ideals and practice clashed: slavery, no vote for women.
+> *Life, Liberty and the pursuit of Happiness* echoes => **Locke**
+~ divine right = the belief that kings get power from God
+? The idea that kings rule by God's will is | divine right | natural rights | consent | tolerance :: The Enlightenment attacked it.
+? The Declaration of Independence borrowed most from | Locke | Hobbes | Louis XIV | Machiavelli :: Natural rights.
+! No cruel punishment in the U.S. Bill of Rights reflects | Beccaria | Smith | Kepler | Hobbes :: On crimes and punishments.
+! Which was the only successful revolution by enslaved people to found a nation? | Haiti | France | Brazil | Cuba :: 1804.
+! An enlightened despot | kept full power but made reforms | gave power away | was elected | was a monk :: Catherine the Great.
+@g7 World regions | Land, people and issues on five continents.
+#
+^ I can describe Africa.
+. Find the Sahara, the Congo basin and the Great Rift Valley. | {"layers":{"lines":true}}
+- **54** countries, about 1.5 billion people, the **youngest** population. Only continent crossed by the equator and both tropics.
+- **Sahara**, **Sahel** (dry edge), **savanna**, **rain forest** (Congo), **Great Rift Valley**, **Kilimanjaro**. Rivers: **Nile, Congo, Niger, Zambezi**.
+- **Colonialism**: Berlin Conference (1884–85) drew borders that split peoples. Independence mostly 1950s–60s. **Apartheid** in South Africa ended in 1994 (**Mandela**).
+- Oil, gold, cobalt, cocoa; fast-growing cities (**Lagos**).
+> Why do many borders look like straight lines? => Europeans drew them **without asking Africans**.
+~ Sahel = the dry belt south of the Sahara
+~ apartheid = South Africa's system of racial separation
+? How many countries are in Africa? | 54 | 20 | 7 | 100 :: Not one country.
+? What is spreading in the Sahel? | Desert | Ice | Rain forest | Sea :: Desertification.
+! Who became South Africa's first Black president? | Nelson Mandela | Kwame Nkrumah | Desmond Tutu | Jomo Kenyatta :: 1994.
+! The Congo basin is mostly | rain forest | desert | tundra | steppe :: Second largest.
+! What did the Berlin Conference do? | Let Europeans divide Africa | Freed Africa | Ended a war | Built roads :: No Africans invited.
+#
+^ I can describe Asia.
+. Turn to the Himalaya, then the monsoon coasts of India. | {"layers":{"lines":true}}
+- Largest and most populous: about **60%** of people. **India** and **China** have over 1.4 billion each.
+- **Himalaya** (Everest), **Gobi**, **Arabian** desert, **Siberia**. Rivers: **Ganges, Indus, Yangtze, Mekong**. **Monsoons**.
+- **Middle East**: oil, birthplace of three faiths. **East Asia**: industry (Japan, South Korea, China). **South and Southeast**: rice, trade, fast growth.
+- **Partition** of India (1947); Korea divided (1953).
+> Why do so many live in the Ganges plain? => **Rich soil, water, flat land**
+~ archipelago = a chain of islands, such as Indonesia or Japan
+~ partition = the division of a country
+? The two most populous countries are | India and China | China and Russia | India and Japan | Indonesia and China :: Over 1.4 billion each.
+? Which region has the most known oil? | Middle East | Himalaya | Japan | Korea :: Persian Gulf.
+! Japan is an | archipelago | isthmus | inland nation | peninsula :: Islands.
+! India was split in 1947 into India and | Pakistan | China | Iran | Nepal :: By religion.
+! Rice needs | warm, wet land | cold desert | tundra | high peaks :: Monsoon Asia.
+#
+^ I can describe Europe.
+. Compare Europe's jagged coast with Africa's smooth one. | {"layers":{"lines":true}}
+- A **peninsula of peninsulas** (Iberia, Italy, Scandinavia, Balkans); no place is far from sea. Rivers: **Rhine, Danube, Volga**. **Alps**.
+- Mild west thanks to the **North Atlantic Drift**.
+- About 44–50 countries; **European Union** (27): trade, open borders, the **euro** in most. The UK left in 2020 (**Brexit**).
+- Shaped by Rome, Christianity, empires, two **world wars**, the **Cold War**. **Aging** population, migration.
+> Why did Europeans become sailors? => Long coasts and **many harbors**
+~ European Union = a group of countries that share trade rules and laws
+~ peninsula = land with water on three sides
+? How many members are in the EU? | 27 | 50 | 12 | 6 :: After Brexit.
+? What mountains lie between Italy and Switzerland? | Alps | Andes | Urals | Pyrenees :: The Pyrenees split Spain and France.
+! Why is western Europe mild for its latitude? | A warm ocean current | It is on the equator | Volcanoes | Deserts :: North Atlantic Drift.
+! What is the euro? | A shared currency | A law | A train | A language :: Used by about 20 countries.
+! Many European countries face | an aging population | too many children | no cities | no coasts :: Low birth rates.
+#
+^ I can describe the Americas.
+. Follow the Rockies south into the Andes. | {"layers":{"lines":true}}
+- **Rockies** and **Andes**; **Amazon** (largest river by flow and rain forest), **Mississippi**; **Great Plains**, **Pampas**, **Atacama**.
+- **Latin America**: Spanish, Portuguese (Brazil), French (Haiti); mix of **Native, African, European** (**mestizo**). Catholic majority.
+- Independence about 1804–1830 (**Bolívar, San Martín, Hidalgo**).
+- Issues: **deforestation**, inequality, migration, drug trade. **USMCA** links the U.S., Mexico, Canada. **Panama Canal**.
+> Why is Portuguese spoken in Brazil? => It was a **colony of Portugal**.
+~ mestizo = a person of Native and European descent
+~ deforestation = the clearing of forests
+? Longest mountain range on land? | Andes | Rockies | Alps | Himalaya :: Over 4,000 miles.
+? Who led independence in northern South America? | Simón Bolívar | Hidalgo | Cortés | Toussaint :: The Liberator.
+! The Panama Canal links | the Atlantic and the Pacific | the Amazon and the sea | two lakes | Mexico and Canada :: Opened 1914.
+! Main cause of Amazon loss? | Cattle and farming | Fishing | Snow | Volcanoes :: Cleared land.
+! Which country speaks French Creole? | Haiti | Peru | Chile | Mexico :: Free since 1804.

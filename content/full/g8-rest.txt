@@ -1,0 +1,508 @@
+@g8 Photography and media | Take pictures that say something, and read the ones around you.
+#
+^ I can use framing and light.
+- **Rule of thirds**, **leading lines**, **framing**, **angle** (low = powerful; high = small), **background** check, **negative space**.
+- **Light**: **golden hour** soft and warm; noon harsh; **backlight** → silhouette; side light → texture.
+- **Exposure**: **aperture** (f/2 blurry background), **shutter speed** (1/1000 freezes), **ISO** (high = grain).
+- Move your feet before you zoom.
+> Freeze a jumping dog => **1/1000 s**
+~ composition = how things are placed in a picture
+~ aperture = the size of the lens opening
+~ exposure = how light or dark a photo is
+? Shooting from below makes a person look | powerful | tiny | sad | blurry :: Low angle.
+? A blurred background comes from | a wide aperture like f/2 | f/22 | fast ISO | noon sun :: Shallow focus.
+! Silky, blurred water needs | a slow shutter | a fast shutter | high ISO | flash :: 1 second or more, on a tripod.
+! Light behind the subject gives | a silhouette | texture | flat light | color :: Backlight.
+! High ISO in the dark adds | grain | sharpness | color | depth :: Noise.
+#
+^ I can edit an image.
+- **Crop, straighten, exposure, contrast, white balance, saturation**; heal small spots.
+- **Layers** and **masks**: change without harm (**nondestructive**). Keep the original.
+- **Raster** (pixels; blurs when enlarged): JPG, PNG. **Vector** (shapes; scales): SVG.
+- Less is more.
+> A photo looks too orange indoors => fix **white balance**
+~ white balance = making white look white
+~ resolution = how many pixels an image has
+? A logo that must scale to a billboard should be | vector | JPG | low resolution | a photo :: Shapes.
+? Which keeps the original safe? | Editing on a new layer | Saving over it | Cropping it only | Printing :: Nondestructive.
+!n How many megapixels is a 6000 × 4000 photo? | 24 | MP | 0 :: 6000 × 4000 ÷ 1000000 = 24
+! Turning saturation far up looks | fake | natural | sharp | dark :: Too strong.
+! PNG beats JPG when you need | transparency | the smallest photo | film | sound :: See-through areas.
+#
+^ I can tell a story with pictures.
+- **Photo essay**: opener (wide), portraits, action, **detail**, closer. 5–10 images with **captions**.
+- Vary distance: wide, medium, close.
+- **Order** and pairing change meaning.
+- Caption: who, what, where, when, why.
+> A baker's morning: dark street → hands in dough → oven glow → first customer => **Beginning to end**
+~ photo essay = a set of photos that tells a story
+~ caption = words that explain a picture
+? The opening shot is usually | wide, to set the scene | a tiny detail | blurry | a list :: Establish.
+? A close-up of worn hands shows | detail and character | setting | time of day | plot end :: Detail shot.
+! Ten photos of the same view need | variety | captions only | more copies | color :: Wide, medium, close.
+! A sad photo beside a laughing one creates | contrast | a caption | balance only | error :: Pairing.
+! A caption should | add facts not seen | say *this is a photo* | be a poem always | repeat the obvious :: Names, place.
+#
+^ I can use images ethically.
+- Ask **consent**; care with children, grief and private places.
+- **Copyright**: the maker owns it. **Creative Commons** states terms: BY credit, NC noncommercial, ND no changes, SA share alike. **Public domain**: free. **Fair use**: limited.
+- News photos must not be **altered** in meaning. **Deepfakes**: check source, **reverse image search**, odd hands, light.
+- Photos can mislead by **cropping**.
+> CC BY-NC photo in a paid ad => **Not allowed**
+~ copyright = the maker's right to control use of a work
+~ deepfake = false media made to look real
+? CC BY requires | credit | payment | silence | a filter :: Attribution.
+? To check a viral photo, first | do a reverse image search | share it | like it | crop it :: Find the origin.
+! Removing a person from a news photo is | unethical | fine | required | editing for light :: Changes truth.
+! Found on a search engine means | not automatically free | public domain | yours | fair use :: Someone made it.
+! Posting an embarrassing photo of a classmate needs | their consent—best not to | nothing | a caption | good light :: Respect.
+@g8 Jazz, blues and popular music | Trace today's songs to their roots.
+#
+^ I can describe the roots of blues and jazz.
+- From **work songs, spirituals, field hollers** of Black Americans. **Blues**: Mississippi Delta, about 1900: **call and response**, **blue notes**, **12 bars**, **AAB** lyrics.
+- **Jazz**: **New Orleans**, about 1900: blues + ragtime (Joplin) + brass bands. **Improvisation**, **swing**.
+- **Bessie Smith**, **Robert Johnson**, **Louis Armstrong**.
+> *I woke up this morning … / I woke up this morning … / found my baby gone* => **AAB**
+~ blue note = a slightly lowered note, often 3rd, 5th or 7th
+~ improvisation = making up music as you play
+? Jazz was born in | New Orleans | New York | Paris | Chicago :: Around 1900.
+? 12-bar blues uses mostly chords | I, IV and V | I, ii, iii | V and vi | all twelve :: Three chords.
+! AAB lyrics | repeat the first line, then answer | have no rhyme | are twelve words | are in Latin :: Blues form.
+! Swing means | long-short uneven eighth notes | exact even notes | very slow | no beat :: Lilt.
+! Scott Joplin is known for | ragtime | bebop | rap | opera :: *Maple Leaf Rag*.
+#
+^ I can trace swing to rock.
+- **Swing** (1930s–40s): big bands: **Duke Ellington**, Count Basie, Benny Goodman; Ella Fitzgerald. **Bebop** (1940s): fast, small: Charlie Parker, Dizzy Gillespie. **Cool**: Miles Davis.
+- **R&B** + **country** → **rock and roll** (1950s): **Chuck Berry**, Little Richard, Elvis. **Motown**, soul: Aretha Franklin. **British Invasion**: Beatles, 1964.
+- Black artists were often copied and underpaid.
+> Fast solos, small group, 1940s => **Bebop**
+~ big band = a jazz group of about 15–20 with sections
+~ genre = a type of music
+? *King of the big band era* style was for | dancing | silent listening | marching | church :: Swing.
+? Rock and roll grew mainly from | R&B and country | opera | folk only | rap :: 1950s.
+! Order: | ragtime, swing, bebop, rock | rock, swing, ragtime, bebop | bebop, ragtime, rock, swing | swing, rock, ragtime, bebop :: 1900, 30s, 40s, 50s.
+! Motown came from | Detroit | Memphis | Liverpool | New Orleans :: Motor Town.
+! Duke Ellington was | a composer and bandleader | a drummer in rock | a rapper | a film star only :: *Take the A Train* band.
+#
+^ I can explain hip-hop and pop.
+- **Hip-hop**: the **Bronx**, 1973, **DJ Kool Herc**: looping the **break**. Four elements: **DJing, MCing, breaking, graffiti**. **Sampling**: reusing recordings.
+- Pop: **verse, pre-chorus, chorus, bridge**; hook; 4 chords; producers, **MTV** (1981), streaming.
+- Global: reggae, K-pop, Afrobeats, reggaeton.
+- Sampling needs **permission**.
+> An 8-bar drum loop from a 1970s funk record => **Sample**
+~ sample = a piece of a recording reused in a new song
+~ hook = the catchy part of a song
+? Hip-hop began in | the Bronx | Los Angeles | Detroit | London :: 1973.
+? An MC | raps | dances | paints | mixes only :: Voice.
+! Which is not one of the four elements? | Autotune | DJing | Breaking | Graffiti :: Came later.
+! The part that gives new words and chords before the last chorus is the | bridge | intro | hook | sample :: Contrast.
+!n A song is at 120 beats a minute. How many 4-beat bars fit in 60 seconds? | 30 | bars | 0 :: 120 ÷ 4 = 30
+#
+^ I can review music.
+- **Describe** (genre, tempo, instruments), **analyze** (melody, rhythm, texture, form, lyrics), **interpret**, **judge** with reasons.
+- Compare to similar works; set in time.
+- Listen **several times**, one element each.
+- Not only *I like it*.
+> Write one strong line about a quiet, sad song. => ***The sparse piano leaves room for a voice that cracks on the word "home."***
+~ criterion = a standard for judging
+~ production = how a recording is made and mixed
+? Which is strongest? | The rising bass line builds tension into the chorus. | It slaps. | Best song ever. | I hate it. :: Specific.
+? Mono and flat sound quality belongs to | production | lyrics | form | melody :: Recording.
+! *The song is in AABA form* is | description | judgment | taste | interpretation :: Fact.
+! A fair critic | judges by the song's own aims | uses only their favorite genre | counts views | never listens twice :: Purpose.
+! What supports a claim about mood? | Tempo, key, instruments | Price | Length of title | Fan count :: Evidence.
+@g8 Mental health and wellbeing | Care for your mind like your body.
+#
+^ I can explain mental health.
+- **Mental health**: how you think, feel, cope. A scale, not on/off. About **1 in 5** teens has a disorder in a year; **treatable**.
+- **Anxiety**, **depression**, ADHD, eating disorders, PTSD. Causes: genes, brain chemistry, stress, trauma: **not weakness**.
+- Sadness passes; **two weeks or more** that harms daily life → get help.
+- Reduce **stigma**: *a person with depression*.
+> Sad for a day after losing a game => **Normal** feeling
+~ stigma = shame or unfair judgment about a condition
+~ disorder = a health condition that disrupts daily life
+? About how many teens have a mental health disorder in a year? | 1 in 5 | 1 in 100 | 1 in 1,000 | none :: Common.
+? Depression is | a health condition | laziness | a choice | weakness :: Treatable.
+! Which lasts long enough to need help? | Hopeless for three weeks | Nervous before a test | Upset for an hour | Bored today :: Two weeks +.
+! Which wording lowers stigma? | He has bipolar disorder | He is a bipolar | He's crazy | He's a case :: Person first.
+! Mental health problems can come from | many causes together | only bad parents | only phones | nothing :: Genes, stress, events.
+#
+^ I can use coping skills.
+- **Stress** is the body's alarm: short is useful, long harms.
+- **Healthy**: move, sleep 8–10 h, breathe (4 in, 6 out), journal, talk, music, nature, plan. **Unhealthy**: hiding, substances, self-harm, scrolling all night.
+- **Reframe**: *I always fail* → *That was hard; I can study differently.*
+- **Problem-focused** vs. **emotion-focused** coping.
+> Three tests on Friday => **Plan** (problem) + **breathe** (emotion)
+~ coping skill = a way to handle hard feelings
+~ reframe = look at a thought in a fairer way
+? Which is problem-focused? | Making a study plan | Deep breathing | Music | A warm bath :: Change the cause.
+? Teens need about | 8–10 hours of sleep | 5–6 | 12–14 | 4 :: Brain repair.
+! Reframe *Everyone hates me.* | One friend was short today; I can ask why. | They all do. | I hate them. | Nothing matters. :: Fairer.
+! Breathing out longer than in | calms the body | raises alarm | does nothing | is unsafe :: Slows the heart.
+! When a cause cannot be changed, use | emotion-focused coping | no coping | blame | denial :: Handle feelings.
+#
+^ I can keep friendships and social media healthy.
+- Good friends: **respect, trust, honesty, balance, boundaries**. Red flags: control, put-downs, pressure, secrets.
+- Social media shows **highlights**; compare less. Limit time, mute, turn off alerts, no phone in bed.
+- **Cyberbullying**: do not reply; **save, block, report, tell**.
+- **I-statements**: *I felt left out when …*
+> *Give me your password if you trust me.* => **Red flag**: control
+~ boundary = a limit you set to stay well
+~ cyberbullying = bullying online
+? Best I-statement: | I felt hurt when you left without me. | You always ditch me. | You're mean. | I hate you. :: Feeling + event.
+? First move with a cruel message: | Save it and don't reply | Reply worse | Share it | Delete your account :: Evidence.
+! Social feeds often make people feel worse because | they compare real life to highlights | screens are bright | they are long | of ads only :: Edited lives.
+! A friend who checks your phone is | controlling | caring | normal | funny :: Boundary.
+! Which helps sleep most? | Phone charging in another room | Dark mode all night | One more video | Bright screen :: Out of reach.
+#
+^ I can get and give help.
+- Tell a **trusted adult**: parent, counselor, nurse, teacher. **988** (US): call or text, day or night. Emergency: **911**.
+- **Warning signs**: talk of dying, giving things away, pulling away, big mood shift.
+- Friend at risk: **ask directly, listen, stay, tell an adult**. **Do not keep it secret.** Asking does not plant the idea.
+- Therapy and medicine **work** for most.
+> Friend: *Promise not to tell.* => *I care too much to keep this secret.*
+~ counselor = a trained person who helps with feelings and problems
+~ crisis line = a free number for urgent support
+? A friend says they want to die. | Stay and get an adult right away | Keep it secret | Joke | Wait a week :: Safety first.
+? In the US, the crisis line is | 988 | 411 | 311 | 511 :: Call or text.
+! Asking someone about suicidal thoughts | does not put the idea in their head | causes it | is rude | is illegal :: Research shows it helps.
+! If the first adult does not help, | tell another | stop | hide it | wait :: Keep going.
+! Which is a warning sign? | Giving away treasured things | Trying a new sport | Getting a haircut | Reading more :: Saying goodbye.
+@g8 Substance use prevention | Know the facts, the pressure and the ways out.
+#
+^ I can explain risks of alcohol and tobacco.
+- **Alcohol**: a **depressant**: slows brain, breathing; poisoning can kill. Long term: liver, cancer, addiction.
+- **Alcohol poisoning**: cannot wake, slow breathing, blue lips → **911**, turn on side, stay.
+- **Tobacco**: about 480,000 US deaths a year; **nicotine** addicts; tar, carbon monoxide. Secondhand smoke harms.
+- Never ride with a driver who drank.
+> Friend passed out, breathing slowly => **Call 911**; recovery position
+~ depressant = a drug that slows the brain and body
+~ addiction = being unable to stop despite harm
+? Alcohol is a | depressant | stimulant | vitamin | hallucinogen :: Slows.
+? What sobers a person up? | Only time | Coffee | A cold shower | Bread :: The liver works at its own speed.
+! Which is a sign of alcohol poisoning? | Cannot be woken | Laughing | Hungry | Talking :: Emergency.
+! Carbon monoxide in smoke | takes oxygen's place in blood | cleans lungs | adds oxygen | is harmless :: Binds hemoglobin.
+!n One pack a day at $9 costs how much in 30 days? | 270 | dollars | 0 :: 9 × 30 = 270
+#
+^ I can explain risks of vaping and drugs.
+- **Vapes**: nicotine (one pod may equal a pack or more), metals, fine particles; not *just water*. Flavors aim at teens.
+- **Marijuana**: memory, attention, lungs. **Opioids**: pain drugs, heroin, **fentanyl**: tiny amounts kill; **fake pills** often hold it. **Naloxone** (Narcan) can reverse an overdose. **Stimulants**: heart.
+- Prescription drugs only as prescribed, never shared.
+- **Good Samaritan laws** protect callers in many places.
+> A pill from a stranger *looks real* => May hold **fentanyl**
+~ overdose = a dangerous amount of a drug
+~ opioid = a strong pain drug that slows breathing
+? Vape clouds are | an aerosol with chemicals | water only | clean air | steam :: Particles.
+? Naloxone can | reverse an opioid overdose | cure flu | stop smoking | treat alcohol :: Then call 911.
+! Taking a friend's ADHD pills is | unsafe and illegal | fine | healthy | smart :: Not prescribed to you.
+! Why are street pills so risky? | You cannot know what is in them | They taste bad | They are old | They are small :: Fentanyl.
+! Nicotine harms teens especially because | brains are still developing | teens are short | it is cheap | it smells :: Until about 25.
+#
+^ I can explain addiction.
+- **Dopamine** surge → brain **adapts** → **tolerance** (needs more) → **dependence** → **withdrawal**. Self-control areas mature about age **25**.
+- It is a **treatable disease**, not bad character.
+- Raises risk: early start, family history, trauma, stress. **Protects**: family ties, goals, activities.
+- Most teens **do not** use.
+> Needs three to feel what one did => **Tolerance**
+~ tolerance = needing more for the same effect
+~ withdrawal = sickness when a drug is stopped
+? Starting young raises risk because | the brain is still wiring | teens are weak | laws are strict | of taste :: Habits set.
+? Shaking and nausea after stopping is | withdrawal | tolerance | flu | relief :: Dependence.
+! Which protects? | Close ties to family and activities | Having cash | Older friends who use | Boredom :: Connection.
+! Addiction is best described as | a disease that can be treated | a crime only | a hobby | weakness :: Medical.
+! Dopamine is a | brain chemical tied to reward | drug | vitamin | muscle :: Learning signal.
+#
+^ I can refuse and find help.
+- **Refusal**: say **no** clearly, give a reason, suggest something else, **leave**, use a **code text** to a parent.
+- Pressure can be **spoken**, **unspoken** or your own thoughts.
+- Plan ahead; one friend who backs you halves it.
+- Help: adult, doctor, **SAMHSA 1-800-662-4357**, *This is Quitting* (vaping). Treatment works; relapse can be part.
+> Text Dad *X* => He calls: *Come home now.*
+~ peer pressure = push from people your age
+~ relapse = going back to use after stopping
+? Best refusal: | No thanks, I've got a game tomorrow. Want to shoot hoops? | Maybe later | Um … okay | You're awful :: Clear + option.
+? Everyone at a party is holding a drink. That is | unspoken pressure | spoken pressure | none | a law :: You feel it.
+! Planning what to say beforehand | makes it easier | is silly | causes trouble | is lying :: Practice.
+! A person who relapses should | return to treatment | give up | hide | feel worthless :: Part of recovery for many.
+! A friend is vaping and wants to quit. You can | go with them to a counselor | mock them | buy more | ignore it :: Support.
+@g8 Python functions and lists | Organize data and code to solve bigger problems.
+#
+^ I can use lists.
+- `nums = [4, 8, 15]`. `nums[0]`, `nums[-1]` (last), **slice** `nums[0:2]` → [4, 8] (end not included).
+- `append(x)`, `insert(i, x)`, `remove(x)`, `pop()`, `sort()`, `len()`, `sum()`, `max()`, `x in nums`.
+- Loop: `for n in nums:`; with index: `for i in range(len(nums)):`.
+- `b = a` is the **same** list; copy with `a[:]`.
+> `a = [1, 2, 3]; b = a; b.append(4)`. What is a? => **[1, 2, 3, 4]**
+~ slice = a part of a list
+~ index = a position, starting at 0
+? `[10, 20, 30, 40][1:3]` is | [20, 30] | [10, 20, 30] | [20, 30, 40] | [30] :: Stops before 3.
+? `x = [3, 1, 2]; x.sort()`. Now `x[0]` is | 1 | 3 | 2 | 0 :: Smallest first.
+!n `a = [5, 9, 2]; a.append(4); a.pop(0)`. What is `sum(a)`? | 15 |  | 0 :: 9 + 2 + 4 = 15
+! `nums[-1]` gives | the last item | the first | an error | nothing :: From the end.
+!n What is `len([1, 2, 3, 4, 5][1:4])`? | 3 |  | 0 :: 4 − 1 = 3
+#
+^ I can use dictionaries.
+- **Dictionary**: key → value: `ages = {"Ana": 13, "Leo": 14}`. `ages["Ana"]`; add or change: `ages["Kim"] = 12`.
+- `ages.get("Zed", 0)` avoids **KeyError**. `for name, age in ages.items():`.
+- **Count** with it: `count[w] = count.get(w, 0) + 1`.
+- Keys are **unique**.
+> Count letters in "banana" => {"b": 1, "a": **3**, "n": 2}
+~ dictionary = pairs of keys and values
+~ key = the label used to look up a value
+? Which is best for phone numbers by name? | Dictionary | One integer | A string | A loop :: Look up by key.
+? `d = {"x": 1}; d["y"]` causes a | KeyError | IndexError | 0 | TypeError :: No such key.
+!n `d = {"a": 2}; d["a"] = 5; d["b"] = 7`. What is `sum(d.values())`? | 12 |  | 0 :: 5 + 7 = 12
+! `len({"a": 1, "b": 2, "a": 3})` is | 2 | 3 | 1 | an error :: Keys are unique.
+! `d.get("z", 0)` when z is missing gives | 0 | an error | z | None always :: The default.
+#
+^ I can write functions.
+- `def area(w, h=1):` … `return w * h`. **Parameters**, **default** values. No return → `None`.
+- **Local** variables live only inside. **Return** gives a value back; **print** only shows.
+- **Docstring** tells what it does. One job each.
+- Test: `assert area(2, 3) == 6`.
+> `def f(x): x = x + 1; return x` then `n = 5; f(n)`. n is? => still **5**
+~ parameter = a name for a value given to a function
+~ scope = where a variable can be used
+? A function with no return gives | None | 0 | an error | its name :: Nothing back.
+? `def p(b, e=2): return b ** e`. What is `p(5)`? | 25 | 10 | 7 | an error :: 5 squared by default.
+!n `def g(a, b): return a * b - a`. What is `g(4, 6)`? | 20 |  | 0 :: 4 × 6 − 4 = 20
+! Return differs from print because it | gives a value the program can use | shows on screen | ends Python | is slower :: Use the result.
+! Using a function's local variable outside gives | NameError | 0 | None | a copy :: Out of scope.
+#
+^ I can use searching and sorting ideas.
+- **Linear search**: check one by one; any list. **Binary search**: halve a **sorted** list: 1,000 items → about **10** checks.
+- **Selection sort**: find smallest, put first, repeat. **Bubble sort**: swap neighbors. **Merge sort**: split, sort, merge: faster.
+- **Efficiency**: how steps grow with size.
+> Guess 1–100: middle each time => at most **7**
+~ algorithm = a step-by-step method
+~ binary search = finding by halving a sorted list
+? Binary search needs the list to be | sorted | short | numbers only | reversed :: To know which half.
+?n A list has 64 sorted items. How many halvings reach 1? | 6 | times | 0 :: 1 + 1 + 1 + 1 + 1 + 1 = 6
+! After one pass of selection sort on [4, 2, 9, 1] (swap smallest to front): | [1, 2, 9, 4] | [2, 4, 1, 9] | [1, 4, 2, 9] | [9, 4, 2, 1] :: 1 and 4 swap.
+! After one bubble pass on [3, 1, 2]: | [1, 2, 3] | [1, 3, 2] | [3, 1, 2] | [2, 1, 3] :: 3 moves to the end.
+!n In the worst case, how many checks does a linear search of 500 items need? | 500 | checks | 0 :: 1 × 500 = 500
+@g8 Data and spreadsheets | Turn rows of numbers into answers.
+#
+^ I can write formulas.
+- Start with **=**. `=A2*B2`, `=SUM(B2:B10)`, `AVERAGE`, `MIN`, `MAX`, `COUNT`, `COUNTA`, `IF(B2>=60,"Pass","Fail")`, `COUNTIF(range,">90")`.
+- **Relative** A1 changes when copied; **absolute** `$A$1` does not.
+- Errors: `#DIV/0!`, `#REF!`, `#NAME?`.
+- Formulas **update** by themselves.
+> `=B2*$E$1` copied down one => `=B3*$E$1`
+~ cell = one box, named by column and row
+~ absolute reference = one that stays fixed when copied
+? `=A1+B1` copied one row down becomes | =A2+B2 | =A1+B1 | =B1+C1 | =A2+B1 :: Rows move.
+? To fix a tax rate cell while copying, use | $D$1 | D1 | D1$ | #D1 :: Locks both.
+!n A1 to A4 hold 5, 8, 11, 16. What does `=AVERAGE(A1:A4)` show? | 10 |  | 0 :: (5 + 8 + 11 + 16) ÷ 4 = 10
+!n B1 = 7. What does `=IF(B1>5,B1*2,0)` show? | 14 |  | 0 :: 7 × 2 = 14
+! `#DIV/0!` means | dividing by zero or an empty cell | misspelled name | too wide | a sum :: Bottom is 0.
+#
+^ I can sort, filter and clean data.
+- **Clean**: fix typos, duplicates, blanks, units, *NY/New York*. Keep the raw copy.
+- **Sort**: reorder (select **all** columns!). **Filter**: hide rows. **Pivot table**: totals by group.
+- Decide what to do with **missing** values and say so.
+- One row = one record; one column = one variable.
+> *12, twelve, 12 yrs* => all **12**
+~ filter = show only rows that match
+~ duplicate = a repeated record
+? Sorting only one column | mixes up the records | is best | is a filter | adds data :: Rows come apart.
+? Filtering | hides rows but keeps them | deletes rows | sorts | adds rows :: Still there.
+! Average by class in one step: | a pivot table | sort | a pie chart | a merge cell :: Groups.
+! *USA, U.S., United States* in a column would | split one group into three | be fine | be faster | sum :: Clean it.
+! Before cleaning, always | keep a copy of the raw data | delete blanks | chart it | print :: Undo.
+#
+^ I can pick the right chart.
+- **Bar**: compare groups. **Line**: over time. **Pie**: parts of a whole (few). **Scatter**: two number variables. **Histogram**: spread.
+- Title, axis labels, **units**, source. Start bars at **0**.
+- Avoid 3-D, clutter, similar colors.
+- One message per chart.
+> Height vs. shoe size => **Scatter**
+~ histogram = bars showing how often values fall in ranges
+~ axis = a labeled line on a graph
+? Monthly rainfall over a year: | line or bar | pie | scatter | none :: Time.
+? Favorite fruit of a class: | bar | line | scatter | histogram :: Groups.
+! A bar chart starting at 95 | makes small gaps look big | is fair | saves ink | is a histogram :: Misleading.
+! Test scores in ranges of ten: | histogram | pie | line | map :: Spread.
+! A pie chart with 15 slices should be | a bar chart | bigger | 3-D | a line :: Too many.
+#
+^ I can draw honest conclusions.
+- Ask: how was it collected? **Sample** size, bias; **mean vs. median**; outliers; **correlation is not cause**.
+- Show uncertainty; do not **cherry-pick**.
+- Percent **of what**? 2 → 4 is *100% more*.
+- **Privacy**: remove names.
+> *Users of our app score higher.* => Maybe **good students** choose the app
+~ correlation = two things changing together
+~ cherry-picking = showing only data you like
+? Salaries: 30, 32, 35, 36, 400 (thousands). Best *typical*: | median, 35 | mean | max | range :: Outlier.
+? *Cases doubled!* from 1 to 2. This is | true but misleading | false | big | a cause :: Tiny numbers.
+!n What is the mean of 30, 32, 35, 36 and 400? | 106.6 |  | 0 :: (30 + 32 + 35 + 36 + 400) ÷ 5 = 106.6
+! Which would show cause best? | A controlled experiment | A survey | A scatter plot | An opinion :: Random groups.
+! Sharing health data safely needs | names removed | more color | a pie | louder titles :: Anonymous.
+@g8 Artificial intelligence basics | What AI does, how it learns, and where it fails.
+#
+^ I can explain what AI is.
+- **AI**: computers doing tasks that usually need human thinking. **Machine learning**: finds patterns in data rather than fixed rules. **Neural networks**; **deep learning**. **Generative AI**: makes text, images.
+- **Narrow** AI does certain tasks; it does not *understand* or feel as people do.
+- Everyday: maps, spam filters, recommendations, translation, face unlock.
+> Spam filter improves from reported emails => **Machine learning**
+~ artificial intelligence = computer systems doing tasks that usually need human thinking
+~ generative AI = AI that creates new text, images or sound
+? Which is machine learning? | A filter that learns from examples | A calculator | A light switch | A clock :: Learns from data.
+? A chatbot writes a poem. This is | generative AI | a spreadsheet | a rule list | a search :: New text.
+! Traditional programs differ since people | write the rules | give only data | never test | use no code :: Explicit rules.
+! A chess AI cannot drive a car. It is | narrow | general | broken | alive :: One task.
+! Which is least likely to use AI? | A paper map | Video recommendations | Voice assistant | Translation app :: Print.
+#
+^ I can explain how a model learns.
+- **Training data** (with **labels**) → model guesses → error → adjust **weights** → repeat. Then **test** on **new** data.
+- **Supervised** (labels), **unsupervised** (groups), **reinforcement** (rewards).
+- **Overfitting**: memorized, fails on new. More varied data helps.
+- **Language models** predict the next **token**; may **hallucinate**: sound sure but be wrong.
+> 90 of 100 test photos right => **90%** accuracy
+~ training data = examples a model learns from
+~ hallucination = a confident but false AI answer
+?n A model gets 170 of 200 right. What percent is its accuracy? | 85 | % | 0 :: 170 ÷ 200 × 100 = 85
+? Why test on new data? | To see if it learned, not memorized | To save time | To delete old data | For fun :: Generalize.
+! 99% on training and 60% on tests is | overfitting | perfect | bias-free | supervised :: Memorized.
+! A robot gets points for walking. This is | reinforcement learning | supervised | unsupervised | sorting :: Reward.
+! A language model makes text mainly by | predicting likely next words | copying one page | asking a person | thinking of memories :: Patterns.
+#
+^ I can explain bias in AI.
+- **Bias in, bias out**: data that leaves people out → worse for them. Face systems have been less accurate for darker-skinned women.
+- Sources: sample, labels, history, **proxies** (zip code for race), feedback loops.
+- Fix: varied data, test **by group**, human check, clear rules, right to appeal.
+- **Privacy**: do not enter personal information.
+> Hiring AI trained on mostly men's résumés => may **prefer men**
+~ bias = an unfair lean toward or against a group
+~ proxy = a stand-in that carries hidden information
+? A model trained only on photos of adults will do worst on | children | adults | bright photos | large files :: Not in the data.
+? To find bias, compare accuracy | for each group | only overall | by file size | by color of app :: Averages hide.
+!n Accuracy is 98% for group A and 83% for group B. What is the gap in points? | 15 | points | 0 :: 98 − 83 = 15
+! Removing the race column may not fix bias because | zip code may stand in for it | it deletes rows | AI sees faces | it always works :: Proxy.
+! What should never go into a public chatbot? | Your home address and passwords | A math question | A recipe | A poem :: Private.
+#
+^ I can use AI responsibly.
+- **Check** facts, numbers, sources. Follow **school rules**; say when you used it. Use to **practice, explain, give feedback**, not to hand in as yours.
+- Good **prompt**: role, task, context, format, example.
+- Think: jobs, energy use, copyright, **deepfakes**.
+- **You** are responsible for the result.
+> *Quiz me on photosynthesis one question at a time; do not give answers first.* => **Learning**, not copying
+~ prompt = the instructions you give an AI
+~ academic honesty = doing and crediting work truthfully
+? Which is a responsible use? | Asking for feedback on your draft | Handing in its essay | Faking a photo of a classmate | Trusting every fact :: You still think.
+? Which prompt is best? | Explain fractions to a 6th grader with 2 pizza examples | Math | Help | Write :: Specific.
+! AI gives a citation. You should | look it up | paste it | trust it | shorten it :: May be invented.
+! Using AI without telling when rules ask you to is | dishonest | clever | fine | required :: Disclose.
+! Why still learn to write? | It builds your thinking | AI is slow | Pens are cheap | No reason :: Practice makes thought.
+@g8 Spanish: talking about the past | Tell what happened and what used to be.
+#
+^ I can use the regular preterite.
+- **Preterite**: finished action. **-ar**: -é, -aste, -ó, -amos, -asteis, -aron. **-er/-ir**: -í, -iste, -ió, -imos, -isteis, -ieron.
+- *Hablé, comiste, vivió*. Accents matter: *hablo* I speak, *habló* he spoke.
+- **Time words**: *ayer, anoche, la semana pasada, el año pasado, hace dos días*.
+- Spelling in *yo*: *-car* → **qué** (*busqué*), *-gar* → **gué** (*jugué*), *-zar* → **cé** (*empecé*).
+> *Ayer nosotros ___ (comer) pizza.* => **comimos**
+~ preterite = the past tense for completed actions
+~ ayer = yesterday
+? *Ella ___ (hablar) con Ana.* | habló | hablé | habla | hablaron :: -ó.
+? *Yo ___ (jugar) al fútbol.* | jugué | jugé | jugó | juego :: -gar → gué.
+! *Ellos ___ (vivir) en Lima.* | vivieron | vivió | vivimos | vivían siempre :: -ieron.
+! *hace tres días* means | three days ago | in three days | three days long | every three days :: Ago.
+! *Trabajo* → *trabajó* changes the meaning to | he worked | I work | I worked | we work :: Accent.
+#
+^ I can use irregular preterites.
+- **ser/ir** (same): *fui, fuiste, fue, fuimos, fuisteis, fueron*. **dar**: *di, diste, dio, dimos, disteis, dieron*. **ver**: *vi, viste, vio …*
+- **Stem changers**: *tener* **tuv-**, *estar* **estuv-**, *hacer* **hic-/hizo**, *poder* **pud-**, *poner* **pus-**, *venir* **vin-**, *querer* **quis-**, *decir* **dij-**, *traer* **traj-**; endings -e, -iste, -o, -imos, -isteis, -ieron (**-eron** after j). **No accents**.
+- *pedir* → *pidió*; *dormir* → *durmió*.
+> *¿Qué ___ (hacer) tú?* => **hiciste**
+~ irregular = not following the usual pattern
+~ fui = I went, or I was
+? *Fuimos al cine* means | We went to the movies | We were movies | We go to the movies | They went :: ir.
+? *Ellos ___ (decir) la verdad.* | dijeron | dijieron | decieron | dicen ayer :: -eron after j.
+! *Yo ___ (tener) un examen ayer.* | tuve | tení | tuvo | tengo :: tuv-.
+! *Ana ___ (hacer) la tarea.* | hizo | hico | hació | hice :: z keeps the sound.
+! *Él ___ (dormir) ocho horas.* | durmió | dormió | duermió | dormí :: o → u.
+#
+^ I can use the imperfect.
+- **Imperfect**: habits, descriptions, age, time, background: *used to, was -ing*. **-ar**: -aba, -abas, -aba, -ábamos, -abais, -aban. **-er/-ir**: -ía, -ías, -ía, -íamos, -íais, -ían.
+- Only 3 irregular: **ser** *era*, **ir** *iba*, **ver** *veía*.
+- Clues: *siempre, todos los días, de niño, mientras, a veces*.
+- **Both**: *Yo **leía** cuando **sonó** el teléfono.*
+> *De niña, ella ___ (jugar) aquí.* => **jugaba**
+~ imperfect = the past for habits and descriptions
+~ mientras = while
+? *Cuando ___ (ser) niño, yo vivía en Quito.* | era | fui | soy | estaba :: Description.
+? *Todos los días nosotros ___ (comer) juntos.* | comíamos | comimos | comemos ayer | comían :: Habit.
+! *Llovía cuando ___ (salir, yo).* | salí | salía siempre | salgo | saldré :: One event.
+! *___ las tres.* (past time) | Eran | Fueron | Estaban | Son :: Time uses imperfect.
+! Which has only three irregular verbs? | Imperfect | Preterite | Present | Future :: ser, ir, ver.
+#
+^ I can tell a story in the past.
+- **Imperfect** paints the scene; **preterite** moves the action.
+- Order: *primero, luego, después, entonces, de repente* (suddenly)*, por fin*.
+- *Era una noche fría. De repente, **oí** un ruido.*
+- Meaning shifts: *conocí* I met / *conocía* I knew; *supe* I found out / *sabía* I knew.
+> *Hacía sol y los niños ___ (jugar). De repente ___ (empezar) a llover.* => **jugaban; empezó**
+~ de repente = suddenly
+~ luego = then, later
+? *De repente* usually goes with | the preterite | the imperfect | the present | the future :: Sudden event.
+? *Era tarde y Juan ___ (tener) sueño.* | tenía | tuvo | tiene | tendrá :: Background.
+! *Conocí a Marta en 2020* means | I met Marta | I knew Marta | I know Marta | I saw Marta often :: Preterite shift.
+! Put in order: *Por fin … Primero … Luego …* | Primero, luego, por fin | Luego, por fin, primero | Por fin, luego, primero | Primero, por fin, luego :: First, then, finally.
+! *She was reading when I arrived.* | Ella leía cuando llegué. | Ella leyó cuando llegaba. | Ella lee cuando llegué. | Ella leía cuando llego. :: Ongoing + event.
+@g8 French: talking about the past | Say what you did, where you went and how it was.
+#
+^ I can use the passé composé with avoir.
+- **avoir** (present) + **past participle**: *j'ai mangé, tu as fini, il a vendu*. -er → **-é**; -ir → **-i**; -re → **-u**.
+- **Not**: *je **n'**ai **pas** mangé*.
+- Time: *hier, hier soir, la semaine dernière, il y a deux jours*.
+- Means *I ate / I have eaten / I did eat*.
+> *Nous ___ (regarder) un film.* => **avons regardé**
+~ past participle = the verb form used after avoir or être
+~ hier = yesterday
+? *Elle a ___ (finir).* | fini | finit | finé | finu :: -ir → -i.
+? *I did not wait* (attendre): | Je n'ai pas attendu | Je ai ne pas attendu | Je n'attendu pas | Je n'ai attendu pas :: Around avoir.
+! *Ils ___ perdu.* | ont | sont | a | avez :: ils + avoir.
+! *il y a trois ans* means | three years ago | there are always three | in three years | for three years :: Ago.
+! *Vous avez ___ (vendre) la voiture.* | vendu | vendé | vendi | vendez :: -re → -u.
+#
+^ I can use the passé composé with être.
+- **DR & MRS VANDERTRAMP**: devenir, revenir, monter, rester, sortir, venir, aller, naître, descendre, entrer, rentrer, tomber, retourner, arriver, mourir, partir. + all **reflexive** verbs.
+- The participle **agrees**: *elle est allé**e**, ils sont parti**s**, elles sont venu**es***.
+- *Je me suis levé(e).*
+- With a direct object, some take avoir: *j'ai monté la valise*.
+> *Marie ___ (aller) au parc.* => **est allée**
+~ agreement = matching gender and number
+~ naître = to be born
+? *Ils ___ (arriver).* | sont arrivés | ont arrivé | sont arrivé | est arrivés :: être + s.
+? Which verb takes être? | partir | manger | finir | voir :: Leave.
+! *Elles ___ (tomber).* | sont tombées | sont tombés | ont tombé | sont tombée :: Feminine plural.
+! *She got up:* | Elle s'est levée | Elle a levé | Elle se lève hier | Elle s'a levée :: Reflexive.
+! *Je ___ né(e) en 2012.* | suis | ai | es | étais eu :: naître.
+#
+^ I can use irregular participles.
+- *avoir* **eu**, *être* **été**, *faire* **fait**, *voir* **vu**, *lire* **lu**, *boire* **bu**, *pouvoir* **pu**, *vouloir* **voulu**, *devoir* **dû**, *savoir* **su**, *prendre* **pris**, *mettre* **mis**, *dire* **dit**, *écrire* **écrit**, *ouvrir* **ouvert**, *venir* **venu**, *mourir* **mort**.
+- Groups: **-u**, **-is**, **-it**, **-ert**.
+- *comprendre* → *compris*; *permettre* → *permis*.
+> *J'ai ___ (prendre) le bus.* => **pris**
+~ irregular participle = one learned by heart
+~ fait = done, made
+? *Tu as ___ (faire) tes devoirs?* | fait | faisé | fais | fini :: faire.
+? *Nous avons ___ (voir) Paul.* | vu | voyé | vis | voir :: voir.
+! *Elle a ___ (écrire) une lettre.* | écrit | écrivé | écris | écru :: -it.
+! *Il a ___ (ouvrir) la porte.* | ouvert | ouvri | ouvru | ouvrit :: -ert.
+! *J'ai eu* means | I had, I got | I was | I went | I saw :: avoir.
+#
+^ I can use the imperfect to describe.
+- **Imparfait**: *nous* stem + **-ais, -ais, -ait, -ions, -iez, -aient**: *nous parlons* → *je parlais*. Only **être** is irregular: *j'**ét**ais*.
+- Uses: habits, description, background: *Quand j'étais petit, je jouais ici.*
+- Clues: *souvent, tous les jours, d'habitude*.
+- **Both**: *Je **dormais** quand le téléphone **a sonné**.*
+> *Il ___ (faire) beau.* => **faisait**
+~ imparfait = the past for habits and descriptions
+~ d'habitude = usually
+? *Quand elle ___ (être) jeune, elle chantait.* | était | a été | est | étais :: Description.
+? *Nous ___ (manger) toujours à midi.* | mangions | avons mangé | mangeons hier | mangiez :: Habit.
+! *Je lisais quand tu ___ (arriver).* | es arrivé | arrivais toujours | as arrivé | arrives :: One event.
+! *Ils ___ (avoir) faim.* | avaient | ont eu toujours | étaient | avait :: Imparfait of avoir.
+! The stem of the imparfait comes from the | nous form | infinitive | past participle | je form :: Drop -ons.

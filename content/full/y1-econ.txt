@@ -1,0 +1,322 @@
+@y1 Microeconomics | Choices, prices and what happens when markets fail.
+#
+^ I can analyze supply and demand.
+. Picture demand sloping down like this and supply sloping up; they cross at equilibrium. | {"params":{"kind":0,"a":-1,"h":0,"k":6}}
+- Demand: quantity falls as price rises (**substitution**, **income** effects); supply rises. **Shift** vs. **movement**.
+- Demand shifters: income (normal/inferior), related goods, tastes, expectations, buyers. Supply: inputs, technology, taxes, sellers.
+- **Surplus**: consumer = area under D above P; producer = above S below P. Equilibrium maximizes total.
+- **Ceiling** below equilibrium → shortage; **floor** above → surplus. Tax wedge, **deadweight loss**.
+> Q_d = 100 − 2P, Q_s = 10 + P => P = **30**, Q = 40
+~ equilibrium = the price where quantity supplied equals quantity demanded
+~ deadweight loss = surplus lost when trades do not happen
+?n Q_d = 60 − 3P and Q_s = 2P + 10. What is the equilibrium price? | 10 |  | 0 :: (60 − 10) ÷ (3 + 2) = 10
+? A better way to make batteries causes | supply to shift right | demand to shift left | movement up supply | a shortage :: Technology.
+!n Demand is P = 20 − Q and the price is 8. What is consumer surplus? | 72 |  | 0 :: 0.5 × (20 − 8) × 12 = 72
+! Both supply and demand rise. For sure | quantity rises | price rises | price falls | quantity falls :: Price unknown.
+! A rent ceiling below equilibrium causes | a shortage | a surplus | no change | higher supply :: Excess demand.
+#
+^ I can use elasticity.
+. Along a straight demand line, elasticity changes though slope does not. | {"params":{"kind":0,"a":-1,"h":0,"k":6}}
+- **E_d = %ΔQ/%ΔP** (midpoint). >1 elastic. **Revenue**: price ↑ raises TR if inelastic.
+- Determinants: substitutes, share of budget, time, necessity.
+- **Income**: normal +, inferior −, luxury > 1. **Cross**: substitutes +, complements −.
+- **Tax burden** falls on the **less elastic** side.
+> Price +10%, quantity −5% => 0.5: **inelastic**
+~ elastic = quantity responds more than price in percent
+~ tax incidence = who really bears a tax
+?n Price rises 20% and quantity falls 30%. What is the elasticity (absolute value)? | 1.5 |  | 0 :: 30 ÷ 20 = 1.5
+? A cross-price elasticity of −0.8 means the goods are | complements | substitutes | unrelated | inferior :: Together.
+! Raising bus fares raises revenue if demand is | inelastic | elastic | unit elastic | perfectly elastic :: Few leave.
+! Cigarette taxes fall mostly on smokers because demand is | inelastic | elastic | flat | upward sloping :: Few substitutes.
+!n Income rises 5% and restaurant meals rise 10%. What is income elasticity? | 2 |  | 0 :: 10 ÷ 5 = 2
+#
+^ I can use cost curves.
+. Marginal cost often falls, then rises, like this U. | {"params":{"kind":1,"a":1,"h":1,"k":1}}
+- **Economic profit** = revenue − explicit − **implicit** (opportunity) cost. **Sunk** costs: ignore.
+- **FC, VC, TC, ATC, AVC, MC = ΔTC/ΔQ**. Diminishing returns → rising MC. **MC cuts ATC and AVC at their minimum**.
+- Produce where **MR = MC**. **Shut down** if P < AVC (short run); exit if P < ATC (long run).
+- **Economies of scale**.
+> TC 100 at 10, 108 at 11 => MC **8**
+~ marginal cost = the cost of one more unit
+~ sunk cost = money already spent that cannot be recovered
+?n Fixed cost is $200, variable cost is $300 and output is 50. What is ATC? | 10 | $ | 0 :: (200 + 300) ÷ 50 = 10
+? You paid $20 for a dull film. Whether to stay should ignore | the $20 | your time | the ending | your mood :: Sunk.
+!n Revenue 120, explicit costs 80, implicit costs 30. What is economic profit? | 10 |  | 0 :: 120 − 80 − 30 = 10
+! Price $6, AVC $5, ATC $8. In the short run the firm should | keep producing | shut down | exit now | raise price :: Covers variable.
+! If MC is above ATC, then ATC is | rising | falling | constant | zero :: Pulls up.
+#
+^ I can compare market structures.
+. A monopolist picks a point on demand, not just takes a price. | {"params":{"kind":0,"a":-2,"h":0,"k":8}}
+- **Perfect competition**: P = MR = MC; long-run zero economic profit. **Monopoly**: MR < P; Q lower, P higher; deadweight loss; barriers. **Price discrimination**.
+- **Monopolistic competition**: differentiation, zero long-run profit. **Oligopoly**: game theory: **Nash equilibrium**, prisoner's dilemma, cartels.
+- **Regulation**, antitrust; natural monopoly.
+> P = 20 − Q, MC = 4 => MR = 20 − 2Q: Q **8**, P **12**
+~ Nash equilibrium = no player gains by changing alone
+~ price discrimination = charging buyers different prices for the same thing
+?n A monopolist faces P = 50 − Q with MC = 10. What quantity maximizes profit? | 20 |  | 0 :: (50 − 10) ÷ 2 = 20
+? Cartels tend to break since each member | gains by cheating | loses customers by law | has high costs | sells different goods :: Dilemma.
+!n For that monopolist, what price is charged? | 30 |  | 0 :: 50 − 20 = 30
+! In long-run perfect competition, economic profit is | zero | positive | negative | equal to revenue :: Entry.
+! Student discounts are an example of | price discrimination | dumping | a cartel | a price floor :: Elasticity.
+#
+^ I can explain market failure.
+. A cost on others lifts true marginal cost above the private supply line. | {"params":{"kind":0,"a":1,"h":0,"k":2}}
+- **Externalities**: negative → too much; **Pigouvian tax** = marginal damage; cap and trade. Positive → subsidy. **Coase**: bargaining if rights are clear and costs low.
+- **Public goods**: nonrival, nonexcludable → **free riders**. **Commons**: rival, nonexcludable.
+- **Asymmetric information**: adverse selection, moral hazard; signals, screening.
+- Inequality: Lorenz, Gini.
+> Used cars: sellers know more => *lemons*: **adverse selection**
+~ externality = a cost or benefit to others not in the price
+~ moral hazard = taking more risk when someone else pays
+? National defense is | a public good | a private good | a common resource | a club good :: Both non-.
+? Fish in the open ocean are | a common resource | a public good | private | a club good :: Rival.
+!n A factory's marginal damage is $15 a ton. What tax per ton is efficient? | 15 | $ | 0 :: 15 × 1 = 15
+! Insured drivers taking more risks shows | moral hazard | adverse selection | signaling | free riding :: Behavior.
+! A flu shot has | a positive externality | a negative externality | no external effect | moral hazard only :: Protects others.
+@y1 Macroeconomics | Growth, jobs, prices and trade for a whole nation.
+#
+^ I can measure national income.
+. Read trend output as a line and the business cycle as wiggles around it. | {"params":{"kind":0,"a":1,"h":0,"k":2}}
+- **GDP** by spending C + I + G + NX, income, or value added. Real vs. nominal; deflator; chain weights.
+- **CPI** biases: substitution, quality, new goods. **Unemployment** u-3, u-6; types.
+- **Saving = investment** (closed): S = Y − C − G. Open: NX = S − I.
+- Limits of GDP.
+> Wheat 2, flour 5, bread 9 => value added **9**
+~ value added = a firm's sales minus the inputs it bought
+~ GDP deflator = nominal GDP over real GDP times 100
+?n Y = 1,000, C = 600, G = 250 in a closed economy. What is investment? | 150 |  | 0 :: 1000 − 600 − 250 = 150
+? A Japanese firm's factory in Ohio adds to | U.S. GDP | Japan's GDP | neither | only GNP of the US :: Inside.
+!n Nominal GDP grew 7% and prices 3%. About what was real growth, in percent? | 4 | % | 0 :: 7 − 3 = 4
+! CPI tends to overstate inflation because of | substitution bias | taxes | imports | wages :: Fixed basket.
+! A person who has stopped looking for work is | not in the labor force | unemployed | frictionally unemployed | employed :: u-3.
+#
+^ I can explain growth.
+. Steady percent growth is exponential: small differences become huge. | {"params":{"kind":3}}
+- **Rule of 70**. **Y = A·F(K, L, H)**; output per worker; **diminishing returns** to K → **Solow** steady state sf(k) = (n + δ)k; lasting growth from **technology**.
+- **Convergence** (conditional). **Institutions**: property rights, rule of law.
+- Policies: education, R&D, saving, openness.
+- **TFP** residual.
+> 2% vs. 1% for 70 years => ×4 vs. **×2**
+~ total factor productivity = output not explained by capital and labor
+~ steady state = where capital per worker stops changing
+?n At 3.5% growth, how many years to double? | 20 | y | 0 :: 70 ÷ 3.5 = 20
+? In the Solow model a higher saving rate raises | the level of income, not long-run growth | growth forever | population | technology :: Steady state.
+!n Output grows 5%, inputs explain 3%. What percent is TFP growth? | 2 | % | 0 :: 5 − 3 = 2
+! Poor countries may grow faster because of | diminishing returns to capital in rich ones | luck | higher taxes | size :: Catch-up.
+! A strong long-run driver of growth is | new ideas | printing money | tariffs | higher prices :: A.
+#
+^ I can explain money.
+. When money grows faster than output, prices follow. | {"params":{"kind":3}}
+- **Functions**: exchange, unit of account, store. **M1, M2**. Banks create deposits by lending: multiplier **1/rr** (textbook).
+- **Quantity theory MV = PY** → long-run neutrality. **Fisher** i = r + π.
+- **Loanable funds**: r set by S and I. Costs of inflation: menu, shoe leather, redistribution.
+- **Hyperinflation**: financing deficits by printing.
+> M +10%, V constant, Y +3% => π ≈ **7%**
+~ money neutrality = money changes prices, not real output, in the long run
+~ real interest rate = nominal rate minus expected inflation
+?n A deposit of $1,000 with a 20% reserve ratio can support how much in deposits at most? | 5000 | $ | 0 :: 1000 ÷ 0.2 = 5000
+? Pricing everything in dollars uses money as a | unit of account | store of value | medium only | barter :: Measure.
+!n Money grows 6%, output 2%, velocity is constant. What is inflation in percent? | 4 | % | 0 :: 6 − 2 = 4
+! The Fisher effect: inflation up 1 point raises in the long run | the nominal rate by 1 point | the real rate by 1 | output | nothing :: i.
+! Larger government deficits in loanable funds tend to | raise interest rates | lower them | raise saving | cut prices :: Crowding.
+#
+^ I can use fiscal and monetary policy.
+. AD slopes down; policy shifts it left or right. | {"params":{"kind":0,"a":-1,"h":0,"k":6}}
+- **AD–AS**: short-run SRAS up-sloping; LRAS vertical. **Keynesian cross**: Y = C + I + G, multiplier 1/(1 − MPC). **IS–LM**.
+- **Central bank**: policy rate, QE, forward guidance; **Taylor rule** i = 2 + π + ½(π − 2) + ½gap. Zero lower bound.
+- **Phillips**: expectations shift it. Lags; rules vs. discretion; independence.
+- **Debt/GDP**: falls if g > r.
+> π 4%, gap 0 => Taylor i = 2 + 4 + 1 = **7%**
+~ Taylor rule = a formula linking interest rate to inflation and output gap
+~ quantitative easing = buying long-term bonds to lower rates
+?n MPC = 0.6. What is the simple multiplier? | 2.5 |  | 0 :: 1 ÷ (1 − 0.6) = 2.5
+? A negative demand shock with no policy: in the long run | prices fall and output returns | output stays low forever | prices rise | LRAS shifts :: Self-correct.
+!n With inflation 2% and an output gap of −2%, what is the Taylor rate in percent? | 3 | % | 0 :: 2 + 2 + 0 − 1 = 3
+! If people expect higher inflation, the short-run Phillips curve | shifts up | shifts down | is vertical | disappears :: Expectations.
+! At the zero lower bound a central bank may use | quantitative easing | higher rates | taxes | tariffs :: QE.
+#
+^ I can explain trade and exchange rates.
+. Two countries' different trade-off slopes are what make trade pay. | {"params":{"kind":0,"a":-1,"h":0,"k":5}}
+- **Comparative advantage**: lower opportunity cost. Gains from trade; losers exist → adjustment help.
+- **Tariff**: price ↑, producers gain, consumers lose more; revenue; two deadweight triangles. Quotas.
+- **Exchange rate**: supply/demand; **real** = nominal × P/P*; **PPP**; interest parity. **Balance of payments**: current + financial = 0.
+- **Trilemma**: fixed rate, free capital, own monetary policy: pick two.
+> US interest rates rise => dollar **appreciates**, NX falls
+~ comparative advantage = producing at a lower opportunity cost
+~ purchasing power parity = the same basket costs the same in every country
+?n A worker makes 6 shirts or 2 hats. What is the opportunity cost of a hat in shirts? | 3 | shirts | 0 :: 6 ÷ 2 = 3
+? A weaker currency tends to | raise exports | raise imports | cut tourism in | lower import prices :: Cheaper.
+!n A burger is $5 in the US and 30 pesos in Mexico. What rate (pesos per dollar) does PPP suggest? | 6 |  | 0 :: 30 ÷ 5 = 6
+! A country with a trade deficit must have | a net capital inflow | a budget surplus | fixed rates | no debt :: BoP.
+! Who loses from a steel tariff at home? | Firms that use steel | Home steel makers | The treasury | Steel workers :: Costs up.
+@y1 Financial accounting | How a business keeps score.
+#
+^ I can use the accounting equation.
+- **Assets = Liabilities + Equity**. Equity = contributed capital + retained earnings. Each transaction keeps balance.
+- **Accrual** basis: revenue when **earned**, expense when **incurred** (matching), not when cash moves.
+- **GAAP/IFRS**: historical cost, going concern, consistency, materiality.
+- Users: investors, lenders, managers.
+> Buy $5,000 truck with $1,000 cash and a loan => assets **+4,000**, liabilities +4,000
+~ accrual accounting = recording when earned or owed, not when paid
+~ retained earnings = past profits kept in the business
+?n Assets are $90,000 and liabilities $35,000. What is equity? | 55000 | $ | 0 :: 90000 − 35000 = 55000
+? Paying a bill already owed | lowers assets and liabilities | is an expense now | raises equity | changes nothing :: Cash, payable.
+!n Equity rises $8,000 and liabilities fall $3,000. By how much do assets change? | 5000 | $ | 0 :: 8000 − 3000 = 5000
+! A client pays in December for January work. In December it is | a liability | revenue | an expense | equity :: Unearned.
+! Recording a sale before payment uses | accrual accounting | cash accounting | tax rules | a budget :: Earned.
+#
+^ I can write journal entries.
+- **Debit** left, **credit** right; debits = credits. **Debit increases** assets, expenses, dividends; **credit increases** liabilities, equity, revenue.
+- **Cycle**: journal → ledger (T) → trial balance → **adjusting** entries → statements → **closing**.
+- Adjustments: prepaid, unearned, accrued, **depreciation** (straight line = (cost − salvage)/life).
+- **Inventory** FIFO/LIFO/average.
+> Bill client $700 => Dr **Accounts Receivable** 700, Cr **Service Revenue** 700
+~ debit = an entry on the left side
+~ depreciation = spreading an asset's cost over its life
+?n A $12,000 machine has $2,000 salvage value and a 5-year life. What is yearly straight-line depreciation? | 2000 | $ | 0 :: (12000 − 2000) ÷ 5 = 2000
+? Paying $300 cash for rent: | Dr Rent Expense, Cr Cash | Dr Cash, Cr Rent | Dr Rent Payable, Cr Revenue | Dr Cash, Cr Equity :: Expense up.
+! Which account normally has a credit balance? | Accounts payable | Cash | Supplies | Rent expense :: Liability.
+!n Prepaid insurance of $1,200 covers 12 months. What is the expense for 3 months? | 300 | $ | 0 :: 1200 ÷ 12 × 3 = 300
+! With rising prices, FIFO gives ___ profit than LIFO. | higher | lower | the same | negative :: Old cheap costs.
+#
+^ I can read financial statements.
+- **Income statement** (period): revenue − COGS = gross profit − operating = operating income − interest, tax = **net income**. **Balance sheet** (a date): current/noncurrent. **Cash flow**: operating, investing, financing.
+- **Links**: net income → retained earnings; ending cash → balance sheet.
+- Indirect: NI + depreciation − ΔAR − Δinventory + ΔAP.
+- Profit ≠ cash.
+> Profitable but sales all on credit => may **run out of cash**
+~ gross profit = sales minus cost of goods sold
+~ working capital = current assets minus current liabilities
+?n Sales $50,000, COGS $30,000, other expenses $12,000. What is net income? | 8000 | $ | 0 :: 50000 − 30000 − 12000 = 8000
+? Buying a building appears in cash flow as | investing | operating | financing | not shown :: Long-term asset.
+!n Retained earnings start at $20,000; net income is $9,000; dividends $4,000. What is the ending balance? | 25000 | $ | 0 :: 20000 + 9000 − 4000 = 25000
+!n Net income $10,000, depreciation $3,000, receivables rise $2,000. What is operating cash flow? | 11000 | $ | 0 :: 10000 + 3000 − 2000 = 11000
+! Which statement is a snapshot at one date? | Balance sheet | Income statement | Cash flows | Retained earnings :: As of.
+#
+^ I can use ratios.
+- **Liquidity**: current = CA/CL; quick leaves out inventory. **Solvency**: debt/equity; times interest earned.
+- **Profit**: margin, **ROA**, **ROE = margin × turnover × leverage** (DuPont). **Activity**: inventory, receivable turnover; days = 365/turnover.
+- **Market**: EPS, P/E.
+- Compare over time, peers. Watch notes, one-offs, window dressing.
+> NI 12, equity 80 => ROE **15%**
+~ current ratio = current assets divided by current liabilities
+~ return on equity = net income divided by owners' equity
+?n Current assets $60,000 and current liabilities $40,000. What is the current ratio? | 1.5 |  | 0 :: 60000 ÷ 40000 = 1.5
+?n Net income is $300,000 with 100,000 shares and a $45 share price. What is P/E? | 15 |  | 0 :: 45 ÷ (300000 ÷ 100000) = 15
+!n COGS is $80,000 and average inventory is $10,000. What is inventory turnover? | 8 |  | 0 :: 80000 ÷ 10000 = 8
+!n Margin 5%, turnover 2, leverage 2. What is ROE in percent? | 20 | % | 0 :: 5 × 2 × 2 = 20
+! A grocery store's low margin is normal because of | high turnover | bad managers | debt | patents :: Volume.
+@y1 Management | Get important things done with other people.
+#
+^ I can plan.
+- **P-O-L-C**. **Mission → vision → strategy → goals** (**SMART, OKR**). **SWOT**, PESTEL, **Porter's five forces**; generic strategies: cost, differentiation, focus.
+- **Levels**: strategic, tactical, operational; contingency.
+- **Decisions**: programmed/not; bounded rationality, satisficing; biases: sunk cost, groupthink.
+- **History**: Taylor, Fayol, Hawthorne, McGregor X/Y.
+> *Improve service* → => *Answer 90% of calls in 60 s by **June***
+~ satisficing = choosing a good-enough option
+~ groupthink = when wanting agreement stops honest judgment
+? In SWOT, a new competitor is a | threat | weakness | strength | opportunity :: External.
+? Which is a Porter force? | Power of suppliers | Company culture | Mission | Payroll :: Industry.
+! Theory Y managers believe workers | can enjoy and seek responsibility | avoid work | need threats | want only pay :: McGregor.
+! Naming a devil's advocate helps avoid | groupthink | SMART goals | tactics | budgets :: Dissent.
+! Selling unique design at a high price is a strategy of | differentiation | cost leadership | satisficing | control :: Unique.
+#
+^ I can organize.
+- **Structure**: functional, divisional, **matrix**, flat, network. **Span of control**, chain of command, centralization, **delegation**.
+- **Work design**: enrichment, rotation. **HR**: job analysis, recruit, structured interviews, onboarding, appraisal.
+- **Culture**: artifacts, values, assumptions (Schein). **Change**: Lewin unfreeze–change–refreeze; Kotter 8.
+- Authority ≠ responsibility.
+> Two bosses: project and department => **matrix**
+~ span of control = number of people reporting to one manager
+~ delegation = giving someone authority for a task
+? A wide span of control makes an organization | flatter | taller | more central | larger :: Fewer layers.
+? The best predictor in hiring among these is | a structured interview with work sample | a chat | handwriting | age :: Validity.
+! Giving workers more control and meaning is job | enrichment | rotation | enlargement only | analysis :: Vertical.
+! Kotter's first step is to | create urgency | celebrate | refreeze | hire :: Why now.
+! *How we do things here* is | culture | structure | strategy | span :: Shared.
+#
+^ I can lead and motivate.
+- **Maslow**; **Herzberg** (hygiene vs. motivators); **expectancy** E × I × V; **equity**; **goal setting** (specific, hard, feedback); **self-determination**: autonomy, competence, relatedness.
+- **Leadership**: trait, behavior, **situational**, **transformational** vs. transactional, servant. **Power**: legitimate, reward, coercive, expert, referent.
+- **Teams**: Tuckman; **psychological safety**. Conflict modes.
+- **EQ**.
+> *Effort won't change my rating* => low **instrumentality/expectancy**
+~ psychological safety = feeling safe to speak up
+~ transformational leadership = inspiring people with vision and growth
+? In expectancy theory if any part is zero, motivation is | zero | high | half | doubled :: Product.
+? For Herzberg, good pay mostly | prevents dissatisfaction | creates lasting drive | is a motivator | is irrelevant :: Hygiene.
+! Google's Project Aristotle found the top team factor was | psychological safety | IQ | same age | salary :: Speak.
+! Power from knowledge and skill is | expert | legitimate | coercive | reward :: Know.
+! A new, unsure worker needs, by situational leadership, | clear direction | full freedom | no contact | only praise :: Readiness.
+#
+^ I can control.
+- **Process**: set standard → measure → compare → act. **Feedforward, concurrent, feedback**.
+- **KPIs**, **balanced scorecard**: financial, customer, process, learning. Budgets, variance.
+- **Quality**: TQM, **Lean** (8 wastes), **Six Sigma** DMAIC (3.4 per million), **kaizen**, control charts.
+- **Ethics, CSR**, stakeholder view. Over-measuring harms.
+> Pay per ticket closed → tickets split in two => metric **gamed**
+~ KPI = a key measure of success
+~ kaizen = continuous small improvement
+?n Budget was $40,000 and spending $46,000. How many percent over? | 15 | % | 0 :: (46000 − 40000) ÷ 40000 × 100 = 15
+? Checking raw materials before production is ___ control. | feedforward | feedback | concurrent | none :: Before.
+! The M in DMAIC stands for | Measure | Manage | Market | Make :: Define, Measure…
+! Which is a Lean waste? | Waiting | Profit | Training | Customers :: 8.
+! A balanced scorecard adds to finance | customers, processes, learning | only sales | shares | taxes :: Four views.
+@y1 Marketing | Understand people, then offer something they value.
+#
+^ I can segment, target and position.
+- **Segment**: geographic, demographic, **psychographic**, **behavioral**. Good: measurable, reachable, large, different.
+- **Target**: mass, differentiated, niche, micro. **Position**: *For [target], [brand] is the [category] that [benefit] because [proof].* **Perceptual map**.
+- **Research**: secondary, surveys, focus groups, experiments (A/B). TAM.
+- **Value** = benefits − costs.
+> Early-morning commuters => **behavioral** segment
+~ positioning = the place a brand holds in customers' minds
+~ perceptual map = a chart of how people see rival brands
+? Grouping by values and lifestyle is | psychographic | demographic | geographic | behavioral :: Mind.
+?n A market has 200,000 buyers spending $50 a year. How big is it, in millions of dollars? | 10 | $ | 0 :: 200000 × 50 ÷ 1000000 = 10
+! A shop only for left-handed people follows a ___ strategy. | niche | mass | differentiated | cost :: One small.
+! Best way to learn which headline sells more: | an A/B test | a guess | a focus group | an encyclopedia :: Experiment.
+! A segment you cannot reach is | not useful | ideal | a niche | mass :: Criteria.
+#
+^ I can use the four Ps.
+- **Product**: core, actual, augmented; **life cycle**: intro, growth, maturity, decline. **Price**: cost-plus, value, penetration, **skimming**, psychological ($9.99). **Place**: channels, intensive/selective/exclusive, omnichannel. **Promotion**: ads, PR, sales, digital, IMC.
+- Services: + people, process, physical evidence.
+- **Break-even** = FC/(P − VC). **CLV, CAC**.
+- Fit all four to the position.
+> FC $10,000, P $25, VC $15 => **1,000** units
+~ price skimming = starting high, then lowering
+~ break-even point = sales where profit is zero
+?n Fixed costs $60,000, price $40, variable cost $20. How many units to break even? | 3000 | units | 0 :: 60000 ÷ (40 − 20) = 3000
+? A new game console sold at a high price first is | skimming | penetration | cost-plus | dumping :: Early buyers.
+!n A customer spends $30 profit a year for 5 years and costs $50 to win. What is the net lifetime value? | 100 | $ | 0 :: 30 × 5 − 50 = 100
+! Luxury watches use ___ distribution. | exclusive | intensive | vending | mass :: Few stores.
+! In maturity a firm usually must | differentiate and defend share | explain the category | withdraw at once | skim :: Rivals many.
+#
+^ I can explain consumer behavior.
+- **Decision**: need → search → compare → buy → after (dissonance). High vs. low involvement.
+- **Influences**: culture, class, reference groups, family; motives, perception, learning, attitudes. **Cialdini**: reciprocity, scarcity, authority, consistency, liking, social proof.
+- **Behavioral economics**: anchoring, loss aversion, decoy, default.
+- **Funnel** AIDA; **adopters**: innovators 2.5, early 13.5, early majority 34, late 34, laggards 16. **B2B**.
+> *Only 2 left!* => **scarcity**
+~ cognitive dissonance = unease after a choice
+~ anchoring = leaning on the first number seen
+? *4,000 five-star reviews* uses | social proof | scarcity | reciprocity | authority :: Others.
+? Showing *was $80, now $50* uses | anchoring | default | AIDA | dissonance :: First number.
+! Buying salt is a ___ decision. | low-involvement | high-involvement | group | B2B :: Routine.
+! A thank-you email after a big purchase lowers | dissonance | price | reach | involvement :: Reassure.
+! Which group adopts just before the average person? | Early majority | Laggards | Innovators | Late majority :: 34%.
+#
+^ I can build brands ethically.
+- **Brand** = name + meaning. **Equity** (Keller): awareness, associations, loyalty. **Identity**: logo, voice, consistency. **Extension** vs. dilution.
+- **Archetypes, storytelling**, community. Measure: recall, **NPS** = %promoters − %detractors.
+- **Ethics**: honest claims, dark patterns, children, privacy (GDPR), greenwashing, inclusion.
+- Crisis: fast, honest, fix.
+> 60% promoters, 15% detractors => NPS **45**
+~ brand equity = extra value a name gives a product
+~ greenwashing = false or empty claims of being green
+?n Of 200 people, 100 are promoters and 30 detractors. What is the NPS? | 35 |  | 0 :: (100 − 30) ÷ 200 × 100 = 35
+? A toothpaste brand selling frozen meals failed because of | poor brand fit | price | color | tax :: Extension.
+! Hiding the *cancel* button is a | dark pattern | nudge for good | brand story | segment :: Trick.
+! Best first move after a product harms people: | recall and tell the truth | deny | wait | blame users :: Trust.
+! *Eco-friendly* with no proof is | greenwashing | equity | recall | fair use :: Claim.

@@ -1,0 +1,1302 @@
+@ap AP Computer Science A > Unit 1, Using objects and methods | Java's building blocks: values, types, objects and the methods you call on them.
+#
+^ I can declare variables of the right type.
+- **Primitive**: `int`, `double`, `boolean`. **Reference**: `String` and objects, holding an address.
+- `int count = 0;` type, name, value. `final` can't change.
+- `=` assigns right to left.
+- Uninitialized local variables won't compile.
+- Choose the type by asking what values are possible: whole counts are `int`, measurements and money are `double`, yes-or-no facts are `boolean`. Assigning one primitive to another copies the value, so later changes to one never affect the other.
+> Store a price of 4.99 => `double price = 4.99;`
+~ variable = a named place that holds a value
+~ primitive type = a simple value such as int, double or boolean
+? Which type fits the number of students? | `int` | `double` | `boolean` | `String` :: Whole count.
+? `x = y;` does what? | copies y's value into x | copies x into y | tests equality | swaps them :: Right to left.
+! After `int a = 3; int b = a; a = 8;` what is `b`? | 3 | 8 | 11 | 0 :: Copied earlier.
+! Trying to change a `final` variable causes | a compile error | a run-time crash | a warning only | nothing :: Constant.
+! Which is a reference type? | `String` | `int` | `boolean` | `double` :: Object.
+#
+^ I can evaluate expressions and cast.
+- `+ - * / %`. **int ÷ int drops the decimal**. `%` = remainder. `* / %` before `+ -`.
+- **Cast**: `(double) a / b`; `(int) 3.9` is 3. Round: `(int)(x + 0.5)`.
+- `x += 2`, `x++`.
+- **Overflow** wraps; `double` rounding errors. Divide by 0 int: ArithmeticException.
+- When both sides of `/` are `int`, Java divides first and throws the fraction away, even if you store the answer in a `double`. Cast one number before dividing, not the finished result, if you want the decimal part.
+> `7 / 2 + 7 % 2` => 3 + 1 = **4**
+~ integer division = division that throws away the fraction
+~ cast = to turn a value into another type
+?n What is `17 % 5`? | 2 |  | 0 :: 17 − 3 × 5 = 2
+?n What does `(double) 9 / 2` give? | 4.5 |  | 0 :: 9 ÷ 2 = 4.5
+!n What is `(double) (9 / 2)`? | 4 |  | 0 :: (9 − 1) ÷ 2 = 4
+!n After `int x = 5; x *= 3; x -= 4;` what is x? | 11 |  | 0 :: 5 × 3 − 4 = 11
+! Which tests that n is even? | `n % 2 == 0` | `n / 2 == 0` | `n % 2 = 0` | `n == 2` :: Remainder.
+#
+^ I can call methods.
+- **Static**: `Math.abs(x)`, on the class. **Instance**: `s.length()`, on an object.
+- **Signature**: name + parameter types. **Arguments** match in order and type. `void` returns nothing.
+- **Overloaded**: same name, different parameters.
+- To call a method correctly, check three things in its header: whether it is static, which argument types it expects and in what order, and what it returns. An `int` argument may fill a `double` parameter, but not the other way round.
+> `double d = calc(3, 2.0);` => calls the version taking **(int, double)**
+~ argument = the value handed to a method
+~ return type = the kind of value a method gives back
+? `int n = show();` won't compile if `show` is | `void` | static | public | overloaded :: No value.
+? Methods with the same name but different parameter lists are | overloaded | overridden | static | private :: Signature.
+! Instance methods are called on | an object | a class name only | a number | a package :: Dot.
+! The API documentation tells you | what methods do and how to call them | the hidden code | run time | your errors :: Contract.
+! `m(int a, double b)`: which call works? | `m(2, 3)` | `m(2.5, 3)` | `m("2", 3)` | `m(2)` :: int widens to double.
+#
+^ I can use Math and random.
+- `Math.abs`, `Math.pow(b, e)` (double), `Math.sqrt`, `Math.random()`: **0.0 ≤ r < 1.0**.
+- **Range**: `(int)(Math.random() * count) + min`, count = max − min + 1.
+- Parentheses before the cast!
+- `Math.pow` returns `double`.
+- Build a random range in steps: multiply by how many values you want, cast the whole product to `int`, then add the smallest value. For 20 to 30 there are 11 values, so the formula is `(int)(Math.random() * 11) + 20`.
+> 1 to 6 => `(int)(Math.random() * 6) + 1`
+~ Math class = a set of static number methods
+~ inclusive = both ends count
+?n `(int)(Math.random() * 11) + 5` has what largest value? | 15 |  | 0 :: 10 + 5 = 15
+?n How many different values can `(int)(Math.random() * 8) + 3` give? | 8 |  | 0 :: 10 − 3 + 1 = 8
+! `(int) Math.random() * 10` is always | 0 | 1 to 10 | 0 to 9 | 10 :: Casts first.
+! Which gives 20 to 30? | `(int)(Math.random() * 11) + 20` | `(int)(Math.random() * 10) + 20` | `(int)(Math.random() * 30) + 20` | `(int)(Math.random() * 11) + 30` :: 11 values.
+!n What is `Math.pow(2, 3) + Math.sqrt(16)`? | 12 |  | 0 :: 8 + 4 = 12
+#
+^ I can use objects and strings.
+- `new Dog("Rex")` calls a constructor. `null`: no object → **NullPointerException**.
+- **Strings**: immutable; index from 0. `length()`, `substring(a, b)` (not b), `substring(a)`, `indexOf` (−1 if none), `equals`, `compareTo`.
+- `==` compares references.
+- `"a" + 1 + 2` is `"a12"`.
+- Because strings never change, methods such as `substring` return a new string that you must store. The last valid index is `length() - 1`, and `substring(a, b)` always has `b - a` letters.
+> `"computer".substring(3, 6)` => **`"put"`**
+~ immutable = can't be changed once made
+~ object = one instance made from a class
+?n What does `"banana".indexOf("na")` return? | 2 |  | 0 :: 1 + 1 = 2
+?n What is `"hello".substring(1, 4).length()`? | 3 |  | 0 :: 4 − 1 = 3
+! Compare two strings' text with | `a.equals(b)` | `a == b` | `a = b` | `a.compare` :: Contents.
+! `1 + 2 + "x"` is | `"3x"` | `"12x"` | `"x3"` | an error :: Left to right.
+! `"cat".substring(2, 5)` causes | a StringIndexOutOfBoundsException | `"t"` | `""` | `"cat"` :: 5 > 3.
+@ap AP Computer Science A > Unit 2, Selection and iteration | Making choices and repeating steps.
+#
+^ I can write boolean expressions.
+- `== != < > <= >=`; `!`, `&&`, `||` in that order. **Short circuit**.
+- **De Morgan**: `!(a && b)` = `!a || !b`; `!(a || b)` = `!a && !b`.
+- `!(x < 5)` = `x >= 5`.
+- Compare objects with `equals`.
+- Use a truth table when unsure: list every mix of true and false and compare columns. Put the safety test first, as in `i < s.length() && ...`, since short circuiting then prevents a crash.
+> `!(x > 0 && y > 0)` => `x <= 0 || y <= 0`
+~ short circuit = skip the second part when the first decides
+~ De Morgan's laws = how NOT passes into AND and OR
+? `n != 0 && 10 / n > 2` is safe because | the right part is skipped when n is 0 | && runs both | 10/0 is 0 | n is final :: Short circuit.
+? `true || false && false` is | true | false | an error | null :: && first.
+! `!(a || !b)` equals | `!a && b` | `!a || b` | `a && !b` | `!a && !b` :: De Morgan.
+! With x = 7: `x > 5 && x < 7` is | false | true | 7 | error :: Not < 7.
+! x is from 1 to 10 inclusive: | `x >= 1 && x <= 10` | `1 <= x <= 10` | `x > 1 || x < 10` | `x >= 1 || x <= 10` :: Both.
+#
+^ I can use if statements.
+- `if`, `if–else`, **else-if chain: first true wins**. Separate ifs: each checked.
+- `else` pairs with the nearest `if`; use braces.
+- Order matters: most strict first.
+- Nested = &&.
+- In an else-if chain only the first true branch runs, so place the strictest test at the top. With separate `if` statements a change made by the first can make the second true as well, so trace them one at a time.
+> 95 with `if >= 60 "D" else if >= 90 "A"` => **"D"**, wrong order
+~ branch = one path of a choice
+~ nested if = an if inside another
+? In an else-if chain, how many blocks can run at most? | 1 | 2 | all | none ever :: First true.
+? `if (x = 5)` with int x | does not compile | is true | sets x and runs | is false :: Needs boolean.
+!n x = 4: `if (x > 2) x += 3; if (x > 6) x *= 2;` What is x? | 14 |  | 0 :: (4 + 3) × 2 = 14
+!n The same with else: `if (x > 2) x += 3; else if (x > 6) x *= 2;` x = 4 gives | 7 |  | 0 :: 4 + 3 = 7
+! Without braces an `if` controls | only the next statement | all below | indented lines | the method :: One.
+#
+^ I can write loops.
+- `while (cond)`, `for (int i = 0; i < n; i++)`. Infinite if never false; off-by-one.
+- **Patterns**: count, sum, max, digits (`n % 10`, `n / 10`), any/all.
+- `return` leaves at once.
+- To trace a loop, make a table with one column for each variable and write a new row on every pass. Check three moments: before the first pass, a middle pass, and the pass when the condition becomes false.
+> Sum of digits of 507 => 7 + 0 + 5 = **12**
+~ iteration = one pass through a loop
+~ off-by-one error = running once too many or too few
+?n How many times does `for (int i = 3; i <= 12; i += 3)` run? | 4 |  | 0 :: (12 − 3) ÷ 3 + 1 = 4
+?n `int s = 0; for (int i = 1; i <= 4; i++) s += i * i;` What is s? | 30 |  | 0 :: 1 + 4 + 9 + 16 = 30
+!n `int n = 40, c = 0; while (n > 1) { n /= 2; c++; }` What is c? | 5 |  | 0 :: 1 + 1 + 1 + 1 + 1 = 5
+! To find a maximum, start `max` at | the first value | 0 always | −1 | the count :: Negatives.
+! A `while` loop whose condition is false at first runs | 0 times | once | forever | twice :: Test first.
+#
+^ I can write string algorithms.
+- One letter: `s.substring(i, i + 1)`, i < s.length().
+- **Reverse**: build front. **Count** pattern: `indexOf` or windows i ≤ len − k. Palindrome.
+- Build a new string.
+- Compare with `equals`.
+- Most string problems are a loop plus a decision: visit each index, take a piece with `substring`, test it, and count it or add it to a result. The loop limit must leave room for the piece, so stop at `length() - k` for pieces of length k.
+> reverse: `r = s.substring(i, i + 1) + r` => "abc" → **"cba"**
+~ traverse = visit each item in order
+~ accumulator = a variable that builds up a result
+?n A loop looks at every 3-letter piece of a 10-letter string. How many pieces? | 8 |  | 0 :: 10 − 3 + 1 = 8
+? `for (int i = 0; i < s.length(); i += 2) r += s.substring(i, i + 1);` with "planet" gives | "pae" | "lnt" | "planet" | "pln" :: 0, 2, 4.
+! To check pairs of neighbors, loop while | `i < s.length() - 1` | `i <= s.length()` | `i < s.length() + 1` | `i > 0` only :: i + 1 must exist.
+!n How many times does "aa" appear in "aaaa", counting overlaps? | 3 |  | 0 :: 4 − 2 + 1 = 3
+! `r = r + letter` compared with `r = letter + r` | keeps order; the other reverses | is the same | is an error | removes letters :: Side.
+#
+^ I can use nested loops and compare run time.
+- Inner finishes for each outer step: **multiply** counts; triangle: n(n + 1)/2.
+- **Statement execution count**: compare algorithms.
+- Rows outer, columns inner.
+- Inner limit may depend on i.
+- Count the inner loop's passes for each value of the outer variable and add them. If the inner count is always the same you can multiply; if it depends on the outer variable, write out the sum.
+> i 1..3, j 1..i => 1 + 2 + 3 = **6**
+~ nested loop = a loop inside a loop
+~ statement execution count = how often a line runs
+?n Outer runs 5 times, inner 7. How many inner passes in all? | 35 |  | 0 :: 5 × 7 = 35
+?n `for i = 0..3, for j = i..3` (both inclusive). How many passes? | 10 |  | 0 :: 4 + 3 + 2 + 1 = 10
+! Doubling n for a pair of nested loops to n makes the work about | 4 times | 2 times | 8 times | the same :: n².
+! To print a square of stars, a new line goes | after the inner loop | in the inner loop | before all | never :: Row end.
+!n `for (i = 1; i <= 16; i *= 2) for (j = 0; j < 3; j++)`. How many inner passes? | 15 |  | 0 :: 5 × 3 = 15
+@ap AP Computer Science A > Unit 3, Class creation | Design your own types.
+#
+^ I can design with abstraction.
+- **Class** = blueprint: attributes (instance variables) + behaviors (methods). **has-a**.
+- **Encapsulation**: data `private`, methods `public`. Method decomposition.
+- Design before code. **Impact**: privacy, bias, legal, reliability.
+- Start from the nouns and verbs in a description: nouns suggest classes and instance variables, verbs suggest methods. Keeping data private means other code must use your methods, so you can check every change and later alter the inside safely.
+> BankAccount => balance, owner; deposit, withdraw
+~ abstraction = using something without knowing its details
+~ encapsulation = keeping data private behind methods
+? Instance variables should usually be | private | public | static | final strings :: Protect.
+? A Library that keeps a list of Book objects shows | has-a | is-a | overload | recursion :: Composition.
+! Breaking a long method into helpers makes code | easier to test and reuse | slower to read | private only | static :: Decompose.
+! A programmer's duty when software may harm users includes | testing and thinking about effects | hiding bugs | skipping docs | selling data :: Impact.
+! Two objects of one class have | their own instance variables | shared ones | no data | the same address :: Each.
+#
+^ I can write constructors.
+- `public Dog(String n) { name = n; }`: class name, **no return type**. Sets all instance variables.
+- None written → default: 0, `false`, `null`.
+- Copy mutable objects given in.
+- A constructor's job is to leave the object in a complete, valid state. Do not write a type before a field's name inside it, because that creates a new local variable and leaves the real field at its default value.
+> `private int age; public Dog(int a) { int age = a; }` => bug: **local** age, field stays 0
+~ constructor = code that sets up a new object
+~ default constructor = the no-argument one Java adds if you write none
+? Which is a legal constructor for class `Car`? | `public Car(int y)` | `public void Car(int y)` | `public car(int y)` | `Car int(y)` :: No return type.
+? An `int` field never set equals | 0 | null | an error | −1 :: Default.
+! If you write only `Car(int y)`, then `new Car()` | does not compile | makes y 0 | is null | runs default :: Default is gone.
+! A reference field never set is | null | 0 | "" | false :: No object.
+! In `this.name = name;` the plain `name` is | the parameter | the field | a class | a string literal :: Nearest scope.
+#
+^ I can write methods.
+- **Accessor** returns; **mutator** changes. `return` type must match; all paths return.
+- **Parameters**: primitives copied; object references copied, so the object can change.
+- `toString` for printing.
+- Same class can reach other's private data.
+- A method can return only one value, and `return` ends it at once. When an object is passed, the method receives a copy of the address, so calling its mutators affects the caller's object, but assigning a new object to the parameter does not.
+> `public int getAge() { return age; }` => **accessor**
+~ accessor = a method that gives back data
+~ mutator = a method that changes an object's data
+? `void add(int x) { x++; }` called with n = 5 leaves n | 5 | 6 | 0 | null :: Copy.
+? A method that adds to an ArrayList parameter changes | the caller's list | a copy | nothing | the type :: Same object.
+! `int f(int x) { if (x > 0) return 1; }` | does not compile | returns 0 | returns null | runs :: Missing return.
+! `System.out.println(obj)` calls | toString | equals | main | get :: Text form.
+! A mutator's return type is often | void | int always | String | class :: Only changes.
+#
+^ I can use static members.
+- **static**: one shared by the class. `Counter.total`. Static methods can't use instance variables or `this`.
+- Constants: `public static final`.
+- Count objects in the constructor.
+- `main` is static.
+- Ask whether a value belongs to one object or to the whole class. A balance differs for each account, so it is an instance variable; a count of all accounts is shared, so it is static.
+> `count++` in the constructor, 3 `new` => **3**
+~ static variable = one value shared by all objects of a class
+~ class method = one called on the class itself
+?n `static int n = 10;` and each constructor does `n += 2`. After 4 objects, n is | 18 |  | 0 :: 10 + 2 × 4 = 18
+? A static method can directly use | static variables | instance variables | this | any object's fields unnamed :: No object.
+! Call static `max` of class `Tool` by | `Tool.max(3, 4)` | `new max(3, 4)` | `max.Tool(3, 4)` | `this.Tool` :: Class name.
+! If one object changes a static variable, others | see the change | keep the old | crash | copy it :: Shared.
+! Interest rate the same for all accounts is best | static | local | a parameter | private int each :: One.
+#
+^ I can explain scope and access.
+- **Local**: inside its block; **instance**: whole class. Local hides a field of the same name.
+- `private`: this class only. `public`: anywhere.
+- **`this`** = current object; pass it on.
+- Loop variable gone after loop.
+- Java looks for the nearest declaration of a name: first the current block, then the method's parameters, then the class's fields. That is why a parameter with the same name hides the field, and `this.` is needed to reach it.
+> `for (int i …) {} print(i);` => **compile error**
+~ scope = where a name can be used
+~ this = the object whose method is running
+? Outside class `Dog`, `rex.age` with private age | does not compile | is 0 | works | is null :: Access.
+? `this.x = x` is needed when | the parameter has the field's name | x is static | x is a String | never :: Hiding.
+! A variable declared inside an `if` block can be used | only in that block | in the whole method | in the class | anywhere :: Scope.
+! In `boolean older(Dog other) { return age > other.age; }` other.age is | allowed: same class | an error | null | static :: Class access.
+! Parameters have the scope of | their method | the class | the program | main :: Local.
+@ap AP Computer Science A > Unit 4, Data collections | Arrays, lists, grids, files, searching, sorting and recursion.
+#
+^ I can use arrays.
+- `int[] a = new int[5];` zeros; `{1, 2, 3}`; `a.length`; index 0 to length − 1 else **ArrayIndexOutOfBoundsException**.
+- **for-each** `for (int v : a)`: can't change the array's items.
+- Algorithms: sum, max, shift, reverse, duplicates.
+- An array variable holds an address, so `b = a` gives two names for one array rather than a copy. To copy it, make a new array of the same length and copy each item in a loop.
+> Shift every item one place left => `a[i] = a[i + 1]` for i < **length − 1**
+~ array = a fixed-size row of values of one type
+~ enhanced for loop = visits each value without an index
+?n `int[] a = {4, 7, 1, 9};` What is `a[a.length - 1] - a[1]`? | 2 |  | 0 :: 9 − 7 = 2
+? `for (int v : a) v = 0;` | leaves a unchanged | zeros a | crashes | shortens a :: Copies.
+! The last index of an array of length n is | n − 1 | n | n + 1 | 0 :: From 0.
+! `int[] b = a; b[0] = 5;` | also changes a[0] | leaves a | copies all | fails :: Same array.
+! `new String[3]` starts with | null in each place | "" | 0 | "null" text :: References.
+#
+^ I can use ArrayList.
+- `ArrayList<Integer> list = new ArrayList<Integer>();` `size()`, `add(x)`, `add(i, x)`, `get(i)`, `set(i, x)` (returns old), `remove(i)` (returns, shifts).
+- **Removing while looping**: go backward, or don't advance. for-each + remove: ConcurrentModificationException.
+- When you remove index i, everything after it moves left one place. A forward loop that always adds 1 to i therefore skips the item that slid in, which is why looping backward is the usual cure.
+> [5, 5, 2] remove 5s, i++ each time => **skips** one 5
+~ ArrayList = a list that grows and shrinks
+~ autoboxing = Java turning int into Integer by itself
+? [A, B, C, D], `remove(1)` then `get(1)` gives | C | B | D | A :: Shift.
+?n [3, 8, 5]: `add(1, 6)`; what is `get(2)`? | 8 |  | 0 :: 3 + 5 = 8
+! `list.set(0, x)` | replaces item 0 | inserts | removes | doubles :: Same size.
+! The number of items is | `list.size()` | `list.length` | `list.length()` | `list.count` :: Method.
+! Safest loop to remove matches: | from size − 1 down to 0 | for-each | forward always i++ | recursion only :: No skip.
+#
+^ I can use 2D arrays.
+- `int[][] m = new int[rows][cols];` `m[r][c]`; `m.length` rows, `m[0].length` columns.
+- **Row-major**: rows outer; column-major: columns outer.
+- Algorithms: row sums, max, diagonal `m[i][i]`.
+- `for (int[] row : m)`.
+- Say the indexes aloud as row, then column. To process one row keep the first index fixed and vary the second; to process one column do the opposite.
+> 3 × 4 grid => m.length **3**, m[0].length **4**
+~ row-major order = go across each row in turn
+~ 2D array = an array of arrays
+?n `{{1, 2, 3}, {4, 5, 6}}`: what is `m[1][0] + m[0][2]`? | 7 |  | 0 :: 4 + 3 = 7
+?n `new int[5][8]` holds how many ints? | 40 |  | 0 :: 5 × 8 = 40
+! To sum column 2: | `sum += m[r][2]` over r | `sum += m[2][c]` over c | `m[2][2]` | `m.length * 2` :: Row changes.
+! The inner loop limit in row-major is | `m[0].length` | `m.length` | `m.size()` | `m[0][0]` :: Columns.
+! `m[2]` in a 2D array is | a row, itself an array | a column | one number | an error :: Array of arrays.
+#
+^ I can read files and use data sets.
+- `Scanner in = new Scanner(new File("data.txt"));` with `throws IOException`. `hasNext()`, `nextInt()`, `nextLine()`; `split(",")`.
+- **Data**: size, quality, **bias**, privacy. Choose data that can answer the question.
+- Reading a file follows a pattern: open it, loop while there is more, read one piece, convert it if necessary, and store it. Before trusting the result, ask who or what is missing from the data and whether it can really answer your question.
+> `"a,b,c".split(",")` => array of **3**
+~ data set = a collection of related values
+~ sampling bias = data that do not stand for the whole group
+? Read until the file ends with | `while (in.hasNext())` | `while (true)` | `if (in)` | `for each` only :: Test.
+? A phone survey of only gamers about sleep is | biased | complete | random | private :: Sample.
+!n `"4 10 6"` is split on spaces and summed. What total? | 20 |  | 0 :: 4 + 10 + 6 = 20
+! Before sharing data about people, a program should | protect identities | publish names | delete the count | sort it :: Privacy.
+! `Integer.parseInt("42")` gives | the int 42 | "42" | 4 | an array :: Convert.
+#
+^ I can search and sort.
+- **Linear**: any order, up to n. **Binary**: sorted, about log₂n.
+- **Selection**: smallest to front each pass; **insertion**: slide into sorted part (fast if nearly sorted); **merge**: split, merge.
+- −1 if missing.
+- Selection sort always makes about n²/2 comparisons, even on sorted data. Insertion sort does very little work when data are nearly sorted. Merge sort keeps halving and merging, so it wins easily on large lists but needs extra memory.
+> [5, 2, 9, 1] selection, 1 pass => **[1, 2, 9, 5]**
+~ binary search = halve a sorted range each time
+~ insertion sort = place each new item into the sorted front
+? [4, 7, 3, 1] after one insertion pass on index 2 (4, 7 sorted) is | [3, 4, 7, 1] | [1, 3, 4, 7] | [4, 3, 7, 1] | [3, 7, 4, 1] :: Slide.
+?n At most how many looks does binary search need for 1,000 items? | 10 |  | 0 :: 9 + 1 = 10 (2 to the 10 is 1,024)
+! Binary search needs data that are | sorted | unique only | even in number | integers :: Halving.
+! For 1,000,000 random items the fastest is | merge sort | selection | insertion | all same :: n log n.
+! Selection sort on already sorted data | makes the same number of comparisons | stops at once | fails | reverses :: Always scans.
+#
+^ I can trace recursion.
+- **Base case** + **smaller call**. No base: StackOverflowError. Each call has its own variables.
+- Trace down, then back up.
+- Print after the call: reversed order.
+- Any recursion can be a loop. Recursive binary search, merge sort.
+- Trace recursion by writing each call on its own line, stopping at the base case, then filling in the return values from the bottom up. Code after the recursive call runs on the way back, so it happens in reverse order.
+> f(n) = n + f(n − 1), f(0) = 0: f(4) => **10**
+~ recursion = a method calling itself
+~ base case = the input answered with no more calls
+?n `int g(int n) { if (n < 2) return 1; return 2 * g(n - 1); }` What is g(5)? | 16 |  | 0 :: 2 × 2 × 2 × 2 = 16
+?n `int h(int n) { if (n == 0) return 0; return n % 10 + h(n / 10); }` What is h(352)? | 10 |  | 0 :: 3 + 5 + 2 = 10
+! `void p(int n) { if (n > 0) { p(n - 1); print(n); } }` p(3) prints | 123 | 321 | 3 | 111 :: After.
+! Without a base case you get | StackOverflowError | 0 | compile error | an infinite list :: Calls pile up.
+!n `int c(int n) { if (n <= 1) return 1; return c(n - 1) + c(n - 2); }` What is c(4)? | 5 |  | 0 :: 3 + 2 = 5
+@ap AP Computer Science Principles > Big idea 1, Creative development | How people build programs together.
+#
+^ I can explain collaboration.
+- **Different people see different needs and bugs**. Online tools, comments, feedback.
+- **Pair programming**: driver, navigator.
+- Consult users. Credit others.
+- People with different ages, abilities and backgrounds notice needs and mistakes that others miss, so a mixed team usually makes a program that works for more users. Good teams agree on roles, share documents and give specific, kind feedback.
+> Team with users of all ages => finds **more problems**
+~ collaboration = working together on a shared product
+~ pair programming = two people, one types, one reviews
+? A main gain of diverse teams is | fewer blind spots | fewer tests | less talk | secret code :: Perspectives.
+? In pair programming the navigator | reviews and plans | types | waits | sells :: Swap roles.
+! Talking to users before coding helps you | learn what they need | write faster loops | avoid testing | hide data :: Requirements.
+! Using code from a classmate's library requires | giving credit | nothing | deleting it | a password :: Acknowledge.
+! Shared online documents help teams mainly to | see and edit the same version | run faster | encrypt | compress :: Sync.
+#
+^ I can state purpose and function.
+- **Purpose**: the problem or interest it serves. **Function**: what it does.
+- **Input** (touch, text, sound, file), **output**; **event-driven**: runs on events.
+- Program = instructions; code segment = part.
+- Behavior described by how users interact.
+- Exam questions often ask you to tell purpose from function. Purpose answers *why does this exist?* and function answers *what does it do when someone uses it?* The same function can serve several purposes.
+> Step app: help health => **purpose**; counts steps => **function**
+~ event = an action such as a click that starts code
+~ program input = data sent in for processing
+? *To help drivers find parking* is a | purpose | function | input | event :: Why.
+? A mouse click that starts a procedure is an | event | output | iteration | error :: Trigger.
+! A thermostat program's output could be | turning on heat | room temperature | the setting | the user :: Sent out.
+! *It displays a map when tapped* describes | function | purpose | data type | license :: What.
+! Input can come from | users, devices and other programs | users only | screens only | output :: Many.
+#
+^ I can describe the design process.
+- **Investigate, design, prototype, test**: **iterative** (repeat) and **incremental** (small working parts).
+- Requirements, **program specification**; storyboards, flowcharts.
+- **Documentation/comments**: all through.
+- Iterative means you go back and improve what you made; incremental means you build and test one working piece at a time. Real projects do both, and test results or user comments send the team back to an earlier stage.
+> Build login, test, then add chat => **incremental**
+~ iterative = going back and improving again
+~ requirement = something the program must do
+? Going back to redesign after user tests is | iterative | incremental only | failure | compiling :: Repeat.
+? Comments affect how a program runs: | not at all | faster | slower | wrong :: For people.
+! The best time to write documentation is | throughout | only at the end | never | after sale :: Ongoing.
+! A sketch of screens and their links is a | storyboard | compiler | data set | packet :: Layout.
+! Breaking a project into tested parts helps to | find errors early | avoid design | skip users | lower quality :: Small.
+#
+^ I can find and fix errors.
+- **Syntax** (rules), **run-time** (crash), **logic** (wrong answer), **overflow** (number too big).
+- Tools: test cases with **expected results**, boundary values, trace, print, visualizers.
+- Add extra output statements.
+- Fix one at a time.
+- A logic error gives no warning, so you find it only by comparing real output with the output you worked out beforehand. Good test sets include ordinary values, the exact boundary, and values just on either side of it.
+> `IF (age > 18)` for *18 or older* => **logic** error
+~ logic error = runs but does the wrong thing
+~ test case = chosen input with its expected output
+? Dividing by zero while running is a | run-time error | syntax error | logic error | overflow :: Crash.
+? For *score ≥ 60 passes* the best tests include | 59, 60, 61 | 5, 6 | 100 only | −1 only :: Boundary.
+! A missing parenthesis is a | syntax error | logic error | run-time error | overflow :: Rules.
+! A program gives an average that is always half too big. This is a | logic error | syntax error | crash | overflow :: Wrong result.
+! Adding DISPLAY statements while debugging shows | values as the code runs | faster code | hidden files | users :: Trace.
+@ap AP Computer Science Principles > Big idea 2, Data | From bits to meaning.
+#
+^ I can use binary numbers.
+- **Bit** 0/1; **byte** 8. Places 1, 2, 4, 8, 16… n bits: **2ⁿ** values, max 2ⁿ − 1.
+- Same bits may be number, letter, color. Abstraction.
+- **Overflow** (fixed size), **rounding** error (reals).
+- **Analog → digital** by **sampling**.
+- To turn a decimal number into binary, subtract the largest power of two that fits and mark a 1, then repeat with what is left. Computers store some decimals only approximately, which is why tiny rounding errors appear.
+> 1011 => 8 + 2 + 1 = **11**
+~ bit = one binary digit
+~ sampling = measuring an analog signal at set times
+?n What is binary 10110 in decimal? | 22 |  | 0 :: 16 + 4 + 2 = 22
+?n How many values can 6 bits show? | 64 |  | 0 :: 2 × 2 × 2 × 2 × 2 × 2 = 64
+!n What is the largest number in 8 bits? | 255 |  | 0 :: 256 − 1 = 255
+! Decimal 13 in binary is | 1101 | 1011 | 1110 | 1001 :: 8 + 4 + 1.
+! Adding one bit makes the number of values | double | rise by 1 | rise by 2 | triple :: 2ⁿ.
+#
+^ I can compare compression.
+- **Lossless**: exact back (text, code). **Lossy**: smaller, some lost (photos, video).
+- Fewer bits ≠ less information. Depends on repetition.
+- Run-length: AAAA → 4A.
+- Saves space, sending time.
+- Choose lossless when every detail matters, as with text, program files or medical images. Choose lossy when a much smaller file is worth losing detail people hardly notice, as with streaming music or video.
+> Medical scan => **lossless**
+~ lossless = can be perfectly restored
+~ lossy = throws away some detail for a smaller size
+? Which must be lossless? | A bank record file | A vacation video | Streaming music | A web photo :: Exact.
+? Streaming video usually uses | lossy | lossless | none | binary off :: Smaller.
+! Lossy compared with lossless usually gives | smaller files | larger | same | exact copies :: Trade-off.
+! Run-length works poorly on data with | few repeats | many repeats | one color | long runs :: Nothing to shorten.
+!n AAAAABBB becomes 5A3B. How many characters are saved? | 4 |  | 0 :: 8 − 4 = 4
+#
+^ I can use metadata and draw information.
+- **Metadata**: data about data: date, place, author, size. Changing it doesn't change the data.
+- **Correlation ≠ cause**. Need many sources. **Cleaning** makes data uniform (not changing meaning).
+- **Bias** isn't fixed by more data.
+- Size needs parallel systems.
+- Two things that change together may share a hidden cause, so correlation alone never proves that one causes the other. Collecting more data does not cure bias if it is collected in the same unfair way.
+> Photo's time and GPS => **metadata**
+~ metadata = data that describe other data
+~ cleaning data = making values consistent
+? From a video's metadata one could find | its length and upload date | what people think | the plot | the lighting :: About.
+? Turning *N.Y., NY, New York* all into *NY* is | cleaning | compression | encryption | sampling :: Uniform.
+! Ice cream sales and drownings rise together. This shows | correlation | cause | bias in ice | an error :: Heat.
+! More data from the same biased source | stays biased | becomes fair | is metadata | is lossless :: Collection.
+! Deleting a photo's location tag | leaves the picture the same | blurs it | deletes it | compresses it :: Separate.
+#
+^ I can process data with programs.
+- **Transform, filter, combine, visualize**; spreadsheets, search, sort.
+- Patterns, trends, outliers. Iterative.
+- Programs turn data into knowledge in repeated steps: filter out what you do not need, change values into one form, combine sources, then draw a chart and look for patterns. Each finding often raises a new question.
+> Keep only rows with city = "Rome" => **filter**
+~ filter = keep items that meet a condition
+~ trend = a general direction in data
+? Doubling every number in a list is a | transformation | filter | combination | deletion :: Each.
+? Adding all rainfall values into one total | combines | filters | sorts | encrypts :: Reduce.
+! To see change over time choose a | line graph | pie chart | word cloud | list :: Trend.
+! Joining bus data with weather data can | reveal new information | lose both | break privacy always | compress :: Combine.
+! Big data may need parallel systems since one computer | lacks time or memory | has no screen | is analog | is lossy :: Scale.
+@ap AP Computer Science Principles > Big idea 3, Algorithms and programming | The largest part of the exam: reading and writing code in the reference language.
+#
+^ I can use variables and lists.
+- `a ← 5`. **Lists start at 1**: `aList[1]`. `APPEND`, `INSERT(list, i, v)`, `REMOVE(list, i)`, `LENGTH`.
+- `MOD`. Strings: concatenate, substring.
+- Data abstraction: one name, many values; less complex, easy to change.
+- `FOR EACH item IN list`.
+- Remember that the exam's lists begin at index 1. Inserting moves later items right and removing moves them left, so rewrite the whole list after each command when you trace. Using index 0 or one past the end is an error that stops the program.
+> [3, 7, 9], INSERT(list, 2, 5) => **[3, 5, 7, 9]**
+~ list = an ordered collection under one name
+~ data abstraction = naming a collection without its details
+?n a ← 4, b ← a, a ← a + 3. What is a + b? | 11 |  | 0 :: 7 + 4 = 11
+?n list ← [10, 20, 30, 40]; REMOVE(list, 2). What is list[2]? | 30 |  | 0 :: 10 + 20 = 30
+!n What is 23 MOD 6? | 5 |  | 0 :: 23 − 3 × 6 = 5
+! In the exam language, the first list index is | 1 | 0 | −1 | any :: Unlike many languages.
+! Using a list `scores` rather than score1, score2, … | handles any number of scores | is slower to write | stores one | needs no loop ever :: Abstraction.
+#
+^ I can use conditionals and booleans.
+- `=, ≠, >, <, ≥, ≤`; NOT, AND, OR. `IF (…) {…} ELSE {…}`; nested.
+- Same logic many ways.
+- Work from the inside brackets outward. For an age and height rule, test a person who passes both, one who fails each, and one who fails both; those four cases show whether AND or OR is correct.
+> x = 7: `(x > 5) AND (NOT (x = 7))` => **false**
+~ Boolean = true or false
+~ selection = choosing which code runs
+? `NOT (a OR b)` is the same as | (NOT a) AND (NOT b) | (NOT a) OR (NOT b) | a AND b | NOT a OR b :: De Morgan.
+? Ride rule: age ≥ 10 and height ≥ 48. A 9-year-old at 50 | can't ride | can ride | needs OR | is an error :: Both.
+! `IF (x > 0) {IF (x < 10) {A}} ELSE {B}` with x = 20 | does nothing | A | B | both :: Outer true, inner false.
+! `(x = 3) OR (x ≠ 3)` is | always true | always false | an error | 3 :: Covers all.
+! Two separate IFs instead of IF–ELSE may | both run | never run | be faster always | not compile :: Independent.
+#
+^ I can use iteration.
+- `REPEAT n TIMES`, `REPEAT UNTIL (cond)`: stops when **true**; may run 0 times or forever.
+- **Sequencing, selection, iteration** make any algorithm.
+- Robot: MOVE_FORWARD, ROTATE_LEFT, CAN_MOVE.
+- REPEAT UNTIL checks before each pass and stops when the condition becomes true, which is the opposite of a while loop. If the variable can jump past the target, as when counting by 2 toward 10 from 1, the loop never ends.
+> i ← 1; REPEAT UNTIL (i > 4) {i ← i + 1} => i **5**
+~ iteration = repeating steps
+~ infinite loop = one that never ends
+?n s ← 0; REPEAT 5 TIMES {s ← s + 3}. What is s? | 15 |  | 0 :: 5 × 3 = 15
+?n n ← 1; REPEAT UNTIL (n ≥ 50) {n ← n * 2}. What is n? | 64 |  | 0 :: 2 × 32 = 64
+! `REPEAT UNTIL (x = 10)` starting at x = 1 adding 2 each time | never ends | runs 5 times | runs 10 times | runs once :: 1, 3, 5, 7, 9, 11.
+! REPEAT UNTIL a condition already true runs | 0 times | once | forever | twice :: Checks first.
+! Robot: REPEAT 4 TIMES {MOVE_FORWARD(), ROTATE_RIGHT()} ends | where it began | 4 squares ahead | behind | off grid always :: Square.
+#
+^ I can use procedures and abstraction.
+- `PROCEDURE name(p1, p2) {… RETURN(x)}`. **Parameters** vs. **arguments**.
+- **Procedural abstraction**: use by name; reuse; change inside without changing calls. **Modularity**.
+- A procedure lets you think about what a step does and ignore how it works. Parameters make it general, so one procedure can serve many inputs, and a repair made inside it fixes every place that calls it.
+> f(x) {RETURN(x * x)}: f(3) + f(4) => **25**
+~ procedure = a named group of instructions
+~ API = the description of how to use a library
+?n PROCEDURE g(a, b) {RETURN(a − 2 * b)}. What is g(10, 3)? | 4 |  | 0 :: 10 − 2 × 3 = 4
+? Adding a parameter to a procedure makes it | more general | shorter always | private | faster :: Reuse.
+! Code after RETURN in a procedure | does not run | runs twice | runs first | is a comment :: Leaves.
+! A programmer can use a library procedure knowing only | its name, inputs and result | its code | its author | its speed :: Abstraction.
+! Replacing 5 copied blocks by one procedure helps since | fixes are made in one place | code is longer | it hides bugs | lists shrink :: Maintain.
+#
+^ I can judge searching and efficiency.
+- **Linear** vs. **binary** (sorted; halves). **Reasonable** time: polynomial (n, n²); **unreasonable**: exponential (2ⁿ), factorial.
+- **Heuristic**: good enough, not sure to be best.
+- Different algorithms, same problem.
+- Judge an algorithm by how its number of steps grows. Doubling the data doubles the work of a linear search but adds only one step to a binary search. Exponential growth soon becomes impossible even for the fastest computers.
+> 1,000 sorted => ≤ **10** checks
+~ heuristic = a quick way to a good-enough answer
+~ reasonable time = steps grow like a polynomial
+?n Up to how many checks does linear search need for 500 items? | 500 |  | 0 :: 500 × 1 = 500
+?n Up to how many does binary search need for 60 sorted items? | 6 |  | 0 :: 5 + 1 = 6 (2 to the 6 is 64)
+! Trying every route among 30 cities is | unreasonable time | linear | binary | reasonable :: Factorial.
+! A heuristic is used when | an exact answer takes too long | data are sorted | n is 2 | never :: Approximate.
+! An algorithm with 2ⁿ steps goes from n = 10 to 11. Steps | double | rise by 1 | rise by 2 | triple :: Exponential.
+#
+^ I can explain simulation and undecidable problems.
+- **Simulation**: simplified model; cheap, safe, fast; leaves things out: **bias, assumptions**. RANDOM(a, b) inclusive.
+- **Undecidable**: no algorithm is right for all inputs: **halting problem**.
+- Decision vs. optimization problem.
+- A simulation is only as good as its assumptions, so always ask what was left out and how that might change the result. Undecidable does not mean slow: it means no single program could ever answer correctly for every possible input.
+> Coin: RANDOM(0, 1) => 1 = heads
+~ simulation = a program that imitates a real thing
+~ undecidable problem = one that no algorithm can always solve
+? RANDOM(1, 20) ≤ 5 is true about what percent of the time? | 25% | 5% | 20% | 50% :: 5 of 20.
+? A traffic simulation leaves out rain. The result may be | less accurate in rain | exact | illegal | undecidable :: Simplify.
+! Best reason to simulate a plane crash: | real tests are costly and dangerous | it is exact | it needs no data | it is slower :: Safe.
+! The halting problem asks if a program will | stop or run forever | be fast | be short | use lists :: Turing.
+! *What is the shortest path?* is an | optimization problem | undecidable one | error | event :: Best.
+@ap AP Computer Science Principles > Big idea 4, Computer systems and networks | How computers link up and share work.
+#
+^ I can explain how the internet works.
+- **Computing device → system → network**. Internet: network of networks, **open protocols**.
+- **Web ≠ internet**: pages by HTTP over the internet.
+- **Bandwidth**: max bits per second. Path, routing.
+- The internet is the network itself; the Web is one service that uses it, like email or video calls. Bandwidth is usually given in bits per second while files are given in bytes, so multiply bytes by 8 before dividing.
+> Email works with no browser => **internet**, not the web
+~ bandwidth = the most data a connection can send per second
+~ World Wide Web = linked pages reached over the internet
+? The Web is | a system of linked pages using the internet | the same as the internet | a cable | a browser :: HTTP.
+?n A 40-megabit file is sent at 8 megabits per second. How many seconds? | 5 | s | 0 :: 40 ÷ 8 = 5
+! Open standards let | devices from any maker connect | one firm control all | only phones work | data shrink :: Agreed.
+! Scalability means | growing to meet more demand | being small | being secure | fixed size :: Growth.
+! Routing is | finding a path for data | making files small | naming sites | hiding data :: Path.
+#
+^ I can explain packets and protocols.
+- **Packets**: chunk + metadata (from, to, order). May take different paths, arrive **out of order**.
+- **IP** addresses; **TCP** reliable, in order; **UDP** fast, may lose; **HTTP** web.
+- **DNS** names → addresses.
+- A message is cut into packets that each carry the address they are going to and their place in the order. Routers pass each along by whatever path is open, and the receiver puts them back in order.
+> Live game => **UDP**; web page => TCP
+~ packet = a small piece of data with addressing information
+~ protocol = agreed rules for communicating
+? Packets of one message | can take different routes | must stay together | arrive in order always | have no address :: Dynamic.
+? A missing packet is asked for again by | TCP | UDP | DNS | HTTP only :: Reliable.
+! DNS changes | names into IP addresses | pages into text | bits into bytes | HTTP to HTTPS :: Lookup.
+! Packet metadata includes | source, destination and order | the user's mood | screen size | passwords always :: Header.
+! A video call prefers UDP because | speed matters more than a few lost bits | it is secret | it is ordered | it needs DNS :: Real time.
+#
+^ I can explain fault tolerance.
+- **Redundancy**: several paths; if one fails others work. Costs more.
+- Count how many links must fail to cut A from B.
+- To judge fault tolerance on a diagram, find every separate route between two devices. The connection survives as long as at least one route is left, so ask what is the smallest number of links whose loss cuts them off.
+> A–B–D and A–C–D => **2** paths
+~ fault tolerant = able to keep working when parts fail
+~ redundancy = extra parts as backup
+? A–B, B–C, C–A. If A–B breaks, A can reach B | through C | not at all | by DNS | only by TCP :: Other path.
+? A network where all go through one hub is | not fault tolerant if the hub fails | fully redundant | fastest | undecidable :: Single point.
+!n A has links to B, C and D only. At least how many links must fail to cut A off? | 3 |  | 0 :: 1 + 1 + 1 = 3
+! A drawback of redundancy is | cost | less reliability | fewer routes | slower names :: Extra parts.
+! When a router fails, packets | are sent another way | wait forever | change address | turn to UDP :: Reroute.
+#
+^ I can compare parallel and distributed computing.
+- **Sequential**: one after another. **Parallel**: at once; **time = longest processor**; plus any sequential part.
+- **Speedup** = sequential/parallel. Limited by sequential part.
+- Tasks that depend must wait.
+- With parallel tasks the job is finished only when the busiest processor is finished, so share the work as evenly as possible. Any part that must run in sequence is added on and limits how much speed you can ever gain.
+> 40, 30, 50 s on 2 cores => best **70 s** vs. 120
+~ speedup = sequential time divided by parallel time
+~ distributed computing = many devices share one job
+?n Tasks take 60, 40 and 20 s. What is the best time on 2 equal processors? | 60 | s | 0 :: 40 + 20 = 60
+?n That job takes 120 s in sequence. What is the speedup? | 2 |  | 0 :: 120 ÷ 60 = 2
+!n 10 s must be sequential and 80 s splits evenly over 4 cores. What is the total time? | 30 | s | 0 :: 10 + 80 ÷ 4 = 30
+! Adding more processors helps less and less because of | the sequential part | heat only | DNS | storage :: Limit.
+! Distributed computing lets us solve problems that | are too big for one computer | are undecidable | have no data | need no network :: Scale.
+@ap AP Computer Science Principles > Big idea 5, Impact of computing | What computing does to people, good and bad.
+#
+^ I can weigh benefits and harms.
+- One effect can be **both** good and bad. **Unintended** uses and effects.
+- Can't foresee all; must consider.
+- A strong exam answer names one specific benefit, one specific harm, and who feels each. Creators cannot foresee every use, but they are expected to think about likely misuse and respond when harm appears.
+> Phone GPS helps rescue => also allows **tracking**
+~ computing innovation = something new that needs a program to work
+~ unintended effect = a result not planned
+? Targeted ads are good for shops but harm | privacy | speed | packets | storage :: Both.
+? A creator who can't foresee every use should | still think about possible misuse | stop creating | ignore it | blame users :: Responsible.
+! A web built for scientists now sells shoes. This is | an unintended use | an error | a virus | a bug :: Beyond purpose.
+! Which is a computing innovation? | A self-driving car | A steel bridge | A bicycle | Paper maps :: Program.
+! Machine learning in medicine helps find disease but may | copy bias in data | need no data | never err | use no power :: Both.
+#
+^ I can explain the digital divide and bias.
+- **Digital divide**: unequal access by income, place, age, education. Affected by people and governments.
+- **Bias** in data or by designers; at **all levels**. Check and test.
+- Access depends on money, location, age, disability and language, not only on wanting a device. Programs that learn from past data can repeat past unfairness, so teams need varied data and must check results for different groups.
+> Homework only online => harms those **without internet**
+~ digital divide = unequal access to computing and the internet
+~ algorithmic bias = unfair results from data or design
+? Which narrows the digital divide? | Free library internet | Costlier phones | Online-only services | Fewer languages :: Access.
+? A face tool trained on few dark-skinned faces will likely | work worse for them | be fair | be faster | refuse all :: Data.
+! Bias can enter a program | in data, design or use | only by accident | never | in hardware only :: All.
+! To reduce bias, teams should | test with varied people | hide results | use one source | skip testing :: Review.
+! The digital divide exists | between and within countries | only between countries | only in cities | no longer :: Everywhere.
+#
+^ I can explain crowdsourcing.
+- **Crowdsourcing**: input from many online: Wikipedia, funding. **Citizen science**: public collects data.
+- Wide reach, low cost; quality varies.
+- Asking thousands of people gives reach no single team could manage, but the quality varies. Projects improve trust by having several people do the same task and comparing answers, and by letting experts check samples.
+> Bird counts by app users => **citizen science**
+~ crowdsourcing = getting help or ideas from many people online
+~ citizen science = research helped by the public
+? A concern with crowdsourced data is | uneven quality | too few people | high price | no reach :: Verify.
+? Raising money from many small online gifts is | crowdfunding | phishing | routing | licensing :: Crowd.
+! Citizen science is useful when | data are needed from many places | one lab is enough | it must be secret | no internet exists :: Spread.
+! Volunteers sorting galaxy photos help since humans | spot patterns at scale | are free of error | are faster than light | own telescopes :: Many eyes.
+! Checking several volunteers' answers against each other | raises reliability | wastes data | is illegal | hides bias :: Agree.
+#
+^ I can apply law and ethics.
+- Digital work is **intellectual property**. **Creative Commons**, **open source**, **open access**; public domain.
+- Using without permission: plagiarism, illegal. Cite.
+- Laws differ by place; legal ≠ ethical.
+- Whatever you write, draw or code belongs to you as soon as it exists, so other people's online work needs permission or a license. Creative Commons and open-source licenses state clearly what others may do.
+> Photo under CC BY => use with **credit**
+~ Creative Commons = licenses that let others share or reuse
+~ open source = code anyone may see and change
+? Music you find online is by default | owned by its maker | free | public domain | open source :: Copyright.
+? Open source programs let users | read and change the code | only run it | sell the name | hide it :: Access.
+! Which could be legal but raises ethical concerns? | Collecting location without clear notice where allowed | Citing a source | Making a backup | Fixing a bug :: Ethics.
+! Public domain works | may be used by anyone | need payment | are secret | are illegal :: No owner.
+! CC licenses exist so that creators can | grant some rights clearly | lose all rights | stop copying | encrypt :: Choose.
+#
+^ I can compute safely.
+- **PII**: name, address, SSN, biometrics; combined pieces reveal much. Hard to remove online.
+- **Strong passwords, MFA, updates, antivirus, permissions**. **Encryption**: symmetric (1 key), **public key** (2). Certificates.
+- Threats: **phishing, keylogging, rogue access point, malware**.
+- Public key encryption solves the problem of sharing a secret: anyone can lock a message with your public key, but only your private key opens it. Multifactor login helps because a thief who learns your password still lacks the second item.
+> Text code + password => **multifactor**
+~ PII = information that identifies a person
+~ phishing = tricking people into giving information
+? In public key encryption the sender uses the receiver's | public key | private key | password | PIN :: Only private opens.
+? A program that records typing is | a keylogger | a firewall | a cookie | a router :: Steals.
+! A fake free Wi-Fi point that reads traffic is | a rogue access point | a VPN | a DNS | a certificate :: Intercept.
+! Multifactor means proof from | at least two kinds | two passwords | two emails | one device :: Know, have, are.
+! Small bits of posted data are risky since they can be | joined to build a profile | lost | compressed | slow :: Aggregate.
+@ap AP Cybersecurity > Unit 1, Introduction to security | Spot tricks and protect yourself.
+#
+^ I can recognize social engineering.
+- Attacks on **people**: get secrets (elicitation), clicks or downloads. **Phishing** email, **smishing** text, **vishing** voice, **spear phishing** targeted, tailgating, pretexting, baiting.
+- **Tactics**: **authority, urgency, intimidation, scarcity, familiarity, consensus**.
+- Clues: odd sender, links, spelling, unexpected request.
+- Stop, verify by another channel, report.
+- Attackers create strong feelings so that you act before you think. Any message that mixes urgency with a request for money, a code or a password deserves a pause and a check through a phone number or site you already know.
+> "CEO: buy gift cards in 10 min!" => **authority + urgency**
+~ social engineering = tricking people into helping an attack
+~ pretexting = inventing a false story to gain trust
+? A text claiming your parcel is stuck, with a link, is | smishing | vishing | tailgating | hashing :: SMS.
+? Best response to a surprise email from your bank: | go to the bank's site yourself | click to check | reply with details | forward to friends :: Own route.
+! *Only 2 spots left!* uses | scarcity | authority | familiarity | intimidation :: Rare.
+! Spear phishing differs since it | uses details about a chosen person | is by phone | is random | has no link :: Targeted.
+! After clicking a bad link at work you should | report it at once | hide it | wait a week | delete email only :: Fast help.
+#
+^ I can judge suspicious logins.
+- **Signs**: new place, odd hour, new device, many failures, **impossible travel**.
+- Protect: **unique long passphrase**, password manager, **MFA**.
+- If it wasn't you: change password from a safe device, sign out all, check recovery info.
+- Never approve MFA prompts you didn't start.
+- One odd sign may be innocent, such as a login while you travel. Several together, like a new device, a strange country and a changed recovery email, mean the account is probably taken and you should act at once.
+> Paris 9:00, Tokyo 9:30 => **impossible travel**
+~ multifactor authentication = proving identity in two or more kinds of ways
+~ password manager = an app that makes and keeps strong passwords
+? You get an MFA code you did not ask for. Likely | someone has your password | a gift | an update | nothing :: Change it.
+? Strongest password: | `river-Lamp-tundra-94-violin` | `Password1!` | `qwerty123` | your birthday :: Long, random.
+! Reusing one password is risky as | one leak opens many accounts | it is long | it slows login | sites share DNS :: Stuffing.
+! Repeated MFA prompts hoping you tap yes are called | MFA fatigue | hashing | VPN | baiting :: Deny.
+! The alert email's safest use is to | open the site yourself and check activity | click its link | ignore | reply :: Could be phishing.
+#
+^ I can use public networks safely.
+- **Risks**: eavesdropping, **evil twin** (fake same name), on-path.
+- Use **HTTPS**, **VPN**, phone data for banking; turn off auto-join and sharing.
+- Ask staff for the network name.
+- HTTPS padlock ≠ honest site.
+- On open Wi-Fi others nearby can capture traffic, and anyone can name a network after the café you are in. Encryption protects what you send, but it does not prove that the site or network is run by honest people.
+> Two "Cafe_WiFi" => one may be an **evil twin**
+~ evil twin = a fake access point that copies a real name
+~ VPN = an encrypted tunnel through a network
+? A VPN protects data mainly | between you and the VPN server | after the website gets it | on your screen | from phishing :: Tunnel.
+? A padlock in the browser means | the connection is encrypted | the site is honest | no malware | a government site :: Only transit.
+! Best for checking your bank at an airport: | mobile data | open Wi-Fi | a shared kiosk | any network with a name :: Private.
+! Turning off auto-join stops your phone from | connecting to look-alikes by itself | calling | charging | updating :: Name match.
+! A person capturing open Wi-Fi traffic is | sniffing | phishing | tailgating | patching :: Eavesdrop.
+#
+^ I can explain AI in attack and defense.
+- **Attackers**: fluent phishing, **deepfake** voice and video, faster password guessing and malware changes.
+- **Defenders**: spot odd patterns, sort alerts, scan code.
+- AI is probabilistic: **false positives/negatives**; don't paste secrets.
+- Verify by a known phone number; family code word.
+- AI changes speed and scale more than the basic trick: a cloned voice still relies on trust and hurry. Defenders use AI to find unusual behavior in millions of events, and people then decide which alerts are real.
+> Boss's voice asks for wire => **call back** on known number
+~ deepfake = AI-made audio or video that imitates a real person
+~ anomaly detection = finding behavior unlike the usual
+? AI makes phishing harder to spot because messages have | few language errors | more pictures | no links | longer names :: Fluent.
+? AI defense tools can flag | logins unlike a user's habit | all attacks perfectly | nothing new | only spam :: Anomaly.
+! Putting company secrets into a public AI tool risks | leaking them | speeding work safely | MFA | encryption :: Data leaves.
+! Best defense against a deepfake call: | check through a second channel | listen harder | ask age | hang on :: Verify.
+! An AI alert is best treated as | a lead for people to check | proof | noise | a fix :: Probability.
+@ap AP Cybersecurity > Unit 2, Securing spaces | The basic ideas of security, applied first to doors and buildings.
+#
+^ I can use cyber foundations and risk.
+- **CIA**: **confidentiality, integrity, availability**. **Asset, threat, vulnerability**; **risk = likelihood × impact**.
+- **Adversaries**: script kiddies, hacktivists, insiders, criminals, nation-states. Phases of attack.
+- **Controls**: **managerial, technical, physical**; **preventative, detective, corrective**…
+- Respond: **avoid, transfer, mitigate, accept**. **Defense in depth**.
+- Describe a risk by naming the asset, the threat and the weakness it could use, then rate likelihood and impact. Preventative controls stop an attack, detective ones notice it, corrective ones repair the damage, and good plans use all three.
+> Ransomware locks files => **availability**
+~ vulnerability = a weakness that can be used
+~ defense in depth = several layers of protection
+? A student changes grades in the system: which is broken? | Integrity | Availability | Confidentiality only | Risk :: Altered.
+? Buying cyber insurance is a way to | transfer risk | avoid | accept | ignore :: Shift.
+! A camera that records break-ins is a ___ control. | physical, detective | technical, corrective | managerial, preventative | physical, corrective :: Finds.
+! Highest risk: | likely and severe | rare and mild | likely and trivial | impossible and severe :: Both.
+! A required training policy is | managerial | technical | physical | corrective :: Rules.
+#
+^ I can find physical vulnerabilities.
+- **Tailgating/piggybacking**, unlocked doors, **shoulder surfing**, **dumpster diving**, card cloning, open ports, unattended devices, bad lighting.
+- Power, fire, water too.
+- Judge likelihood × impact.
+- Physical access beats many digital controls.
+- Look at a building as an attacker would: which doors stay open, what can be read from outside, what is thrown away, and which screens are left unlocked. Someone who reaches a device can often bypass its software protection.
+> Sticky note password => **shoulder surfing** risk
+~ tailgating = following someone through a secure door
+~ dumpster diving = searching trash for information
+? Someone with full hands asks you to hold the badge door. This may be | piggybacking | phishing | sniffing | patching :: Politeness.
+? Best stop for dumpster diving: | shred papers | lock screens | cameras in hall | longer passwords :: Destroy.
+! A server room door propped open is a high risk since | critical systems can be reached | air flows | it is noisy | staff are lazy :: Impact.
+! Reading a PIN over a person's shoulder is | shoulder surfing | vishing | cloning | baiting :: Look.
+! An unattended unlocked laptop mainly threatens | confidentiality and integrity | lighting | power | the door :: Access.
+#
+^ I can protect spaces.
+- **Fences, bollards, lights, guards, locks, badge readers, access vestibule (mantrap)**, cable locks, port locks, screen filters.
+- **Policies**: visitors, clean desk, lock screens.
+- **Layers** from outside in; most critical deepest.
+- UPS, generator, fire suppression.
+- Layers matter because every single control can fail. A fence slows someone, a lock stops many, a camera records, and a guard responds; the most valuable equipment should sit behind the largest number of layers.
+> One door opens only after the other shuts => **vestibule**
+~ access control vestibule = two doors that admit one person at a time
+~ clean desk policy = no sensitive papers left out
+? Bollards stop | vehicles | hackers | visitors on foot | noise :: Posts.
+? To end tailgating at a data center, choose | an access vestibule | a poster | a brighter light | a fence :: One at a time.
+! Backup power protects | availability | confidentiality | integrity of badges | policy :: Keep on.
+! A visitor log and escort rule is | a managerial control | technical | corrective | useless :: Policy.
+! The most critical room belongs | inside several layers | by the entrance | in the lobby | outdoors :: Depth.
+#
+^ I can detect physical attacks.
+- **Cameras, motion, glass, door sensors, guards, badge logs, alarms**.
+- Judge: coverage, cost, speed, **false alarms**.
+- Logs: odd hours, one badge in two places, many denials.
+- Choose sensors by weighing coverage, cost, speed and false alarms. A sensor that cries wolf every night will soon be ignored, so combining two kinds and adjusting their settings is often better than adding more of one.
+> Badge in at 2 a.m., owner on leave => **investigate**
+~ detective control = one that notices an attack
+~ false positive = an alarm with no real threat
+? A motion sensor set off by a cat is | a false positive | a false negative | an exploit | an IoC :: No threat.
+? One badge used at two sites 5 minutes apart suggests | a cloned badge | a fast worker | a broken clock only | nothing :: Impossible.
+! Missing a real break-in is a | false negative | false positive | true positive | control :: Worst.
+! Cameras alone, unwatched, mostly help | after the event | stop entry | open doors | cut cost to 0 :: Record.
+! To cut false alarms without losing much safety, one might | tune sensitivity and combine sensors | turn it off | add noise | remove logs :: Balance.
+@ap AP Cybersecurity > Unit 3, Securing networks | Keep traffic safe between devices.
+#
+^ I can describe network attacks.
+- **ARP poisoning → on-path**: intercept two sides. **MAC flooding** makes a switch broadcast → sniffing. **DNS poisoning** → fake site. **Smurf/DoS, DDoS**: overload.
+- **Rogue access point, evil twin, jamming**; open ports on walls. Lateral movement.
+- Scanners list known weaknesses.
+- Rate high, moderate, low.
+- Match the attack to the thing it abuses: ARP poisoning abuses local address tables, DNS poisoning abuses name lookups, MAC flooding fills a switch's memory, and a denial of service simply uses up the target's capacity.
+> Right address typed, wrong site shown => **DNS poisoning**
+~ denial of service = making a system unavailable
+~ on-path attack = secretly sitting between two parties
+? A flood of pings to one server is a | DoS attack | phishing | password attack | SQL attack :: Availability.
+? MAC flooding aims to make a switch act like | a hub, sending frames to all | a firewall | a server | a router with VPN :: Eavesdrop.
+! ARP links | IP addresses to MAC addresses | names to IPs | users to passwords | ports to apps :: Local.
+! Attackers who move from one device to others do | lateral movement | hashing | segmentation | backups :: Spread.
+! A worker's personal router plugged into a wall port is | a rogue access point | a VLAN | an IDS | a DMZ :: Unapproved.
+#
+^ I can segment networks.
+- **Subnets, VLANs, firewall zones**: limit spread, set rules by need. **DMZ** (screened subnet) for public servers. Guest Wi-Fi apart. **Air gap**.
+- **Port security** limits MACs per switch port.
+- Group devices by what they do and how much they need protecting, then allow only the traffic each group needs. If a visitor's phone or a smart camera is taken over, the attacker still cannot reach payroll.
+> Lobby TV hacked, payroll safe => **segmentation**
+~ network segmentation = splitting a network into separated parts
+~ screened subnet = a zone for servers the public can reach
+? Best place for a public web server: | the screened subnet | the payroll VLAN | an air gap | guest Wi-Fi :: Between.
+? A VLAN separates devices | logically on the same switches | by cutting cables | by password | by color :: Virtual.
+! Segmentation chiefly limits | how far an attacker can go | internet speed | staff | encryption :: Contain.
+! Port security helps stop | MAC flooding | phishing | shoulder surfing | SQL injection :: Address limit.
+! Smart cameras should be | on their own segment | with servers | public | on admin laptops :: Weak devices.
+#
+^ I can set up firewalls.
+- **ACL rules, in order, first match**; end with **deny all**. Stateless (headers) vs. **stateful** (tracks sessions) vs. **next-gen** (looks inside).
+- By source, destination, port, protocol. 22 SSH, 53 DNS, 80 HTTP, **443 HTTPS**.
+- At each internet entry and between segments.
+- Read firewall rules from the top and stop at the first one that matches, because later rules are never reached. A specific deny must therefore come before a general allow, and a final deny-all catches everything not listed.
+> 1 deny 10.0.0.5; 2 allow any → 443 => 10.0.0.5 is **blocked**
+~ access control list = the ordered rules a firewall follows
+~ implicit deny = block whatever no rule allows
+? Rules: 1 allow any to port 80; 2 deny 10.1.1.9. Traffic from 10.1.1.9 to port 80 is | allowed | denied | logged only | split :: First match.
+? A stateful firewall can | allow replies to requests from inside | read encrypted text | cure malware | make VLANs :: Sessions.
+! To let staff browse secure sites, allow outbound port | 443 | 22 | 25 | 3389 :: HTTPS.
+! The last rule should usually be | deny all | allow all | allow 80 | log off :: Default.
+! Blocking inbound SSH means blocking port | 22 | 443 | 53 | 80 :: SSH.
+#
+^ I can use secure protocols and wireless.
+- **HTTPS not HTTP, SSH not Telnet, SFTP not FTP**. VPN policy.
+- **Wi-Fi**: **WPA3** (or WPA2-AES), not WEP; change defaults; limit signal; MAC filter and hidden SSID: weak extras; enterprise logins.
+- Router, switch policies: firmware.
+- Old protocols such as Telnet, FTP and HTTP send everything in readable form. For wireless, strong encryption is what protects you; hiding the name, filtering addresses and lowering power only make an attack slightly less convenient.
+> Choose WEP, WPA2, WPA3 => **WPA3**
+~ WPA3 = the newest common Wi-Fi security standard
+~ SSH = encrypted remote command line access
+? Remote control of a server should use | SSH | Telnet | HTTP | FTP :: Encrypted.
+? Hiding a network's name is | weak protection alone | full security | encryption | MFA :: Still found.
+! MAC filtering can be beaten since addresses | can be copied | are secret | change daily | are encrypted :: Spoof.
+! Lowering signal power so Wi-Fi stays indoors reduces | outsiders' chance to connect | speed to 0 | encryption | passwords :: Range.
+! First step with a new router: | change the default admin password | hide it | turn off WPA | share the key :: Known defaults.
+#
+^ I can detect network attacks.
+- **NIDS** detects, alerts; **NIPS** also blocks. **SIEM** gathers logs. **Signature** (known), **anomaly** (new; more false positives), hybrid.
+- AI gives probability; choose threshold.
+- **Signs**: ICMP surge → smurf; many new MACs → flooding; changed ARP; look-alike Wi-Fi.
+- Speed, cost, false rates.
+- Signature systems recognize known attacks with few false alarms but miss new ones. Anomaly systems learn what normal looks like, so they can catch new attacks but also flag harmless changes. Many organizations use both.
+> Never-seen attack => **anomaly**-based
+~ intrusion detection system = watches traffic and warns
+~ indicator of compromise = evidence that an attack happened
+? A device that can block traffic itself is | an IPS | an IDS | a log | a hub :: Prevent.
+? Lowering the alert threshold gives | more alerts, more false positives | fewer alerts | no change | no attacks :: Trade-off.
+! Signature detection misses | new attacks | known malware | old worms | listed patterns :: No match.
+! A sudden rise in ICMP requests points to | a smurf attack | phishing | tailgating | a backup :: Ping flood.
+! Large uploads to an unknown address at night may be | data theft | DNS lookup | patching | printing :: Exfiltration.
+@ap AP Cybersecurity > Unit 4, Securing devices | Protect laptops, phones, servers and smart things.
+#
+^ I can describe device weaknesses and malware.
+- **Virus** (needs file, user), **worm** (spreads alone), **Trojan**, **ransomware**, **spyware, keylogger, rootkit, botnet, logic bomb, fileless**.
+- **Weak spots**: unpatched, default passwords, open ports, autorun USB, buffer overflow, **zero-day**.
+- Servers, PCs, phones, **embedded/IoT**.
+- Risk by data & role.
+- Name malware by how it spreads and what it does: a worm spreads alone, a Trojan pretends to be useful, ransomware locks files, spyware watches. Smart devices are easy targets because they are rarely updated and often keep default passwords.
+> Free game with hidden spy => **Trojan**
+~ ransomware = malware that locks data and asks for money
+~ zero-day = a weakness with no fix yet
+? Which spreads by itself through networks? | Worm | Trojan | Adware | Logic bomb :: No user.
+? Malware that lives only in memory is | fileless | a virus | a rootkit file | spam :: RAM.
+! The best preparation for ransomware is | offline backups | paying early | bigger screens | hidden files :: Restore.
+! A found USB stick should be | handed to IT, not plugged in | opened | formatted at home | shared :: Bait.
+! Many hacked cameras used together for attacks form a | botnet | VLAN | firewall | honeypot :: Bots.
+#
+^ I can explain authentication.
+- **Hash**: one-way, fixed length, same input same output, collision resistant. **Salt**: random extra stops **rainbow tables** and equal hashes. SHA-256, not MD5.
+- **Attacks**: brute force, dictionary, **spraying** (few passwords, many users), **stuffing** (leaked pairs); offline cracking.
+- **Factors**: know, have, are, where. **MFA** = different kinds.
+- Settings: length, lockout, history.
+- Sites should store salted hashes, never passwords. A hash cannot be reversed, so attackers guess, hash each guess and compare. Long, unusual passphrases make guessing impractical, and salts force the work to be repeated for every account.
+> Password + PIN => **one** factor kind
+~ hash = a fixed-length fingerprint of data
+~ salt = random data added before hashing
+?n A 4-digit PIN has how many possible values? | 10000 |  | 0 :: 10 × 10 × 10 × 10 = 10000
+? Fingerprint + phone token is | true MFA | single factor | two knowledge factors | spraying :: Are + have.
+! Two users with the same password have different stored hashes because of | salt | length | MFA | encryption keys :: Random.
+! One password tried on 500 accounts is | spraying | brute force | rainbow | stuffing :: Avoid lockout.
+! Locking an account after 5 wrong tries slows | online guessing | offline cracking | phishing | tailgating :: Offline has no login.
+#
+^ I can protect devices.
+- **Update/patch**, **anti-malware** (signatures, behavior), **host firewall**, disable unused services and autorun, encryption, screen lock, least privilege.
+- **Policies**: acceptable use, password, software installation, BYOD.
+- Backups 3-2-1.
+- Each control closes a different door: updates fix known flaws, a firewall blocks unwanted connections, anti-malware catches bad files, and disk encryption protects a stolen laptop. A standard account limits how much damage any mistake can do.
+> Old OS without updates => **replace or isolate**
+~ patch = a fix for a software weakness
+~ host-based firewall = one that runs on a single device
+? The main reason to install updates soon is | attackers use known holes | new icons | speed only | storage :: Exploits.
+? Daily work should be done with | a standard account | an administrator account | a guest's | root :: Least privilege.
+! Anti-malware must be updated since | new signatures appear | it wears out | licenses end daily | logs fill :: Database.
+! Turning off a service nobody uses | shrinks the attack surface | slows updates | breaks MFA | adds risk :: Fewer doors.
+! If a laptop is stolen, data are best guarded by | full-disk encryption | a sticker | a strong Wi-Fi key | a host firewall :: At rest.
+#
+^ I can detect attacks on devices.
+- **Auth logs, system logs**. IoCs: host (new accounts, settings), file (hash, name), behavior (odd process, hours).
+- Many fails, one user: brute force; **one fail each, many users: spraying**; leaked pairs: stuffing. **Offline: can't see**.
+- Learn the login patterns. Many failures on one account suggest brute force, one or two failures on each of many accounts suggest spraying, and several correct logins from one strange address suggest stolen password pairs.
+> 300 fails for "admin" then success => **compromised**
+~ authentication log = a record of every login try
+~ endpoint = a device at the edge of a network, such as a laptop
+? 200 users each with 1 failed login from one address suggest | password spraying | a bad keyboard | normal use | a virus scan :: Pattern.
+? A file whose hash matches known malware is a | file-based IoC | behavior IoC | patch | salt :: Fingerprint.
+! First act for an infected laptop: | take it off the network | reuse it | delete logs | email all files :: Contain.
+! Offline cracking can't be seen because it runs on | the attacker's machine | your server | the router | the phone :: No logs.
+! Logs should be sent to a separate server so attackers | can't easily erase them | read them | speed up | encrypt users :: Integrity.
+@ap AP Cybersecurity > Unit 5, Securing applications and data | Guard programs, files and secrets.
+#
+^ I can describe application weaknesses.
+- **SQL injection**: input run as database commands. **XSS**: script runs in visitors' browsers. **Buffer overflow**, **directory traversal** (../).
+- Root cause: **trusting input**. Weak file permissions.
+- Impact on C, I, A; public impact.
+- High: sensitive, unencrypted, open.
+- Most application attacks share one cause: the program treats what a user types as if it were trusted. SQL injection reaches the database, cross-site scripting reaches other visitors, and directory traversal reaches files outside the web folder.
+> Login box accepts database code => **SQL injection**
+~ injection attack = input treated as commands
+~ cross-site scripting = attacker's script shown to other users
+? XSS mainly harms | other visitors of the site | the power supply | the router | the printer :: Browser.
+? Injection attacks work when an app | doesn't check input | uses HTTPS | is new | has MFA :: Trust.
+! A URL with `../../` tries | directory traversal | XSS | a smurf | spraying :: Climb folders.
+! Too much data sent to a small memory space is | a buffer overflow | a hash | a salt | a VLAN :: Spill.
+! A high data risk is | unencrypted health records open to all staff | public menu readable | logo file | blank page :: Sensitive.
+#
+^ I can choose access controls.
+- **Data states**: at rest, in transit, in use. Classify; laws (HIPAA, FERPA, PCI).
+- **RBAC** roles, **rule-based**, **DAC** owner decides, **MAC** labels (**Bell–LaPadula: no read up, no write down**). **Least privilege**.
+- **Linux**: r 4, w 2, x 1; user, group, others: `chmod 640 file`.
+- `ls -l`.
+- Add 4 for read, 2 for write and 1 for execute, once each for user, group and others. So 750 lets the owner do everything, lets the group read and run, and gives everyone else nothing.
+> `chmod 754` => rwx, r-x, **r--**
+~ least privilege = only the access needed for the job
+~ role-based access control = rights come with your job role
+?n What digit gives read and execute? | 5 |  | 0 :: 4 + 1 = 5
+? `-rw-r-----` in numbers is | 640 | 644 | 750 | 460 :: 6, 4, 0.
+! A nurse gets rights when hired as *nurse*: | RBAC | DAC | MAC | rule-based :: Role.
+! Under Bell–LaPadula a *secret* user can't | read *top secret* | read *secret* | read *public* | write *secret* :: No read up.
+! `chmod o-w notes.txt` | removes write from others | gives write to owner | deletes it | opens it :: o minus w.
+#
+^ I can use symmetric encryption.
+- **Plaintext + key → ciphertext**. **One shared key**: fast, for files. Problem: **sharing the key**.
+- **AES**: 128-bit blocks, 128/192/256 keys. DES broken. Stream vs. block.
+- **n-bit key: 2ⁿ keys**. XOR. Caesar, Vigenère history.
+- Don't invent your own.
+- Symmetric ciphers are fast enough for whole disks and videos. Each added key bit doubles the number of keys to try, so a 128-bit key is far beyond any guessing. The hard part is getting the key to the other person safely.
+> 1 extra key bit => keyspace **×2**
+~ symmetric encryption = the same key locks and unlocks
+~ keyspace = the number of possible keys
+?n How many keys does a 10-bit key allow? | 1024 |  | 0 :: 32 × 32 = 1024
+?n XOR in bits: 6 (110) with 3 (011) gives 101. What is that in decimal? | 5 |  | 0 :: 4 + 1 = 5
+! Caesar shift 3: *CAT* becomes | FDW | ZXQ | DBU | FCW :: +3.
+! To encrypt a big backup quickly use | AES | RSA | SHA-256 | MD5 :: Symmetric.
+! Its main weak point is | getting the key safely to the other side | speed | file size | no key :: Exchange.
+#
+^ I can use asymmetric cryptography.
+- **Key pair**: encrypt with **receiver's public**, decrypt with **their private**. No secret to share. Slow.
+- **Digital signature**: sign with own private, check with public.
+- RSA, ECC. Longer = safer, slower; compare lengths only within one algorithm.
+- HTTPS: asymmetric to share a symmetric key. Quantum.
+- Decide which key to use by asking the goal. For secrecy, lock with the receiver's public key. For proof of who sent it, sign with your own private key. Only the owner ever holds a private key.
+> Which key does Ana use to send Ben a secret? => **Ben's public** key
+~ public key = the one everyone may have
+~ digital signature = proof of who sent data and that it is unchanged
+? Ben reads Ana's message with | his private key | her public key | his public key | her private key :: Only his.
+? Ana signs with | her private key | his public key | a hash alone | her public key :: Proves her.
+! If a private key leaks you should | replace the pair | tell no one | use a longer password | publish it :: Revoke.
+! HTTPS uses both kinds because | asymmetric shares a key and symmetric is fast | one is illegal | keys expire | of DNS :: Hybrid.
+! RSA 2048 vs. AES 256: RSA is | not stronger just because it is longer | 8 times as strong | weaker always | symmetric :: Different algorithms.
+#
+^ I can protect applications.
+- **Input validation and sanitizing**: allow lists, escape, **parameterized queries**. Length checks.
+- **Secure by design**: secure by default; updates; MFA; no default passwords; logging.
+- Policies: cryptography, web app. Testing, code review.
+- Check input on the server, because anything in the browser can be changed by the attacker. Allowing only what you expect is safer than trying to list everything bad, and parameterized queries keep data from ever becoming a command.
+> Age box takes only 0–120 => **validation**
+~ input sanitization = removing or neutralizing dangerous characters
+~ secure by default = safe settings from the start
+? Best cure for SQL injection: | parameterized queries | hidden pages | longer URLs | bigger servers :: Data ≠ code.
+? *Secure by design* puts the main duty on | software makers | users | police | schools :: Build in.
+! Checking input only in the browser is weak since | attackers can bypass it | it is slow | it is encrypted | servers forget :: Server too.
+! A device sold with a unique password shows | secure by default | DAC | security by secrecy | a patch :: Safe start.
+! Error messages shown to users should | reveal little | show the database code | list passwords | be blank code dumps :: Clues.
+#
+^ I can detect attacks on data.
+- **Access logs**: who, when, how much. **DLP**; **honeypot** (bait file: any touch = alert). **Hash compare** shows change.
+- Look for `<script>`, SQL words, `../` in input and logs.
+- Fast tools need automation.
+- Know what normal use looks like, so a user who suddenly opens thousands of records stands out. A stored hash proves whether a file changed, but not who changed it, so keep access logs as well.
+> Hash yesterday ≠ today => file **altered**
+~ honeypot = a fake target that warns when touched
+~ data loss prevention = tools that stop sensitive data leaving
+? Nobody should open the honeypot file. An opening means | likely intruder | normal work | a patch | good hash :: Bait.
+? To prove a download is unchanged, compare its | hash with the maker's | size | name | date :: Integrity.
+! A user who views 10 records a day opens 9,000. This is | worth an alert | normal | a hash | a role :: Anomaly.
+! A log entry with `<script>` in a comment field suggests | an XSS attempt | a smurf | spraying | backup :: Tags.
+! Changing one letter in a file changes its SHA-256 hash | completely | by one letter | not at all | in length :: Avalanche.
+@ap AP Business with Personal Finance > Unit 1, Businesses, competition and new ideas | What businesses are for and how a new one takes shape.
+#
+^ I can explain what a business is.
+- Makes and distributes **goods or services** to solve a **problem, need or want**. **Profit = revenue − cost**.
+- **Entrepreneur** spots a gap; risk. Startup, small, multinational; nonprofit.
+- Problem–solution fit; brainstorm, **MVP**.
+- Good ideas begin with a real problem that enough people would pay to solve. A minimum viable product is the simplest version you can test with customers, so you learn whether the idea works before spending much.
+> Long lunch lines => app to **order ahead**
+~ entrepreneur = a person who starts a business and takes the risk
+~ revenue = money from sales
+?n Revenue is 9,000 dollars and costs 6,500. What is the profit? | 2500 | dollars | 0 :: 9000 − 6500 = 2500
+? A haircut is | a service | a good | capital | a brand :: Work.
+! A good business idea starts from | a customer problem | a logo | a loan | an office :: Need.
+! *Stakeholder* means anyone who | is affected by the business | owns stock only | works nights | sells rivals :: Wide.
+! A nonprofit differs as it | puts extra money into its mission | makes no revenue | pays no staff | has no customers :: Purpose.
+#
+^ I can explain markets and competitive advantage.
+- **Market**: buyers and sellers. Direct vs. indirect rivals. **Competitive advantage**: **lower cost** or **differentiation**; focus on niche.
+- Supply and demand set price. Market structure: many vs. few.
+- Hard to copy = lasts.
+- A business can win by being cheaper, by being different in a way buyers value, or by serving a small group very well. An advantage lasts only if rivals cannot copy it quickly.
+> Same shoes, half price => **cost** advantage
+~ competitive advantage = why customers choose you over rivals
+~ differentiation = being different in a way customers value
+? A cinema's indirect rival is | a streaming service | another cinema | its supplier | its staff :: Same need.
+? Patented design gives an advantage by | being hard to copy | low price | more staff | taxes :: Protect.
+! If demand rises and supply stays, price tends to | rise | fall | stay | vanish :: Scarce.
+! *Fresh lunch in 5 minutes for office workers* is a | value proposition | balance sheet | mission of a bank | tax :: Promise.
+! With many sellers of the same thing a firm has | little control over price | full control | no rivals | a monopoly :: Competitive.
+#
+^ I can use PESTEL.
+- **Political, Economic, Social, Technological, Environmental, Legal**: outside factors.
+- Each may be opportunity or threat. Fair trade, antitrust, consumer law.
+- Use PESTEL by listing one fact for each letter and asking whether it helps or hurts the business. All six are outside the firm's control, so the useful question is how to respond.
+> New tariff => **political**; aging people => social
+~ PESTEL = a checklist of outside forces on a business
+~ tariff = a tax on imports
+? A rise in interest rates is | economic | social | legal | environmental :: Money.
+? More people eating plant-based food is | social | political | technological | legal :: Culture.
+! A new minimum wage law is mainly | legal | environmental | technological | social only :: Law.
+! Drought raising crop prices starts from the ___ factor. | environmental | political | social | technological :: Nature.
+! Which is NOT a PESTEL factor? | A skilled team inside the firm | Inflation | New privacy law | AI tools spread :: Internal.
+#
+^ I can write vision and act ethically.
+- **Vision**: future goal; **mission**: what we do now, for whom, how. Values.
+- **Ethics**, **CSR**, triple bottom line: people, planet, profit. Greenwashing.
+- Vision looks ahead to what the business hopes to become; mission says what it does today and for whom. Ethical choices can cost more now but protect trust, staff and reputation over the years.
+> "A world without waste" => **vision**
+~ mission statement = what a business does and for whom
+~ corporate social responsibility = acting for the good of society, not only profit
+? *We repair phones cheaply for students in Austin* is a | mission | vision | budget | patent :: Now.
+? Claiming to be green without real action is | greenwashing | CSR | branding only | auditing :: Mislead.
+! Paying fair wages above the law's minimum is | an ethical choice | illegal | a tariff | a loss always :: Beyond.
+! Triple bottom line counts | people, planet, profit | price, place, product | past, present, future | profit thrice :: 3 P.
+! An unethical but legal act may still | harm reputation | be a crime | raise trust | be a tax :: Customers.
+#
+^ I can describe organization and supply chains.
+- **Sole proprietor** (simple, unlimited liability), **partnership**, **LLC**, **corporation** (limited, stock, double tax). Franchise.
+- **Departments**: operations, marketing, finance, HR.
+- **Supply chain**: raw → make → distribute → retail. Efficiency, risk, ethics.
+- Compare legal forms by who is responsible for debts, how profit is taxed, and how easily money can be raised. A sole proprietor keeps control but risks personal property; a corporation protects owners but faces more rules and tax.
+> Owner sued, house at risk => **sole proprietor**
+~ limited liability = owners can lose only what they put in
+~ supply chain = all steps from raw material to customer
+? A business that sells stock is a | corporation | sole proprietorship | partnership | franchise fee :: Shares.
+? Using one supplier only raises | risk if it fails | profit always | quality | liability :: Backup.
+! The department that hires and trains is | human resources | finance | operations | sales :: People.
+! An LLC is popular as it joins limited liability with | simple taxes | stock markets | no owners | no rules :: Pass-through.
+! A franchise owner pays to use | a proven brand and system | a patent on land | a union | public roads :: Fee.
+@ap AP Business with Personal Finance > Unit 2, Marketing | Know customers, then offer, price, place and promote.
+#
+^ I can find target customers.
+- **Data**: purchases, surveys, web. **Segments**: **demographic, geographic, psychographic, behavioral**.
+- **Target customer profile/persona**. **B2C, B2B**.
+- **Retention** is cheaper than acquisition; lifetime value.
+- Segmenting lets a small budget reach the people most likely to buy. Demographics say who customers are, psychographics say what they care about, and behavior says what they actually do, so strong profiles combine all three.
+> Age 13–18 => **demographic**; loves risk => psychographic
+~ market segmentation = grouping customers by shared traits
+~ customer acquisition cost = what it costs to win one new customer
+? Grouping by how often people buy is | behavioral | geographic | demographic | legal :: Actions.
+?n Ads cost 2,000 dollars and brought 80 customers. What was the acquisition cost each? | 25 | dollars | 0 :: 2000 ÷ 80 = 25
+! A persona is | a made-up profile of a typical target customer | a real celebrity | a mask law | a price :: Example.
+! Loyal customers raise profit because | they cost less to keep than to win | they pay tax | they never leave | they work :: Retention.
+! Firms that hold customer data must | secure it | sell it all | post it | ignore law :: Privacy.
+#
+^ I can explain consumer behavior.
+- Needs, wants, budget; rational and emotional; social, cultural, psychological. Steps: need, search, compare, buy, review.
+- **Cialdini**: **reciprocity, scarcity, authority, consistency, liking, consensus, unity**.
+- Law and technology shape patterns.
+- Buy wisely: unit price.
+- Sellers use these principles to influence choices, and knowing them helps you as a buyer too. Before paying, compare unit prices, wait a day on large purchases, and ask whether you wanted the item before you saw the ad.
+> Free sample → you buy => **reciprocity**
+~ consensus principle = people follow what others do
+~ impulse purchase = buying without planning
+? *9 of 10 dentists recommend* uses | authority | scarcity | unity | reciprocity :: Expert.
+? *4,000 five-star reviews* uses | consensus | scarcity | authority | consistency :: Others.
+!n 750 g for 6 dollars. What is the price per 100 g, in dollars? | 0.8 | dollars | 0 :: 6 ÷ 7.5 = 0.8
+! *We Texans stick together* appeals to | unity | authority | scarcity | price :: Shared identity.
+! Asking for a small yes first uses | consistency | liking | scarcity | authority :: Commit.
+#
+^ I can do market research.
+- **Secondary** (exists; cheap; rivals, market size) first; **primary** (new): **survey, interview, focus group, observation, experiment, A/B test**.
+- **Hypothesis**. Quantitative, qualitative. Bias, sample.
+- **Charts**: bar compare, line trend, pie parts.
+- Begin with existing data because it is quick and cheap, then collect your own to answer what is left. Surveys and tests show how many; interviews and focus groups show why. A biased sample ruins either kind.
+> Two web pages shown at random => **A/B test**
+~ primary research = data you collect yourself
+~ focus group = a guided talk with a small group of customers
+? Census tables are | secondary research | primary | an experiment | a focus group :: Existing.
+? To learn *why* people dislike a flavor, use | interviews | a pie chart | sales totals | a census :: Depth.
+!n Page A: 30 of 500 buy. Page B: 45 of 500. By how many percentage points is B better? | 3 | points | 0 :: (45 − 30) ÷ 500 × 100 = 3
+! Sales over 12 months are best shown in a | line graph | pie | word cloud | table of names :: Trend.
+! Asking only friends gives | biased results | a random sample | secondary data | an A/B test :: Not representative.
+#
+^ I can develop products and set prices.
+- **Stages**: ideas, validate, design, message, produce, launch. **Branding**. **Life cycle**: introduction, growth, maturity, decline.
+- **Pricing**: **value-, competition-, cost-based** (cost + markup). Skimming, penetration.
+- **Elastic**: buyers react; little pricing power.
+- Illegal: **price fixing**, gouging, deceptive.
+- Set a price between two limits: cost at the bottom and what customers think it is worth at the top, with rivals' prices in between. Divide fixed costs by the profit on each unit to find how many you must sell to break even.
+> Cost 8, 50% markup => **12**
+~ markup = amount added to cost to set the price
+~ product life cycle = stages of sales from launch to decline
+?n Cost is 20 dollars and markup 35%. What is the price? | 27 | dollars | 0 :: 20 × 1.35 = 27
+?n Price 15, variable cost 9, fixed costs 1,800 dollars. How many units to break even? | 300 | units | 0 :: 1800 ÷ (15 − 9) = 300
+! Sales flat and many rivals means | maturity | introduction | growth | launch :: Level.
+! Two shops agree to charge the same. This is | illegal price fixing | smart branding | cost pricing | skimming :: Collusion.
+! A necessity with no substitute has demand that is | inelastic | elastic | zero | falling :: Need.
+#
+^ I can choose place and promotion.
+- **Place**: **direct** (own store, site) vs. **indirect** (wholesaler, retailer). Online, B2B.
+- **Promotion mix**: **advertising, sales promotion, personal selling, public relations, direct marketing**. **AIDA**.
+- Digital: social, search, influencer, email; **conversion rate**.
+- One message, budget, measure.
+- Choose channels and messages from the customer's habits, not your own. Every campaign needs a goal and a number to watch, such as visitors, conversion rate or cost for each new customer.
+> Complex machine to firms => **personal selling**
+~ marketing channel = the path a product takes to customers
+~ conversion rate = share of visitors who buy
+?n 2,000 visitors, 60 buy. What is the conversion rate? | 3 | % | 0 :: 60 ÷ 2000 × 100 = 3
+? A coupon is | sales promotion | public relations | personal selling | advertising only :: Short push.
+! Selling through supermarkets is | indirect | direct | B2B only | illegal :: Middle.
+! News coverage you did not pay for is | public relations | advertising | a coupon | direct mail :: Earned.
+!n A campaign costs 500 dollars and adds 2,000 dollars profit before its cost. What is the return on it in percent? | 300 | % | 0 :: (2000 − 500) ÷ 500 × 100 = 300
+@ap AP Business with Personal Finance > Unit 3, Saving, borrowing and business finance | Money for people and for firms.
+#
+^ I can plan saving.
+- Why: emergencies (**3–6 months**), goals, retirement. Barriers: low income, impulse.
+- **Compound interest** A = P(1 + r)ⁿ. **Inflation** cuts buying power: real ≈ rate − inflation.
+- Savings, money market, **CD** (locked, more); **FDIC** to 250,000. APY.
+- Compound interest grows slowly at first and quickly later, so starting early matters more than saving large amounts. Keep emergency money somewhere safe and easy to reach, and put only money you will not need soon into a CD.
+> 1,000 at 5%, 2 yr => **1,102.50**
+~ compound interest = interest on interest
+~ emergency fund = savings for surprise costs
+?n 2,000 dollars at 10% compounded yearly for 2 years. What is the balance? | 2420 | dollars | 0 :: 2000 × 1.1 × 1.1 = 2420
+?n Savings earn 4% and inflation is 3%. What is the real gain, about, in percent? | 1 | % | 0 :: 4 − 3 = 1
+! A CD pays more than savings because | you agree to leave the money | it is risky | it is stock | banks lose :: Term.
+!n To save 1,800 dollars in 12 months, how much a month (no interest)? | 150 | dollars | 0 :: 1800 ÷ 12 = 150
+! FDIC insurance covers | bank deposits | stocks | crypto | lost cash :: Banks.
+#
+^ I can use credit wisely.
+- **Loans, cards, mortgages, student**; **APR**; secured (collateral) vs. unsecured. **Predatory**: payday.
+- **Creditworthiness**: character, capacity, capital, collateral, conditions. **Score 300–850**: **pay on time**, low use (<30%), age, mix, inquiries.
+- Fix: highest rate first, budget, consolidate.
+- Longer loan → more interest.
+- Compare loans by APR and by total cost, not only by monthly payment, because a longer loan looks cheaper each month yet costs more. Paying on time and using less than about 30% of your limit do most to raise a score.
+> Limit 1,000, owe 250 => use **25%**
+~ APR = the yearly cost of borrowing, with fees
+~ collateral = property a lender can take if you don't pay
+?n A card with a 2,000 dollar limit has a 900 balance. What percent is used? | 45 | % | 0 :: 900 ÷ 2000 × 100 = 45
+?n A loan costs 220 dollars a month for 48 months on 9,000 borrowed. How much interest? | 1560 | dollars | 0 :: 220 × 48 − 9000 = 1560
+! The biggest part of a credit score is | paying on time | income | age | job :: History.
+! Paying only the minimum on a card means | much more interest | no interest | higher score at once | early payoff :: Long.
+! To pay least interest, clear first the debt with the | highest rate | largest balance | newest date | lowest rate :: Avalanche.
+#
+^ I can use accounting and classify expenses.
+- **Record, report**: financial accountants (outside), managerial (inside), auditors. **GAAP**.
+- **Startup** (one-time) vs. **operating**. **Fixed** vs. **variable**; **direct** (materials, labor: **COGS**) vs. **indirect** (rent, ads).
+- Sort each cost twice: does it change with the number of units, and can it be traced to one product? Flour in a bakery is variable and direct; rent is fixed and indirect. The first answer is needed for break-even, the second for gross profit.
+> Flour for a bakery => **variable, direct**
+~ fixed cost = one that does not change with output
+~ cost of goods sold = direct costs of what was sold
+?n Fixed 4,000 dollars, variable 3 per unit, 500 units. What is total cost? | 5500 | dollars | 0 :: 4000 + 3 × 500 = 5500
+? Monthly rent is | fixed, indirect | variable, direct | startup | COGS :: Same each month.
+! Incorporation fees are | startup costs | variable costs | COGS | revenue :: Once.
+! Having one person collect cash and another record it | prevents fraud | wastes time only | is illegal | raises tax :: Control.
+! Reports for investors come from | financial accountants | managerial accountants | marketers | HR :: External.
+#
+^ I can compare ways to raise capital.
+- **Own**: savings, friends. **Debt**: loan, bond: repay + interest, keep control. **Equity**: angels, venture, stock: share ownership. Crowdfunding, grants, SBA.
+- **Return** = (income + gain)/cost. Higher risk → higher return.
+- **Pitch**: problem, fit, market, money, ask.
+- Debt must be repaid even in a bad year but leaves you in control. Equity never has to be repaid but gives away part of every future profit and some say in decisions. Lenders and investors both want more reward for more risk.
+> Need cash, keep control => **debt**
+~ equity financing = selling part of the business
+~ venture capital = funds invested in young firms with high growth hopes
+?n You buy stock at 40 dollars, get 2 in dividends, and it is now 46. What is the return in percent? | 20 | % | 0 :: (46 − 40 + 2) ÷ 40 × 100 = 20
+?n An investor pays 50,000 dollars for 10% of a firm. What value does that imply? | 500000 | dollars | 0 :: 50000 ÷ 0.1 = 500000
+! Bondholders are | lenders | owners | staff | auditors :: Debt.
+! Lenders ask about risk because the business may | fail to repay | grow | hire | pay taxes :: Default.
+! The strongest proof in a pitch is | evidence that customers buy | a long speech | a logo | family support :: Product-market fit.
+#
+^ I can read income statements.
+- **Revenue − COGS = gross profit − operating expenses = operating profit − interest = pretax − tax = net profit**.
+- **Margins** = profit/revenue. % change.
+- Over a period. Projected.
+- Read the statement from the top down and notice where the money goes. A falling gross margin points to production costs or price; a steady gross margin with a falling net margin points to operating expenses, interest or tax.
+> 100, COGS 40, op 30 => op. profit **30**
+~ gross profit = revenue minus cost of goods sold
+~ net profit margin = net profit as a share of revenue
+?n Revenue 80,000 and COGS 48,000. What is the gross margin in percent? | 40 | % | 0 :: (80000 − 48000) ÷ 80000 × 100 = 40
+?n Gross 32,000, operating expenses 20,000, interest 2,000, tax 2,500. What is net profit? | 7500 | dollars | 0 :: 32000 − 20000 − 2000 − 2500 = 7500
+! Sales grow but net margin falls. Likely | costs grew faster | prices doubled | tax vanished | COGS fell :: Expenses.
+!n Revenue goes from 50,000 to 58,000. What is the percent change? | 16 | % | 0 :: 8000 ÷ 50000 × 100 = 16
+! An income statement covers | a period of time | one moment | only cash | owners' homes :: Flow.
+#
+^ I can read balance sheets and cash flow.
+- **Assets = liabilities + owners' equity**, on one date. Current vs. long-term. **Net worth** for people.
+- **Cash flow**: operating, investing, financing; in − out. **Profit ≠ cash**: late payers.
+- Negative cash: can't pay bills.
+- The balance sheet must balance because everything a firm owns was paid for either by lenders or by owners. A sale on credit raises profit today but brings no cash until the customer pays, so watch both.
+> Assets 90, debts 60 => equity **30**
+~ balance sheet = what a firm owns and owes at one time
+~ cash flow statement = cash in and out over a period
+?n A person has a 20,000 car, 5,000 in savings and 14,000 of loans. What is the net worth? | 11000 | dollars | 0 :: 20000 + 5000 − 14000 = 11000
+?n Start cash 3,000, in 9,500, out 10,200. What is end cash? | 2300 | dollars | 0 :: 3000 + 9500 − 10200 = 2300
+! A profitable firm may run out of cash if | customers pay late | sales are cash | it has no debt | stock rises :: Timing.
+! Inventory is | a current asset | a liability | equity | revenue :: Sold within a year.
+!n Current assets 60,000 and current liabilities 40,000. What is the current ratio? | 1.5 |  | 0 :: 60000 ÷ 40000 = 1.5
+@ap AP Business with Personal Finance > Unit 4, Management and strategy | Lead people, measure results and choose a direction.
+#
+^ I can describe management and leadership.
+- **Plan, organize, lead, control**. Styles: autocratic, democratic, laissez-faire. Skills: listen, clear message, conflict.
+- **Hire**: job description, résumé, interview, fair laws. Train.
+- **Pay**: wage, salary, commission, benefits. **Motivate**: recognition, growth.
+- Managers plan the work, organize people and money, lead the team and control results by comparing them with the plan. No single leadership style is best: a crisis calls for quick orders, while skilled teams do better with a voice.
+> Team votes, leader decides => **democratic**
+~ management = planning, organizing and guiding work
+~ commission = pay based on sales
+?n A worker earns 400 dollars a week plus 5% of sales. Sales were 3,000. What is the pay? | 550 | dollars | 0 :: 400 + 0.05 × 3000 = 550
+? Checking results against goals is | controlling | hiring | planning | leading :: Monitor.
+! Best in an emergency: ___ leadership | autocratic | laissez-faire | none | voting :: Fast.
+! Asking about religion in an interview is | illegal discrimination risk | required | polite | training :: Law.
+! Health insurance from an employer is | a benefit | a wage | a tax | a loan :: Non-cash.
+#
+^ I can evaluate performance.
+- **KPI**: measurable, tied to a goal. **SMART**. Customer (retention), market (share), operations (defects, on time), finance (margin).
+- **Benchmark**: past, rivals, industry.
+- A useful indicator is tied to a goal, can be measured regularly, and tells someone what to do next. A number means little alone, so compare it with last year, with rivals or with the industry average.
+> 12% returns vs. industry 5% => **quality problem**
+~ key performance indicator = a number that tracks progress to a goal
+~ benchmark = a standard to compare with
+?n 200 customers in January; 170 still there in June. What is the retention rate? | 85 | % | 0 :: 170 ÷ 200 × 100 = 85
+?n A firm sells 3 million of a 20 million dollar market. What is its share? | 15 | % | 0 :: 3 ÷ 20 × 100 = 15
+! Which goal is SMART? | Cut delivery time to 2 days by June | Be the best | Sell more | Improve soon :: Specific, dated.
+! On-time delivery is a KPI for | operations | marketing only | tax | HR law :: Process.
+! Comparing with last year is using ___ benchmark. | an internal | an external | no | a legal :: Own past.
+#
+^ I can make strategic decisions.
+- **Strategy** = plan; **tactics** = actions. **PACED**: **Problem, Alternatives, Criteria, Evaluate, Decide**; weighted grid.
+- Growth: new market, product; outsource; pivot.
+- **Opportunity cost**; sunk cost ignored.
+- Writing down criteria and weights before scoring keeps you honest, since it is easy to favor an option you already like. Multiply each score by its weight, add the results, and then ask whether anything important was left out.
+> Grid: A 4×3 + 2×1 = 14, B 2×3 + 5×1 = 11 => **A**
+~ PACED = five steps for a careful decision
+~ opportunity cost = the best choice given up
+?n Weights: cost 3, speed 2. Option X scores 4 and 5. What is its total? | 22 |  | 0 :: 3 × 4 + 2 × 5 = 22
+? The C in PACED stands for | criteria | cost | customers | capital :: What matters.
+! Money already spent and gone should | not affect the choice | decide it | be doubled | be hidden :: Sunk.
+! *Grow in Canada* is strategy; *open a Toronto shop in May* is | a tactic | a vision | a KPI | a criterion :: Action.
+! The last step after a decision is to | check results | forget it | restart | hire :: Evaluate.
+#
+^ I can use strategic frameworks.
+- **Porter's Five Forces**: **rivalry, new entrants, substitutes, buyer power, supplier power**. Strong forces → low profit.
+- **SWOT**: **S, W internal; O, T external**. Use S for O; fix W; guard T.
+- In SWOT, first ask whether the fact is inside or outside the firm. Inside facts are strengths or weaknesses; outside facts are opportunities or threats. Porter's forces explain why some whole industries earn more than others.
+> One supplier of chips => **high supplier power**
+~ SWOT = strengths, weaknesses, opportunities, threats
+~ barrier to entry = something that makes it hard to start in a market
+? A loyal customer base is a | strength | opportunity | threat | weakness :: Internal good.
+? E-books are to print books | substitutes | suppliers | entrants of paper | rivals in law :: Other way.
+! High startup costs make threat of new entrants | low | high | endless | equal :: Barrier.
+! A rival going bankrupt is | an opportunity | a strength | a weakness | a threat :: External good.
+! The most attractive industry has | weak forces | strong forces | many substitutes | powerful buyers :: Profit.
+@ap AP Business with Personal Finance > Unit 5, Personal goals, budgets and investing | Your own money, from paycheck to retirement.
+#
+^ I can work out taxes and net income.
+- **Gross − deductions = net**. **FICA**: Social Security **6.2%**, Medicare **1.45%**. Federal, state. Pretax: 401(k), health.
+- **Progressive** brackets: only the part in a bracket is taxed at its rate. **Deduction** cuts income; **credit** cuts tax.
+- W-4, W-2, 1099, 1040. Sales, property, capital gains.
+- Brackets work like a set of buckets: income fills the lowest first, and each bucket has its own rate. So a raise never lowers your take-home pay just by moving you into a higher bracket.
+> 10% to 10,000, 12% above; 15,000 => 1,000 + 600 = **1,600**
+~ net pay = what you take home
+~ tax credit = an amount taken straight off the tax owed
+?n Gross pay is 1,000 dollars. How much is FICA at 7.65%? | 76.5 | dollars | 0 :: 1000 × 0.0765 = 76.5
+?n Tax is 10% up to 10,000 dollars and 20% above. What is owed on 18,000? | 2600 | dollars | 0 :: 1000 + 8000 × 0.2 = 2600
+! Worth more to someone in the 12% bracket: | a 500 dollar credit | a 500 dollar deduction | equal | neither :: 500 vs. 60.
+! Moving into a higher bracket means | only the extra income is taxed more | all income is | net pay falls | no tax :: Marginal.
+! The form an employer sends each January is | W-2 | W-4 | 1040 | 1099 for all :: Wages.
+#
+^ I can budget and manage risk.
+- **Budget**: income − fixed − variable − **save first**. **50/30/20**. Track, adjust. Rent vs. buy.
+- **Risk**: personal, property, liability. **Premium, deductible, copay, coverage**. Auto, health, renters, life, disability.
+- Higher deductible → lower premium.
+- Fraud, identity theft: freeze credit.
+- A budget is a plan, so compare it with what really happened each month and adjust. Insure against losses you could not afford yourself, and choose a higher deductible only if you have savings to pay it.
+> 3,000 net => 1,500 / 900 / **600**
+~ deductible = what you pay before insurance does
+~ premium = the regular price of insurance
+?n Using 50/30/20 on 2,400 dollars, how much is saved? | 480 | dollars | 0 :: 2400 × 0.2 = 480
+?n A 3,000 dollar repair with a 500 deductible: how much does insurance pay? | 2500 | dollars | 0 :: 3000 − 500 = 2500
+! Damage you cause to another car is covered by | liability | collision | renters | life :: Others.
+! A renter's things burn. Who covers them? | Renters insurance | The landlord's policy | Auto | Nobody can :: Contents.
+! First step if your identity is stolen: | freeze credit and report | wait | close email only | pay it :: Stop.
+#
+^ I can save and invest for goals.
+- **Stocks** (ownership), **bonds** (loan), **mutual/index funds, ETFs**; real estate. **Risk ↔ return**; time horizon.
+- **Diversify**; fees; **start early**; rule of 72. **401(k) match, Roth/traditional IRA**.
+- Inflation, taxes. Biases: loss aversion, overconfidence, herd.
+- Match investments to when you need the money: cash for soon, a mix for later, mostly shares for decades away. Spreading money across many companies cannot remove all risk, but one failure will not ruin you. An employer match is free money.
+> 72 ÷ 6% => doubles in **12 yr**
+~ diversification = spreading money over many investments
+~ index fund = a fund that follows a whole market
+?n At 8% a year, about how many years to double (rule of 72)? | 9 | years | 0 :: 72 ÷ 8 = 9
+?n Your employer matches 50% of what you put in, up to 2,000 dollars. You put in 2,000. How much is added? | 1000 | dollars | 0 :: 2000 × 0.5 = 1000
+! Money needed in one year belongs in | savings or a CD | one stock | crypto | long bonds :: Short horizon.
+! A Roth IRA is taxed | going in, not coming out | coming out | twice | never at all :: After-tax.
+! Selling in panic after a drop shows | loss aversion | diversification | a match | rebalancing :: Bias.

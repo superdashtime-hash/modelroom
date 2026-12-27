@@ -1,0 +1,337 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "first-sentences",
+ "title": "Making sentences",
+ "subject": "English",
+ "grade": "elementary",
+ "level": "grade-1",
+ "scene": "page",
+ "summary": "Turn words into sentences that make sense and look right.",
+ "standards": [
+  "CCSS L.1.1",
+  "CCSS L.1.2"
+ ],
+ "chapters": [
+  {
+   "id": "what-is-a-sentence",
+   "title": "What is a sentence?",
+   "goal": "I can tell if words make a sentence.",
+   "activity": {},
+   "notes": [
+    "A **sentence** tells a whole idea.",
+    "It has a **naming part**: who or what. It has a **telling part**: what they do or are.",
+    "\"The dog runs.\" is a sentence. \"The dog\" is not. We do not know what the dog does."
+   ],
+   "example": {
+    "q": "Is \"My big sister\" a sentence?",
+    "a": "No. It names someone but does not tell what she does. **\"My big sister sings.\"** is a sentence."
+   },
+   "words": [
+    [
+     "sentence",
+     "words that tell a whole idea"
+    ],
+    [
+     "naming part",
+     "who or what the sentence is about"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which one is a sentence?",
+     "options": [
+      "The cat sleeps.",
+      "The cat",
+      "Sleeps on",
+      "A big cat"
+     ],
+     "why": "It has who and what they do."
+    },
+    {
+     "q": "In \"Birds fly.\", what is the naming part?",
+     "options": [
+      "Birds",
+      "fly",
+      "the dot",
+      "no part"
+     ],
+     "why": "Birds are who the sentence is about."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which one is NOT a sentence?",
+     "options": [
+      "The red ball",
+      "Sam ran.",
+      "We eat lunch.",
+      "Frogs jump."
+     ],
+     "why": "It does not tell what the ball does."
+    },
+    {
+     "q": "In \"Mom drives a bus.\", what is the telling part?",
+     "options": [
+      "drives a bus",
+      "Mom",
+      "Mom drives",
+      "bus Mom"
+     ],
+     "why": "It tells what Mom does."
+    },
+    {
+     "q": "Which words finish this sentence? \"The baby…\"",
+     "options": [
+      "is crying.",
+      "and the.",
+      "little.",
+      "on a."
+     ],
+     "why": "Now it tells a whole idea."
+    }
+   ]
+  },
+  {
+   "id": "starting-and-stopping",
+   "title": "Starting and stopping",
+   "goal": "I can use capital letters and end marks.",
+   "activity": {},
+   "notes": [
+    "A sentence starts with a **capital letter**.",
+    "It ends with a mark. Use a **period** (.) for telling.",
+    "Use a **question mark** (?) for asking.",
+    "Use an **exclamation point** (!) for strong feeling.",
+    "Names, days, months and the word **I** always get a capital: Mia, Monday, May, I."
+   ],
+   "example": {
+    "q": "Fix this: where is ben",
+    "a": "Start with a capital. Ben is a name. It asks something. **Where is Ben?**"
+   },
+   "words": [
+    [
+     "capital letter",
+     "a big letter, like A or B"
+    ],
+    [
+     "period",
+     "the dot that ends a telling sentence"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which mark ends a question?",
+     "options": [
+      "?",
+      ".",
+      "!",
+      ","
+     ],
+     "why": "Questions ask, so they end with ?"
+    },
+    {
+     "q": "Which sentence about Sam is written right?",
+     "options": [
+      "I like Sam.",
+      "i like Sam.",
+      "I like sam.",
+      "i like sam"
+     ],
+     "why": "I and Sam both need capitals."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which sentence about Friday is written right?",
+     "options": [
+      "We play on Friday.",
+      "we play on Friday.",
+      "We play on friday.",
+      "We play on Friday"
+     ],
+     "why": "Capital W, capital F, and a period."
+    },
+    {
+     "q": "Which end mark fits? \"Look out\"",
+     "options": [
+      "!",
+      "?",
+      ",",
+      "no mark"
+     ],
+     "why": "It shows strong feeling."
+    },
+    {
+     "q": "Which word always has a capital letter?",
+     "options": [
+      "I",
+      "dog",
+      "run",
+      "the"
+     ],
+     "why": "The word I is always a capital."
+    }
+   ]
+  },
+  {
+   "id": "naming-words-and-doing-words",
+   "title": "Naming words and doing words",
+   "goal": "I can find nouns and verbs.",
+   "activity": {},
+   "notes": [
+    "A **noun** names a person, place, animal or thing: girl, park, fish, cup.",
+    "A **verb** is a doing word: jump, eat, read.",
+    "One dog **runs**. Two dogs **run**. With one, the verb often gets an **s**.",
+    "For more than one thing, add **s** to the noun: one cup, two cups."
+   ],
+   "example": {
+    "q": "Find the noun and the verb: \"Lions roar.\"",
+    "a": "**Lions** names an animal, so it is the noun. **Roar** is what they do, so it is the verb."
+   },
+   "words": [
+    [
+     "noun",
+     "a word that names a person, place, animal or thing"
+    ],
+    [
+     "verb",
+     "a doing word"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which word is a noun?",
+     "options": [
+      "tree",
+      "sing",
+      "run",
+      "jump"
+     ],
+     "why": "A tree is a thing."
+    },
+    {
+     "q": "Which word is a verb?",
+     "options": [
+      "swim",
+      "chair",
+      "girl",
+      "school"
+     ],
+     "why": "Swim is something you do."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which word is the verb in \"The girl kicks the ball\"?",
+     "options": [
+      "kicks",
+      "girl",
+      "ball",
+      "the"
+     ],
+     "why": "Kicks is what she does."
+    },
+    {
+     "q": "Which is right?",
+     "options": [
+      "Two cats play.",
+      "Two cats plays.",
+      "Two cat play.",
+      "Two cat plays."
+     ],
+     "why": "More than one: cats play."
+    },
+    {
+     "q": "Which sentence about one person is right?",
+     "options": [
+      "He reads.",
+      "He read a books.",
+      "He reading.",
+      "He reades."
+     ],
+     "why": "One person: he reads."
+    }
+   ]
+  },
+  {
+   "id": "longer-sentences",
+   "title": "Longer sentences",
+   "goal": "I can join ideas and add describing words.",
+   "activity": {},
+   "notes": [
+    "**Describing words** tell more: a **red** hat, a **soft** bed.",
+    "**And** joins two things: I have a cat **and** a dog.",
+    "**But** shows a difference: I like milk **but** not tea.",
+    "**Because** tells why: I am wet **because** it rained."
+   ],
+   "example": {
+    "q": "Make this longer: \"The dog barks.\"",
+    "a": "Add a describing word and a reason: **\"The little dog barks because he is hungry.\"**"
+   },
+   "words": [
+    [
+     "describing word",
+     "a word that tells what something is like"
+    ],
+    [
+     "because",
+     "a word that tells why"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is a describing word?",
+     "options": [
+      "tiny",
+      "jump",
+      "book",
+      "and"
+     ],
+     "why": "Tiny tells what something is like."
+    },
+    {
+     "q": "Pick the best word: \"I wear a coat ___ it is cold.\"",
+     "options": [
+      "because",
+      "but",
+      "or",
+      "so that"
+     ],
+     "why": "Because tells why."
+    }
+   ],
+   "test": [
+    {
+     "q": "Pick the best word: \"I like apples ___ I do not like pears.\"",
+     "options": [
+      "but",
+      "because",
+      "and so",
+      "if"
+     ],
+     "why": "But shows a difference."
+    },
+    {
+     "q": "Which sentence has a describing word?",
+     "options": [
+      "I see a tall tree.",
+      "I see a tree.",
+      "Trees grow.",
+      "We sit."
+     ],
+     "why": "Tall tells about the tree."
+    },
+    {
+     "q": "Pick the best word: \"Pat has a bike ___ a scooter.\"",
+     "options": [
+      "and",
+      "but",
+      "because",
+      "if"
+     ],
+     "why": "And joins two things."
+    }
+   ]
+  }
+ ]
+}

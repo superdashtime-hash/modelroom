@@ -1,0 +1,332 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "organic-mechanisms",
+ "title": "Substitution and elimination",
+ "subject": "Chemistry",
+ "grade": "university",
+ "level": "year-2",
+ "scene": "page",
+ "summary": "Predict products and mechanisms for SN1, SN2, E1 and E2 reactions.",
+ "standards": [
+  "Second-year organic chemistry"
+ ],
+ "chapters": [
+  {
+   "id": "nucleophiles-electrophiles-and-leaving-groups",
+   "title": "Nucleophiles, electrophiles and leaving groups",
+   "goal": "I can identify the roles in a reaction and draw arrows.",
+   "activity": {},
+   "notes": [
+    "**Nucleophiles** give an electron pair; **electrophiles** accept one. Curved arrows start at electrons.",
+    "Good **leaving groups** are weak bases: I⁻ > Br⁻ > Cl⁻ ≫ F⁻; tosylate is excellent; **OH⁻ is poor** until protonated.",
+    "Basicity is attraction to H⁺ (equilibrium). Nucleophilicity is speed of attack on carbon (kinetics).",
+    "In protic solvents nucleophilicity rises **down** a group (I⁻ > Cl⁻), because small ions are held by hydrogen bonds."
+   ],
+   "example": {
+    "q": "Why does ROH react with HBr but not with NaBr?",
+    "a": "Acid turns OH into **H_2O, a good leaving group**."
+   },
+   "words": [
+    [
+     "nucleophile",
+     "an electron-pair donor that attacks carbon"
+    ],
+    [
+     "leaving group",
+     "the group that departs with the bonding electrons"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is the best leaving group?",
+     "options": [
+      "I⁻",
+      "F⁻",
+      "OH⁻",
+      "NH₂⁻"
+     ],
+     "why": "It is the weakest base."
+    },
+    {
+     "q": "Curved arrows show the movement of…",
+     "options": [
+      "electron pairs",
+      "atoms",
+      "protons",
+      "charges only"
+     ],
+     "why": "Tail at the electrons, head where they go."
+    }
+   ],
+   "test": [
+    {
+     "q": "In methanol, which is the best nucleophile?",
+     "options": [
+      "I⁻",
+      "F⁻",
+      "Cl⁻",
+      "Br⁻"
+     ],
+     "why": "Large and poorly solvated."
+    },
+    {
+     "q": "Why convert an alcohol to a tosylate?",
+     "options": [
+      "To make a good leaving group",
+      "To make it basic",
+      "To oxidize it",
+      "To add a carbon"
+     ],
+     "why": "And the stereocenter is kept."
+    },
+    {
+     "q": "Which is a strong base but a poor nucleophile?",
+     "options": [
+      "tert-Butoxide",
+      "Iodide",
+      "Cyanide",
+      "Azide"
+     ],
+     "why": "It is too bulky to reach carbon."
+    }
+   ]
+  },
+  {
+   "id": "sn2-and-sn1",
+   "title": "SN2 and SN1",
+   "goal": "I can predict rate, stereochemistry and conditions.",
+   "activity": {},
+   "notes": [
+    "**SN2**: one step, rate = k[RX][Nu], **inversion**. Methyl > primary > secondary; tertiary does not react. Best with strong nucleophiles in **polar aprotic** solvents (DMSO, acetone).",
+    "**SN1**: via a **carbocation**, rate = k[RX], mostly **racemization**. Tertiary > secondary; allylic and benzylic are also fast. Best with weak nucleophiles in **polar protic** solvents.",
+    "Carbocations **rearrange** by hydride or methyl shifts to become more stable."
+   ],
+   "example": {
+    "q": "(R)-2-bromobutane + NaCN in DMSO",
+    "a": "SN2 with inversion: **(S)-2-methylbutanenitrile**."
+   },
+   "words": [
+    [
+     "inversion",
+     "the flipping of a stereocenter during SN2"
+    ],
+    [
+     "carbocation",
+     "a positively charged carbon with three bonds"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which reacts fastest by SN2?",
+     "options": [
+      "CH₃Br",
+      "(CH₃)₂CHBr",
+      "(CH₃)₃CBr",
+      "CH₃CH₂Br"
+     ],
+     "why": "It is the least hindered."
+    },
+    {
+     "q": "An SN2 rate is measured. Both [RX] and [Nu] are doubled. By what factor does the rate rise?",
+     "number": 4.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × 2 = 4"
+    }
+   ],
+   "test": [
+    {
+     "q": "An optically pure tertiary chloride is warmed in ethanol. The ether formed is…",
+     "options": [
+      "mostly racemic",
+      "fully inverted",
+      "fully retained",
+      "not formed at all"
+     ],
+     "why": "The planar cation is attacked on both faces."
+    },
+    {
+     "q": "In an SN1 reaction [Nu] is tripled. The rate…",
+     "options": [
+      "does not change",
+      "triples",
+      "is 9 times larger",
+      "falls"
+     ],
+     "why": "The nucleophile is not in the slow step."
+    },
+    {
+     "q": "Which solvent favors SN2?",
+     "options": [
+      "DMSO",
+      "Water",
+      "Methanol",
+      "Acetic acid"
+     ],
+     "why": "It is polar aprotic and leaves the nucleophile free."
+    }
+   ]
+  },
+  {
+   "id": "e2-and-e1",
+   "title": "E2 and E1",
+   "goal": "I can predict the alkene product.",
+   "activity": {},
+   "notes": [
+    "**E2**: one step, strong base, rate = k[RX][B]. H and leaving group must be **anti-periplanar** (both axial in a cyclohexane).",
+    "**E1**: via a carbocation, weak base, competes with SN1. **Heat favors elimination**.",
+    "**Zaitsev**: the more substituted alkene is favored. A **bulky base** gives the less substituted **Hofmann** product.",
+    "Trans alkenes are more stable than cis."
+   ],
+   "example": {
+    "q": "2-bromobutane + NaOEt, heat",
+    "a": "E2, Zaitsev: mostly **trans-2-butene**."
+   },
+   "words": [
+    [
+     "anti-periplanar",
+     "on opposite sides, in the same plane"
+    ],
+    [
+     "Zaitsev's rule",
+     "the more substituted alkene is the major product"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "2-Bromo-2-methylbutane with potassium tert-butoxide gives mainly…",
+     "options": [
+      "2-methyl-1-butene",
+      "2-methyl-2-butene",
+      "an ether",
+      "1-butene"
+     ],
+     "why": "A bulky base takes the easier hydrogen."
+    },
+    {
+     "q": "What geometry does E2 need?",
+     "options": [
+      "Anti-periplanar",
+      "Eclipsed at 90°",
+      "Planar carbocation",
+      "Any"
+     ],
+     "why": "So the orbitals overlap as the π bond forms."
+    }
+   ],
+   "test": [
+    {
+     "q": "On a cyclohexane chair, E2 needs the H and leaving group to be…",
+     "options": [
+      "both axial",
+      "both equatorial",
+      "one of each",
+      "cis"
+     ],
+     "why": "Trans-diaxial is anti."
+    },
+    {
+     "q": "Raising the temperature favors…",
+     "options": [
+      "elimination over substitution",
+      "substitution over elimination",
+      "SN2",
+      "neither"
+     ],
+     "why": "Elimination has the larger entropy gain."
+    },
+    {
+     "q": "An alkyl halide shows a large rate drop when its β-hydrogens are replaced by deuterium. The mechanism is…",
+     "options": [
+      "E2",
+      "E1",
+      "SN1",
+      "SN2"
+     ],
+     "why": "The C–H bond breaks in the slow step."
+    }
+   ]
+  },
+  {
+   "id": "choosing-the-mechanism",
+   "title": "Choosing the mechanism",
+   "goal": "I can decide which pathway wins.",
+   "activity": {},
+   "notes": [
+    "**Primary**: SN2, unless the base is bulky, then E2.",
+    "**Secondary**: weak base and good nucleophile (I⁻, CN⁻, N_3⁻, RS⁻) gives SN2; strong base (RO⁻, HO⁻) gives E2.",
+    "**Tertiary**: strong base gives E2; weak base in protic solvent gives SN1 + E1.",
+    "**Vinyl and aryl halides** do none of these under normal conditions."
+   ],
+   "example": {
+    "q": "2-bromopropane + NaOEt",
+    "a": "Secondary with a strong base: **E2, propene**."
+   },
+   "words": [
+    [
+     "solvolysis",
+     "a reaction in which the solvent is the nucleophile"
+    ],
+    [
+     "steric hindrance",
+     "blocking by bulky groups"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "1-Bromobutane + NaCN →",
+     "options": [
+      "SN2",
+      "E2",
+      "SN1",
+      "E1"
+     ],
+     "why": "Primary with a good nucleophile."
+    },
+    {
+     "q": "tert-Butyl bromide + NaOEt →",
+     "options": [
+      "E2",
+      "SN2",
+      "SN1 only",
+      "no reaction"
+     ],
+     "why": "SN2 cannot happen at a tertiary carbon."
+    }
+   ],
+   "test": [
+    {
+     "q": "2-Bromobutane + NaN₃ in DMF →",
+     "options": [
+      "SN2",
+      "E2",
+      "E1",
+      "SN1"
+     ],
+     "why": "Azide is a good nucleophile and a weak base."
+    },
+    {
+     "q": "Bromobenzene + NaI in acetone →",
+     "options": [
+      "no reaction",
+      "SN2",
+      "SN1",
+      "E2"
+     ],
+     "why": "sp² carbon blocks backside attack and gives an unstable cation."
+    },
+    {
+     "q": "1-Bromobutane + potassium tert-butoxide → mainly",
+     "options": [
+      "1-butene",
+      "2-butene",
+      "tert-butyl butyl ether",
+      "butane"
+     ],
+     "why": "A bulky base gives E2."
+    }
+   ]
+  }
+ ]
+}

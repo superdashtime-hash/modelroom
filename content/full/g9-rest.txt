@@ -1,0 +1,627 @@
+@g9 Visual art foundations | Learn to see, then to make choices on purpose.
+#
+^ I can draw what I see.
+- **Contour, gesture** (30 s, movement), **blind contour**, **negative space**, **sighting** with a pencil (angles, proportions).
+- **Value**: light, halftone, core shadow, **reflected light**, cast shadow. Hatching, cross-hatching, blending.
+- **Linear perspective**: horizon = eye level; 1-, 2-, 3-point. **Atmospheric**: far = paler, bluer.
+- **Head**: eyes halfway down.
+> Draw a chair by the shapes between its legs => **Negative space**
+~ value = how light or dark something is
+~ gesture drawing = a quick sketch of movement
+? The eyes of an adult head sit | halfway down | at the top third | near the top | at the bottom third :: Common mistake.
+? Two-point perspective is best for | a building's corner | a straight road | an apple | the sky :: Two sets of lines.
+! The light edge inside a shadow is | reflected light | highlight | core shadow | cast shadow :: Bounced.
+! Far hills look | paler and bluer | darker and warmer | sharper | larger :: Atmosphere.
+! Quick 30-second sketches of a dancer: | gesture | contour | rendering | grid :: Motion.
+#
+^ I can use color theory.
+- **Hue, value** (tint, shade), **saturation/intensity** (tone). **Schemes**: complementary, analogous, triadic, split-complementary, monochromatic.
+- **Warm** come forward; **cool** go back. Mix a **complement** to dull a color.
+- **Simultaneous contrast**: neighbors change how a color looks.
+- **RGB** light, **CMYK** print. **Local, optical, arbitrary** color.
+> Make green less bright without black => add **red**
+~ saturation = how pure or dull a color is
+~ complementary colors = opposites on the wheel
+? Blue, blue-green and green are | analogous | complementary | triadic | neutral :: Neighbors.
+? A tint is a color plus | white | black | gray | its complement :: Lighter.
+! The same gray looks lighter on | black | white | the same gray | nothing :: Contrast.
+! Screens mix | RGB light | CMYK inks | red, yellow, blue paint | only white :: Additive.
+! Fauves painted green faces: | arbitrary color | local color | grayscale | optical mix :: For feeling.
+#
+^ I can use composition.
+- **Principles**: balance (symmetrical, asymmetrical, radial), contrast, emphasis, movement, pattern, rhythm, proportion, **unity**.
+- **Focal point**; **rule of thirds**; **golden ratio** 1.618; leading lines; **cropping**; odd numbers.
+- Thumbnails first.
+- Avoid **tangents** and dead center without reason.
+> Small red boat in a gray sea => **Emphasis** by contrast
+~ focal point = where the eye goes first
+~ asymmetrical balance = different things with equal visual weight
+? Large pale shape balanced by a small dark one is | asymmetrical | radial | symmetrical | unbalanced :: Visual weight.
+? Thumbnails are | small quick plans | nails | final works | frames :: Test ideas.
+! Repeating a shape through a picture builds | rhythm and unity | emphasis only | depth | value :: Echo.
+! A rose window shows balance that is | radial | asymmetrical | none | linear :: From the center.
+! Diagonal lines suggest | movement | rest | silence | flatness :: Energy.
+#
+^ I can critique art.
+- **Feldman**: **describe, analyze, interpret, judge**.
+- Consider **context**, materials, scale, title, maker's aim.
+- Theories: **imitational** (realistic), **formal** (design), **emotional**, contextual.
+- Useful critique: specific, kind, about the work: *I notice … I wonder … What if …*
+> *The heavy black frame makes the room feel like a cell.* => **Interpretation** with evidence
+~ critique = a careful discussion of a work
+~ formalism = judging art by its design
+? First step: | describe | judge | interpret | buy :: See.
+? *It succeeds because line and color work as one* is | formal | imitational | emotional | historical :: Design.
+! Which is most useful? | The dark corner pulls my eye from the face; what if you lightened it? | Nice! | I'm not a fan. | You can't draw. :: Specific.
+! *There are four figures under a tree* is | description | judgment | interpretation | analysis of balance :: Fact.
+! Knowing that *Guernica* shows a bombed town adds | context | color | formal balance | value :: 1937.
+@g9 Music theory I | The grammar of music.
+#
+^ I can read notation.
+- **Treble**: lines EGBDF, spaces FACE. **Bass**: lines GBDFA, spaces ACEG. **Ledger lines**; middle C between.
+- **Values**: whole 4, half 2, quarter 1, eighth ½, sixteenth ¼; **dot** +½. **Tie** adds; **slur** smooths.
+- **Simple** (2/4, 3/4, 4/4) vs. **compound** (6/8: 2 beats of 3).
+- **Accidentals** last the bar.
+> Dotted half + quarter in 4/4 => **4** beats: full
+~ time signature = beats in a bar and which note gets one beat
+~ accidental = a sharp, flat or natural
+? Second space in the treble clef is | A | F | C | G :: F-A-C-E.
+?n How many beats has a dotted quarter plus an eighth in 4/4? | 2 | beats | 0 :: 1.5 + 0.5 = 2
+! Top line of the bass clef: | A | F | G | E :: G B D F A.
+! 6/8 feels like | two groups of three | three groups of two | six even beats always | four :: Compound.
+! Same pitch joined by a curve is a | tie | slur | fermata | repeat :: Add lengths.
+#
+^ I can build major and minor scales.
+- **Major**: **W W H W W W H**. **Natural minor**: **W H W W H W W**. **Harmonic**: raise 7. **Melodic**: raise 6, 7 up.
+- **Relative minor**: 6th note of major (C → Am), same signature. **Parallel**: same tonic.
+- **Circle of fifths**: sharps F C G D A E B; flats reverse. Sharp key: last sharp + half step. Flat key: next-to-last flat.
+- **Degrees**: tonic, supertonic, mediant, subdominant, **dominant**, submediant, leading tone.
+> 3 sharps => F♯ C♯ G♯ → **A major**
+~ key signature = the sharps or flats at the start
+~ relative minor = the minor key sharing a signature
+? G major has | F♯ | C♯ | B♭ | none :: One sharp.
+? Relative minor of G major is | E minor | G minor | B minor | D minor :: 6th note.
+! Key with B♭ and E♭: | B♭ major | E♭ major | F major | G major :: Next-to-last flat.
+! D major scale: | D E F♯ G A B C♯ D | D E F G A B C D | D E♭ F G A B♭ C D | D E F♯ G♯ A B C♯ D :: W W H W W W H.
+! A harmonic minor raises | G to G♯ | F to F♯ | C to C♯ | E to E♯ :: 7th.
+#
+^ I can build triads.
+- **Triad**: root, 3rd, 5th. **Major** 4 + 3 half steps; **minor** 3 + 4; **diminished** 3 + 3; **augmented** 4 + 4.
+- In major: **I ii iii IV V vi vii°**. **V7** adds a 7th; pulls to I.
+- **Inversions**: root, first (3rd low, 6), second (5th low, 6/4).
+- **Cadences**: V–I **authentic**, IV–I **plagal**, –V **half**, V–vi **deceptive**.
+> D–F–A => 3 + 4: **D minor**
+~ triad = a three-note chord built in thirds
+~ cadence = chords that end a phrase
+? C–E–G♯ is | augmented | major | minor | diminished :: 4 + 4.
+? In C major the V chord is | G–B–D | F–A–C | D–F–A | A–C–E :: Fifth.
+! The *Amen* cadence is | IV–I | V–I | I–V | V–vi :: Plagal.
+! E in the bass of a C chord is | first inversion | root position | second inversion | a seventh :: 3rd lowest.
+! In major, chord ii is | minor | major | diminished | augmented :: Lowercase.
+#
+^ I can train my ear.
+- **Intervals**: m2 *Jaws*, M2 *Happy Birthday*, m3 *Greensleeves*, M3 *When the Saints*, P4 *Here Comes the Bride*, tritone *The Simpsons*, P5 *Twinkle*, M6 *My Bonnie*, P8 *Over the Rainbow*.
+- **Solfège** do–re–mi. **Dictation**: listen for meter, first and last notes, contour, then fill.
+- Major bright, minor dark; diminished tense.
+- 10 minutes daily.
+> First leap of *Twinkle, Twinkle* => **Perfect fifth**
+~ interval = the distance between two notes
+~ solfège = singing with do, re, mi
+? *Here Comes the Bride* starts with a | perfect 4th | perfect 5th | octave | 2nd :: Up 4.
+?n How many half steps are in a perfect fifth? | 7 | half steps | 0 :: 4 + 3 = 7
+! *Over the Rainbow* leaps an | octave | sixth | fourth | second :: Some-WHERE.
+! First step in melodic dictation: | find the meter and home note | write all sharps | guess | sing louder :: Frame.
+! From C up to A is a | major 6th | minor 6th | perfect 5th | major 7th :: 9 half steps.
+@g9 Theater | Live, together, in one room.
+#
+^ I can act with intention.
+- **Objective** (want), **obstacle**, **tactics** (verbs: beg, charm, threaten), **stakes**, **subtext**.
+- **Voice**: projection from the **diaphragm**, diction, pace, pitch. **Body**: posture, gesture, center.
+- **Listen and react**; *yes, and*. **Cheat out**.
+- **Beats**: units where the tactic changes.
+> *Please stay.* Tactics? => **beg → guilt → joke**
+~ objective = what a character wants
+~ subtext = the meaning under the words
+? A strong tactic is written as | an active verb | an adjective | a mood | a color :: To flatter.
+? Projection means | breath support, not shouting | yelling | whispering | singing :: Reach the back.
+! *I'm fine* said through tears shows | subtext | exposition | blocking | a cue :: Not the words.
+! When a tactic changes, a new ___ begins. | beat | act | cue | set :: Unit.
+! Best acting partner habit: | really listening | waiting to speak | facing the audience only | planning faces :: React.
+#
+^ I can explain Stanislavski's system.
+- **Stanislavski** (Moscow, 1863–1938): **given circumstances**, **magic if** (*What would I do if …?*), **emotion memory**, **units and objectives**, **super-objective**, **physical actions**.
+- → American **Method** (Strasberg), Adler (imagination), Meisner (reacting).
+- **Brecht**: opposite: remind the audience it is a play (**alienation**) to think.
+- Earlier: Greek masks, commedia, melodrama.
+> *What would I do if the door were locked and I smelled smoke?* => **Magic if**
+~ given circumstances = the facts of a character's situation
+~ super-objective = what a character wants over the whole play
+? Brecht wanted audiences to | think critically | forget it was a play | sleep | cry only :: Epic theater.
+? *Who, where, when, why* are the | given circumstances | tactics | beats | props :: Facts.
+! A character's lifelong want is the | super-objective | cue | subtext | tactic :: Spine.
+! Meisner's exercises focus on | truthful reaction to a partner | masks | loudness | makeup :: Repetition.
+! Emotion memory uses | the actor's own past feelings | the script's notes | the audience | props :: Handle with care.
+#
+^ I can explain stagecraft.
+- **Stages**: proscenium, thrust, arena, black box. **Areas**: upstage (away), downstage (near), stage left = **actor's** left.
+- **Set, light** (visibility, mood, focus), **sound, costume, makeup, props**. **Stage manager** calls cues; **director**, **designer**, **crew**.
+- **Fly system, flats, gobos, strike**.
+- Safety: closed shoes, call *heads!*
+> Audience on all sides => **Arena** (in the round)
+~ proscenium = a stage framed like a picture
+~ cue = a signal for an action
+? *Cross down left* means go | toward the audience, to the actor's left | away, right | up | off stage :: Actor's view.
+? Who calls the light cues in a show? | Stage manager | Playwright | Lead actor | Usher :: Headset.
+! Cold blue light suggests | night or sadness | noon | joy | fire :: Mood.
+! Taking down the set after closing is | strike | load-in | blocking | tech :: All help.
+! *Heads!* means | something is falling | bow | applause | lights up :: Look out.
+#
+^ I can analyze a script.
+- **Read three times**: story, facts, structure. **Inciting incident, climax, resolution**. **Stage directions**.
+- For each scene: *Who wants what? What stands in the way? What changes?*
+- **Dramatic question** pulls us. **Genre**: tragedy, comedy, farce, musical, absurd.
+- **Theme** guides design choices.
+> *Will the family keep the house?* => **Dramatic question** of *A Raisin in the Sun*
+~ dramatic question = the question that keeps the audience watching
+~ stage directions = notes in a script on action and setting
+? A scene where nothing changes should be | cut or rethought | longer | louder | the climax :: Drama = change.
+? Two people hide in closets while doors slam: | farce | tragedy | epic | monologue :: Physical comedy.
+! Facts for the actor come from | the script's lines and directions | other films | guesses | reviews :: Text first.
+! *Waiting for Godot* is | absurdist | a musical | a farce of doors | realism :: Beckett.
+! A design idea should grow from | the play's theme and world | the budget only | fashion | the poster :: Unity.
+@g9 Health | Take charge of food, movement, relationships and emergencies.
+#
+^ I can plan healthy nutrition.
+- **Macros**: carbs 4 kcal/g (45–65%), protein 4 (10–30%), fat 9 (25–35%). **Micros**: vitamins, minerals: **iron, calcium** key for teens. **Water**. **Fiber** 25–38 g.
+- **Labels**: serving size first; %DV 5 low, 20 high; limit added sugar, sodium (2,300 mg), saturated fat.
+- No food is *good/bad*; pattern counts. **Eating disorders** need care.
+- Fad diets: beware quick promises.
+> 10 g fat, 30 g carbs, 5 g protein => 90 + 120 + 20 = **230 kcal**
+~ macronutrient = a nutrient needed in large amounts
+~ percent daily value = how much of a day's need one serving gives
+?n How many kcal are in 12 g of fat? | 108 | kcal | 0 :: 12 × 9 = 108
+? A food with 25% DV of iron is | high in iron | low | average | unsafe :: 20%+.
+!n A bag has 2.5 servings of 160 kcal. How many kcal in the bag? | 400 | kcal | 0 :: 2.5 × 160 = 400
+! Which claim is a warning sign? | Lose 20 pounds in a week! | Eat more vegetables | Drink water | Eat breakfast :: Too good.
+! Skipping meals often leads to | low energy and overeating later | better focus | more muscle | taller growth :: Regular fuel.
+#
+^ I can plan fitness.
+- **60 min** a day for teens; strength and bone 3 days. **Components**: cardio, muscular strength, endurance, flexibility, body composition.
+- **FITT**: frequency, intensity, time, type. **Overload, progression, specificity**, rest.
+- **Max HR ≈ 220 − age**; target 60–85%.
+- Warm-up, cool-down; injuries: **RICE**. Steroids harm.
+> Age 15: max 205; 70% => **≈ 144 bpm**
+~ overload = doing more than usual so the body adapts
+~ target heart rate = the zone that trains the heart
+?n Age 15. What is 60% of maximum heart rate (220 − age)? | 123 | bpm | 0 :: (220 − 15) × 0.6 = 123
+? To run farther, train by | running a little more each week | lifting only | resting | one huge run :: Progression.
+! *Intensity* in FITT means | how hard | how often | how long | which kind :: Effort.
+! Muscles grow stronger during | rest after training | warm-up | hunger | stretching only :: Repair.
+! Steroids can cause | heart and liver harm | better sleep | taller growth | nothing :: Also stop growth.
+#
+^ I can understand sexual health.
+- **Anatomy**; **menstrual cycle** ~28 days, **ovulation** ~day 14; sperm + egg → pregnancy.
+- **Abstinence** is the only 100% protection. **Condoms** lower risk of pregnancy **and STIs**; pills, IUD, implant prevent pregnancy, **not STIs**.
+- **STIs**: chlamydia, gonorrhea (curable), HIV, herpes, HPV (managed; **HPV vaccine**). Often **no symptoms** → test.
+- **Consent**: clear, freely given, can be taken back; not possible if drunk or under the legal age. Ask a doctor or trusted adult.
+> *They didn't say no.* => **Not consent.** It must be a clear yes
+~ STI = an infection passed by sexual contact
+~ consent = clear and free agreement
+? Which protects against both pregnancy and STIs? | Condoms | The pill | An IUD | An implant :: Barrier.
+? Many people with chlamydia | have no symptoms | die | have a rash at once | cannot be cured :: Get tested.
+! Consent given yesterday | does not cover today | lasts for ever | covers all acts | is legal always :: Ask each time.
+! The HPV vaccine prevents | several cancers | colds | HIV | pregnancy :: Cervical, throat.
+! Pressure such as *if you loved me* is | coercion | consent | respect | romance :: Not free.
+#
+^ I can give first aid and CPR.
+- **Check, call, care**. Scene safe? Tap and shout; **911**; **AED**.
+- **CPR**: center of chest, **100–120 a minute, 2 inches (5 cm) deep**, let it rise; 30 : 2 if trained; hands-only is fine for adults.
+- **Choking**: 5 back blows, 5 **abdominal thrusts**. **Bleeding**: press hard; **tourniquet** for severe limb bleeding. **Burn**: cool water 10–20 min. **Stroke**: **FAST**. **Allergy**: epinephrine.
+- Take a certified class.
+> Face drooping, arm weak, speech slurred => **Time** to call 911: stroke
+~ AED = a device that can restart a heart's rhythm
+~ tourniquet = a tight band to stop severe bleeding in a limb
+? Compression rate: | 100–120 a minute | 60 | 200 | 30 :: *Stayin' Alive*.
+? A person coughing strongly while choking should | keep coughing | be thrust at once | drink | lie flat :: Air is moving.
+! For heavy bleeding, first | press firmly | wash for ten minutes | raise and wait | give food :: Direct pressure.
+! A burn should be cooled with | cool running water | ice | butter | toothpaste :: 10–20 min.
+!n At 110 compressions a minute, how many in 2 minutes? | 220 |  | 0 :: 110 × 2 = 220
+@g9 Computer science principles | The big ideas behind every app.
+#
+^ I can design algorithms.
+- **Sequence, selection, iteration**. Write in **pseudocode** or flowchart.
+- **Linear** vs. **binary** search (sorted; halves). **Efficiency**: reasonable (n, n², log n) vs. unreasonable (2ⁿ). **Heuristic**: good enough. **Undecidable** problems exist (halting).
+- Test with normal, edge, bad data.
+- Different algorithms can give the same result.
+> Find the largest: set max = first; for each, if bigger, replace => **Linear**, n steps
+~ heuristic = a method that finds a good but not perfect answer
+~ iteration = repeating steps
+?n A sorted list has 1,024 items. How many halvings reach one? | 10 |  | 0 :: 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 10
+? An *if* statement is | selection | iteration | sequence | abstraction :: Choose.
+! Which grows fastest? | 2ⁿ | n² | n | log n :: Exponential.
+! Finding the best route for 50 cities uses a heuristic because | trying all takes too long | maps are wrong | it is random | it is illegal :: Traveling salesperson.
+!n A loop runs 5 times with an inner loop of 4. How many inner steps? | 20 |  | 0 :: 5 × 4 = 20
+#
+^ I can use abstraction.
+- **Abstraction**: hide detail, keep what matters. **Procedures** with parameters, **lists**, **APIs**, libraries.
+- Layers: app → operating system → machine code → circuits (logic gates).
+- Benefits: reuse, less error, easier change.
+- **Modularity**; **top-down design**. Models and simulations leave things out.
+> `drawSquare(size)` instead of 8 lines each time => **procedural abstraction**
+~ abstraction = hiding detail to manage complexity
+~ API = a set of ready functions one program offers another
+? A subway map is an abstraction because it | leaves out exact distances | is colorful | is on paper | shows all houses :: Keeps links.
+? Parameters make a procedure | general | slower | private | random :: Reuse.
+! Changing code in one function instead of 20 places shows | easier maintenance | more bugs | less abstraction | overflow :: Once.
+! A weather simulation is imperfect since it | simplifies reality | uses numbers | is digital | runs fast :: Assumptions.
+! AND gate gives 1 when | both inputs are 1 | either is 1 | none is 1 | inputs differ :: Logic.
+#
+^ I can represent data.
+- **Bits**: n bits → **2ⁿ** values. **Binary ↔ decimal**; **hex**. **Overflow**; **roundoff** error.
+- Text (ASCII/Unicode), **RGB** 24 bits, sound (**sampling**).
+- **Lossless** (ZIP, PNG) vs. **lossy** (JPG, MP3).
+- **Metadata**; **big data**: patterns, privacy, bias; **clean** data; correlation.
+> 1011₂ => 8 + 2 + 1 = **11**
+~ bit = a 0 or 1
+~ metadata = data about data
+?n How many values can 6 bits hold? | 64 |  | 0 :: 2 × 2 × 2 × 2 × 2 × 2 = 64
+?n What is 11010 in base 2 as a decimal? | 26 |  | 0 :: 16 + 8 + 2 = 26
+! Which must be lossless? | A program file | A photo | A song | A video call :: Every bit matters.
+! A photo's time and GPS are | metadata | pixels | overflow | compression :: About the photo.
+! Adding 1 to the largest 4-bit number, 1111, causes | overflow | roundoff | nothing | compression :: Needs 5 bits.
+#
+^ I can explain the internet.
+- **Packets, IP** (address), **TCP** (reliable), **UDP** (fast), **DNS** (names), **HTTP/S**. **Routing**; **redundancy** = **fault tolerant**. **Web** runs on the internet.
+- **Bandwidth** vs. **latency**.
+- **Security**: **symmetric** key; **public-key**; **certificates**; **MFA**; **phishing, malware, DDoS**.
+- **Digital divide**; open standards; **parallel** and distributed computing.
+> A cable breaks but email arrives => **Fault tolerance**
+~ protocol = an agreed set of rules
+~ fault tolerant = still working when parts fail
+? DNS turns | names into IP addresses | words to sound | bits to bytes | keys to locks :: Phone book.
+? The web and the internet are | not the same | the same | both cables | both browsers :: Web is a service on it.
+!n How many seconds does it take to send 80 megabits at 20 megabits a second? | 4 | s | 0 :: 80 ÷ 20 = 4
+! In public-key encryption, you lock with | the receiver's public key | your password | their private key | DNS :: They unlock privately.
+! Unequal access to technology is the | digital divide | bandwidth | latency | cloud :: Fairness.
+@g9 Python programming | Write programs that decide, repeat, remember and save.
+#
+^ I can use control flow.
+- `if / elif / else`; `and, or, not`; `for x in seq`, `range(a, b, step)`; `while`; `break`, `continue`.
+- **Nested** loops: rows and columns. **Accumulator**, **flag**, **sentinel**.
+- `%`: `n % 2 == 0` even. **Off-by-one** errors.
+- **Trace table** to debug.
+> `for i in range(1, 4): print(i * "x")` => x, xx, xxx
+~ sentinel = a value that ends a loop
+~ nested loop = a loop inside a loop
+?n `s = 0; for i in range(2, 11, 2): s += i.` What is s? | 30 |  | 0 :: 2 + 4 + 6 + 8 + 10 = 30
+? `while n != 1` can run forever if n | never becomes 1 | starts at 1 | is even | is a string :: Condition.
+!n `c = 0; for a in range(3): for b in range(5): c += 1.` What is c? | 15 |  | 0 :: 3 × 5 = 15
+! `not (x > 3 and x < 9)` equals | x <= 3 or x >= 9 | x <= 3 and x >= 9 | x > 9 | x < 3 :: De Morgan.
+! Which prints even numbers 0–8? | range(0, 9, 2) | range(0, 8, 2) | range(2, 9) | range(8) :: Stop is not included.
+#
+^ I can write functions.
+- `def name(params):` + `return`. **Default** and **keyword** arguments. **Return many**: `return a, b`.
+- **Scope**: local vs. global. **Docstring**. Small, one job, tested.
+- **Recursion**: base case + smaller call.
+- `def fact(n): return 1 if n == 0 else n * fact(n - 1)`.
+> `fact(4)` => 4 × 3 × 2 × 1 = **24**
+~ recursion = a function that calls itself
+~ base case = the case that stops recursion
+?n `def f(n): return 0 if n == 0 else n + f(n - 1)`. What is f(5)? | 15 |  | 0 :: 5 + 4 + 3 + 2 + 1 = 15
+? Recursion with no base case causes | a RecursionError | 0 | a list | faster code :: Endless calls.
+!n `def g(x, y=3): return x * y + 1`. What is g(4)? | 13 |  | 0 :: 4 × 3 + 1 = 13
+! `def h(): print(5)` then `x = h()`. What is x? | None | 5 | "5" | an error :: No return.
+! Why split code into functions? | Reuse and testing | To use memory | To hide bugs | Python requires it :: One job each.
+#
+^ I can use lists and dictionaries.
+- **List comprehension**: `[x*x for x in nums if x > 0]`. Methods `append, extend, pop, sort, sorted()`.
+- **Dictionary** `d[k]`, `get`, `items()`, `in`. **Tuple** cannot change; **set** unique.
+- Lists are **mutable**: aliasing; `copy()`.
+- **List of dictionaries** = table.
+> `[n for n in [1, 2, 3, 4] if n % 2 == 0]` => **[2, 4]**
+~ mutable = able to be changed in place
+~ tuple = an ordered group that cannot be changed
+?n `sum([x * 2 for x in [1, 3, 5]])` is what? | 18 |  | 0 :: 2 + 6 + 10 = 18
+? Which removes duplicates? | set(items) | list(items) | tuple(items) | sorted(items) :: Unique.
+!n What is `len(set([1, 1, 2, 3, 3, 3]))`? | 3 |  | 0 :: 1 + 1 + 1 = 3
+! `a = [1]; b = a; b.append(2); print(a)` shows | [1, 2] | [1] | [2] | an error :: Same list.
+! `sorted(x)` differs from `x.sort()` because it | returns a new list | changes x | is random | removes items :: x stays.
+#
+^ I can work with files.
+- `with open("a.txt") as f:` closes for you. Modes **r, w** (erases!), **a** (add). `read()`, `readlines()`, `for line in f:`, `strip()`, `split(",")`.
+- **CSV**: `csv.DictReader`; **JSON**: `json.load`, `json.dump`.
+- **Exceptions**: `try / except FileNotFoundError / finally`.
+- Convert text to numbers.
+> `"3,4,5".split(",")` => **["3", "4", "5"]** (strings!)
+~ exception = an error a program can catch
+~ CSV = a text file with values separated by commas
+? Mode "w" on a file that exists | erases it first | adds to the end | fails | reads it :: Use "a" to add.
+? `with` is used because it | closes the file for you | is faster | encrypts | prints :: Even after errors.
+!n `sum(int(x) for x in "3,4,5".split(","))` is what? | 12 |  | 0 :: 3 + 4 + 5 = 12
+! `int("7\n".strip())` gives | 7 | an error | "7" | 70 :: Newline removed.
+! Best way to handle a missing file: | try/except FileNotFoundError | ignore | delete the code | while True :: Friendly message.
+@g9 Spanish I | Say who you are, what you do and what you did.
+#
+^ I can use the present tense.
+- **-ar**: -o, -as, -a, -amos, -áis, -an. **-er**: -o, -es, -e, -emos, -éis, -en. **-ir**: -o, -es, -e, **-imos, -ís**, -en.
+- **Stem change** (boot): *e→ie* quiero, *o→ue* puedo, *e→i* pido; not *nosotros*.
+- **Yo-irregular**: *hago, pongo, salgo, tengo, vengo, digo, conozco, sé, doy, veo*.
+- *no* before the verb. *Usted* takes the *él* form.
+> *Nosotros ___ (poder).* => **podemos** (no change)
+~ conjugate = change a verb to match its subject
+~ usted = you, formal
+? *Ellos ___ (vivir) aquí.* | viven | vivimos | vive | vivan :: -en.
+? *Yo ___ (hacer) la cena.* | hago | hazo | haco | hace :: Irregular yo.
+! *Tú ___ (querer) agua.* | quieres | queres | quieros | quiere :: e → ie.
+! *Nosotros ___ (escribir).* | escribimos | escribemos | escriben | escribamos :: -ir.
+! *¿Usted ___ (hablar) inglés?* | habla | hablas | hablo | hablan :: él form.
+#
+^ I can use ser and estar.
+- **Ser**: *soy, eres, es, somos, sois, son*: **DOCTOR**: description, occupation, characteristic, time, origin, relationship.
+- **Estar**: *estoy, estás, está, estamos, estáis, están*: **PLACE**: position, location, action (-ndo), condition, emotion.
+- *Es aburrido* boring / *está aburrido* bored. Events: *La fiesta es en mi casa*.
+- *Estoy comiendo.*
+> *La sopa ___ fría.* => **está** (condition)
+~ ser = to be (what something is)
+~ estar = to be (how or where it is)
+? *Mi madre ___ médica.* | es | está | son | estás :: Occupation.
+? *Los libros ___ en la mesa.* | están | son | es | está :: Location.
+! *Hoy ___ lunes.* | es | está | son | hay :: Day.
+! *Ana está lista* means | Ana is ready | Ana is clever | Ana is a list | Ana is late :: Condition.
+! *Nosotros ___ estudiando.* | estamos | somos | están | son :: Action now.
+#
+^ I can use the preterite.
+- **-ar**: é, aste, ó, amos, asteis, aron. **-er/-ir**: í, iste, ió, imos, isteis, ieron.
+- **ser/ir**: *fui, fuiste, fue, fuimos, fuisteis, fueron*. *hacer*: *hice, hiciste, hizo*. *tener*: *tuve*. *estar*: *estuve*.
+- *-car* qué, *-gar* gué, *-zar* cé in *yo*.
+- *ayer, anoche, el lunes pasado*.
+> *Ayer yo ___ (llegar) tarde.* => **llegué**
+~ preterite = past tense for finished actions
+~ anoche = last night
+? *Ella ___ (comer) pan.* | comió | comí | come | comieron :: -ió.
+? *Nosotros ___ (ir) al parque.* | fuimos | vamos ayer | ibamos fui | fueron :: ir.
+! *Yo ___ (buscar) mis llaves.* | busqué | buscé | buscó | busco :: qué.
+! *Ellos ___ (hacer) un pastel.* | hicieron | hacieron | hizo | hicimos :: hic-.
+! *Hablo* vs. *habló*: the second means | he or she spoke | I speak | I spoke | they speak :: Accent.
+#
+^ I can use everyday vocabulary.
+- **Familia**: *hermano, abuela, tío, primo*. **Casa**: *cocina, baño, dormitorio*. **Comida**: *desayuno, almuerzo, cena*. **Ropa**: *camisa, pantalones, zapatos*. **Tiempo**: *hace frío, llueve*.
+- *tengo hambre, sed, sueño, prisa, … años*. *me gusta(n)*. *hay*.
+- Questions: *qué, quién, dónde, cuándo, por qué, cuánto*.
+- **Hora**: *son las tres y media*.
+> *I'm 15.* => ***Tengo** quince años*
+~ me gusta = I like
+~ tener hambre = to be hungry
+? *Me ___ los perros.* | gustan | gusta | gusto | gustas :: Plural.
+? *I'm thirsty* is | Tengo sed | Soy sed | Estoy sed | Hago sed :: tener.
+! *Es la una y cuarto* is | 1:15 | 1:45 | 1:30 | 4:01 :: Quarter past.
+! Your mother's brother is your | tío | primo | abuelo | sobrino :: Uncle.
+! *Hace calor* means | It is hot | I am hot-tempered | It makes heat | It is a color :: Weather.
+@g9 French I | Everyday French, built correctly from the start.
+#
+^ I can use the present tense.
+- **-er**: e, es, e, ons, ez, ent (*-ent* silent). **-ir**: is, is, it, issons, issez, issent. **-re**: s, s, –, ons, ez, ent.
+- **être**: *suis, es, est, sommes, êtes, sont*. **avoir**: *ai, as, a, avons, avez, ont*. **aller**: *vais, vas, va, allons, allez, vont*. **faire**: *fais, fais, fait, faisons, faites, font*.
+- **ne … pas**. *Nous mangeons, commençons.*
+- **Futur proche**: *je vais manger*.
+> *Ils ___ (finir).* => **finissent**
+~ être = to be
+~ futur proche = aller plus an infinitive: going to
+? *Vous ___ (faire) du sport.* | faites | faisez | font | fait :: Irregular.
+? *Nous ___ (manger).* | mangeons | mangons | mangez | manges :: Keeps soft g.
+! *Elle ___ (vendre) des fleurs.* | vend | vendt | vende | vends :: No ending.
+! *I am going to study:* | Je vais étudier | Je vais étudie | J'étudie vais | Je suis étudier :: Futur proche.
+! *Je n'ai pas* means | I do not have | I am not | I have | I do not go :: avoir.
+#
+^ I can use articles and agreement.
+- **le, la, l', les**; **un, une, des**; **partitive** *du, de la, de l'* (some). After *pas*: **de**: *pas de lait*.
+- Contractions: *à + le = **au***, *de + le = **du***, *aux, des*.
+- Adjectives: +e, +s; after the noun, except **BAGS** (beauty, age, goodness, size): *une **petite** maison*.
+- *beau/bel/belle, nouveau/nouvel/nouvelle*.
+> *Je vais ___ cinéma.* => **au**
+~ partitive article = du, de la, des: some
+~ agreement = matching gender and number
+? *Je bois ___ eau.* | de l' | du | de la | des :: Vowel.
+? *Il n'a pas ___ pain.* | de | du | des | le de :: After pas.
+! *une ___ fille* (tall) | grande | grand | grandes | grands :: Size: before.
+! *Elle parle ___ professeur* (to the) | au | à le | aux | du :: à + le.
+! *des chaussures ___* (white) | blanches | blancs | blanche | blanc :: Feminine plural.
+#
+^ I can use the passé composé.
+- **avoir/être** + participle: *mangé, fini, vendu*. Irregular: *fait, vu, pris, mis, eu, été, dit, bu, lu*.
+- **être** verbs: motion and change (*aller, venir, partir, naître, mourir …*) + reflexives: **agree**.
+- *Je n'ai pas vu.*
+- *hier, la semaine dernière*.
+> *Elles ___ (partir).* => **sont parties**
+~ passé composé = the past tense for completed actions
+~ hier = yesterday
+? *J'ai ___ (voir) un film.* | vu | voir | vus | voyé :: Irregular.
+? *Il ___ allé au lac.* | est | a | es | sont :: être.
+! *Nous avons ___ (prendre) le train.* | pris | prendu | prené | prit :: Irregular.
+! *She did not come:* | Elle n'est pas venue | Elle n'a pas venu | Elle est ne pas venue | Elle pas venue :: être + e.
+! *Tu as ___ (boire) du thé.* | bu | boit | buvé | boi :: Irregular.
+#
+^ I can use everyday vocabulary.
+- **Famille**: *frère, sœur, grand-mère, oncle*. **Maison**: *cuisine, chambre, salle de bains*. **Repas**: *petit déjeuner, déjeuner, dîner*. **Vêtements**: *chemise, pantalon, chaussures*. **Temps**: *il pleut, il fait froid*.
+- *j'ai faim, soif, sommeil, 15 ans*. *il y a*.
+- *qui, quoi, où, quand, pourquoi, combien*; **est-ce que**.
+- **Heure**: *il est trois heures et demie*.
+> *I am 15.* => ***J'ai** quinze ans*
+~ il y a = there is, there are
+~ avoir faim = to be hungry
+? *Où habites-tu?* asks | where you live | who you are | when you eat | how you are :: Où = where.
+? *Il est midi moins le quart* is | 11:45 | 12:15 | 12:45 | 11:15 :: Minus a quarter.
+! *Il fait beau* means | The weather is nice | He is handsome | He makes beauty | It is hot :: Weather.
+! *Combien ça coûte?* asks for the | price | time | name | place :: How much.
+! *la chambre* is a | bedroom | kitchen | closet | bathroom :: False friend.
+@g9 German I | Clear rules, long words, friendly logic.
+#
+^ I can use nouns and gender.
+- **der** (m), **die** (f), **das** (n); plural **die**. **ein, eine, ein**; negative **kein**. All nouns **capital**.
+- Clues: **-ung, -heit, -keit, -schaft, -ion** die; **-chen, -lein** das; **-er** (people), days, seasons der.
+- **Plurals**: -e, -er, -(e)n, -s, umlaut: *der Apfel → die Äpfel*.
+- **Compounds** take the last word's gender: *die Haustür*.
+> *das Haus + die Tür* => **die** Haustür
+~ das Mädchen = the girl (neuter because of -chen)
+~ Umlaut = the dots on ä, ö, ü
+? Which article goes with *Zeitung*? | die | der | das | den :: -ung.
+? *Das ist ___ Hund* (a) | ein | eine | einen | der ein :: Masculine nominative.
+! Words in *-chen* are | neuter | feminine | masculine | plural :: das.
+! Which is written right? | Der Hund ist klein. | Der hund ist klein. | der Hund ist Klein. | Der Hund Ist klein. :: Nouns capital.
+! *I have no time* uses | keine Zeit | nicht Zeit | nein Zeit | kein Zeit :: Zeit is feminine.
+#
+^ I can use the present tense.
+- *ich* **-e**, *du* **-st**, *er/sie/es* **-t**, *wir* **-en**, *ihr* **-t**, *sie/Sie* **-en**.
+- **sein**: *bin, bist, ist, sind, seid, sind*. **haben**: *habe, hast, hat, haben, habt, haben*.
+- **Stem change** du/er: *fahren → fährt*, *sprechen → spricht*, *lesen → liest*.
+- **Modals**: *kann, muss, will, darf, soll, mag* + infinitive at the end.
+> *Er ___ (schlafen).* => **schläft**
+~ Sie = you, formal
+~ modal verb = can, must, want to and so on
+? *Wir ___ (wohnen) in Bonn.* | wohnen | wohnt | wohne | wohnst :: -en.
+? *Du ___ (sein) nett.* | bist | ist | bin | seid :: sein.
+! *Sie* (she) *___ (sprechen) Deutsch.* | spricht | sprecht | sprechen | sprichst :: e → i.
+! *I can swim:* | Ich kann schwimmen | Ich kann schwimme | Ich schwimmen kann | Ich kannst schwimmen :: Infinitive last.
+! *Ihr ___ (haben) Glück.* | habt | haben | hat | hast :: ihr.
+#
+^ I can use the accusative.
+- **Direct object**: only masculine changes: **der → den, ein → einen, kein → keinen, mein → meinen**.
+- Pronouns: *mich, dich, ihn, sie, es, uns, euch, sie/Sie*.
+- Prepositions **durch, für, gegen, ohne, um** take accusative.
+- *Es gibt* + accusative.
+> *Ich habe ___ Bruder.* => **einen**
+~ accusative = the case of the direct object
+~ für = for
+? *Ich sehe ___ Mann.* | den | der | dem | die :: Direct object.
+? *Das Geschenk ist für ___* (him) | ihn | er | ihm | sein :: für + accusative.
+! *Sie kauft ___ Lampe* (a, f.) | eine | einen | ein | einer :: Feminine unchanged.
+! *Der Hund beißt den Mann.* Who is bitten? | The man | The dog | Both | Neither :: den.
+! *Es gibt ___ Park hier* (a, m.) | einen | ein | eine | einem :: es gibt + accusative.
+#
+^ I can use word order.
+- **Verb second** in statements: *Heute **gehe** ich ins Kino.* Yes/no question: verb **first**. W-questions: *Wo **wohnst** du?*
+- **Time – manner – place**: *Ich fahre morgen mit dem Bus nach Köln.*
+- **weil, dass, wenn, ob**: verb **last**: *… weil ich müde **bin***. *und, aber, oder, denn, sondern*: no change.
+- **Separable**: *Ich **stehe** um 7 **auf**.*
+> *I stay home because I am sick.* => *Ich bleibe zu Hause, weil ich krank **bin**.*
+~ separable verb = a verb whose prefix moves to the end
+~ weil = because (verb goes last)
+? *Morgen ___ .* | spiele ich Tennis | ich spiele Tennis | ich Tennis spiele | Tennis spielen ich :: Verb second.
+? Right question: | Kommst du heute? | Du kommst heute? Ja nein | Heute du kommst? | Du heute kommst? :: Verb first.
+! *Ich glaube, dass er ___.* | recht hat | hat recht | recht haben | hat er recht :: Verb last.
+! *anrufen*: *Ich ___ dich ___.* | rufe … an | anrufe … – | an … rufe | rufen … an :: Prefix last.
+! Correct order: | Ich fahre heute mit dem Zug nach Bonn. | Ich fahre nach Bonn heute mit dem Zug. | Ich fahre mit dem Zug nach Bonn heute. | Ich heute fahre nach Bonn. :: Time, manner, place.
+@g9 Mandarin I | Four tones, no conjugation, and characters with stories.
+#
+^ I can use pinyin and tones.
+- **Pinyin**: Latin letters. **Tones**: **1** high flat *mā* 妈 mother; **2** rising *má* 麻 hemp; **3** dip *mǎ* 马 horse; **4** falling *mà* 骂 scold; neutral *ma* 吗 question.
+- Sounds: **x** (sh, smiling), **q** (ch), **zh** (j, tongue back), **c** (ts), **z** (dz), **ü**.
+- **Two third tones**: first becomes second: *nǐ hǎo → ní hǎo*.
+- *bù* → *bú* before a fourth tone.
+> *mǎ* and *mā* => **horse** and **mother**: tone changes meaning
+~ pinyin = the system for writing Mandarin sounds in Latin letters
+~ tone = the pitch pattern of a syllable
+? The fourth tone | falls sharply | rises | dips | is flat :: Like a firm No!
+? *q* sounds most like | ch | k | kw | g :: Tongue forward.
+! *nǐ hǎo* is said with tones | 2–3 | 3–3 | 4–3 | 1–1 :: Tone change.
+! *ma* at the end of a sentence makes it | a yes/no question | past | plural | polite :: 吗.
+! The rising mark ´ is tone | 2 | 1 | 3 | 4 :: má.
+#
+^ I can read basic characters.
+- **Strokes**: left to right, top to bottom, outside before inside, close last. **Radical**: meaning hint: 氵 water, 亻 person, 口 mouth, 女 woman, 木 tree.
+- **Pictographs**: 人 person, 山 mountain, 日 sun, 月 moon, 水 water, 火 fire. **Combine**: 日 + 月 = **明** bright; 木 + 木 = **林** woods; 女 + 子 = **好** good.
+- Most: radical + **sound** part: 妈 (女 + 马).
+- **Numbers** 一二三四五六七八九十. **Simplified** vs. traditional.
+> 二十三 => 2 × 10 + 3 = **23**
+~ radical = the part of a character that hints at meaning
+~ pictograph = a character that began as a picture
+? 山 means | mountain | water | person | sun :: Three peaks.
+?n What number is 五十六? | 56 |  | 0 :: 5 × 10 + 6 = 56
+! A character with 氵 likely relates to | water | fire | trees | speech :: 河 river.
+! 好 joins the parts for | woman and child | sun and moon | tree and tree | mouth and horse :: Good.
+! In 妈 the part 马 gives | the sound | the meaning | the tone number | nothing :: mǎ → mā.
+#
+^ I can build sentences.
+- **Subject + time + place + verb + object**: 我今天在家吃饭 *Wǒ jīntiān zài jiā chīfàn*.
+- **No conjugation, no plural**: 我是, 你是, 他是. **不 bù** not; **没 méi** not have/did not. **了 le** completed.
+- **吗** question; question words **stay in place**: 你叫**什么**? *Nǐ jiào shénme?*
+- **的 de** possession: 我的书. **很 hěn** links adjectives: 我很好.
+> *I do not drink coffee.* => 我**不**喝咖啡 *Wǒ bù hē kāfēi*
+~ 不 bù = not
+~ 的 de = shows possession
+? Where does time go? | Before the verb | At the end | After the object | Anywhere last :: 今天.
+? *Do you speak Chinese?* | 你说中文吗? | 吗你说中文? | 你吗说中文? | 说你中文? :: 吗 last.
+! *I do not have a dog:* the negative word is | 没 | 不 | 了 | 吗 :: 没有.
+! *He is tall* is | 他很高 | 他是高 | 他高是 | 很他高 :: 很, not 是.
+! *my teacher* is | 我的老师 | 老师的我 | 我老师的 | 的我老师 :: Possessor first.
+#
+^ I can use measure words.
+- **Number + measure word + noun**: 三**个**人 three people; 两**本**书 two books; 一**只**猫 a cat; 四**张**纸 (flat); 五**条**鱼 (long); 一**杯**茶 (cup); 六**块**钱 (money).
+- **两 liǎng**, not 二, for two of something. After 这/那 too: 这**本**书.
+- **个 gè** is the general one.
+- Ask: **几 jǐ** (few), **多少 duōshao** (many).
+> *two cups of tea* => **两杯茶** *liǎng bēi chá*
+~ measure word = a word needed between a number and a noun
+~ 个 gè = the general measure word
+? For books use | 本 běn | 张 zhāng | 只 zhī | 条 tiáo :: Volumes.
+? *two people* is | 两个人 | 二个人 | 两人个 | 二人本 :: 两 + 个.
+! 张 is used for | flat things | cats | long thin things | cups :: Paper, tables.
+! *this cat* is | 这只猫 | 这猫只 | 只这猫 | 这个本猫 :: 这 + 只.
+! 多少钱? asks | How much money? | How many people? | What time? | Which book? :: Shopping.
+@g9 Latin I | The language behind half of English.
+#
+^ I can decline first nouns.
+- **First declension** (mostly f.): *puella, puellae, puellae, puellam, puellā*; pl. *puellae, puellārum, puellīs, puellās, puellīs*.
+- **Second** m.: *servus, -ī, -ō, -um, -ō*; pl. *-ī, -ōrum, -īs, -ōs, -īs*. **Neuter**: *bellum*; nominative = accusative; pl. **-a**.
+- **Dictionary form**: *puella, puellae, f.* Stem from the **genitive**.
+- Adjectives agree in **gender, number, case**: *puella bona*.
+> *many wars* (subject) => ***multa bella***
+~ declension = a group of nouns with the same endings
+~ agree = match in gender, number and case
+? Accusative singular of *puella*: | puellam | puellae | puellā | puellās :: -am.
+? Genitive plural of *servus*: | servōrum | servārum | servīs | servōs :: -ōrum.
+! Nominative plural of *bellum*: | bella | bellī | bellae | bellōs :: Neuter -a.
+! *poēta* (m.) + *bonus*: | poēta bonus | poēta bona | poēta bonum | poētae bona :: Gender, not ending.
+! The stem of *ager, agrī* is | agr- | ager- | agrī- | ag- :: From the genitive.
+#
+^ I can use the present system.
+- **Present**: *amō, amās, amat, amāmus, amātis, amant*. 2nd: *moneō*. 3rd: *regō, regis*. 4th: *audiō*.
+- Personal endings **-ō/-m, -s, -t, -mus, -tis, -nt**.
+- **Imperfect**: **-ba-**: *amābam* I was loving. **Future**: 1st/2nd **-bō, -bis**; 3rd/4th **-am, -ēs, -et**.
+- **sum**: *sum, es, est, sumus, estis, sunt*; *eram; erō*. **Imperative**: *amā! amāte!*
+> *portābāmus* => **we were carrying**
+~ conjugation = a group of verbs with the same endings
+~ imperfect = past action going on
+? *amant* means | they love | he loves | we love | you love :: -nt.
+? *vidēbat* means | he was seeing | he will see | he sees | they saw :: -ba-.
+! *portābit* means | he will carry | he carried | he was carrying | he carries :: 1st conjugation future.
+! *estis* means | you (plural) are | they are | we are | he is :: sum.
+! *Audīte!* is said to | several people | one person | nobody | a god only :: Plural.
+#
+^ I can use the cases.
+- **Nominative** subject; **genitive** *of*; **dative** *to, for*; **accusative** direct object; **ablative** *by, with, from, in*; **vocative** address: *Mārce!*
+- **Order is free**: endings decide. *Puellam puer videt* = The boy sees the girl.
+- **Prepositions**: *ad, in* (into) + acc.; *in* (in), *cum, ex, ab, dē* + abl.
+- Predicate noun: nominative.
+> *Fīlius rēgīnae rosam dat.* (rēgīnae dative) => The son gives **the queen** a rose
+~ dative = the case for to or for someone
+~ ablative = the case for by, with, from or in
+? *Agricola equum amat.* Who loves? | The farmer | The horse | Both | Neither :: Nominative.
+? *in silvam* (accusative) means | into the woods | in the woods | from the woods | of the woods :: Motion.
+! *cum amīcīs* means | with friends | of friends | to friends | friends (subject) :: Ablative.
+! *Canem puer timet.* | The boy fears the dog | The dog fears the boy | The boy's dog fears | They fear dogs :: canem accusative.
+! *liber puellae* most likely means | the girl's book | the book girl | the girl reads | to the books :: Genitive.
+#
+^ I can read short passages.
+- Method: **verb** first (person, tense) → **subject** (nom.) → **object** (acc.) → the rest. Then smooth English.
+- No *a/the*: add them. **Enclitic -que** = and: *Rōma Graeciaque*. *-ne* = question. *nōn, sed, quod* because, *ubi* when/where.
+- **Derivatives** help: *aqua → aquatic; portāre → export; līber → library, liberate?* (*liber* book, *līber* free).
+- *Senātus Populusque Rōmānus* SPQR.
+> *Rōmulus frātrem necat quod mūrum rīdet.* => Romulus kills his brother **because he laughs at the wall**
+~ enclitic = a small word joined to the end of another
+~ derivative = an English word that comes from Latin
+? *puerī puellaeque* means | boys and girls | boys of the girl | the boy's girls | boys or girls :: -que.
+? *Quid portās?* asks | What are you carrying? | Who carries? | Where is the port? | Why carry? :: -s = you.
+! *Nautae in īnsulā habitant.* | The sailors live on the island. | The sailor lives in islands. | The sailors go into the island. | The island has sailors' homes. :: Ablative: in.
+! *Magister discipulōs nōn audit.* | The teacher does not hear the students. | The students do not hear the teacher. | The teacher hears no one's students. | The student is not heard. :: Endings.
+! Which English word comes from *terra*? | territory | terror | tertiary | tear :: Land.

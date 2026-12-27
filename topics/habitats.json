@@ -1,0 +1,338 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "habitats",
+ "title": "Animals, plants and habitats",
+ "subject": "Science",
+ "grade": "elementary",
+ "level": "grade-2",
+ "scene": "page",
+ "summary": "See how living things fit the places they live and depend on each other.",
+ "standards": [
+  "NGSS 2-LS4-1",
+  "NGSS 2-LS2-2"
+ ],
+ "chapters": [
+  {
+   "id": "what-is-a-habitat",
+   "title": "What is a habitat?",
+   "goal": "I can say what living things get from their habitat.",
+   "activity": {},
+   "notes": [
+    "A **habitat** is the place where a plant or animal lives.",
+    "It gives **food, water, air, shelter and space**.",
+    "A pond is a habitat. So is a forest, a desert, or even one old log.",
+    "Different habitats have different living things."
+   ],
+   "example": {
+    "q": "A frog lives by a pond. How does the pond help it?",
+    "a": "The frog gets **water**, eats **insects** there, and hides in the plants for **shelter**."
+   },
+   "words": [
+    [
+     "habitat",
+     "the place where a living thing lives"
+    ],
+    [
+     "shelter",
+     "a safe place to rest or hide"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does a habitat give an animal?",
+     "options": [
+      "Food, water and shelter",
+      "Toys and games",
+      "Only water",
+      "Only a name"
+     ],
+     "why": "Living things need all of these."
+    },
+    {
+     "q": "Which is a habitat for a fish?",
+     "options": [
+      "A pond",
+      "A tree top",
+      "A sand dune",
+      "A cave with no water"
+     ],
+     "why": "Fish need water to breathe and move."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which is NOT something animals need from a habitat?",
+     "options": [
+      "Money",
+      "Water",
+      "Air",
+      "Food"
+     ],
+     "why": "Animals need food, water, air, shelter and space."
+    },
+    {
+     "q": "A log on the forest floor has beetles and moss. The log is…",
+     "options": [
+      "a small habitat",
+      "not alive, so not a habitat",
+      "an animal",
+      "a food only for people"
+     ],
+     "why": "Even a small place can be a home."
+    },
+    {
+     "q": "Why does a bird build a nest?",
+     "options": [
+      "For shelter for its eggs",
+      "To find water",
+      "To make air",
+      "To grow plants"
+     ],
+     "why": "A nest keeps eggs safe and warm."
+    }
+   ]
+  },
+  {
+   "id": "hot-cold-wet-and-dry",
+   "title": "Hot, cold, wet and dry",
+   "goal": "I can match living things to their habitats.",
+   "activity": {},
+   "notes": [
+    "**Deserts** are dry. A cactus stores water in its thick stem.",
+    "**Rain forests** are warm and wet. They have more kinds of living things than anywhere else on land.",
+    "**Polar lands** are very cold. Polar bears have thick fur and fat.",
+    "**Oceans** are salty water. Fish have gills and fins.",
+    "**Grasslands** have grass and few trees. Fast runners like zebras live there."
+   ],
+   "example": {
+    "q": "Why would a polar bear not do well in a desert?",
+    "a": "Its thick fur and fat keep heat in. It would get **too hot**, and there is little water."
+   },
+   "words": [
+    [
+     "desert",
+     "a very dry place"
+    ],
+    [
+     "rain forest",
+     "a warm forest with lots of rain"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What helps a cactus live in a dry place?",
+     "options": [
+      "It stores water",
+      "It has fur",
+      "It has big thin leaves",
+      "It can swim"
+     ],
+     "why": "Its stem holds water for a long time."
+    },
+    {
+     "q": "Which place has the most kinds of living things on land?",
+     "options": [
+      "A rain forest",
+      "A desert",
+      "A polar land",
+      "A parking lot"
+     ],
+     "why": "It is warm and wet all year."
+    }
+   ],
+   "test": [
+    {
+     "q": "What helps a polar bear stay warm?",
+     "options": [
+      "Thick fur and fat",
+      "Gills",
+      "A long neck",
+      "Bright feathers"
+     ],
+     "why": "They keep the heat in."
+    },
+    {
+     "q": "Which animal fits a grassland best?",
+     "options": [
+      "A zebra",
+      "A shark",
+      "A polar bear",
+      "A starfish"
+     ],
+     "why": "Zebras eat grass and run fast."
+    },
+    {
+     "q": "What do gills help a fish do?",
+     "options": [
+      "Breathe in water",
+      "Run",
+      "See in the dark",
+      "Keep dry"
+     ],
+     "why": "Gills take oxygen from water."
+    }
+   ]
+  },
+  {
+   "id": "plants-need-helpers",
+   "title": "Plants need helpers",
+   "goal": "I can explain how animals help plants.",
+   "activity": {},
+   "notes": [
+    "Plants need **sunlight and water** to grow.",
+    "Bees, butterflies and bats move **pollen** from flower to flower. This is **pollination**. Then the plant can make seeds.",
+    "Animals also move **seeds**. Some seeds stick to fur. Some are eaten in fruit and dropped far away.",
+    "Wind and water move pollen and seeds too."
+   ],
+   "example": {
+    "q": "A bee visits a flower for nectar. How does the flower get help?",
+    "a": "Pollen sticks to the bee and **rubs off on the next flower**, so that flower can make seeds."
+   },
+   "words": [
+    [
+     "pollen",
+     "a yellow powder made by flowers"
+    ],
+    [
+     "pollination",
+     "moving pollen from flower to flower so seeds can form"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What do bees carry between flowers?",
+     "options": [
+      "Pollen",
+      "Seeds",
+      "Leaves",
+      "Water"
+     ],
+     "why": "It sticks to their fuzzy bodies."
+    },
+    {
+     "q": "How can a dog help a plant?",
+     "options": [
+      "Seeds stick to its fur",
+      "It makes sunlight",
+      "It waters roots",
+      "It grows leaves"
+     ],
+     "why": "The seeds fall off in a new place."
+    }
+   ],
+   "test": [
+    {
+     "q": "What must happen before most flowers can make seeds?",
+     "options": [
+      "Pollination",
+      "Snow",
+      "Eating",
+      "Digging"
+     ],
+     "why": "Pollen has to move first."
+    },
+    {
+     "q": "Two plants are the same, but one is kept in the dark. What will happen?",
+     "options": [
+      "The one in the dark will not grow well",
+      "It will grow faster",
+      "Nothing changes",
+      "It will turn into a flower"
+     ],
+     "why": "Plants need light."
+    },
+    {
+     "q": "A bird eats a berry and flies away. How does this help the plant?",
+     "options": [
+      "The seeds travel to a new place",
+      "The bird makes pollen",
+      "The plant gets warmer",
+      "The berry grows back"
+     ],
+     "why": "Seeds drop far from the parent plant."
+    }
+   ]
+  },
+  {
+   "id": "when-habitats-change",
+   "title": "When habitats change",
+   "goal": "I can say what happens when a habitat changes.",
+   "activity": {},
+   "notes": [
+    "Habitats can change because of **fire, floods, dry weather or people**.",
+    "Some living things **move** away, some **adjust**, and some **die**.",
+    "Beavers build dams. This turns a stream into a pond. It is bad for some animals and good for others.",
+    "People can help by planting trees, picking up trash and keeping some land wild."
+   ],
+   "example": {
+    "q": "A pond dries up. What could happen to the ducks?",
+    "a": "They may **fly to another pond** to find food and water. Fish cannot leave, so they may die."
+   },
+   "words": [
+    [
+     "change",
+     "become different"
+    ],
+    [
+     "protect",
+     "keep safe"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What might animals do if their food runs out?",
+     "options": [
+      "Move to a new place",
+      "Stop needing food",
+      "Turn into plants",
+      "Sleep forever"
+     ],
+     "why": "They need food to live."
+    },
+    {
+     "q": "What is one way people help habitats?",
+     "options": [
+      "Planting trees",
+      "Dropping trash",
+      "Filling in ponds",
+      "Cutting all the grass"
+     ],
+     "why": "Trees give food and shelter."
+    }
+   ],
+   "test": [
+    {
+     "q": "A beaver dam floods a field. Who might like the new pond?",
+     "options": [
+      "Ducks",
+      "Field mice",
+      "Rabbits",
+      "Ants"
+     ],
+     "why": "Ducks live on water."
+    },
+    {
+     "q": "Why is a fire hard on a forest animal?",
+     "options": [
+      "It loses food and shelter",
+      "It gets more space to hide",
+      "It gets more water",
+      "Nothing changes"
+     ],
+     "why": "Plants for food and hiding burn."
+    },
+    {
+     "q": "Which change is caused by people?",
+     "options": [
+      "Building a road",
+      "A storm",
+      "An earthquake",
+      "A dry summer"
+     ],
+     "why": "People build roads."
+    }
+   ]
+  }
+ ]
+}

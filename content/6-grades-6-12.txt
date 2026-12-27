@@ -1,0 +1,776 @@
+@ ratios-percents | Math | g6 | page | Ratios, rates and percents | Compare amounts with ratios, find unit rates and work with percents.
+@std CCSS 6.RP.A.1, CCSS 6.RP.A.3
+## Ratios
+^ I can write ratios and find equivalent ones.
+- A **ratio** compares two amounts: 3 red to 2 blue is 3 : 2 or 3/2.
+- **Order matters**. 3 : 2 is not 2 : 3.
+- Part-to-part (red to blue, 3 : 2) differs from part-to-whole (red to all, 3 : 5).
+- Multiply or divide both parts by the same number for an **equivalent ratio**: 3 : 2 = 6 : 4 = 15 : 10.
+> Paint mixes 5 yellow to 2 blue. How much blue goes with 20 yellow? => 20 is 5 × 4, so blue is 2 × 4 = **8**.
+~ ratio = a comparison of two amounts
+~ equivalent ratios = ratios that show the same comparison
+?n Dogs to cats is 4 : 3. There are 12 dogs. How many cats? | 9 | cats | 0 :: 12 ÷ 4 × 3 = 9
+? Which is equivalent to 6 : 8? | 9 : 12 | 8 : 6 | 7 : 9 | 12 : 14 :: Both simplify to 3 : 4.
+!n A recipe uses 2 cups of rice to 5 cups of water. How much water for 6 cups of rice? | 15 | cups | 0 :: 6 ÷ 2 × 5 = 15
+!n A class has boys to girls 3 : 4 and 28 students. How many girls? | 16 | girls | 0 :: 28 ÷ 7 × 4 = 16
+! A bag has 5 red and 7 green marbles. What is the ratio of red to all? | 5 : 12 | 5 : 7 | 7 : 12 | 12 : 5 :: All means 5 + 7 = 12.
+## Unit rates
+^ I can find and use a unit rate.
+- A **rate** compares different units: 150 miles in 3 hours.
+- A **unit rate** is for **one**: 50 miles per hour.
+- Divide to find it. Check which unit goes on the bottom.
+- Unit prices show the better buy.
+> 4 pens cost $3. What is the price per pen? => 3 ÷ 4 = **$0.75 per pen**.
+~ rate = a ratio of two different units
+~ unit rate = a rate for one of something
+?n A car goes 240 km in 4 hours. What is its speed in km per hour? | 60 | km/h | 0 :: 240 ÷ 4 = 60
+? Which is the best buy? | 10 for $4 | 5 for $2.50 | 2 for $1 | 8 for $4 :: That is $0.40 each; the rest are $0.50.
+!n 6 apples cost $4.50. What do 10 cost? | 7.5 | dollars | 0 :: 4.5 ÷ 6 × 10 = 7.5
+!n A printer makes 45 pages in 3 minutes. How many in 8 minutes? | 120 | pages | 0 :: 45 ÷ 3 × 8 = 120
+!n A tap fills 18 L in 4 minutes. How many minutes to fill 27 L? | 6 | minutes | 0 :: 27 ÷ (18 ÷ 4) = 6
+## Percents
+^ I can find a percent, a part or a whole.
+- **Percent** means "out of 100". 35% = 35/100 = 0.35.
+- **Part** = percent × whole. 20% of 60 = 0.2 × 60 = 12.
+- **Whole** = part ÷ percent. If 12 is 20%, the whole is 12 ÷ 0.2 = 60.
+- Quick ones: 50% is half, 25% is a quarter, 10% is a tenth.
+> 18 of 24 students passed. What percent? => 18 ÷ 24 = 0.75 = **75%**.
+~ percent = a part out of 100
+~ whole = the full amount, or 100%
+?n What is 30% of 90? | 27 | | 0 :: 0.3 × 90 = 27
+?n Write 7/20 as a percent. | 35 | % | 0 :: 7 ÷ 20 × 100 = 35
+!n 15 is 25% of what number? | 60 | | 0 :: 15 ÷ 0.25 = 60
+!n A $80 coat is 15% off. What is the sale price? | 68 | dollars | 0 :: 80 × 0.85 = 68
+!n 9 out of 12 shots go in. What percent is that? | 75 | % | 0 :: 9 ÷ 12 × 100 = 75
+## Ratio tables and converting units
+^ I can use tables and ratios to convert units.
+- A **ratio table** keeps the same ratio in every column.
+- Points from a ratio table lie on a **straight line through (0, 0)**.
+- Unit conversions are ratios: 1 m = 100 cm, 1 ft = 12 in, 1 h = 60 min.
+- Going to a smaller unit, multiply. Going to a bigger unit, divide.
+> Convert 2.5 hours to minutes. => 2.5 × 60 = **150 minutes**.
+~ ratio table = a table of equivalent ratios
+~ convert = change to another unit
+?n How many inches are in 5 feet? | 60 | in | 0 :: 5 × 12 = 60
+?n A table pairs 3 → 7. What pairs with 15? | 35 | | 0 :: 15 ÷ 3 × 7 = 35
+!n Convert 3,400 g to kilograms. | 3.4 | kg | 0 :: 3400 ÷ 1000 = 3.4
+!n A cyclist goes 18 km per hour. How many meters per minute? | 300 | m | 0 :: 18 × 1000 ÷ 60 = 300
+! Which table shows equal ratios? | 2→5, 4→10, 6→15 | 2→5, 4→7, 6→9 | 2→5, 3→6, 4→7 | 2→5, 4→10, 6→16 :: Each second number is 2.5 times the first.
+@ essay-writing | English | g6 | page | Writing an essay | Plan, build and polish an essay that makes a clear point.
+@std CCSS W.6.1, CCSS W.6.2, CCSS W.6.5
+## The thesis
+^ I can write a clear thesis statement.
+- A **thesis** is one sentence that states your main point. It usually ends the introduction.
+- It must be something you can **support**, not just a fact or a topic.
+- Weak: "This essay is about dogs." Strong: "Schools should allow therapy dogs because they lower stress and help students focus."
+- The thesis hints at the order of your paragraphs.
+> Improve: "Phones are interesting." => Take a position and give reasons: **"Phones should stay in lockers during class because they distract students and make cheating easier."**
+~ thesis = the sentence that states an essay's main point
+~ position = the side you take
+? Which is the strongest thesis? | School should start later because teens need more sleep. | This essay is about school. | School starts at 8. | Sleep is a thing people do. :: It takes a side and gives a reason.
+? Where does a thesis usually go? | At the end of the introduction | In the last line of the essay | In the title only | In the middle of a body paragraph :: It tells readers what is coming.
+! What is wrong with "Whales are mammals" as an argument thesis? | It is a fact nobody would argue with | It is too long | It uses a verb | It has no title :: A thesis needs a point to support.
+! A thesis lists cost, then safety. What should the first body paragraph be about? | Cost | Safety | The conclusion | A new topic :: Follow the order you promised.
+! Which thesis is too broad? | Technology has changed everything. | Tablets help sixth graders practice math. | City buses should be free for students. | Our library should open on Sundays. :: One essay cannot cover everything.
+## Body paragraphs
+^ I can build a paragraph with evidence.
+- Start with a **topic sentence** that supports the thesis.
+- Give **evidence**: facts, quotes, examples.
+- **Explain** how the evidence proves the point. This is what students most often forget.
+- End by linking back. One main idea per paragraph.
+> Evidence: "Students who slept 9 hours scored higher." What should come next? => An explanation: **"This suggests that a later start could raise test scores."**
+~ topic sentence = the sentence that states a paragraph's main idea
+~ evidence = facts, quotes or examples that support a point
+? What should follow a quote in a body paragraph? | An explanation of what it shows | Another quote at once | The title | A new thesis :: Readers need to see the link.
+? How many main ideas should a paragraph have? | One | Three | As many as fit | None :: A new idea starts a new paragraph.
+! Which is the best evidence that recess helps learning? | A study that found better focus after recess | My friend likes recess | Recess is fun | Everybody knows it :: It is specific and can be checked.
+! Which sentence does not belong in a paragraph on saving water? | My favorite color is blue. | Short showers save water. | Fixing leaks helps. | Lawns use a lot of water. :: It is off topic.
+! What is the job of a topic sentence? | To state the paragraph's main idea | To end the essay | To list sources | To repeat the title :: The rest of the paragraph supports it.
+## Introductions, conclusions and transitions
+^ I can open, close and link an essay.
+- A good opening has a **hook** (a question, fact or short story), some background, then the thesis.
+- A **conclusion** restates the thesis in new words, and says why it matters. No new evidence.
+- **Transitions** show how ideas connect. Adding: *also, in addition*. Contrast: *however*. Cause: *therefore*. Example: *for instance*.
+> Link: "Solar power is clean. It does not work at night." => They contrast: **"Solar power is clean. However, it does not work at night."**
+~ hook = an opening that grabs attention
+~ transition = a word or phrase that links ideas
+? Which transition shows contrast? | However | Therefore | For example | In addition :: It signals a difference.
+? What should a conclusion NOT do? | Bring in new evidence | Restate the thesis | Say why it matters | Give a final thought :: New evidence belongs in the body.
+! Which is the best hook for an essay on ocean plastic? | A garbage truck of plastic enters the sea every minute. | In this essay I will write about plastic. | Plastic is plastic. | The end. :: A striking fact pulls readers in.
+! Pick the transition: "The bridge was unsafe. ___, the city closed it." | Therefore | However | For example | Meanwhile :: One caused the other.
+! What is the usual order of an introduction? | Hook, background, thesis | Thesis, evidence, hook | Background, conclusion, hook | Evidence, thesis, sources :: It narrows to the main point.
+## Revising and editing
+^ I can improve a draft and give credit to sources.
+- **Revise** first: ideas, order, support. **Edit** second: grammar, spelling, punctuation.
+- Use formal style. Avoid slang and "I think".
+- Vary sentence length. Cut words that add nothing.
+- **Plagiarism** is using someone's words or ideas without credit. Quote exactly, or **paraphrase** in your own words, and name the source both times.
+> Tighten: "Due to the fact that it was raining, the game was canceled." => **"Because it was raining, the game was canceled."**
+~ revise = improve the ideas and order
+~ paraphrase = put someone's idea into your own words
+? Which is revising, not editing? | Moving a paragraph to a better place | Fixing a comma | Correcting spelling | Adding a capital letter :: Revising changes ideas and order.
+? You paraphrase an idea from a website. Do you name the source? | Yes, always | No, the words are yours | Only if it is long | Only for books :: The idea still belongs to someone else.
+! Which sentence suits a formal essay? | Many students lack sleep. | Kids are super tired lol. | I think like, sleep is good. | You guys need sleep. :: It is clear and has no slang.
+! What is plagiarism? | Using someone's work without credit | Using two sources | Writing a long essay | Disagreeing with a source :: Always name the source.
+! What should you check first in a draft? | Whether each paragraph supports the thesis | Commas | The font | Spelling :: Fix big problems before small ones.
+@ integers-equations | Math | g7 | graph | Integers and equations | Calculate with negative numbers and solve two-step equations.
+@std CCSS 7.NS.A.1, CCSS 7.NS.A.2, CCSS 7.EE.B.4
+## Adding and subtracting integers
+^ I can add and subtract negative numbers.
+- **Integers** are … −3, −2, −1, 0, 1, 2, 3 …
+- Adding a negative moves **left** on the number line: 5 + (−8) = −3.
+- **Subtracting is adding the opposite**: 4 − (−6) = 4 + 6 = 10.
+- Same signs: add and keep the sign. Different signs: subtract, and keep the sign of the number farther from 0.
+> −7 − 5 => −7 + (−5) = **−12**.
+~ integer = a whole number, its opposite, or zero
+~ absolute value = distance from zero
+?n What is −9 + 4? | -5 | | 0 :: −9 + 4 = −5
+?n What is 3 − (−8)? | 11 | | 0 :: 3 + 8 = 11
+!n What is −6 − 7? | -13 | | 0 :: −6 − 7 = −13
+!n The temperature is −4 °C and rises 11 degrees. What is it now? | 7 | °C | 0 :: −4 + 11 = 7
+!n How many units apart are −5 and 8? | 13 | units | 0 :: 8 − (−5) = 13
+## Multiplying and dividing integers
+^ I can find the sign of a product or quotient.
+- **Same signs give a positive**. **Different signs give a negative**.
+- (−4) × (−6) = 24. (−4) × 6 = −24. Division works the same.
+- An even number of negative factors gives a positive.
+- (−3)^{2} = 9, but −3^{2} = −9, because the power comes first.
+> (−2) × 5 × (−3) => −10 × −3 = **30**.
+~ quotient = the answer to a division
+~ factor = a number being multiplied
+?n What is −8 × 7? | -56 | | 0 :: −8 × 7 = −56
+?n What is −45 ÷ (−9)? | 5 | | 0 :: −45 ÷ (−9) = 5
+!n What is (−2) × (−3) × (−4)? | -24 | | 0 :: (−2) × (−3) × (−4) = −24
+!n What is 12 − 3 × (−5)? | 27 | | 0 :: 12 − 3 × (−5) = 27
+! Which is positive? | (−5)² | −5² | 5 × (−1) | −10 ÷ 2 :: Two negative factors make a positive.
+## Two-step equations | front | {"params":{"kind":0,"a":2,"h":0,"k":3,"x":1}}
+^ I can solve equations like 3x + 5 = 20.
+. The line shows y = 2x + 3. Slide the marker until the height is 7. You have solved 2x + 3 = 7.
+%reach Find the x where the line has height 7. | m:height between 6.99 7.01 & p:kind == 0 & p:a == 2 & p:k == 3 & p:h == 0 | height | The line climbs 2 for every step right. ; Undo it: 7 − 3 = 4, then halve. | x = 2, because 2 × 2 + 3 = 7.
+- Undo steps in **reverse order**: adding and subtracting first, then multiplying and dividing.
+- Do the **same thing to both sides**.
+- 3(x + 2) = 21: divide by 3 first, or distribute first. Both work.
+- Always check by putting your answer back in.
+> 4x − 7 = 13 => Add 7: 4x = 20. Divide by 4: **x = 5**. Check: 4 × 5 − 7 = 13.
+~ solution = the value that makes an equation true
+~ inverse operation = an operation that undoes another
+?n Solve 5x + 2 = 37. | 7 | | 0 :: (37 − 2) ÷ 5 = 7
+?n Solve x/3 − 4 = 2. | 18 | | 0 :: (2 + 4) × 3 = 18
+!n Solve −2x + 9 = 1. | 4 | | 0 :: (1 − 9) ÷ (−2) = 4
+!n Solve 3(x + 2) = 21. | 5 | | 0 :: 21 ÷ 3 − 2 = 5
+!n Solve 0.5x − 6 = −1. | 10 | | 0 :: (−1 + 6) ÷ 0.5 = 10
+## Equations from words
+^ I can turn a problem into an equation.
+- Choose a letter for the unknown and say what it stands for.
+- A one-time amount stands alone. An amount "per" or "each" multiplies the unknown.
+- $25 to join plus $10 a month, total $95: 25 + 10m = 95.
+- Answer the question that was asked, with units.
+> A taxi costs $4 plus $3 per mile. A ride costs $22. How far? => 4 + 3m = 22, 3m = 18, **m = 6 miles**.
+~ variable = a letter that stands for a number
+~ constant = a number that does not change
+? A gym costs $30 plus $15 a month. Which gives the cost of m months? | 30 + 15m | 45m | 30m + 15 | 15 + 30 + m :: Only the $15 repeats.
+?n Two more than 4 times a number is 30. What is the number? | 7 | | 0 :: (30 − 2) ÷ 4 = 7
+!n Mia has $60 and spends $8 a week. After how many weeks does she have $12? | 6 | weeks | 0 :: (60 − 12) ÷ 8 = 6
+!n A rectangle has a perimeter of 34 and a width of 5. What is its length? | 12 | | 0 :: 34 ÷ 2 − 5 = 12
+!n Three equal boxes and a 2 kg bag weigh 23 kg. What does each box weigh? | 7 | kg | 0 :: (23 − 2) ÷ 3 = 7
+@ linear-functions | Math | g8 | graph | Slope and linear functions | See slope and intercept on a graph, write equations of lines and use them.
+@std CCSS 8.EE.B.6, CCSS 8.F.B.4
+## Slope | front | {"params":{"kind":0,"a":1,"h":0,"k":0,"x":2},"layers":{"tangent":false}}
+^ I can find the slope of a line.
+. Slide "Stretch" to tilt the line. Slope is how far it climbs for each step to the right.
+%reach Make a line that falls 2 for every step right. | p:kind == 0 & p:a == -2 | slope | Falling means negative. ; Set the stretch to −2. | A slope of −2 goes down 2 for each 1 across.
+- **Slope** = rise ÷ run = (y_2 − y_1) ÷ (x_2 − x_1).
+- Positive climbs, negative falls, zero is flat. A vertical line has **undefined** slope.
+- The slope is the same between **any two points** on a line.
+- In a real situation the slope is the **rate of change**.
+> Find the slope through (1, 2) and (4, 11). => (11 − 2) ÷ (4 − 1) = 9 ÷ 3 = **3**.
+~ slope = how steep a line is: rise over run
+~ rate of change = how much y changes when x goes up by 1
+?n Find the slope through (0, 5) and (2, 9). | 2 | | 0 :: (9 − 5) ÷ (2 − 0) = 2
+? What is the slope of a horizontal line? | 0 | 1 | undefined | −1 :: The rise is zero.
+!n Find the slope through (−1, 4) and (3, −4). | -2 | | 0 :: (−4 − 4) ÷ (3 − (−1)) = −2
+!n A pool drops from 90 cm to 60 cm in 5 hours at a steady rate. What is the slope in cm per hour? | -6 | cm/h | 0 :: (60 − 90) ÷ 5 = −6
+! Which line is steepest? | slope −5 | slope 3 | slope 1/2 | slope 4 :: Steepness is the size of the slope, ignoring sign.
+## y = mx + b | front | {"params":{"kind":0,"a":2,"h":0,"k":-1,"x":0},"layers":{"tangent":false}}
+^ I can read slope and intercept from an equation and graph it.
+. Here y = 2x − 1. "Up or down" moves where the line crosses the y-axis.
+%reach Graph y = 3x − 2. | p:kind == 0 & p:a == 3 & p:k == -2 & p:h == 0 | equation | The number with x is the slope. ; Slide up or down to −2. | Slope 3, crossing at −2.
+- In **y = mx + b**, m is the slope and b is the **y-intercept**, the value of y when x = 0.
+- To graph: mark b on the y-axis, then go across 1 and up m.
+- Rearrange first if needed: 2x + y = 5 becomes y = −2x + 5.
+- If b = 0 the line passes through the origin and y is **proportional** to x.
+> Give the slope and intercept of 3x − y = 6. => y = 3x − 6. **Slope 3, y-intercept −6**.
+~ y-intercept = where a graph crosses the y-axis
+~ proportional = y is always the same multiple of x
+? What is the slope of y = 7 − 2x? | −2 | 7 | 2 | −7 :: The slope is the number multiplying x.
+?n What is the y-intercept of y = 4x + 9? | 9 | | 0 :: 4 × 0 + 9 = 9
+!n Rewrite 4x + 2y = 10 as y = mx + b. What is m? | -2 | | 0 :: −4 ÷ 2 = −2
+! Which equation is proportional? | y = 5x | y = x + 5 | y = 5 | y = 5x − 1 :: It passes through the origin.
+!n For y = −3x + 8, what is y when x = 5? | -7 | | 0 :: −3 × 5 + 8 = −7
+## Writing equations of lines
+^ I can write the equation of a line from points, a graph or a table.
+- Find the slope first. Then put one point into y = mx + b and solve for b.
+- From a table: the slope is the change in y ÷ the change in x.
+- **Parallel** lines have the same slope.
+- A function gives **exactly one output** for each input. All lines except vertical ones are functions.
+> Line through (2, 7) with slope 3. => 7 = 3 × 2 + b, so b = 1. **y = 3x + 1**.
+~ function = a rule with exactly one output for each input
+~ parallel = never meeting; same slope
+?n A line has slope 4 and passes through (1, 9). What is b? | 5 | | 0 :: 9 − 4 × 1 = 5
+? Which is parallel to y = 3x + 1? | y = 3x − 8 | y = −3x + 1 | y = x + 3 | y = 1/3 x + 1 :: Same slope, 3.
+!n A line passes through (2, 3) and (5, 12). What is b? | -3 | | 0 :: 3 − 9 ÷ 3 × 2 = −3
+! A table shows x: 0, 2, 4 and y: 6, 10, 14. Which equation fits? | y = 2x + 6 | y = 4x + 6 | y = 2x | y = 6x + 2 :: y goes up 4 for every 2, and starts at 6.
+! Which set of points is NOT a function? | (1, 2), (1, 5), (3, 4) | (1, 2), (2, 2), (3, 2) | (0, 0), (1, 1) | (4, 5), (5, 4) :: The input 1 has two outputs.
+## Using linear models
+^ I can explain slope and intercept in a real situation.
+- The **y-intercept** is the starting amount. The **slope** is the change per unit.
+- Cost C = 40 + 15h: $40 to start, then $15 per hour.
+- To find when two plans cost the same, set the expressions equal.
+- Check that your answer is sensible: time and cost are not negative here.
+> A candle is 20 cm and burns 2.5 cm per hour. When is it gone? => 20 − 2.5t = 0, so t = **8 hours**.
+~ model = an equation that describes a real situation
+~ initial value = the amount at the start
+? In C = 12 + 0.5t, what does 0.5 mean? | The cost for each extra t | The starting cost | The total cost | The time :: It multiplies t, so it is the rate.
+?n A plant is 15 cm and grows 3 cm a week. How tall is it after 6 weeks? | 33 | cm | 0 :: 15 + 3 × 6 = 33
+!n Plan A costs $20 plus $5 a class. Plan B costs $10 a class. For how many classes are they equal? | 4 | classes | 0 :: 20 ÷ (10 − 5) = 4
+!n A tank has 500 L and loses 20 L a minute. When does it hold 140 L? | 18 | minutes | 0 :: (500 − 140) ÷ 20 = 18
+! Two points show $50 at 0 visits and $80 at 6 visits. What does each visit cost? | $5 | $30 | $13.33 | $50 :: (80 − 50) ÷ 6 = 5.
+@ forces-motion | Physics | g8 | page | Forces and motion | Use speed graphs and Newton's three laws to explain how things move.
+@std NGSS MS-PS2-1, NGSS MS-PS2-2
+## Speed, velocity and acceleration
+^ I can calculate speed and read motion graphs.
+- **Speed** = distance ÷ time. **Velocity** is speed with a direction.
+- **Acceleration** = change in velocity ÷ time. Slowing down and turning are accelerations too.
+- Distance–time graph: slope is speed. Flat means stopped.
+- Speed–time graph: slope is acceleration. Flat means steady speed.
+> A bike goes from 2 m/s to 8 m/s in 3 s. => a = (8 − 2) ÷ 3 = **2 m/s²**.
+~ velocity = speed in a direction
+~ acceleration = how quickly velocity changes
+?n A runner goes 400 m in 80 s. What is the average speed? | 5 | m/s | 0 :: 400 ÷ 80 = 5
+? What does a flat line on a distance–time graph mean? | Not moving | Steady speed | Speeding up | Going downhill :: The distance is not changing.
+!n A car slows from 20 m/s to 5 m/s in 5 s. What is its acceleration? | -3 | m/s² | 0 :: (5 − 20) ÷ 5 = −3
+!n How far does a train go in 2.5 hours at 120 km/h? | 300 | km | 0 :: 120 × 2.5 = 300
+! A car goes around a bend at a steady 30 km/h. Is it accelerating? | Yes, its direction changes | No, its speed is steady | Only at the end | Only if it brakes :: Velocity includes direction.
+## Balanced forces and the first law
+^ I can predict motion from net force.
+- A **force** is a push or pull, in **newtons** (N).
+- **Net force** is the total with direction. Opposite forces subtract.
+- **First law**: with zero net force, a thing at rest stays at rest, and a moving thing keeps its speed and direction.
+- **Inertia** is the resistance to a change in motion. More mass, more inertia.
+- Things slow down on Earth because of **friction**, not because motion needs a force.
+> A box is pushed with 30 N right; friction is 30 N left. It is already moving. What happens? => Net force is 0, so it **keeps moving at a steady speed**.
+~ net force = the total of all the forces, with direction
+~ inertia = how strongly something resists a change in motion
+?n Two people pull right with 40 N and 25 N. One pulls left with 50 N. What is the net force to the right? | 15 | N | 0 :: 40 + 25 − 50 = 15
+? A puck slides on perfect ice with no friction. What happens? | It keeps going at the same speed | It slowly stops | It speeds up | It stops at once :: No net force, no change.
+! Why do you move forward when a bus brakes? | Your body keeps its motion | A force pushes you forward | The seat pulls you | Gravity gets stronger :: That is inertia.
+! A book rests on a table. What is the net force on it? | Zero | Equal to its weight, down | Upward | It has no forces :: Weight and the table's push balance.
+! A car moves at a steady 100 km/h on a straight road. The forces on it are… | balanced | larger forward | larger backward | absent :: Steady velocity means zero net force.
+## The second law: F = ma
+^ I can use F = ma.
+- **Net force = mass × acceleration**. 1 N = 1 kg·m/s².
+- Same mass, twice the force: twice the acceleration.
+- Same force, twice the mass: half the acceleration.
+- **Weight** is a force: W = mg, with g ≈ 9.8 m/s². **Mass** is the amount of matter and does not change on the Moon.
+> What force gives a 1,200 kg car an acceleration of 2 m/s²? => F = 1,200 × 2 = **2,400 N**.
+~ mass = the amount of matter, in kilograms
+~ weight = the force of gravity on a thing, in newtons
+?n A net force of 20 N acts on 4 kg. What is the acceleration? | 5 | m/s² | 0 :: 20 ÷ 4 = 5
+?n What is the weight of a 10 kg dog? Use g = 9.8. | 98 | N | 0 :: 10 × 9.8 = 98
+!n A 3 kg cart is pushed with 18 N against 6 N of friction. What is its acceleration? | 4 | m/s² | 0 :: (18 − 6) ÷ 3 = 4
+!n A net force of 60 N gives 5 m/s². What is the mass? | 12 | kg | 0 :: 60 ÷ 5 = 12
+! An astronaut goes to the Moon. What changes? | Weight, not mass | Mass, not weight | Both | Neither :: Gravity is weaker; the matter is the same.
+## The third law and momentum
+^ I can identify action–reaction pairs and explain collisions.
+- **Third law**: when A pushes B, B pushes A **equally hard in the opposite direction**.
+- The two forces act on **different things**, so they do not cancel.
+- A rocket pushes gas down; the gas pushes the rocket up.
+- **Momentum** = mass × velocity. In a collision with no outside force, total momentum stays the same.
+- Seat belts and air bags spread a stop over **more time**, so the force is smaller.
+> A 2 kg cart at 3 m/s hits and sticks to a 1 kg cart at rest. => Momentum 6 = 3 kg × v, so **v = 2 m/s**.
+~ action–reaction pair = two equal and opposite forces on two different things
+~ momentum = mass times velocity
+? You push a wall with 50 N. What does the wall do? | Pushes you with 50 N | Pushes you with less | Nothing | Pushes itself :: Equal and opposite.
+?n What is the momentum of a 5 kg ball at 4 m/s, in kg·m/s? | 20 | | 0 :: 5 × 4 = 20
+! A truck hits a small car. Which feels the larger force? | The forces are equal | The car | The truck | Neither feels any :: The car accelerates more because it has less mass.
+!n A 60 kg skater pushes off a 40 kg skater, who moves at 3 m/s. How fast does the first one move the other way? | 2 | m/s | 0 :: 40 × 3 ÷ 60 = 2
+! Why do air bags help? | They make the stop take longer | They reduce your mass | They increase momentum | They remove inertia :: The same momentum change over more time needs less force.
+@ quadratics | Math | g9 | graph | Quadratic functions and equations | Graph parabolas and solve quadratics by factoring, completing the square and the formula.
+@std CCSS HSF-IF.C.7a, CCSS HSA-REI.B.4
+## Parabolas and vertex form | front | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":1},"layers":{"tangent":false}}
+^ I can graph y = a(x − h)² + k.
+. Slide the shift and height. The lowest point follows (h, k).
+%reach Move the vertex to (2, −3) and make the parabola open down. | p:kind == 1 & p:h == 2 & p:k == -3 & p:a < 0 | equation | Shift right is 2, height is −3. ; A negative stretch flips it. | The vertex is (2, −3), and a negative a opens down.
+- **Vertex form**: y = a(x − h)^{2} + k has vertex **(h, k)**.
+- a > 0 opens up (minimum); a < 0 opens down (maximum). Larger |a| is narrower.
+- Watch the sign: (x + 3)^{2} means h = −3.
+- The **axis of symmetry** is x = h.
+> Give the vertex of y = −2(x + 1)^{2} + 5. => h = −1, k = 5: **(−1, 5)**, a maximum.
+~ vertex = the turning point of a parabola
+~ axis of symmetry = the line that splits a parabola into mirror halves
+? What is the vertex of y = (x − 4)² − 7? | (4, −7) | (−4, −7) | (4, 7) | (−7, 4) :: h = 4, k = −7.
+?n What is the maximum value of y = −3(x − 2)² + 10? | 10 | | 0 :: −3 × 0 + 10 = 10
+! Which parabola is narrowest? | y = 4x² | y = x² | y = 0.5x² | y = −2x² :: The largest |a| is narrowest.
+! How does y = (x + 5)² compare with y = x²? | Shifted 5 left | Shifted 5 right | Shifted 5 up | Shifted 5 down :: h = −5.
+!n For y = 2(x − 3)² + 1, what is y when x = 5? | 9 | | 0 :: 2 × (5 − 3) × (5 − 3) + 1 = 9
+## Factoring to solve
+^ I can solve quadratics by factoring.
+- **Zero product property**: if AB = 0, then A = 0 or B = 0. So first set the equation equal to **0**.
+- x^{2} + bx + c: find two numbers that multiply to c and add to b.
+- **Difference of squares**: x^{2} − 25 = (x − 5)(x + 5).
+- Take out a common factor first: 3x^{2} − 12x = 3x(x − 4).
+> x^{2} − 5x = 14 => x^{2} − 5x − 14 = 0, (x − 7)(x + 2) = 0, so **x = 7 or −2**.
+~ zero (root) = an x-value where the function equals 0
+~ factor = an expression that multiplies to give another
+? Factor x² + 7x + 12. | (x + 3)(x + 4) | (x + 2)(x + 6) | (x + 1)(x + 12) | (x − 3)(x − 4) :: 3 × 4 = 12 and 3 + 4 = 7.
+?n x² − 9x = 0. What is the solution that is not 0? | 9 | | 0 :: x(x − 9) is 0 at 0 and 9.
+!n What is the positive solution of x² + 2x − 15 = 0? | 3 | | 0 :: (x + 5)(x − 3) is 0 at 3 and −5.
+! Solve x² = 6x − 8. | 2 and 4 | −2 and −4 | 1 and 8 | −2 and 4 :: x² − 6x + 8 = (x − 2)(x − 4).
+! Factor 2x² + 5x − 3. | (2x − 1)(x + 3) | (2x + 1)(x − 3) | (2x − 3)(x + 1) | (x − 1)(2x + 3) :: 6x − x = 5x and −1 × 3 = −3.
+## Completing the square and the formula
+^ I can solve any quadratic and use the discriminant.
+- **Complete the square**: add (b/2)^{2}. x^{2} + 6x + 9 = (x + 3)^{2}.
+- **Quadratic formula**: x = (−b ± √(b^{2} − 4ac)) / 2a.
+- **Discriminant** D = b^{2} − 4ac: D > 0 two real roots, D = 0 one, D < 0 none.
+- If D is a perfect square, the quadratic factors with integers or fractions.
+> 2x^{2} + 3x − 2 = 0 => D = 9 + 16 = 25. x = (−3 ± 5) / 4 = **1/2 or −2**.
+~ discriminant = b² − 4ac, which tells how many real roots there are
+~ completing the square = rewriting a quadratic as a perfect square plus a number
+?n What must be added to x² + 10x to make a perfect square? | 25 | | 0 :: (10 ÷ 2) × (10 ÷ 2) = 25
+?n Find the discriminant of x² − 4x + 1. | 12 | | 0 :: 4 × 4 − 4 × 1 × 1 = 12
+! How many real roots has x² + 2x + 5 = 0? | None | One | Two | Five :: D = 4 − 20 = −16.
+! Solve x² − 6x + 4 = 0. | 3 ± √5 | 6 ± √5 | 3 ± √13 | −3 ± √5 :: (x − 3)² = 5.
+!n For what value of c does x² − 8x + c = 0 have exactly one root? | 16 | | 0 :: 8 × 8 ÷ 4 = 16
+## Quadratic models
+^ I can use quadratics to solve real problems.
+- In y = ax^{2} + bx + c, the vertex is at **x = −b / 2a**. The y-intercept is c.
+- Falling objects: h = −16t^{2} + v_0t + h_0 (feet) or −4.9t^{2} + … (meters).
+- "When does it land?" means h = 0. "How high?" means the vertex.
+- Throw out answers that make no sense, such as negative time.
+> h = −16t^{2} + 64t. Greatest height? => t = 64 / 32 = 2 s; h = −64 + 128 = **64 ft**.
+~ maximum = the greatest value of a function
+~ initial velocity = the speed at the start
+?n h = −16t² + 48t. After how many seconds does it land? | 3 | s | 0 :: 48 ÷ 16 = 3
+?n What is the x-coordinate of the vertex of y = x² − 10x + 3? | 5 | | 0 :: 10 ÷ 2 = 5
+!n h = −5t² + 20t + 1 in meters. What is the greatest height? | 21 | m | 0 :: −5 × 2 × 2 + 20 × 2 + 1 = 21
+!n A rectangle has a perimeter of 40. What is its largest possible area? | 100 | | 0 :: 10 × 10 = 100
+!n The product of two consecutive positive integers is 72. What is the smaller one? | 8 | | 0 :: n(n + 1) is 72 when n is 8.
+@ geometry-similarity | Math | g10 | page | Congruence and similarity | Prove triangles match, then use scale to find lengths you cannot measure.
+@std CCSS HSG-SRT.B.5, CCSS HSG-CO.B.8
+## Congruent triangles
+^ I can prove triangles congruent.
+- **Congruent** figures have the same size and shape.
+- Enough to prove it: **SSS, SAS, ASA, AAS**, and **HL** for right triangles.
+- Not enough: **AAA** (only the same shape) and **SSA** (two triangles may fit).
+- Once congruent, matching parts are equal (**CPCTC**).
+- A shared side is equal to itself: the **reflexive property**.
+> AB = CD, ∠ABD = ∠CDB, and BD is shared. Which rule? => Side, included angle, side: **SAS**.
+~ congruent = same size and shape
+~ included angle = the angle between two given sides
+? Which does NOT prove triangles congruent? | AAA | SSS | ASA | AAS :: It fixes shape but not size.
+? Two angles and the side between them match. Which rule? | ASA | AAS | SAS | SSA :: The side is between the angles.
+! Two right triangles have equal hypotenuses and one equal leg. Which rule? | HL | AAA | SSA is never enough | ASA :: HL is the special case for right triangles.
+! After proving △ABC ≅ △DEF, why is ∠C = ∠F? | CPCTC | SSS | Reflexive property | Vertical angles :: Matching parts of congruent triangles.
+! Why is SSA not a proof? | Two different triangles can fit | It has too many sides | It only works for circles | The angle is included :: The free side can swing to two places.
+## Similar triangles
+^ I can prove similarity and find missing sides.
+- **Similar** figures have the same shape: equal angles, **proportional** sides.
+- Prove with **AA**, **SAS~** or **SSS~**. AA is the most common.
+- Match corresponding vertices in order: △ABC ~ △DEF means AB/DE = BC/EF.
+- A line parallel to one side of a triangle cuts the other two sides **proportionally**.
+> A 6 ft person casts a 4 ft shadow. A tree casts 30 ft. => 6/4 = h/30, h = **45 ft**.
+~ similar = same shape, sizes in proportion
+~ scale factor = the number every length is multiplied by
+?n Similar triangles have sides 5 and 15. Another side of the small one is 8. What is the matching side? | 24 | | 0 :: 15 ÷ 5 × 8 = 24
+? What is the quickest way to prove triangles similar? | Two pairs of equal angles | One pair of equal angles | One pair of equal sides | Equal areas :: That is AA.
+!n △ABC ~ △DEF, AB = 6, DE = 9, BC = 10. Find EF. | 15 | | 0 :: 10 × 9 ÷ 6 = 15
+!n DE is parallel to BC in △ABC. AD = 4, DB = 6, AE = 6. Find EC. | 9 | | 0 :: 6 × 6 ÷ 4 = 9
+!n A map scale is 1 : 50,000. Two towns are 8 cm apart. What is the real distance in km? | 4 | km | 0 :: 8 × 50000 ÷ 100000 = 4
+## Area and volume under scaling
+^ I can use scale factors for area and volume.
+- Lengths scale by k, **areas by k^{2}**, **volumes by k^{3}**.
+- To go back, take a square or cube root.
+- Perimeter is a length, so it scales by k.
+> Two similar cones have heights 2 and 6. The small volume is 5. => k = 3, 5 × 27 = **135**.
+~ k² = the factor for areas
+~ k³ = the factor for volumes
+?n Lengths are doubled. By what factor does area grow? | 4 | | 0 :: 2 × 2 = 4
+?n Similar triangles have perimeters 12 and 30. What is the scale factor? | 2.5 | | 0 :: 30 ÷ 12 = 2.5
+!n A photo of area 40 cm² is enlarged by a factor of 3. What is the new area? | 360 | cm² | 0 :: 40 × 3 × 3 = 360
+!n Two similar shapes have areas 16 and 100. What is the ratio of large to small lengths? | 2.5 | | 0 :: 10 ÷ 4 = 2.5
+!n A model car is 1/10 scale. The real car's volume is how many times the model's? | 1000 | | 0 :: 10 × 10 × 10 = 1000
+## Right triangle similarity
+^ I can use altitudes, special triangles and proofs.
+- The **altitude to the hypotenuse** makes two triangles similar to the whole and to each other.
+- If it splits the hypotenuse into p and q, then **h^{2} = pq**.
+- 45-45-90 sides: 1, 1, √2. 30-60-90 sides: 1, √3, 2.
+- Similar triangles prove the Pythagorean theorem: a^{2} + b^{2} = c^{2}.
+> The altitude splits the hypotenuse into 4 and 9. => h = √36 = **6**.
+~ altitude = a perpendicular segment from a vertex to the opposite side
+~ geometric mean = √(pq)
+?n The altitude splits the hypotenuse into 2 and 8. Find the altitude. | 4 | | 0 :: √(2 × 8) is √16.
+? A 45-45-90 triangle has legs of 7. What is the hypotenuse? | 7√2 | 7√3 | 14 | 7 :: Multiply a leg by √2.
+!n A 30-60-90 triangle has a hypotenuse of 18. How long is the shortest side? | 9 | | 0 :: 18 ÷ 2 = 9
+!n Legs are 9 and 12. How long is the hypotenuse? | 15 | | 0 :: 81 + 144 is 225, and its square root is 15.
+!n The legs are 6 and 8 and the hypotenuse is 10. How long is the altitude to the hypotenuse? | 4.8 | | 0.01 :: 6 × 8 ÷ 10 = 4.8
+@ stoichiometry | Chemistry | g10 | page | The mole and stoichiometry | Count particles by weighing, and predict how much product a reaction makes.
+@std NGSS HS-PS1-7
+## The mole
+^ I can convert between grams, moles and particles.
+- A **mole** is 6.022 × 10^{23} particles (**Avogadro's number**).
+- **Molar mass** is the mass of one mole, in g/mol. Add the atomic masses: H_2O = 2(1.0) + 16.0 = 18.0.
+- moles = grams ÷ molar mass. particles = moles × 6.022 × 10^{23}.
+- One mole of any ideal gas at 0 °C and 1 atm takes up **22.4 L**.
+> How many moles are in 36 g of water? => 36 ÷ 18.0 = **2.0 mol**.
+~ mole = 6.022 × 10²³ of something
+~ molar mass = the mass of one mole in grams
+?n What is the molar mass of CO₂? Use C = 12, O = 16. | 44 | g/mol | 0.1 :: 12 + 2 × 16 = 44
+?n How many moles are in 80 g of NaOH (40 g/mol)? | 2 | mol | 0 :: 80 ÷ 40 = 2
+!n What is the mass of 0.25 mol of CaCO₃ (100 g/mol)? | 25 | g | 0 :: 0.25 × 100 = 25
+!n How many liters does 3 mol of gas fill at 0 °C and 1 atm? | 67.2 | L | 0.1 :: 3 × 22.4 = 67.2
+! Which has the most molecules? | 10 g of H₂ (2 g/mol) | 10 g of O₂ (32 g/mol) | 10 g of CO₂ (44 g/mol) | 10 g of N₂ (28 g/mol) :: The lightest molecules give the most moles.
+## Formulas and percent composition
+^ I can find percent composition and empirical formulas.
+- **Percent by mass** = mass of the element ÷ molar mass × 100.
+- **Empirical formula**: simplest whole-number ratio. Grams → moles → divide by the smallest.
+- **Molecular formula** is a whole-number multiple of it. The multiple is molar mass ÷ empirical mass.
+> 40.0% C, 6.7% H, 53.3% O. => 3.33 : 6.7 : 3.33 = 1 : 2 : 1, so **CH_2O**. If the molar mass is 180, it is C_6H_{12}O_6.
+~ empirical formula = the simplest ratio of atoms
+~ molecular formula = the actual number of atoms in a molecule
+?n What percent of water is oxygen, by mass? | 88.9 | % | 0.2 :: 16 ÷ 18 × 100 = 88.9
+? What is the empirical formula of C₆H₆? | CH | C₆H₆ | C₂H₂ | CH₂ :: Divide both by 6.
+!n What percent of CH₄ is carbon, by mass? (C = 12, H = 1) | 75 | % | 0.2 :: 12 ÷ 16 × 100 = 75
+! A compound has empirical formula CH₂ and molar mass 56. What is its molecular formula? | C₄H₈ | C₂H₄ | C₃H₆ | CH₂ :: 56 ÷ 14 = 4.
+! A compound contains 2.4 g C and 0.6 g H. What is its empirical formula? | CH₃ | CH₄ | C₂H₅ | CH₂ :: 0.2 mol C to 0.6 mol H is 1 : 3.
+## Mole ratios
+^ I can calculate amounts from a balanced equation.
+- Balance first. The **coefficients** give the mole ratio.
+- Path: grams A → moles A → moles B → grams B.
+- In 2H_2 + O_2 → 2H_2O, 2 mol H_2 need 1 mol O_2 and make 2 mol H_2O.
+- Coefficients compare **moles**, never grams.
+> What mass of water forms from 4.0 g H_2? => 4.0 ÷ 2.0 = 2.0 mol H_2 → 2.0 mol H_2O → **36 g**.
+~ coefficient = the number in front of a formula in an equation
+~ mole ratio = the ratio of moles from the coefficients
+?n N₂ + 3H₂ → 2NH₃. How many moles of H₂ react with 2 mol of N₂? | 6 | mol | 0 :: 2 × 3 = 6
+? What do coefficients compare? | Moles | Grams | Densities | Volumes of solids :: They count particles.
+!n CH₄ + 2O₂ → CO₂ + 2H₂O. What mass of CO₂ comes from 32 g of CH₄? (16 and 44 g/mol) | 88 | g | 0.5 :: 32 ÷ 16 × 44 = 88
+!n 2KClO₃ → 2KCl + 3O₂. How many moles of O₂ come from 5 mol of KClO₃? | 7.5 | mol | 0 :: 5 × 3 ÷ 2 = 7.5
+!n 2Mg + O₂ → 2MgO. What mass of MgO (40 g/mol) comes from 12 g of Mg (24 g/mol)? | 20 | g | 0.1 :: 12 ÷ 24 × 40 = 20
+## Limiting reactants and yield
+^ I can find the limiting reactant and percent yield.
+- The **limiting reactant** runs out first and sets how much product forms. The other is in **excess**.
+- Work out the product from each reactant. The **smaller** answer is right.
+- **Percent yield** = actual ÷ theoretical × 100.
+- Yields fall short because of side reactions, incomplete reactions and losses.
+> 3 mol H_2 and 2 mol O_2 make water. Which limits? => 3 mol H_2 makes 3 mol water; 2 mol O_2 could make 4. **H_2 limits**.
+~ limiting reactant = the reactant that runs out first
+~ theoretical yield = the most product possible
+? The limiting reactant is the one that… | makes the least product | has the least mass | has the largest coefficient | is left over :: Compare product, not grams.
+?n Theoretical yield is 50 g and actual is 40 g. What is the percent yield? | 80 | % | 0 :: 40 ÷ 50 × 100 = 80
+!n N₂ + 3H₂ → 2NH₃. How many moles of NH₃ come from 2 mol N₂ and 3 mol H₂? | 2 | mol | 0 :: 3 × 2 ÷ 3 = 2
+!n 2Al + 3Cl₂ → 2AlCl₃. 4 mol Al and 3 mol Cl₂ react. How many moles of Al are left? | 2 | mol | 0 :: 4 − 3 × 2 ÷ 3 = 2
+!n A reaction should give 25 g but has an 88% yield. How much is made? | 22 | g | 0.1 :: 25 × 0.88 = 22
+@ logs-exponentials | Math | g11 | graph | Exponentials and logarithms | Model growth and decay, and use logs to solve for the exponent.
+@std CCSS HSF-LE.A.4, CCSS HSF-BF.B.5
+## Exponential functions | front | {"params":{"kind":4,"a":1,"h":0,"k":0,"x":1},"layers":{"tangent":false}}
+^ I can graph and interpret exponential functions.
+. This is y = 2^{x}. Move the marker right one step at a time. The height doubles each time.
+%reach Find where 2^{x} = 8. | m:height between 7.99 8.01 & p:kind == 4 & p:a == 1 & p:h == 0 & p:k == 0 | height | 2 × 2 × 2 = 8. ; How many twos? | 2^{3} = 8, so x = 3. In logs, log_2 8 = 3.
+- y = a·b^{x}: a is the starting value. b > 1 is **growth**; 0 < b < 1 is **decay**.
+- Growth by rate r: b = 1 + r. Decay: b = 1 − r.
+- The graph has a **horizontal asymptote** (y = 0 before shifts). It never touches it.
+- **e ≈ 2.718** is the base for continuous change: y = ae^{kt}.
+> A $20,000 car loses 15% a year. Value after 3 years? => 20,000 × 0.85^{3} = **$12,282.50**.
+~ asymptote = a line a graph gets ever closer to
+~ growth factor = the number you multiply by each step
+? Which shows decay? | y = 5(0.8)ˣ | y = 0.8(5)ˣ | y = 5(1.08)ˣ | y = 2ˣ :: The base is between 0 and 1.
+?n y = 3·2ˣ. What is y when x = 4? | 48 | | 0 :: 3 × 2 × 2 × 2 × 2 = 48
+!n A town of 1,000 grows 10% a year. How many people after 2 years? | 1210 | people | 0.5 :: 1000 × 1.1 × 1.1 = 1210
+!n A drug has a half-life of 6 hours. What percent is left after 18 hours? | 12.5 | % | 0 :: 100 ÷ 2 ÷ 2 ÷ 2 = 12.5
+! What is the horizontal asymptote of y = 2ˣ + 3? | y = 3 | y = 0 | x = 3 | y = 2 :: The graph is shifted up 3.
+## What a logarithm is
+^ I can switch between exponential and log form.
+- **log_b x = y means b^{y} = x**. A log is an **exponent**.
+- log means base 10. **ln** means base e.
+- log_b 1 = 0 and log_b b = 1. You cannot take the log of 0 or a negative number.
+- Logs and exponentials are **inverses**: ln(e^{x}) = x.
+- pH, decibels and earthquake magnitude are log scales.
+> log_3 81 => 3^{?} = 81, and 3^{4} = 81, so **4**.
+~ logarithm = the exponent a base needs to give a number
+~ natural log = log with base e, written ln
+?n What is log₂ 32? | 5 | | 0 :: 2⁵ is 32.
+?n What is log 1000? | 3 | | 0 :: 10³ is 1000.
+!n What is log₅ (1/25)? | -2 | | 0 :: 5⁻² is 1/25.
+! Which is the same as log₄ x = 3? | 4³ = x | 3⁴ = x | x³ = 4 | 4x = 3 :: Base to the power of the log.
+! What is the domain of y = log(x − 2)? | x > 2 | x ≥ 2 | x > 0 | all real numbers :: The inside must be positive.
+## Laws of logarithms
+^ I can expand, condense and change base.
+- log(MN) = log M + log N.
+- log(M/N) = log M − log N.
+- log(M^{p}) = p log M.
+- **Change of base**: log_b x = ln x / ln b.
+- Trap: log(M + N) is **not** log M + log N.
+> Condense 2 log x + log 5 − log y. => **log(5x^{2}/y)**.
+~ product law = the log of a product is the sum of the logs
+~ change of base = log_b x = ln x / ln b
+? log 6 + log 5 equals… | log 30 | log 11 | log 1 | (log 6)(log 5) :: Adding logs multiplies the insides.
+? ln(x³) equals… | 3 ln x | (ln x)³ | ln 3x | ln x + 3 :: The power comes down.
+!n log₂ 24 − log₂ 3 = ? | 3 | | 0 :: log₂ (24/3) is log₂ 8, and 2³ is 8.
+! Expand log(100x²). | 2 + 2 log x | 100 + 2 log x | 2 + log x | 200 log x :: log 100 = 2.
+!n Given log 2 ≈ 0.301, find log 8 to 3 decimals. | 0.903 | | 0.001 :: 3 × 0.301 = 0.903
+## Solving exponential and log equations
+^ I can solve for an exponent and reject false answers.
+- Same base: set the exponents equal. 2^{x+1} = 16 gives x + 1 = 4.
+- Different base: take logs of both sides. x = ln(target)/ln(base).
+- Log equation: condense, rewrite as an exponential, solve, then **check** for logs of negatives.
+- **Doubling time** = ln 2 / k for continuous growth at rate k.
+> 5 · 3^{x} = 100 => 3^{x} = 20, x = ln 20 / ln 3 = **2.73**.
+~ extraneous solution = an answer that does not satisfy the original equation
+~ doubling time = the time to grow to twice the amount
+?n Solve 2^(x + 1) = 16. | 3 | | 0 :: 4 − 1 = 3
+?n Solve log₂(x − 1) = 3. | 9 | | 0 :: 2 × 2 × 2 + 1 = 9
+!n Solve 9ˣ = 27. | 1.5 | | 0 :: 3²ˣ is 3³, so 2x is 3.
+!n Money grows continuously at 5%. How many years to double? Use ln 2 = 0.693. | 13.9 | years | 0.1 :: 0.693 ÷ 0.05 = 13.86
+! Solve log x + log(x − 3) = 1. | 5 | 5 and −2 | −2 | 10 :: x² − 3x = 10 gives 5 and −2, but logs need x > 3.
+@ electric-circuits | Physics | g11 | page | Electric circuits | Work out current, voltage and power in series and parallel circuits.
+@std NGSS HS-PS3-3
+## Current, voltage and resistance
+^ I can use Ohm's law.
+- **Current** I is the flow of charge, in amperes: I = Q/t.
+- **Voltage** V is the energy per charge, in volts. **Resistance** R is in ohms (Ω).
+- **Ohm's law: V = IR**.
+- R = ρL/A: longer wires resist more, thicker wires resist less.
+- Conventional current goes from + to −. Electrons move the other way.
+> A 12 V battery drives 0.5 A through a lamp. => R = 12 ÷ 0.5 = **24 Ω**.
+~ current = the rate of flow of charge
+~ resistance = how much something opposes current
+?n What current flows through 6 Ω at 9 V? | 1.5 | A | 0 :: 9 ÷ 6 = 1.5
+?n 30 C of charge passes in 10 s. What is the current? | 3 | A | 0 :: 30 ÷ 10 = 3
+!n What voltage pushes 0.2 A through 150 Ω? | 30 | V | 0 :: 0.2 × 150 = 30
+! A wire is replaced by one twice as long and twice the area. Its resistance… | stays the same | doubles | halves | is 4 times larger :: ρL/A: 2/2 = 1.
+!n A wire's radius is doubled. Its resistance becomes what fraction of the old one? | 0.25 | | 0 :: 1 ÷ (2 × 2) = 0.25
+## Series circuits
+^ I can solve series circuits.
+- One path. The **current is the same** everywhere.
+- Resistances add: **R = R_1 + R_2 + …**
+- Voltages across the parts add up to the battery's. The larger resistor gets **more voltage**.
+- One break stops everything.
+> 4 Ω and 8 Ω in series on 12 V. => R = 12 Ω, I = 1 A. Voltages: **4 V and 8 V**.
+~ series = connected one after another on a single path
+~ voltage drop = the voltage across one part
+?n What is the total of 5 Ω, 10 Ω and 15 Ω in series? | 30 | Ω | 0 :: 5 + 10 + 15 = 30
+? One lamp in a series string burns out. The others… | all go out | get brighter | stay the same | get dimmer :: The only path is broken.
+!n 20 Ω and 30 Ω are in series on 10 V. What is the current? | 0.2 | A | 0 :: 10 ÷ (20 + 30) = 0.2
+!n 20 Ω and 30 Ω are in series on 10 V. What is the voltage across the 30 Ω? | 6 | V | 0 :: 10 × 30 ÷ 50 = 6
+! Adding another resistor in series makes the battery current… | smaller | larger | unchanged | zero :: Total resistance goes up.
+## Parallel circuits
+^ I can solve parallel and mixed circuits.
+- Several paths. The **voltage is the same** across each branch.
+- Branch currents **add up** to the total.
+- **1/R = 1/R_1 + 1/R_2**. For two: R_1R_2/(R_1 + R_2). The total is **less than the smallest**.
+- Homes are wired in parallel, so each device gets full voltage and works alone.
+- **Kirchhoff**: current into a junction = current out; voltages around a loop add to zero.
+> 6 Ω and 3 Ω in parallel. => 18 ÷ 9 = **2 Ω**.
+~ parallel = connected across the same two points
+~ junction = a point where paths meet
+?n What is the total of 10 Ω and 10 Ω in parallel? | 5 | Ω | 0 :: 10 × 10 ÷ 20 = 5
+? Why are homes wired in parallel? | Each device gets full voltage | It uses less wire | Current is the same in all | Resistance is higher :: And one can be switched off alone.
+!n 12 Ω and 4 Ω are in parallel on 12 V. What is the total current? | 4 | A | 0 :: 12 ÷ 12 + 12 ÷ 4 = 4
+!n A 2 Ω resistor is in series with 6 Ω and 3 Ω in parallel. What is the total? | 4 | Ω | 0 :: 2 + 6 × 3 ÷ 9 = 4
+! Adding another branch in parallel makes the battery current… | larger | smaller | unchanged | zero :: Total resistance falls.
+## Power and safety
+^ I can calculate power, energy and cost.
+- **P = IV = I^{2}R = V^{2}/R**, in watts.
+- Energy = power × time. A **kilowatt-hour** is 1 kW for 1 hour = 3.6 × 10^{6} J.
+- A **short circuit** has almost no resistance, so the current is huge. Fuses and breakers open the circuit.
+- An ammeter goes **in series**, a voltmeter **in parallel**.
+> A 1,500 W heater runs 4 h at $0.15 per kWh. => 6 kWh × 0.15 = **$0.90**.
+~ power = energy used per second
+~ kilowatt-hour = the energy used by 1,000 W in one hour
+?n What power does a device use at 120 V and 5 A? | 600 | W | 0 :: 120 × 5 = 600
+? How is a voltmeter connected? | In parallel | In series | In place of the battery | Either way :: It compares two points.
+!n What current does a 60 W lamp draw at 120 V? | 0.5 | A | 0 :: 60 ÷ 120 = 0.5
+!n What power is lost in 3 Ω carrying 2 A? | 12 | W | 0 :: 2 × 2 × 3 = 12
+!n A 2,000 W oven runs 3 hours at $0.20 per kWh. What does it cost? | 1.2 | dollars | 0 :: 2 × 3 × 0.2 = 1.2
+@ derivatives | Math | g12 | graph | Derivatives | Understand the slope at a point, learn the rules, and use them.
+@std AP Calculus AB Units 2-3
+## The derivative as a slope | front | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":1},"layers":{"tangent":true}}
+^ I can explain a derivative as a limit and as a slope.
+. The straight line touches the curve at the marker. Slide x and watch its slope. On y = x^{2} the slope is always 2x.
+%reach Find where y = x^{2} has slope 3. | m:slope between 2.99 3.01 & p:kind == 1 & p:a == 1 & p:h == 0 | slope | The slope is twice x. ; Try halfway between 1 and 2. | At x = 1.5 the slope is 3.
+- **f′(x) = lim_{h→0} [f(x + h) − f(x)] / h**.
+- It is the slope of the **tangent line**, and the **instantaneous rate of change**.
+- Not differentiable at corners, cusps, vertical tangents and breaks. Differentiable implies continuous, but not the reverse.
+- Position → velocity → acceleration by taking derivatives.
+> Find f′(x) for f = x^{2} from the definition. => [(x + h)^{2} − x^{2}]/h = 2x + h → **2x**.
+~ derivative = the instantaneous rate of change
+~ tangent line = the line that matches a curve's slope at a point
+? f(x) = |x| at x = 0 is… | continuous but not differentiable | differentiable | not continuous | undefined :: There is a corner.
+?n The slope of y = x² is 2x. What is it at x = 5? | 10 | | 0 :: 2 × 5 = 10
+! What does lim (h→0) [(3 + h)² − 9]/h equal? | 6 | 9 | 0 | 3 :: It is the derivative of x² at 3.
+! s(t) is position. What is s″(t)? | Acceleration | Velocity | Speed | Distance :: The second derivative of position.
+!n What is the average rate of change of x² from 1 to 4? | 5 | | 0 :: (16 − 1) ÷ (4 − 1) = 5
+## Rules
+^ I can differentiate with the power, product, quotient and trig rules.
+- **Power**: d/dx x^{n} = nx^{n−1}. Constants multiply through.
+- **Product**: (fg)′ = f′g + fg′.
+- **Quotient**: (f/g)′ = (f′g − fg′)/g^{2}.
+- (sin x)′ = cos x, (cos x)′ = −sin x, (e^{x})′ = e^{x}, (ln x)′ = 1/x.
+> y = x^{2} sin x => y′ = **2x sin x + x^{2} cos x**.
+~ power rule = bring the exponent down and subtract one
+~ product rule = first′ × second + first × second′
+? Differentiate 5x³ − 4x + 7. | 15x² − 4 | 15x² − 4x | 5x² − 4 | 15x³ − 4 :: Power rule on each term.
+? Differentiate x eˣ. | eˣ + x eˣ | eˣ | x eˣ | 1 + eˣ :: Product rule.
+!n f(x) = 2x³ − 5x. Find f′(2). | 19 | | 0 :: 6 × 2 × 2 − 5 = 19
+! Differentiate (x + 1)/x. | −1/x² | 1/x² | 1 | (2x + 1)/x² :: It equals 1 + 1/x.
+! Differentiate √x. | 1/(2√x) | √x/2 | 2√x | 1/√x :: x^(1/2) → (1/2)x^(−1/2).
+## Chain rule and implicit differentiation
+^ I can differentiate composite and implicit functions.
+- **Chain rule**: [f(g(x))]′ = f′(g(x)) · g′(x). Outside, then inside.
+- (e^{kx})′ = ke^{kx}. (sin kx)′ = k cos kx.
+- **Implicit**: differentiate both sides, writing dy/dx whenever you differentiate y.
+- Inverse trig: (arctan x)′ = 1/(1 + x^{2}).
+> x^{2} + y^{2} = 25 at (3, 4) => 2x + 2y y′ = 0, y′ = −x/y = **−3/4**.
+~ composite function = a function inside another
+~ implicit = not solved for y
+? Differentiate (3x + 1)⁵. | 15(3x + 1)⁴ | 5(3x + 1)⁴ | 3(3x + 1)⁵ | 15(3x + 1)⁵ :: 5( )⁴ × 3.
+? Differentiate sin(x²). | 2x cos(x²) | cos(x²) | 2x sin(x²) | cos(2x) :: Outside cos, inside 2x.
+! Differentiate ln(x² + 1). | 2x/(x² + 1) | 1/(x² + 1) | 2x | 2/(x² + 1) :: Inside′ over inside.
+!n f(x) = (2x − 1)³. Find f′(1). | 6 | | 0 :: 3 × 1 × 2 = 6
+!n xy = 12. Find dy/dx at (3, 4) to 2 decimals. | -1.33 | | 0.01 :: −4 ÷ 3 = −1.33
+## Using derivatives
+^ I can find tangent lines, extrema and rates.
+- **Tangent line**: y − f(a) = f′(a)(x − a).
+- **Critical points**: f′ = 0 or undefined. f′ from + to − is a maximum; − to + is a minimum.
+- f″ > 0 is concave up, f″ < 0 is concave down. A sign change is an **inflection point**.
+- **Optimization**: write one variable, differentiate, set to 0, check the endpoints.
+- **Related rates**: differentiate with respect to t, then put in the numbers.
+> f = x^{3} − 3x => f′ = 3(x − 1)(x + 1). **Max at x = −1, min at x = 1**.
+~ critical point = where the derivative is 0 or does not exist
+~ inflection point = where the concavity changes
+?n For f = x² − 6x + 2, at which x is the minimum? | 3 | | 0 :: 6 ÷ 2 = 3
+? f′ changes from negative to positive at c. At c there is a… | local minimum | local maximum | inflection point | hole :: Falling then rising.
+! The tangent to y = x² at x = 2 is… | y = 4x − 4 | y = 4x + 4 | y = 2x | y = 4x − 8 :: Slope 4 through (2, 4).
+!n A circle's radius grows at 2 cm/s. How fast is the area growing when r = 5 cm? Give the number that multiplies π. | 20 | π cm²/s | 0 :: 2 × 5 × 2 = 20
+!n Two positive numbers add to 30. What is their greatest product? | 225 | | 0 :: 15 × 15 = 225
+@ statistical-inference | Math | g12 | page | Statistical inference | Use a sample to estimate, test a claim, and say how sure you are.
+@std AP Statistics Units 5-7, CCSS HSS-IC.B.4
+## Sampling distributions
+^ I can describe how sample results vary.
+- A **parameter** describes a population (μ, p). A **statistic** describes a sample (x̄, p̂).
+- The sample mean has center μ and **standard error σ/√n**. The sample proportion has √(p(1 − p)/n).
+- **Central limit theorem**: for large n (about 30 or more), x̄ is close to normal whatever the population's shape.
+- Four times the sample size **halves** the standard error.
+> σ = 12, n = 36. => SE = 12/6 = **2**.
+~ statistic = a number calculated from a sample
+~ standard error = the typical distance of a statistic from its parameter
+?n σ = 20 and n = 100. What is the standard error of the mean? | 2 | | 0 :: 20 ÷ 10 = 2
+? Which is a parameter? | The mean height of all adults in a country | The mean of 50 adults measured | A sample proportion | A z-score of one person :: It describes the whole population.
+! To cut the standard error in half, multiply n by… | 4 | 2 | 8 | 1/2 :: SE goes with 1/√n.
+!n p = 0.5 and n = 100. What is the standard error of p̂? | 0.05 | | 0 :: 0.5 ÷ 10 = 0.05
+! What does the central limit theorem say is nearly normal? | The distribution of sample means | The population | Every sample | The sample size :: It is about averages, not raw data.
+## Confidence intervals
+^ I can build and interpret a confidence interval.
+- **Estimate ± critical value × standard error**. For 95%, z* = 1.96.
+- Interpretation: "We are 95% confident that the **true mean** is between … and …"
+- 95% describes the **method**: about 95% of such intervals catch the true value.
+- Higher confidence is **wider**. A larger sample is **narrower**.
+- Use t in place of z for a mean when σ is unknown.
+> x̄ = 50, SE = 2. 95% interval? => 50 ± 3.92 = **(46.1, 53.9)**.
+~ margin of error = critical value × standard error
+~ confidence level = how often the method catches the true value
+?n SE = 3. What is the 95% margin of error? | 5.88 | | 0.02 :: 1.96 × 3 = 5.88
+? What makes an interval narrower? | A larger sample | Higher confidence | A larger SD | A smaller sample :: SE shrinks as n grows.
+! A 95% interval for a mean is (10, 14). Which is right? | We are 95% confident the true mean is in it | 95% of the data are in it | The true mean moves in and out | 95% of samples have mean 12 :: It is a claim about the parameter.
+!n A 95% interval is (22, 30). What is the margin of error? | 4 | | 0 :: (30 − 22) ÷ 2 = 4
+!n p̂ = 0.4 and SE = 0.05. What is the upper end of the 95% interval? | 0.498 | | 0.002 :: 0.4 + 1.96 × 0.05 = 0.498
+## Hypothesis tests
+^ I can run a test and interpret a p-value.
+- **H_0**: no effect. **H_a**: what you suspect. State both about parameters.
+- **Test statistic** = (estimate − null value) / SE.
+- The **p-value** is the chance of a result at least this extreme **if H_0 is true**.
+- p < α: reject H_0. Otherwise **fail to reject**. Never "accept H_0".
+- The p-value is **not** the chance that H_0 is true.
+> H_0: μ = 100, x̄ = 104, SE = 2. => z = 2, two-sided p ≈ **0.046**, so reject at 0.05.
+~ null hypothesis = the claim of no effect
+~ p-value = the chance of data this extreme if the null is true
+?n x̄ = 53, null value 50, SE = 1.5. What is z? | 2 | | 0 :: (53 − 50) ÷ 1.5 = 2
+? p = 0.03 and α = 0.05. What do you do? | Reject the null | Accept the null | Fail to reject | Prove the alternative :: 0.03 < 0.05.
+! p = 0.20 means… | data this extreme would happen 20% of the time if the null were true | the null has a 20% chance of being true | the effect is 20% | 20% of the data are wrong :: It assumes the null is true.
+! Which pair of hypotheses is right for "the mean has increased from 12"? | H₀: μ = 12, Hₐ: μ > 12 | H₀: μ > 12, Hₐ: μ = 12 | H₀: x̄ = 12, Hₐ: x̄ > 12 | H₀: μ = 12, Hₐ: μ < 12 :: Use parameters, with the claim in the alternative.
+! p = 0.4. The best conclusion is… | there is not enough evidence of an effect | there is no effect | the null is proven | the test failed :: Lack of evidence is not proof of no effect.
+## Errors, power and study design
+^ I can describe errors and judge what a study can show.
+- **Type I**: rejecting a true H_0. Its chance is α. **Type II**: missing a real effect (β).
+- **Power** = 1 − β. It grows with larger n, larger effects and larger α.
+- **Random sampling** lets you generalize to the population. **Random assignment** lets you claim cause.
+- Statistically significant does not mean important. Look at the size of the effect.
+> A trial misses a drug that works. Which error? => **Type II**: a false negative.
+~ Type I error = rejecting a true null hypothesis
+~ power = the chance of detecting a real effect
+? What does random assignment allow? | A cause-and-effect conclusion | Generalizing to everyone | A smaller sample | No control group :: It balances other variables.
+? Lowering α from 0.05 to 0.01 makes Type I errors… | less likely | more likely | impossible | the same :: But Type II becomes more likely.
+!n β = 0.15. What is the power? | 0.85 | | 0 :: 1 − 0.15 = 0.85
+! A survey of volunteers on a website is weak mainly because… | the sample is not random | it has too many people | it uses percentages | it has no p-value :: Volunteers differ from the population.
+! With a million people, a 0.1-point difference is significant at p < 0.001. What should you ask next? | Is a difference this small important? | Is p small enough? | Should n be larger? | Is the null true? :: Huge samples detect trivial effects.
+@ supply-demand | Economics | g12 | page | Supply and demand | Predict prices, and see what taxes, limits and shocks do to a market.
+@std AP Microeconomics Unit 2
+## Demand
+^ I can tell a shift in demand from a movement along it.
+- **Law of demand**: price up, quantity demanded down, other things equal.
+- A change in the **price of the good** moves you **along** the curve.
+- **Shifters**: income, tastes, prices of related goods, expectations, number of buyers.
+- **Substitutes** (tea, coffee): if one gets dearer, demand for the other rises. **Complements** (printers, ink): it falls.
+- **Normal** goods: demand rises with income. **Inferior** goods: it falls.
+> The price of coffee rises. What happens to demand for tea? => They are substitutes, so tea demand **shifts right**.
+~ substitute = a good used in place of another
+~ complement = a good used together with another
+? The price of apples falls. What changes for apples? | Quantity demanded rises along the curve | Demand shifts right | Demand shifts left | Supply shifts right :: The good's own price never shifts its own curve.
+? Incomes fall and people buy more instant noodles. Noodles are… | an inferior good | a normal good | a complement | a luxury :: Demand moves opposite to income.
+! The price of gasoline jumps. Demand for large cars… | shifts left | shifts right | does not change | becomes vertical :: They are complements.
+! Which does NOT shift the demand for bikes? | A change in the price of bikes | A rise in income | A new bike lane craze | A fall in scooter prices :: That is a movement along the curve.
+! People expect phone prices to drop next month. Demand today… | shifts left | shifts right | stays the same | becomes perfectly elastic :: They wait.
+## Supply and equilibrium
+^ I can find equilibrium and predict what shifts do.
+- **Law of supply**: price up, quantity supplied up.
+- **Shifters**: input costs, technology, taxes and subsidies, number of sellers, expectations.
+- **Equilibrium** is where quantity demanded = quantity supplied.
+- Above it there is a **surplus** and the price falls. Below it there is a **shortage** and the price rises.
+- If both curves shift, one of price or quantity is certain and the other is **indeterminate**.
+> Q_d = 100 − 2P, Q_s = 20 + 2P. => 80 = 4P, **P = 20, Q = 60**.
+~ equilibrium = the price where the amounts bought and sold match
+~ shortage = quantity demanded is more than quantity supplied
+?n Qd = 60 − P and Qs = 2P. What is the equilibrium price? | 20 | | 0 :: 60 ÷ 3 = 20
+? A frost destroys oranges. In the orange market… | price rises, quantity falls | price falls, quantity rises | both rise | both fall :: Supply shifts left.
+!n Qd = 90 − 3P and Qs = 10 + 2P. What is the equilibrium quantity? | 42 | | 0 :: 10 + 2 × 80 ÷ 5 = 42
+!n Qd = 60 − P and Qs = 2P. How large is the shortage at a price of 10? | 30 | | 0 :: (60 − 10) − 2 × 10 = 30
+! Demand and supply both increase. What is certain? | Quantity rises | Price rises | Price falls | Quantity falls :: The price depends on which shifts more.
+## Elasticity
+^ I can calculate and use elasticity.
+- **Price elasticity** = % change in quantity ÷ % change in price (use the size).
+- More than 1 is **elastic**, less than 1 **inelastic**, 1 is unit elastic.
+- Elastic when there are many substitutes, it is a big share of income, or there is time to adjust.
+- **Total revenue** = P × Q. If demand is inelastic, raising the price raises revenue. If elastic, it lowers it.
+> Price rises 10%, quantity falls 25%. => 25 ÷ 10 = **2.5, elastic**; revenue falls.
+~ elastic = quantity responds a lot to price
+~ total revenue = price times quantity sold
+?n Price rises 20% and quantity falls 5%. What is the elasticity (size)? | 0.25 | | 0 :: 5 ÷ 20 = 0.25
+? Which has the most inelastic demand? | Insulin | One brand of soda | Movie tickets | Restaurant meals :: It is needed and has no close substitute.
+! A bus company raises fares and its revenue rises. Demand is… | inelastic | elastic | unit elastic | perfectly elastic :: Few riders were lost.
+!n Elasticity is 1.5. Price rises 10%. By what percent does quantity fall? | 15 | % | 0 :: 1.5 × 10 = 15
+! In the long run, demand for gasoline is… | more elastic than in the short run | less elastic | perfectly inelastic | unchanged :: People can switch cars or move.
+## Government and markets
+^ I can show the effects of price controls and taxes.
+- A **price ceiling** below equilibrium causes a **shortage**. A **price floor** above it causes a **surplus**.
+- A ceiling above equilibrium, or a floor below, has **no effect**.
+- A **tax** raises the buyers' price, lowers the sellers' price and shrinks the quantity.
+- The side that is **more inelastic pays more** of the tax.
+- **Deadweight loss** is the lost gain from trades that no longer happen.
+> Rent is capped at $800 when equilibrium is $1,000. => More people want homes than are offered: a **shortage**.
+~ price ceiling = a legal maximum price
+~ deadweight loss = the total surplus lost when a market is moved from equilibrium
+? The equilibrium price is $5. A ceiling of $7 causes… | no change | a shortage | a surplus | a higher price :: It is not binding.
+? A minimum wage above equilibrium creates… | a surplus of labor | a shortage of labor | no change | lower wages :: More people want jobs than firms offer.
+! A tax falls on a good with very inelastic demand. Who pays most of it? | Buyers | Sellers | The government | Nobody :: Buyers cannot easily walk away.
+!n A $6 tax raises the buyers' price from $20 to $24. How much of the tax do sellers bear, per unit? | 2 | dollars | 0 :: 6 − (24 − 20) = 2
+!n A $4 tax cuts sales from 100 to 80. With straight-line curves, what is the deadweight loss in dollars? | 40 | dollars | 0 :: 4 × (100 − 80) ÷ 2 = 40

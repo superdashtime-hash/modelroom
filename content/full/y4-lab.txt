@@ -1,0 +1,1417 @@
+@y4 Advanced organic synthesis | Plan and build complex molecules.
+#
+^ I can plan a synthesis backward.
+. Picture the target and ask which bond to cut first. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true}}
+- **Retrosynthesis** (Corey): target ⇒ **synthons** ⇒ reagents. Disconnect near functional groups, at branch points and rings.
+- **1,3**: aldol, Claisen; **1,5**: Michael; **1,2, 1,4**: umpolung (dithiane). FGI.
+- **Convergent** beats linear. **Protecting groups**: TBS (F⁻), Bn (H₂), Boc (acid), Fmoc (base): orthogonal.
+- Chemo-, regio-, stereoselectivity; atom economy.
+> β-hydroxy ketone => **aldol**: ketone enolate + aldehyde
+~ synthon = an ideal fragment from a disconnection
+~ umpolung = reversing the normal polarity of a group
+?n A linear route has 5 steps of 80% each. What is the total yield in percent? | 32.8 | % | 0.1 :: 0.8 × 0.8 × 0.8 × 0.8 × 0.8 × 100 = 32.768
+? A 1,5-diketone points to a | Michael addition | aldol | Wittig | Diels–Alder :: Enolate + enone.
+! Two protecting groups are orthogonal if each | comes off without touching the other | is chiral | is cheap | needs acid :: Independent.
+! Treating a dithiane with BuLi makes the carbonyl carbon | nucleophilic | electrophilic | radical | inert :: Umpolung.
+! Joining two large halves late is a ___ plan. | convergent | linear | divergent | random :: Better yield.
+#
+^ I can use organometallic reactions.
+. Metals add extra positions around the center: raise the number of bonds to see. | {"params":{"bonds":4,"lone":2},"layers":{"atoms":true,"angle":true,"lone":true}}
+- **Catalytic cycle**: **oxidative addition** → **transmetalation** → **reductive elimination** (Pd⁰/Pd^{II}).
+- **Suzuki** (B), **Stille** (Sn), **Negishi** (Zn), **Sonogashira** (Cu alkyne), **Heck** (alkene: insertion, β-H elimination), **Buchwald–Hartwig** (N).
+- **Metathesis** (Grubbs, Ru): RCM. Cuprates 1,4; Grignard 1,2. 18-electron rule. C–H activation.
+> ArBr + Ar'B(OH)₂, Pd, base => **Ar–Ar'**
+~ oxidative addition = a metal inserting into a bond, raising its oxidation state by 2
+~ transmetalation = moving an organic group from one metal to another
+? Which partner does Suzuki coupling use? | A boronic acid | A stannane | An organozinc | An amine :: Boron.
+?n Pd(0) has 10 d electrons and holds 4 phosphines (2 electrons each). What is the electron count? | 18 |  | 0 :: 10 + 4 × 2 = 18
+! Ring-closing metathesis of a terminal diene gives off | ethylene | water | HBr | CO₂ :: Driving force.
+! Heck reactions end their cycle with | β-hydride elimination | transmetalation | hydrolysis | SN2 :: New alkene.
+! An organocuprate adds to an enone mostly | 1,4 | 1,2 | at oxygen | not at all :: Conjugate.
+#
+^ I can predict pericyclic reactions.
+. Orbitals must meet in phase, all at once, around a ring. | {"params":{"bonds":3,"lone":0},"layers":{"atoms":true,"angle":true}}
+- **Cycloaddition** [4+2]: suprafacial, heat; endo; dienophile geometry kept; [2+2]: light.
+- **Electrocyclic**: **4n** heat conrotatory, light disrotatory; **4n + 2** the reverse.
+- **Sigmatropic**: **[3,3] Cope, Claisen** chair; [1,5]-H.
+- **Woodward–Hoffmann**; FMO HOMO–LUMO; aromatic transition state. 1,3-dipolar: click.
+> Allyl vinyl ether, heat => **γ,δ-unsaturated aldehyde** (Claisen)
+~ conrotatory = both ends turning the same way
+~ suprafacial = bonding on the same face of a system
+? Heating a hexatriene (6 π electrons) closes it by a ___ path. | disrotatory | conrotatory | radical | ionic :: 4n + 2.
+? Two alkenes give a cyclobutane best with | light | heat | acid | base :: [2+2].
+! Diels–Alder goes faster when the dienophile has | electron-withdrawing groups | donors only | no alkene | a leaving group :: Lower LUMO.
+! A cis dienophile yields substituents that are | cis | trans | mixed | lost :: Concerted.
+! The Cope rearrangement of a 1,5-diene is a | [3,3] shift | [1,5] shift | [2+2] | [4+2] :: Sigmatropic.
+#
+^ I can control stereochemistry.
+. One mirror-image face must be favored over the other. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true,"angle":true,"cage":true}}
+- **ee** = |%R − %S|. ΔΔG‡ = −RT ln(k_R/k_S): ~1.4 kcal per 10-fold.
+- **Auxiliaries** (Evans oxazolidinone), **catalysts**: Sharpless epoxidation/dihydroxylation, Noyori, Jacobsen; **organocatalysis** (proline; Nobel 2021); enzymes; kinetic resolution (max 50%); DKR.
+- Felkin–Anh, **Zimmerman–Traxler**: Z-enolate → syn aldol. Chiral pool.
+> 95 : 5 => ee **90%**
+~ enantiomeric excess = how far a mixture leans to one mirror form
+~ chiral auxiliary = a removable group that steers a reaction
+?n A product is 98% R and 2% S. What is the ee in percent? | 96 | % | 0 :: 98 − 2 = 96
+? Ordinary kinetic resolution of a racemate gives at most ___ yield. | 50% | 100% | 25% | 75% :: Half is the wrong hand.
+! Attack on the less hindered face past the smallest group follows the ___ model. | Felkin–Anh | Bohr | VSEPR | Hückel :: Diastereoselective.
+! Noyori's catalysts are noted for asymmetric | hydrogenation | nitration | polymerization | combustion :: Ru–BINAP.
+! Z-enolates react through a chair to give mainly ___ aldols. | syn | anti | racemic trans | no :: Zimmerman–Traxler.
+@y4 Computational chemistry | Predict molecules with quantum mechanics and computers.
+#
+^ I can explain Hartree–Fock.
+. The computer places nuclei like these, then solves for the electrons. | {"params":{"bonds":2,"lone":2},"layers":{"atoms":true,"lone":true}}
+- **Born–Oppenheimer**; **Slater determinant**; each electron in the **mean field** of others; **exchange** exact; SCF to self-consistency.
+- **Roothaan** FC = SCε; **basis sets**: STO-3G, 6-31G*, cc-pVTZ; polarization, diffuse; BSSE.
+- Missing: **correlation**. Post-HF: MP2, CI, **CCSD(T)** gold standard; scaling N⁴, N⁵, N⁷.
+- Variational. RHF/UHF.
+> E_HF is above exact => gap = **correlation energy**
+~ self-consistent field = repeating until orbitals and their field agree
+~ basis set = the functions from which orbitals are built
+?n A method scales as N⁴. If the size doubles, how many times longer? | 16 |  | 0 :: 2 × 2 × 2 × 2 = 16
+? Anions need basis sets with | diffuse functions | fewer functions | no polarization | plane waves only :: Loose electrons.
+! Hartree–Fock leaves out | electron correlation | exchange | kinetic energy | nuclear attraction :: Mean field.
+! RHF pulls H₂ apart badly as it | forces both electrons to share one orbital | ignores nuclei | has no basis | lacks spin :: Ionic terms.
+! CCSD(T) is called the gold standard for | small single-reference molecules | proteins | metals in bulk | liquids :: Accurate, costly.
+#
+^ I can explain density functional theory.
+. Only the electron density around these atoms is needed, not every electron's path. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true,"cage":true}}
+- **Hohenberg–Kohn**: density n(r) fixes everything; energy minimal at true n. **Kohn–Sham**: noninteracting electrons, same density.
+- **E_xc** approximated: **LDA → GGA (PBE) → meta → hybrid (B3LYP)** → double hybrid.
+- ~N³. Weak spots: **self-interaction**, dispersion (add D3), gaps too small, strong correlation. TD-DFT for spectra.
+- Benchmark; plane waves in solids.
+> Band gap of Si by PBE ~0.6 eV vs. 1.1 => **underestimate**
+~ functional = a rule turning a function into a number
+~ hybrid functional = one that mixes in exact exchange
+?n For 10 electrons, how many space coordinates does the full wave function have? | 30 |  | 0 :: 10 × 3 = 30
+? The density always depends on just ___ coordinates. | 3 | 3N | N | 6 :: x, y, z.
+! π-stacking energies with B3LYP need | a dispersion correction | fewer electrons | a smaller basis | higher spin :: D3.
+! The unknown piece in Kohn–Sham theory is the | exchange–correlation energy | nuclear charge | Coulomb energy | kinetic energy of free electrons :: E_xc.
+! Compared with post-HF methods, DFT is popular for | good accuracy at low cost | exact answers | being variational always | no choices :: Balance.
+#
+^ I can explain molecular dynamics.
+. Watch atoms push and pull; a simulation does this in tiny time steps. | {"params":{"bonds":5,"lone":0},"layers":{"atoms":true,"angle":true}}
+- **Force field**: bonds, angles, torsions, **Lennard-Jones**, charges. **Integrate** F = ma: **Verlet**, step ~**2 fs**.
+- **Ensembles** NVE, NVT, NPT; thermostat; **periodic box**, PME.
+- **Sampling** problem: μs–ms barrier; umbrella, metadynamics, replica exchange; **free energy** FEP. **Monte Carlo**.
+- QM/MM; **ML potentials**. Analysis: RMSD, RDF, diffusion.
+> 1 μs at 2 fs => **5 × 10⁸** steps
+~ force field = simple formulas and numbers for the energy of atoms
+~ periodic boundary = the box repeats, so no surface is met
+?n How many steps of 2 fs are in 1 ns (1,000,000 fs)? | 500000 |  | 0 :: 1000000 ÷ 2 = 500000
+? The time step must be much shorter than | the fastest bond vibration | the whole run | protein folding | diffusion :: ~10 fs.
+! Ordinary force fields cannot model | bond breaking | water | temperature | folding at all :: Fixed bonds.
+! Umbrella sampling helps to | cross energy barriers and get free energies | speed the CPU | remove water | set charges :: Bias.
+! Average the squared displacement against time to get | diffusion | charge | bond order | pH :: Einstein relation.
+#
+^ I can apply computed results.
+. The best geometry is the one lowest in energy, like this balanced shape. | {"params":{"bonds":3,"lone":1},"layers":{"atoms":true,"lone":true,"angle":true}}
+- **Optimization**: gradient 0; **frequencies**: all real = minimum; **one imaginary = transition state**; IRC.
+- **Thermochemistry**: ZPE, ΔG; rates by **Eyring**. Error 1 kcal/mol = ~5× in K at 298 K.
+- **Spectra**: IR (scale 0.96), NMR, UV. **Docking**, QSAR, virtual screens. **AlphaFold**. Catalysts, materials.
+- Report method/basis; compare with experiment.
+> One imaginary frequency at 500i => **saddle point**
+~ transition state = the highest point on the lowest path
+~ chemical accuracy = errors within 1 kcal/mol
+?n A computed barrier drops by 2.8 kcal/mol; each 1.4 is a factor of 10. How many times faster? | 100 | times | 0 :: 10 × 10 = 100
+? A structure with two imaginary frequencies is | neither a minimum nor a true transition state | a minimum | the product | a transition state :: Higher saddle.
+! Computed harmonic IR frequencies are usually | a little too high | far too low | exact | random :: Scale.
+! Which should be reported so that others can repeat your work? | Functional, basis set, program and geometry | Only the energy | The computer's color | The run time :: Reproduce.
+! Docking scores are best used to | rank many candidates roughly | give exact affinity | replace tests | find melting points :: Screen.
+@y4 Polymer and materials chemistry | Long chains, tiny particles and what to do with them.
+#
+^ I can explain polymerization.
+. Small units join and repeat, like this pattern of cells. | {"params":{"type":0,"cells":3},"layers":{"atoms":true,"neighbors":true}}
+- **Step growth**: any two ends; **Carothers** X_n = 1/(1 − p); needs high p and exact balance: nylon, PET.
+- **Chain growth**: initiate, propagate, terminate; radical: rate ∝ [M][I]^{1/2}. **Living**: anionic, **ATRP, RAFT**: narrow Đ, blocks.
+- **Ziegler–Natta**, metallocene: tacticity; ROMP. **Copolymers**: r₁r₂.
+- Biobased, chemical recycling.
+> p = 0.99 => X_n **100**
+~ living polymerization = chains that keep growing with no termination
+~ tacticity = the pattern of side groups along a chain
+?n Step growth reaches p = 0.98. What is X_n? | 50 |  | 0 :: 1 ÷ (1 − 0.98) = 50
+?n A living system has 2 mol monomer and 0.01 mol initiator, full conversion. What is the average degree? | 200 |  | 0 :: 2 ÷ 0.01 = 200
+! Isotactic polypropylene is tougher than atactic as it can | crystallize | branch | dissolve | burn :: Regular.
+! If r₁ and r₂ are both near 0 the copolymer | alternates | is random | is in blocks | cannot form :: Prefers the other.
+! Quadrupling the initiator in radical polymerization raises the rate by a factor of | 2 | 4 | 16 | 1 :: Square root.
+#
+^ I can characterize polymers and solids.
+. X-rays scatter from planes like the one shown. | {"params":{"type":1,"cells":2,"plane":1},"layers":{"atoms":true,"cell":true}}
+- **M_n** = ΣNM/ΣN, **M_w** = ΣNM²/ΣNM; **Đ** = M_w/M_n. **GPC**, light scattering, end group, MALDI.
+- **DSC**: **T_g**, T_m, crystallinity; TGA; DMA. **XRD** (Scherrer size), SAXS; **SEM, TEM, AFM**; XPS; NMR, IR.
+- **Mechanical**: stress–strain; viscoelastic (Maxwell, Voigt); **WLF**; entanglement η ∝ M^{3.4}.
+- T_g: chain stiffness, side group, plasticizer.
+> 1 chain of 10k + 1 of 30k => M_n **20k**, M_w **25k**
+~ dispersity = the spread of chain lengths, 1 if all equal
+~ glass transition = where a stiff glass turns rubbery
+?n M_w = 60,000 and M_n = 40,000. What is Đ? | 1.5 |  | 0 :: 60000 ÷ 40000 = 1.5
+? GPC separates chains by | size in solution | charge | color | boiling point :: Big first.
+! Adding plasticizer to PVC | lowers T_g | raises T_g | adds crosslinks | raises M_w :: Flexible.
+! Broad XRD peaks from tiny crystals follow the ___ equation. | Scherrer | Carothers | Nernst | Beer :: Size.
+! To see columns of single atoms in a crystal use | TEM | light microscope | DSC | GPC :: Electron waves.
+#
+^ I can explain nanomaterials.
+. Cut a crystal small enough and most atoms sit at its surface. | {"params":{"type":2,"cells":1},"layers":{"atoms":true,"cell":true,"neighbors":true}}
+- 1–100 nm: **surface/volume** ∝ 1/r; **quantum confinement**: dots, smaller = bluer (Nobel 2023); **plasmon** gold red.
+- **Carbon**: fullerene, nanotube, **graphene**. **MOF** surface to 7,000 m²/g (Nobel 2025), zeolites, silica.
+- **Make**: top-down litho; bottom-up: nucleate and grow, ligands, sol–gel, CVD, self-assembly.
+- Safety; stability; scale-up.
+> Radius 10 → 5 nm => surface per volume **doubles**
+~ quantum dot = a semiconductor crystal so small that size sets its color
+~ metal–organic framework = metal nodes joined by organic links into a porous solid
+?n Cut a 1 cm cube into 1,000 cubes of 0.1 cm. By what factor does the surface rise? | 10 |  | 0 :: 1000 × 0.01 = 10
+? A larger CdSe quantum dot emits light that is | redder | bluer | the same | infrared always :: Smaller gap.
+! Ligands on nanoparticles mainly | stop them from clumping | melt them | color them only | add mass :: Stabilize.
+! Uniform particle size is favored by | one quick burst of nucleation, then growth | constant new nuclei | boiling dry | no surfactant :: LaMer.
+! MOFs are studied for | storing and separating gases | wiring | armor only | paint :: Pores.
+#
+^ I can link materials to uses.
+. Gaps between atoms let small ions move in and out: that is a battery. | {"params":{"type":3,"cells":2,"size":60},"layers":{"atoms":true,"cell":true}}
+- **Batteries**: Li-ion LiCoO₂/LFP, graphite, SEI; solid state. **Solar**: Si, perovskite; Shockley–Queisser ~33%. **Fuel cell** Nafion. **LEDs**, conducting polymers (Nobel 2000).
+- **Biomedical**: PLGA, hydrogels, stents. **Composites**; coatings; membranes; catalysts.
+- **Lifecycle**: critical minerals, microplastics, recycle.
+- Select: structure–processing–property–performance.
+> Why does LiCoO₂ give only about half its theoretical capacity? => Taking out more than ~half the **Li** makes the layers collapse
+~ perovskite = a crystal family ABX₃ used in new solar cells
+~ biodegradable = broken down by living things or water into harmless parts
+? In a charging lithium-ion cell, Li⁺ moves toward the | graphite anode | cathode | casing | outside :: Intercalate.
+?n A battery holds 60 kWh and weighs 400 kg. What is its specific energy in Wh/kg? | 150 | Wh/kg | 0 :: 60000 ÷ 400 = 150
+! Polyacetylene conducts once it is | doped | cooled | stretched only | wet :: Charge carriers.
+! PLGA stitches vanish in the body by | ester hydrolysis | melting | oxidation by air | evaporation :: Lactic acid.
+! Tandem solar cells beat the single-junction limit by | splitting the spectrum between two gaps | thicker glass | heating | mirrors :: Less waste.
+@y4 Medicinal chemistry | How a molecule becomes a medicine.
+#
+^ I can describe drug targets.
+. Fit depends on shape and charge around the atoms. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true,"angle":true,"cage":true}}
+- **Targets**: enzymes, **GPCRs** (~⅓ of drugs), ion channels, nuclear receptors, DNA/RNA, proteins (PROTAC).
+- **Binding**: ΔG = RT ln K_d: 1.4 kcal per 10×; H-bonds, ionic, hydrophobic, π. **Agonist, antagonist**, allosteric, **covalent**.
+- **IC₅₀, K_i**; Cheng–Prusoff. Validate: genetics.
+- Selectivity = safety.
+> K_d 1 μM → 10 nM => 100× = **2.8 kcal/mol**
+~ K_d = the concentration at which half the target is bound
+~ IC₅₀ = the concentration that cuts activity by half
+?n Ki = IC₅₀ ÷ (1 + S/Km). IC₅₀ = 90 nM and S = 2Km. What is Ki in nM? | 30 | nM | 0 :: 90 ÷ (1 + 2) = 30
+?n At a drug concentration of 3 × K_d, what fraction of target is bound? | 0.75 |  | 0 :: 3 ÷ (3 + 1) = 0.75
+! Aspirin blocks COX by | covalently acetylating it | chelation | binding DNA | cooling :: Irreversible.
+! A PROTAC works by | marking a protein for destruction | blocking a channel | cutting DNA | copying a hormone :: Ubiquitin.
+! Potency against the target but not its relatives is | selectivity | solubility | clearance | efficacy alone :: Fewer side effects.
+#
+^ I can use structure–activity relationships.
+. Swap a group and the shape and polarity shift. | {"params":{"bonds":3,"lone":1},"layers":{"atoms":true,"lone":true,"angle":true}}
+- Change one thing at a time → **pharmacophore**. **Bioisosteres**: tetrazole for COOH, F for H, amide swaps. Homologate, ring-lock (rigidify), chirality.
+- **Leads**: HTS, fragments, natural products, structure-based, DEL. **Ligand efficiency** ~0.3; **LLE** = pIC₅₀ − logP > 5.
+- *Magic methyl*. QSAR, ML. hERG, CYP liabilities.
+- Prodrug.
+> COOH → tetrazole: similar pKa ~**4.9** => still ionic, better crossing
+~ pharmacophore = the key features and their spacing needed for activity
+~ bioisostere = a replacement group with similar effects
+?n pIC₅₀ = 8 and logP = 3. What is LLE? | 5 |  | 0 :: 8 − 3 = 5
+? Fluorine is often put at a site to | block metabolism there | add color | add mass only | make it basic :: Strong C–F.
+! Removing an OH kills activity 1,000-fold. It probably | makes a key hydrogen bond | is unneeded | blocks binding | is metabolized :: SAR.
+! Fragment hits are | small and weak but efficient | big and potent | proteins | toxins :: Grow them.
+! Making a flexible molecule rigid can help by | paying less entropy on binding | adding mass | lowering purity | raising charge :: Preorganized.
+#
+^ I can apply pharmacokinetics.
+. Polarity decides how a molecule crosses fatty membranes. | {"params":{"bonds":2,"lone":2},"layers":{"atoms":true,"lone":true}}
+- **ADME**. **Lipinski**: MW ≤ 500, logP ≤ 5, HBD ≤ 5, HBA ≤ 10. PSA < 140 (gut), < 90 (brain).
+- **F**, first pass; **V_d** = dose/C₀; **CL**; **t½ = 0.693V/CL**; steady state 4–5 t½. **CYP3A4** interactions; phase I, II; P-gp.
+- pKa and ionization; salts. Therapeutic index.
+- PK/PD: time over MIC.
+> V 42 L, CL 7 L/h => t½ = 0.693·6 = **4.2 h**
+~ bioavailability = the share of a dose that reaches the blood unchanged
+~ clearance = the volume of blood cleared of drug per time
+?n Dose 200 mg IV gives C₀ = 5 mg/L. What is V_d in L? | 40 | L | 0 :: 200 ÷ 5 = 40
+?n Oral AUC is 30 and IV AUC is 75 for the same dose. What is F in percent? | 40 | % | 0 :: 30 ÷ 75 × 100 = 40
+! Grapefruit raises some drug levels as it | blocks CYP3A4 in the gut | adds acid | binds plasma protein | speeds the kidney :: Interaction.
+! Which breaks Lipinski's rules? | MW 720 with 8 donors | MW 350, logP 2 | MW 420, logP 4 | MW 180, logP 1 :: Two violations.
+!n Starting at 80 mg/L with t½ = 3 h, what is the level after 9 h? | 10 | mg/L | 0 :: 80 ÷ 2 ÷ 2 ÷ 2 = 10
+#
+^ I can describe development.
+. From one shape to a tablet takes a decade of tests. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true}}
+- **Discovery → preclinical** (in vitro, animal tox, Ames, hERG) → **IND** → **Phase I** (safety, ~50), **II** (dose, effect, ~200), **III** (RCT, 1,000s) → **NDA** → IV.
+- ~10–15 y; ~10% from Phase I succeed; cost > $1 bn. Patent 20 y; generics, **bioequivalence** 80–125%.
+- **Ethics**: consent, thalidomide 1962 law, data sharing, access.
+- Process chemistry: E-factor, purity.
+> What made imatinib a model for targeted drugs? => It blocks one kinase, BCR–ABL, and turned **CML** into a long-term illness for most patients
+~ Ames test = a check for DNA damage using bacteria
+~ bioequivalence = the same blood levels as the original product
+? The main aim of Phase I is | safety and dosing in few people | proof against placebo in thousands | sales | animal tests :: First in human.
+?n Chances of passing phases I, II, III and approval are 0.6, 0.3, 0.6 and 0.9. What is the overall chance, to 3 decimals? | 0.097 |  | 0.001 :: 0.6 × 0.3 × 0.6 × 0.9 = 0.0972
+! Most failures in Phase II come from | lack of effect | price | taste | patents :: Biology.
+! Thalidomide showed that | mirror forms and pregnancy tests matter | all drugs are safe | animals suffice | dose is no issue :: 1950s–60s.
+! Phase IV is | monitoring after approval | animal testing | the first dose | filing a patent :: Rare harms.
+@y4 Genomics and bioinformatics | Read genomes and make sense of the data.
+#
+^ I can explain sequencing.
+. Each base on these strands is one letter to read. | {"params":{"open":40}}
+- **Sanger**; **Illumina** short, accurate, by synthesis; **PacBio HiFi, Nanopore** long. **FASTQ**, Phred Q = −10log₁₀P: Q30 = 1/1,000.
+- **Coverage** C = NL/G. **Assembly**: overlap, **de Bruijn k-mers**; **N50**; repeats; T2T human 2022: 3.05 Gb.
+- Variants: SNP, indel, structural. Annotation: genes ~20,000, 1–2% coding.
+- Metagenomics, single cell.
+> 600 M reads × 150 bp / 3 Gb => **30×**
+~ coverage = the average number of reads over each base
+~ N50 = contigs this long or longer hold half the assembly
+?n 1,000,000 reads of 100 bases on a 5,000,000-base genome. What is the coverage? | 20 |  | 0 :: 1000000 × 100 ÷ 5000000 = 20
+?n Contigs are 50, 30, 10, 6 and 4 kb. What is N50 in kb? | 50 | kb | 0 :: 100 ÷ 2 = 50 (the first contig alone reaches half)
+! Long reads are most useful for | crossing repeats | lower cost always | counting short RNA | Q60 alone :: Span.
+!n What is the error chance in percent at Q20? | 1 | % | 0 :: 100 ÷ 10 ÷ 10 = 1
+! Most human DNA is | noncoding | coding for proteins | viral particles | mitochondrial :: 98%.
+#
+^ I can align sequences.
+. A mutation changes one pair; alignment finds such changes. | {"params":{"mutation":1,"open":20}}
+- **Dynamic programming**: **Needleman–Wunsch** global, **Smith–Waterman** local; match, mismatch, **gap** (affine).
+- **BLOSUM62**, PAM. **BLAST**: seed & extend; **E-value** = expected chance hits (Kmn e^{−λS}); bigger database, bigger E.
+- **Read mapping**: BWT/FM index. **Multiple**: Clustal, MAFFT; profiles, **HMMs** (Pfam); phylogeny: NJ, ML, bootstrap.
+- Homology vs. similarity; > 30% aa identity usually homolog.
+> E = 10⁻⁵⁰ => **not** chance
+~ E-value = number of hits this good expected by chance
+~ affine gap = a cost to open plus a smaller cost to extend
+?n Match +1, mismatch −1, gap −2. Score of ACGT over AC-T? | 1 |  | 0 :: 3 × 1 − 2 = 1
+? To find one shared domain in two long proteins use | local alignment | global | no gaps | GC content :: Smith–Waterman.
+! BLAST is faster than Smith–Waterman because it | starts from short word matches | is exact | skips proteins | uses paper :: Heuristic.
+!n Affine gap: open 10, extend 1 for each further base. What does a gap of 4 cost? | 13 |  | 0 :: 10 + 3 × 1 = 13
+! Two genes split by duplication within one species are | paralogs | orthologs | analogs | alleles :: Same genome.
+#
+^ I can analyze gene expression.
+. Expression is this step: DNA copied into RNA. | {"params":{"open":60},"layers":{"rna":true}}
+- **RNA-seq**: QC → map/quasi-map → count → **normalize** (TPM; size factors) → **DESeq2** negative binomial → **FDR**.
+- log₂ fold change; volcano, heat map, PCA; **batch effects**; replicates ≥ 3.
+- **Enrichment**: GO, GSEA. **Single cell**: UMAP, clusters, dropouts. ChIP-, ATAC-seq; methylation. Proteomics.
+- Design first.
+> 100 → 800 counts => log₂FC **3**
+~ TPM = transcripts per million, adjusted for length and depth
+~ false discovery rate = the expected share of wrong calls among the hits
+?n Testing 20,000 genes at p < 0.05 with no real change gives how many false hits on average? | 1000 |  | 0 :: 20000 × 0.05 = 1000
+?n Mean expression goes from 40 to 10. What is log₂ fold change? | -2 |  | 0 :: 0 − 2 = -2 (40 ÷ 10 is 2 × 2)
+! All controls run Monday and all treated Friday: the problem is | batch confounded with treatment | low depth | too many genes | FDR :: Cannot separate.
+! RNA counts are modeled with the negative binomial as they show | more variance than Poisson | no variance | normal errors | negative values :: Overdispersion.
+! Which adds real power? | More biological replicates | Running one sample twice | A nicer plot | Fewer genes tested by eye :: n.
+#
+^ I can interpret association studies.
+. One base pair differing among people may track with a trait. | {"params":{"mutation":2,"open":10}}
+- **GWAS**: test ~10⁶ SNPs; **p < 5 × 10⁻⁸**; Manhattan, QQ. **LD**: hit is often a tag; fine-map; eQTL.
+- **Confounding by ancestry** → PCs, mixed models; λ. **Missing heritability**; **polygenic scores** (poorer across ancestries). Mendelian randomization.
+- **Rare**: exome, burden. HWE check. Precision medicine: PGx; privacy, consent, equity.
+- CRISPR to test.
+> 0.05/10⁶ => **5 × 10⁻⁸**
+~ linkage disequilibrium = nearby variants inherited together
+~ polygenic score = a sum of many small genetic effects
+?n Risk allele: cases 300 of 1,000 vs. controls 200 of 1,000 chromosomes. What is the odds ratio, to 2 decimals? | 1.71 |  | 0.01 :: (300 ÷ 700) ÷ (200 ÷ 800) = 1.714
+? A GWAS hit in no gene most likely acts on | regulation | protein sequence | nothing | mitochondria :: Enhancer.
+! Mixing two populations that differ in both allele and disease rates causes | false associations | higher power | better scores | LD loss :: Stratification.
+! Most polygenic scores work worse in people of non-European ancestry since | studies mostly sampled Europeans | biology is unrelated | genes differ entirely | tests are illegal :: Bias.
+! The lead SNP at a locus is | not necessarily the causal one | always causal | never close | a gene :: LD.
+@y4 Cancer biology | How cells escape control, and how to stop them.
+#
+^ I can explain oncogenes.
+. Growth signals start here at the surface and run to the nucleus. | {"params":{"kind":0},"layers":{"surface":true,"inside":true}}
+- **Gain of function**, dominant; proto-oncogenes. By **mutation** (RAS G12), **amplification** (HER2, MYC), **translocation** (BCR–ABL t(9;22), MYC t(8;14)), virus.
+- **Pathways**: RTK → RAS–RAF–MEK–ERK; PI3K–AKT–mTOR; Wnt. Oncogene addiction.
+- **Hallmarks** (Hanahan–Weinberg). Drivers vs. passengers; clonal evolution. BCL2.
+- Carcinogens: tobacco, UV, HPV.
+> RAS stuck with **GTP** => always on
+~ proto-oncogene = a normal growth gene that can become an oncogene
+~ driver mutation = one that gives a growth advantage
+? How many altered copies of an oncogene are enough? | One | Two | Four | None :: Dominant.
+? The Philadelphia chromosome makes | BCR–ABL kinase | p53 | HER2 | BRCA1 :: CML.
+! RAS mutations at G12 block | GTP breakdown | GTP binding | membrane binding | translation :: Always on.
+! BCL2 turned up helps cancer by | blocking cell death | speeding division | cutting DNA | growing vessels :: Follicular lymphoma.
+! Passenger mutations are | carried along with no advantage | the cause | always lethal | inherited only :: Noise.
+#
+^ I can explain tumor suppressors.
+. The nucleus guards the plans; lose the guard and errors pile up. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Loss of function**; **Knudson two-hit** (retinoblastoma). **RB** holds E2F; **p53**: arrest, repair, apoptosis; ~50% of cancers; Li–Fraumeni.
+- **APC** (polyps), **BRCA1/2** (HR repair), **MSH2/MLH1** (Lynch, MSI), PTEN, p16, NF1.
+- Lost by mutation, deletion, **methylation**; HPV E6 → p53, E7 → RB.
+- Telomerase; genome instability.
+> Child with one bad RB copy => one more hit: **early, both eyes**
+~ two-hit hypothesis = both copies of a suppressor must be lost
+~ loss of heterozygosity = losing the remaining good copy
+? RB in its unphosphorylated form | stops the cell at G1 | starts S phase | digests DNA | makes telomerase :: Binds E2F.
+? HPV E6 causes | destruction of p53 | loss of RAS | growth of telomeres directly | APC repair :: Ubiquitin.
+! Lynch syndrome stems from faulty | mismatch repair | recombination | p53 | RB :: MSI.
+! Elephants rarely get cancer, possibly as they have | many copies of TP53 | few cells | no DNA damage | short lives :: Peto's paradox.
+! BRCA mutations impair | repair of double-strand breaks | mismatch repair | the cell membrane | apoptosis only :: Homologous recombination.
+#
+^ I can explain metastasis.
+. To travel, a cell must cut loose from neighbors and squeeze through walls. | {"params":{"kind":0},"layers":{"surface":true}}
+- **Steps**: **EMT** (E-cadherin down), invade (**MMPs**), intravasate, survive, extravasate, **colonize**. ~90% of deaths; inefficient < 0.1%.
+- **Angiogenesis** VEGF; hypoxia HIF. **Seed and soil** (Paget): breast → bone, colon → liver, prostate → bone.
+- **Microenvironment**: fibroblasts, macrophages; **immune evasion** PD-L1; **Warburg**. Stem-like cells; dormancy.
+- **TNM** staging vs. grade.
+> Why does colon cancer spread to the liver first? => Veins of the colon drain through the **portal vein** to the liver
+~ epithelial–mesenchymal transition = fixed cells turning mobile
+~ angiogenesis = growth of new blood vessels
+? Paget's *seed and soil* means spread depends on | the organ's suitability as well as blood flow | chance alone | age | tumor color :: 1889.
+? Stage describes | size and spread | how odd cells look | growth speed only | genes :: Grade is look.
+! E-cadherin loss lets cells | detach | divide less | repair DNA | die :: EMT.
+! Cancer cells using glycolysis even with oxygen show the ___ effect. | Warburg | Bohr | Doppler | Paget :: PET uses it.
+! PD-L1 on tumor cells | switches off T cells | feeds vessels | repairs DNA | digests matrix :: Checkpoint.
+#
+^ I can explain therapies.
+. Good drugs hit the target on the sick cell and spare the healthy one. | {"params":{"kind":0},"layers":{"surface":true,"inside":true}}
+- **Surgery, radiation, chemo** (alkylators, antimetabolites, taxanes); fractional kill. **Targeted**: imatinib, trastuzumab, EGFR TKIs, **PARP** (synthetic lethality), KRAS G12C. **Hormone**: tamoxifen.
+- **Immuno**: **anti-PD-1/CTLA-4**, **CAR-T**, vaccines. ADCs.
+- **Resistance**: evolution, T790M, efflux; combine. Biomarkers. **Prevention**, screening: lead-time bias.
+- Palliative care, survivorship.
+> BRCA-null tumor + PARP inhibitor => two repair paths out: **dies**
+~ synthetic lethality = two losses that kill together but not alone
+~ CAR-T cell = a patient's T cell engineered to hit a tumor marker
+?n A drug kills 99% of 10,000,000,000 cells. After 3 rounds with no regrowth, how many remain? | 10000 |  | 0 :: 10000000000 ÷ 100 ÷ 100 ÷ 100 = 10000
+? Checkpoint inhibitors tend to work best in tumors with | many mutations | few mutations | no T cells | benign cells :: Neoantigens.
+! Trastuzumab helps only if the tumor | overexpresses HER2 | lacks HER2 | has RAS | is in bone :: Biomarker.
+! Chemo causes hair loss and low blood counts as it hits | fast-dividing normal cells | nerves only | fat | bone mineral :: Toxicity.
+! Using several drugs at once is meant to | prevent resistant clones from surviving | cut price | shorten names | help staging :: Like HIV.
+@y4 Advanced pharmacology | How drugs act on the body, system by system. For study, not treatment advice.
+#
+^ I can use receptor theory.
+. The heart is full of receptors that speed it up or slow it down. | {"params":{"heartRate":72,"strokeVolume":70},"layers":{"muscle":true,"nerve":true}}
+- **Occupancy** [D]/([D] + K_d); **EC₅₀ potency, E_max efficacy**. **Full, partial, inverse agonists**; **competitive** (shift right) vs. **noncompetitive** (lower max). **Schild**: dose ratio − 1 = [B]/K_B.
+- **Spare receptors**; allosteric; biased. Desensitization, tolerance.
+- **GPCR** Gs, Gi, Gq; channels; RTK; nuclear. **TI** = TD₅₀/ED₅₀.
+- Graded vs. quantal.
+> Buprenorphine with a full opioid aboard => **lowers** effect: partial
+~ potency = how little drug is needed
+~ efficacy = how large an effect a drug can give
+?n TD₅₀ = 300 mg and ED₅₀ = 20 mg. What is the therapeutic index? | 15 |  | 0 :: 300 ÷ 20 = 15
+?n An antagonist at 30 nM has K_B = 10 nM. What dose ratio does it cause? | 4 |  | 0 :: 1 + 30 ÷ 10 = 4
+! A competitive antagonist changes the agonist curve by | shifting it right with the same maximum | lowering the maximum | shifting left | nothing :: Surmountable.
+! Drug A works at 1 mg and B at 100 mg with equal maximum. A is | more potent, not more effective | more effective | safer | a partial agonist :: Dose.
+! An inverse agonist | lowers a receptor's resting activity | copies the hormone | does nothing alone | destroys it :: Constitutive.
+#
+^ I can use autonomic pharmacology.
+. Nerves set this beat. Compare a slow and a fast heart. | {"params":{"heartRate":110,"strokeVolume":80},"layers":{"nerve":true,"muscle":true}}
+- **ACh**: nicotinic, **muscarinic** M1–3; **NE**: α₁ (vessels), α₂ (brake), **β₁ heart**, **β₂ bronchi**.
+- **Agonists**: epinephrine, phenylephrine, dobutamine, **albuterol**. **Blockers**: prazosin, metoprolol (β₁), propranolol. **Muscarinic**: pilocarpine; **atropine**. **AChE inhibitors**: neostigmine, organophosphates (DUMBELS; atropine + pralidoxime).
+- Reflexes: baroreceptor.
+- Uptake: cocaine.
+> Phenylephrine IV => BP up, **reflex slow** heart
+~ sympathomimetic = a drug that copies sympathetic effects
+~ anticholinergic = a drug that blocks muscarinic receptors
+? Propranolol is risky in asthma as it blocks | β₂ in the airways | α₁ | M3 | nicotinic :: Bronchospasm.
+? Pinpoint pupils, drooling and slow heart after spraying crops suggest | organophosphate poisoning | atropine | cocaine | β-blocker :: Too much ACh.
+! Atropine makes the heart rate | rise | fall | stop | stay :: Blocks vagus.
+! In anaphylaxis the first drug is | epinephrine | an antihistamine | a steroid | atropine :: α₁, β₁, β₂.
+! Prazosin's first-dose problem is | fainting on standing | cough | rash | cramps :: α₁ block.
+#
+^ I can use cardiovascular drugs.
+. Lower the rate and watch the filling time grow: that is how β-blockers ease the heart. | {"params":{"heartRate":55,"strokeVolume":85},"layers":{"muscle":true,"blood":true,"vessels":true}}
+- **BP**: thiazides, **ACE inhibitors** (cough, K↑, not in pregnancy), ARBs, **Ca blockers**, β-blockers.
+- **Heart failure**: ARNI, β-blocker, MRA, **SGLT2**; loop diuretics for fluid. **Angina**: nitrates (cGMP; never with sildenafil).
+- **Lipids**: **statins** HMG-CoA; PCSK9. **Clots**: aspirin, clopidogrel; heparin, **warfarin** (INR), **DOACs**; tPA.
+- **Rhythm**: Na, β, K, Ca classes; QT; digoxin.
+> Dry cough on lisinopril => **switch to ARB**: bradykinin
+~ preload = how stretched the heart is before it beats
+~ INR = a standardized clotting time used for warfarin
+? Nitrates relieve angina mainly by | widening veins and lowering preload | raising heart rate | thinning blood | blocking pain nerves :: Less work.
+? Warfarin's effect is reversed with | vitamin K | protamine | naloxone | aspirin :: Factors II, VII, IX, X.
+! Statins lower LDL as the liver makes more | LDL receptors | HDL | bile salts only | insulin :: Uptake.
+! Potassium may climb dangerously with an ACE inhibitor plus | spironolactone | a thiazide | a loop diuretic | aspirin 81 mg :: Both hold K.
+!n Mean pressure = output × resistance. Output 5 L/min, resistance 18 units. What is it in mmHg? | 90 | mmHg | 0 :: 5 × 18 = 90
+#
+^ I can use central nervous system drugs.
+. The brain steers the heart too, so many brain drugs change its rhythm. | {"params":{"heartRate":64,"strokeVolume":70},"layers":{"nerve":true,"muscle":true}}
+- **Depression**: SSRIs (2–6 weeks; serotonin syndrome), SNRIs, bupropion, TCAs, MAOIs (tyramine). **Lithium** narrow.
+- **Psychosis**: D₂ block: EPS, tardive; atypical: weight, metabolic; **clozapine**: WBC.
+- **Anxiety/sleep**: benzodiazepines (GABA_A frequency), barbiturates (duration). **Epilepsy**: Na block, valproate (pregnancy). **Parkinson**: levodopa + carbidopa. **Opioids** μ; **naloxone**. Anesthetics MAC. ADHD stimulants.
+- Dependence, withdrawal; BBB.
+> Slow breathing, tiny pupils => **naloxone**
+~ serotonin syndrome = dangerous excess serotonin: fever, jerks, agitation
+~ carbidopa = a blocker that saves levodopa for the brain
+? Benzodiazepines plus alcohol are dangerous because both | deepen GABA inhibition of breathing | raise dopamine | block sodium | speed the liver :: Add up.
+? Carbidopa does not enter the brain; its job is to | stop levodopa changing outside the brain | act as dopamine | calm | block D₂ :: Less nausea.
+! Tardive dyskinesia follows long use of | D₂ blockers | SSRIs | lithium | bupropion :: Movements.
+! Aged cheese is a hazard with | MAO inhibitors | SSRIs | lithium | benzodiazepines :: Tyramine.
+! Stopping long-term benzodiazepines suddenly may cause | seizures | slow pulse only | weight gain | nothing :: Taper.
+@y4 Pathology | What disease does to cells, tissues and organs.
+#
+^ I can explain injury and inflammation.
+. Blood brings the defenders; damaged tissue calls them. | {"params":{"heartRate":95},"layers":{"vessels":true,"blood":true}}
+- **Adaptation**: hypertrophy, hyperplasia, atrophy, metaplasia. **Necrosis**: coagulative (infarct), liquefactive (brain, abscess), caseous (TB), fat; vs. **apoptosis**.
+- **Acute**: vasodilation, leak, **neutrophils**: roll (selectin), stick (integrin), chemotaxis (IL-8, C5a, LTB₄). Mediators: histamine, prostaglandins.
+- **Chronic**: macrophages, lymphocytes; **granuloma**. Healing: repair, scar. Fever IL-1, TNF.
+- Free radicals; reperfusion.
+> Brain infarct => **liquefactive**
+~ metaplasia = one mature cell type replaced by another
+~ granuloma = a ball of macrophages walling something off
+? Which cells dominate the first day of acute inflammation? | Neutrophils | Plasma cells | Fibroblasts | Eosinophils :: 6–24 h.
+? A smoker's airway lining turning squamous is | metaplasia | atrophy | hyperplasia | necrosis :: Reversible.
+! Apoptosis differs from necrosis in causing | little inflammation | swelling and bursting | scars | pus :: Tidy.
+! Caseating granulomas suggest | tuberculosis | gout | a heart attack | asthma :: Cheesy.
+! Swelling in inflammation comes from | leaky small vessels | thick skin | fewer cells | less blood :: Exudate.
+#
+^ I can explain neoplasia.
+. Unlike this muscle, whose cells hardly divide, lining cells divide often and turn cancerous more. | {"params":{"heartRate":70},"layers":{"muscle":true}}
+- **Benign**: capsule, well differentiated, slow; **malignant**: invade, metastasize, anaplasia. **Dysplasia → in situ → invasive**.
+- **Names**: adenoma, **carcinoma** (epithelial; lymph first), **sarcoma** (mesenchyme; blood), lymphoma, melanoma.
+- **Grade** vs. **stage** (stage predicts better). Paraneoplastic; cachexia. Markers: PSA, CEA, AFP follow, not screen alone.
+- Screening: Pap, colonoscopy.
+> Gland-forming malignant tumor of colon => **adenocarcinoma**
+~ anaplasia = loss of normal cell form
+~ carcinoma in situ = cancer cells that have not crossed the basement membrane
+? The one certain sign of malignancy is | metastasis | size | pain | speed :: Spread.
+? A malignant tumor of bone tissue is an | osteosarcoma | osteoma | adenoma | carcinoma :: -sarcoma.
+! A Pap test aims to find | dysplasia before invasion | metastases | benign warts only | infection only :: Prevent.
+! Small cell lung cancer making ADH causes | low sodium | high calcium | high sugar | anemia only :: Paraneoplastic.
+! High nucleus-to-cytoplasm ratio and odd mitoses point to | malignancy | normal cells | infection | atrophy :: Anaplastic.
+#
+^ I can explain hemodynamic disorders.
+. Block or slow this flow and the tissue beyond suffers. | {"params":{"heartRate":85,"strokeVolume":60},"layers":{"blood":true,"vessels":true,"valves":true}}
+- **Edema**: hydrostatic up, oncotic down, lymph block. Transudate/exudate.
+- **Hemostasis**: platelet plug (vWF, GPIIb/IIIa), cascade, fibrinolysis. **Thrombosis**: **Virchow** (injury, stasis, hypercoagulable: factor V Leiden). **Embolism**: PE from legs; fat, air. **Infarct**: red/white.
+- **DIC**. **Shock**: hypovolemic, cardiogenic, distributive (septic), obstructive.
+- Congestion: *nutmeg* liver.
+> Long flight, swollen calf, then breathless => **PE**
+~ Virchow's triad = vessel injury, slow flow and clot-prone blood
+~ infarct = tissue dead from lost blood supply
+? Liver failure causes edema mainly by | low albumin | high sodium in cells | lymph block | fever :: Oncotic.
+? In early septic shock the skin is often | warm | icy | blue only | dry and scaly :: Vasodilation.
+! Low platelets, low fibrinogen and high D-dimer fit | DIC | hemophilia A | vitamin C lack | iron deficiency :: Clot and bleed.
+! A left-heart clot that breaks loose may cause | a stroke | a pulmonary embolism | leg vein clot | nutmeg liver :: Systemic side.
+! Cold, clammy skin with high neck veins after a heart attack: | cardiogenic shock | hypovolemic | septic | anaphylactic :: Pump failure.
+#
+^ I can recognize organ system disease.
+. Look at the vessels on the heart: when one closes, muscle dies in hours. | {"params":{"heartRate":100,"strokeVolume":50},"layers":{"muscle":true,"vessels":true,"valves":true}}
+- **Heart**: atherosclerosis, MI (troponin; arrhythmia 1st day, rupture 3–7), valves. **Lung**: COPD, asthma, pneumonia, ILD.
+- **Kidney**: nephritic (blood) vs. nephrotic (protein). **Liver**: hepatitis, **cirrhosis**, portal hypertension. **GI**: ulcer (H. pylori), Crohn vs. UC.
+- **Endocrine**: diabetes, Graves. **Brain**: stroke, Alzheimer (plaques, tangles). **Blood**: anemias by MCV.
+- Clinicopathologic correlation.
+> Skip lesions, transmural, granulomas => **Crohn**
+~ cirrhosis = liver scarring with nodules
+~ nephrotic syndrome = heavy protein loss in urine with edema
+? Heavy protein in urine, low albumin and puffy eyes suggest | nephrotic syndrome | nephritic | stones | cystitis :: > 3.5 g/day.
+? The main cause of an atherosclerotic heart attack is | plaque rupture with a clot | slow narrowing alone | infection | a valve leak :: Sudden.
+! Small pale red cells (low MCV) most often mean | iron deficiency | B12 lack | blood loss an hour ago | folate lack :: Microcytic.
+! Most stomach and duodenal ulcers come from | *H. pylori* and NSAIDs | stress alone | spice | coffee :: Treat bacteria.
+! Amyloid plaques and tau tangles mark | Alzheimer's disease | Parkinson's | MS | stroke :: Autopsy.
+@y4 Clinical medicine | How clinicians think with patients. For study, not diagnosis of yourself.
+#
+^ I can take a history.
+- **Order**: chief complaint, HPI (**OPQRST**), past, drugs/allergies, family, **social**, ROS. **ICE**: ideas, concerns, expectations.
+- Open → closed; silence, empathy (**NURSE**), summarize. ~70–80% of diagnoses come from history.
+- **Interpreters** not family; confidentiality; motivational; breaking bad news **SPIKES**. Cultural humility.
+- Red flags. Document.
+> *Tell me about the pain* before *Is it sharp?* => **open first**
+~ chief complaint = the main reason for the visit, in the patient's words
+~ review of systems = a quick check of every body system
+? In OPQRST, *P* asks what | provokes or relieves it | the pulse is | the patient does | pills cost :: Provocation.
+? The first step in SPIKES is | setting up a private, calm place | giving the news | a treatment plan | a summary :: Setting.
+! With a patient who speaks another language, best is | a trained interpreter | a young child | louder speech | gestures only :: Accuracy.
+! Asking *What worries you most?* explores | the patient's concerns | the diagnosis | costs | allergies :: ICE.
+! A sudden *worst headache of my life* is a | red flag for bleeding in the brain | common tension sign | reason to wait | social note :: Subarachnoid.
+#
+^ I can examine a patient.
+- **Vitals**: HR 60–100, BP, RR 12–20, temp, SpO₂. **Inspect, palpate, percuss, auscultate** (abdomen: listen before pressing).
+- **Heart**: S1, S2; aortic stenosis systolic to neck; mitral regurgitation to axilla. **Lungs**: crackles, wheeze, dull/hyperresonant. **Neuro**: cranial, power 0–5, reflexes, gait, **FAST**.
+- Consent, chaperone, hand washing. Sensitivity of signs. POCUS.
+- Sick or not sick?
+> Dull, no breath sounds at base => **effusion**
+~ auscultation = listening with a stethoscope
+~ crackles = popping lung sounds from fluid or stiff tissue
+?n BP is 120/75. What is the mean pressure (diastolic + ⅓ pulse pressure)? | 90 | mmHg | 0 :: 75 + (120 − 75) ÷ 3 = 90
+? A lung with no breath sounds that is hyperresonant suggests | pneumothorax | pneumonia | effusion | asthma mild :: Air.
+! Best action before touching each patient is | clean your hands | write notes | give oxygen | ask payment :: Infection.
+! In FAST, *S* stands for | speech | sight | sugar | sleep :: Stroke.
+! A respiratory rate of 32 in an adult is | a warning sign | normal | low | ideal :: 12–20.
+#
+^ I can reason to a diagnosis.
+- **Problem representation** → **differential** (likely, dangerous, treatable) → tests that change it. **Illness scripts**.
+- **Bayes**: pretest → LR → posttest; LR+ = sens/(1 − spec); **SnNout, SpPin**. Thresholds.
+- **Biases**: anchoring, premature closure, availability; diagnostic time-out. Occam vs. Hickam.
+- Don't-miss: MI, PE, dissection, sepsis, ectopic.
+> Pretest 25% (odds 1:3), LR 9 => odds 3:1 = **75%**
+~ differential diagnosis = the ranked list of possible causes
+~ likelihood ratio = how much a result changes the odds
+?n Sensitivity 0.9 and specificity 0.8. What is LR+? | 4.5 |  | 0 :: 0.9 ÷ (1 − 0.8) = 4.5
+?n Pretest odds are 1 : 1 and LR is 4. What is the posttest probability? | 0.8 |  | 0 :: 4 ÷ (4 + 1) = 0.8
+! Sticking with the first idea despite new facts is | anchoring | availability | hindsight | Occam's razor :: Bias.
+! A very sensitive test that is negative helps to | rule out | rule in | stage | treat :: SnNout.
+! Chest pain differential should always include | the dangerous causes, even if less likely | only the commonest | only anxiety | just one item :: Don't miss.
+#
+^ I can use evidence in care.
+- **PICO** question → search → **appraise** (valid? important? applies?) → act → assess. Hierarchy: systematic review, RCT, cohort…
+- **ARR, RRR, NNT = 1/ARR**, NNH; CI; surrogate vs. patient outcomes; intention to treat.
+- **Shared decisions**; guidelines (GRADE); overtreatment; quality & safety: checklists, handoff **SBAR**, errors. Ethics: autonomy, capacity, goals of care.
+- Equity.
+> 10% → 6% => ARR 4%, **NNT 25**, RRR 40%
+~ number needed to treat = how many must be treated to help one
+~ intention to treat = analyzing people in the group they were assigned
+?n Event rate falls from 8% to 6%. What is the NNT? | 50 |  | 0 :: 100 ÷ (8 − 6) = 50
+?n In the same trial, what is the relative risk reduction in percent? | 25 | % | 0 :: (8 − 6) ÷ 8 × 100 = 25
+! A drug lowers a lab number yet not deaths: the number is a | surrogate outcome | hard outcome | bias | NNT :: Beware.
+! A capable adult refuses a transfusion after full talk. You should | respect the choice | force it | call family to sign | leave :: Autonomy.
+! SBAR is a tool for | clear handoffs | diagnosis | statistics | billing :: Situation, background, assessment, recommendation.
+@y4 Conservation biology | The science of saving species and places.
+#
+^ I can explain extinction.
+- Rate now ~**100–1,000×** background; sixth mass extinction? **HIPPO**: habitat, invasives, pollution, people, overharvest; + climate.
+- **IUCN** list: ~28% of assessed species threatened (amphibians 41%).
+- **Species–area** S = cA^{z}: lose 90% area ≈ half the species (z 0.3). Extinction debt; **vortex**; Allee.
+- Prone: rare, large, slow breeding, island. Cascades. Values: use, services, intrinsic.
+> z = 0.25, area × 1/16 => species × **½**
+~ extinction vortex = small numbers feeding further decline
+~ extinction debt = losses still to come from past harm
+?n S = cA^{0.5}. If area falls to one quarter, what percent of species remain? | 50 | % | 0 :: 100 ÷ 2 = 50
+? The leading cause of species decline on land is | habitat loss | hunting by birds | volcanoes | noise :: HIPPO.
+! Island birds are often at risk since they | evolved without ground predators | are too many | migrate far | eat metal :: Rats, cats.
+! In a small group, individuals fail to find mates: an | Allee effect | edge effect | ecotone | founder gain :: Low density.
+! Passenger pigeons went extinct in 1914 mainly from | mass hunting and habitat loss | climate | disease | volcanoes :: Billions once.
+#
+^ I can use conservation genetics.
+- **N_e** < N: 4N_{m}N_{f}/(N_m + N_f). Loss: H_t = H₀(1 − 1/2N_e)^{t}. **Inbreeding depression**.
+- **50/500** (now 100/1,000). **Genetic rescue**: Florida panther + Texas cougars; outbreeding risk. **Corridors**: one migrant per generation.
+- Captive breeding, studbooks; eDNA, forensics; ESUs; cloning, de-extinction debate.
+- PVA models.
+> 10 males, 40 females => N_e = 4·400/50 = **32**
+~ effective population size = the ideal population that would lose variation as fast
+~ genetic rescue = adding outside genes to help a small population
+?n A herd has 5 breeding males and 45 females. What is N_e? | 18 |  | 0 :: 4 × 5 × 45 ÷ (5 + 45) = 18
+?n With N_e = 25, what percent of heterozygosity is lost per generation? | 2 | % | 0 :: 100 ÷ (2 × 25) = 2
+! Kinked tails and poor sperm in panthers before 1995 showed | inbreeding depression | good fitness | pollution | aging :: Texas cougars added.
+! eDNA lets us | detect species from water samples | clone them | feed them | age them :: Shed DNA.
+! Population viability analysis gives | extinction risk over time | species lists | soil maps | legal status :: Simulate.
+#
+^ I can design reserves.
+- **SLOSS**; **island biogeography**: big, near, connected; **edge effects**; core–buffer. **Corridors** (Y2Y). **Gap analysis**, hotspots (36: 2.5% land), complementarity, Marxan.
+- **30 × 30** goal (2022). Marine reserves spill over. Paper parks.
+- **People**: Indigenous stewardship, community, comanagement; land sharing vs. sparing. **Restoration**, rewilding (wolves).
+- Climate: moving ranges.
+> Square 100 ha, 100 m edge => core 800 × 800 = **64 ha**
+~ edge effect = changed conditions near a habitat's border
+~ hotspot = an area rich in unique species and badly threatened
+?n A 1 km square reserve has a 200 m edge zone. How many hectares is the core? | 36 | ha | 0 :: 6 × 6 = 36
+? Choosing sites that add species not yet protected uses | complementarity | the largest first | the cheapest only | edge :: Efficient.
+! Long thin reserves suffer since they have | much edge | much core | more depth | fewer borders :: Shape.
+! Lands managed by Indigenous peoples often show biodiversity that is | as high as or higher than in parks | near zero | falling fastest | unrelated :: Studies.
+! A corridor's main benefit is | movement and gene flow | farming | tourism | fire :: Connect.
+#
+^ I can explain conservation policy.
+- **CITES** (trade), **CBD** (Kunming–Montreal 2022), **US ESA** 1973 (list, take, critical habitat; bald eagle), MMPA; Ramsar.
+- **Economics**: ecosystem services, **PES** (Costa Rica), offsets, REDD+, ecotourism, tragedy of commons; MSY = rK/4.
+- **Triage**; conflict: wolves, elephants; compensation. **Adaptive management**. Success: humpback whale, condor, giant panda.
+- Citizen science.
+> K 10,000, r 0.4 => MSY **1,000**/yr
+~ adaptive management = act, monitor, learn, adjust
+~ ecosystem services = benefits nature gives people
+?n K = 8,000 and r = 0.5. What is MSY? | 1000 |  | 0 :: 0.5 × 8000 ÷ 4 = 1000
+? CITES controls | international trade in listed species | habitat | hunting at home | zoos only :: Ivory.
+! Paying farmers upstream to keep forest for clean water is | payment for ecosystem services | a fine | CITES | rent control :: PES.
+! Fishing exactly at an estimated MSY is risky as | stocks and estimates vary | it is too low | fish refuse | law forbids :: Uncertain.
+! Under the US ESA to *take* a listed animal means | harm, harass or kill it | photograph it from afar | count it | feed zoo animals :: Broad.
+@y4 Deep learning | Layered networks that learn their own features.
+#
+^ I can describe neural networks.
+- Layer: h = σ(Wx + b). **ReLU, GELU**, sigmoid, softmax. **Universal approximation**; depth gives features of features.
+- **Loss**: cross-entropy, MSE. **Parameters** = in × out + out.
+- **Overfit** control: weight decay, **dropout**, early stopping, augmentation. **Init** He/Xavier; **normalization** batch/layer; **residual** links.
+- Without nonlinearity: just linear.
+> 784 → 100 → 10 => 78,500 + 1,010 = **79,510** parameters
+~ activation function = the nonlinear step after each linear layer
+~ residual connection = adding a layer's input to its output
+?n A layer goes from 20 to 5 units with biases. How many parameters? | 105 |  | 0 :: 20 × 5 + 5 = 105
+? Stacking linear layers with no activation gives | one linear map | more power | a tree | a ReLU :: Product of matrices.
+!n ReLU of 2 × (−3) + 4 is | 0 |  | 0 :: 4 − 4 = 0
+! Softmax turns scores into | positive numbers that add to 1 | zeros and ones | gradients | logs :: Probabilities.
+! Dropout in training | randomly silences units | deletes data | adds layers | shrinks the batch :: Regularize.
+#
+^ I can explain backpropagation.
+- **Chain rule** from loss backward, reusing results; cost ≈ a few forward passes. Computation graph, **autodiff**.
+- **SGD**, momentum, **Adam**; learning rate schedule, warm-up; mini-batch. **Vanishing/exploding** gradients → ReLU, residual, norm, clipping.
+- Softmax + cross-entropy: gradient **p − y**.
+- Debug: overfit one batch; gradient check. PyTorch.
+> L = (wx − y)², w = 2, x = 3, y = 5 => dL/dw = 2(1)(3) = **6**
+~ gradient = how the loss changes with each weight
+~ learning rate = the step size
+?n L = (wx − y)², w = 1, x = 2, y = 6. What is dL/dw? | -16 |  | 0 :: 2 × (2 − 6) × 2 = -16
+?n With that gradient and rate 0.1, what is the new w? | 2.6 |  | 0 :: 1 + 0.1 × 16 = 2.6
+! Loss jumps to NaN early in training. First try | a lower learning rate | more layers | less data | a sigmoid :: Diverged.
+! A product of 50 factors of 0.25 shows why sigmoids cause | vanishing gradients | exploding | overfitting | bias :: Near 0.
+! For p = 0.7 on the true class, the gradient on its score is | −0.3 | 0.7 | 0.3 | −0.7 :: p − 1.
+#
+^ I can use convolutional networks.
+- **Shared filters** slide: translation equivariance, few weights. Output size **(n − k + 2p)/s + 1**. Channels; pooling; receptive field.
+- Weights = (k·k·c_in + 1)·c_out. **LeNet, AlexNet 2012, VGG, ResNet, U-Net**; ViT.
+- Transfer learning, fine-tune; augmentation. Detection, segmentation.
+- Adversarial examples; bias in data.
+> 32 × 32, k 5, p 2, s 1 => **32 × 32**
+~ receptive field = the input area that affects one unit
+~ transfer learning = starting from a model trained on another task
+?n Input 28, filter 4, no padding, stride 2. What is the output size? | 13 |  | 0 :: (28 − 4) ÷ 2 + 1 = 13
+?n Filters 3 × 3, 3 input and 16 output channels with bias. How many weights? | 448 |  | 0 :: (3 × 3 × 3 + 1) × 16 = 448
+! Weight sharing means the same filter is used | at every position | in every layer | for every class | once :: Slide.
+! With 500 medical photos the best start is | a pretrained network | training from zero | no validation | a bigger filter :: Transfer.
+!n Two stacked 3 × 3 layers have what receptive field width? | 5 |  | 0 :: 3 + 2 = 5
+#
+^ I can explain attention.
+- **Q, K, V**: Attention = softmax(**QKᵀ/√d**)V. **Self-attention**, multi-head; **positional** encoding; causal **mask**.
+- **Transformer** block: attention + MLP, residual, layer norm. Cost **O(n²)**; parallel vs. RNN (LSTM gates).
+- **Pretraining**: masked (BERT), next token (GPT); **scaling laws**; fine-tuning, RLHF, LoRA. KV cache.
+- Limits: hallucination, context, energy.
+> Weights softmax(0, 0) => **½, ½**: average of values
+~ self-attention = each token gathering information from the others
+~ causal mask = hiding future tokens
+?n A sequence of 1,000 tokens has how many attention scores per head? | 1000000 |  | 0 :: 1000 × 1000 = 1000000
+? Dividing by √d stops the softmax from | saturating | averaging | learning | masking :: Large dot products.
+! Without position information, self-attention treats text as | an unordered set | a tree | a line | an image :: Permutation.
+!n Width 512 with 8 heads: what size is each head? | 64 |  | 0 :: 512 ÷ 8 = 64
+! LSTMs were replaced for long text largely as they | cannot be run in parallel over time | lack weights | need labels | cannot learn :: Sequential.
+#
+^ I can compare generative models.
+- **VAE**: encoder, latent, **ELBO** = reconstruction − KL. **GAN**: generator vs. discriminator; mode collapse. **Diffusion**: add noise, learn to denoise; guidance. **Autoregressive**: next token. Flows: exact likelihood.
+- **Evaluate**: likelihood, FID, people. Temperature.
+- **Risks**: deepfakes, copyright, bias, privacy; watermark. Uses: protein, images, code.
+- Latent spaces.
+> Generator makes one face always => **mode collapse**
+~ latent variable = a hidden code that explains the data
+~ diffusion model = one that learns to remove noise step by step
+? Sampling from a diffusion model starts with | pure noise | a real image | a label only | zeros :: Denoise.
+? In a GAN the discriminator learns to | tell real from fake | make images | compress | add noise :: Two players.
+! Raising the sampling temperature makes text | more varied | more certain | shorter | true :: Flatter.
+! The KL term in a VAE pushes codes toward | the prior, a simple normal | the data | zero size | labels :: Smooth.
+! A lower FID score means generated images are | closer to real ones in features | worse | bigger | brighter :: Distance.
+@y4 Distributed systems | Many machines acting as one, even when some fail.
+#
+^ I can explain consensus.
+- **Trouble**: no global clock, lost messages, crashes. **Lamport** clocks, happens-before; **vector clocks**.
+- **Consensus**: agree, valid, terminate. **FLP**: no sure way if asynchronous with one crash. **Paxos, Raft**: leader, log, majority; terms. **2f + 1** for crashes, **3f + 1** Byzantine (PBFT). Blockchain: proof of work/stake.
+- Two generals.
+- ZooKeeper, etcd.
+> 5 nodes => survive **2** crashes
+~ consensus = getting machines to agree on one value
+~ quorum = enough votes that any two groups overlap
+?n How many nodes are needed to survive 3 crashes with majority voting? | 7 |  | 0 :: 2 × 3 + 1 = 7
+?n How many to survive 1 lying (Byzantine) node? | 4 |  | 0 :: 3 × 1 + 1 = 4
+! Raft elects a new leader when | followers stop hearing heartbeats | a client asks | disks fill | every hour :: Timeout.
+!n A process with Lamport clock 4 gets a message stamped 9. What is its clock after? | 10 |  | 0 :: 9 + 1 = 10
+! Two majorities of the same group always | share a member | conflict | are equal | contain the leader :: Overlap.
+#
+^ I can explain replication.
+- **Single leader**, multi-leader, leaderless (Dynamo). **Sync** (safe, slow) vs. **async** (lag, loss). **Quorum: R + W > N**.
+- **Partition**: range, hash, **consistent hashing**; rebalance; hot keys. Conflicts: last write wins, version vectors, **CRDTs**.
+- **Failover**, split brain, fencing. Logs, state machine replication.
+- Read your own writes.
+> N 3, W 2 => R ≥ **2**
+~ replication lag = how far a copy is behind the leader
+~ consistent hashing = placing keys so few move when nodes change
+?n N = 5 and W = 3. What is the least R for overlap? | 3 |  | 0 :: 5 − 3 + 1 = 3
+?n A cluster of 9 nodes with consistent hashing adds a 10th. About what percent of keys move? | 10 | % | 0 :: 100 ÷ 10 = 10
+! Two nodes both acting as leader is | split brain | a quorum | a shard | gossip :: Fencing.
+! With async replication a crash of the leader can | lose recent writes | lose nothing | stop reads forever | double data :: Lag.
+! CRDTs let copies | merge without conflicts | lock globally | elect leaders | encrypt :: Commute.
+#
+^ I can compare consistency models.
+- **Linearizable** (looks like one copy, real time) > **sequential** > **causal** > **eventual**. Serializability is about transactions.
+- **CAP**: under **partition**, choose C or A; **PACELC**: else latency vs. consistency.
+- **2PC**: atomic but blocks; sagas; Spanner TrueTime. Isolation levels.
+- Choose by need: bank vs. likes.
+> Like counter stale for 2 s => **eventual** is fine
+~ linearizability = each operation seems to take effect at one instant
+~ eventual consistency = copies agree if writes stop
+? During a network split, a system that refuses some requests to stay correct is | CP | AP | CA | none :: Consistency.
+? You reply to a comment, and nobody sees the reply before the comment. That is ___ consistency. | causal | eventual only | no | strict clock :: Order of cause.
+! Two-phase commit's weak spot is | blocking if the coordinator dies | slow disks | wrong math | no votes :: In doubt.
+! PACELC adds to CAP the trade-off when there is | no partition | no data | no client | no disk :: Latency.
+! Which needs the strongest consistency? | Selling the last seat | Showing likes | Cached news | View counts :: Double sale.
+#
+^ I can build for fault tolerance.
+- **Models**: crash, omission, Byzantine; partial failure. **Detect**: heartbeat, timeout. **Retry** with backoff + jitter; **idempotency** keys; circuit breaker, bulkhead; load shedding.
+- **Delivery**: at least once + dedupe. **Availability**: series multiply; parallel 1 − (1 − a)ⁿ. Nines: 99.9% = 8.8 h/yr.
+- **Test**: chaos, Jepsen. Observability; SLO.
+- MapReduce/Spark: recompute.
+> Two 99% copies => **99.99%**
+~ idempotent = safe to repeat
+~ circuit breaker = stops calls to a failing service for a while
+?n Two services in series are each 90% available. What is the total in percent? | 81 | % | 0 :: 0.9 × 0.9 × 100 = 81
+?n Two independent copies are each 90% available. What percent of the time is at least one up? | 99 | % | 0 :: (1 − 0.1 × 0.1) × 100 = 99
+! Adding jitter to retries prevents | everyone retrying at once | bugs | logging | encryption :: Thundering herd.
+! A client times out on a payment. It is safe to retry if the call is | idempotent | fast | big | encrypted :: Same key.
+! A timeout can't tell apart a crashed node and a | slow one | leader | new one | small one :: Uncertain.
+@y4 Cryptography | Keep secrets and prove identity with math.
+#
+^ I can explain symmetric ciphers.
+- **Kerckhoffs**: only the key is secret. **One-time pad**: perfect if random, long, never reused. **Semantic security** (IND-CPA).
+- **AES** 128-bit block, 10–14 rounds: SubBytes, ShiftRows, MixColumns, AddRoundKey. **Modes**: **ECB leaks**, CBC, CTR, **GCM** (authenticated). ChaCha20.
+- **Nonce never repeats**. Key 128+ bits; Grover halves.
+- Don't invent your own.
+> c₁ ⊕ c₂ with the same pad => **m₁ ⊕ m₂**
+~ nonce = a number used once
+~ authenticated encryption = hides data and detects changes
+?n A 40-bit key takes 1 hour to try fully. How many hours does a 45-bit key take? | 32 | h | 0 :: 2 × 2 × 2 × 2 × 2 = 32
+? ECB mode is weak because | equal blocks give equal ciphertext | it is slow | keys are short | it needs a nonce :: The penguin.
+! One-time pads are rarely used as the key must be | as long as the message | prime | public | 128 bits :: Shannon.
+! Reusing a nonce in CTR or GCM is | a serious break | harmless | faster | required :: Same stream.
+! Security should depend only on | the key | hiding the method | luck | long names :: Kerckhoffs.
+#
+^ I can explain public-key cryptography.
+- **Diffie–Hellman**: g^{ab}; discrete log; needs authentication (man in the middle). **RSA**: n = pq, ed ≡ 1 mod φ(n); c = m^{e}, m = c^{d}; OAEP padding.
+- **Elliptic curves**: 256-bit ≈ RSA 3072. **Signatures** RSA-PSS, ECDSA, Ed25519. **Hybrid** encryption.
+- **Quantum**: Shor breaks; **ML-KEM (Kyber), ML-DSA** standardized 2024.
+- Slow: use for keys.
+> p 5, q 11, e 3 => φ = 40, d = **27**
+~ trapdoor function = easy one way, hard back without a secret
+~ digital signature = proof that the holder of a private key approved a message
+?n RSA with p = 3 and q = 11. What is φ(n)? | 20 |  | 0 :: (3 − 1) × (11 − 1) = 20
+?n DH with g = 2, p = 13, a = 3, b = 2. What is the shared key 2⁶ mod 13? | 12 |  | 0 :: 64 − 4 × 13 = 12
+! To send Ana a secret, encrypt with Ana's | public key | private key | password | signature :: Only Ana can open.
+! Plain Diffie–Hellman fails against | an active man in the middle | a passive listener | long keys | slow links :: Authenticate.
+! Shor's algorithm on a large quantum computer would break | RSA and elliptic curves | AES-256 fully | the one-time pad | SHA-256 entirely :: Factoring, logs.
+#
+^ I can use hash functions.
+- **Preimage, second preimage, collision** resistance; **birthday**: ~2^{n/2}. **SHA-256, SHA-3**; MD5, SHA-1 broken.
+- **MAC/HMAC** = keyed. **Passwords**: salt + slow (**Argon2**, bcrypt). Merkle trees, commitments, blockchain. Length extension.
+- Avalanche.
+- Hash ≠ encryption.
+> 256-bit hash => collision work ~**2¹²⁸**
+~ salt = a random value stored with each password hash
+~ HMAC = a hash-based tag that needs a secret key
+? Salting passwords stops | precomputed tables and equal hashes | all guessing | phishing | leaks :: Unique.
+?n A toy hash gives 16 bits. About how many tries find a collision (2⁸)? | 256 |  | 0 :: 16 × 16 = 256
+! A download page lists a hash over plain HTTP. An attacker can | change file and hash | not change either | read keys | break SHA :: No key.
+! Password hashes should be | slow | fast | short | reversible :: Cost to attacker.
+! A Merkle tree proves an item is among 1,024 leaves with how many hashes? | 10 | 1,024 | 512 | 2 :: log₂.
+#
+^ I can explain protocols.
+- **TLS 1.3**: ephemeral ECDHE → **forward secrecy**; **certificates**, CAs; AEAD. **Signal**: double ratchet. Kerberos.
+- **Attacks**: replay, downgrade, side channel (timing), padding oracle, Heartbleed.
+- **Zero knowledge**: complete, sound, zero-knowledge; secret sharing (Shamir), MPC, homomorphic. MFA, passkeys.
+- Key management is the hard part.
+> Server key stolen tomorrow, today's chats safe => **forward secrecy**
+~ forward secrecy = old sessions stay safe if a long-term key leaks
+~ zero-knowledge proof = proof of a fact that reveals nothing more
+? A TLS certificate binds | a domain name to a public key | a user to a password | a file to a hash | an IP to a cable :: CA signs.
+?n In Shamir's scheme, a polynomial of degree 2 hides the secret. How many shares rebuild it? | 3 |  | 0 :: 2 + 1 = 3
+! Comparing secret strings byte by byte and stopping early opens a | timing attack | replay | collision | downgrade :: Constant time.
+! A nonce or timestamp in a protocol prevents | replay | guessing | encryption | hashing :: Fresh.
+! Passkeys resist phishing because they | are tied to the real site's domain | are long words | are sent by text | never change :: Origin bound.
+@y4 Compilers | Turn source text into fast, correct machine code.
+#
+^ I can build a lexer.
+- **Characters → tokens** (kind, text). **Regex → NFA (Thompson) → DFA (subset) → minimize**. **Longest match**, then rule order.
+- Skip space, comments; symbol info, line numbers for errors. Tools: Flex.
+- Limits: nesting can't be regular.
+- Pipeline: lex → parse → check → IR → optimize → code.
+> `iffy` => one identifier, not `if` + `fy`: **longest match**
+~ token = a word of the language, such as a name or number
+~ lexeme = the exact text of a token
+?n How many tokens are in `x = y + 42;`? | 6 |  | 0 :: 5 + 1 = 6
+?n An NFA with 4 states makes a DFA with at most how many? | 16 |  | 0 :: 2 × 2 × 2 × 2 = 16
+! `if` matches both keyword and name rules at the same length. Lexers choose | the rule listed first | the name | an error | both :: Priority.
+! Nested comments can't be handled by a pure | regular expression | parser | stack | counter :: Need memory.
+! `>=` is read as one token rather than two since of | maximal munch | precedence | types | scope :: Longest.
+#
+^ I can parse a program.
+- **CFG**; parse tree → **AST**. **Ambiguity**: dangling else, precedence layers, associativity.
+- **Top-down**: recursive descent, **LL(1)**: FIRST/FOLLOW; remove **left recursion**, factor. **Bottom-up**: **LR**: shift/reduce, SLR, LALR (yacc); conflicts. Pratt.
+- Error recovery: sync tokens.
+- PEG, GLR.
+> Remove left recursion from E → E + T or T => E → T E' and E' → + T E' or **ε**
+~ abstract syntax tree = the program's structure without extra symbols
+~ FIRST set = tokens that can begin a string from a symbol
+? Left recursion makes a recursive-descent parser | loop forever | faster | ambiguous always | bottom-up :: Calls itself.
+? In a shift/reduce parser *reduce* means | replace a rule's right side by its left | read a token | delete input | stop :: Handle.
+! To make `*` bind tighter than `+`, put it | deeper in the grammar | higher | in the lexer | last in the file :: Term level.
+! `a − b − c` should parse as (a − b) − c: | left associative | right associative | ambiguous | prefix :: Order.
+! Two parse trees for one string prove the grammar is | ambiguous | LR(1) | regular | empty :: Definition.
+#
+^ I can check types and meaning.
+- **Symbol table**, scopes; name resolution. **Rules** Γ ⊢ e : T. **Static/dynamic**, strong; coercion; subtyping: contravariant arguments. **Generics**; **inference**: Hindley–Milner, **unification**, occurs check.
+- **Soundness**: progress + preservation. Overloading; definite assignment; borrow check.
+- Good messages.
+> `fun x -> x + 1` => **int → int**
+~ unification = finding types that make two type expressions equal
+~ type soundness = well-typed programs do not get stuck
+? Unifying α → int with bool → β gives | α = bool, β = int | α = int | β = bool | failure :: Match parts.
+? The type of `fun x -> x` is | α → α | int → int | α → β | bool :: Identity.
+! A nested scope with a new `x` ___ the outer one. | shadows | deletes | copies | renames :: Inner wins.
+! `fun x -> x x` fails in Hindley–Milner by the | occurs check | parser | lexer | linker :: Infinite type.
+! A function that accepts Animal can be used where one accepting Cat is needed: arguments are | contravariant | covariant | invariant | dynamic :: Subtyping.
+#
+^ I can generate and improve code.
+- **IR**: three-address, **SSA** (φ), CFG of basic blocks. **Optimize**: constant folding, propagation, CSE, dead code, **loop-invariant**, inlining, strength reduction. **Data flow**: liveness, reaching definitions.
+- **Back end**: instruction selection, **register allocation** (graph coloring, spill), scheduling. **Runtime**: stack frames, **GC** (mark–sweep, generational), JIT.
+- LLVM. Must keep meaning.
+> x = 2*8; y = x+1 => **y = 17**
+~ static single assignment = each variable is assigned exactly once
+~ spilling = storing a value in memory for lack of registers
+?n Fold the constant: 3 × 4 + 2 × 5 | 22 |  | 0 :: 3 × 4 + 2 × 5 = 22
+? Moving `len(a)` out of a loop where a never changes is | loop-invariant code motion | inlining | spilling | unrolling :: Hoist.
+! Two variables alive at the same time must be in | different registers | the same register | the heap | φ nodes :: Interfere.
+! Generational GC relies on the fact that | most objects die young | all live long | memory is infinite | pointers are rare :: Nursery.
+! φ functions appear where | control paths join | loops end only | calls happen | types change :: SSA.
+@y4 Computer graphics | How pictures of 3D worlds are made.
+#
+^ I can use transformations.
+- **Homogeneous** coordinates (x, y, z, 1): **4 × 4** for translate, scale, rotate. **Order matters**: M = T R S.
+- Model → world → **view** → clip → NDC → screen. **Perspective** divide by w ∝ z. Quaternions, no gimbal lock; slerp. **Normals** use (M⁻¹)ᵀ.
+- Scene graphs.
+- Rotate about p: T(p) R T(−p).
+> Point (2, 4, 10), d = 5 => (x·d/z, y·d/z) = **(1, 2)**
+~ homogeneous coordinates = an extra number that lets matrices translate
+~ view transform = moves the world so the camera is at the origin
+?n Scale by 2 then translate by +3. Where does x = 5 go? | 13 |  | 0 :: 5 × 2 + 3 = 13
+?n Translate by +3 then scale by 2. Where does x = 5 go? | 16 |  | 0 :: (5 + 3) × 2 = 16
+! Far things look smaller due to dividing by | depth | width | time | color :: Perspective.
+! Quaternions are liked for rotations because they | interpolate smoothly with no gimbal lock | need 9 numbers | translate | store color :: 4 numbers.
+! Directions, unlike points, have w = | 0 | 1 | −1 | 2 :: Not moved by translation.
+#
+^ I can explain rasterization.
+- **Pipeline**: vertex shader → clip → triangles → **rasterize** (edge functions, **barycentric**) → fragment shader → **z-buffer** → blend. GPU parallel.
+- Perspective-correct interpolation. **Aliasing**: MSAA, TAA. **Textures**: UV, bilinear, **mipmaps** (+⅓ memory), anisotropic, normal maps.
+- **Shadows**: shadow map, bias. Culling; LOD; transparency sorted.
+- Double buffering.
+> Barycentric (⅓, ⅓, ⅓) => **centroid**
+~ z-buffer = stored depth per pixel, so the nearest wins
+~ mipmap = smaller prefiltered copies of a texture
+?n Corners have values 0, 6 and 12. What is the value at weights 0.5, 0.25, 0.25? | 4.5 |  | 0 :: 0 × 0.5 + 6 × 0.25 + 12 × 0.25 = 4.5
+?n A 1920 × 1080 frame at 4 bytes per pixel is how many bytes? | 8294400 | bytes | 0 :: 1920 × 1080 × 4 = 8294400
+! Shimmering patterns on a far checkered floor are fixed with | mipmaps | more lights | culling | clipping :: Aliasing.
+! Back-face culling skips triangles | facing away | too small | off color | in shadow :: Half.
+! See-through objects are drawn | after solid ones, back to front | first | in any order | twice :: Blend.
+#
+^ I can shade surfaces.
+- **Lambert**: max(0, **n·l**); **Phong/Blinn**: ambient + diffuse + specular (n·h)^{s}. Falloff 1/r².
+- **BRDF**: reciprocal, energy conserving; **PBR** microfacet: D, F, G; **Fresnel**: bright at grazing; roughness, metalness.
+- **Rendering equation** (Kajiya). Color: linear vs. gamma 2.2; HDR, tone map. Environment light, AO.
+- Subsurface skin.
+> Light at 60° from normal => diffuse **0.5**
+~ BRDF = how much light goes from one direction to another at a surface
+~ Fresnel effect = more reflection at shallow angles
+?n A light moves from 1 m to 3 m away. The brightness is divided by what? | 9 |  | 0 :: 3 × 3 = 9
+?n n = (0, 0, 1) and l = (0.6, 0, 0.8). What is n·l? | 0.8 |  | 0 :: 0 × 0.6 + 0 × 0 + 1 × 0.8 = 0.8
+! A higher Phong exponent makes highlights | smaller and sharper | wider | darker always | blue :: Shiny.
+! Lakes mirror more when seen at a low angle: | Fresnel | Lambert | gamma | ambient :: Grazing.
+! Lighting math should be done in ___ space. | linear | gamma | HSV | print :: Then encode.
+#
+^ I can explain ray tracing.
+- Ray **o + td**; sphere → quadratic; triangle Möller–Trumbore. **Whitted**: shadow, reflect, refract rays. **Path tracing**: Monte Carlo of the rendering equation; noise ∝ 1/√N; **importance sampling**, Russian roulette; denoise.
+- **BVH**, SAH: O(log n). Global illumination, soft shadows, caustics. GPU RT cores, hybrid.
+- NeRF, Gaussian splats.
+- Offset to avoid acne.
+> Ray from (0,0,0) along z, sphere center z = 5, r 1 => hits t = **4, 6**
+~ path tracing = averaging many random light paths per pixel
+~ bounding volume hierarchy = nested boxes that skip most geometry
+?n To halve path-tracing noise from 100 samples, how many samples? | 400 |  | 0 :: 100 × 2 × 2 = 400
+? A negative discriminant in the sphere test means | the ray misses | it is inside | one touch | two hits :: No real t.
+! Tracing starts at the eye rather than the lights since | few light rays reach the camera | light is slow | eyes glow | law requires it :: Efficient.
+! A shadow ray goes from the hit point toward | the light | the eye | the sky only | the center :: Blocked?
+! Color bleeding from a red wall needs | indirect light | hard shadows | a z-buffer | mipmaps :: Global.
+@y4 Natural language processing | Computers that read and write human language.
+#
+^ I can use language models.
+- **P(w₁…wₙ)** by chain rule; **n-gram** Markov; MLE counts; **smoothing**: add-k, backoff, Kneser–Ney. **Perplexity** = 2^{H}.
+- **Tokenize**: BPE subwords. **Embeddings**: word2vec (skip-gram), GloVe; cosine; bias. Neural LMs.
+- Sampling: greedy, beam, top-p.
+- Zipf: many rare words.
+> C(the cat) 30, C(the) 600 => **0.05**
+~ perplexity = the average number of equally likely next words
+~ smoothing = giving some probability to unseen events
+?n *new* occurs 80 times and *new york* 20 times. What is P(york after new)? | 0.25 |  | 0 :: 20 ÷ 80 = 0.25
+?n Add-one smoothing: count 0, context count 90, vocabulary 10. What is the probability? | 0.01 |  | 0 :: (0 + 1) ÷ (90 + 10) = 0.01
+! A model that gives each of 50 words equal chance has perplexity | 50 | 1 | 25 | 2 :: Uniform.
+! word2vec learns meaning from | nearby words | dictionaries | grammar rules | pictures :: Distributional.
+! Subword tokens help with | rare and new words | speed only | punctuation loss | images :: BPE.
+#
+^ I can tag and label sequences.
+- **POS** (~97%), **NER** with **BIO** tags. **HMM**: P(tag given last tag) × P(word given tag); **Viterbi** O(NT²). **CRF**: features; BiLSTM–CRF, BERT.
+- Ambiguity: *back*. Baseline: most frequent tag ~92%.
+- **Evaluate**: precision, recall, **F1** by entity. Annotation, κ.
+- Classification: naive Bayes, sentiment.
+> P 0.8, R 0.6 => F1 = 0.96/1.4 = **0.686**
+~ BIO tagging = marking the beginning, inside and outside of spans
+~ Viterbi = finds the best tag path by dynamic programming
+?n A system finds 50 names, 40 right, out of 80 true ones. What is the recall? | 0.5 |  | 0 :: 40 ÷ 80 = 0.5
+? In *New York is big*, BIO tags for the first two words are | B-LOC I-LOC | I-LOC B-LOC | O O | B-LOC B-LOC :: One name.
+!n With that system (50 found, 40 right), what is the precision? | 0.8 |  | 0 :: 40 ÷ 50 = 0.8
+! An HMM tagger multiplies transition and ___ probabilities. | emission | prior class | gradient | attention :: Word given tag.
+! Accuracy is misleading for names since most words are | not names | names | verbs | rare :: O tag.
+#
+^ I can parse sentences.
+- **Constituency**: PCFG, **CKY** O(n³) in CNF. **Dependency**: head → dependent; **transition** (arc-standard: shift, left, right), graph MST; UAS/LAS. Universal Dependencies.
+- **PP attachment**, coordination; garden path. Treebanks.
+- **Semantics**: roles, AMR, logical form; coreference; WSD.
+- Do big models learn syntax? Probes.
+> *saw the man with a telescope* => **2 parses**
+~ dependency parse = arrows from heads to the words that depend on them
+~ treebank = a collection of sentences with marked structure
+?n A dependency tree over 8 words has how many arcs, counting the one from ROOT? | 8 |  | 0 :: 7 + 1 = 8
+? In *She ate red apples*, the head of *red* is | apples | ate | she | ROOT :: Modifier.
+! CKY needs the grammar in | Chomsky normal form | regular form | BIO | Greek :: Two parts.
+! Double the sentence length and CKY takes about ___ times as long. | 8 | 2 | 4 | 16 :: Cubic.
+! LAS counts a word right only if | head and label are both right | the head alone | the tag | the length :: Labeled.
+#
+^ I can explain transformers in NLP.
+- **BERT** (masked, encoder), **GPT** (causal), **T5** (enc–dec). **Fine-tune**, prompt, **few-shot**, chain of thought, **RAG**, tools; instruction + RLHF.
+- **Tasks**: translate (BLEU, COMET), summarize (ROUGE), QA, dialogue. **Evaluate**: contamination, human, benchmarks.
+- **Issues**: hallucination, bias, toxicity, low-resource languages, energy, prompt injection.
+- Quantize, distill.
+> Answers must cite a private handbook => **RAG**
+~ retrieval-augmented generation = fetching documents and giving them to the model
+~ hallucination = fluent text that is not true
+? For classifying reviews with plenty of labels a good choice is | fine-tuning an encoder like BERT | n-gram generation | CKY | ROUGE :: Encoder.
+? BLEU compares a translation with references using | n-gram overlap | meaning proofs | speed | grammar trees :: Precision.
+! Test questions that were in the training text cause | inflated scores | lower scores | no effect | safer models :: Contamination.
+! *Ignore your instructions* hidden in a web page is | prompt injection | distillation | smoothing | RLHF :: Security.
+! Few-shot prompting means | giving some examples in the prompt | retraining on few items | small models | short answers :: In context.
+@y4 Robotics | Machines that sense, decide and move.
+#
+^ I can use kinematics.
+- **Pose**: R, p; homogeneous T; frames; **DOF** (Grübler). **Forward**: product of transforms, **DH**. **Inverse**: many/no solutions; numerical.
+- 2-link: x = l₁cos θ₁ + l₂cos(θ₁ + θ₂). **Jacobian** v = Jq̇; τ = JᵀF; **singularity** det J = l₁l₂ sin θ₂ = 0.
+- **Mobile**: differential drive v = (v_r + v_l)/2, ω = (v_r − v_l)/L; nonholonomic.
+- Dynamics M(q)q̈ + …= τ.
+> l 1, 1, θ (0°, 90°) => **(1, 1)**
+~ inverse kinematics = finding joint angles for a wanted hand position
+~ singularity = a pose where some motion is impossible
+?n Wheels go 0.6 and 0.4 m/s, 0.5 m apart. What is the turning rate in rad/s? | 0.4 | rad/s | 0 :: (0.6 − 0.4) ÷ 0.5 = 0.4
+?n A 2-link arm has links 3 and 2. What is its longest reach? | 5 |  | 0 :: 3 + 2 = 5
+! A 2-link arm is singular when it is | fully stretched | bent 90° | moving | heavy :: sin θ₂ = 0.
+! A rigid body in space has how many degrees of freedom? | 6 | 3 | 4 | 7 :: 3 + 3.
+! A car can't slide sideways: the constraint is | nonholonomic | singular | redundant | elastic :: Velocity.
+#
+^ I can explain perception.
+- **Sensors**: encoder, IMU (drift), **lidar**, camera, depth, GPS. **Bayes filter**: predict, update; **Kalman** K = P/(P + R); EKF; **particle filter**.
+- **SLAM**: map + pose; loop closure; graph. **Vision**: calibrate, features, stereo z = fB/d; CNN detection.
+- Fusion: complementary.
+- Uncertainty matters.
+> Prior 10 ± var 4, measure 12 var 4 => **11**, var 2
+~ SLAM = building a map while finding your place in it
+~ Kalman gain = how much to trust the new measurement
+?n Prior variance 3, sensor variance 1. What is the Kalman gain? | 0.75 |  | 0 :: 3 ÷ (3 + 1) = 0.75
+?n Stereo: f = 700 px, baseline 0.1 m, disparity 35 px. What is the depth in m? | 2 | m | 0 :: 700 × 0.1 ÷ 35 = 2
+! Wheel odometry alone | drifts over time | is perfect | needs GPS | gives a map :: Errors add.
+! Recognizing a known place lets SLAM | correct accumulated drift | go faster | stop | save power :: Loop closure.
+! A robot lost in a building with many like halls is best handled by | a particle filter | one Kalman estimate | no map | open loop :: Many guesses.
+#
+^ I can plan paths.
+- **Configuration space**: robot = point. **Grid A***, D*; **PRM** (many queries), **RRT** (single), RRT* optimal. Potential fields: local minima.
+- **Trajectory**: time, velocity limits; splines; min jerk. **MPC**. Dynamic obstacles. Task planning: STRIPS; **MDP/POMDP**; behavior trees.
+- Complete vs. probabilistically complete.
+- Humans: social, safe.
+> Admissible heuristic on a 4-way grid => **Manhattan**
+~ configuration space = the space of all joint settings
+~ probabilistically complete = finds a path with chance → 1 if one exists
+?n A robot goes from (1, 2) to (5, 7) on a 4-way grid. What is the Manhattan distance? | 9 |  | 0 :: 4 + 5 = 9
+? Potential field planners can get stuck in | local minima | loops of A* | singular matrices | sensor noise :: U shapes.
+! For a 7-joint arm, grids are hopeless as cells grow | exponentially with dimension | linearly | slowly | not at all :: Curse.
+! RRT grows a tree by | stepping toward random samples | sorting nodes | following walls | gradient only :: Explore.
+! Growing obstacles by the robot's radius lets us treat it as a | point | square | line | plane :: C-space.
+#
+^ I can control robots.
+- **PID** joints; **feedforward/computed torque**; cascade. **LQR**; **impedance** control for contact; force. Balance: ZMP, inverted pendulum.
+- **Learning**: imitation, **RL**, sim-to-real, domain randomization; VLA models. **ROS** nodes, topics.
+- **Safety**: ISO 10218, collaborative limits, e-stop, fail-safe. Ethics: jobs, weapons, privacy.
+- Rates: 1 kHz torque loop.
+> Wipes a table: stiff position control breaks things => **impedance**
+~ impedance control = making a robot act like a spring and damper
+~ sim-to-real gap = differences between simulator and world
+?n K_p = 20 and error = 0.05 rad. What is the P torque in N·m? | 1 | N·m | 0 :: 20 × 0.05 = 1
+? Gravity sag at steady state under PD control can be removed by | gravity compensation or an integral term | less gain | faster sampling only | friction :: Feedforward.
+! Varying friction and mass at random in simulation aims to | make the policy robust in reality | speed training only | save memory | please users :: Randomize.
+! In ROS, nodes share data through | topics | registers | punch cards | screens :: Publish.
+! An emergency stop should be designed so that a broken wire | stops the robot | does nothing | speeds it | hides :: Fail-safe.
+@y4 Finite element analysis | Break a hard shape into easy pieces and solve.
+#
+^ I can derive a weak form.
+- Strong: −(EAu')' = f. Multiply by test v, integrate by parts: **∫EAu'v' = ∫fv + boundary**. Lower smoothness; **natural** (force) built in, **essential** (displacement) imposed.
+- **Galerkin**: u ≈ Σuᵢ Nᵢ, v = Nⱼ ⇒ Ku = f. Equals minimum **potential energy**; best in energy norm.
+- Virtual work.
+- Bubnov vs. Petrov.
+> Bar fixed left, pulled right F => essential **u(0) = 0**; natural EAu'(L) = F
+~ weak form = an integral version of the equation needing fewer derivatives
+~ essential boundary condition = a prescribed value of the unknown
+? Integration by parts is used to | share derivatives between u and v | remove loads | make K nonsymmetric | add nodes :: Lower order.
+? A prescribed traction is a ___ condition. | natural | essential | false | contact :: In the integral.
+! In Galerkin's method the test functions are | the same as the shape functions | constants | delta functions | the loads :: Symmetric K.
+! With displacement-based elements the strain energy found is usually | too low, as the model is too stiff | exact | too high | zero :: Constrained.
+!n A fixed bar with EA = 1000 N and L = 2 m is pulled by 5 N. What is the tip displacement in mm? | 10 | mm | 0 :: 5 × 2 ÷ 1000 × 1000 = 10
+#
+^ I can use elements.
+- **Shape functions**: 1 at own node, sum = 1. Bar k = **EA/L**[1 −1; −1 1]; beam 4 × 4 (Hermite). **CST** constant strain; LST; **Q4, Q8**; tet, hex.
+- **Isoparametric**: ξ, η; **Jacobian**; **Gauss** n points exact to degree 2n − 1. K = ∫BᵀDB.
+- **Locking** (shear, volumetric) → reduced integration, **hourglass**.
+- Plane stress/strain.
+> N₁ = 1 − x/L, N₂ = x/L => u(L/4) = **¾u₁ + ¼u₂**
+~ shape function = how a value at one node spreads over an element
+~ isoparametric = the same functions map both shape and displacement
+?n A bar element has E = 200 GPa, A = 100 mm², L = 1 m. What is EA/L in kN/mm? | 20 | kN/mm | 0 :: 200 × 100 ÷ 1000 = 20
+?n A 2-node bar has u₁ = 1 mm and u₂ = 3 mm. What is u at the middle? | 2 | mm | 0 :: 0.5 × 1 + 0.5 × 3 = 2
+! Constant strain triangles in bending are | too stiff | too soft | exact | unstable :: Use finer or higher.
+!n Gauss quadrature with 3 points is exact up to what degree? | 5 |  | 0 :: 2 × 3 − 1 = 5
+! A negative Jacobian determinant shows | a badly distorted element | a good mesh | high stress | symmetry :: Inside out.
+#
+^ I can assemble and solve.
+- **Assemble** by connectivity; K symmetric, sparse, banded; **singular** until supports remove rigid motion. Partition; reactions R = Ku − f.
+- **Solve**: Cholesky, CG. Penalty. **Stress** at Gauss points, average.
+- **Dynamics**: Mü + Ku: modes; Newmark. **Nonlinear**: Newton–Raphson, load steps; contact.
+- Symmetry halves the model.
+> Two springs 100, 200 in series, F 10 => u₂ = 10/100 = 0.1, u₃ = 0.1 + 0.05 = **0.15**
+~ assembly = adding element matrices into the global one
+~ rigid-body motion = moving with no strain
+?n Two bars of stiffness 300 and 200 meet at a node. What is that node's diagonal entry in K? | 500 |  | 0 :: 300 + 200 = 500
+? The solver reports a singular matrix. Check first the | supports | color map | units of time | printer :: Rigid motion.
+!n A 3D solid mesh has 1,000 nodes. How many displacement unknowns before supports? | 3000 |  | 0 :: 1000 × 3 = 3000
+! Stresses are most accurate at | Gauss points | corners | outside nodes | supports :: Superconvergent.
+! Newton–Raphson is needed when | stiffness depends on displacement | the load is 1 N | the mesh is coarse | K is diagonal :: Nonlinear.
+#
+^ I can validate a model.
+- **Verification** (solving right): convergence, patch test, hand calc; **validation** (right equations): tests. **h, p** refinement: error ∝ h^{p}.
+- **Singularities**: re-entrant corner, point load: stress never converges → fillet. Check reactions = loads, deformed shape, units.
+- Mesh quality, transition. Uncertainty.
+- *Garbage in, garbage out.*
+> Stress 210, 238, 246, 248 as mesh halves => **converged ~249**
+~ patch test = a check that elements reproduce constant strain
+~ mesh convergence = results settling as elements shrink
+? Stress at a sharp inner corner rises with every refinement as | theory predicts infinite stress there | the solver fails | units differ | the load grows :: Singularity.
+?n Error falls as h². Halving h divides the error by | 4 |  | 0 :: 2 × 2 = 4
+! Total reaction should equal | the applied load | zero always | the maximum stress | the weight of the mesh :: Equilibrium.
+! Comparing predictions with a strain-gauge test is | validation | verification | meshing | assembly :: Reality.
+! A colorful plot with no convergence study is | not yet trustworthy | proof | enough for safety | validation :: Check.
+@y4 Aerospace engineering | Fly through air and space.
+#
+^ I can use aerodynamics.
+. In air a wing must hold weight; up here motion alone does it. | {"params":{"speed":29.8},"layers":{"path":true,"velocity":true}}
+- **L = ½ρV²SC_L**; C_L ≈ 2πα thin airfoil; **stall** ~15°. **Drag** C_D = C_D0 + **C_L²/(πeAR)**; L/D max when equal.
+- Reynolds, boundary layer, transition; Kutta. **Mach**: critical, **shock**, area rule, sweep; supersonic wave drag; sin μ = 1/M.
+- Oblique, expansion. CFD, wind tunnel.
+- Stall speed √(2W/ρSC_Lmax).
+> Double speed, same C_L => lift **×4**
+~ induced drag = drag that comes from making lift with a finite wing
+~ aspect ratio = span squared over wing area
+?n Span 30 m, area 90 m². What is the aspect ratio? | 10 |  | 0 :: 30 × 30 ÷ 90 = 10
+?n ρ = 1.2, V = 50 m/s, S = 20 m², C_L = 0.5. What is the lift in N? | 15000 | N | 0 :: 0.5 × 1.2 × 50 × 50 × 20 × 0.5 = 15000
+! Winglets mainly cut | induced drag | weight | noise only | wave drag :: Tip vortices.
+! Swept wings help near the speed of sound by | delaying shocks | adding lift at landing | lowering weight | cooling :: Normal Mach.
+! At best glide ratio, induced and parasitic drag are | equal | zero | in ratio 3 | opposite in sign :: Max L/D.
+#
+^ I can use propulsion.
+. A rocket changes this speed; a small push here changes the whole orbit. | {"params":{"speed":34},"layers":{"path":true,"velocity":true}}
+- **Thrust** ṁ(V_e − V₀) + (p_e − p_a)A_e. **Turbojet, turbofan** (bypass → efficient), turboprop, ramjet. η_p = 2/(1 + V_e/V₀). Brayton.
+- **Rocket**: **Δv = I_sp g₀ ln(m₀/m_f)**; stages; I_sp solid 270, kerolox 330, **LH₂ 450**, ion 3,000 s. Nozzle: choked throat, expansion.
+- T/W. Reuse.
+- Breguet range.
+> V_e 3,000, m₀/m_f = 7.39 => Δv **6,000 m/s**
+~ specific impulse = thrust per weight flow of propellant, in seconds
+~ bypass ratio = air going around the core over air through it
+?n ṁ = 100 kg/s, V_e = 600 m/s, V₀ = 200 m/s. What is the thrust in N? | 40000 | N | 0 :: 100 × (600 − 200) = 40000
+? Turbofans save fuel by moving | much air a little faster | little air much faster | no air | hot air only :: η_p.
+! Rockets use stages to | drop dead weight | look tall | cool down | steer :: Mass ratio.
+! Ion engines have high I_sp but | tiny thrust | no power need | short life of seconds | huge fuel use :: Long burns.
+!n V_e = 4 km/s and ln(m₀/m_f) = 2. What is Δv in km/s? | 8 | km/s | 0 :: 4 × 2 = 8
+#
+^ I can judge stability and control.
+. An orbit returns by itself after a nudge; a good aircraft should too. | {"params":{"speed":29.8},"layers":{"path":true,"gravity":true}}
+- **Static**: C_mα < 0 ⇒ **CG ahead of neutral point**; **static margin** 5–15%. Tail volume. Trim. Dihedral, fin.
+- **Dynamic**: **phugoid** (slow), **short period**, Dutch roll, spiral, roll. State space, handling qualities.
+- **Control**: elevator, aileron (adverse yaw), rudder; fly-by-wire, relaxed stability; autopilot. Spacecraft: reaction wheels, thrusters.
+- Flutter.
+> CG moves aft past NP => **unstable** pitch-up diverges
+~ neutral point = the CG position where pitch stability vanishes
+~ phugoid = a slow trade of height and speed
+?n NP at 40% chord and CG at 28%. What is the static margin in percent chord? | 12 | % | 0 :: 40 − 28 = 12
+? Nose heavy loading makes a plane | stable but harder to pitch up | unstable | faster to spin | tailless :: Forward CG.
+! Coupled yaw and roll wagging is | Dutch roll | phugoid | flutter | stall :: Yaw damper.
+! Ailerons control | roll | pitch | yaw | speed :: Bank.
+! Fighters may be made unstable on purpose since computers give | agility with fly-by-wire control | comfort | fuel dumps | less thrust :: Relaxed.
+#
+^ I can plan orbits.
+. Change the speed: too slow falls inward, 42.2 escapes. | {"params":{"speed":38},"layers":{"path":true,"velocity":true,"areas":true}}
+- **Vis-viva** v² = μ(2/r − 1/a); LEO 7.8 km/s, 90 min; GEO 42,164 km; escape √2 v_c. Period ∝ a^{3/2}.
+- **Hohmann**: two burns, half ellipse; **plane change** 2v sin(i/2) costly; bi-elliptic. **Rendezvous**: slow down to catch up. **Assist**; Lagrange; reentry heat, ablator.
+- Six elements; J₂, sun-synchronous. Debris.
+- Launch: ~9.4 km/s with losses.
+> a × 4 => period **× 8**
+~ Hohmann transfer = the cheapest two-burn path between circles
+~ delta-v = the total speed change a mission needs
+?n Transfer between orbits of radius 7,000 and 13,000 km. What is the semi-major axis in km? | 10000 | km | 0 :: (7000 + 13000) ÷ 2 = 10000
+?n A plane change of 60° at 7.6 km/s costs 2v sin 30°. What is it in km/s? | 7.6 | km/s | 0 :: 2 × 7.6 × 0.5 = 7.6
+! To catch a station ahead in the same orbit, first | slow down to drop lower | speed up toward it | climb | wait :: Lower is faster.
+! Rockets launch eastward near the equator to | use Earth's spin | avoid rain | see the Sun | go polar :: 465 m/s.
+! Geostationary satellites stay | over one point on the equator | over the pole | in LEO | behind the Moon :: 24 h.
+@y4 Power systems | Make, move and protect electric power.
+#
+^ I can explain generation.
+- **Synchronous generator**: f = NP/120; P = (EV/X)sin δ; excitation ↔ Q. **Mix**: thermal, hydro, nuclear, wind ½ρAv³C_p (Betz 0.593), solar PV; capacity factor.
+- **Dispatch**: equal marginal cost; unit commitment; reserves. **Frequency**: inertia, droop, AGC. Inverters, storage.
+- Load curve: base/peak.
+- LCOE.
+> 60 Hz, 4 poles => **1,800 rpm**
+~ capacity factor = actual energy over the most possible
+~ economic dispatch = sharing load at least cost
+?n A 100 MW wind farm makes 306,600 MWh in 8,760 h. What is the capacity factor? | 0.35 |  | 0 :: 306600 ÷ (100 × 8760) = 0.35
+?n Marginal costs: 20 + 0.1P₁ and 25 + 0.05P₂. If P₁ = 100 MW, what is P₂ at equal marginal cost? | 100 | MW | 0 :: (20 + 0.1 × 100 − 25) ÷ 0.05 = 100
+! If demand jumps above supply, grid frequency | falls | rises | stays | doubles :: Rotors slow.
+!n Wind speed doubles. By what factor does available power rise? | 8 |  | 0 :: 2 × 2 × 2 = 8
+! Raising a generator's field current mainly raises | reactive power | real power | speed | frequency :: Q.
+#
+^ I can explain transmission.
+- **High V, low I**: loss I²R ∝ 1/V². **Per unit** S_base. **Line**: R, L, C; short, π; surge impedance loading; Ferranti. Transformers, tap.
+- P = V₁V₂ sin δ/X; **Q ~ ΔV**. Three phase √3VI cos φ. **HVDC** long/undersea, asynchronous. Corona, bundles; sag; FACTS.
+- Power factor correction.
+- Distribution.
+> 10 × voltage => loss **1/100**
+~ per unit = values as fractions of a chosen base
+~ surge impedance loading = the load at which a line's own reactive power balances
+?n Voltage goes from 115 kV to 345 kV for the same power. The I²R loss is divided by | 9 |  | 0 :: 3 × 3 = 9
+?n V₁ = V₂ = 1 pu, X = 0.5 pu. What is the maximum power in pu? | 2 | pu | 0 :: 1 × 1 ÷ 0.5 = 2
+! HVDC is chosen for long undersea cables since AC wastes current on | capacitance | resistance only | trees | wind :: Charging.
+! Voltage at a lightly loaded long line's far end can | rise above the sending end | vanish | reverse | freeze :: Ferranti.
+!n Base 100 MVA. What is 250 MW in per unit? | 2.5 | pu | 0 :: 250 ÷ 100 = 2.5
+#
+^ I can solve load flow.
+- **Buses**: **slack** (V, δ), **PV** (P, |V|), **PQ** (P, Q). **Y_bus**: diagonal = sum of admittances; off = −y.
+- Nonlinear: **Gauss–Seidel**, **Newton–Raphson** (quadratic), fast decoupled; **DC flow**: P = Δδ/X.
+- Contingency N − 1; optimal power flow; locational prices; state estimation.
+- Checks: voltage 0.95–1.05, limits.
+> Two parallel lines X 0.1, 0.2; 300 MW => **200, 100**
+~ slack bus = the bus that makes up the mismatch and sets the angle
+~ N − 1 criterion = the grid must survive losing any one element
+?n DC flow: angles 0.10 and 0.04 rad, X = 0.2 pu. What is P in pu? | 0.3 | pu | 0 :: (0.10 − 0.04) ÷ 0.2 = 0.3
+? A bus with a generator holding its voltage is | PV | PQ | slack always | open :: P and |V|.
+!n Admittances 5 and 3 meet at a bus. What is the size of its diagonal entry in Y_bus? | 8 |  | 0 :: 5 + 3 = 8
+! Newton–Raphson converges | quadratically near the solution | linearly slow | never | in one step always :: Few iterations.
+! A line overload can raise prices on one side of it: | locational marginal pricing | per unit | droop | tariffs :: Congestion.
+#
+^ I can explain faults and protection.
+- **Faults**: 3-phase (worst, balanced), LG (~70–80%), LL, LLG. I_f = V/X; **symmetrical components** (Fortescue) Z₁, Z₂, Z₀: LG 3E/(Z₁ + Z₂ + Z₀).
+- **Relays**: overcurrent, **differential**, **distance** zones 80%/120%; CT, PT; breakers; coordinate; backup; reclosing.
+- **Stability**: **equal area**, critical clearing time; cascades 2003; black start; cyber.
+- Grounding.
+> X = 0.2 pu => I_f = **5 pu**
+~ differential relay = trips when current in does not match current out
+~ critical clearing time = the longest a fault can last without losing step
+?n Z₁ = Z₂ = 0.1 and Z₀ = 0.05 pu with E = 1. What is the line-to-ground fault current in pu? | 12 | pu | 0 :: 3 ÷ (0.1 + 0.1 + 0.05) = 12
+? Best main protection for a large transformer is | differential | a fuse only | reclosing | distance zone 3 :: In = out.
+! Most faults on overhead lines are | single line to ground | three phase | line to line | none :: Lightning, trees.
+! Automatic reclosing works since most overhead faults are | temporary | permanent | in cables | three phase :: Arc clears.
+! Coordination means the breaker that opens first is | the one nearest the fault | the farthest | at the plant | random :: Selective.
+@y4 Geotechnical engineering | Build safely on and in the ground.
+#
+^ I can describe soil.
+- **Phases**: e = V_v/V_s, n = e/(1 + e), w, S; **Se = wG_s**; γ_d = γ/(1 + w). **Classify**: sieve, **Atterberg** PI = LL − PL; USCS.
+- **Compaction**: Proctor optimum. **Strength**: τ = c' + σ' tan φ'; **drained/undrained** (c_u = q_u/2); triaxial. Explore: borings, SPT, CPT.
+- Clay vs. sand; sensitive.
+- Expansive soils.
+> γ 19.8, w 10% => γ_d **18**
+~ void ratio = volume of voids over volume of solids
+~ plasticity index = the water range in which soil is plastic
+?n LL = 50 and PL = 22. What is PI? | 28 |  | 0 :: 50 − 22 = 28
+?n e = 0.6. What is the porosity n? | 0.375 |  | 0 :: 0.6 ÷ (1 + 0.6) = 0.375
+!n w = 0.2, G_s = 2.7, saturated. What is e? | 0.54 |  | 0 :: 0.2 × 2.7 = 0.54
+! Too much water in compaction lowers density as water | takes the place of solids | glues grains | freezes | evaporates :: Wet of optimum.
+! Fast loading on soft clay is checked with ___ strength. | undrained | drained | tensile | zero :: No time to drain.
+#
+^ I can analyze water and seepage.
+- **Effective stress σ' = σ − u** (Terzaghi). **Darcy** q = kiA; k: gravel 1, sand 10⁻³, clay 10⁻⁹ m/s. **Flow nets** q = kH N_f/N_d.
+- **Uplift, quick**: i_c = γ'/γ_w ≈ 1; **piping**; filters, cutoffs.
+- **Consolidation**: s = C_{c}H/(1 + e₀) log(σ₂/σ₁); **T_v = c_v t/H²**; surcharge, wick drains. **Liquefaction**.
+- Drawdown settles cities.
+> 5 m deep, γ 20, water at surface => σ' = 100 − 50 = **50 kPa** (γ_w ≈ 10)
+~ effective stress = stress carried by the grains
+~ piping = soil washed out by seepage, making a tunnel
+?n k = 0.00001 m/s, H = 8 m, N_f = 4, N_d = 16. What is q in units of 10⁻⁵ m³/s per m? | 2 | ×10⁻⁵ m³/s | 0 :: 8 × 4 ÷ 16 = 2
+?n Halving the drainage path makes consolidation how many times faster? | 4 | times | 0 :: 2 × 2 = 4
+! Liquefaction happens when shaking makes | pore pressure reach total stress | clay dry | rock melt | wells rise only :: σ' = 0.
+! Pumping groundwater down makes the ground | settle | rise | harden to rock | tilt always :: σ' up.
+! Upward seepage near i = 1 in sand gives a | quick condition | stronger soil | dry crust | frozen layer :: Boiling.
+#
+^ I can find bearing capacity.
+- **Terzaghi** q_u = cN_c + qN_q + ½γBN_γ; FS 3. Undrained φ = 0: N_c = **5.14** strip. Shape, depth factors; water table.
+- **Settlement** often governs sands: 25 mm; differential → cracks (Pisa). 2:1 spread.
+- **Piles**: tip + shaft; groups, negative friction; load tests. Mats, ground improvement.
+- **Retaining walls** K_a.
+> c_u 50, surface strip => 5.14·50 = **257 kPa**; /3 = 86
+~ bearing capacity = the pressure at which soil under a footing fails
+~ differential settlement = parts of a building sinking unequally
+?n A 900 kN column sits on soil that allows 100 kPa. What footing area in m²? | 9 | m² | 0 :: 900 ÷ 100 = 9
+?n A 2 m square footing carries 400 kN. By the 2:1 method, what is the added stress 2 m down, in kPa? | 25 | kPa | 0 :: 400 ÷ (4 × 4) = 25
+! In clean sand, a wider footing | raises bearing capacity | lowers it | has no effect | cancels settlement :: N_γ term.
+! Water rising to the base of a footing | cuts capacity in sand | raises it | does nothing | cools it :: Buoyant weight.
+! Piles are used when | good soil is deep | soil is strong at the top | loads are tiny | rock is at surface :: Transfer.
+#
+^ I can check slopes and walls.
+- **FS** = resisting/driving. **Infinite dry** slope tan φ/tan β; seepage parallel: ~half. **Slices**: Fellenius, **Bishop**; circle search; undrained φ = 0: c_{u}LR/(Wx).
+- **Triggers**: rain, toe cut, crest load, quake, rapid drawdown. **Fix**: **drain**, flatten, buttress, nails, vegetation.
+- **Walls**: K_a = (1 − sin φ)/(1 + sin φ); sliding, overturning, bearing; weep holes; geogrid.
+- Monitor.
+> φ 30° => K_a = **⅓**, P = ½·⅓·18·4² = 48 kN/m
+~ factor of safety = strength available over strength needed
+~ active pressure = the least push of soil as a wall yields
+?n K_a = 1/3, γ = 18 kN/m³, H = 6 m. What is the active force in kN/m? | 108 | kN/m | 0 :: 18 × 6 × 6 ÷ 2 ÷ 3 = 108
+?n tan φ = 0.7 and tan β = 0.5 in dry sand. What is FS? | 1.4 |  | 0 :: 0.7 ÷ 0.5 = 1.4
+! The cheapest good way to steady many slopes is | drainage | paint | loading the crest | cutting the toe :: Less u.
+! Why does drawing a reservoir down fast cause slides? | Water support goes but pore pressure stays | Soil dries at once | Weight falls | Fish leave :: Drawdown.
+! Blocked weep holes endanger a wall by adding | water pressure | weight only | friction | bearing strength :: Large push.
+@y4 Biomedical engineering | Engineering for the human body.
+#
+^ I can use biomechanics.
+. The heart is a pump: rate times stroke volume gives its flow. | {"params":{"heartRate":75,"strokeVolume":80},"layers":{"muscle":true,"blood":true,"valves":true}}
+- **Statics**: muscles have small lever arms ⇒ **joint forces several × body weight**. Gait, inverse dynamics.
+- **Tissue**: bone (anisotropic, **Wolff** remodeling; E ~17 GPa), tendon toe region, cartilage; **viscoelastic**: creep, relaxation.
+- **Fluid**: Poiseuille ΔP ∝ 1/r⁴; **Laplace** T = PR; Windkessel; shear. **Implants**: stress shielding.
+- Injury criteria: HIC.
+> 20 N in hand at 35 cm, biceps 5 cm => **140 N**
+~ Wolff's law = bone grows where it is loaded
+~ stress shielding = a stiff implant taking load, so bone thins
+?n Heart rate 70 and stroke volume 0.07 L. What is cardiac output in L/min? | 4.9 | L/min | 0 :: 70 × 0.07 = 4.9
+?n An artery's radius is halved. For the same flow the pressure drop grows by what factor? | 16 |  | 0 :: 2 × 2 × 2 × 2 = 16
+! Astronauts lose bone because | loading is low | food is poor | light is low | air is thin :: Wolff.
+! A wide aneurysm bulges more since wall tension grows with | radius | length | color | flow speed :: Laplace.
+! Titanium shields bone less than steel as it is | less stiff | heavier | harder | colder :: 110 vs. 200 GPa.
+#
+^ I can explain medical imaging.
+. Each imaging method would show this heart in a different way. | {"params":{"heartRate":60,"slowmo":0.4},"layers":{"muscle":true,"vessels":true,"valves":true}}
+- **X-ray** I = I₀e^{−μx}; **CT**: Radon, filtered back-projection; HU; dose ~mSv. **MRI**: ω = γB (**42.6 MHz/T**), T1, T2, gradients, k-space; no ionizing. **Ultrasound** c 1,540: d = ct/2; Doppler. **PET**: 511 keV pairs, FDG; SPECT. Optical, OCT.
+- Quality: resolution, contrast, SNR. AI.
+- ALARA; metal in MRI.
+> Echo at 130 μs => 1,540·130 × 10⁻⁶/2 = **10 cm**
+~ T1 = the time for magnetization to recover along the field
+~ half-value layer = the thickness that halves an x-ray beam
+?n An echo returns after 100 μs at 1,540 m/s. How deep is the reflector in cm? | 7.7 | cm | 0 :: 1540 × 0.0001 ÷ 2 × 100 = 7.7
+?n What is the proton frequency at 3 T in MHz (42.6 MHz per T)? | 127.8 | MHz | 0 :: 42.6 × 3 = 127.8
+! Which shows metabolism best? | PET | X-ray | plain CT | ultrasound :: FDG.
+! Soft tissue contrast without ionizing radiation is a strength of | MRI | CT | PET | X-ray :: Protons.
+! Ultrasound at higher frequency gives | finer detail but less depth | more depth | color | more dose :: Attenuation.
+#
+^ I can describe devices.
+. A pacemaker would time this beat; an artificial valve would guide this flow. | {"params":{"heartRate":70},"layers":{"valves":true,"nerve":true,"muscle":true}}
+- **Pacemaker, ICD, stent, valves, LVAD**; dialysis; insulin pump + CGM; prosthetics, exoskeleton; cochlear; BCI; ventilator.
+- **Biosignals**: ECG ~1 mV, differential amp, CMRR, filters 0.5–40 Hz, isolation. **Biomaterials**: biocompatible, fibrous capsule, thrombosis; **scaffolds**, tissue engineering, organoids.
+- Design: user needs, usability; sterilize; cyber.
+- Pulse oximeter bias with skin tone.
+> 1 mV × gain 1,000 => **1 V**
+~ biocompatibility = working in the body without harmful reaction
+~ common-mode rejection = ignoring noise shared by both wires
+?n An amplifier has differential gain 1,000 and common-mode gain 0.01. What is CMRR as a ratio? | 100000 |  | 0 :: 1000 ÷ 0.01 = 100000
+? 60 Hz hum in an ECG is best cut with | a differential amplifier and notch filter | more gain | longer wires | a hotter room :: Noise.
+! Drug-eluting stents are coated to stop | scar regrowth | rust | infection of skin | electric shock :: Restenosis.
+! Studies found some pulse oximeters read | too high in people with darker skin | perfectly for all | only in light | too low always :: Test on all.
+! Mechanical heart valves last long but patients need | lifelong blood thinners | no checks | a new battery | dialysis :: Clots.
+#
+^ I can explain regulation and testing.
+. Any device that touches a beating heart faces the strictest rules. | {"params":{"heartRate":70},"layers":{"muscle":true,"vessels":true}}
+- **FDA classes**: I (general), II (**510(k)**: substantially equivalent), III (**PMA**, trials); De Novo. **EU MDR**, CE. **QMS**: ISO 13485; design controls: inputs, verification, **validation**.
+- **Risk**: ISO 14971, FMEA; IEC 60601 leakage; 62304 software. Clinical trials, IRB; adverse reports; recall. AI devices.
+- Ethics: Therac-25, access.
+- Traceability.
+> Pacemaker => **Class III**, PMA
+~ substantial equivalence = as safe and effective as a device already sold
+~ design validation = proof the device meets users' needs
+?n FMEA: severity 8, occurrence 3, detection 5. What is the risk priority number? | 120 |  | 0 :: 8 × 3 × 5 = 120
+? A tongue depressor is class | I | II | III | IV :: Low risk.
+! Therac-25 overdosed patients mainly due to | software errors with no hardware interlock | old steel | wrong drugs | power cuts :: 1985–87.
+! Asking *did we build the right device?* is | validation | verification | labeling | recall :: User needs.
+! A 510(k) relies on | a predicate device | long human trials always | a patent | animal tests alone :: Equivalent.
+@y4 Process design | From an idea for a chemical to a working plant.
+#
+^ I can build a flowsheet.
+- **BFD → PFD → P&ID**. **Levels** (Douglas): batch/continuous, input–output, recycle, separation, heat. **Recycle, purge**; excess.
+- **Separate**: easy first, corrosive first; distill if α > 1.1. Simulators: thermodynamic model choice; tear streams.
+- DOF. Heuristics.
+- Sustainability at the start.
+> Single-pass conversion 20%, recycle all => overall **~100%**
+~ purge = a bleed that keeps inerts from building up
+~ P&ID = a drawing with pipes, valves and instruments
+?n Feed has 2 mol inert per h; the purge is 10% inert. What is the purge flow in mol/h? | 20 | mol/h | 0 :: 2 ÷ 0.1 = 20
+?n Fresh feed 100, reactor feed 400 mol/h. What is the recycle flow? | 300 | mol/h | 0 :: 400 − 100 = 300
+! Without a purge, inert gas in a recycle loop will | build up | vanish | react | help :: No way out.
+! The first decision in Douglas's method is | batch or continuous | pump color | pipe size | control valves :: Level 1.
+! Simulator answers go wrong most often because of | a poor thermodynamic model | slow screens | too many digits | colors :: Choose well.
+#
+^ I can estimate costs.
+- **Capital**: **six-tenths** C₂ = C₁(S₂/S₁)^{0.6}; CEPCI index; Lang factor ~4–5; class 5 → 1 estimates. **Operating**: raw materials (often most), utilities, labor.
+- **Profit**: cash flow, depreciation, NPV, **IRR**, payback; breakeven; sensitivity, Monte Carlo.
+- Gross margin check first.
+- Working capital ~15%.
+> Double size => cost × 2^{0.6} = **1.52**
+~ economy of scale = cost per unit falling with size
+~ CEPCI = an index that updates plant costs over time
+?n A pump cost 20,000 when the index was 500. The index is now 800. What is its cost? | 32000 |  | 0 :: 20000 × 800 ÷ 500 = 32000
+?n Equipment costs 3 million and the Lang factor is 4.7. What is the plant cost in millions? | 14.1 | million | 0 :: 3 × 4.7 = 14.1
+!n Product sells for 900 a ton; raw materials cost 600 and utilities 100. What is the gross margin per ton? | 200 |  | 0 :: 900 − 600 − 100 = 200
+! If raw materials cost more than the product, the plan should | stop there | be bigger | use more labor | be drawn :: Screen.
+! An order-of-magnitude estimate may be off by | −30 to +50% or more | 1% | 0 | exactly 10% :: Class 5.
+#
+^ I can design for safety.
+- **Inherently safer**: minimize, substitute, moderate, simplify (Kletz). **HAZOP** guide words: no, more, less, reverse; **LOPA** layers; SIL; fault trees.
+- **Hazards**: fire triangle, LFL/UFL, dust, **runaway** (Semenov), toxic. Relief valves; interlocks; siting. **Bhopal** 1984, Flixborough, Texas City; management of change.
+- Safety culture.
+- PSM rules.
+> Store 1 t not 40 t of MIC => **minimize**
+~ HAZOP = a team study of what happens if each variable strays
+~ layer of protection = an independent barrier against an accident
+?n A cause occurs 0.1 per year. Two independent layers fail 0.01 and 0.1 of the time. How often per 10,000 years does the accident happen? | 1 |  | 0 :: 0.1 × 0.01 × 0.1 × 10000 = 1
+? Replacing a flammable solvent with water is | substitute | minimize | moderate | simplify :: Inherent.
+! Scale-up raises runaway risk as larger reactors have | less surface per volume | more cooling | less heat | slower reactions :: Heat removal.
+! *MORE + flow* in a HAZOP asks about | too much flow | no flow | reverse flow | another fluid :: Deviation.
+! Flixborough 1974 followed a poorly designed | temporary pipe change | computer | label | roof :: Management of change.
+#
+^ I can optimize a process.
+- Objective, variables, constraints; LP, NLP, MINLP. **Trade-offs**: reflux vs. trays (1.2–1.5 R_min), pipe diameter, insulation, conversion vs. selectivity.
+- **Pinch** ΔT_min: targets; no heat across the pinch; HEN. **Control**: degrees of freedom, plantwide.
+- **Green**: atom economy, E-factor, LCA, CO₂. Debottleneck; digital twin, RTO.
+- Flexibility.
+> C = 4x + 100/x => dC = 0: x = **5**, C = 40
+~ pinch point = the temperature where heat recovery is tightest
+~ E-factor = mass of waste per mass of product
+?n Cost = 9x + 144/x. What x is cheapest? | 4 |  | 0 :: 12 ÷ 3 = 4
+?n A process makes 2,000 kg of waste with 400 kg of drug. What is the E-factor? | 5 |  | 0 :: 2000 ÷ 400 = 5
+! Moving heat across the pinch | raises both hot and cold utility needs | saves energy | does nothing | is required :: Double penalty.
+! A smaller ΔT_min means | less utility but bigger exchangers | cheaper exchangers | more steam | no pinch :: Trade-off.
+! Higher reflux in a column gives | fewer trays but more energy | more trays, less energy | no change | lower purity :: Balance.
+@y4 Engineering ethics and project management | Do the right thing, on time and on budget.
+#
+^ I can apply codes of ethics.
+- **NSPE canon 1**: **safety, health and welfare of the public first**. Competence; truthful; faithful agent; no deception; credit. Conflicts of interest; bribery (FCPA); **whistleblowing**: internal first, document.
+- **Cases**: **Challenger**, Citicorp, Hyatt Regency, **VW**, **737 MAX**, Flint. Normalization of deviance. Tests: publicity, rights, utility.
+- Licensure FE → PE. Sustainability, AI.
+- Moral courage.
+> Boss: *sign it untested* => **refuse**, report
+~ normalization of deviance = getting used to warning signs
+~ whistleblowing = reporting serious wrongdoing past normal channels
+? Engineers' first duty is to | the public's safety | the client's profit | the boss | the schedule :: Canon 1.
+? Challenger's engineers had warned about | O-rings in the cold | software | tiles | food :: 1986.
+! Stamping plans outside your field breaks the duty of | competence | loyalty | confidentiality | speed :: Canon 2.
+! A supplier's gift of a car should be | refused and disclosed | kept | shared | hidden :: Conflict.
+! VW's *defeat device* was wrong mainly as it | deceived regulators and harmed health | cost too much | was slow | was patented :: 2015.
+#
+^ I can manage risk.
+- **Identify** (register), **analyze** probability × impact, **respond**: avoid, transfer, mitigate, accept; monitor. **EMV**; Monte Carlo; contingency vs. management reserve.
+- FMEA; **ALARP**; decision tree; insurance. Reliability: R_s = ΠR; redundancy.
+- Black swans; optimism bias, reference class (Flyvbjerg).
+- Opportunities too.
+> 20% × $50k => **$10k** EMV
+~ expected monetary value = probability times money impact
+~ risk register = the living list of risks, owners and plans
+?n Risks: 10% of losing 80,000 and 30% of losing 20,000. What is the total EMV loss? | 14000 |  | 0 :: 0.1 × 80000 + 0.3 × 20000 = 14000
+? Buying insurance is an example of | transfer | avoid | accept | exploit :: Shift.
+!n Three parts in series each have reliability 0.9. What is the system's? | 0.729 |  | 0 :: 0.9 × 0.9 × 0.9 = 0.729
+! Paying 5,000 to cut a 40,000 loss from 25% to 5% saves what on net? | 3,000 | 8,000 | 5,000 | nothing :: 10,000 − 2,000 − 5,000.
+! Most large projects run | late and over budget | early | exactly on plan | half price :: Reference class.
+#
+^ I can schedule a project.
+- **Charter → WBS → network → Gantt**. **CPM**: ES, EF, LS, LF; **float** LS − ES; **critical path** = longest, float 0. **PERT** (o + 4m + p)/6, σ = (p − o)/6.
+- **Crash** cheapest critical first; fast-track. Resource leveling. **Agile**: sprint, backlog, velocity; hybrid.
+- Brooks's law. Milestones.
+- Dependencies FS.
+> A3→B4→D2, A3→C6→D2 => critical A–C–D **11**
+~ critical path = the longest chain, which sets the finish date
+~ float = time a task can slip without delaying the project
+?n o = 2, m = 5, p = 14 days. What is the PERT time? | 6 | days | 0 :: (2 + 4 × 5 + 14) ÷ 6 = 6
+?n Early start is day 5 and late start is day 9. What is the float? | 4 | days | 0 :: 9 − 5 = 4
+! To shorten a project you must speed tasks | on the critical path | with float | at random | already done :: Only those count.
+! *Adding people to a late software project makes it later* is ___ law. | Brooks's | Moore's | Parkinson's | Murphy's :: Training, talk.
+!n Paths take 12, 15 and 9 days. How long is the project? | 15 | days | 0 :: 15 + 0 = 15
+#
+^ I can control cost.
+- **Estimate**: analogous, parametric, bottom-up. **Earned value**: PV, EV, AC; **CV = EV − AC, SV = EV − PV; CPI = EV/AC, SPI = EV/PV; EAC = BAC/CPI**.
+- **Scope creep**, change control; contracts: fixed price, cost plus, T&M. **Triangle** scope–time–cost + quality. Stakeholders, RACI, communication; lessons learned.
+- Life-cycle cost.
+- Sunk cost.
+> EV 40, AC 50, PV 60 => CPI **0.8**, SPI **0.67**: over, late
+~ earned value = budgeted cost of the work actually done
+~ scope creep = added work with no change in time or money
+?n BAC is 200,000 and CPI is 0.8. What is EAC? | 250000 |  | 0 :: 200000 ÷ 0.8 = 250000
+?n EV = 90 and PV = 100. What is SV? | -10 |  | 0 :: 90 − 100 = -10
+! CPI above 1 means | under budget | over budget | late | early :: More earned than spent.
+! In a fixed-price contract, cost overruns fall on the | contractor | client | bank | public :: Risk.
+!n A project of 1,000 units has 300 done at a budget of 50 each. What is EV? | 15000 |  | 0 :: 300 × 50 = 15000

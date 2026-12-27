@@ -1,0 +1,796 @@
+@ap AP Macroeconomics > Unit 1, Basic concepts in macro | Scarcity, trade and markets, the base for everything that follows.
+#
+^ I can explain scarcity and opportunity cost.
+- **Scarcity**: resources are limited, wants are not, so every society must choose. **Factors**: land, labor, capital, entrepreneurship.
+- **Opportunity cost** = the value of the next best choice given up, not all choices added together.
+- **Positive** statements can be tested; **normative** ones give opinions.
+- Scarcity is not the same as shortage. A shortage happens at one price and can end, while scarcity affects everyone always, even the rich, whose time is limited.
+> Spend Saturday working for 90 dollars or studying => studying costs **90 dollars**
+~ scarcity = limited resources against unlimited wants
+~ opportunity cost = the value of the best alternative given up
+? A machine in a factory is an example of | capital | land | labor | money :: Made to produce.
+? *The unemployment rate rose last month* is | positive | normative | an opinion | a cost :: Testable.
+! You may choose a concert (value 40), a film (15) or a book (20). The opportunity cost of the concert is the | book | film | film and book | concert :: Next best.
+! Every economic system must decide what, how and | for whom to produce | when to stop | which god | how to count :: Three questions.
+! Scarcity exists | in every society | only in poor ones | only in wars | when prices rise :: Always.
+#
+^ I can use a production possibilities curve.
+- **On** the curve: efficient. **Inside**: unused resources (unemployment). **Outside**: not yet possible.
+- **Bowed out**: increasing opportunity cost, since resources suit some uses better. **Straight**: constant cost.
+- **Shift out**: more or better resources, technology. Capital goods now → faster growth later.
+- A recession moves the economy inside the curve; it does not shift the curve. Fixing unemployment moves the point back toward it without changing what is possible.
+> From 10 cars, 20 boats to 12 cars, 14 boats => 2 cars cost **6 boats**
+~ PPC = curve showing the most of two goods an economy can make
+~ economic growth = an outward shift of the curve
+?n Moving from 40 wheat and 10 cloth to 30 wheat and 15 cloth: what is the cost of 1 cloth in wheat? | 2 | wheat | 0 :: (40 − 30) ÷ (15 − 10) = 2
+? High unemployment is shown by a point | inside the curve | on it | outside it | at the origin only :: Idle.
+! A bowed-out shape comes from | increasing opportunity cost | constant cost | free trade | inflation :: Not equally suited.
+! Which shifts the curve outward? | Better technology | More spending | Lower prices | Less unemployment :: Capacity.
+! A country choosing more capital goods today should expect | faster growth later | less growth | no trade | inflation at once :: Invest.
+#
+^ I can find comparative advantage.
+- **Absolute**: makes more with the same resources. **Comparative**: lower **opportunity cost**. Specialize by comparative.
+- **Output** table: cost of 1 A = B ÷ A. **Input** (hours) table: cost of 1 A = hours A ÷ hours B.
+- **Terms of trade** must lie between the two opportunity costs, so both gain.
+- One country may be better at everything, but it cannot have a comparative advantage in everything. First decide whether the table gives output or hours, as the calculation is reversed.
+> U: 10 corn or 5 cars; V: 6 corn or 2 cars => car costs 2 vs. 3 corn: **U makes cars**
+~ comparative advantage = producing at a lower opportunity cost
+~ terms of trade = the rate at which goods are exchanged
+?n Ana bakes 12 loaves or sews 4 shirts a day. What does 1 shirt cost in loaves? | 3 | loaves | 0 :: 12 ÷ 4 = 3
+? One shirt costs Ana 3 loaves and Ben 5. A price that helps both is | 4 loaves | 2 loaves | 6 loaves | 3 shirts :: Between.
+! Countries should specialize in goods in which they have | a lower opportunity cost | higher wages | absolute advantage only | larger area :: Comparative.
+!n A worker needs 6 hours for a chair and 2 for a lamp. What does 1 chair cost in lamps? | 3 | lamps | 0 :: 6 ÷ 2 = 3
+! Trade lets a country consume | beyond its PPC | only on its PPC | less | inside always :: Gain.
+#
+^ I can use supply and demand.
+- **Demand** shifts: tastes, income (normal, inferior), related goods, expectations, buyers. **Supply** shifts: input costs, technology, taxes, sellers, expectations.
+- **Change in price** → movement along, not a shift.
+- **Equilibrium**: Q demanded = Q supplied. Above → **surplus**; below → **shortage**. **Double shift**: one of price or quantity is unclear.
+- Draw and label the graph every time: axes, curves, first and second equilibrium. If both curves shift, draw each alone and see which result agrees and which conflicts.
+> Demand up and supply up => quantity **up**, price **uncertain**
+~ equilibrium = where quantity supplied equals quantity demanded
+~ substitute = a good used in place of another
+? Coffee prices rise. The demand for tea | increases | decreases | stays | shifts left :: Substitute.
+? A new machine lowers the cost of making phones. Then | supply shifts right and price falls | demand rises | supply shifts left | price rises :: Technology.
+! A price above equilibrium creates | a surplus | a shortage | no trade | higher demand :: Too many sellers.
+! Demand falls while supply rises. Price will | fall | rise | be uncertain | stay :: Both push down.
+! If income rises and demand for bus rides falls, bus rides are | inferior goods | normal goods | complements | capital :: Income.
+@ap AP Macroeconomics > Unit 2, Indicators and the business cycle | How we measure a whole economy.
+#
+^ I can use the circular flow and GDP.
+- **GDP**: market value of all **final** goods and services made **within** a country in a year. **Expenditure**: C + I + G + (X − M). Also by income or value added.
+- **Not counted**: intermediate goods, used goods, stocks and bonds, transfers, unpaid and underground work.
+- **Circular flow**: households sell factors and buy goods; firms do the reverse; leakages and injections.
+- *Investment* here means new machines, buildings, homes and unsold stock, not buying shares. GDP leaves out leisure, pollution and how income is shared, so it measures output rather than well-being.
+> New house => **I**; used house => not counted
+~ GDP = total value of final goods and services produced in a country in a year
+~ transfer payment = money given with no good in return
+?n C = 700, I = 150, G = 200, X = 80, M = 110. What is GDP? | 1020 |  | 0 :: 700 + 150 + 200 + 80 − 110 = 1020
+? Which counts in this year's U.S. GDP? | A haircut in Ohio | A used car | Social Security | Shares of stock :: Service.
+! Flour bought by a bakery is left out of GDP because it | is an intermediate good | is imported | is cheap | spoils :: Double counting.
+! A Japanese-owned car plant in Texas adds to the GDP of | the United States | Japan | both fully | neither :: Location.
+! An increase in unsold inventory is counted as | investment | consumption | exports | nothing :: I.
+#
+^ I can calculate unemployment.
+- **Labor force** = employed + unemployed (no job, **looking**). **Rate** = unemployed ÷ labor force. **Participation** = labor force ÷ adult population.
+- **Types**: **frictional** (between jobs), **structural** (skills don't match, machines), **cyclical** (recession). **Natural rate** = frictional + structural.
+- **Hidden**: **discouraged** and part-time workers.
+- Full employment does not mean zero unemployment; it means no cyclical unemployment. When discouraged workers stop looking, the measured rate falls although nothing has improved.
+> Bank tellers replaced by machines => **structural**
+~ labor force = people working or actively looking for work
+~ natural rate of unemployment = the rate when there is no cyclical unemployment
+?n 188 million work and 12 million are looking. What is the unemployment rate in percent? | 6 | % | 0 :: 12 ÷ (188 + 12) × 100 = 6
+?n Adult population 250 million, labor force 160 million. What is the participation rate in percent? | 64 | % | 0 :: 160 ÷ 250 × 100 = 64
+! A full-time student who does not want a job is | not in the labor force | unemployed | cyclical | discouraged :: Not looking.
+! Workers laid off because people buy less in a recession are | cyclically unemployed | frictionally | structurally | seasonal :: Cycle.
+! If discouraged workers start searching again, the measured rate | rises | falls | stays | is zero :: Counted.
+#
+^ I can use price indices and inflation.
+- **CPI** = cost of basket now ÷ base cost × 100. **Inflation** = (new − old) ÷ old × 100. **Real** = nominal ÷ index × 100.
+- **CPI overstates**: substitution, new goods, quality.
+- **Unexpected inflation** helps **borrowers**, hurts lenders, savers and those on fixed incomes. **Real interest** ≈ nominal − inflation. **Disinflation**: rate falls but prices still rise; **deflation**: prices fall.
+- A change in index points is not a percent. From 200 to 210 is 10 points but only 5 percent, and exams often set this trap.
+> CPI 120 → 126 => **5%**
+~ consumer price index = cost of a fixed basket compared with a base year
+~ real wage = pay adjusted for prices
+?n The basket cost 400 in the base year and 460 now. What is the CPI? | 115 |  | 0 :: 460 ÷ 400 × 100 = 115
+?n A wage of 30 dollars when the CPI is 150: what is it in base-year dollars? | 20 | dollars | 0 :: 30 ÷ 150 × 100 = 20
+! Unexpected inflation helps most a person who | has a fixed-rate loan to repay | lent money | lives on a fixed pension | keeps cash :: Cheaper dollars.
+!n Nominal interest is 7% and inflation 4%. What is the real rate in percent? | 3 | % | 0 :: 7 − 4 = 3
+! Inflation falls from 6% to 2%. Prices are | still rising, but more slowly | falling | constant | negative :: Disinflation.
+#
+^ I can compare real and nominal GDP.
+- **Nominal**: current prices. **Real**: base-year prices, so it shows output. **GDP deflator** = nominal ÷ real × 100.
+- In the base year real = nominal, deflator = 100.
+- **Real GDP per person** is used for standard of living and **growth**.
+- If nominal GDP rises, you cannot tell whether output, prices or both rose. Multiply this year's quantities by base-year prices to remove the price change.
+> Nominal 550, deflator 110 => real **500**
+~ real GDP = output valued at base-year prices
+~ GDP deflator = price index covering all goods in GDP
+?n Nominal GDP is 660 and real GDP is 600. What is the deflator? | 110 |  | 0 :: 660 ÷ 600 × 100 = 110
+?n Year 2 output is 50 pizzas at 12 dollars; the base-year price was 10. What is real GDP? | 500 | dollars | 0 :: 50 × 10 = 500
+! If nominal GDP grew 5% and prices rose 3%, real growth was about | 2% | 8% | 5% | 15% :: Subtract.
+! Real GDP is better for comparing years because it | removes price changes | includes used goods | is larger | counts leisure :: Output.
+! In the base year the deflator equals | 100 | 0 | 1 | 10 :: Same prices.
+#
+^ I can describe business cycles.
+- **Expansion → peak → recession (contraction) → trough**. Long-run **trend** = potential output.
+- **Recession gap**: actual below potential, high cyclical unemployment. **Inflationary gap**: above potential, unemployment under the natural rate.
+- **Output gap** = actual − potential.
+- Recession is a fall in real output, not merely slow growth. Employment usually changes later than output, as firms wait before they fire or hire.
+> Actual 950, potential 1,000 => gap **−50**
+~ potential output = output when all resources are fully employed
+~ trough = the lowest point of a cycle
+? At a peak, unemployment is usually | at or below the natural rate | highest | cyclical | rising already :: Overheated.
+? Which phase follows a trough? | Expansion | Peak | Recession | Trend :: Up.
+! During a recession one would expect | falling real GDP and rising unemployment | higher prices always | rising output | full employment :: Down.
+!n Actual output is 1,040 and potential 1,000. What is the output gap? | 40 |  | 0 :: 1040 − 1000 = 40
+! Potential output grows when | the economy's capacity rises | spending rises | prices rise | taxes fall for a month :: Long run.
+@ap AP Macroeconomics > Unit 3, National income and price determination | The AD–AS model and what government can do with it.
+#
+^ I can use aggregate demand.
+- **AD = C + I + G + Xₙ**; slopes down: **real wealth, interest rate, exchange rate** effects.
+- **Shifts**: consumer or business confidence, wealth, taxes, government spending, money supply, foreign incomes.
+- A price level change moves **along** AD.
+- AD slopes down for different reasons than the demand for one good. It is not about switching to cheaper goods, since all prices change; it is about buying power, borrowing costs and trade.
+> Stock market soars, people spend more => AD **right**
+~ aggregate demand = total spending on a country's output at each price level
+~ real wealth effect = lower prices make money buy more
+? Higher income taxes shift AD | left | right | not at all | up along :: Less C.
+? A lower price level raises spending as savings buy more. This is the | wealth effect | interest effect | multiplier | substitution effect :: Real wealth.
+! Which shifts AD right? | Higher business confidence | A higher price level | Lower exports | Tighter money :: I.
+! If foreign economies boom, U.S. AD | increases | decreases | stays | becomes vertical :: Exports.
+! A fall in the price level causes | movement along AD | a right shift | a left shift | a flat curve :: Along.
+#
+^ I can use multipliers.
+- **MPC + MPS = 1**. **Spending multiplier** = 1 ÷ MPS. **Tax multiplier** = −MPC ÷ MPS (one less in size). **Balanced budget** multiplier = 1.
+- Change in GDP = multiplier × first change.
+- Savings, taxes and imports are **leakages** that make it smaller.
+- Government spending has a larger effect than an equal tax cut because people save part of the tax cut before spending begins. These results are the largest possible, before prices adjust.
+> MPC 0.75, G up 20 => 4 × 20 = **80**
+~ MPC = share of extra income that is spent
+~ multiplier = how many times a change in spending is increased
+?n MPC is 0.8. What is the spending multiplier? | 5 |  | 0 :: 1 ÷ (1 − 0.8) = 5
+?n MPC is 0.9 and taxes are cut by 10 billion. By how many billions can GDP rise at most? | 90 | billion | 0 :: 0.9 ÷ 0.1 × 10 = 90
+!n There is a recession gap of 200 billion and MPC is 0.75. How many billions of new government spending would close it? | 50 | billion | 0 :: 200 × 0.25 = 50
+! If people save a greater share of income, the multiplier | falls | rises | stays | is zero :: Leak.
+! Spending and taxes both rise by 30. With no other effects, GDP | rises by 30 | stays | falls by 30 | rises by 300 :: Balanced = 1.
+#
+^ I can use aggregate supply.
+- **SRAS** slopes **up**: wages and some prices are **sticky**. Shifts: input prices (oil, wages), productivity, taxes on firms, **expected inflation**, supply shocks.
+- **LRAS** is **vertical** at full-employment output: shifts with resources, technology, capital.
+- **Stagflation**: SRAS left → prices up, output down.
+- When all prices rise but wages do not at once, each sale earns more, so firms produce more. In the long run wages catch up and the extra output disappears.
+> Oil doubles => SRAS left => **stagflation**
+~ sticky wages = pay that is slow to change
+~ LRAS = output at full employment, whatever the price level
+? A rise in expected inflation shifts SRAS | left | right | not at all | vertical :: Higher wages.
+? LRAS is vertical since in the long run output depends on | resources and technology | the price level | money | taxes on wages only :: Capacity.
+! A negative supply shock brings | higher prices and lower output | lower prices | more jobs | higher output :: SRAS left.
+! Better worker training shifts | both SRAS and LRAS right | AD only | LRAS left | neither :: Productivity.
+! On the graph, SRAS slopes upward because | wages adjust slowly | money is fixed | demand grows | trade is free :: Sticky.
+#
+^ I can explain equilibrium and self-adjustment.
+- **Short run**: AD meets SRAS. **Long run**: AD, SRAS and LRAS meet.
+- **Recessionary gap**: Y below full employment → in time wages fall → SRAS right → full output, **lower** prices. **Inflationary gap**: wages rise → SRAS left → **higher** prices.
+- AD shocks change output only in the short run.
+- For a graph question, mark the first equilibrium, shift one curve, name the gap, and then let SRAS move to restore full employment. Never shift AD for self-adjustment.
+> AD right, no policy, long run => same output, **higher price level**
+~ recessionary gap = output below full employment
+~ long-run self-adjustment = wages change until output returns to full employment
+? In a recessionary gap with no policy, SRAS will finally | shift right | shift left | stay | become vertical :: Wages fall.
+? When AD falls, the short-run effect is | lower output and lower prices | higher prices | higher output | no change :: Left.
+! In an inflationary gap unemployment is ___ the natural rate. | below | above | equal to | unrelated to :: Overheated.
+! In the long run an increase in AD raises | only the price level | only output | both | neither :: LRAS.
+! Self-adjustment works through changes in | wages and other input prices | taxes | spending by government | the money supply :: SRAS.
+#
+^ I can explain fiscal policy.
+- **Expansionary** (recession): raise G, cut taxes, more transfers → AD right. **Contractionary** (inflation): the reverse.
+- **Automatic stabilizers**: progressive taxes, unemployment benefits work with no new law. **Discretionary**: needs action, so **lags**.
+- Effects on interest rates come later.
+- To answer *how much*, divide the gap by the right multiplier. Say clearly which part of AD changes: G acts directly, but taxes act through consumption.
+> Unemployment pay rises in a slump by itself => **automatic stabilizer**
+~ fiscal policy = government use of spending and taxes
+~ automatic stabilizer = a program that steadies the economy without new laws
+? To fight inflation the government should | cut spending or raise taxes | cut taxes | raise transfers | print money :: Contract.
+? Which is discretionary? | A new law to build roads | Income tax paid as incomes rise | Unemployment benefits | Food aid already in law :: Choice.
+! An expansionary policy in a recession moves AD | right, raising output and prices | left | not at all | vertical :: Short run.
+!n A gap of 300 billion must be closed by government spending and MPC is 0.8. How many billions are needed? | 60 | billion | 0 :: 300 × 0.2 = 60
+! A weakness of discretionary fiscal policy is | time lags | that it is automatic | no effect on AD | that voters set it :: Slow.
+@ap AP Macroeconomics > Unit 4, Financial sector | Money, banks, interest and the central bank.
+#
+^ I can explain financial assets and interest rates.
+- **Liquidity**: how easily an asset becomes cash. **Assets**: cash, deposits, bonds, stocks.
+- **Bond prices move opposite to interest rates**. Opportunity cost of holding money = nominal interest.
+- **Fisher**: nominal = real + **expected** inflation; real = nominal − actual inflation.
+- A bond pays a fixed sum. If new bonds pay more, nobody will buy the old one unless its price falls, which is why the two always move in opposite ways.
+> Rates rise => old bond prices **fall**
+~ liquidity = ease of turning an asset into money
+~ nominal interest rate = the stated rate, before inflation
+?n A lender wants a 3% real return and expects 2.5% inflation. What nominal rate should be charged in percent? | 5.5 | % | 0 :: 3 + 2.5 = 5.5
+? When interest rates fall, the price of existing bonds | rises | falls | stays | is zero :: Inverse.
+! The most liquid asset is | cash | a house | stock | a bond :: Spend now.
+!n A bank charged 6%, but inflation turned out to be 8%. What was the real rate in percent? | -2 | % | 0 :: 6 − 8 = -2
+! Unexpectedly high inflation makes the lender's real return | lower than planned | higher | the same | nominal :: Lose.
+#
+^ I can explain money.
+- **Functions**: **medium of exchange, unit of account, store of value**. **Fiat** money has value by law and trust; **commodity** money by itself.
+- **M1**: cash held by the public, checking and (since 2020) savings deposits. **M2**: M1 plus small time deposits and retail money market funds. **Monetary base**: currency + **bank reserves**.
+- Credit cards are loans, not money.
+- Moving cash into a checking account changes the form of M1 but not its size. Inflation harms money as a store of value first of all.
+> Price tag of 15 dollars => **unit of account**
+~ fiat money = money not backed by a commodity
+~ monetary base = currency in circulation plus bank reserves
+? Saving cash for next month uses money as a | store of value | unit of account | medium of exchange | commodity :: Keep.
+? Depositing 100 dollars of cash into checking changes M1 by | nothing at first | +100 | −100 | +1,000 :: Form.
+! Which is in M2 but not in M1? | Small certificates of deposit | Cash | Checking deposits | Coins :: Time deposits.
+! Barter is hard because it needs | a double coincidence of wants | banks | gold | taxes :: Both.
+! The dollar is accepted mainly because of | law and trust | gold backing | its paper | its color :: Fiat.
+#
+^ I can explain banks and money creation.
+- **Balance sheet (T-account)**: assets (reserves, loans, bonds) = liabilities (deposits) + equity. **Required** + **excess** reserves.
+- **Money multiplier** = 1 ÷ reserve ratio; largest new money = excess reserves × multiplier. Less if banks hold extra or people keep cash.
+- One bank can lend only its **excess reserves**.
+- A cash deposit is already money, so subtract it when asked for the change in the money supply; but if the central bank buys bonds, the whole amount is new. The U.S. requirement has been zero since 2020, but the exam still uses the model.
+> Deposit 1,000, ratio 10% => new loans up to **9,000**
+~ reserve requirement = share of deposits a bank must keep
+~ excess reserves = reserves above the required amount
+?n The reserve ratio is 20%. What is the money multiplier? | 5 |  | 0 :: 1 ÷ 0.2 = 5
+?n A bank has deposits of 500 and reserves of 80; the ratio is 10%. What are its excess reserves? | 30 |  | 0 :: 80 − 500 × 0.1 = 30
+!n Someone deposits 200 dollars of cash and the ratio is 25%. How much can this one bank lend at once? | 150 | dollars | 0 :: 200 − 200 × 0.25 = 150
+!n The central bank buys 10 million of bonds from banks; the ratio is 10%. By how many millions can the money supply rise at most? | 100 | million | 0 :: 10 ÷ 0.1 = 100
+! Money creation is smaller when | banks keep more excess reserves | people deposit all cash | the ratio falls | loans rise :: Leak.
+#
+^ I can explain monetary policy and the money market.
+- **Money market**: demand slopes down with nominal interest; supply vertical. **Limited reserves**: open-market **buy bonds** → more reserves → lower rate; discount rate; required ratio.
+- **Ample reserves** (Fed now): **interest on reserves** and other **administered rates** steer the **policy rate**.
+- **Expansionary**: lower rates → more I and C → AD right. **Contractionary**: raise rates.
+- Follow the chain in full on the exam: tool, interest rate, investment, AD, output, price level, employment. Skipping a link loses points. Under ample reserves small changes in reserves do not move the rate.
+> Fight inflation with ample reserves => **raise** interest on reserves
+~ open-market operation = the central bank buying or selling government bonds
+~ policy rate = the interest rate a central bank targets
+? With limited reserves, to lower interest rates the Fed should | buy bonds | sell bonds | raise the discount rate | raise required reserves :: Add money.
+? Higher real GDP shifts the demand for money | right, raising interest | left | not at all | down :: More purchases.
+! Raising the policy rate tends to | lower investment and AD | raise AD | lower unemployment | raise inflation :: Cool.
+! In an ample reserves system the main tool is | interest on reserves | the reserve ratio | taxes | government spending :: Administered.
+! In a recession the correct monetary policy is | expansionary: lower rates | contractionary | tax cuts | none allowed :: Boost.
+#
+^ I can use the loanable funds market.
+- **Demand**: borrowers (firms, government). **Supply**: savers, plus **capital inflow**. Price: **real interest rate**.
+- **National saving** = public + private. Open economy: investment = national saving + capital inflow.
+- **Government deficit** → demand right (or supply left) → real rate up. More saving → supply right → rate down.
+- Do not mix this up with the money market: that one uses the nominal rate and a vertical supply set by the central bank. Label the axes before you shift a curve.
+> Government borrows more => real rate **rises**
+~ loanable funds = money available for borrowing
+~ national saving = private saving plus public saving
+? People save more for old age. The real interest rate | falls | rises | stays | doubles :: Supply right.
+? Firms grow hopeful and plan new factories. In the loanable funds market | demand shifts right | supply right | supply left | demand left :: Invest.
+! The vertical axis of the loanable funds graph shows the | real interest rate | nominal rate | price level | exchange rate :: Real.
+!n Private saving is 400 and the government runs a deficit of 150. What is national saving? | 250 |  | 0 :: 400 − 150 = 250
+! A drop in the real interest rate should lead to | more investment | less investment | less building | a higher deficit always :: Cheaper.
+@ap AP Macroeconomics > Unit 5, Long-run consequences of policy | What today's choices do to prices, debt and growth in time.
+#
+^ I can combine fiscal and monetary policy.
+- **Both expansionary**: output and prices up; **interest rate uncertain**. **Both contractionary**: output and prices down; interest uncertain.
+- **Fiscal expansion**: interest **up**. **Monetary expansion**: interest **down**. **Mixed** policy: interest clear, output uncertain.
+- Choose to close the gap.
+- Work each policy alone on two rows, then compare columns. Whatever agrees is certain; whatever conflicts is uncertain unless you are told the size.
+> Raise G + sell bonds => interest rate **rises**, output uncertain
+~ policy mix = using fiscal and monetary policy together
+~ indeterminate = can't be known without sizes
+? Tax cuts together with bond buying by the central bank make | output rise, interest uncertain | output fall | interest surely rise | prices fall :: Both expand.
+? Which pair fights inflation? | Higher taxes and higher policy rate | Lower taxes and lower rate | More G and bond buying | Lower rate and more transfers :: Contract both.
+! Higher taxes combined with a lower policy rate leave ___ certain to fall. | interest rates | output | prices | employment :: Both push down.
+! In a recessionary gap a fitting mix is | more spending and lower rates | higher taxes and rates | less G and higher rates | none :: Expand.
+! Fiscal expansion alone tends to raise interest rates because | the government borrows more | money grows | people save more | banks lend free :: Funds.
+#
+^ I can use the Phillips curve.
+- **SRPC**: slopes down: lower unemployment ↔ higher inflation. **LRPC**: vertical at the **natural rate**.
+- **AD shifts** → move **along** SRPC. **SRAS shifts** → SRPC shifts the **opposite** way: SRAS left → SRPC **right** (up).
+- **Expected inflation** up → SRPC right.
+- Think of it as the AD–AS graph seen in a mirror: output becomes unemployment and price level becomes inflation. Full employment is always where the two Phillips curves cross.
+> AD rises => up and left **along** SRPC
+~ short-run Phillips curve = trade-off between inflation and unemployment
+~ long-run Phillips curve = vertical line at the natural rate of unemployment
+? A recession caused by falling AD moves the economy | down and right along SRPC | up and left | to a new SRPC at right | along LRPC :: Less inflation, more unemployment.
+? An oil price jump shifts the SRPC | right | left | not at all | vertical :: Stagflation.
+! A point to the left of the LRPC shows | an inflationary gap | a recession | full employment | deflation always :: Low unemployment.
+! In the long run there is | no trade-off between inflation and unemployment | a strong one | zero unemployment | zero inflation :: Vertical.
+! If job matching improves so the natural rate falls, the LRPC shifts | left | right | up | not at all :: Lower rate.
+#
+^ I can explain money growth and inflation.
+- **Quantity equation**: **M × V = P × Y**. If V steady and Y at full employment, money growth → **inflation**.
+- Long run: money is **neutral**: changes prices, not real output. **Hyperinflation** comes from printing to pay deficits.
+- Short run: it can raise output.
+- In rates of growth, money + velocity = inflation + real output growth. To keep prices stable, money should grow only as fast as real output.
+> M up 6%, Y up 2%, V fixed => inflation **4%**
+~ velocity = the average number of times a dollar is spent in a year
+~ neutrality of money = in the long run money affects only prices
+?n M = 500, V = 4, Y = 1,000. What is P? | 2 |  | 0 :: 500 × 4 ÷ 1000 = 2
+?n Money grows 9%, velocity is steady and real output grows 3%. What is inflation in percent? | 6 | % | 0 :: 9 − 3 = 6
+! Hyperinflation usually starts when governments | print money to pay for spending | raise taxes | sell bonds abroad | cut spending :: M.
+! In the long run doubling the money supply will | double the price level | double real GDP | halve prices | cut unemployment :: Neutral.
+! Velocity measures how | often money is spent | fast prices rise | banks lend | fast trade grows :: Turnover.
+#
+^ I can explain deficits and crowding out.
+- **Deficit**: spending − taxes in one year. **Debt**: all past deficits minus surpluses.
+- **Crowding out**: government borrows → real interest up → private **investment** falls → less capital → **slower growth**.
+- Interest on the debt uses future taxes.
+- Crowding out is weakest in a deep recession, when few firms want to borrow, and strongest near full employment. It explains why the full multiplier effect is not reached in practice.
+> A government borrows heavily near full employment. What happens to private investment? => Interest rates rise and investment **falls**
+~ crowding out = government borrowing reduces private investment
+~ national debt = the total the government owes
+?n A government collects 3,200 and spends 3,650. What is the deficit? | 450 |  | 0 :: 3650 − 3200 = 450
+? In the long run crowding out causes | a lower rate of capital growth | more capital | lower interest | higher saving :: Less I.
+! Each year's deficit | adds to the debt | equals the debt | lowers the debt | is paid by firms :: Accumulate.
+! Crowding out reduces the effect of | expansionary fiscal policy | monetary expansion | free trade | automatic saving :: Offset.
+! Which would reduce the size of the debt? | A budget surplus | A smaller deficit | Lower taxes | More bonds :: Pay back.
+#
+^ I can explain economic growth.
+- **Growth** = rise in **real GDP per person**; outward PPC, LRAS right.
+- **Sources**: **physical capital**, **human capital** (education), **technology**, natural resources, sound institutions. **Productivity** = output ÷ labor.
+- **Policies**: schools, roads, research, saving and investment incentives. **Aggregate production function**: diminishing returns to capital.
+- Extra spending can close a gap but cannot by itself raise capacity. Ask of any policy: does it add to capital, skills or technology? If not, it affects only the short run.
+> Tax credit for research => LRAS **right**
+~ human capital = the skills and health of workers
+~ productivity = output per worker or per hour
+?n Real GDP is 9,000 and the population 300. What is real GDP per person? | 30 |  | 0 :: 9000 ÷ 300 = 30
+? Which policy most likely raises long-run growth? | More money for education | Higher transfers for one month | Printing money | Import bans :: Human capital.
+! Growth is shown by | an outward shift of the PPC | movement along AD | a point inside the PPC | a higher price level :: Capacity.
+! Adding more machines per worker without new technology gives | smaller and smaller gains | endless gains | none | falling output at once :: Diminishing.
+! Output per person falls if population grows | faster than real GDP | slower | not at all | equal to prices :: Ratio.
+@ap AP Macroeconomics > Unit 6, Open economy | Trade, currency and money crossing borders.
+#
+^ I can explain the balance of payments.
+- **Current account (CA)**: trade in goods and services, investment income, transfers. **Capital and financial account (CFA)**: buying and selling of **assets**.
+- **CA + CFA = 0**: a current account deficit is matched by a financial inflow.
+- **Credits** bring money in, **debits** send it out.
+- A country that buys more goods than it sells must pay with assets or loans from abroad. So a trade deficit and foreign investment in the country are two sides of the same fact.
+> CA = −120 => CFA = **+120**
+~ current account = record of trade, income and transfers with other countries
+~ financial account = record of asset purchases across borders
+?n The financial account shows an inflow of 75. What is the current account balance? | -75 |  | 0 :: 0 − 75 = -75
+? A German buys a U.S. bond. In the U.S. this is recorded in the | financial account as a credit | current account | trade balance | budget :: Asset inflow.
+! Which goes in the current account? | Exports of wheat | Buying a foreign factory | Selling shares abroad | Foreign loans :: Goods.
+!n Exports are 300, imports 360, and income and transfers from abroad are +20. What is the current account? | -40 |  | 0 :: 300 − 360 + 20 = -40
+! Money a worker sends home to family abroad counts as | a transfer in the current account | a financial asset | an export | saving :: Transfer.
+#
+^ I can explain exchange rates.
+- **Exchange rate**: price of one currency in another. **Appreciate**: buys more foreign money; **depreciate**: buys less.
+- Invert to change view: 1 dollar = 0.8 euro → 1 euro = **1.25** dollars.
+- **Stronger currency**: imports cheaper, exports dearer → **net exports fall**.
+- If one currency rises against another, the other must fall. To find a foreign price at home, multiply by the home price of the foreign currency, and check that the units cancel.
+> Dollar rises vs. yen => Japanese cars **cheaper** for Americans
+~ appreciation = a currency becomes worth more in another currency
+~ depreciation = a currency becomes worth less in another currency
+?n 1 dollar = 20 pesos. What does a 500-peso shirt cost in dollars? | 25 | dollars | 0 :: 500 ÷ 20 = 25
+?n 1 dollar buys 0.5 pound. How many dollars does 1 pound cost? | 2 | dollars | 0 :: 1 ÷ 0.5 = 2
+! If the euro goes from 1.10 to 1.30 dollars, the dollar has | depreciated | appreciated | not changed | been fixed :: Costs more.
+! A weaker dollar tends to | raise U.S. exports | lower exports | lower import prices | end tourism to the U.S. :: Cheaper.
+! Who gains when the dollar appreciates? | Americans traveling abroad | U.S. exporters | Foreign tourists to the U.S. | U.S. farmers selling abroad :: Buy more.
+#
+^ I can use the foreign exchange market.
+- **Demand for dollars**: foreigners who want U.S. goods, services, assets. **Supply of dollars**: Americans who want foreign ones.
+- **Shifts**: tastes, relative **income**, relative **price level**, relative **interest rates**.
+- Higher U.S. income → more imports → supply of dollars up → dollar **depreciates**. Higher U.S. real interest → demand up → **appreciates**.
+- For each event ask one question: who now wants which currency? Label the vertical axis as the other currency per dollar, and the horizontal as quantity of dollars.
+> U.S. inflation higher than Europe's => dollar **depreciates**
+~ foreign exchange market = where currencies are traded
+~ relative price level = one country's prices compared with another's
+? Europeans crave U.S. films and phones. The demand for dollars | rises | falls | stays | becomes supply :: Buy.
+? U.S. real interest rates rise relative to Japan's. The dollar | appreciates | depreciates | stays | is fixed :: Investors.
+! When Americans travel more to Mexico | the supply of dollars rises | the demand for dollars rises | pesos lose value | nothing changes :: Need pesos.
+! To push up its currency's value a central bank might | buy its own currency | sell it | lower interest rates | print more :: Demand.
+! A shift caused by faster U.S. income growth makes the dollar fall as | imports rise | exports rise | saving rises | prices drop :: Supply.
+#
+^ I can link policy, net exports and capital flows.
+- **Capital flows** to the higher **real interest rate**. Inflow → currency up → **net exports down**.
+- **Expansionary fiscal**: rate up → capital in → appreciation → Xₙ down. **Expansionary monetary**: rate down → capital out → depreciation → Xₙ **up**.
+- **Tariffs, quotas** cut imports and raise home prices.
+- This adds a second reason why fiscal expansion is weakened: besides crowding out investment, it can crowd out exports. Monetary policy, by contrast, is helped by its effect on trade.
+> Fed raises rates => dollar up, exports **down**
+~ capital inflow = foreign money coming in to buy assets
+~ tariff = a tax on imports
+? A U.S. deficit raises real interest rates. Financial capital then | flows into the U.S. | flows out | stops | turns to gold :: Return.
+? Expansionary monetary policy affects net exports by | raising them through depreciation | lowering them | no effect | raising tariffs :: Weaker.
+! Capital inflow shifts the supply of loanable funds | right | left | not at all | vertical :: More funds.
+! A tariff on steel will | raise its price at home | lower it | raise imports | help steel buyers :: Protect.
+! If Canada's real interest rate falls relative to others, the Canadian dollar will | depreciate | appreciate | stay | be worth zero :: Outflow.
+@ap AP Microeconomics > Unit 1, Basic concepts in micro | Choice, trade and thinking at the margin.
+#
+^ I can explain scarcity and economic systems.
+- **Scarcity** forces choice. **Factors**: land, labor, capital, entrepreneurship; paid rent, wages, interest, profit.
+- **Command**: government decides; **market**: prices and private owners decide; **mixed**: both.
+- **Incentives** and **property rights** make markets work.
+- In a market system nobody plans the total amount of bread, yet shops are stocked because profit draws sellers toward what buyers want. Command systems can fix quantities but often lack that information.
+> Government sets output of shoes => **command**
+~ market economy = one where prices and private choices guide production
+~ property rights = the legal right to own and use something
+? The payment to entrepreneurs is | profit | rent | wages | interest :: Risk.
+? Without property rights people have less | incentive to invest | land | scarcity | need :: Own.
+! In a market economy *what to produce* is decided mostly by | buyers' and sellers' choices | planners | tradition | armies :: Prices.
+! A factory building is | capital | land | labor | money :: Made.
+! Scarcity means that every choice has | an opportunity cost | a tax | a profit | a shortage :: Trade-off.
+#
+^ I can use production possibilities.
+- **On** = efficient; **inside** = waste; **outside** = unattainable.
+- **Opportunity cost** = loss ÷ gain. Bowed out: **increasing** cost; straight: constant.
+- Shift: resources, technology; may move one axis only.
+- **Productive efficiency** means any point on the curve. **Allocative efficiency** means the one point that gives people the mix they value most, so not every point on the curve is equally good.
+> Give up 12 to gain 4 => **3 each**
+~ productive efficiency = making goods at least cost, with nothing wasted
+~ allocative efficiency = making the mix that people value most
+?n Moving from A (0 tanks, 60 trucks) to B (10 tanks, 40 trucks): what does each tank cost in trucks? | 2 | trucks | 0 :: (60 − 40) ÷ (10 − 0) = 2
+? New oven technology affects only bread. The curve | stretches along the bread axis | shifts equally | moves inward | stays :: One good.
+! A straight-line PPC means that resources are | equally good for both goods | specialized | wasted | free :: Constant.
+! A flood that destroys factories makes the curve | shift inward | shift outward | bow more | vanish :: Less.
+! Allocative efficiency depends on | what society wants | the highest point | least labor | straight lines :: MB = MC.
+#
+^ I can use comparative advantage.
+- **Output** problem: other ÷ this. **Input** problem: this ÷ other. Lower cost = comparative advantage.
+- **Terms of trade** between both costs.
+- Gains: after specializing and trading, each can have more.
+- To prove gains, compare consumption before and after with real numbers. Even a country that is worse at everything gains, because its opportunity cost is lower in something.
+> X: 8 fish or 4 rice; Y: 6 fish or 6 rice => 1 rice costs 2 vs. 1 fish: **Y makes rice**
+~ absolute advantage = making more with the same resources
+~ specialization = producing one thing and trading for others
+?n Country P makes 30 phones or 10 cars. What does a car cost in phones? | 3 | phones | 0 :: 30 ÷ 10 = 3
+? P's car costs 3 phones and Q's costs 5. Who should make cars? | P | Q | both | neither :: Lower.
+! Acceptable terms for 1 car in that case lie | between 3 and 5 phones | above 5 | below 3 | at exactly 8 :: Both gain.
+!n A shirt takes 2 hours and a hat 4 hours. What does a hat cost in shirts? | 2 | shirts | 0 :: 4 ÷ 2 = 2
+! If two countries have the same opportunity costs, trade brings | no gain | large gain | harm to one | absolute advantage :: Equal.
+#
+^ I can use marginal analysis.
+- **Marginal**: one more. Do more as long as **MB ≥ MC**; best where **MB = MC**.
+- **Total net benefit** = TB − TC. Ignore **sunk costs**.
+- **Explicit + implicit** costs = **economic cost**.
+- Look at the next unit, not the average or the total. If the fourth hour of study adds 5 points and costs 7 points of value in sleep, stop at three, although the total is still positive.
+> MB 20, 14, 9; MC 10 each => buy **2**
+~ marginal benefit = the gain from one more unit
+~ sunk cost = money already spent that can't be recovered
+?n Total benefit is 0, 18, 32, 42, 48 for 0 to 4 units, and each costs 11. What number is best? | 2 | units | 0 :: 1 + 1 = 2
+? You paid for a gym but are ill. The fee is | a sunk cost | a marginal cost | a benefit | implicit :: Ignore.
+! If MB is greater than MC you should | do more | do less | stop | ignore it :: Gain.
+!n Total cost of 7 units is 90 and of 8 units is 104. What is the marginal cost of the 8th? | 14 |  | 0 :: 104 − 90 = 14
+! Rational choice means | comparing marginal benefit and cost | following friends | spending all | always buying cheap :: Margin.
+#
+^ I can explain consumer choice.
+- **Utility** = satisfaction. **Diminishing marginal utility**: each extra unit adds less.
+- **Best bundle**: **MUₓ ÷ Pₓ = MUᵧ ÷ Pᵧ**, with all income spent. If one ratio is higher, buy more of it.
+- Budget limits choice.
+- Spend one dollar at a time where it gives most. Buying more of a good lowers its marginal utility until the ratios match, and this explains why a demand curve slopes down.
+> MU 30, P 5 vs. MU 40, P 8 => 6 > 5: buy the **first**
+~ marginal utility = added satisfaction from one more unit
+~ budget constraint = the bundles you can afford
+?n Marginal utility is 24 and the price is 4. What is the utility per dollar? | 6 |  | 0 :: 24 ÷ 4 = 6
+? MU/P is 5 for apples and 8 for nuts. You should | buy more nuts and fewer apples | buy more apples | stop | spend less :: Shift.
+! The third slice of pizza gives less pleasure than the second. This is | diminishing marginal utility | rising cost | a sunk cost | elasticity :: Law.
+! Total utility is greatest when marginal utility is | zero | highest | negative | one :: Peak.
+!n Tacos cost 3 and juice 2; MU of the last juice is 10. What must the last taco's MU be for the best choice? | 15 |  | 0 :: 10 ÷ 2 × 3 = 15
+@ap AP Microeconomics > Unit 2, Supply and demand | How prices form, respond and are changed by policy.
+#
+^ I can explain demand and supply.
+- **Law of demand**: price up, quantity down: **substitution** and **income** effects. **Law of supply**: price up, quantity up.
+- **Shifters** of demand: tastes, income, substitutes, complements, number, expectations. Of supply: inputs, technology, taxes and subsidies, number, expectations.
+- **Price of the good itself** never shifts its own curve.
+- *Demand* is the whole curve; *quantity demanded* is one point on it. Using these words exactly is worth points in the free-response section.
+> Bun price falls => hot dog demand **right**
+~ complement = a good used together with another
+~ income effect = a price change alters what your income can buy
+? A tax on makers of soda shifts | supply left | demand left | supply right | nothing :: Cost.
+? If people expect car prices to rise next month, demand today | rises | falls | stays | is zero :: Now.
+! A fall in the price of tea leads to | more tea demanded along the curve | a shift right in tea demand | less tea bought | higher supply :: Movement.
+! The price of peanut butter rises. The demand for jelly | falls | rises | stays | doubles :: Complement.
+! A subsidy to solar panel makers | shifts supply right | shifts demand left | raises price | cuts output :: Lower cost.
+#
+^ I can calculate elasticity.
+- **Price elasticity of demand** = %ΔQ ÷ %ΔP. >1 elastic, <1 inelastic, =1 unit. **Total revenue test**: elastic: P up → TR **down**; inelastic: P up → TR **up**.
+- **Income**: + normal, − inferior. **Cross-price**: + substitutes, − complements. **Supply**: more elastic with time.
+- **More elastic**: many substitutes, luxury, large share of income, more time.
+- On a straight demand curve the upper part is elastic and the lower part inelastic, so elasticity is not the same as slope. Total revenue is greatest at unit elasticity.
+> P +10%, Q −25% => **2.5**, elastic
+~ price elasticity of demand = how strongly quantity responds to price
+~ inelastic = quantity changes by a smaller percent than price
+?n Price rises 20% and quantity falls 10%. What is the elasticity (absolute value)? | 0.5 |  | 0 :: 10 ÷ 20 = 0.5
+?n Income rises 5% and purchases of steak rise 15%. What is the income elasticity? | 3 |  | 0 :: 15 ÷ 5 = 3
+! A firm raises its price and total revenue falls. Demand is | elastic | inelastic | unit elastic | perfectly inelastic :: Test.
+! Cross-price elasticity of −1.2 shows that the goods are | complements | substitutes | unrelated | inferior :: Negative.
+! Which has the least elastic demand? | Insulin | One brand of cereal | Cruises | Movies :: Need.
+#
+^ I can use equilibrium and surplus.
+- **Consumer surplus**: willing − paid (below demand, above price). **Producer surplus**: price − cost (above supply). Triangle = ½ × base × height.
+- **Equilibrium** gives the largest **total surplus**; other quantities cause **deadweight loss**.
+- Shifts: price and quantity change; double shift: one unclear.
+- Surplus measures the gain from trade. Someone who would pay 12 but pays 8 gains 4, and adding this for every buyer gives the triangle on the graph.
+> Demand starts at 20, P = 8, Q = 6 => CS = ½ × 12 × 6 = **36**
+~ consumer surplus = what buyers gain by paying less than they would
+~ deadweight loss = lost gains from trade
+?n Supply starts at 2, equilibrium price is 10 and quantity 5. What is producer surplus? | 20 |  | 0 :: 0.5 × (10 − 2) × 5 = 20
+?n You would pay 45 dollars and pay 30. What is your surplus? | 15 | dollars | 0 :: 45 − 30 = 15
+! At the competitive equilibrium total surplus is | greatest | zero | equal to tax | smallest :: Efficient.
+! When supply falls, consumer surplus | falls | rises | stays | doubles :: Higher price.
+! Demand and supply both increase. What is certain? | Quantity rises | Price rises | Price falls | Quantity falls :: Agree.
+#
+^ I can explain government intervention.
+- **Price ceiling** below equilibrium → **shortage** (rent control). **Price floor** above → **surplus** (minimum wage).
+- **Excise tax**: wedge between buyer and seller price; revenue = tax × quantity; **deadweight loss**. **Incidence**: the side that is **less elastic** pays more.
+- **Subsidy** raises quantity; **quota** limits it.
+- A ceiling above the market price or a floor below it has no effect. It does not matter who sends the tax money in; the share each pays depends only on elasticities.
+> Tax 3; buyers' price up 2 => sellers bear **1**
+~ price ceiling = a legal maximum price
+~ tax incidence = how the burden of a tax is shared
+?n After a 4-dollar tax, 50 units are sold. How much revenue is raised? | 200 | dollars | 0 :: 4 × 50 = 200
+?n At a price floor of 12, quantity demanded is 30 and supplied is 70. How large is the surplus? | 40 | units | 0 :: 70 − 30 = 40
+! Rent control below equilibrium causes | a shortage of apartments | a surplus | lower demand | new building :: Ceiling.
+! A tax on cigarettes, whose demand is inelastic, is paid mostly by | buyers | sellers | the government | nobody :: Can't avoid.
+!n A tax of 6 cuts quantity from 100 to 80 with straight lines. What is the deadweight loss? | 60 |  | 0 :: 0.5 × 6 × (100 − 80) = 60
+#
+^ I can explain international trade in micro.
+- **World price** below home price → **imports**; above → **exports**. Trade raises total surplus but some lose.
+- **Tariff**: price up; consumers lose, producers gain, government revenue = tariff × imports, **two deadweight triangles**. **Quota**: like it but no revenue to government.
+- Winners could pay losers and still gain.
+- Read quantities at the price paid: imports are the gap between what buyers want and what home producers supply. After a tariff both ends of that gap move inward.
+> World 5, tariff 2 => home price **7**
+~ tariff = a tax on imported goods
+~ quota = a limit on the amount imported
+?n At the world price demand is 90 and home supply 30. How many are imported? | 60 | units | 0 :: 90 − 30 = 60
+?n A 2-dollar tariff cuts imports to 40 units. How much revenue does it raise? | 80 | dollars | 0 :: 2 × 40 = 80
+! Opening to imports helps | consumers | domestic producers | all equally | nobody :: Lower price.
+! A tariff reduces total surplus because of | deadweight loss | government revenue | higher producer surplus | more imports :: Lost trades.
+! If the world price is above the domestic price, the country will | export | import | stop trade | set a quota :: Sell.
+@ap AP Microeconomics > Unit 3, Production and perfect competition | Costs, output and firms without market power.
+#
+^ I can use the production function.
+- **Short run**: one input fixed. **Marginal product** = ΔTP ÷ ΔL; **average** = TP ÷ L.
+- **Diminishing marginal returns**: with capital fixed, each added worker adds less in the end. TP rises while MP > 0, peaks at MP = 0.
+- **MP above AP** pulls AP up.
+- Returns diminish because workers must share the same machines and space, not because the later ones are worse. This single fact gives the short-run cost curves their shape.
+> TP 10, 24, 34, 40 => MP 10, **14**, 10, 6: diminishing after 2nd
+~ marginal product = extra output from one more unit of input
+~ short run = time when at least one input can't change
+?n Four workers make 52 units and five make 60. What is the marginal product of the fifth? | 8 | units | 0 :: 60 − 52 = 8
+?n Total product is 96 with 6 workers. What is the average product? | 16 | units | 0 :: 96 ÷ 6 = 16
+! Diminishing returns begin when | marginal product starts to fall | total product falls | average product is zero | workers quit :: MP down.
+! When marginal product is negative, total product | falls | rises | is constant | is zero :: Too crowded.
+! If MP is greater than AP, AP is | rising | falling | constant | negative :: Pull.
+#
+^ I can use short-run costs.
+- **TC = FC + VC**. **AFC, AVC, ATC** (÷ Q); **MC** = ΔTC ÷ ΔQ. MC cuts AVC and ATC at their **lowest** points.
+- **AFC** always falls; ATC − AVC = AFC.
+- **MC** mirrors MP: MP rises → MC falls. Fixed cost change does not shift MC.
+- Learn to sketch: a check-shaped MC, U-shaped AVC and ATC that draw closer together as output grows. A per-unit tax shifts MC, AVC and ATC, while a lump-sum tax shifts only ATC and AFC.
+> FC 50, VC 70, Q 10 => ATC **12**
+~ fixed cost = cost that does not change with output
+~ marginal cost = the added cost of one more unit
+?n Total cost is 200 at 10 units and 215 at 11. What is the marginal cost? | 15 |  | 0 :: 215 − 200 = 15
+?n ATC is 9 and AVC is 6 at 40 units. What is total fixed cost? | 120 |  | 0 :: (9 − 6) × 40 = 120
+! The marginal cost curve crosses ATC | at ATC's minimum | at its maximum | never | at zero :: Pull.
+! A rise in rent, a fixed cost, shifts | ATC but not MC | MC only | AVC | both MC and AVC :: Fixed.
+! When marginal product is falling, marginal cost is | rising | falling | zero | constant :: Mirror.
+#
+^ I can use long-run costs.
+- **Long run**: all inputs change; no fixed cost. **LRATC** joins best short-run curves.
+- **Economies of scale** (falls): specialization, bulk buying. **Constant**; **diseconomies** (rises): hard to manage.
+- **Returns to scale**: double inputs → output more than doubles = increasing. **Minimum efficient scale**.
+- Do not confuse this with diminishing returns: that is a short-run idea with a fixed input, while scale is about changing every input together.
+> Inputs ×2, output ×3 => **increasing** returns
+~ economies of scale = average cost falls as the firm grows
+~ minimum efficient scale = smallest output at which long-run average cost is lowest
+? Doubling all inputs doubles output. This shows | constant returns to scale | increasing | decreasing | diminishing marginal returns :: Equal.
+? Diseconomies of scale come mainly from | difficulty in managing a huge firm | cheap bulk buying | specialization | new machines :: Coordination.
+! In the long run a firm has no | fixed costs | variable costs | revenue | competitors :: All vary.
+! An industry with very large economies of scale will likely have | few firms | many | none | only small ones :: Big.
+! LRATC slopes down where there are | economies of scale | diseconomies | constant returns | losses :: Falling.
+#
+^ I can maximize profit.
+- **Produce where MR = MC**. **Profit** = (P − ATC) × Q. **Accounting** profit = TR − explicit; **economic** = TR − explicit − implicit. **Normal** profit: economic zero.
+- **Short-run shut down** if **P < AVC**. Leave in the long run if P < ATC.
+- Fixed cost doesn't matter for shutdown.
+- A firm that loses money may still be right to open, as long as price covers average variable cost, because it must pay the fixed cost either way. Compare the loss with fixed cost.
+> P 8, AVC 6, ATC 10 => **keep producing**, loss 2 each
+~ economic profit = revenue minus explicit and implicit costs
+~ shutdown point = the lowest AVC
+?n Revenue is 150,000, explicit costs 90,000 and implicit costs 45,000. What is economic profit? | 15000 |  | 0 :: 150000 − 90000 − 45000 = 15000
+?n P = 12, ATC = 9, Q = 200. What is the profit? | 600 |  | 0 :: (12 − 9) × 200 = 600
+! In the short run a firm should shut down when | price is below AVC | price is below ATC | profit is zero | MR = MC :: Variable.
+! If MR is greater than MC, the firm should | produce more | produce less | shut down | raise fixed cost :: Gain.
+! Zero economic profit means owners | earn as much as in their next best choice | lose money | earn nothing | must exit :: Normal.
+#
+^ I can analyze perfect competition.
+- **Many** firms, **identical** product, free entry, full information: **price takers**. Firm's demand: **horizontal: P = MR = D = AR**.
+- **Short run**: profit, loss or break even. **Long run**: entry or exit → **P = MC = minimum ATC**, zero economic profit.
+- **Efficient**: allocative (P = MC) and productive (min ATC). Firm's supply = MC above AVC.
+- Draw market and firm graphs side by side with the same price. Profits attract firms, market supply shifts right, price falls, and each firm makes less until profit is zero. Constant-cost industry: long-run supply is flat.
+> Demand rises => profit → entry → price back => **zero** profit
+~ price taker = a firm that must accept the market price
+~ allocative efficiency = price equals marginal cost
+? In the long run firms in perfect competition earn | zero economic profit | large profits | losses | zero accounting profit :: Entry.
+? If firms are losing money, over time market supply | shifts left and price rises | shifts right | stays | becomes flat :: Exit.
+! The demand curve facing one wheat farmer is | horizontal | downward sloping | vertical | upward :: Price taker.
+! Productive efficiency occurs at | minimum ATC | maximum profit | P above MC | minimum AVC :: Lowest cost.
+! A perfectly competitive firm's short-run supply curve is its | MC above AVC | ATC | demand curve | MR :: Rule.
+@ap AP Microeconomics > Unit 4, Imperfect competition | Firms that can choose their price.
+#
+^ I can analyze monopoly.
+- **One seller**, **barriers** (patents, control of resources, scale). Demand slopes down, so **MR < P**. Produce where **MR = MC**, price from **demand** curve.
+- **P > MC**: too little output, **deadweight loss**; long-run profit possible. Works in the **elastic** part.
+- **Natural monopoly**: ATC falls over the whole market.
+- MR lies below demand because a lower price must be given on every unit, not only the last. For the graph: find MR = MC, go down for quantity, up to demand for price, then to ATC for profit.
+> MR = MC at Q 40, D gives P 15, ATC 11 => profit **160**
+~ monopoly = a market with one seller and no close substitutes
+~ natural monopoly = one firm can serve the market at lowest cost
+?n A firm sells 4 units at 10, or 5 units at 9. What is the marginal revenue of the 5th? | 5 |  | 0 :: 5 × 9 − 4 × 10 = 5
+? Compared with perfect competition, a monopoly charges | a higher price and makes less | a lower price | the same | P = MC :: Power.
+! A monopolist's price is found on the | demand curve above MR = MC | MR curve | MC curve | ATC curve :: Up.
+! A government patent gives | a legal barrier to entry | a subsidy | a price ceiling | free entry :: Barrier.
+! A monopoly is inefficient as | price is greater than marginal cost | profit is zero | it sells too much | ATC is lowest :: DWL.
+#
+^ I can explain price discrimination.
+- **Charge different prices** for the same good, not due to cost. Needs: **market power**, ability to **separate** buyers, **no resale**.
+- **Perfect**: each pays the most they would: MR = D, output efficient (P = MC for last unit), **consumer surplus = 0**.
+- Real cases: student tickets, airlines. Higher price to the **inelastic** group.
+- Perfect price discrimination removes deadweight loss but gives all the gain to the seller. So it is efficient, though many call it unfair. Efficiency and fairness are different questions.
+> Student 8, adult 14 => adults are **less elastic**
+~ price discrimination = different prices for the same product by willingness to pay
+~ resale = buying cheaply and selling to others
+? A firm cannot price discriminate if buyers can | resell the good | pay cash | be students | wait :: Arbitrage.
+? Under perfect price discrimination consumer surplus is | zero | greatest | equal to profit | negative :: All taken.
+! Which group should pay more? | The one with less elastic demand | The more elastic | The larger | The younger :: Fewer options.
+! Compared with a single-price monopoly, a perfectly discriminating one makes | more output | less | the same | none :: MR = D.
+! Which is price discrimination? | Lower fares for early booking | Higher price for a larger size | A tax | Shipping cost to far places :: Same seat.
+#
+^ I can analyze monopolistic competition.
+- **Many** firms, **differentiated** product, easy entry, advertising: restaurants, hair salons.
+- **Short run**: like monopoly: MR = MC. **Long run**: entry shifts each firm's demand left → **zero economic profit**, demand **tangent** to ATC.
+- **Excess capacity**: not at minimum ATC; P > MC.
+- The inefficiency is the cost of variety. When drawing the long run, make the demand curve just touch ATC directly above the point where MR meets MC.
+> New cafés open => each one's demand **left**
+~ product differentiation = making a product seem different from rivals'
+~ excess capacity = producing less than the lowest-cost output
+? In the long run a hair salon earns | zero economic profit | monopoly profit | a loss | infinite profit :: Entry.
+? Firms advertise to make demand for their product | larger and less elastic | smaller | perfectly elastic | horizontal :: Loyal.
+! Like a monopoly, such a firm has | a downward-sloping demand curve | no rivals | high barriers | P = MC :: Some power.
+! Excess capacity means output is | less than at minimum ATC | greater | at MC = P | zero :: Left.
+! If firms suffer losses, those that stay see demand | rise as others leave | fall | vanish | turn flat :: Exit.
+#
+^ I can use game theory for oligopoly.
+- **Few** large firms, high barriers, **interdependent**. **Collusion/cartel** acts like monopoly but tempts to cheat.
+- **Payoff matrix**: **dominant strategy** best whatever the rival does; **Nash equilibrium**: neither gains by changing alone. **Prisoner's dilemma**: both end worse than if they worked together.
+- Repeated games help cooperation.
+- To solve, hold the rival's choice fixed and circle your best payoff; repeat for each choice, then for the other player. A cell with both circled is a Nash equilibrium. Compare payoffs in the right order.
+> (High, High) = 10, 10; (Low, Low) = 6, 6; cheat gives 14, 2 => Nash **Low, Low**
+~ dominant strategy = best choice no matter what others do
+~ Nash equilibrium = no player can do better by changing alone
+? Cartels often break down because each member can gain by | cheating and selling more | raising its price | leaving the industry | telling buyers :: Temptation.
+? Firm A earns 50 or 30 (advertise or not) if B advertises, and 80 or 60 if B does not. A's dominant strategy is to | advertise | not advertise | copy B | shut down :: 50 > 30, 80 > 60.
+! The key feature of oligopoly is that firms | must consider rivals' reactions | are price takers | number thousands | sell for free :: Interdependent.
+! At a Nash equilibrium | no one wants to switch alone | total profit is highest | everyone cheats | prices are zero :: Stable.
+!n In that game B's choice is fixed as *advertise*. How much does A gain by advertising rather than not? | 20 |  | 0 :: 50 − 30 = 20
+@ap AP Microeconomics > Unit 5, Factor markets | How firms hire workers and other inputs.
+#
+^ I can explain derived demand.
+- Demand for labor is **derived** from demand for the product. **MRP** = MP × MR (= MP × P in competition). Slopes down from diminishing returns.
+- **MFC** (MRC): cost of one more worker. In a competitive labor market MFC = wage.
+- **MRP curve = labor demand**.
+- Firms and households trade places here: households supply labor and firms demand it. A worker is worth hiring because of what customers will pay for the extra output.
+> MP 6, price 5 => MRP **30**
+~ derived demand = demand for an input that comes from demand for the output
+~ marginal revenue product = extra revenue from one more worker
+?n The 4th worker adds 9 units that sell for 3 dollars each. What is the marginal revenue product? | 27 | dollars | 0 :: 9 × 3 = 27
+? If people buy more houses, demand for carpenters | rises | falls | stays | becomes supply :: Derived.
+! MRP falls as more workers are hired due to | diminishing marginal product | higher wages | lower taxes | unions :: MP.
+! In perfect competition for labor, one firm's labor supply curve is | horizontal at the wage | upward sloping | vertical | downward :: Wage taker.
+! Who are the suppliers in the factor market? | Households | Firms | Governments only | Banks :: Labor.
+#
+^ I can explain changes in labor demand and supply.
+- **Demand shifts**: **product price**, **productivity**, price of other inputs (substitutes, complements).
+- **Supply shifts**: number of workers, immigration, other wages, working conditions, training, tastes for leisure.
+- Wage change → along the curve.
+- Machines may lower demand for some jobs, as substitutes, and raise it for others, as complements. Always say which when explaining the effect of technology on wages.
+> Nurses must study 2 more years => supply **left**, wage **up**
+~ complementary resource = an input used together with another
+~ substitute resource = an input that can replace another
+? A higher price for wheat shifts demand for farm workers | right | left | not at all | vertical :: MRP.
+? More people train as electricians. Their wage | falls | rises | stays | doubles :: Supply right.
+! Robots that replace packers cause the demand for packers to | fall | rise | stay | become elastic only :: Substitute.
+! A dangerous job tends to pay more since | fewer people offer to do it | demand is low | it has a tax | MP is zero :: Compensating.
+! Better tools that raise each worker's output shift labor demand | right | left | down | nowhere :: Productivity.
+#
+^ I can make hiring decisions.
+- **Hire until MRP = MFC** (wage). If MRP > wage, hire more.
+- **Two inputs**: **least cost**: MPₗ ÷ Pₗ = MPₖ ÷ Pₖ. **Most profit**: both ratios MRP ÷ P = **1**.
+- Use dollars per dollar.
+- The least-cost rule tells how to make a given output cheaply; the profit rule also tells how much to make. If labor gives more output per dollar, use more labor and less capital until the ratios match.
+> MRP 40, 32, 24, 16; wage 24 => hire **3**
+~ least-cost rule = equal marginal product per dollar for all inputs
+~ wage taker = a firm that can hire any number at the market wage
+?n MRPs are 90, 75, 60, 45 and 30 and the wage is 50. How many workers are hired? | 3 | workers | 0 :: 1 + 1 + 1 = 3
+? MP per dollar is 4 for labor and 6 for capital. To cut cost, the firm should use | more capital and less labor | more labor | equal amounts | neither :: Higher.
+! If the wage is higher than MRP of the last worker, the firm should | hire fewer | hire more | raise the wage | do nothing :: Loss.
+!n Labor's MP is 20 and its price 10. Capital's price is 30. What MP of capital gives least cost? | 60 |  | 0 :: 20 ÷ 10 × 30 = 60
+! At the profit-maximizing mix, MRP ÷ price for each input equals | 1 | 0 | the wage | 10 :: Equal.
+#
+^ I can analyze monopsony.
+- **One large employer**: must raise pay for all to hire more, so **MFC > wage** and lies above supply.
+- Hire where **MRP = MFC**; pay from the **supply** curve: **lower wage, fewer workers** than competition.
+- A **minimum wage** set between can **raise both** wage and jobs.
+- It is the mirror image of monopoly. There, price comes from demand, above MR = MC; here, the wage comes from supply, below MRP = MFC. Drop down from the crossing point, not up.
+> 3 workers at 10, 4 at 11 => MFC of 4th = 44 − 30 = **14**
+~ monopsony = a market with one buyer of labor
+~ marginal factor cost = extra cost of hiring one more worker
+?n A firm hires 5 workers at 12 dollars or 6 at 13. What is the marginal factor cost of the sixth? | 18 | dollars | 0 :: 6 × 13 − 5 × 12 = 18
+? Compared with a competitive labor market, a monopsony pays | less and hires fewer | more and hires fewer | more and hires more | the same :: Power.
+! The monopsonist's wage is read from the | labor supply curve | MFC curve | MRP curve | product demand :: Down.
+! A suitable minimum wage in a monopsony can | raise employment | only cut jobs | have no effect | end demand :: Flat MFC.
+! An example close to monopsony is | a single mine in a remote town | taxi drivers in a city | wheat farms | cafés :: One employer.
+@ap AP Microeconomics > Unit 6, Market failure and government | When markets miss, and what policy can do.
+#
+^ I can judge efficiency.
+- **Socially optimal**: **MSB = MSC**. Competitive markets reach it if there are no outside effects, information is good and no one has power.
+- **Market failure**: too much or too little: **deadweight loss** points toward the best quantity.
+- **Causes**: externalities, public goods, market power, poor information.
+- Efficiency means the largest total gain, not the fairest result. Government action is justified on these grounds only if it brings quantity closer to the point where social benefit equals social cost.
+> Q market 100, Q best 80 => **overproduced**
+~ market failure = when a free market does not give the efficient amount
+~ marginal social cost = private cost plus cost to others
+? If MSB is greater than MSC at the market quantity, society wants | more | less | none | the same :: Add.
+? Deadweight loss triangles point toward the | socially best quantity | market quantity | origin | highest price :: Tip.
+! A perfectly competitive market with no externalities is | efficient | a failure | a monopoly | unfair by law :: MSB = MSC.
+! Which causes market failure? | Pollution | Many sellers | Free entry | Good information :: Externality.
+! Efficiency differs from equity, which is about | fairness | cost | speed | growth :: Share.
+#
+^ I can analyze externalities.
+- **Negative** (pollution): **MSC > MPC**; market makes **too much**. Fix: **per-unit tax** = external cost, permits, rules. **Positive** (vaccines, education): **MSB > MPB**; **too little**; fix: **subsidy** = external benefit.
+- **Coase**: with clear rights and low cost of talks, people can bargain.
+- Lump-sum taxes don't fix it: MC doesn't change.
+- Decide first who is affected: production harm raises social cost, consumption benefit raises social benefit. Then place the social curve above the private one and shade the triangle between the two quantities.
+> Mill dirties river, cost 5 per ton => tax **5**
+~ externality = a cost or benefit to people outside the deal
+~ Coase theorem = private bargaining can solve externalities if rights are clear and talks are cheap
+?n Private marginal cost is 14 and external cost is 6. What is marginal social cost? | 20 |  | 0 :: 14 + 6 = 20
+? A flu shot creates a | positive externality | negative externality | private bad | monopoly :: Protects others.
+! The best subsidy for a good with a positive externality equals | the marginal external benefit | the price | total cost | the tax :: Close gap.
+! With a negative externality the free-market quantity is | too high | too low | efficient | zero :: Overproduce.
+! A one-time lump-sum tax on a polluter | does not change its output in the short run | cuts output to the best level | raises output | ends pollution :: MC same.
+#
+^ I can explain public goods.
+- **Rival**: one's use reduces another's. **Excludable**: can keep non-payers out.
+- **Public**: neither (defense, streetlights) → **free riders** → market provides too little. **Private**: both. **Common resource**: rival, not excludable (fish) → **overuse**. **Club**: excludable, not rival (streaming).
+- Provide until **MSB = MSC**: add everyone's MB **vertically**.
+- *Public good* does not simply mean *provided by government*. A public school can exclude and fill up, so it is not a pure public good, though it has positive externalities.
+> Tuna in open sea => **common resource**
+~ free rider = one who gains without paying
+~ nonrival = one person's use doesn't reduce another's
+? A lighthouse is a good example of a | public good | private good | common resource | club good :: Neither.
+?n Three neighbors value one more streetlight at 40, 25 and 15 dollars. What is the marginal social benefit? | 80 | dollars | 0 :: 40 + 25 + 15 = 80
+! Private firms rarely supply national defense because of | free riders | high quality | low need | rivalry :: Can't charge.
+! Overfishing happens since fish are | rival but not excludable | excludable | nonrival | private :: Tragedy.
+! A paid TV channel is | excludable and nonrival | rival and excludable | a pure public good | a common resource :: Club.
+#
+^ I can explain antitrust and regulation.
+- **Antitrust laws** block mergers and collusion that reduce competition.
+- **Natural monopoly** price rules: **P = MC** (allocative, but a **loss**, needs subsidy) vs. **P = ATC** (**fair return**, zero economic profit). Unregulated: MR = MC.
+- **Per-unit** tax or subsidy changes output; **lump-sum** changes only profit.
+- Marginal cost pricing fails for a natural monopoly because ATC is still falling, so MC lies below it. Regulators therefore often accept average cost pricing as the workable second best.
+> Power company told to charge P = ATC => **zero** economic profit
+~ antitrust = laws that protect competition
+~ fair-return price = price equal to average total cost
+? Socially optimal pricing sets | P = MC | P = ATC | MR = MC | P = AVC :: Allocative.
+? A natural monopoly forced to charge P = MC would | lose money | earn more | sell less | break even :: MC < ATC.
+! Regulators break up or block mergers in order to | keep competition | raise prices | end trade | cut taxes :: Power.
+! A lump-sum subsidy to a monopoly changes its | profit but not its output | output | price | marginal revenue :: Fixed.
+! Compared with no rule, a P = ATC rule gives | lower price and more output | higher price | less output | larger loss :: Better.
+#
+^ I can measure inequality.
+- **Lorenz curve**: share of income by share of households; farther from the diagonal = less equal. **Gini** = area between ÷ whole triangle: **0** equal, **1** one has all.
+- **Causes**: skills, discrimination, wealth, bargaining power, luck.
+- **Taxes**: **progressive** (rate rises with income), **proportional**, **regressive** (sales tax). Transfers.
+- Redistribution lowers inequality but may weaken incentives, so people weigh equity against efficiency. Decide whether a tax is regressive by looking at its share of income, not at the dollars paid.
+> A = 20, B = 30 => Gini **0.4**
+~ Lorenz curve = graph of how income is shared
+~ progressive tax = takes a larger percent from higher incomes
+?n The area between the diagonal and the Lorenz curve is 15 and below the curve is 35. What is the Gini coefficient? | 0.3 |  | 0 :: 15 ÷ (15 + 35) = 0.3
+? A flat sales tax on food is | regressive | progressive | proportional | neutral :: Share of income.
+! Moving to a more equal distribution makes the Gini coefficient | fall | rise | equal 1 | negative :: Toward 0.
+!n A person earning 40,000 pays 4,000 in tax. What is the average tax rate in percent? | 10 | % | 0 :: 4000 ÷ 40000 × 100 = 10
+! Which reduces income inequality most directly? | A progressive tax with transfers | A sales tax | A quota | A monopoly :: Redistribute.

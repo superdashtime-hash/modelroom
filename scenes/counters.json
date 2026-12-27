@@ -1,0 +1,113 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "counters",
+ "model": {
+  "type": "blocks",
+  "data": {
+   "mode": "count"
+  },
+  "alt": "Small cubes on a flat surface. Orange cubes show the first number and blue cubes show the second. They can be added in rows of ten, taken away, or set out as equal rows."
+ },
+ "look": {
+  "backdrop": "#d5dcc9",
+  "tone": "light",
+  "accent": "#a83c12",
+  "exposure": 0.95,
+  "environment": 0.75,
+  "keyLight": 1.9
+ },
+ "params": [
+  {
+   "id": "a",
+   "label": "First number",
+   "min": 0,
+   "max": 12,
+   "step": 1,
+   "default": 4,
+   "discrete": true
+  },
+  {
+   "id": "b",
+   "label": "Second number",
+   "min": 0,
+   "max": 12,
+   "step": 1,
+   "default": 3,
+   "discrete": true
+  },
+  {
+   "id": "view",
+   "label": "Show",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": 0,
+   "discrete": true,
+   "names": [
+    "Add",
+    "Take away",
+    "Rows"
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "id": "grid",
+   "label": "Ten frame",
+   "default": true
+  }
+ ],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "front": {
+   "azimuth": 0,
+   "elevation": 38,
+   "distance": 8,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "above": {
+   "azimuth": 0,
+   "elevation": 80,
+   "distance": 8,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "equation",
+  "answer"
+ ],
+ "hotspots": [
+  {
+   "id": "first",
+   "part": "cubes",
+   "label": "First number",
+   "alt": "Orange cubes.",
+   "text": {
+    "simple": "The first number in the sum.",
+    "formal": "The first number in the sum."
+   }
+  }
+ ],
+ "tutor": {
+  "focus": "Adding joins, subtracting takes away, and multiplying counts equal rows.",
+  "misconceptions": [
+   "You must always count from 1.",
+   "3 rows of 4 and 4 rows of 3 have different totals."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

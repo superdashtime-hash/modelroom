@@ -1,0 +1,521 @@
+@y3 Epistemology | What is knowledge, and do we have any?
+#
+^ I can discuss justification.
+- **Knowledge = justified true belief?** **Gettier** 1963: JTB by luck. Repairs: no false lemmas, defeaters, causal, reliabilism, **safety**, virtue (Sosa).
+- **Structure**: Agrippa's **regress**: **foundationalism** (basic beliefs), **coherentism** (web; isolation objection), infinitism.
+- **Propositional vs. doxastic** justification; evidence; a priori/a posteriori.
+- **Knowledge-first** (Williamson).
+> Stopped clock is right by chance as you look => true, justified, not **knowledge**
+~ Gettier case = a justified true belief that is only luckily true
+~ foundationalism = some beliefs support others without needing support
+? A fake-barn case is a problem for JTB because the belief is true | by luck | by proof | falsely | by memory :: Easily wrong.
+? *Could a perfect fairy tale be justified?* attacks | coherentism | foundationalism | reliabilism | skepticism :: Isolation.
+! *2 + 3 = 5* is usually called | a priori | a posteriori | contingent | empirical :: Without experience.
+! The regress argument says every reason seems to need | another reason | a feeling | a vote | a god :: Agrippa.
+! Safety requires that in nearby situations your belief would not easily be | false | shared | new | useful :: No luck.
+#
+^ I can discuss skepticism.
+- **Descartes**: dream, demon. **Argument**: I don't know I'm not a BIV; if I don't, I don't know I have hands (**closure**). **Hume**: induction, external world. **Replies**: **Moore** (more sure of hands), **contextualism** (standards shift), closure denial (Nozick, Dretske), externalism, **Wittgenstein** hinges, best explanation. Pragmatic. Kant.
+- Local vs. global.
+- Goodman's grue.
+- Fallibilism: knowledge without certainty.
+> *Know* in court vs. *know* on the bus => **contextualism**
+~ closure = if you know p and that p entails q, you can know q
+~ fallibilism = knowing does not need absolute certainty
+? Moore reverses the skeptic by being surer that | here is a hand | demons exist | senses lie | logic fails :: Modus tollens.
+? Hume says our trust in induction rests on | custom | proof | God | definition :: Circular.
+! *Grue* shows that which predicates we project | needs explaining | is random | is fixed by logic | is color :: New riddle.
+! Contextualists say *know* varies with | the standards in play | the person's IQ | time of day | language :: Stakes.
+! Brain-in-a-vat cases are hard since experience would be | the same | blank | painful | shared :: No test.
+#
+^ I can discuss externalism.
+- **Internalism**: justifiers accessible to mind; **externalism**: reliability, causes (**Goldman**). **Pro**: children, animals, forgotten evidence. **Con**: **clairvoyant** (BonJour), **new evil demon**; generality problem. **Naturalized** (Quine). **Virtue**: AAA archer. Plantinga proper function. **Knowledge vs. understanding**; value problem (*Meno*). Epistemic norms.
+- Combined views.
+- Extended mind.
+- Know-how debate (Ryle, Stanley).
+> Chicken sexer knows without knowing how => **externalism** fits
+~ reliabilism = justification comes from a process that usually gives truth
+~ value problem = why knowledge is better than mere true belief
+? The new evil demon suggests a deceived twin is | just as justified as you | unjustified | insane | knowing :: Against reliabilism.
+? Sosa's archer has knowledge-like success when the shot is | accurate because skillful | lucky | strong | seen :: Apt.
+! The generality problem asks | which process type to count | how old | who decides | why truth :: Many types.
+! *Epistemology becomes a chapter of psychology* is | Quine | Kant | Plato | Moore :: Naturalized.
+! Riding a bike is a case of | know-how | know-that | testimony | a priori :: Ryle.
+#
+^ I can discuss testimony and social knowledge.
+- **Reductionism** (Hume: need reasons) vs. **anti-** (Reid: default trust); Coady; Lackey. **Disagreement**: conciliate (equal weight) or steadfast. **Epistemic injustice** (Fricker): testimonial, hermeneutical. **Standpoint**. Experts, echo chambers vs. bubbles (Nguyen), misinformation; trust in science; group knowledge; AI outputs.
+- Most of what we know is testimony.
+- Credibility markers.
+- Intellectual virtues: humility, courage.
+> Jury ignores Tom Robinson's true word => **testimonial injustice**
+~ epistemic injustice = wronging someone as a knower
+~ echo chamber = a group taught to distrust outsiders
+? You and an equally able friend get different totals. Conciliationists say | lower your confidence | ignore them | raise it | fight :: Peer.
+? Having no word for harassment before it was named is | hermeneutical injustice | testimonial | closure | reliabilism :: Gap.
+! Reid held that trust in others' word is | a natural default | foolish | proved | rare :: Credulity.
+! An epistemic bubble differs from an echo chamber as it merely | leaves out other voices | discredits them | lies | is online :: Easier to pop.
+! Best way to judge between experts for a layperson: | track record, consensus, interests | loudness | looks | wealth :: Goldman.
+@y3 Philosophy of mind | How can matter think and feel?
+#
+^ I can discuss dualism.
+- **Substance** (Descartes: conceivability, divisibility) vs. **property**. **Interaction problem** (Elisabeth of Bohemia); parallelism, occasionalism, **epiphenomenalism** (Huxley). **Arguments**: knowledge (Mary), **zombies** (Chalmers), explanatory gap (Levine). **Against**: causal closure, brain dependence, evolution, other minds.
+- Leibniz's Law use: masked man fallacy.
+- Panpsychism revives.
+- Personal survival.
+> I can doubt my body, not my mind → distinct? => **masked man** worry
+~ epiphenomenalism = mind is caused by body but causes nothing
+~ causal closure = every physical event has a physical cause
+? Elisabeth asked Descartes how | an unextended mind moves a body | the sun moves | God exists | to dream :: Contact.
+? Zombies are meant to show consciousness is | not fixed by physical facts | unreal | in the brain | simple :: Conceivable.
+! On epiphenomenalism my pain | does not cause my cry | causes it | is my cry | is unreal :: Odd.
+! Damage to the brain changing personality counts against | substance dualism | physicalism | functionalism | behaviorism :: Dependence.
+! Leibniz's Law says identical things share | all properties | names | places only | causes :: Indiscernible.
+#
+^ I can discuss physicalism.
+- **Behaviorism** (Ryle category mistake); **identity theory** (Smart, Place; type) vs. **multiple realizability** (Putnam); **functionalism** (causal role; machine); **token**; **supervenience**, Davidson anomalous monism; **eliminativism** (Churchlands). **Problems**: qualia, inverted spectrum, China brain; Kim's **exclusion**. Reductive/non.
+- Folk psychology.
+- Emergence.
+- Water = H₂O model.
+> Octopus and human both in pain => **type identity** trouble
+~ multiple realizability = one mental state in many physical forms
+~ supervenience = no mental change without a physical change
+? For functionalists, pain is | whatever plays the pain role | C-fibers only | a soul state | crying :: Role.
+? Visiting colleges and asking *but where is the university?* is Ryle's | category mistake | zombie | inverted qualia | token :: Ghost in machine.
+! Eliminativists predict that *beliefs* will go the way of | phlogiston | atoms | genes | gravity :: No such thing.
+! Inverted spectrum cases target | functionalism | dualism | Descartes | idealism :: Same role, other feel.
+! Kim argues that if physical causes suffice, mental ones are | excluded unless identical | extra strong | primary | visible :: Overdetermination.
+#
+^ I can discuss consciousness and intentionality.
+- **Easy vs. hard problem** (Chalmers). **Access vs. phenomenal** (Block). **Nagel** bat. **Theories**: **global workspace**, **IIT** (Φ), higher-order, recurrent; **illusionism** (Dennett, Frankish); representationalism. NCC: blindsight, binocular rivalry. **Intentionality** (Brentano); content: causal, teleo; **externalism** (Twin Earth; Burge). Self, free will (Libet). **Animals**.
+- Unity.
+- Mary replies: ability, old fact.
+- Extended mind (Clark–Chalmers).
+> Blindsight patient guesses right but sees nothing => access w/o **phenomenal**
+~ intentionality = the aboutness of mental states
+~ hard problem = why brain processes come with feeling
+? Twin Earth is used to show meanings | aren't just in the head | are private | are images | don't exist :: XYZ.
+? *What is it like to be a bat?* stresses | the subjective character of experience | sonar physics | dualism proof | bat brains :: Nagel.
+! The ability reply says Mary gains | know-how to recognize and imagine red | a new fact | a soul | color genes :: Lewis.
+! Global workspace theory ties consciousness to information that is | broadcast widely in the brain | in one cell | quantum | in V1 only :: Baars, Dehaene.
+! Otto's notebook in the paper by Clark and Chalmers suggests | minds may extend beyond the skin | notes are useless | zombies | dualism :: 1998.
+#
+^ I can discuss artificial minds.
+- **Turing test**; **Searle Chinese Room**: syntax ≠ semantics; replies: systems, robot, brain simulator. **Computational theory; LOT** (Fodor) vs. **connectionism**; embodied, predictive. **LLMs**: understanding? grounding, stochastic parrots. **Moral status**: sentience, precaution. **Alignment**, responsibility. Frame problem, Gödel (Lucas).
+- Weak vs. strong AI.
+- Behavior evidence can mislead.
+- Uploads, identity.
+> Rule book answers in Chinese with no grasp => **Searle**
+~ strong AI = the claim that the right program would really have a mind
+~ language of thought = a mental code with syntax
+? The systems reply says understanding belongs to | the whole room | the man | the paper | nobody :: System.
+? Turing swapped *Can machines think?* for | an imitation game | a brain scan | a poem | a proof :: 1950.
+! Lack of ties between words and the world is the problem of | grounding | closure | rivalry | frames :: Harnad.
+! If a being can suffer, many hold it has | moral status | a program | a soul for sure | rights to vote :: Sentience.
+! Connectionism models minds as | networks of simple units | sentences | souls | reflexes :: Weights.
+@y3 History of science | How people came to know what they know about nature.
+#
+^ I can describe ancient and medieval science.
+. Ancient sky watchers tracked motions like these with care. | {"params":{"speed":29.8},"layers":{"path":true}}
+- **Mesopotamia**: records, base 60; **Egypt**; **India**: zero, Aryabhata; **China**: Shen Kuo, compass, paper; **Maya**. **Greece**: Aristotle, Euclid, Archimedes, **Aristarchus** (Sun-centered), Eratosthenes, **Ptolemy**, Hippocrates, Galen. **Islamic world**: al-Khwarizmi, **Ibn al-Haytham** (experiment), Ibn Sina, al-Biruni, Maragha; House of Wisdom. **Europe**: translations, universities.
+- Beware *dark ages* myth; Eurocentrism.
+- Epicycles predicted well.
+- Science entwined with religion, craft.
+> Shadow 7.2° = 1/50 circle × 5,000 stadia => **250,000**
+~ epicycle = a small circle whose center moves on a larger one
+~ presentism = judging the past only by today's ideas
+? Ibn al-Haytham's *Optics* argued that sight comes from | light entering the eye | rays leaving the eye | the soul | fire :: Tests.
+?n An angle of 6° between two cities 670 km apart gives what circumference in km? | 40200 | km | 0 :: 360 ÷ 6 × 670 = 40200
+! The word *algorithm* comes from | al-Khwarizmi | Aristotle | Ptolemy | Galen :: Name.
+! Who proposed a Sun-centered system in antiquity? | Aristarchus | Aristotle | Ptolemy | Euclid :: 3rd century BCE.
+! Ptolemy's model lasted since it | predicted positions quite well | was forced | was simple | used gravity :: 1,400 years.
+#
+^ I can explain the Scientific Revolution.
+. Kepler's ellipses and Newton's pull, in one picture. | {"params":{"speed":34},"layers":{"path":true,"areas":true,"gravity":true}}
+- **Copernicus** 1543; **Tycho**, **Kepler** 1609, 1619; **Galileo**: Jupiter's moons, Venus phases, falling; trial 1633; **Bacon** induction, **Descartes**; **Vesalius, Harvey**; Boyle; **Newton** *Principia* 1687. **Institutions**: Royal Society 1660, journals. Instruments.
+- **Kuhn**: paradigms; Shapin: *no such thing, and this is a book about it*; crafts, patronage, colonies, women (Merian, Cavendish), alchemy.
+- Galileo affair: politics, too.
+- Mathematization.
+> Full set of Venus phases => **not Ptolemy**
+~ paradigm = a shared framework of a science
+~ mechanical philosophy = explaining nature by matter in motion
+? Copernicus's system at first was | no more accurate than Ptolemy's | far more accurate | proved at once | without circles :: Circles.
+? Harvey argued for circulation by | measuring how much blood the heart pumps | microscopes alone | dreams | Galen :: Quantity.
+! Kuhn said normal science is | puzzle solving within a paradigm | constant revolution | falsification only | politics :: 1962.
+! Newton joined heaven and earth through | one law of gravity | crystal spheres | epicycles | vortices :: Universal.
+! Boyle's air-pump work spread because of | detailed public reports and witnesses | secrecy | royal orders | luck :: Shapin–Schaffer.
+#
+^ I can explain Darwin and modern life science.
+. Deep time, counted in many trips like this one, gave evolution room. | {"params":{"speed":29.8}}
+- **Before**: Linnaeus, Buffon, Lamarck, Cuvier, **Hutton/Lyell** deep time, Malthus. **Darwin–Wallace** 1858; *Origin* 1859; reception; blending problem; eclipse; **Mendel** 1866/1900; **modern synthesis** 1930s–40s; **DNA** 1953 (Franklin). **Germ theory**: Pasteur, Koch, Semmelweis. **Misuse**: social Darwinism, **eugenics**. Creationism trials: Scopes, Dover.
+- *Beagle* 1831–36.
+- Colonial collecting; John Edmonstone.
+- Genomics.
+> Wallace's letter 1858 => **joint** papers
+~ uniformitarianism = past change came from causes seen today
+~ eugenics = the discredited drive to breed people
+? Which idea from Malthus helped Darwin? | More are born than can live | Genes mix | Species are fixed | Earth is young :: Struggle.
+? Mendel's work was | ignored till 1900 | famous at once | copied from Darwin | false :: Rediscovered.
+! Franklin contributed to DNA by | X-ray images | code cracking | models alone | PCR :: Photo 51.
+! Semmelweis cut deaths by having doctors | wash their hands | wear masks | use antibiotics | cool rooms :: 1847.
+! The modern synthesis joined natural selection with | genetics | astrology | Lamarck | germ theory :: Fisher, Dobzhansky.
+#
+^ I can explain modern physics and big science.
+. Mercury's slow drift was the clue that Newton was not the last word. | {"params":{"speed":38},"layers":{"path":true,"well":true}}
+- **1895–1905**: X-rays, radioactivity (**Curie**), electron. **Planck** 1900, **Einstein** 1905, 1915 (eclipse 1919), **Bohr, Heisenberg, Schrödinger**. **Fission** (Hahn, **Meitner**), **Manhattan Project**; Cold War funding; space, CERN; Big Bang (Hubble, Lemaître; CMB 1965). Computers; climate science (Keeling). 
+- **Philosophy**: Popper, Kuhn, Lakatos, Feyerabend; **sociology**: Merton, Latour; Matilda effect.
+- Ethics after Hiroshima.
+- Open, global.
+> Meitner explains fission, Hahn alone gets Nobel => **Matilda effect**
+~ big science = large, costly, team-based research
+~ Matilda effect = women's work credited to men
+? The 1919 eclipse tested | bending of starlight | speed of sound | tides | radioactivity :: Eddington.
+? The cosmic microwave background was found by | Penzias and Wilson | Hubble | Lemaître | Curie :: 1965.
+! Popper's mark of science is | falsifiability | certainty | popularity | math :: Risky.
+! The Keeling Curve records | CO₂ in the air | temperature | ozone | sea level :: From 1958.
+! Marie Curie won Nobel Prizes in | physics and chemistry | physics twice | medicine | peace :: 1903, 1911.
+@y3 Syntax | The hidden structure of sentences.
+#
+^ I can test for constituents.
+- **Tests**: substitution (*it, do so, there*), movement, cleft, question, coordination. **Heads, phrases** NP/DP, VP, PP, CP, TP. **Arguments vs. adjuncts**: *do so*, order. **Subcategorization, θ-roles**. **Ambiguity** = two trees. Grammatical ≠ acceptable; * star.
+- PS rules, recursion.
+- Hierarchy beats order.
+- Data: judgments, corpora.
+> *Ed ran [up a hill]* vs. *Ed ran up a bill* => PP vs. **particle**
+~ constituent = words acting as one unit
+~ adjunct = an optional modifier
+? In *She put the book on the shelf* the PP is | an argument | an adjunct | a subject | a clause :: Required.
+? *It was in the park that we met* tests constituency by | clefting | substitution | deletion | binding :: Focus.
+! *Flying planes can be dangerous* is ambiguous because of | structure | sound | spelling | word origin :: Two parses.
+! *Colorless green ideas sleep furiously* is | grammatical but odd in meaning | ungrammatical | a question | a fragment :: Chomsky.
+! *do so* replaces | a verb phrase | a noun | a preposition | a clause only :: VP.
+#
+^ I can use X-bar theory.
+- **XP → Spec X'; X' → X' Adjunct; X' → X Complement**. All categories alike. **DP** hypothesis; **TP** (tense heads; affix), **CP** (that, if). **Head-initial/final** parameter: Japanese. Little v, split VP (Larson: double objects). Complement sister of X; adjunct sister of X'. Minimalism: **Merge**, bare phrase structure, features.
+- Binary branching.
+- *student of physics with long hair* order.
+- Trees.
+> *student [of physics] [with hair]* OK; reversed * => complement **closer**
+~ head = the word that gives a phrase its type
+~ specifier = the position that is sister to X' and daughter of XP
+? In *the claim that he left*, *that he left* is | CP | DP | PP | VP :: C head.
+? A complement is sister to | the head X | X' | XP | the specifier :: X-bar.
+! Japanese *hon-o yomu* (book read) shows the language is | head-final | head-initial | without heads | VSO :: Parameter.
+! In TP the head T carries | tense | the object | the question word | the noun :: -ed, will.
+! Merge in Minimalism joins | two items into one set | three items | sounds only | sentences only :: Binary.
+#
+^ I can explain movement.
+- **Wh-movement** to Spec CP; **T-to-C** (inversion); **V-to-T** (French vs. English: adverb, *not*); **NP/A-movement**: **passive, raising** (*seem*); trace/copy. **Constraints**: **islands** (Ross): complex NP, wh, adjunct, coordinate; subjacency. **Case**: filter; ECM. Do-support. VSO, V2 (German). Raising vs. **control** (*try*, PRO).
+- D- vs. S-structure.
+- LF: quantifier raising.
+- Wh-in-situ.
+> *Who did you meet the man that saw?* sounds wrong. Why? => **island**
+~ trace = the mark or copy left by movement
+~ island = a structure nothing can move out of
+? In *Jean embrasse souvent Marie* the verb has moved to | T | C | N | P :: Past the adverb.
+? *John seems to be tall* is | raising | control | passive | wh-movement :: No role from seem.
+! *There seems to be a problem* is fine but *There tries to be a problem* is not, since *try* | gives its subject a role | is raising | is passive | lacks tense :: Control.
+! German main clauses have the finite verb | second | last | first always | anywhere :: V2.
+! *Do* appears in *Did she go?* to | carry tense | show stress only | mark plural | be polite :: Do-support.
+#
+^ I can use binding theory.
+- **C-command**: sister and all it contains. **A**: anaphor bound in its domain; **B**: pronoun free in domain; **C**: R-expression free. *Himself, him, John*. **Domain** ~ clause with subject. Crossover, reconstruction; logophors; long-distance (Mandarin *ziji*). NPIs need licensing: *anyone*. Scope.
+- Coreference vs. binding.
+- Learnability: poverty of stimulus.
+- Alternatives: HPSG, LFG, CxG.
+> *John's mother likes himself* * => no **c-command**
+~ c-command = the relation of a node to its sister and what is inside it
+~ anaphor = a word such as *herself* that needs a nearby antecedent
+? *Mary said that she left*: *she* can be Mary because she is | outside the pronoun's own clause | not a person | an anaphor | silent :: B satisfied.
+? *She thinks Mary is smart* can't mean Mary = she by principle | C | A | B | X :: R-expression bound.
+! In *Everyone's brother hurt himself*, *himself* refers to | the brother | everyone | the speaker | no one :: C-command.
+! *Anyone* is fine in | *Nobody saw anyone* | *Anyone left yesterday* | *I saw anyone* | *She met anyone* :: NPI.
+! Universal Grammar is supported, some say, by the | poverty of the stimulus | richness of data | writing systems | dictionaries :: Debated.
+@y3 Postcolonial literature | Writing after, and against, empire.
+#
+^ I can discuss empire in literature.
+- **Colonial texts**: Conrad, Kipling, Forster, Haggard; adventure, *civilizing mission*. **Said**: *Culture and Imperialism*, contrapuntal. Tropes: darkness, emptiness, child; travel writing (Pratt contact zone). **Counter-voices**: Equiano, Tagore, Césaire **Négritude**, C. L. R. James. Anti-colonial: Fanon. Partition: Manto.
+- Settler vs. exploitation colonies.
+- Education: Macaulay 1835.
+- Read silences.
+> *Heart of Darkness*: Africans have few words => **silencing**
+~ contact zone = a space where cultures meet under unequal power
+~ Négritude = a movement affirming Black identity and culture
+? Achebe wrote *Things Fall Apart* partly to answer | European novels about Africa | Shakespeare | Russian epics | film :: Conrad, Cary.
+? *Contrapuntal* reading listens for | both empire and those it affected | music only | rhyme | the author's life :: Said.
+! Manto's *Toba Tek Singh* deals with | Partition of 1947 | Boer War | Algerian War | Haiti :: Asylum inmates.
+! Césaire's *A Tempest* rewrites Shakespeare to give voice to | Caliban | Prospero | Miranda only | Antonio :: 1969.
+! Describing a land as *empty* helped to | justify taking it | map it | protect it | farm it fairly :: Terra nullius.
+#
+^ I can discuss language choice.
+- **Ngũgĩ** *Decolonising the Mind*; **Achebe**: *new English*; Rushdie *chutnified*. Creole, pidgin: Selvon, Brathwaite **nation language**, Tutuola. Untranslated words; oral forms, proverbs; code-switching. Translation; publishing centers; Global Englishes.
+- Abrogation, appropriation (Ashcroft).
+- Audience?
+- Walcott: *divided to the vein*.
+> Leaving *chi* unexplained => reader must **learn**
+~ appropriation = bending the colonizer's language to new uses
+~ nation language = Brathwaite's term for Caribbean English shaped by African rhythm
+? Achebe kept writing in English as it could | carry his African experience if remade | sell only | replace Igbo | please critics :: New English.
+? Walcott's *A Far Cry from Africa* is torn between | African and English heritage | two cities | love and war | sea and land :: Divided.
+! Proverbs in Achebe are *the palm-oil with which words are* | eaten | written | sold | hidden :: Igbo saying.
+! Selvon's *The Lonely Londoners* is told in | Creolized English | Latin | standard legal prose | French :: 1956.
+! Ngũgĩ was jailed in 1977 after a play in | Gikuyu | English | Swahili film | French :: Kamiriithu.
+#
+^ I can discuss identity.
+- **Hybridity, mimicry** (Bhabha); **double colonization** of women; **diaspora**, *imaginary homelands* (Rushdie); exile, return; nation & its failures; race, caste. **Bildungsroman**: *Nervous Conditions*, *Annie John*. Naipaul *Mimic Men*. Second generation: Zadie Smith, Lahiri, Adichie *single story*. Indigenous: Silko, Wright. Queer.
+- Beware one voice for all.
+- Home as question.
+- Memory, trauma.
+> Tambu's schooling frees and **estranges** => *Nervous Conditions*
+~ diaspora = a people living spread away from a homeland
+~ double colonization = women oppressed by both empire and patriarchy
+? Adichie warns of the danger of | a single story | too many books | translation | poetry :: Stereotype.
+? Rushdie says migrants write of homelands that are | partly imagined | exactly recorded | forgotten | unreal always :: Broken mirrors.
+! Gogol's trouble with his name in *The Namesake* stands for | a divided identity | spelling | crime | fame :: Lahiri.
+! *Nervous Conditions* is set in colonial | Rhodesia | India | Jamaica | Nigeria :: Zimbabwe.
+! *Mimicry* threatens colonizers because it | shows their identity can be copied | is funny | is silent | is legal :: Bhabha.
+#
+^ I can analyze key texts.
+- ***Things Fall Apart*** (Okonkwo; three-part; last paragraph). ***Wide Sargasso Sea***. ***Midnight's Children*** (Saleem, unreliable, magic realism). ***Season of Migration to the North***. ***A Small Place***. ***The God of Small Things*** (caste, time). ***Disgrace***. ***Omeros***. **Method**: form ↔ history; narrator; epigraph; silence.
+- Compare texts.
+- Critics + own reading.
+- Avoid sociology only.
+> District Commissioner plans *a reasonable **paragraph*** on Okonkwo => irony
+~ magic realism = marvels told as ordinary facts
+~ unreliable narrator = one whose account we must doubt
+? Saleem in *Midnight's Children* was born at | India's independence | the 1857 revolt | Partition of Bengal | his author's birth :: Aug 15, 1947.
+? The last page of *Things Fall Apart* shifts viewpoint to | a British official | Okonkwo's son | a goddess | the village :: Power to tell.
+! Roy's twins break the *Love Laws*, which say | who should be loved, and how, and how much | whom to marry by vote | who may read | nothing :: Caste.
+! *A Small Place* speaks directly to | the tourist | the queen | a child | God :: You.
+! A strong essay on these works links | form with colonial history | plot summary only | author's horoscope | film ratings :: Method.
+@y3 Medieval history | A thousand years between Rome and the Renaissance.
+#
+^ I can explain late antiquity.
+. Rome's trade world shrank in the west but lived on in the east. | {"layers":{"routes":true,"empire":true}}
+- **Fall or transformation**: Gibbon, Pirenne, **Brown**, Ward-Perkins, Heather (Huns). Constantine 312, Theodosius; Augustine; **476**. **Successor kingdoms**: Goths, Franks (Clovis), Vandals; Roman law, bishops. **Byzantium**: Justinian, Hagia Sophia, plague 541; **Islam** 7th c.: caliphates. Monasticism: Benedict. Ireland, Bede.
+- Sources: saints' lives, archaeology.
+- Climate cooling 536.
+- Identity: ethnogenesis.
+> Pottery quality drops in Britain after 400 => **Ward-Perkins**: real decline
+~ late antiquity = roughly 250–750, seen as an age of change, not just ruin
+~ ethnogenesis = the forming of a people's identity
+? Peter Brown stressed | cultural change and creativity | total collapse | only wars | climate :: 1971.
+? The eastern Roman Empire lasted until | 1453 | 476 | 800 | 1204 for good :: Constantinople.
+! Justinian's lasting legal work is the | *Corpus Juris Civilis* | Magna Carta | Salic law | Rule :: Code.
+! Benedict's *Rule* balanced prayer with | work | war | trade | silence only :: Ora et labora.
+! The Pirenne thesis tied the end of the ancient world to | Islam's expansion cutting trade | Attila | Christianity | 476 :: Debated.
+#
+^ I can explain medieval society.
+. Markets and routes grew again after 1000. | {"params":{"pace":60},"layers":{"routes":true}}
+- **Carolingians** 800; Vikings, Magyars. **Feudalism** as a construct (**Brown, Reynolds**): fiefs, vassals; **manorialism**: serfs, three-field, heavy plow; **three orders**. **1000–1300**: population ×2–3, **towns**, guilds, universities, commercial revolution, Hanse, Venice. Women: Hildegard, Eleanor. **Jews**: moneylending, expulsions 1290, 1306, 1492. Law: Magna Carta 1215, common law.
+- Family, honor.
+- Chivalry.
+- Not static.
+> Three-field: 1/3 fallow, not 1/2 => crop land +**⅓**
+~ manor = a lord's estate worked by peasants
+~ serf = a peasant bound to the land
+?n Of 60 fields, how many are cropped each year under the three-field system? | 40 |  | 0 :: 60 × 2 ÷ 3 = 40
+? Historians now treat *feudalism* as | a later, too tidy label | a law of 800 | a myth without kings | only Japanese :: Reynolds.
+! *Town air makes you free* refers to serfs living in a town for | a year and a day | a week | ten years | a night :: Custom.
+! Charlemagne was crowned emperor in | 800 in Rome | 476 | 1066 | 962 :: Leo III.
+! Universities first arose at places such as | Bologna and Paris | Athens and Sparta | London and York | Moscow :: 12th century.
+#
+^ I can explain the medieval church.
+. Pilgrims, friars and crusaders moved along paths like these. | {"layers":{"routes":true}}
+- **Gregorian reform**: celibacy, simony; **Investiture**: Gregory VII–Henry IV, Canossa 1077, Worms 1122. Cluny, Cistercians; **friars** Francis, Dominic. **Crusades** 1095–1291; 1099; Saladin 1187; 1204. **Scholasticism**: Anselm, Abelard, **Aquinas**. Heresy: Cathars, inquisition; Lateran IV 1215. Gothic; pilgrimage; saints; mystics: Julian. Schism 1054. Al-Andalus.
+- Crusade motives mixed.
+- Muslim, Byzantine views.
+- Parish life.
+> Henry IV barefoot in snow => **Canossa**, 1077
+~ investiture = giving a bishop the signs of office
+~ scholasticism = using reason and dialectic on questions of faith
+? The Fourth Crusade ended by sacking | Constantinople | Jerusalem | Cairo | Rome :: 1204.
+? Aquinas joined Christian teaching with | Aristotle | Epicurus | Vikings | Homer :: Summa.
+! Lateran IV in 1215 required Christians to | confess yearly | go on crusade | read the Bible | fast daily :: Parish.
+! Friars differed from monks by | working among people in towns | living alone | being knights | owning much :: Mendicant.
+! Saladin retook Jerusalem in | 1187 | 1099 | 1291 | 1204 :: Hattin.
+#
+^ I can explain the crisis of the late Middle Ages.
+. Plague moved with the ships and caravans, port by port. | {"params":{"pace":40},"layers":{"routes":true}}
+- **Famine** 1315; **Black Death** 1347–51: a third to a half; labor scarce → wages, revolts (1358, 1381); persecution of Jews; piety. **Hundred Years' War** 1337–1453: Crécy, Agincourt, **Joan of Arc**. **Avignon** 1309–77, **Schism** 1378–1417, conciliarism; Wycliffe, Hus. State building; gunpowder; **printing** ~1450; Ottomans 1453; Dante, Chaucer, Christine de Pizan. Mongols link.
+- Waning or birth? Huizinga.
+- Serfdom ends W, grows E.
+- DNA shows *Y. pestis*.
+> Workers few after 1350 => wages **up**, Statute of Labourers tries to stop
+~ conciliarism = the idea that councils stand above the pope
+~ flagellants = people who whipped themselves as penance
+? The Peasants' Revolt of 1381 was set off by | a poll tax | the plague itself | printing | crusade :: England.
+? Joan of Arc helped lift the siege of | Orléans | Paris | Calais | Agincourt :: 1429.
+! Between 1378 and 1417 there were | rival popes | no popes | no kings | crusades yearly :: Schism.
+! Ancient DNA from graves confirmed the Black Death was caused by | *Yersinia pestis* | a virus | anthrax | famine :: Plague.
+! Christine de Pizan wrote | *The Book of the City of Ladies* | the *Decameron* | the *Summa* | *Beowulf* :: 1405.
+@y3 Religious studies | Studying religion with care, from outside and in.
+#
+^ I can use the methods of the field.
+- **Not theology**: descriptive, comparative, critical. **Defining**: Tylor, Durkheim, Tillich, **Geertz**; J. Z. Smith: *no data for religion*; Western bias (Asad). **Approaches**: history, texts, anthropology, sociology, psychology (James, Freud), **phenomenology** (Otto numinous, Eliade sacred/profane), cognitive science (HADD). **Insider/outsider**; epoché; reflexivity. Feminist, postcolonial. Lived religion.
+- Religious literacy.
+- Internal diversity, change, culture.
+- Ethics of fieldwork.
+> *Buddhists believe…* => *Many Theravada monks in Thailand…* **specific**
+~ emic = from the insider's view
+~ numinous = Otto's word for awe before the holy
+? Geertz defines religion as a | system of symbols | belief in ghosts | illusion | opiate :: 1966.
+? Bracketing your own belief while studying is | epoché | conversion | apologetics | heresy :: Suspend.
+! Asad argues the idea of *religion* as private belief is | shaped by Christian European history | universal | ancient Indian | scientific law :: Genealogy.
+! Studying what people do at home altars is | lived religion | theology | canon law | exegesis :: Practice.
+! Freud saw religion as | wish fulfillment | revelation | social glue | experience of awe :: Father.
+#
+^ I can study scripture.
+- **Canon** forming; oral → written; Vedas (*shruti*), Tripitaka, Torah/Tanakh, New Testament, Qur'an, Guru Granth Sahib. **Critical methods**: source (J, E, D, P), form, redaction, **textual** (manuscripts, Dead Sea Scrolls), reception. **Interpretation**: midrash, tafsir, allegory; literal/historical. **Synoptic problem** (Mark, Q). Translation. Authority, performance: recitation. Women's readings.
+- Genre first.
+- Commentary traditions.
+- Object, icon.
+> Two creation accounts, two divine names => **source criticism**
+~ canon = the approved list of sacred texts
+~ exegesis = careful explanation of a text
+? The Q hypothesis explains material shared by | Matthew and Luke but not Mark | all four Gospels | Paul's letters | Genesis :: Sayings.
+? The Qur'an is, for Muslims, fully itself only in | Arabic | any language | Persian | Greek :: Recite.
+! The Dead Sea Scrolls showed that Hebrew biblical texts were | carefully copied yet varied | all medieval | in Latin | lost :: Older by 1,000 years.
+! *Tafsir* is | commentary on the Qur'an | Jewish law | a Vedic hymn | a prayer rug :: Exegesis.
+! The Sikh scripture is treated as | a living Guru | a history book | secret | a law code :: Granth Sahib.
+#
+^ I can analyze ritual.
+- **Van Gennep**: separation, **liminal**, incorporation; **Turner** communitas; **Durkheim** effervescence; **Geertz** thick; **Bell** ritualization, power; performance. **Types**: rites of passage, calendar, pilgrimage (hajj, Kumbh), sacrifice (Girard, Mauss), healing. Space, body, food, sound. Orthopraxy vs. orthodoxy. Purity (Douglas *Dirt*). Change, invention.
+- Civil religion (Bellah).
+- Describe → interpret.
+- Digital ritual.
+> Graduates between seat and stage => **liminal**
+~ liminal = in between, neither old state nor new
+~ communitas = strong equal fellowship in a shared rite
+? Mary Douglas described dirt as | matter out of place | germs | sin | soil :: Purity.
+? A focus on right practice is | orthopraxy | orthodoxy | heresy | canon :: Action.
+! Bellah's *civil religion* includes | national holidays and oaths | only churches | court law | sports rules :: Nation.
+! During hajj all men wear simple white cloth, showing | equality before God | wealth | mourning | rank :: Ihram.
+! Bell asks how ritual acts | set themselves apart and build power | bore people | copy theater | end :: Ritualization.
+#
+^ I can discuss religion and modernity.
+- **Secularization**: Weber, Berger (later recanted), Bruce; vs. **persistence**: Global South growth, *deprivatization* (Casanova), religious economies (Stark); **Taylor** *A Secular Age*. **Nones** ~29% US; spiritual not religious. **Fundamentalism**; Pentecostalism; new movements; nationalism (Hindutva), politics. **Law**: secularism models: laïcité, US, India. **Science**, gender, migration, media. Violence: complex.
+- World 2020s: ~2.3 bn Christians, 2 bn Muslims, 1.2 bn Hindus, 0.5 bn Buddhists.
+- Interfaith.
+- Dialogue.
+> Church numbers fall, belief in *something* stays => **believing without belonging**
+~ secularization = religion losing social power
+~ laïcité = the French model of strict public secularity
+? Charles Taylor's question is why belief became | one option among many | illegal | proved | universal :: 1500 → 2000.
+? The fastest growing Christian form worldwide in the last century is | Pentecostalism | Orthodoxy | Quakerism | Anglicanism :: Global South.
+! Peter Berger is noted for | changing his mind on secularization | founding a church | leading a crusade | denying sociology :: 1999.
+! *Fundamentalism* first named | US Protestants around 1910–20 | medieval monks | Muslims in 1979 | Hindus :: The Fundamentals.
+! France's 2004 school law on headscarves reflects | laïcité | the US model | civil religion | pluralist India :: Public.
+@y3 Constitutional law | How courts read the US Constitution. For study, not legal advice.
+#
+^ I can explain judicial review.
+- ***Marbury*** 1803; *Martin*, *Cooper v. Aaron*. **Article III**: cases/controversies: **standing** (injury, cause, redress), ripeness, mootness, **political question** (*Rucho*). **Interpretation**: text, original meaning, structure, precedent, living, pragmatism. **Stare decisis** (*Casey*, *Dobbs* overrule). **Tiers of scrutiny**. Countermajoritarian difficulty (Bickel). Certiorari: rule of four.
+- Brief a case: facts, issue, holding, reasoning.
+- Dicta vs. holding.
+- Facial vs. as-applied.
+> Citizen dislikes spending, no personal harm => no **standing**
+~ standing = the right to sue because of a concrete injury
+~ stare decisis = following earlier decisions
+? How many justices must agree to hear a case? | 4 | 5 | 9 | 1 :: Rule of four.
+? *Rucho* (2019) held that partisan gerrymandering is | a political question for federal courts | illegal everywhere | a crime | state-only voting law :: Nonjusticiable.
+! In *Marbury* the Court struck down part of | the Judiciary Act of 1789 | the Bill of Rights | a state law | a treaty :: Section 13.
+! Originalists look first to | the text's public meaning when adopted | today's polls | foreign law | Congress's wishes now :: 1787/1868.
+! Comments not needed for the result are | dicta | holdings | writs | dissents only :: Persuasive.
+#
+^ I can explain the powers of government.
+- **Congress**: enumerated; **Commerce**: *Gibbons*, *Wickard*, *Heart of Atlanta*; limits *Lopez*, *Morrison*, *NFIB*. **Tax & spend** (*Dole*). **Necessary & Proper** *McCulloch*. **10th**: anticommandeering *Printz*, *Murphy*. **Preemption**, **dormant commerce**. **President**: ***Youngstown*** (Jackson's 3 zones), *Nixon*, *Trump v. US* 2024. Nondelegation; ***Loper Bright*** 2024 ends *Chevron*. War powers.
+- State police power.
+- Removal power.
+- Sheriff can't be drafted.
+> Truman seizes steel mills vs. Congress's will => zone 3: **lowest ebb**
+~ anticommandeering = Congress may not order states to run federal programs
+~ preemption = federal law displacing conflicting state law
+? *Lopez* struck down a law on | guns near schools | wheat | hotels | steel :: Not economic.
+? A state tax only on out-of-state milk violates | the dormant commerce clause | the 10th | equal protection only | the 3rd :: Discriminates.
+! *Loper Bright* told courts to | use their own judgment on unclear statutes | defer to agencies | ignore Congress | end agencies :: 2024.
+! *McCulloch v. Maryland* upheld | the national bank | state taxes on it | slavery | the draft :: Implied.
+! In *NFIB* the health insurance mandate was upheld as | a tax | commerce regulation | spending | war power :: Roberts.
+#
+^ I can explain equal protection and due process.
+- **14th**. **Strict** (race, national origin; fundamental rights: compelling + narrowly tailored), **intermediate** (sex: *Craig*, *VMI*), **rational basis**. ***Brown***, *Loving*; **intent** needed (*Davis*); affirmative action: *Bakke* → ***SFFA*** 2023. Voting: *Reynolds*, *Shelby*. **Substantive due process**: *Griswold*, *Lawrence*, *Obergefell*; *Dobbs* 2022. **Procedural**: *Mathews*. **Incorporation**.
+- State action.
+- Suspect class test.
+- *Plessy* overruled.
+> Law: only men may serve on juries => **intermediate**, fails
+~ strict scrutiny = the hardest test a law can face
+~ incorporation = applying the Bill of Rights to states
+? A neutral test with unequal results, without intent, is under *Washington v. Davis* | not automatically unconstitutional | void | strict scrutiny | a crime :: Purpose.
+? *Loving v. Virginia* ended bans on | interracial marriage | same-sex marriage | divorce | contraception :: 1967.
+! *Mathews v. Eldridge* balances private interest, risk of error and | government interest | public opinion | race | age :: Procedure.
+! Age limits on driving get | rational basis | strict | intermediate | no review :: Not suspect.
+! *SFFA v. Harvard* held that race-conscious admissions | violate equal protection and Title VI | are required | are fine always | need a treaty :: 2023.
+#
+^ I can explain free speech and religion.
+- **Content-based** → strict; content-neutral → intermediate (time, place, manner). **Unprotected/less**: incitement (***Brandenburg***), true threats (*Counterman*), fighting words, defamation (***Sullivan*** actual malice), obscenity (*Miller*). **Conduct** *O'Brien*, *Johnson*. Prior restraint; *Citizens United*; compelled (*Barnette*); student (*Tinker*, *Mahanoy*); public forum; commercial. **Religion**: Establishment: history (*Kennedy* 2022; *Lemon* gone); Free Exercise *Smith*, *Fulton*; RFRA.
+- Hate speech: no general exception.
+- Government speech.
+- Marketplace of ideas.
+> Flag burning at protest => **protected**
+~ actual malice = knowing falsity or reckless disregard for truth
+~ prior restraint = stopping speech before it happens
+? Speech advocating violence may be punished only if | intended and likely to cause imminent lawless action | offensive | loud | false :: Brandenburg.
+? *Barnette* held that students cannot be forced to | salute the flag | attend | read | sit :: 1943.
+! A city bans all signs *critical of the mayor*. This is | viewpoint-based and invalid | neutral | fine | zoning :: Worst kind.
+! *Employment Division v. Smith* allows laws burdening religion if they are | neutral and generally applicable | popular | old | religious :: 1990.
+! A public school punishing an off-campus angry post met limits in | *Mahanoy* | *Tinker* only | *Miller* | *Lemon* :: 2021.
+@y3 Journalism | Find out what is true and tell people clearly.
+#
+^ I can report a story.
+- **News values**: impact, timely, proximity, conflict, prominence, novelty. **Sources**: people, records (**FOIA**, courts), observation, data; two-source; primary. **Verify**: *if your mother says she loves you, check it out*. **Inverted pyramid; lede; nut graf**; feature, narrative; attribution; AP style; headlines. Beat. Multimedia, live. SIFT, geolocate images. Investigative: Watergate, *Spotlight*.
+- 5 W's + H.
+- Corrections.
+- Numbers check.
+> *Fire destroys school; 3 hurt* => who, what **first**
+~ lede = the opening of a news story
+~ nut graf = the paragraph that says why it matters
+? In an inverted pyramid the least important facts go | last | first | in the headline | out :: Cut from the bottom.
+? A viral storm photo should first be | reverse-image searched | posted | cropped | captioned :: Verify.
+! Public records laws let reporters | request government documents | enter homes | tap phones | arrest :: FOIA.
+!n A budget rises from 40 to 46 million. What percent is that for your story? | 15 | % | 0 :: (46 − 40) ÷ 40 × 100 = 15
+! *Officials said* is an example of | attribution | a lede | a nut graf | a scoop :: Source.
+#
+^ I can interview.
+- **Prepare**: research, goals, order. **Open** questions; listen; silence; follow up; *How do you know?* Hard ones late. **Ground rules**: on record, background, deep background, off the record: agree **before**. Record laws: one/two-party consent. Accurate quotes; read-back policy. **Trauma**: consent, control, no *How do you feel?*; children. Vox pop. Names spelled.
+- In person best.
+- Paraphrase dull quotes.
+- Diverse sources.
+> *Were you scared?* => *What **went through your mind**?*
+~ on background = usable but without the source's name
+~ off the record = not to be published
+? After speaking, a source says *that was off the record*. In general practice it is | on the record unless agreed first | banned | secret | illegal :: Before.
+? The most useful question to test a claim: | How do you know that? | Are you sure? | Really? | Why not? :: Evidence.
+! A silence after an answer often makes the person | say more | leave | lie | sue :: Wait.
+! With a grieving family you should | ask permission and let them stop | push hard | film secretly | promise fame :: Care.
+! Quotation marks mean | the exact words said | the gist | a joke | doubt always :: Accuracy.
+#
+^ I can apply journalism ethics.
+- **SPJ**: seek truth, **minimize harm**, independent, accountable. **Conflicts**, gifts; anonymous sources: why, vetted by editor; deception last resort; privacy vs. public interest; suicide, naming minors, victims; graphic images. **False balance** vs. fairness; objectivity debate (Wells; *view from nowhere*). **Law**: libel, *Sullivan*, shield, prior restraint, copyright. AI: disclose, verify. Plagiarism, fabrication (Glass, Blair).
+- Ads labeled.
+- Transparency.
+- Safety of reporters.
+> 97% of scientists vs. one denier, equal time => **false balance**
+~ conflict of interest = a tie that could bias coverage
+~ false balance = treating unequal sides as equal
+? A company offers a free trip to review its hotel. The reporter should | refuse or clearly disclose by policy | accept quietly | praise it | sell it :: Independence.
+? Minimizing harm would support | not naming a child victim | hiding a mayor's bribe | paying sources | skipping facts :: Vulnerable.
+! An error is found online. Best is to | correct it openly | delete silently | blame the source | wait :: Accountable.
+! Anonymous sources should be used when | information is vital and cannot be got otherwise | convenient | always | never by law :: Last resort.
+! Stephen Glass is remembered for | fabricating stories | Watergate | photos | libel wins :: 1998.
+#
+^ I can use data in journalism.
+- **Find**: census, open data, FOIA, scrape. **Clean**, document; **interview the data**: outliers, missing, definitions; **per capita**, inflation, base; median. **Correlation**; margin of error (a 2-point lead with ±3 is a tie). **Charts/maps**: population map trap; honest axis. Tools: sheets, SQL, Python. Human example. Publish method. Algorithms accountability (ProPublica COMPAS).
+- Ask experts.
+- Relative vs. absolute risk.
+- Privacy.
+> City A 200 thefts/100k people, B 300/300k => **A** riskier
+~ per capita = for each person
+~ data cleaning = fixing errors and formats before analysis
+?n A town of 50,000 had 30 crashes. What is the rate per 10,000? | 6 |  | 0 :: 30 ÷ 50000 × 10000 = 6
+? A poll of 48% to 46% with ±3 points means | too close to call | a clear win | fraud | a landslide :: Overlap.
+!n Risk went from 2 in 10,000 to 3 in 10,000. What is the relative rise in percent? | 50 | % | 0 :: (3 − 2) ÷ 2 × 100 = 50
+! House prices are best summed up with the | median | mean | mode | maximum :: Skew.
+! One county shows zero deaths for ten years. First, | check if data are missing | write it up | delete it | celebrate :: Interview the data.

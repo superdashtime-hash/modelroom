@@ -1,0 +1,170 @@
+# g7
+## Math
+=integers-equations
+=volume-surface-area
+Proportional relationships: unit rates; constant of proportionality; graphs and equations; percent problems | graph
+Percent in real life: tax and tips; discounts and markups; simple interest; percent error
+Rational numbers: adding and subtracting; multiplying and dividing; repeating decimals; word problems
+Algebraic expressions: like terms; expanding; factoring; rewriting to understand
+Circles: radius, diameter and pi; circumference; area; combined shapes | circle
+Angles and scale drawings: complementary and supplementary; vertical angles; scale factor; drawing triangles
+Probability: chance from 0 to 1; experimental and theoretical; compound events; simulations
+Sampling and comparing data: random samples; inference; comparing centers; comparing spread
+Inequalities: writing them; solving them; flipping the sign; graphing solutions
+## English
+Phrases, clauses and modifiers: independent and dependent; misplaced modifiers; dangling modifiers; combining sentences
+Theme and how it develops: tracking a theme; setting and character; evidence; summary
+Poetry and drama: sound and rhythm; form and meaning; soliloquy; comparing with a film
+Informational texts: central ideas; how ideas interact; structure; author's purpose
+Evaluating arguments: claim and reasoning; relevant evidence; bias; comparing authors
+Argument essays: claim and counterclaim; organizing reasons; formal style; conclusion
+Research projects: focused questions; judging sources; paraphrasing; citations
+Historical fiction and memoir: fact and fiction; voice; context; writing your own
+Vocabulary: roots and affixes; allusions; synonyms and analogies; denotation and connotation
+## Science
+=cells
+Photosynthesis and respiration: what plants take in; making glucose; releasing energy; matter and energy flow | cell
+Ecosystems: populations and resources; relationships; food webs; change and biodiversity
+Atoms and molecules: elements and compounds; models of molecules; states and motion; pure substances | molecule
+Chemical reactions: signs of a reaction; conserving mass; energy in and out; synthetic materials
+Plate tectonics and rock cycle: rock cycle; evidence for drift; boundaries; natural resources | globe-plates
+Earth's history: rock layers; fossils; geologic time; dating
+Human body systems: circulation and breathing; digestion and excretion; nerves and hormones; working together | heart
+## Social studies
+Fall of Rome and Byzantium: end of the western empire; Justinian; the Orthodox church; legacy
+Islamic civilizations: the caliphates; trade; science and learning; art and law | globe-trade
+West African kingdoms: Ghana; Mali and Mansa Musa; Songhai; gold, salt and learning | globe-trade
+Medieval China and Japan: Tang and Song; Mongol rule; feudal Japan; inventions
+Medieval Europe: feudalism; the church; Crusades; the Black Death | globe-trade
+Renaissance and Reformation: humanism; art and science; printing; religious change
+Age of Exploration: motives; routes; Columbian Exchange; slave trade | globe-trade
+Scientific Revolution and Enlightenment: Copernicus to Newton; the scientific method; Locke and others; effect on government | orbit
+World regions: Africa; Asia; Europe; the Americas | globe-world
+## Arts and health
+Art history overview: ancient; Renaissance; modern; art around the world
+Songwriting and composition: melody; chords; structure; recording
+Nutrition and fitness: energy balance; macronutrients; training; body image
+Reproductive health: anatomy; menstruation; reproduction; consent and respect
+## Computing
+Python basics: variables and types; input and output; if statements; loops
+Web pages: HTML; CSS; links and images; accessibility
+Hardware and networks: CPU and memory; networks; the internet; security
+## Languages
+Spanish: everyday life: regular present verbs; food and places; ir and future plans; gender and agreement
+French: everyday life: regular present verbs; food and places; aller and future plans; gender and agreement
+# g8
+## Math
+=linear-functions
+Exponents and scientific notation: laws of exponents; zero and negative powers; scientific notation; calculating with it
+Roots and irrational numbers: square and cube roots; irrational numbers; approximating; repeating decimals to fractions
+Linear equations: variables on both sides; distributing; no solution or many; word problems
+Systems of equations: solving by graphing; substitution; elimination; word problems | graph
+Functions: what a function is; tables, graphs and rules; linear or not; describing graphs | graph
+Transformations: translations; rotations; reflections; dilations and similarity
+Pythagorean theorem: the theorem; proof; finding sides; distance on a grid | circle
+Volume of cylinders, cones and spheres: cylinders; cones; spheres; word problems | solids
+Angles, parallel lines and triangles: transversals; angle sum; exterior angles; similar triangles
+Scatter plots and two-way tables: association; line of fit; slope in context; two-way tables | graph
+## English
+Verbals, voice and mood: gerunds, participles and infinitives; active and passive; verb mood; shifts
+Ellipsis, dash and hyphen: pausing; omitting; hyphens; capitalization review
+Analyzing evidence: strongest evidence; theme and plot; central idea; objective summary
+Irony, humor and point of view: dramatic irony; verbal and situational; what characters know; suspense
+Allusion and modern retellings: myth and sacred text; traditional stories; archetypes; comparing versions
+Rhetoric and persuasion: ethos, pathos and logos; techniques; fallacies; advertising
+Argument writing: precise claims; counterclaims; evidence; style
+Research writing: questions; credible sources; quoting; formatting citations
+Novel study skills: annotating; character arcs; motifs; writing a literary paragraph
+## Science
+=waves
+=atoms
+=forces-motion
+Energy: kinetic and potential; conservation; transfer; designing a coaster
+Magnetism and electricity: charges; circuits; magnetic fields; electromagnets
+Chemical reactions and conservation: balancing; endothermic and exothermic; rates; acids and bases | molecule
+Evolution and natural selection: variation; selection; fossils and anatomy; artificial selection
+Genetics: genes and proteins; Punnett squares; mutations; genetic technology | dna
+Solar system and gravity: scale; gravity and orbits; seasons, phases and eclipses; galaxies | orbit
+Human impact on Earth: population and resources; climate; pollution; solutions
+## Social studies
+Colonial America: settlements; self-government; slavery; causes of revolution
+Revolution and new nation: independence; war; Articles of Confederation; Constitution
+Constitution and government: principles; branches; amendments; federalism
+Early republic: Washington to Jefferson; Marshall Court; War of 1812; Monroe Doctrine
+Jackson and westward expansion: Jacksonian democracy; Trail of Tears; Manifest Destiny; war with Mexico
+Industry and reform: factories; immigration; abolition; women's rights
+Civil War: causes; battles and leaders; Emancipation Proclamation; home front
+Reconstruction: amendments; Freedmen's Bureau; backlash; legacy
+Industrial age and immigration: railroads; big business; labor; cities
+## Arts and health
+Photography and media: composition; light; editing; telling a story
+Jazz, blues and popular music: roots; improvisation; rock and hip-hop; influence on society
+Mental health and wellbeing: anxiety and depression; stress; sleep; where to get help
+Substance use prevention: nicotine; alcohol; opioids; making decisions
+## Computing
+Python functions and lists: functions; lists; dictionaries; projects
+Data and spreadsheets: cleaning data; formulas; charts; misleading graphs
+Artificial intelligence basics: what AI is; training data; bias; using it responsibly
+## Languages
+Spanish: talking about the past: preterite; imperfect; choosing between them; telling a story
+French: talking about the past: passé composé; imparfait; choosing between them; telling a story
+# g9
+## Math
+=quadratics
+Solving linear equations and inequalities: multi-step equations; compound inequalities; absolute value; formulas | graph
+Linear functions and models: slope; three forms of a line; parallel and perpendicular; regression | graph
+Systems of equations and inequalities: substitution; elimination; graphing inequalities; linear programming | graph
+Exponents and radicals: rational exponents; simplifying radicals; operations; solving radical equations
+Polynomials and factoring: adding and multiplying; common factors; trinomials; special products
+Exponential functions and sequences: growth and decay; compound interest; arithmetic sequences; geometric sequences | graph
+Functions: domain and range; notation; transformations; piecewise functions | graph
+Descriptive statistics: center and spread; standard deviation; two-way tables; correlation and causation
+## English
+Short stories: plot structure; characterization; symbolism; writing an analysis
+The novel: themes; context; narrative voice; essay on a novel
+Shakespeare: Romeo and Juliet: Elizabethan theater; language; plot and characters; themes
+Epic and myth: The Odyssey: the epic hero; plot; themes; modern echoes
+Poetry analysis: imagery; meter and form; tone; comparing poems
+Rhetorical analysis: speaker, audience and purpose; appeals; devices; writing the analysis
+Grammar and style: parallel structure; phrases and clauses; semicolons and colons; concise writing
+Argument and research: thesis; evidence; counterargument; MLA citation
+Media literacy: news and opinion; bias; fact-checking; images and persuasion
+## Biology
+=dna-to-protein
+Chemistry of life: water; carbohydrates and lipids; proteins; enzymes | molecule
+Cell structure and transport: prokaryotes and eukaryotes; organelles; membranes; diffusion and osmosis | cell
+Photosynthesis and cellular respiration: ATP; light reactions and Calvin cycle; glycolysis to electron transport; fermentation | cell
+Cell cycle, mitosis and meiosis: cell cycle; mitosis; meiosis; errors and cancer | cell
+Mendelian genetics: monohybrid crosses; dihybrid crosses; other patterns; pedigrees | dna
+Evolution: evidence; natural selection; speciation; population genetics
+Classification and diversity: taxonomy; bacteria and viruses; fungi and plants; animals
+Ecology: energy flow; cycles of matter; populations; human impact
+Human body systems: circulation; nervous and endocrine; immune; digestion and excretion | heart
+## Earth science
+=plate-tectonics
+Minerals and rocks: minerals; igneous; sedimentary; metamorphic
+Atmosphere and weather: layers; global winds; fronts; severe weather
+Oceans and climate: currents; El Niño; climate records; climate change | globe-world
+Astronomy: stars; galaxies; Big Bang; planets | sky
+## Social studies
+Human geography: population; migration; urbanization; culture | globe-world
+Ancient civilizations: river valleys; Greece; Rome; Han China and Gupta India
+World religions: Hinduism and Buddhism; Judaism; Christianity; Islam
+Middle Ages: Byzantium; Islamic world; feudal Europe; Mongols | globe-trade
+Renaissance, Reformation and exploration: humanism; Luther; voyages; Atlantic world | globe-trade
+Civics: citizenship; government types; elections; rights and responsibilities
+Personal finance: budgeting; banking; credit; taxes
+## Arts and health
+Visual art foundations: drawing; color; composition; critique
+Music theory I: notation; major and minor scales; triads; ear training
+Theater: acting; Stanislavski; stagecraft; script analysis
+Health: nutrition; fitness; sexual health; first aid and CPR
+## Computing
+Computer science principles: algorithms; abstraction; data; the internet
+Python programming: control flow; functions; lists and dictionaries; files
+## Languages
+Spanish I: present tense; ser and estar; preterite; everyday vocabulary
+French I: present tense; articles and agreement; passé composé; everyday vocabulary
+German I: nouns and gender; present tense; accusative; word order
+Mandarin I: pinyin and tones; basic characters; sentence order; measure words
+Latin I: first declensions; present system; cases; reading short passages

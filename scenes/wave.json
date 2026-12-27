@@ -1,0 +1,242 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "wave",
+ "model": {
+  "type": "wave",
+  "alt": "An orange rope of beads moving in a wave from left to right, with one yellow bead that only moves up and down. Below it a tube of pale air particles bunches up and spreads out as a sound wave passes.",
+  "note": "Shown slowly. Real sound has hundreds of waves each second and moves at about 343 m/s in air."
+ },
+ "look": {
+  "backdrop": "#1b2b36",
+  "tone": "dark",
+  "accent": "#ffb454",
+  "exposure": 1.05,
+  "environment": 0.6,
+  "keyLight": 2
+ },
+ "params": [
+  {
+   "id": "amp",
+   "label": "Amplitude",
+   "min": 0.05,
+   "max": 0.55,
+   "step": 0.01,
+   "default": 0.35,
+   "unit": "m"
+  },
+  {
+   "id": "length",
+   "label": "Wavelength",
+   "min": 0.5,
+   "max": 2.4,
+   "step": 0.01,
+   "default": 1.2,
+   "unit": "m"
+  },
+  {
+   "id": "freq",
+   "label": "Frequency",
+   "min": 0.2,
+   "max": 3,
+   "step": 0.01,
+   "default": 0.8,
+   "unit": "Hz"
+  },
+  {
+   "id": "amp2",
+   "label": "Second wave amplitude",
+   "min": 0,
+   "max": 0.55,
+   "step": 0.01,
+   "default": 0.35,
+   "unit": "m"
+  },
+  {
+   "id": "phase",
+   "label": "Second wave shift",
+   "min": 0,
+   "max": 360,
+   "step": 1,
+   "default": 0,
+   "unit": "°"
+  }
+ ],
+ "layers": [
+  {
+   "id": "rope",
+   "label": "Rope wave",
+   "default": true
+  },
+  {
+   "id": "air",
+   "label": "Sound in air",
+   "default": true
+  },
+  {
+   "id": "marks",
+   "label": "Measuring arrows",
+   "default": true
+  },
+  {
+   "id": "second",
+   "label": "Second wave and total",
+   "default": false
+  }
+ ],
+ "stage": {},
+ "timeline": {
+  "label": "Time",
+  "min": 0,
+  "max": 10,
+  "default": 1,
+  "rate": 0.6,
+  "loop": true,
+  "autoplay": true,
+  "readout": "clock"
+ },
+ "cameras": {
+  "front": {
+   "azimuth": 8,
+   "elevation": 8,
+   "distance": 6.4,
+   "target": [
+    0,
+    -0.15,
+    0
+   ]
+  },
+  "rope": {
+   "azimuth": 0,
+   "elevation": 4,
+   "distance": 5,
+   "target": [
+    0,
+    0.45,
+    0
+   ]
+  },
+  "air": {
+   "azimuth": 14,
+   "elevation": 16,
+   "distance": 4.8,
+   "target": [
+    0,
+    -0.8,
+    0
+   ]
+  },
+  "both": {
+   "azimuth": -24,
+   "elevation": 16,
+   "distance": 5.8,
+   "target": [
+    0,
+    0.2,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "wavelength",
+  "frequency",
+  "speed",
+  "period",
+  "total"
+ ],
+ "hotspots": [
+  {
+   "id": "particle",
+   "part": "particle",
+   "label": "One bead",
+   "alt": "Yellow bead on the rope.",
+   "text": {
+    "simple": "It goes up and down but never travels along. Waves carry energy, not matter.",
+    "formal": "It goes up and down but never travels along. Waves carry energy, not matter."
+   },
+   "layer": "rope"
+  },
+  {
+   "id": "crest",
+   "part": "crest",
+   "label": "Crest",
+   "alt": "Top of the rope wave.",
+   "text": {
+    "simple": "The highest point of a transverse wave.",
+    "formal": "The highest point of a transverse wave."
+   },
+   "layer": "rope"
+  },
+  {
+   "id": "trough",
+   "part": "trough",
+   "label": "Trough",
+   "alt": "Bottom of the rope wave.",
+   "text": {
+    "simple": "The lowest point of a transverse wave.",
+    "formal": "The lowest point of a transverse wave."
+   },
+   "layer": "rope"
+  },
+  {
+   "id": "wavelength",
+   "part": "wavelength",
+   "label": "Wavelength",
+   "alt": "Yellow arrow between two crests.",
+   "text": {
+    "simple": "The distance from one crest to the next.",
+    "formal": "The distance from one crest to the next."
+   },
+   "layer": "marks",
+   "measures": [
+    "wavelength"
+   ]
+  },
+  {
+   "id": "amplitude",
+   "part": "amplitude",
+   "label": "Amplitude",
+   "alt": "Green arrow from the middle to the crest.",
+   "text": {
+    "simple": "The height from the rest position to the crest. More amplitude means more energy.",
+    "formal": "The height from the rest position to the crest. More amplitude means more energy."
+   },
+   "layer": "marks"
+  },
+  {
+   "id": "compression",
+   "part": "air",
+   "label": "Compression",
+   "alt": "Where air particles bunch together.",
+   "text": {
+    "simple": "Particles crowded together. Pressure is high here.",
+    "formal": "Particles crowded together. Pressure is high here."
+   },
+   "layer": "air"
+  },
+  {
+   "id": "rarefaction",
+   "part": "air",
+   "label": "Rarefaction",
+   "alt": "Where air particles are spread out.",
+   "text": {
+    "simple": "Particles spread apart. Pressure is low here.",
+    "formal": "Particles spread apart. Pressure is low here."
+   },
+   "layer": "air"
+  }
+ ],
+ "tutor": {
+  "focus": "Waves move energy; speed = frequency × wavelength.",
+  "misconceptions": [
+   "Waves carry matter along.",
+   "Louder sound travels faster.",
+   "Sound can travel through empty space."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

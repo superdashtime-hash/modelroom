@@ -1,0 +1,595 @@
+@ integral-calculus | Math | y1 | graph | Integral calculus | Areas, antiderivatives, techniques of integration and what integrals measure.
+@std First-year calculus II
+## Definite integrals and the Fundamental Theorem | front | {"params":{"kind":1,"a":0.5,"h":0,"k":0,"x":2},"layers":{"tangent":false,"area":true}}
+^ I can evaluate definite integrals and differentiate integral functions.
+. The shaded region runs from 0 to x under the curve. Slide x and compare the area with x^{3}/6.
+%reach Find x so that the area under y = ½x^{2} from 0 to x is 4.5. | m:area between 4.45 4.55 & p:kind == 1 & p:a == 0.5 & p:h == 0 & p:k == 0 | area | The antiderivative of ½x^{2} is x^{3}/6. ; Solve x^{3} = 27. | 3^{3}/6 = 4.5.
+- ∫_a^{b} f dx is the limit of Riemann sums; area below the axis counts as **negative**.
+- **FTC 1**: d/dx ∫_a^{x} f(t) dt = f(x). With an upper limit g(x), multiply by g′(x).
+- **FTC 2**: ∫_a^{b} f dx = F(b) − F(a) for any antiderivative F.
+- **Average value** = (1/(b − a)) ∫_a^{b} f dx.
+> d/dx ∫_1^{x²} cos t dt => cos(x^{2}) · 2x = **2x cos(x^{2})**.
+~ antiderivative = a function whose derivative is the given one
+~ Riemann sum = a sum of rectangle areas that approximates an integral
+?n Evaluate ∫ from 0 to 3 of x² dx. | 9 | | 0 :: 27 ÷ 3 = 9
+? What is d/dx ∫₀ˣ e^(t²) dt? | e^(x²) | 2x e^(x²) | e^(x²) − 1 | e^(x²)/2x :: FTC part 1.
+!n Evaluate ∫ from 1 to 2 of (3x² + 2) dx. | 9 | | 0 :: (8 + 4) − (1 + 2) = 9
+!n What is the average value of x² on [0, 3]? | 3 | | 0 :: 27 ÷ 3 ÷ 3 = 3
+! ∫ from −π to π of sin x dx equals… | 0 | 2 | 4 | −2 :: Sine is odd, so the areas cancel.
+## Techniques
+^ I can choose and carry out an integration technique.
+- **Substitution** when you see a function and its derivative. Change the limits too.
+- **By parts**: ∫u dv = uv − ∫v du. Pick u by LIATE: log, inverse trig, algebraic, trig, exponential.
+- **Partial fractions** for rational functions, after long division if the top's degree is too high.
+- **Trig substitution**: √(a^{2} − x^{2}) use x = a sin θ; √(a^{2} + x^{2}) use x = a tan θ.
+> ∫ x e^{x} dx => u = x, dv = e^{x} dx: **x e^{x} − e^{x} + C**.
+~ integration by parts = the product rule run backward
+~ partial fractions = splitting a rational function into simple ones
+? Which technique suits ∫ 2x cos(x²) dx? | Substitution | By parts | Partial fractions | Trig substitution :: u = x², du = 2x dx.
+? ∫ ln x dx = | x ln x − x + C | 1/x + C | (ln x)²/2 + C | x ln x + C :: By parts with u = ln x.
+! ∫ dx/(x² − 1) = | ½ ln|(x − 1)/(x + 1)| + C | ln|x² − 1| + C | arctan x + C | ½ ln|x² − 1| + C :: Partial fractions: ½[1/(x−1) − 1/(x+1)].
+! For ∫ √(9 − x²) dx, use | x = 3 sin θ | x = 3 tan θ | x = 3 sec θ | u = 9 − x² :: It fits a² − x².
+! ∫ from 0 to 1 of x e^(x²) dx = | (e − 1)/2 | e − 1 | e/2 | 2(e − 1) :: u = x² gives ½∫₀¹ eᵘ du.
+## Improper integrals
+^ I can decide whether an improper integral converges.
+- Replace an infinite limit, or a point where f blows up, with a limit.
+- **p-test at infinity**: ∫_1^{∞} dx/x^{p} converges only if **p > 1**.
+- **p-test at zero**: ∫_0^{1} dx/x^{p} converges only if **p < 1**.
+- **Comparison**: smaller than a convergent positive one converges; larger than a divergent one diverges.
+> ∫_1^{∞} dx/x^{2} => lim [1 − 1/b] = **1**.
+~ converge = approach a finite value
+~ diverge = fail to approach a finite value
+? ∫₁^∞ dx/x is… | divergent | 1 | 0 | e :: ln b grows without bound.
+?n Evaluate ∫ from 0 to ∞ of e^(−2x) dx. | 0.5 | | 0 :: 1 ÷ 2 = 0.5
+! ∫₀¹ dx/√x is… | 2 | divergent | 1 | ½ :: 2√x from 0 to 1.
+! Which converges? | ∫₁^∞ dx/x³ | ∫₁^∞ dx/√x | ∫₀¹ dx/x² | ∫₀¹ dx/x :: p = 3 > 1 at infinity.
+! ∫ from −1 to 1 of dx/x² is… | divergent | −2 | 2 | 0 :: It blows up at 0 inside the interval.
+## Applications
+^ I can set up integrals for area, volume, length and work.
+- **Area between curves**: ∫(top − bottom) dx.
+- **Disks/washers**: π∫(R^{2} − r^{2}) dx. **Shells**: 2π∫(radius)(height) dx.
+- **Arc length**: ∫√(1 + (f′)^{2}) dx.
+- **Work** = ∫F dx. For a spring, F = kx.
+> Rotate y = √x, 0 ≤ x ≤ 4, about the x-axis. => π∫x dx = **8π**.
+~ washer method = volume by slicing into rings
+~ shell method = volume by thin cylinders
+?n What is the area between y = x and y = x² to 3 decimals? | 0.167 | | 0.001 :: 1 ÷ 2 − 1 ÷ 3 = 0.167
+?n A spring has k = 200 N/m. How much work stretches it 0.1 m from rest, in joules? | 1 | J | 0 :: 200 × 0.1 × 0.1 ÷ 2 = 1
+!n Rotate y = x², 0 ≤ x ≤ 1, about the x-axis. The volume is how many times π? | 0.2 | π | 0 :: 1 ÷ 5 = 0.2
+! Region under y = f(x), x from a to b, turned about the y-axis. The shell formula is | 2π∫ x f(x) dx | π∫ f(x)² dx | 2π∫ f(x) dx | π∫ x² f(x) dx :: Radius x, height f(x).
+! The arc length of y = f(x) is | ∫√(1 + f′²) dx | ∫√(1 + f²) dx | ∫ f′ dx | ∫(1 + f′²) dx :: From ds² = dx² + dy².
+@ programming-foundations | Computing | y1 | page | Programming foundations | Trace, write and debug programs with variables, decisions, loops, functions and lists.
+@std CS1, Python
+## Values, variables and expressions
+^ I can predict the value and type of an expression.
+- Types: **int**, **float**, **str**, **bool**. A variable is a name bound to a value; **=** assigns, **==** compares.
+- 7 / 2 is 3.5, **7 // 2 is 3**, **7 % 2 is 1**, pow(2, 3) is 8.
+- "3" + "4" is "34". Convert with int("3").
+- input() always returns a **string**.
+> x = 5, then x = x + 2, then y = x * 2. => x is 7, so **y is 14**.
+~ assignment = binding a name to a value
+~ modulo (%) = the remainder of a division
+?n What is 17 % 5? | 2 | | 0 :: 17 − 15 = 2
+? What is "2" * 3 in Python? | "222" | 6 | "6" | an error :: A string times an int repeats it.
+!n What is 23 // 4? | 5 | | 0 :: 4 goes into 23 five whole times.
+! age = input() then age + 1 fails because… | age is a string | input is slow | age is a float | 1 must be quoted :: Use int(age) + 1.
+!n a = 3; b = a; a = 10. What is b? | 3 | | 0 :: b keeps the old value; changing a later does not affect it.
+## Decisions
+^ I can write and trace conditionals.
+- **if / elif / else**: only the **first** true branch runs.
+- **and** needs both, **or** needs at least one, **not** flips.
+- **Short-circuit**: in A and B, B is skipped if A is false.
+- De Morgan: not (A and B) is the same as (not A) or (not B).
+> n = 15: if n % 3 == 0: "Fizz", elif n % 5 == 0: "Buzz" => Prints **"Fizz"** only; the elif is skipped.
+~ boolean = a value that is True or False
+~ short-circuit = stopping once the result is known
+? x = 7. What is (x > 5 and x < 10)? | True | False | 7 | an error :: Both parts are true.
+? not (a or b) equals… | (not a) and (not b) | (not a) or (not b) | a and b | not a or b :: De Morgan's law.
+! score = 85: if score > 60: "D", elif score > 80: "B". What prints? | D | B | D and B | nothing :: The first true test wins, so order matters.
+! Why is (i < len(a) and a[i] > 0) safe when i is too big? | The second test is skipped | a[i] returns 0 | len grows | and ignores errors :: Short-circuit evaluation.
+! Which tests that n is even? | n % 2 == 0 | n / 2 == 0 | n % 2 = 0 | n // 2 == 0 :: No remainder when divided by 2.
+## Loops
+^ I can trace loops and avoid off-by-one errors.
+- **for** repeats over a sequence. range(5) is 0 to **4**. range(2, 10, 3) is 2, 5, 8.
+- **while** repeats as long as its test is true. Something in the body must change the test.
+- **break** leaves the loop; **continue** skips to the next pass.
+- **Accumulator** pattern: start at 0 (or 1, or empty), update each time.
+- A nested loop of n inside n runs n^{2} times.
+> total = 0; for i in range(1, 5): total += i => 1 + 2 + 3 + 4 = **10**.
+~ iteration = one pass through a loop
+~ off-by-one error = looping one time too many or too few
+?n How many times does "for i in range(3, 8)" run? | 5 | times | 0 :: 8 − 3 = 5
+?n total = 0; for i in range(4): total += i. What is total? | 6 | | 0 :: 0 + 1 + 2 + 3 = 6
+!n x = 100; while x > 10: x = x // 2. What is x at the end? | 6 | | 0 :: 100, 50, 25, 12, 6.
+!n Two nested loops each use range(6). How many times does the inner body run? | 36 | times | 0 :: 6 × 6 = 36
+! while n != 0: n = n − 2 never ends when n starts at… | 5 | 4 | 8 | 0 :: 5, 3, 1, −1 … skips 0.
+## Functions and lists
+^ I can write functions and use lists safely.
+- **def** defines a function. **Parameters** receive **arguments**. **return** sends a value back; without it you get None. Printing is not returning.
+- Names assigned inside a function are **local**.
+- Lists start at index **0**; a[-1] is the last item. a[1:3] gives items 1 and 2.
+- Lists are **mutable**: b = a gives two names for one list. Copy with a[:].
+- Test with normal, edge (empty, one item) and bad cases.
+> a = [1, 2]; b = a; b.append(3). What is a? => **[1, 2, 3]**; both names refer to the same list.
+~ parameter = a name in a function definition that receives a value
+~ mutable = able to be changed in place
+? a = [4, 8, 15, 16]. What is a[1:3]? | [8, 15] | [4, 8] | [8, 15, 16] | [4, 8, 15] :: The end index is left out.
+? def f(x): print(x * 2). What is the value of f(3)? | None | 6 | "6" | an error :: It prints 6 but returns nothing.
+!n def f(n): return 1 if n == 0 else n * f(n − 1). What is f(5)? | 120 | | 0 :: 5 × 4 × 3 × 2 × 1 = 120
+! a = [1, 2, 3]; b = a[:]; b[0] = 9. What is a? | [1, 2, 3] | [9, 2, 3] | [9] | [1, 9, 3] :: The slice made a copy.
+! Which index gives an error for a list of length 5? | 5 | 0 | 4 | −5 :: Valid indexes are 0 to 4 and −5 to −1.
+@ intro-psychology | Psychology | y1 | page | Introduction to psychology | How psychologists study the mind, and what they know about the brain, learning and memory.
+@std PSY 101
+## Research methods
+^ I can choose a method and spot what it cannot show.
+- **Experiments** change an **independent variable** and measure a **dependent variable**. **Random assignment** allows cause-and-effect claims.
+- **Correlation** r runs from −1 to +1. It does **not** show cause: there may be a third variable or reversed direction.
+- **Double-blind** designs stop expectations from shaping results.
+- Case studies are rich but may not generalize. Surveys suffer from wording and self-report bias.
+- Ethics: informed consent, no lasting harm, right to withdraw, debriefing.
+> Ice cream sales and drownings rise together. Why? => A **third variable**, hot weather, raises both.
+~ independent variable = what the researcher changes
+~ confound = another variable that could explain the result
+? Which correlation is strongest? | −0.8 | +0.5 | +0.1 | −0.3 :: Strength is the size, not the sign.
+? What lets an experiment show cause? | Random assignment | A large sample | A survey | Volunteers :: It evens out other differences.
+! A study tests whether caffeine improves recall. Recall is the… | dependent variable | independent variable | confound | control group :: It is what gets measured.
+! Neither patients nor staff know who has the drug. The study is… | double-blind | single-blind | correlational | a case study :: Both groups are unaware.
+! Self-esteem and grades correlate. We can conclude… | they are related, cause unknown | self-esteem raises grades | grades raise self-esteem | neither matters :: Direction and third variables are open.
+## The brain and neurons
+^ I can explain how neurons signal and what brain areas do.
+- **Dendrites** receive, the **axon** carries the **action potential** (all-or-none), **synapses** pass it on with **neurotransmitters**.
+- Dopamine: reward, movement. Serotonin: mood, sleep. GABA: inhibits. Acetylcholine: muscles, memory.
+- Lobes: **frontal** (planning, movement), **parietal** (touch, space), **temporal** (hearing), **occipital** (vision).
+- **Hippocampus** forms new memories. **Amygdala** handles fear. **Cerebellum** coordinates movement.
+- **Plasticity**: the brain changes with experience.
+> H.M. lost both hippocampi. What could he not do? => Form **new conscious long-term memories**, though he could still learn skills.
+~ action potential = the all-or-none electrical signal along an axon
+~ neurotransmitter = a chemical that carries a signal across a synapse
+? Which lobe handles vision? | Occipital | Frontal | Temporal | Parietal :: At the back of the brain.
+? Which structure is key to forming new memories? | Hippocampus | Cerebellum | Medulla | Thalamus :: As H.M.'s case showed.
+! A stronger stimulus makes a neuron… | fire more often | fire a bigger spike | fire a faster-moving spike | stop firing :: Spikes are all-or-none.
+! Loss of dopamine neurons is linked to… | Parkinson's disease | color blindness | dyslexia | deafness :: Dopamine helps control movement.
+! Damage to Broca's area mainly affects… | producing speech | understanding speech | vision | balance :: Wernicke's area handles comprehension.
+## Learning
+^ I can tell classical from operant conditioning.
+- **Classical** (Pavlov): a neutral stimulus paired with an **unconditioned stimulus** comes to cause a **conditioned response**.
+- **Operant** (Skinner): consequences change behavior. **Reinforcement increases** it, **punishment decreases** it.
+- **Positive = add** something, **negative = remove** something. Negative reinforcement is not punishment.
+- **Variable-ratio** schedules (slot machines) give the highest, steadiest responding.
+- **Observational** learning (Bandura): we copy models.
+> A seat-belt alarm stops when you buckle up. Which is it? => Something unpleasant is removed and behavior rises: **negative reinforcement**.
+~ reinforcement = a consequence that makes behavior more likely
+~ extinction = the fading of a response when pairing or reward stops
+? A bell alone makes the dog drool after training. The bell is the… | conditioned stimulus | unconditioned stimulus | conditioned response | reinforcer :: It was neutral before the pairing.
+? Taking away a teen's phone to reduce rudeness is… | negative punishment | negative reinforcement | positive punishment | extinction :: Something is removed and behavior should fall.
+! Which schedule is a slot machine? | Variable ratio | Fixed ratio | Variable interval | Fixed interval :: Payoff after an unpredictable number of plays.
+! After food poisoning from shrimp, the smell of shrimp makes you sick. The nausea at the smell is the… | conditioned response | unconditioned response | conditioned stimulus | reinforcer :: It was learned by pairing.
+! Bandura's Bobo doll studies showed that children… | imitate aggression they watch | only learn by reward | cannot learn from adults | ignore models :: That is observational learning.
+## Memory
+^ I can describe how memory works and why it fails.
+- **Sensory → short-term/working → long-term**. Working memory holds about 4 to 7 items; **chunking** helps.
+- **Explicit**: episodic and semantic. **Implicit**: skills, conditioning.
+- **Deep processing**, **spacing** and **self-testing** beat rereading.
+- Interference: **proactive** (old blocks new), **retroactive** (new blocks old).
+- Memory is **reconstructive**: Loftus showed that wording can change what people recall.
+> Which works best: 3 hours tonight or 1 hour on 3 days? => **Three spaced sessions**, by the spacing effect.
+~ working memory = the small store for what you are thinking about now
+~ spacing effect = learning lasts longer when study is spread out
+? Knowing how to ride a bike is… | implicit memory | episodic memory | semantic memory | sensory memory :: It is a skill.
+? You keep typing your old password. That is… | proactive interference | retroactive interference | decay | amnesia :: Old learning blocks new.
+! Which study habit has the best evidence? | Testing yourself over several days | Rereading | Highlighting | Cramming :: Retrieval plus spacing.
+! Loftus found that asking how fast cars "smashed" rather than "hit" led to… | higher speed estimates | better recall | lower estimates | no change :: The wording changed the memory.
+! Your tenth birthday party is stored in… | episodic memory | semantic memory | procedural memory | iconic memory :: It is a personal event.
+@ linear-algebra | Math | y2 | page | Linear algebra | Solve systems, and understand spaces, eigenvalues and orthogonality.
+@std Second-year linear algebra
+## Systems and row reduction
+^ I can solve Ax = b and describe all solutions.
+- Row operations: swap, scale by a nonzero number, add a multiple of one row to another. They keep the solution set.
+- **Pivots** mark leading entries. Columns without pivots give **free variables**.
+- No solution if a row reads 0 = nonzero. A unique solution needs a pivot in every column.
+- General solution = one particular solution + all solutions of **Ax = 0**.
+> x + y = 3, 2x + 2y = 7 => Row 2 − 2·Row 1 gives 0 = 1: **no solution**.
+~ pivot = the first nonzero entry in a row of echelon form
+~ free variable = a variable that can take any value
+? A 3×5 matrix has 3 pivots. How many free variables does Ax = 0 have? | 2 | 3 | 5 | 0 :: 5 columns − 3 pivots.
+?n Solve x + 2y = 7, 3x − y = 0. What is x? | 1 | | 0 :: y is 3x, so 7x is 7.
+! A homogeneous system with more unknowns than equations has… | infinitely many solutions | no solution | exactly one | only zero :: There is always a free variable.
+! Which is NOT an elementary row operation? | Multiplying a row by 0 | Swapping rows | Scaling a row by −3 | Adding twice one row to another :: It destroys information.
+!n For which k is x + 2y = 1, 3x + ky = 5 inconsistent? | 6 | | 0 :: 3 × 2 = 6
+## Matrices and determinants
+^ I can multiply and invert matrices and use determinants.
+- (AB)_{ij} = row i of A · column j of B. In general **AB ≠ BA**. (AB)^{−1} = B^{−1}A^{−1}, (AB)^{T} = B^{T}A^{T}.
+- 2×2: det = ad − bc, and A^{−1} = (1/det)[d −b; −c a].
+- **det ≠ 0 ⇔ invertible ⇔ independent columns ⇔ only x = 0 solves Ax = 0**.
+- det(AB) = det A det B; det(cA) = c^{n} det A; a swap flips the sign. |det| is a volume scale factor.
+> det [3 1; 4 2] => 6 − 4 = **2**, so it is invertible.
+~ determinant = the signed volume scale factor of a matrix
+~ invertible = having a matrix that undoes it
+?n Find det [2 5; 1 4]. | 3 | | 0 :: 2 × 4 − 5 × 1 = 3
+? (AB)⁻¹ equals… | B⁻¹A⁻¹ | A⁻¹B⁻¹ | AB⁻¹ | (BA)⁻¹ always :: Undo the last step first.
+!n A is 3×3 with det A = 2. What is det(3A)? | 54 | | 0 :: 3 × 3 × 3 × 2 = 54
+! det A = 0 means… | the columns are dependent | A = 0 | A is invertible | Ax = b always has a solution :: The volume collapses.
+!n det A = 4 and det B = −3. What is det(AB⁻¹) to 2 decimals? | -1.33 | | 0.01 :: 4 ÷ (−3) = −1.33
+## Vector spaces, basis and rank
+^ I can test for subspaces and find bases and dimensions.
+- A **subspace** contains 0 and is closed under addition and scaling.
+- A **basis** is independent and spans. Every basis has the same size: the **dimension**.
+- **Column space**: pivot columns of the original A. **Null space**: solutions of Ax = 0.
+- **Rank–nullity**: rank + nullity = number of columns. Row rank = column rank.
+> A is 4×6 with rank 3. Nullity? => 6 − 3 = **3**.
+~ span = all linear combinations of a set of vectors
+~ rank = the dimension of the column space
+? Which is a subspace of R²? | the line y = 3x | the line y = 3x + 1 | the first quadrant | the unit circle :: It passes through 0 and is closed.
+?n A 5×8 matrix has rank 5. What is its nullity? | 3 | | 0 :: 8 − 5 = 3
+!n What is the dimension of the space of 2×2 symmetric matrices? | 3 | | 0 :: The entries a, b = c and d are free: three of them.
+! Four vectors in R³ are always… | dependent | independent | a basis | orthogonal :: At most 3 can be independent.
+! For which b can Ax = b be solved? | b in the column space of A | b in the null space | every b | only b = 0 :: Ax is a combination of the columns.
+## Eigenvalues and orthogonality
+^ I can diagonalize a matrix and project onto a subspace.
+- **Av = λv**, v ≠ 0. Solve **det(A − λI) = 0**. Trace = sum and det = product of eigenvalues.
+- A is **diagonalizable** (A = PDP^{−1}) iff it has n independent eigenvectors. n distinct eigenvalues are enough. Then A^{k} = PD^{k}P^{−1}.
+- **Spectral theorem**: a real symmetric matrix has real eigenvalues and an orthonormal eigenbasis.
+- Projection of b on a: (a·b / a·a) a. **Least squares**: A^{T}Ax̂ = A^{T}b.
+> [2 1; 1 2] => λ^{2} − 4λ + 3 = 0, **λ = 1, 3** with eigenvectors (1, −1), (1, 1).
+~ eigenvector = a nonzero vector that a matrix only stretches
+~ orthogonal = at right angles; dot product zero
+?n A 2×2 matrix has trace 7 and one eigenvalue 2. What is the other? | 5 | | 0 :: 7 − 2 = 5
+? 0 is an eigenvalue of A exactly when… | A is not invertible | A = 0 | A is symmetric | A is diagonal :: det A is the product of the eigenvalues.
+! Which matrix is NOT diagonalizable? | [1 1; 0 1] | [1 0; 0 1] | [2 1; 1 2] | [1 0; 0 3] :: λ = 1 twice, but only one eigenvector.
+!n Project b = (3, 4) onto a = (1, 0). What is the first component? | 3 | | 0 :: 3 × 1 + 4 × 0 = 3
+!n A has eigenvalues 2 and 5. What is the largest eigenvalue of A³? | 125 | | 0 :: 5 × 5 × 5 = 125
+@ organic-mechanisms | Chemistry | y2 | page | Substitution and elimination | Predict products and mechanisms for SN1, SN2, E1 and E2 reactions.
+@std Second-year organic chemistry
+## Nucleophiles, electrophiles and leaving groups
+^ I can identify the roles in a reaction and draw arrows.
+- **Nucleophiles** give an electron pair; **electrophiles** accept one. Curved arrows start at electrons.
+- Good **leaving groups** are weak bases: I⁻ > Br⁻ > Cl⁻ ≫ F⁻; tosylate is excellent; **OH⁻ is poor** until protonated.
+- Basicity is attraction to H⁺ (equilibrium). Nucleophilicity is speed of attack on carbon (kinetics).
+- In protic solvents nucleophilicity rises **down** a group (I⁻ > Cl⁻), because small ions are held by hydrogen bonds.
+> Why does ROH react with HBr but not with NaBr? => Acid turns OH into **H_2O, a good leaving group**.
+~ nucleophile = an electron-pair donor that attacks carbon
+~ leaving group = the group that departs with the bonding electrons
+? Which is the best leaving group? | I⁻ | F⁻ | OH⁻ | NH₂⁻ :: It is the weakest base.
+? Curved arrows show the movement of… | electron pairs | atoms | protons | charges only :: Tail at the electrons, head where they go.
+! In methanol, which is the best nucleophile? | I⁻ | F⁻ | Cl⁻ | Br⁻ :: Large and poorly solvated.
+! Why convert an alcohol to a tosylate? | To make a good leaving group | To make it basic | To oxidize it | To add a carbon :: And the stereocenter is kept.
+! Which is a strong base but a poor nucleophile? | tert-Butoxide | Iodide | Cyanide | Azide :: It is too bulky to reach carbon.
+## SN2 and SN1
+^ I can predict rate, stereochemistry and conditions.
+- **SN2**: one step, rate = k[RX][Nu], **inversion**. Methyl > primary > secondary; tertiary does not react. Best with strong nucleophiles in **polar aprotic** solvents (DMSO, acetone).
+- **SN1**: via a **carbocation**, rate = k[RX], mostly **racemization**. Tertiary > secondary; allylic and benzylic are also fast. Best with weak nucleophiles in **polar protic** solvents.
+- Carbocations **rearrange** by hydride or methyl shifts to become more stable.
+> (R)-2-bromobutane + NaCN in DMSO => SN2 with inversion: **(S)-2-methylbutanenitrile**.
+~ inversion = the flipping of a stereocenter during SN2
+~ carbocation = a positively charged carbon with three bonds
+? Which reacts fastest by SN2? | CH₃Br | (CH₃)₂CHBr | (CH₃)₃CBr | CH₃CH₂Br :: It is the least hindered.
+?n An SN2 rate is measured. Both [RX] and [Nu] are doubled. By what factor does the rate rise? | 4 | | 0 :: 2 × 2 = 4
+! An optically pure tertiary chloride is warmed in ethanol. The ether formed is… | mostly racemic | fully inverted | fully retained | not formed at all :: The planar cation is attacked on both faces.
+! In an SN1 reaction [Nu] is tripled. The rate… | does not change | triples | is 9 times larger | falls :: The nucleophile is not in the slow step.
+! Which solvent favors SN2? | DMSO | Water | Methanol | Acetic acid :: It is polar aprotic and leaves the nucleophile free.
+## E2 and E1
+^ I can predict the alkene product.
+- **E2**: one step, strong base, rate = k[RX][B]. H and leaving group must be **anti-periplanar** (both axial in a cyclohexane).
+- **E1**: via a carbocation, weak base, competes with SN1. **Heat favors elimination**.
+- **Zaitsev**: the more substituted alkene is favored. A **bulky base** gives the less substituted **Hofmann** product.
+- Trans alkenes are more stable than cis.
+> 2-bromobutane + NaOEt, heat => E2, Zaitsev: mostly **trans-2-butene**.
+~ anti-periplanar = on opposite sides, in the same plane
+~ Zaitsev's rule = the more substituted alkene is the major product
+? 2-Bromo-2-methylbutane with potassium tert-butoxide gives mainly… | 2-methyl-1-butene | 2-methyl-2-butene | an ether | 1-butene :: A bulky base takes the easier hydrogen.
+? What geometry does E2 need? | Anti-periplanar | Eclipsed at 90° | Planar carbocation | Any :: So the orbitals overlap as the π bond forms.
+! On a cyclohexane chair, E2 needs the H and leaving group to be… | both axial | both equatorial | one of each | cis :: Trans-diaxial is anti.
+! Raising the temperature favors… | elimination over substitution | substitution over elimination | SN2 | neither :: Elimination has the larger entropy gain.
+! An alkyl halide shows a large rate drop when its β-hydrogens are replaced by deuterium. The mechanism is… | E2 | E1 | SN1 | SN2 :: The C–H bond breaks in the slow step.
+## Choosing the mechanism
+^ I can decide which pathway wins.
+- **Primary**: SN2, unless the base is bulky, then E2.
+- **Secondary**: weak base and good nucleophile (I⁻, CN⁻, N_3⁻, RS⁻) gives SN2; strong base (RO⁻, HO⁻) gives E2.
+- **Tertiary**: strong base gives E2; weak base in protic solvent gives SN1 + E1.
+- **Vinyl and aryl halides** do none of these under normal conditions.
+> 2-bromopropane + NaOEt => Secondary with a strong base: **E2, propene**.
+~ solvolysis = a reaction in which the solvent is the nucleophile
+~ steric hindrance = blocking by bulky groups
+? 1-Bromobutane + NaCN → | SN2 | E2 | SN1 | E1 :: Primary with a good nucleophile.
+? tert-Butyl bromide + NaOEt → | E2 | SN2 | SN1 only | no reaction :: SN2 cannot happen at a tertiary carbon.
+! 2-Bromobutane + NaN₃ in DMF → | SN2 | E2 | E1 | SN1 :: Azide is a good nucleophile and a weak base.
+! Bromobenzene + NaI in acetone → | no reaction | SN2 | SN1 | E2 :: sp² carbon blocks backside attack and gives an unstable cation.
+! 1-Bromobutane + potassium tert-butoxide → mainly | 1-butene | 2-butene | tert-butyl butyl ether | butane :: A bulky base gives E2.
+@ data-structures-algorithms | Computing | y2 | page | Data structures and algorithms | Choose the right structure, and work out what it costs.
+@std CS2
+## Big O
+^ I can find the running time of code.
+- Big O is an **upper bound on growth**. Drop constants and lower terms: 3n^{2} + 5n is O(n^{2}).
+- Order: 1 < log n < n < n log n < n^{2} < 2^{n} < n!
+- Loops in sequence add; nested loops multiply. Halving each time is **log n**.
+- **Amortized** cost averages over a sequence: appending to a dynamic array is O(1) amortized, though one resize is O(n).
+- **Master theorem** case: T(n) = 2T(n/2) + O(n) gives O(n log n).
+> for i in range(n): j = 1; while j < n: j *= 2 => n × log n = **O(n log n)**.
+~ Big O = an upper bound on how cost grows with input size
+~ amortized = averaged over many operations
+? What is 5n log n + 100n in Big O? | O(n log n) | O(n) | O(n²) | O(100n) :: The fastest-growing term wins.
+?n Binary search on 1,024 sorted items needs at most about how many halvings? | 10 | | 1 :: 2¹⁰ is 1,024.
+! T(n) = T(n/2) + O(1) solves to | O(log n) | O(n) | O(n log n) | O(1) :: One constant step per halving.
+!n An O(n²) program takes 2 s for n = 1,000. About how many seconds for n = 5,000? | 50 | s | 0 :: 2 × 5 × 5 = 50
+! for i in range(n): for j in range(i): … runs in | O(n²) | O(n) | O(n log n) | O(2ⁿ) :: 0 + 1 + … + (n − 1) = n(n − 1)/2.
+## Lists, stacks, queues and hash tables
+^ I can pick a linear structure or hash table.
+- **Array**: O(1) index, O(n) insert in the middle. **Linked list**: O(1) insert at a known node, O(n) to find.
+- **Stack**: last in, first out (undo, calls, DFS). **Queue**: first in, first out (scheduling, BFS).
+- **Hash table**: O(1) expected lookup, O(n) worst case. Collisions: **chaining** or open addressing. Resize when the load factor is high.
+- Hash tables do not keep sorted order.
+> Check brackets match in "([)]". => Push openers, pop on closers: ")" meets "[" so it is **not balanced**.
+~ stack = last in, first out
+~ load factor = items divided by buckets
+? Which structure does breadth-first search use? | Queue | Stack | Heap | Hash table only :: It visits in order of discovery.
+? Push 1, 2, 3 onto a stack, then pop twice. What was popped last? | 2 | 1 | 3 | nothing :: 3 comes off first, then 2.
+! You need fast lookup by key and do not care about order. Use a | hash table | sorted array | linked list | stack :: Expected O(1).
+! What makes hash table operations O(n) in the worst case? | All keys fall in one bucket | The table is empty | Keys are integers | The load factor is low :: Then it is a linked list.
+!n A table has 150 items in 200 buckets. What is the load factor? | 0.75 | | 0 :: 150 ÷ 200 = 0.75
+## Trees and heaps
+^ I can use search trees and heaps.
+- **BST**: left < node < right. Search, insert and delete are O(h): log n if balanced, **n if degenerate** (sorted input).
+- **AVL** and **red–black** trees rotate to keep h = O(log n).
+- **In-order** traversal of a BST gives sorted order.
+- **Binary heap**: complete tree, parent ≤ children (min-heap). Peek O(1), insert and extract O(log n), **build O(n)**. In an array, the children of i are 2i + 1 and 2i + 2.
+> Insert 5, 3, 8, 1, 4 in a BST. In-order? => **1, 3, 4, 5, 8**.
+~ binary search tree = a tree with smaller keys left and larger keys right
+~ heap = a complete tree whose root is the smallest (or largest) item
+? Inserting 1, 2, 3, … n into a plain BST gives height | n − 1 | log n | n/2 | 1 :: It becomes a linked list.
+?n In a 0-indexed heap array, what is the index of the left child of node 4? | 9 | | 0 :: 2 × 4 + 1 = 9
+! Which traversal of a BST visits keys in sorted order? | In-order | Pre-order | Post-order | Level-order :: Left, node, right.
+! Best structure for repeatedly taking the smallest item while adding new ones? | Min-heap | Sorted array | Stack | Hash table :: Both operations are O(log n).
+! How long does it take to build a heap from n items? | O(n) | O(n log n) | O(log n) | O(n²) :: Most nodes sift down only a little.
+## Sorting and graphs
+^ I can compare sorts and apply graph algorithms.
+- **Merge sort**: O(n log n) always, stable, O(n) extra space. **Quicksort**: O(n log n) average, **O(n^{2}) worst**, in place. **Insertion sort**: O(n) when nearly sorted.
+- Comparison sorts cannot beat **Ω(n log n)**. Counting sort can, on small integers.
+- **BFS**: shortest paths with equal weights. **DFS**: cycles, topological order. Both O(V + E).
+- **Dijkstra**: nonnegative weights, O((V + E) log V) with a heap. **Bellman–Ford** handles negative edges. **Kruskal/Prim**: minimum spanning trees.
+> A→B 4, A→C 1, C→B 2. Shortest A to B? => Through C: 1 + 2 = **3**.
+~ stable sort = one that keeps equal items in their original order
+~ topological order = an order in which every edge points forward
+? Which sort is best for a nearly sorted array? | Insertion sort | Selection sort | Quicksort with first pivot | Heapsort :: It runs in about O(n).
+? Which finds fewest-edge paths? | BFS | DFS | Kruskal | Merge sort :: It explores level by level.
+! Dijkstra's algorithm can fail when the graph has | negative edges | cycles | many vertices | equal weights :: A finished node might still be improved.
+! Quicksort's worst case comes from | very unbalanced pivots | random input | equal halves | small arrays :: One side has n − 1 items each time.
+!n How many edges has a spanning tree of a connected graph with 12 vertices? | 11 | | 0 :: 12 − 1 = 11
+@ quantum-mechanics | Physics | y3 | page | Quantum mechanics | Wavefunctions, operators, the standard solvable systems and spin.
+@std Third-year quantum mechanics
+## Wavefunctions and measurement
+^ I can normalize states and compute probabilities.
+- **|ψ|^{2}** is a probability density; ∫|ψ|^{2} dx = 1.
+- Observables are **Hermitian operators**: real eigenvalues, orthogonal eigenstates. Measurement gives an eigenvalue a_n with probability |⟨a_n|ψ⟩|^{2} and leaves the system in that eigenstate.
+- p̂ = −iħ d/dx. Expectation: ⟨A⟩ = ∫ψ* Âψ dx.
+- **[x, p] = iħ**, so σ_xσ_p ≥ ħ/2. In general σ_Aσ_B ≥ |⟨[A, B]⟩|/2.
+- Commuting observables share eigenstates and can be known together.
+> ψ = (3|1⟩ + 4i|2⟩)/5. Probability of state 2? => |4i/5|^{2} = **0.64**.
+~ Hermitian = equal to its own conjugate transpose
+~ commutator = [A, B] = AB − BA
+?n ψ = 0.6|1⟩ + 0.8|2⟩. What is the probability of finding state 1? | 0.36 | | 0 :: 0.6 × 0.6 = 0.36
+? Why must observables be Hermitian? | Their eigenvalues are real | They commute | They are positive | They are unitary :: Measured values are real numbers.
+!n E₁ = 2 eV has probability 0.75 and E₂ = 6 eV has 0.25. What is ⟨E⟩? | 3 | eV | 0 :: 2 × 0.75 + 6 × 0.25 = 3
+! Position is measured and found at x₀. At once afterward the momentum is | very uncertain | exactly zero | unchanged | exactly known :: A narrow ψ(x) is a wide ψ(p).
+! [A, B] = 0 implies that | A and B have a common eigenbasis | A = B | both are zero | A and B are unitary :: So both can be sharp at once.
+## The Schrödinger equation in one dimension
+^ I can solve wells and barriers.
+- iħ ∂ψ/∂t = Ĥψ. Energy eigenstates evolve by a phase e^{−iEt/ħ}, so they are **stationary**. Superpositions change at (E_2 − E_1)/ħ.
+- **Infinite well** of width L: E_n = n^{2}π^{2}ħ^{2}/2mL^{2}, ψ_n = √(2/L) sin(nπx/L).
+- ψ is continuous; ψ′ is too, unless V is infinite. State n has **n − 1 nodes**.
+- **Tunneling**: T ≈ e^{−2κL}, κ = √(2m(V − E))/ħ.
+> E_1 = 4 eV. What is E_3? => 9 × 4 = **36 eV**.
+~ stationary state = a state whose probability density does not change
+~ tunneling = passing through a barrier that is classically forbidden
+?n Infinite well: E₁ = 2 eV. What photon energy lifts n = 1 to n = 2? | 6 | eV | 0 :: 2 × 4 − 2 = 6
+? The well is made twice as wide. The energies become | 1/4 as large | 1/2 as large | twice as large | 4 times as large :: E goes with 1/L².
+!n How many nodes does the n = 5 state have inside the well? | 4 | | 0 :: 5 − 1 = 4
+! Which has a time-dependent |ψ|²? | A superposition of two energies | The ground state | Any eigenstate | The n = 7 state :: The relative phase turns.
+! Doubling a thick barrier's width changes T from 10⁻³ to about | 10⁻⁶ | 5 × 10⁻⁴ | 2 × 10⁻³ | 10⁻⁴ :: The exponent doubles.
+## Oscillator and hydrogen
+^ I can use the harmonic oscillator and hydrogen results.
+- **Oscillator**: E_n = (n + ½)ħω, n = 0, 1, 2… Ladder: a|n⟩ = √n|n − 1⟩, a†|n⟩ = √(n + 1)|n + 1⟩.
+- **Zero-point energy** ½ħω follows from uncertainty.
+- **Hydrogen**: E_n = −13.6 eV/n^{2}. l = 0 … n − 1, m = −l … l. Degeneracy n^{2}, or **2n^{2} with spin**.
+- L^{2} = l(l + 1)ħ^{2}, L_z = mħ.
+> Photon for n = 3 → 2? => 13.6(1/4 − 1/9) = **1.89 eV** (red).
+~ zero-point energy = the lowest possible energy, above zero
+~ degeneracy = the number of states with the same energy
+?n What is the energy of hydrogen in n = 2? | -3.4 | eV | 0 :: −13.6 ÷ 4 = −3.4
+? Spacing between neighboring oscillator levels is | ħω | ½ħω | nħω | ħω/n :: The levels are evenly spaced.
+!n Counting spin, how many states has the n = 3 level of hydrogen? | 18 | | 0 :: 2 × 3 × 3 = 18
+! a†|3⟩ = | 2|4⟩ | √3|4⟩ | √3|2⟩ | 4|4⟩ :: √(3 + 1) = 2.
+! For l = 2, how many values can L_z take? | 5 | 2 | 3 | 4 :: m = −2, −1, 0, 1, 2.
+## Spin and identical particles
+^ I can work with spin-½ and exchange symmetry.
+- Spin-½: S_z = ±ħ/2, S_i = (ħ/2)σ_i, [S_x, S_y] = iħS_z.
+- |+x⟩ = (|↑⟩ + |↓⟩)/√2. A spin at angle θ to z is found up with probability **cos^{2}(θ/2)**.
+- Two spin-½: **triplet** (S = 1, symmetric) and **singlet** (S = 0, antisymmetric).
+- **Fermions** (half-integer spin) have antisymmetric total states, giving **Pauli exclusion**. **Bosons** are symmetric.
+> Prepare |+x⟩ and measure S_z. => ±ħ/2 with **50% each**.
+~ fermion = a particle with half-integer spin
+~ singlet = the S = 0 state of two spin-½ particles
+?n A spin is up along an axis 60° from z. What is the probability of finding S_z up? | 0.75 | | 0.001 :: cos² 30° is 3/4.
+? Which is a boson? | Photon | Electron | Proton | Neutron :: Spin 1.
+! Measure S_z (up), then S_x, then S_z again. The second S_z result is up with probability | 1/2 | 1 | 0 | 1/4 :: Measuring S_x erased S_z.
+! Two electrons share the same spatial orbital. Their spin state is | the singlet | the triplet | any | both up :: A symmetric space part needs antisymmetric spin.
+!n Combining spin 1 with spin ½ gives how many states in all? | 6 | | 0 :: 3 × 2 = 6
+@ special-relativity | Physics | y4 | page | Special relativity and four-vectors | From Einstein's two postulates to invariant mass and particle collisions.
+@std Advanced undergraduate relativity
+## Postulates and time dilation
+^ I can apply time dilation and length contraction.
+- Postulates: the laws of physics are the same in all inertial frames; **c is the same for every inertial observer**.
+- **γ = 1/√(1 − β^{2})**, β = v/c.
+- **Time dilation**: Δt = γ Δτ, where τ is **proper time**, measured by one clock present at both events.
+- **Length contraction**: L = L_0/γ, only along the motion.
+- **Simultaneity is relative** for events at different places.
+> β = 0.6. => γ = 1/√0.64 = **1.25**.
+~ proper time = time between events on a clock present at both
+~ Lorentz factor = γ, which grows without limit as v nears c
+?n What is γ for β = 0.8? Give 2 decimals. | 1.67 | | 0.01 :: 1 ÷ 0.6 = 1.67
+? A clock flies past you. You measure its ticks as | slower than yours | faster | the same | stopped :: Moving clocks run slow by γ.
+!n A 100 m ship moves at 0.6c. What length do you measure? | 80 | m | 0 :: 100 × 0.8 = 80
+!n A muon lives 2.2 μs at rest. With γ = 5, how long does it live in the lab? | 11 | μs | 0 :: 2.2 × 5 = 11
+! Two events are simultaneous but 1 km apart in frame S. In a frame moving along that line they are | not simultaneous | simultaneous | in the same place | reversed for every speed :: Δt′ = −γvΔx/c².
+## Lorentz transformations and spacetime
+^ I can transform events and use the interval.
+- x′ = γ(x − vt), t′ = γ(t − vx/c^{2}), y′ = y, z′ = z.
+- **Interval**: s^{2} = c^{2}Δt^{2} − Δx^{2} is the same in every frame. **Timelike** (s^{2} > 0) can be causal; **spacelike** (s^{2} < 0) cannot; **lightlike** = 0.
+- **Velocity addition**: u = (u′ + v)/(1 + u′v/c^{2}). It never exceeds c.
+- **Rapidity** φ = artanh β adds simply along a line.
+> 0.5c + 0.5c => 1.0/1.25 = **0.8c**.
+~ invariant interval = the spacetime separation all observers agree on
+~ spacelike = separated so that no signal can link the events
+?n A ship at 0.6c fires a probe forward at 0.6c. What is the probe's speed, in units of c? | 0.882 | c | 0.001 :: 1.2 ÷ 1.36 = 0.882
+? Δt = 5 s and Δx = 3 light-seconds. The interval is | timelike | spacelike | lightlike | undefined :: 25 − 9 > 0.
+!n Two events are 5 s and 3 light-seconds apart. What is the proper time between them? | 4 | s | 0 :: √(25 − 9) is √16.
+! Two events are spacelike separated. Then | their time order depends on the frame | one causes the other | they occur at the same place in some frame | light can join them :: No cause can link them.
+! A light beam is sent forward from a ship at 0.9c. You measure its speed as | c | 1.9c | 0.9c | 0.1c :: The second postulate.
+## Energy and momentum
+^ I can use relativistic energy and momentum.
+- **E = γmc^{2}**, **p = γmv**, kinetic energy K = (γ − 1)mc^{2}.
+- **E^{2} = (pc)^{2} + (mc^{2})^{2}**. For massless particles E = pc.
+- β = pc/E.
+- At low speed K → ½mv^{2}. As v → c the energy grows without limit.
+> An electron (0.511 MeV) has γ = 3. K? => 2 × 0.511 = **1.022 MeV**.
+~ rest energy = mc²
+~ invariant mass = √(E² − p²c²)/c², the same in all frames
+?n A particle has pc = 3 GeV and mc² = 4 GeV. What is E? | 5 | GeV | 0 :: √(9 + 16) is √25.
+?n A particle has pc = 3 GeV and total energy 5 GeV. What is its speed, in units of c? | 0.6 | c | 0 :: 3 ÷ 5 = 0.6
+!n A proton (938 MeV) has K = 938 MeV. What is γ? | 2 | | 0 :: 938 ÷ 938 + 1 = 2
+! A photon has | momentum but no mass | mass but no momentum | neither | rest energy hf :: E = pc.
+! Doubling the momentum of an ultra-relativistic particle about | doubles its energy | quadruples its energy | leaves its energy the same | doubles its speed :: E ≈ pc.
+## Four-vectors and collisions
+^ I can solve collisions with invariants.
+- **Four-momentum** P = (E/c, **p**), with P·P = m^{2}c^{2}. Total P is conserved.
+- The **invariant** s = (P_1 + P_2)^{2} is the same in every frame; √s is the energy in the center-of-mass frame.
+- **Threshold**: products at rest in the CM frame, so √s = Σm_f c^{2}.
+- A collider beats a fixed target: √s = 2E versus √s ≈ √(2Emc^{2}).
+- A photon cannot turn into e⁺e⁻ in empty space: energy and momentum cannot both balance.
+> Two 7 TeV beams meet head-on. => √s = **14 TeV**.
+~ four-momentum = energy and momentum joined in one vector
+~ threshold energy = the least energy that makes a reaction possible
+?n Two photons of 4 GeV and 9 GeV meet head-on. What is √s? | 12 | GeV | 0 :: √s is 2√(4 × 9), or 2 × 6.
+? Which is conserved but not invariant? | Total energy | Rest mass | The interval | The speed of light :: It is the same over time but differs between frames.
+!n A particle at rest of mass 10 GeV/c² decays into two photons. What is the energy of each? | 5 | GeV | 0 :: 10 ÷ 2 = 5
+! Why are colliders better than fixed targets for making heavy particles? | More of the energy is available in the CM frame | Beams are denser | Momentum is larger | Targets melt :: No energy is tied up in the motion of the debris.
+! Pair production needs a nucleus nearby to | take up momentum | give charge | absorb the photon's mass | slow the photon :: Otherwise conservation fails.
+@ epidemiology | Health | y4 | page | Epidemiology | Measure disease, design studies, and judge whether a link is a cause.
+@std Advanced undergraduate epidemiology
+## Measuring disease
+^ I can calculate and compare frequency measures.
+- **Prevalence** = existing cases ÷ population. **Cumulative incidence** = new cases ÷ people at risk at the start. **Incidence rate** = new cases ÷ person-time.
+- In a steady state, prevalence ≈ **incidence rate × duration**.
+- A treatment that prolongs life without curing **raises** prevalence.
+- **Case fatality** = deaths ÷ cases. **Mortality rate** = deaths ÷ population.
+- **Age-standardize** before comparing populations.
+> 200 people followed; 10 have it at the start; 19 of the rest get it. Cumulative incidence? => 19/190 = **10%**.
+~ prevalence = the share of people who have a condition at a time
+~ person-time = the sum of the time each person was at risk
+?n 50 new cases arise in 10,000 person-years. What is the rate per 1,000 person-years? | 5 | | 0 :: 50 ÷ 10000 × 1000 = 5
+? A new drug keeps patients alive longer but does not cure. Prevalence… | rises | falls | stays the same | becomes incidence :: Longer duration means more existing cases.
+!n Incidence is 4 per 1,000 per year and disease lasts 5 years. What is the approximate prevalence per 1,000? | 20 | | 0 :: 4 × 5 = 20
+!n 400 cases and 12 deaths. What is the case fatality in percent? | 3 | % | 0 :: 12 ÷ 400 × 100 = 3
+! Florida has a higher crude death rate than Alaska mainly because | its population is older | its care is worse | it is warmer | it counts better :: Age-standardized rates are needed.
+## Study designs
+^ I can choose a design and its measure.
+- **Cohort**: start with exposure, follow for disease. Gives incidence and **relative risk**. Good for rare exposures.
+- **Case–control**: start with disease, look back. Gives the **odds ratio**. Good for rare diseases; prone to recall bias.
+- **Cross-sectional**: one moment, gives prevalence; time order is unclear. **Ecological**: group data; beware the ecological fallacy.
+- **Randomized trial**: best for cause. Analyze by **intention to treat**.
+> A rare cancer, limited time. Which design? => **Case–control**.
+~ cohort study = following exposed and unexposed people over time
+~ intention to treat = analyzing people in the group they were assigned to
+? Which design suits a rare exposure, such as a factory chemical? | Cohort | Case–control | Cross-sectional | Case report :: Enroll people because they are exposed.
+? Which cannot directly give incidence? | Case–control | Cohort | Randomized trial | Population registry :: The investigator sets the number of cases.
+! Countries that eat more fat have more breast cancer. Concluding that women who eat more fat get it is | the ecological fallacy | recall bias | lead-time bias | confounding by age only :: Group data may not hold for individuals.
+! Why analyze by intention to treat? | To keep the balance made by randomization | To drop those who quit | To raise power | To remove blinding :: Dropping people brings back confounding.
+! Mothers of sick babies remember drug use better than other mothers. This is | recall bias | selection bias | lead-time bias | confounding :: Information differs by outcome.
+## Measures of association and screening
+^ I can compute RR, OR, NNT and test accuracy.
+- **RR** = risk in exposed ÷ risk in unexposed. **OR** = ad/bc. OR ≈ RR when disease is rare.
+- **Risk difference** = the subtraction; **NNT** = 1/|risk difference|.
+- **Sensitivity** = positives among the diseased. **Specificity** = negatives among the healthy.
+- **PPV** depends on **prevalence**: a rare disease gives many false positives.
+- Screening biases: **lead time** and **length**.
+> 1,000 people, prevalence 1%, sensitivity 90%, specificity 90%. PPV? => 9/(9 + 99) = **8.3%**.
+~ relative risk = the ratio of two risks
+~ positive predictive value = the chance of disease given a positive test
+?n Risk is 12% in smokers and 4% in others. What is the relative risk? | 3 | | 0 :: 12 ÷ 4 = 3
+?n A table has a = 30, b = 70, c = 10, d = 90. What is the odds ratio to 2 decimals? | 3.86 | | 0.01 :: 30 × 90 ÷ (70 × 10) = 3.86
+!n A drug cuts risk from 10% to 6%. What is the NNT? | 25 | | 0 :: 100 ÷ (10 − 6) = 25
+!n 100 people have a disease and 85 test positive. What is the sensitivity in percent? | 85 | % | 0 :: 85 ÷ 100 × 100 = 85
+! A test is used in a population where the disease is rarer. Its PPV | falls | rises | stays the same | becomes the sensitivity :: More of the positives are false.
+## Bias, confounding and cause
+^ I can judge whether an association is causal.
+- A **confounder** is linked to the exposure, affects the outcome, and is **not on the causal path**. Control it by randomizing, restricting, matching, stratifying or modeling.
+- Do **not** adjust for a **mediator** or a **collider**.
+- **Effect modification**: the true effect differs between groups. Report it; do not adjust it away.
+- **Bradford Hill**: strength, consistency, temporality (the only essential one), dose–response, plausibility and others.
+- Epidemics: **R_0** and herd immunity threshold **1 − 1/R_0**.
+> R_0 = 4. Herd immunity threshold? => 1 − 1/4 = **75%**.
+~ confounder = a common cause that distorts an association
+~ collider = a variable caused by both the exposure and the outcome
+? Coffee drinkers get more lung cancer, but not after separating smokers from nonsmokers. Smoking is a | confounder | mediator | collider | effect modifier :: It is tied to coffee and causes cancer.
+?n R₀ = 5. What percent must be immune for herd immunity? | 80 | % | 0 :: (1 − 1 ÷ 5) × 100 = 80
+! Which Bradford Hill criterion is essential? | Temporality | Strength | Specificity | Analogy :: The cause must come first.
+! A vaccine works well in children but not in older adults. Age is an | effect modifier | confounder | mediator | instrument :: The effect itself differs by group.
+! Obesity raises blood pressure, which causes stroke. To find the total effect of obesity you should | not adjust for blood pressure | adjust for blood pressure | match on stroke | exclude people with stroke :: It is a mediator on the path.
+@ machine-learning | Computing | y4 | page | Machine learning | Fit, tune and judge models that learn from data.
+@std Advanced undergraduate machine learning
+## Learning from data
+^ I can set up a learning problem and diagnose over- and underfitting.
+- **Supervised**: labeled data, regression or classification. **Unsupervised**: clustering, dimension reduction. **Reinforcement**: rewards.
+- Split into **train, validation and test**. Tune on validation; touch the test set **once**.
+- Expected error = **bias^{2} + variance + noise**. High bias underfits (both errors high). High variance overfits (training low, validation high).
+- **Data leakage**: information from the test set, or from the future, reaching training. Fit scalers on the training set only.
+> Train error 1%, validation 18%. => **Overfitting**: more data, more regularization or a simpler model.
+~ overfitting = learning noise that does not carry over to new data
+~ data leakage = using information that would not be available in real use
+? Training and validation errors are both 25%, and people achieve 3%. The model is | underfitting | overfitting | leaking | perfect :: High bias.
+? What is the validation set for? | Choosing hyperparameters | Fitting weights | The final report | Labeling :: The test set must stay unseen.
+! Scaling features with the mean of the full data set before splitting is | data leakage | regularization | cross-validation | harmless :: Test information gets into training.
+! Which most directly reduces variance? | More training data | A deeper model | Less regularization | More features :: It averages out the noise.
+!n In 5-fold cross-validation, what percent of the data trains each model? | 80 | % | 0 :: 4 ÷ 5 × 100 = 80
+## Linear models and gradient descent
+^ I can derive updates and use regularization.
+- **Linear regression** minimizes squared error: w = (X^{T}X)^{−1}X^{T}y.
+- **Logistic regression**: p = σ(w·x), loss −[y log p + (1 − y) log(1 − p)], gradient (p − y)x.
+- **Gradient descent**: w ← w − η∇L. Too large η diverges; too small is slow. **SGD** uses mini-batches.
+- **L2** (ridge) shrinks weights. **L1** (lasso) sets some to **exactly zero**.
+> L = w^{2}, w = 3, η = 0.1. Next w? => 3 − 0.1 × 6 = **2.4**.
+~ learning rate = the step size of gradient descent
+~ regularization = a penalty that discourages large weights
+?n L = (w − 5)², w = 1, η = 0.25. What is w after one step? | 3 | | 0 :: 1 − 0.25 × 2 × (1 − 5) = 3
+? Which penalty selects features? | L1 | L2 | Neither | Dropout :: Its corners sit on the axes.
+!n What is σ(0)? | 0.5 | | 0 :: 1 ÷ (1 + 1) = 0.5
+! The loss jumps up and down and grows. First try | a smaller learning rate | a larger learning rate | more epochs | removing the bias :: The steps overshoot.
+! In logistic regression, the decision boundary at p = 0.5 is | w·x = 0 | w·x = 0.5 | w·x = 1 | curved :: σ(z) = 0.5 exactly when z = 0.
+## Evaluating classifiers
+^ I can choose and calculate the right metric.
+- **Precision** = TP/(TP + FP). **Recall** = TP/(TP + FN). **F1** = 2PR/(P + R).
+- **Accuracy misleads** on unbalanced classes: always saying "no" scores 99% when 1% are positive.
+- Raising the threshold usually raises precision and lowers recall.
+- **ROC AUC** = the chance that a random positive ranks above a random negative; 0.5 is guessing. Use precision–recall curves when positives are rare.
+> TP = 40, FP = 10, FN = 40. => Precision **0.8**, recall **0.5**, F1 = 0.8/1.3 = **0.615**.
+~ precision = of those flagged, the share that are truly positive
+~ recall = of the true positives, the share that were found
+?n TP = 30 and FP = 20. What is the precision? | 0.6 | | 0 :: 30 ÷ (30 + 20) = 0.6
+? A cancer screen must miss as few cases as possible. Favor | recall | precision | accuracy | specificity :: False negatives are the costly error.
+!n TP = 45, FN = 15. What is the recall? | 0.75 | | 0 :: 45 ÷ (45 + 15) = 0.75
+!n Precision is 0.5 and recall is 1. What is F1 to 2 decimals? | 0.67 | | 0.01 :: 2 × 0.5 × 1 ÷ 1.5 = 0.67
+! AUC = 0.5 means the model | ranks no better than chance | is right half the time on every class | is perfect | is always wrong :: Its ROC curve is the diagonal.
+## Trees, neighbors, clusters and networks
+^ I can explain how common models work and their trade-offs.
+- **Decision trees** split to cut impurity (Gini, entropy). They overfit when deep. **Random forests** average many trees and lower **variance**. **Boosting** adds trees that fix earlier errors and lowers **bias**.
+- **k-NN**: small k overfits, large k underfits. Scale the features.
+- **k-means** alternates assigning and averaging. It finds a **local** optimum; choose k with an elbow or silhouette.
+- **PCA** projects on the directions of greatest variance: top eigenvectors of the covariance matrix.
+- **Neural networks** stack linear layers and **nonlinear** activations, trained by **backpropagation** (the chain rule).
+> A node has 5 yes and 5 no. Gini? => 1 − 0.25 − 0.25 = **0.5**, the maximum for two classes.
+~ ensemble = many models combined into one
+~ backpropagation = computing gradients layer by layer with the chain rule
+? What does a random forest mainly reduce compared with one tree? | Variance | Bias | Noise | Training time :: It averages decorrelated trees.
+? Why do networks need nonlinear activations? | Without them, stacked layers equal one linear layer | To speed training | To remove bias | To store data :: A product of matrices is a matrix.
+!n A node has 9 yes and 1 no. What is the Gini impurity? | 0.18 | | 0 :: 1 − 0.9 × 0.9 − 0.1 × 0.1 = 0.18
+! 1-nearest neighbor always has training error of about | 0 | 0.5 | 1 | the noise rate :: Each point is its own nearest neighbor.
+!n A layer has 100 inputs and 50 outputs, with biases. How many parameters? | 5050 | | 0 :: 100 × 50 + 50 = 5050

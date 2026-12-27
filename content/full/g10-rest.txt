@@ -1,0 +1,682 @@
+@g10 Painting and printmaking | Learn four media, then show your best.
+#
+^ I can use watercolor.
+- **Transparent**: white is the **paper**; work **light to dark**. **Flat, graded wash**; **wet-on-wet** (soft), **wet-on-dry** (crisp), **dry brush**; lift, glaze, **mask**, salt.
+- Stretch paper; 300 gsm. Two water jars.
+- **Blooms**: water into half-dry paint.
+- Let layers dry.
+> White boat on a dark sea => **mask or paint around** it
+~ wash = a thin, even layer of paint
+~ glaze = a transparent layer over dry paint
+? In watercolor, white areas come from | unpainted paper | white paint first | salt | chalk :: Plan.
+? Soft, spreading clouds need | wet-on-wet | dry brush | wax | thick paint :: Damp paper.
+! Order of layers: | light to dark | dark to light | any | white last :: Transparent.
+! A cauliflower mark appears when | extra water enters drying paint | paper is thick | paint is dry | salt is gone :: Bloom.
+! Mixing too many colors gives | mud | glow | tints | granulation only :: Keep two or three.
+#
+^ I can use acrylic.
+- Water-based **plastic**; dries fast, waterproof, **opaque or thin**. Dark or light first. **Underpainting**, **blocking in**, **glazing**, **impasto**, scumble, palette knife.
+- **Fat over lean** is for oils. Mediums: gloss, retarder, gel.
+- Wash brushes **at once**.
+- Work big shapes → detail.
+> Thick knife strokes => **Impasto**
+~ impasto = thick paint that stands up
+~ underpainting = a first layer that sets values
+? Acrylic compared with oil | dries much faster | never dries | is oil-based | cannot be layered :: Minutes.
+? Fix an acrylic mistake by | letting it dry and painting over | wiping next day | adding oil | washing :: Opaque.
+! A retarder makes paint | dry slower | dry faster | shinier only | thicker :: Blend.
+! A monochrome first layer helps plan | values | titles | texture only | frames :: Grisaille.
+! Never let acrylic dry | in the brush | on canvas | on paper | on wood :: Plastic.
+#
+^ I can use print techniques.
+- **Relief** (raised part prints): woodcut, linocut. **Intaglio** (grooves print): engraving, etching, drypoint. **Planographic**: lithography (oil and water). **Stencil**: **screen print**. **Monotype**: one.
+- Image is **reversed**. **Edition**: 3/20; AP = artist's proof. **Registration** for colors. **Reduction** linocut.
+- **Hokusai**, **Dürer**, **Kollwitz**, **Warhol**.
+- Cut **away** from your hand.
+> *Great Wave* => **Woodblock** (relief)
+~ edition = a set of numbered identical prints
+~ registration = lining up each color layer
+? In relief printing, ink sits on | the raised surface | the grooves | a screen | water :: Stamp.
+? 5/30 means | the 5th print of 30 | 5 copies of 30 colors | $5 | 5 inches :: Edition.
+! Text on a block must be cut | backward | upside down only | normally | in red :: Mirror.
+! Acid is used in | etching | linocut | monotype | screen print :: Bites metal.
+! Warhol's soup cans were | screen prints | woodcuts | etchings | watercolors :: Pop.
+#
+^ I can develop a portfolio.
+- 10–20 **best**, not all; range + a **sustained investigation** (one question explored).
+- **Process**: sketchbook, tests, failures. **Artist statement**: what, how, why, 100–200 words; plain.
+- **Photograph**: even light, straight, neutral background. Label: title, year, medium, size.
+- Start and end **strong**; ask for critique.
+> *How do hands show work?* => **Sustained** idea across 10 pieces
+~ portfolio = a selected collection of work
+~ artist statement = a short text on what, how and why
+? Better: | 12 strong works | 40 mixed works | every sketch | 3 copies :: Quality.
+? Label order: | title, year, medium, size | price, name | size only | color list :: Standard.
+! A good artist statement avoids | vague, grand words | the first person | materials | reasons :: Plain.
+! Admission officers like sketchbooks as they show | how you think | neatness | price | spelling :: Process.
+! Shoot work in | even, indirect light | flash | a dark room | sunset :: No glare.
+@g10 Music theory II | Color, motion and voices that behave.
+#
+^ I can build seventh chords.
+- **Maj7** (4-3-4 half steps), **dominant 7** (4-3-3), **minor 7** (3-4-3), **half-dim ø7** (3-3-4), **dim °7** (3-3-3).
+- Major key: I^{maj7} ii⁷ iii⁷ IV^{maj7} **V⁷** vi⁷ viiø⁷.
+- **V⁷** has a **tritone** (4 and 7) that wants to resolve: 7→1, 4→3.
+- **Inversions**: 6/5, 4/3, 4/2. **Secondary dominant**: V/V.
+> G–B–D–F => **G⁷**: V⁷ of C
+~ seventh chord = a triad plus a 7th above the root
+~ tritone = an interval of three whole steps
+? C–E–G–B♭ is | C dominant 7 | C major 7 | C minor 7 | C diminished :: Minor 7th.
+? A–C–E–G is | A minor 7 | A7 | A major 7 | C7 :: 3-4-3.
+! In V⁷–I in C, the B moves to | C | A | B♭ | G :: Leading tone.
+! 4/2 position has which note in the bass? | the 7th | root | 3rd | 5th :: Third inversion.
+! In C major, D–F♯–A–C going to G is | V⁷/V | ii⁷ | IV | viiø⁷ :: F♯.
+#
+^ I can explain modulation.
+- **Modulation**: change of key. **Pivot chord** (in both keys), **direct**, **chromatic**, common tone, **truck driver** (up a step).
+- Closely related keys: differ by ≤1 accidental: dominant, relative.
+- Clues: new **accidentals**, new cadence.
+- **Tonicization** = brief.
+> C → G: Am is vi in C and **ii** in G => **Pivot**
+~ modulation = moving to a new key
+~ pivot chord = a chord that belongs to both keys
+? Which key is closely related to D major? | A major | E♭ major | A♭ major | C minor :: One more sharp.
+? Pop last chorus jumps up a step: | direct modulation | pivot | cadence | suspension :: Truck driver.
+! Repeated F♯ in a C major piece suggests a move to | G | F | B♭ | D minor :: Leading tone.
+! A brief V/V–V without staying is | tonicization | modulation | retrograde | plagal :: Short.
+! F major's relative minor is | D minor | A minor | G minor | F minor :: One flat.
+#
+^ I can write four parts.
+- **SATB** ranges: S C4–G5, A G3–C5, T C3–G4, B E2–C4. ≤ octave between upper voices. **Double the root**; never the **leading tone**.
+- **No parallel 5ths or 8ves**; no crossing. Prefer **contrary motion**, common tones, steps.
+- Resolve **7 → 1**, chord 7th **down**.
+- Stems: S, T up; A, B down.
+> C–G to D–A in the same voices => **parallel fifths**: avoid
+~ voice leading = how each part moves
+~ contrary motion = two voices moving in opposite directions
+? Which note should you double in a root-position major triad? | root | third | leading tone | seventh :: Stable.
+? A chordal 7th resolves | down by step | up | by leap | stays always :: Rule.
+! Why avoid parallel fifths? | Voices lose independence | They are loud | They are high | Singers dislike them :: Bach.
+! Bass goes up, soprano goes down: | contrary | similar | parallel | oblique :: Opposite.
+! One voice holds, the other moves: | oblique | contrary | parallel | crossing :: Common tone.
+#
+^ I can analyze a piece.
+- Steps: **key, meter, form, phrases, cadences, harmony (Roman numerals), motives, texture**.
+- **Forms**: binary AB, ternary ABA, **rondo** ABACA, theme and variations, **sonata**: exposition (2 themes) – development – recapitulation; 32-bar AABA.
+- **Non-chord tones**: passing, neighbor, **suspension**, appoggiatura.
+- **Period**: antecedent (half cadence) + consequent (authentic).
+> Second theme returns in the home key => **Recapitulation**
+~ sonata form = exposition, development, recapitulation
+~ motive = a short idea that is developed
+? ABACA is | rondo | binary | ternary | fugue :: A returns.
+? Beethoven's 5th opens with a | motive | cadence | coda | bridge :: Short-short-short-long.
+! A note held over into the next chord, then falling a step: | suspension | passing tone | neighbor | pedal :: Tension.
+! In the development, composers usually | break up themes and change keys | repeat exactly | stop | play one note :: Storm.
+! A phrase ending on V sounds | unfinished | final | sad | minor :: Half cadence.
+@g10 Dance | Train the body, then say something with it.
+#
+^ I can use sound technique.
+- **Alignment**, core, **turnout from the hips**, **plié** absorbs landing, **spotting** in turns, **extension**.
+- Ballet positions 1–5; modern: contract/release (**Graham**), fall/recover (**Humphrey**).
+- **Warm-up** 10+ min; cross-train; rest.
+- **Musicality**: count 8s.
+> Dizzy in turns => **Spot**
+~ alignment = stacking the body so it is balanced
+~ plié = a bend of the knees
+? Safe landing from a jump: | toe-ball-heel with bent knees | flat, straight legs | on heels | on knees :: Absorb.
+? Turnout should come from the | hips | knees | ankles | feet :: Protect knees.
+! Spotting means | whipping the head to one focus point | marking the floor | helping a partner | resting :: Turns.
+! Graham technique is based on | contraction and release | swing | tap | ballroom :: Breath.
+! Sharp pain means | stop | push on | stretch harder | jump :: Injury.
+#
+^ I can choreograph.
+- **BASTE**: body, action, space, time, energy. **Motif** → develop: repeat, invert, retrograde, speed, size, level, **canon**, unison.
+- **Forms**: AB, ABA, rondo, narrative, chance (**Cunningham**).
+- Start from **an idea**; improvise; select; order.
+- **Contrast**, stillness, pathway, formation.
+> Same phrase, each dancer 4 counts later => **Canon**
+~ motif = a movement idea that is developed
+~ canon = the same phrase started at different times
+? *Retrograde* means | backward | faster | on the floor | larger :: Like rewind.
+? Cunningham sometimes ordered dances by | chance | king's order | rhyme | height :: Coin tosses.
+! To draw the eye to one dancer: | they move while others are still | all in unison | lights off | costume same :: Contrast.
+! *Levels* are | high, middle, low | fast, slow | loud, soft | grades :: Space.
+! *Energy* in BASTE means | quality, such as sharp or flowing | tiredness | counts | direction :: How.
+#
+^ I can compare styles.
+- **Ballet** (France, Russia), **modern** (Duncan, Graham, **Ailey**: *Revelations*), **jazz**, **tap** (African + Irish), **hip-hop** (breaking, popping), **ballroom/Latin**, **bharatanatyam** (India), **flamenco** (Spain), **capoeira** (Brazil), West African.
+- Ask: origin, purpose, music, posture, footwear.
+- **Appropriation vs. appreciation**: credit, learn, respect.
+> Weight low, polyrhythm, live drums, community => **West African**
+~ polyrhythm = several rhythms at once
+~ mudra = a hand gesture with meaning in Indian dance
+? *Revelations* is by | Alvin Ailey | Balanchine | Duncan | Astaire :: 1960; spirituals.
+? Tap grew from | African and Irish dance | ballet | capoeira | flamenco :: US.
+! Mudras belong to | bharatanatyam | tap | hip-hop | waltz :: Hands.
+! Isadora Duncan danced | barefoot, freely | in pointe shoes | on ice | in armor :: Modern.
+! Breaking began in | the Bronx | Paris | Havana | Delhi :: 1970s.
+#
+^ I can use anatomy for dancers.
+- **Joints**: hip, shoulder (ball and socket), knee (hinge). **Muscles**: quads extend knee; **hamstrings** flex; **glutes, deep rotators** turn out; **calves** point, relevé; **core**.
+- **Agonist/antagonist**; **concentric, eccentric** (landing), isometric.
+- Stretch: **dynamic before, static after**. Injuries: sprain (ligament) vs. strain (muscle), **stress fracture**, shin splints. RICE.
+- Fuel, sleep, water.
+> Slow lowering from relevé => **Eccentric** calves
+~ ligament = tissue joining bone to bone
+~ eccentric contraction = a muscle working while it lengthens
+? Which muscles lift you onto the balls of the feet? | calves | quads | biceps | abs :: Relevé.
+? Before class do | dynamic stretching | long static holds | nothing | sleep :: Warm.
+! A sprain injures a | ligament | muscle | bone | nerve :: Ankle.
+! Knees should track over the | second toe | big toe inward | heel | floor :: Alignment.
+! Dancers who under-eat risk | stress fractures | better jumps | more flexibility | faster healing :: Energy deficit.
+@g10 Mental health and relationships | Build strong ties and know when they turn harmful.
+#
+^ I can describe healthy relationships.
+- **Respect, trust, honesty, equality, boundaries, support, own friends and time**. Conflict happens; **how** matters.
+- **Communicate**: I-statements, listen, repeat back, calm time; repair: *I'm sorry I …; next time I will …*
+- **Consent** in everything.
+- **Styles**: passive, aggressive, **assertive**.
+> *I need tonight for homework. Let's talk tomorrow.* => **Assertive** boundary
+~ boundary = a limit that protects your well-being
+~ assertive = clear and respectful about your needs
+? A healthy partner | supports your other friendships | checks your phone | decides your clothes | gets angry at *no* :: Freedom.
+? Real apology: | I'm sorry I lied. I'll tell you the truth. | Sorry you're upset. | You made me. | Whatever. :: Owns it.
+! *You never listen!* is better as | I feel ignored when you text while I talk. | You're awful. | Fine. | Listen now! :: I-statement.
+! Passive people tend to | hide their needs | shout | insult | listen and speak clearly :: Resent later.
+! Which is a sign of equality? | Decisions made together | One always pays and decides | One gives up friends | Secrets :: Share.
+#
+^ I can spot warning signs.
+- **Red flags**: jealousy, **control**, isolation, put-downs, checking phone, threats (also to self-harm), pushing sex, blaming you. **Love bombing**; **gaslighting**.
+- **Cycle**: tension → incident → *honeymoon* → repeat.
+- ~1 in 12 US teens: physical dating violence. Any gender.
+- Leaving is the riskiest time: **safety plan**. **loveisrespect**: 1-866-331-9474, text LOVEIS to 22522. **911** in danger.
+> *That never happened. You're crazy.* => **Gaslighting**
+~ gaslighting = making someone doubt their own memory or sanity
+~ isolation = cutting a person off from friends and family
+? *If you leave me I'll hurt myself* is | a form of control; get an adult | love | romantic | your duty to fix alone :: Call help.
+? After an attack come gifts and tears: | honeymoon phase | tension | peace forever | healing :: Cycle.
+! Demanding your location all day shows | control | care | trust | respect :: Red flag.
+! Best support for a friend being hurt: | believe, listen, help find an adult | tell them to dump them now or else | post about it | confront alone :: Safety.
+! Abuse is the fault of | the abuser | the victim | both | clothing :: Always.
+#
+^ I can manage stress.
+- **Fight, flight, freeze**: adrenaline, **cortisol**. **Eustress** good; **distress** harms: sleep, heart, immunity.
+- **CBT triangle**: thoughts ↔ feelings ↔ actions. **Thinking traps**: all-or-nothing, mind reading, catastrophizing.
+- Tools: **5-4-3-2-1**, box breathing, exercise, sleep, plan, say no.
+- **Yerkes–Dodson**: medium stress performs best.
+> *I failed one quiz; my life is over.* => **Catastrophizing** → *One quiz; I can fix it*
+~ cortisol = the long-acting stress hormone
+~ catastrophizing = jumping to the worst outcome
+? 5-4-3-2-1 uses | your senses to ground you | counting sheep | math | running :: Now.
+? *She didn't text, so she hates me* is | mind reading | planning | reframing | eustress :: No proof.
+! Performance is best with | moderate stress | none | extreme | constant :: Curve.
+! Long-term high cortisol can | weaken immunity and sleep | build bones | cure colds | grow muscle :: Wear.
+! In CBT, changing a thought can change | feelings and actions | genes | the past | others' minds :: Triangle.
+#
+^ I can find support.
+- **Who**: counselor, psychologist (therapy), psychiatrist (MD, medicine), social worker, group. **CBT, DBT**, medicine.
+- First visit: talk, goals; mostly **private**, except danger.
+- **988**; Crisis Text Line: text **HOME to 741741**; Trevor Project for LGBTQ+ youth.
+- Help a friend: **ask, listen, connect, follow up**. Not a fixer alone.
+> Panic attacks weekly => **counselor**, then therapist
+~ psychiatrist = a doctor who can prescribe medicine for mental illness
+~ confidentiality = keeping what is said private
+? Who can always prescribe medicine? | Psychiatrist | School counselor | Friend | Coach :: MD.
+? Confidentiality is broken when | someone is in danger | grades fall | parents ask about hobbies | never :: Safety.
+! If the first therapist is not a good fit, | try another | give up | fake it | stop talking :: Fit matters.
+! Best question to a worried friend: | Are you thinking about suicide? | You're not going to do anything silly, right? | What's wrong with you? | Can you cheer up? :: Direct.
+! Therapy is for | anyone who wants help | only severe illness | adults | the weak :: Like a coach.
+@g10 Object-oriented programming | Model a program as things that know and do.
+#
+^ I can write classes.
+- **Class** = blueprint; **object/instance** = one made from it. `class Dog:` `def __init__(self, name): self.name = name`.
+- **Attributes** (data), **methods** (actions). `rex = Dog("Rex")`; `rex.name`.
+- **Instance** vs. **class** attributes (shared).
+- Each object keeps its **own** state.
+> `a = Dog("A"); b = Dog("B"); b.name = "C"`. a.name? => still **"A"**
+~ class = a blueprint for objects
+~ constructor = the method that sets up a new object
+? In Python the constructor is | `__init__` | `new()` | `main` | `self` :: Runs at creation.
+? `self` refers to | this object | the class file | the parent | nothing :: Instance.
+! A class attribute is | shared by all instances | private | made in a loop | a method :: One copy.
+! Best attribute for a `BankAccount`: | balance | deposit | withdraw | transfer :: Data, not action.
+!n `class P: n = 0` with `def __init__(self): P.n += 1`. After making 4 objects, what is P.n? | 4 |  | 0 :: 1 + 1 + 1 + 1 = 4
+#
+^ I can write methods.
+- `def deposit(self, amt): self.balance += amt`. Call: `acct.deposit(50)`.
+- **Accessor** (get) vs. **mutator** (change). Return vs. change state.
+- `__str__` for print; `__eq__`, `__add__`: **operator overloading**. `@staticmethod`, `@classmethod`.
+- Check input in the method.
+> `print(p)` shows `<P object at …>` => define **`__str__`**
+~ method = a function that belongs to a class
+~ state = the current values of an object's attributes
+?n balance 100; `deposit(50); withdraw(30)`. What is the balance? | 120 |  | 0 :: 100 + 50 − 30 = 120
+? A method that only reports a value is an | accessor | mutator | constructor | import :: Getter.
+! Forgetting `self` in `def area():` causes | a TypeError when called | 0 | nothing | a loop :: Object is passed.
+! `__add__` lets objects use | + | print | == | len :: Overload.
+!n `class C` starts `self.v = 1`; `def up(self): self.v *= 3`. After three calls of up, what is v? | 27 |  | 0 :: 1 × 3 × 3 × 3 = 27
+#
+^ I can use inheritance.
+- `class Cat(Animal):`: **is-a**. `super().__init__(name)`. **Override** a method. **Polymorphism**: same call, different behavior.
+- **Composition**: **has-a**: a Car has an Engine. Prefer composition when *is-a* fails.
+- **Abstract** class: cannot be made alone.
+- `isinstance(x, Animal)`.
+> `for a in [Cat(), Dog()]: a.speak()` => Meow, Woof: **polymorphism**
+~ inheritance = a class getting features from another
+~ polymorphism = one interface, many behaviors
+? *A Truck is a Vehicle* suggests | inheritance | composition | encapsulation | a loop :: is-a.
+? `super()` calls the | parent's version | child's | first object | main :: Extend.
+! A Library and Books: | composition | inheritance | override | abstract :: has-a.
+! A subclass defines its own `speak()`. This is | overriding | overloading operators | looping | casting :: Replaces.
+! Class B(A) with no `__init__` uses | A's `__init__` | none | an error | object's name :: Inherited.
+#
+^ I can use encapsulation.
+- **Hide** inner data; allow access by methods. Python: `_x` (please don't), `__x` (mangled), `@property`. Java: **private/public**.
+- Why: protect **invariants** (balance ≥ 0), change inside freely, fewer bugs.
+- **Interface** vs. **implementation**.
+- **SOLID**, start: one responsibility per class.
+> Setter refuses negative age => **valid state** always
+~ encapsulation = bundling data with methods and hiding details
+~ invariant = a rule that must always hold
+? Making a field private means | only the class's code should touch it | no one can see output | it is constant | it is global :: Control.
+? A benefit of hiding implementation: | you can change it without breaking users | faster typing | more memory | no tests :: Contract.
+! `account.balance = -500` should be stopped by | a setter that checks | a comment | a print | a loop :: Guard.
+! A class that sends email, saves files and draws charts breaks | single responsibility | inheritance | polymorphism | recursion :: Split.
+! `@property` lets a method be used like | an attribute | a class | a loop | a file :: obj.area.
+@g10 Web development | Build pages that look right, respond and work on every screen.
+#
+^ I can structure and style pages.
+- **Semantic HTML**: `header, nav, main, section, article, footer`; one `h1`. Forms: `label, input, button`.
+- **CSS**: selectors, **specificity** (id > class > element), **box model**, `box-sizing: border-box`.
+- **Flexbox** (1-D): `display: flex; justify-content; align-items; gap`. **Grid** (2-D): `grid-template-columns`.
+- `position`, units: `px, %, rem, vw`.
+> Center a box both ways => `display: grid; place-items: center`
+~ semantic HTML = tags that say what content means
+~ specificity = how CSS decides which rule wins
+? Best tag for a menu of links: | `nav` | `div` | `span` | `b` :: Meaning.
+? For a row of buttons use | flexbox | tables | `br` | images :: 1-D.
+!n width 200px, padding 20px, border 5px, content-box. What is the total width in px? | 250 | px | 0 :: 200 + 2 × 20 + 2 × 5 = 250
+! `1rem` is based on | the root font size | screen width | the parent's color | 10 pixels always :: Usually 16px.
+! Which wins on one element? | #menu | .menu | nav | * :: Id.
+#
+^ I can program with JavaScript.
+- `let`, `const`; types: number, string, boolean, array, object, null, undefined. `===` strict. **Template** `${x}`.
+- **Functions**: `const f = x => x * 2`. Arrays: `map, filter, forEach, push`. Objects `{name: "Ana"}`.
+- `console.log`; DevTools.
+- `"5" + 1` → "51"; `"5" - 1` → 4.
+> `[1,2,3].map(x => x * x)` => **[1, 4, 9]**
+~ const = a variable that cannot be reassigned
+~ callback = a function passed to another function
+? `"5" === 5` is | false | true | an error | undefined :: Types differ.
+?n What is `[3, 8, 12].filter(x => x > 5).length`? | 2 |  | 0 :: 1 + 1 = 2
+!n `const f = (a, b = 2) => a ** b`. What is f(7)? | 49 |  | 0 :: 7 × 7 = 49
+! `const a = [1]; a.push(2)` | works: contents may change | fails | makes a copy | empties a :: Same array.
+! `"2" + 2` gives | "22" | 4 | "4" | an error :: Joins.
+#
+^ I can handle events.
+- **DOM**: page as a tree. `document.querySelector("#btn")`. `el.textContent`, `el.classList.toggle("on")`, `createElement`, `append`.
+- `btn.addEventListener("click", e => { … })`. `e.preventDefault()`, `e.target`. **Bubbling**.
+- **fetch**: `const r = await fetch(url); const d = await r.json()`.
+- `localStorage`. Never put user text in `innerHTML` (**XSS**).
+> `btn.addEventListener("click", go())` does nothing on click. Fix? => Pass the function: `go`, not `go()`
+~ DOM = the page as a tree of objects
+~ event = something that happens, such as a click
+? To run code on a click: | addEventListener | querySelector | textContent | fetch :: Listen.
+? `preventDefault()` on a form submit stops | the page reload | typing | clicks | CSS :: Handle in JS.
+! `addEventListener("click", go())` is wrong since | go runs at once | click is misspelled | go is a string | it runs twice :: No parentheses.
+! Safer way to show a user's comment: | textContent | innerHTML | eval | document.write :: No scripts.
+! `await` pauses until a | promise finishes | click | loop ends | page closes :: Async.
+#
+^ I can make responsive pages.
+- `<meta name="viewport" content="width=device-width, initial-scale=1">`. **Mobile first**; `@media (min-width: 700px) { … }`.
+- Fluid: `max-width: 100%`, `minmax()`, `clamp()`. Touch targets ≥ **44 px**. `srcset`.
+- **Accessible**: contrast 4.5:1, keyboard, alt, focus, reduced motion.
+- **Performance**: compress images, lazy load. Test on real phones.
+> `grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))` => columns **fit** the width
+~ responsive design = pages that adapt to screen size
+~ media query = CSS that applies under certain conditions
+? Mobile first means | base styles for small screens, add for larger | desktop only | apps only | no CSS :: min-width.
+? Text zoomed out and tiny on phones is often due to a missing | viewport meta tag | title | footer | favicon :: Width.
+!n A 900 px container has columns of at least 200 px and no gap. How many columns fit? | 4 | columns | 0 :: 800 ÷ 200 = 4
+! A picture that overflows its box needs | max-width: 100% | more pixels | a table | a font :: Fluid.
+! Someone using only a keyboard needs | a visible focus style | hover menus | tiny links | sound :: Access.
+@g10 Cybersecurity basics | Protect people, data and systems.
+#
+^ I can name threats.
+- **CIA**: confidentiality, integrity, availability. **Malware**: virus, worm (spreads itself), **trojan**, **ransomware**, spyware. **Social engineering**: **phishing**, spear phishing, pretexting, tailgating.
+- **DDoS**; **man-in-the-middle**; **SQL injection**; **zero-day**.
+- **Threat × vulnerability → risk**.
+- People are the most common way in.
+> *CEO* emails: buy gift cards now => **Spear phishing**
+~ social engineering = tricking people to get access
+~ ransomware = malware that locks files for payment
+? Malware that spreads without a user: | worm | trojan | spyware | adware :: Network.
+? Changing a grade in the database breaks | integrity | confidentiality | availability | encryption :: I.
+! A flood of traffic takes a site down: | DDoS | phishing | trojan | SQL injection :: Availability.
+! First defense against ransomware loss: | offline backups | paying | hope | bigger screen :: Restore.
+! A flaw unknown to the maker is a | zero-day | firewall | patch | hash :: No fix yet.
+#
+^ I can explain encryption.
+- **Plaintext → cipher + key → ciphertext**. **Caesar** (shift), **Vigenère**; broken by **frequency analysis**.
+- **Symmetric** (AES: same key, fast); **asymmetric** (RSA: public/private). **HTTPS** uses both: exchange key, then AES.
+- **Hash** (SHA-256): one way; checks integrity. **Digital signature**: private key signs, public checks.
+- **End-to-end**.
+> Caesar +3: CAT => **FDW**
+~ cipher = a method for hiding a message
+~ hash = a one-way fingerprint of data
+? Caesar shift 1 of HAL is | IBM | GZK | HAM | JCN :: One forward.
+?n How many shifts must you try at most to break a Caesar cipher (excluding zero)? | 25 |  | 0 :: 26 − 1 = 25
+! Hashing differs from encryption because it | cannot be reversed | uses two keys | is slower | hides nothing :: One way.
+! To send Bo a secret, use | Bo's public key | your private key | Bo's private key | a hash :: Only Bo opens.
+! A lock icon in the browser means | the connection is encrypted | the site is honest | no malware | the site is free :: Phishers have locks too.
+#
+^ I can manage passwords.
+- **Length** beats complexity: passphrase of 4+ random words. **Unique** for each site: **credential stuffing**. **Password manager**. **MFA**: know, have, are; app or key better than SMS. **Passkeys**.
+- Sites store **salted hashes**.
+- **Brute force** tries = symbols^{length}.
+- Check haveibeenpwned.com.
+> 8 lowercase: 26⁸ ≈ 2 × 10¹¹; 16 lowercase => 26¹⁶: vastly **stronger**
+~ multi-factor authentication = proof from two or more kinds
+~ salt = random data added before hashing
+? Best password: | copper-lantern-orbit-pickle | P@ssw0rd1 | qwerty123 | Fluffy2010 :: Long, random.
+?n How many PINs of 4 digits are there? | 10000 |  | 0 :: 10 × 10 × 10 × 10 = 10000
+! Password + fingerprint is | two factors | one | none | three :: Know + are.
+! Why add a salt? | Same passwords get different hashes | Speed | Taste | Shorter storage :: No lookup tables.
+! Someone calls for your MFA code. You | refuse | read it | text it | change phones :: Never share.
+#
+^ I can act ethically.
+- **White hat** (permission), **black**, **gray**. **Penetration test** with written scope; **bug bounty**; **responsible disclosure**.
+- Laws: **CFAA**; access without permission is a crime even if *just looking*.
+- **Defense in depth**, **least privilege**, updates, logs, **incident response**: prepare, detect, contain, remove, recover, learn.
+- Privacy: collect less.
+> You find a school login flaw => **Tell IT**; don't test further or share
+~ least privilege = giving only the access needed
+~ responsible disclosure = privately reporting a flaw so it can be fixed
+? The difference between white and black hats is | permission and intent | skill | tools | color :: Legal.
+? An intern should have | only the access their job needs | admin rights | the CEO's password | none ever :: Least privilege.
+! First step after finding an infected computer: | contain it by disconnecting | reinstall everything | blame | ignore :: Stop spread.
+! Several layers of protection is | defense in depth | zero-day | tailgating | brute force :: If one fails.
+! Trying a classmate's password *as a joke* is | illegal access | fine | testing | ethical :: No permission.
+@g10 Spanish II | Tell stories, give advice and find your way.
+#
+^ I can choose preterite or imperfect.
+- **Preterite**: completed, sequence, sudden (*ayer, de repente, una vez*). **Imperfect**: habit, description, time, age, ongoing (*siempre, mientras, a menudo*).
+- *Dormía cuando sonó el teléfono.*
+- **Changes**: *conocí* met, *supe* found out, *quise* tried, *no quise* refused, *pude* managed.
+- **Hace … que**: *Hace dos años que estudio* I have studied for two years.
+> *___ (ser) las ocho cuando Ana ___ (llegar).* => **Eran; llegó**
+~ mientras = while
+~ a menudo = often
+? *De niño, ___ mucho.* (leer) | leía | leí | leyó | leo :: Habit.
+? *Anoche ___ (llover) dos horas.* | llovió | llovía | llueve | lloverá :: Bounded.
+! *No quise ir* means | I refused to go | I did not want to go, habitually | I cannot go | I will not go :: Preterite.
+! *Mientras mamá ___, yo ponía la mesa.* | cocinaba | cocinó | cocina | cocinará :: Two ongoing.
+! *Supe la verdad ayer* means | I found out the truth yesterday | I knew it | I told it | I know it :: Shift.
+#
+^ I can use object pronouns.
+- **Direct**: me, te, lo/la, nos, os, los/las. **Indirect**: me, te, **le**, nos, os, **les**. Before the verb; attached to infinitive, -ndo, + command.
+- Both: **indirect first**: *Me lo da.* **le/les → se** before lo/la: *Se lo doy.*
+- *gustar, encantar, doler*: *Me duele la cabeza*.
+- **a + person** clarifies: *Se lo doy a Ana*.
+> *Doy el libro a Juan.* => ***Se lo** doy*
+~ lo = it, him (direct)
+~ le = to him, to her
+? *Compro las flores.* → | Las compro | Los compro | Les compro | Compro las :: Feminine plural.
+? *I give it* (el dinero) *to them:* | Se lo doy | Les lo doy | Lo les doy | Se la doy :: le → se.
+! *Voy a comprarlo* can also be | Lo voy a comprar | Voy lo a comprar | Voy a lo comprar | Compro voy lo :: Before.
+! *Me duelen ___* | los pies | el pie | la cabeza | mi mano :: Plural.
+! *¿Me ayudas? Sí, ___ ayudo.* | te | me | se | lo te :: You.
+#
+^ I can give commands.
+- **Tú +**: él form: *habla, come*. Irregular: **di, haz, ve, pon, sal, sé, ten, ven**. **Tú −**: no + opposite vowel + s: *no hables, no comas, no vayas*.
+- **Usted(es)**: *hable, coma, vengan*. **Nosotros**: *vamos, comamos*.
+- Pronouns: attach to +: *dímelo*; before −: *no me lo digas*.
+- Softer: *¿Podrías …?*
+> *Do it!* (tú) => ***¡Hazlo!***
+~ mandato = command
+~ haz = do, make (tú command)
+? *Come here!* (tú): | Ven aquí | Viene aquí | No vengas aquí | Venir aquí :: Irregular.
+? *Don't talk!* (tú): | No hables | No habla | No hablas | No hable :: -es.
+! Formal *Sit down:* | Siéntese | Siéntate | Se sienta | Sentarse :: usted.
+! *Don't tell it to me:* | No me lo digas | No dímelo | No lo me digas | No me lo dices :: Before.
+! *Salgan* is said to | ustedes | tú | nosotros | él :: Plural.
+#
+^ I can travel and talk about health.
+- **Viaje**: *el boleto, el pasaporte, la aduana, el vuelo, hacer la maleta, ¿A qué hora sale …?* **Direcciones**: *siga derecho, doble a la izquierda, a la derecha, está cerca*.
+- **Salud**: *me duele, tengo fiebre / tos, estoy enfermo, la receta, la farmacia, alergia*. *Debes …, Tienes que …, Hay que …*
+- *por* vs. *para*: *por la calle, por dos días; para Lima, para comprar*.
+- *Quisiera …* polite.
+> *I need a prescription.* => ***Necesito una receta***
+~ la receta = prescription; also recipe
+~ la aduana = customs
+? *Doble a la derecha* means | turn right | go straight | turn left | stop :: Directions.
+? *Tengo tos* means | I have a cough | I am all | I am hot | I have two :: Health.
+! *Salgo ___ Madrid mañana* (toward). | para | por | en | de :: Destination.
+! *Hay que descansar* means | One must rest | There is rest | He rests | I rested :: Obligation.
+! *El vuelo está retrasado* means | The flight is delayed | The flight is canceled | The seat is broken | It is on time :: Late.
+@g10 French II | More tenses, smoother sentences, real situations.
+#
+^ I can use the past tenses together.
+- **Passé composé**: events. **Imparfait**: scene, habit. *Je regardais la télé quand il est arrivé.*
+- **Plus-que-parfait**: had done: *avais/étais* + participle: *J'avais déjà mangé.*
+- **depuis** + present: *J'habite ici depuis 2 ans*. **venir de**: *je viens de manger* I just ate. **il y a** ago.
+- *savoir, vouloir*: *j'ai su* found out; *j'ai voulu* tried.
+> *Quand je ___ (arriver), ils ___ (partir) déjà.* => **suis arrivé; étaient partis**
+~ plus-que-parfait = the past before the past
+~ depuis = since, for
+? *Il ___ quand nous sommes sortis.* (pleuvoir) | pleuvait | a plu | pleut | pleuvra :: Scene.
+? *Je viens de finir* means | I have just finished | I come to finish | I will finish | I finished long ago :: venir de.
+! *She had left:* | Elle était partie | Elle est partie | Elle avait partie | Elle partait :: être.
+! *J'étudie le français ___ trois ans.* | depuis | il y a | pendant que | dans :: Still going.
+! *Tous les étés, nous ___ à la mer.* | allions | sommes allés | irons | allons eu :: Habit.
+#
+^ I can use pronouns.
+- **Direct** le, la, les; **indirect** lui, leur; **y** (there, à + thing); **en** (some, of it, de + thing). me, te, nous, vous both.
+- **Order**: me/te/nous/vous → le/la/les → lui/leur → y → en → verb.
+- Past: *Je l'ai vu**e***: agrees with a preceding direct object.
+- **Commands**: *Donne-le-moi! Ne me le donne pas!* **Stressed**: moi, toi, lui, elle.
+> *Tu vas au marché? Oui, j'___ vais.* => **y**
+~ y = there, to it
+~ en = some, of it
+? *J'ai trois frères.* → | J'en ai trois | J'y ai trois | Je les ai trois | J'ai en trois :: Quantity.
+? *Je téléphone à Marie.* → | Je lui téléphone | Je la téléphone | Je l'y téléphone | Je leur téléphone :: Indirect.
+! *Il me donne le livre.* → | Il me le donne | Il le me donne | Il me lui donne | Il donne me le :: Order.
+! *Les photos? Je les ai ___.* | prises | pris | prise | prend :: Agree.
+! *Do it!* (vous): | Faites-le! | Le faites! | Faites le-moi | Fais-le vous :: Hyphen.
+#
+^ I can use the future and conditional.
+- **Future**: infinitive + *ai, as, a, ons, ez, ont*. **Conditional**: same stem + imparfait endings *ais, ais, ait, ions, iez, aient*.
+- **Stems**: *être ser-, avoir aur-, aller ir-, faire fer-, pouvoir pourr-, vouloir voudr-, venir viendr-, voir verr-*.
+- **Si**: si + présent → futur; **si + imparfait → conditionnel**.
+- After *quand* (future sense): **future**. Polite: *je voudrais*.
+> *Si j'avais le temps, je ___ (voyager).* => **voyagerais**
+~ conditionnel = would
+~ futur simple = will
+? *Demain, nous ___ (être) à Paris.* | serons | serions | étions | sommes été :: Future.
+? *Si tu étudies, tu ___.* (réussir) | réussiras | réussirais | réussissais | as réussi :: Present → future.
+! *Ils ___ (faire) un gâteau s'ils avaient du sucre.* | feraient | feront | faisaient | font :: Conditional.
+! *Quand tu ___ (arriver), appelle-moi.* | arriveras | arrives | arrivais | arriverais :: Future sense.
+! *J'irai* comes from | aller | être | avoir | venir :: ir-.
+#
+^ I can travel and talk about health.
+- **Voyage**: *le billet, la gare, le quai, la valise, un aller-retour, réserver une chambre*. **Directions**: *tournez à gauche, allez tout droit, à côté de*.
+- **Santé**: *j'ai mal **à la** tête / **au** ventre / **aux** dents, de la fièvre, un rhume, l'ordonnance, la pharmacie*. *Il faut + infinitif*; *Vous devriez …*
+- Countries: *en France, au Japon, aux États-Unis, à Paris*.
+- *Je voudrais …, s'il vous plaît.*
+> *My feet hurt.* => ***J'ai mal aux pieds***
+~ l'ordonnance = prescription
+~ la gare = train station
+? *Allez tout droit* means | go straight | turn right | all right | go back :: Directions.
+? *Je vais ___ Canada.* | au | en | à | aux :: Masculine.
+! *J'ai mal ___ ventre.* | au | à la | aux | en :: le ventre.
+! *un aller-retour* is a | round-trip ticket | one-way | delay | return desk :: There and back.
+! *Il faut boire de l'eau* means | One must drink water | He drinks water | It is water | He failed to drink :: Necessity.
+@g10 German II | Past events, new cases and longer sentences.
+#
+^ I can use the past tense.
+- **Perfekt** (speech): **haben/sein** + participle at the **end**: *Ich habe gespielt*. Weak: **ge-…-t**; strong: **ge-…-en** (*gesehen, geschrieben*). No *ge-*: *-ieren, be-, ver-, er-*. Separable: *auf**ge**standen*.
+- **sein**: motion/change + *bleiben, sein*: *Ich bin gefahren*.
+- **Präteritum** (writing; common for *war, hatte*, modals: *konnte, musste*).
+- **Plusquamperfekt**: *hatte gegessen*.
+> *Er ___ nach Berlin ___ (fliegen).* => **ist … geflogen**
+~ Perfekt = the spoken past tense
+~ Partizip = past participle
+? *Wir haben Musik ___.* (hören) | gehört | gehören | hörten | gehöret :: Weak.
+? *Sie ___ zu Hause geblieben.* (she) | ist | hat | sind | war gehabt :: bleiben + sein.
+! Participle of *studieren*: | studiert | gestudiert | studieren | gestudieren :: No ge-.
+! *I was tired:* | Ich war müde | Ich habe müde | Ich bin müde | Ich wurde müde gewesen :: war.
+! *Ich ___ nicht kommen* (could). | konnte | könnte habe | kannte | kann gestern :: Modal.
+#
+^ I can use the dative.
+- **Indirect object**: **dem, der, dem, den +n**; *einem, einer*. Pronouns: *mir, dir, ihm, ihr, uns, euch, ihnen/Ihnen*.
+- Prepositions: **aus, bei, mit, nach, seit, von, zu**. Verbs: **helfen, danken, gefallen, gehören, folgen**.
+- **Two-way** (*an, auf, hinter, in, neben, über, unter, vor, zwischen*): **wohin?** accusative; **wo?** dative.
+- *zum = zu dem, zur, im, am, beim, vom*.
+> *Ich gehe in ___ Park. / Ich bin in ___ Park.* => **den** / **dem** (im)
+~ Dativ = the case of the receiver
+~ gefallen = to please; to like
+? *Ich helfe ___ Frau.* | der | die | den | dem :: Feminine dative.
+? *mit ___ Bus* (the) | dem | den | der | das :: mit + dative.
+! *Das Buch liegt auf ___ Tisch.* | dem | den | der | das :: Where: dative.
+! *Er gibt ___ das Geld.* (me) | mir | mich | ich | mein :: Indirect.
+! *Die Schuhe gefallen ___.* (him) | ihm | ihn | er | ihr :: Dative verb.
+#
+^ I can use modal verbs.
+- **können** can, **müssen** must, **wollen** want, **sollen** should/supposed, **dürfen** may, **mögen/möchte** like.
+- Present: *kann, muss, will, soll, darf, mag*; no umlaut singular. Infinitive **last**.
+- ***nicht müssen*** = don't have to; ***nicht dürfen*** = must not.
+- Past: *konnte, musste, wollte, sollte, durfte*. Polite: *könnte, möchte*.
+> *You must not smoke here.* => *Man **darf** hier **nicht** rauchen.*
+~ dürfen = to be allowed to
+~ möchte = would like
+? *Du musst nicht kommen* means | You don't have to come | You must not come | You cannot come | You should come :: Not necessary.
+? *Ich ___ einen Kaffee, bitte.* | möchte | muss | darf nicht | soll :: Polite.
+! *Sie* (they) *___ nach Hause gehen* (have to). | müssen | muss | müsst | mussen :: Umlaut plural.
+! Correct order: | Ich will morgen ins Kino gehen. | Ich will gehen morgen ins Kino. | Ich morgen will ins Kino gehen. | Ich will morgen gehen ins Kino. :: Infinitive end.
+! *Er ___ nicht schwimmen* (was not able). | konnte | kann | könnte | durfte :: Past.
+#
+^ I can build subordinate clauses.
+- **weil, dass, wenn, als, ob, obwohl, damit, bevor, nachdem**: verb **at the end**.
+- **als** (one time, past) vs. **wenn** (whenever; if) vs. **wann** (question).
+- Clause first → main verb next: *Wenn es regnet, **bleibe** ich hier.*
+- **Relative**: *der Mann, **der** dort steht; den ich kenne; dem ich helfe*. **um … zu**.
+> *___ ich klein war, wohnte ich in Ulm.* => **Als**
+~ obwohl = although
+~ Nebensatz = a subordinate clause
+? *Ich weiß nicht, ___ er kommt* (whether). | ob | wenn | als | dass nicht :: If/whether.
+? *Obwohl er krank ___, arbeitet er.* | ist | er ist | sein | ist er :: End.
+! *Weil ich müde bin, ___ ins Bett.* | gehe ich | ich gehe | gehen ich | ich gehen :: Verb next.
+! *Die Frau, ___ ich sehe, ist nett.* | die | der | den | dem :: Accusative feminine.
+! *Ich lerne, um besser ___.* | zu sprechen | sprechen | spreche | zu spreche :: um … zu.
+@g10 Mandarin II | Time, comparison and your first real texts.
+#
+^ I can use aspect particles.
+- **了 le** completed: 我吃了饭 *Wǒ chī le fàn*. End **了**: new situation: 下雨了. **过 guo** experience: 我去过北京. **着 zhe** ongoing state: 门开着. **在/正在** in progress: 他在看书.
+- Negative: **没**, drop 了: 我**没**吃. 没去**过**.
+- 是…的 stresses when/how: 我是昨天来的.
+- Not tense: works for past or future.
+> *I have been to China.* => 我去**过**中国 *Wǒ qùguo Zhōngguó*
+~ 过 guo = have ever done
+~ 了 le = completed, or a change
+? *I did not buy it:* | 我没买 | 我不买了没 | 我没买了 | 我不买过 :: Drop 了.
+? 他在睡觉 means | He is sleeping | He slept | He has slept before | He will sleep :: In progress.
+! 你吃过饺子吗? asks | Have you ever eaten dumplings? | Did you eat now? | Will you eat? | Do you cook? :: Experience.
+! 天黑了 means | It has become dark | It was dark once | It is not dark | It will not be dark :: Change.
+! *The door is open* (state): | 门开着 | 门开过 | 门开了吗 | 门在开 :: 着.
+#
+^ I can use complements.
+- **Result**: verb + 完/到/懂/见/好: 我看**完**了 finished reading; 听**懂** understood. Negative 没听懂.
+- **Potential**: 听**得**懂 can understand; 听**不**懂 cannot.
+- **Degree**: verb + **得** + adjective: 他说**得**很好. With object: 他说中文说得很好.
+- **Direction**: 上来, 下去, 回来.
+> *I can't find it.* => 我找**不到** *zhǎo bu dào*
+~ 得 de = links a verb to how it is done
+~ complement = words after a verb that show result, degree or direction
+? 我听不懂 means | I can't understand | I don't listen | I heard it | I understood :: Potential.
+? *She runs fast:* | 她跑得很快 | 她很快跑得 | 她跑很快得 | 她得跑很快 :: 得.
+! 看完 means | finish reading or watching | start to look | look again | can see :: Result.
+! *I did not see it:* | 我没看见 | 我不看见 | 我看没见 | 我看见没 :: 没 + result.
+! 他回来了 means | He came back | He went down | He is leaving | He looks back :: Direction.
+#
+^ I can make comparisons.
+- **A 比 B + adjective**: 我比他高 *Wǒ bǐ tā gāo*. No 很! Amount after: 高**三公分**; much: 高**得多**; a bit: 高**一点**.
+- **Negative**: A **没有** B (那么) adj: 我没有他高.
+- **Same**: A **跟/和** B **一样** (adj).
+- **更** even more; **最** most. 越来越 more and more; 越…越….
+> *Today is hotter than yesterday.* => 今天**比**昨天热
+~ 比 bǐ = compared with
+~ 一样 yíyàng = the same
+? Wrong sentence: | 我比他很高 | 我比他高 | 我比他高一点 | 他没有我高 :: No 很.
+? *I am not as tall as she is:* | 我没有她高 | 我不她高 | 她没有我高 | 我比她没高 :: 没有.
+! 最贵 means | most expensive | more expensive | as expensive | not expensive :: 最.
+! 天气越来越冷 means | It is getting colder and colder | It is as cold | It is coldest | It was cold :: Trend.
+! *My book is the same as yours:* | 我的书跟你的一样 | 我的书一样比你的 | 我的书比你的一样 | 一样我的书你的 :: 跟…一样.
+#
+^ I can read short texts.
+- Steps: find **verbs**, **time**, **names**; guess by **radicals**; group into words (no spaces).
+- Connectors: **因为…所以** because…so; **虽然…但是** although…but; **如果…就** if…then; **先…然后** first…then; **一边…一边** while.
+- 我叫李明。我今年十六岁。虽然我很忙，但是每天都学中文。
+- Dictionary: Pleco; draw characters.
+> Li Ming is ___ and studies => **16**; Chinese **every day although busy**
+~ 因为 yīnwèi = because
+~ 虽然 suīrán = although
+? 因为下雨，所以我没去。 Why not go? | Rain | Work | Illness | Money :: 因为.
+? 如果你有时间，我们就去。 means | If you have time, we'll go | Because you have time | Although you have time | When we went :: 如果…就.
+! 先吃饭，然后看电影 : what comes first? | eating | the movie | both | sleep :: 先.
+! In the text above, 忙 means | busy | happy | tired | tall :: Context.
+! 他一边走一边唱 : he is | walking and singing | walking then singing | not singing | sitting :: While.
+@g10 Latin II | The grammar that opens real Roman authors.
+#
+^ I can use the subjunctive.
+- **Present**: *We hear a cow*: *amem, moneam, regam, audiam*. **Imperfect**: infinitive + endings: *amārem*. **Pluperfect**: *amāvissem*. *sim, essem*.
+- **Uses**: **purpose** *ut/nē*: *venit ut videat*; **result** *tam … ut (nōn)*; **indirect command**; **indirect question**: *rogat quid faciam*; **cum** when/since; **jussive** *amēmus!* let us love.
+- **Sequence**: present main → present/perfect; past main → imperfect/pluperfect.
+> *Vēnit ut pugnāret.* => He came **to fight**
+~ subjunctive = the mood for purpose, wish, doubt and dependent ideas
+~ purpose clause = ut/nē + subjunctive: in order to
+? *nē* in a purpose clause means | so that … not | and | when | if :: Negative.
+? *Tam fessus erat ut dormīret* is a clause of | result | purpose | question | wish :: tam.
+! *Rogat quis sim.* | He asks who I am. | He asks if I may be. | He asks who he is. | Who asks me? :: Indirect question.
+! *Discāmus!* means | Let us learn! | We learn. | We learned. | Learn! :: Jussive.
+! After *vēnit* (he came), purpose uses the | imperfect subjunctive | present | perfect indicative | future :: Sequence.
+#
+^ I can use participles.
+- **Present active** *-ns, -ntis*: *amāns* loving. **Perfect passive** *-tus*: *amātus* (having been) loved. **Future active** *-tūrus* about to. **Gerundive** *-ndus* must be: *Carthāgō dēlenda est*.
+- **Ablative absolute**: *urbe captā* with the city captured/after the city was captured.
+- Agrees with its noun. Deponent perfects are **active**: *locūtus* having spoken.
+- **Gerund**: *ars scrībendī*.
+> *Hīs rēbus cognitīs, Caesar …* => **After learning these things**
+~ ablative absolute = a noun and participle in the ablative, separate from the sentence
+~ gerundive = a verbal adjective of necessity
+? *mīles vulnerātus* is | the wounded soldier | the wounding soldier | the soldier wounds | about to wound :: Perfect passive.
+? *Caesare duce* means | with Caesar as leader | Caesar leads | to the leader Caesar | Caesar's leader :: Absolute.
+! *moritūrī* means | those about to die | the dead | the dying ones' | having died :: Future active.
+! *Puella currēns cecidit.* | The girl fell while running. | The girl ran after falling. | The running girl was hit. | The girl will run. :: Present.
+! *Memorandum* literally means | a thing to be remembered | a memory | having remembered | remembering :: Gerundive.
+#
+^ I can use indirect speech.
+- **Accusative + infinitive** after say, think, know: *Dīcit **puellam** cantā**re*** = He says that the girl is singing.
+- Infinitive tense is **relative**: present same time; **perfect** before: *cantāvisse*; **future** after: *cantātūram esse*.
+- Passive: *amārī, amātum esse*. *sē* = the subject himself.
+- Verbs: *dīcō, putō, sciō, crēdō, audiō, negō* (say … not).
+> *Dīxit sē ventūrum esse.* => He said that **he would come**
+~ indirect statement = reported speech with accusative and infinitive
+~ sē = himself, herself, themselves
+? *Scit Mārcum aegrum esse.* | He knows that Marcus is sick. | Marcus knows he is sick. | He knows sick Marcus. | He knew Marcus. :: Acc. + inf.
+? *Putat eōs vēnisse.* The coming was | earlier than the thinking | later | same time | never :: Perfect.
+! *Negat sē fēcisse.* | He says he did not do it. | He denies she did. | He does not say. | He did not do. :: negō.
+! In *Dīcunt rēgem fugere*, the one fleeing is | the king | they | nobody | the speaker :: Accusative subject.
+! *Spērat sē victūrum esse* means | He hopes that he will win | He hoped he won | He hopes to live | He hopes someone wins :: Future.
+#
+^ I can read Caesar.
+- ***Dē Bellō Gallicō***: *Gallia est omnis dīvīsa in partēs trēs* (58–50 BCE). **Third person** about himself; plain, exact; aims to **persuade Rome**.
+- Style: ablative absolutes, indirect speech, verb last, *cum* clauses, relative links (*quibus rēbus*).
+- Method: bracket clauses, find main verb, then nest.
+- Belgae, Aquitani, Celtae/Galli. *legiō, castra, hostis, impetus*.
+> *Hōrum omnium fortissimī sunt Belgae.* => **Of all these the bravest are the Belgae**
+~ commentāriī = Caesar's war reports
+~ castra = a military camp (plural in form)
+? Caesar writes about himself as | Caesar, he | I | we | you :: Sounds neutral.
+? Gaul is divided into how many parts? | 3 | 2 | 4 | 10 :: partēs trēs.
+! Why would Caesar describe Gauls as brave and dangerous? | To make his victory look greater | He feared them | To honor peace | For accuracy only :: Purpose.
+! *castrīs positīs* means | after pitching camp | the camp is good | in the camps | toward the camp :: Ablative absolute.
+! *impetum facere* means | to make an attack | to retreat | to build | to rest :: Idiom.

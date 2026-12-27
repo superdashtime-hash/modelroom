@@ -1,0 +1,1142 @@
+@g5 Mixtures and solutions | Blend it, separate it and prove nothing is lost.
+#
+^ I can tell a mixture from a solution.
+. Let the particles spread out. In a solution, the bits of one material spread evenly between the bits of another. | {"params":{"temp":25,"space":90}}
+- A **mixture** is two or more materials together, each keeping its own properties: trail mix, salad, sand and water.
+- A **solution** is a mixture so even that you cannot see the parts: salt water, air, lemonade without pulp.
+- The **solute** dissolves (salt). The **solvent** does the dissolving (water).
+- Dissolving goes **faster** if you heat, stir or crush. When no more will dissolve, it is **saturated**.
+> Is sugar gone when it dissolves in tea? => No. It is spread out in bits too small to see. **You can taste it.**
+~ mixture = materials put together without becoming something new
+~ solution = an even mixture with one material dissolved in another
+~ dissolve = spread out evenly into tiny bits in a liquid
+? Which is a solution? | Salt water | Sand and water | Cereal and milk | A salad :: You cannot see the salt.
+? In lemonade, the sugar is the | solute | solvent | mixture | filter :: It dissolves.
+! Which makes sugar dissolve fastest? | Hot water and stirring | Cold water, no stirring | Ice | A big lump in cold water :: Heat and motion help.
+! You add more salt and it sinks and stays there. The solution is | saturated | pure water | frozen | a gas :: It holds all it can.
+! Air is a | solution of gases | pure element | liquid | solid :: Mostly nitrogen and oxygen.
+#
+^ I can separate a mixture.
+. Raise the temperature. If water leaves as gas, the salt is left behind. | {"params":{"temp":100,"space":90}}
+- Use a property that is **different**: **size** (sieve or filter), **magnetism** (magnet), **floating or sinking**, **dissolving**, **boiling** (evaporate the water).
+- To split sand and salt: add water, **filter** out the sand, then **evaporate** the water to get the salt.
+- Mixtures can be separated by physical means. You do not make new substances.
+> Separate iron bits, sawdust and sand. => **Magnet** for iron. Add water: **sawdust floats**, sand sinks.
+~ filter = a tool that lets liquid through and holds back solids
+~ evaporate = change from liquid to gas
+? How do you get salt out of salt water? | Evaporate the water | Use a magnet | Use a filter | Shake it :: The salt stays.
+? Which tool takes sand out of water? | A filter | A magnet | A mirror | A clock :: The grains are too big to pass.
+! Why won't a filter take salt out of salt water? | The bits are too small | Salt is magnetic | Salt floats | It is too heavy :: Dissolved bits pass right through.
+! Which property separates steel cans from aluminum cans? | Magnetism | Color | Taste | Smell :: Steel is attracted.
+! What is the right order to separate sand and salt? | Add water, filter, evaporate | Evaporate, filter, add water | Filter, magnet, freeze | Add water, freeze, magnet :: Dissolve one first.
+#
+^ I can show that weight is conserved.
+. Warm it, cool it. The number of particles stays the same. | {"params":{"temp":60,"space":70},"layers":{"lid":true}}
+- **Conservation of matter**: matter is never made or lost when things mix, melt, freeze or react.
+- 100 g of water + 10 g of salt = **110 g** of salt water.
+- If the weight seems to drop, a **gas got away**. Do it in a closed bag and the weight stays the same.
+> Baking soda and vinegar in an open cup lose weight. Why? => **Gas** escapes into the air.
+~ conservation of matter = matter is not created or destroyed
+?n 250 g of water and 30 g of sugar are mixed. How many grams is the solution? | 280 | g | 0 :: 250 + 30 = 280
+?n An ice cube has a mass of 25 g. It melts in a closed jar. What is the mass of the water? | 25 | g | 0 :: 25 + 0 = 25
+!n A solution has a mass of 520 g. The water was 500 g. How many grams of salt? | 20 | g | 0 :: 520 − 500 = 20
+! A tablet fizzes in an open glass, and the scale goes down. What happened? | Gas left the glass | Matter was destroyed | The scale is tired | Water vanished :: Trap the gas and the weight stays.
+! How can you show that no weight is lost in a fizzing reaction? | Seal it in a bag | Heat it | Use more water | Do it outside :: The gas cannot leave.
+#
+^ I can tell when a new substance forms.
+. A change of state only changes how particles move. A new substance needs more than that. | {"params":{"temp":-20,"space":60}}
+- **Physical change**: same material, new look: cutting, melting, dissolving.
+- **Chemical change**: a **new substance**: burning, rusting, baking, rotting.
+- Signs: **bubbles** of gas with no heating, a new **color**, a new **smell**, **heat or light**, a **solid** appears in a clear liquid.
+- One sign alone is not proof. Boiling water bubbles too.
+> A nail turns orange and flaky. Physical or chemical? => **Chemical.** Rust is a new substance.
+~ chemical change = a change that makes a new substance
+~ physical change = a change in form but not in what it is
+? Which is a chemical change? | Burning wood | Melting ice | Tearing paper | Dissolving sugar :: Ash and smoke are new.
+? Which is a sign of a new substance? | A new smell when two things mix | It gets smaller when cut | It melts | It gets wet :: Something changed.
+! Baking a cake is chemical because | you cannot get the eggs and flour back | it is hot | it is sweet | it is big :: New substances formed.
+! Two clear liquids mix and a white solid appears. Most likely | a new substance formed | nothing happened | it froze | it evaporated :: A solid from two liquids is a clue.
+! Dissolving salt in water is physical because | the salt is still salt | it is wet | it is slow | it has no color :: Evaporate the water and it returns.
+@g5 Earth's four systems | Land, water, air and life in one big machine.
+#
+^ I can name Earth's four systems.
+- **Geosphere**: rock, soil, landforms, the inside of Earth. **Hydrosphere**: all the water and ice. **Atmosphere**: the air. **Biosphere**: all living things.
+- *geo* = earth, *hydro* = water, *atmo* = vapor, *bio* = life.
+- Each has parts you can touch or feel right now.
+> Sort: a whale, a glacier, wind, a cliff. => **Bio**, **hydro**, **atmo**, **geo**.
+~ geosphere = Earth's rock and soil
+~ hydrosphere = Earth's water
+~ atmosphere = Earth's air
+~ biosphere = Earth's living things
+? A mushroom belongs to the | biosphere | geosphere | atmosphere | hydrosphere :: It is alive.
+? The atmosphere is made of | gases | rocks | water only | animals :: Mostly nitrogen and oxygen.
+! A frozen lake is in the | hydrosphere | geosphere | biosphere | atmosphere :: Ice is water.
+! Which is part of the geosphere? | Sand | Fog | A fern | A river :: It is bits of rock.
+! Which word part means life? | bio | geo | hydro | atmo :: As in biology.
+#
+^ I can explain how the systems interact.
+- They **affect each other** all the time.
+- **Volcano** (geo) sends ash into the air (atmo), which blocks sunlight for plants (bio).
+- **Roots** (bio) split rock (geo). **Wind** (atmo) makes waves (hydro). **Rain** (hydro) carries soil (geo).
+- People, part of the biosphere, change all four.
+> Mountains make wet air rise and drop rain on one side. Which systems? => **Geosphere, atmosphere, hydrosphere.** The dry side is a **rain shadow**.
+~ interact = affect one another
+? A river cuts a canyon. Which two systems interact? | Hydrosphere and geosphere | Biosphere and atmosphere | Atmosphere and biosphere | Only one :: Water and rock.
+? A bird eats a berry and drops the seed. This is within the | biosphere | geosphere | hydrosphere | atmosphere :: Living things only.
+! Ash from a volcano makes summer cooler. Which path is right? | Geosphere to atmosphere | Biosphere to hydrosphere | Hydrosphere to geosphere | Atmosphere to biosphere only :: Rock dust into air.
+! Trees take in carbon dioxide. This links the | biosphere and atmosphere | geosphere and hydrosphere | hydrosphere only | geosphere only :: Living things and air.
+! Why is one side of some mountain ranges dry? | Clouds drop their rain on the other side | The Sun is closer | No one lives there | Rocks drink it :: It is a rain shadow.
+#
+^ I can explain the water cycle.
+- **Evaporation**: the Sun heats water, and it rises as gas. **Transpiration**: plants give off water. **Condensation**: it cools into drops and makes clouds. **Precipitation**: rain, snow, sleet, hail. **Runoff** flows over land, and some soaks in as **groundwater**.
+- It has no start or end. The **Sun** gives the energy, and **gravity** pulls water down.
+- Water on Earth today is about the same water the dinosaurs had.
+> Why is there water on the outside of a cold glass? => Water in the air **condenses** on it.
+~ condensation = gas turning into liquid
+~ transpiration = water leaving plants as gas
+~ runoff = water that flows over the land
+? What drives the water cycle? | The Sun | The Moon | Fish | Wind only :: It heats water.
+? Clouds form by | condensation | runoff | evaporation only | melting :: Gas cools into tiny drops.
+! What is it called when water leaves a plant's leaves? | Transpiration | Precipitation | Condensation | Runoff :: Plants add water to the air.
+! Which comes right after condensation? | Precipitation | Evaporation | Transpiration | Melting :: Drops grow and fall.
+! What pulls rain and rivers down? | Gravity | Heat | Wind | Plants :: From high to low.
+#
+^ I can explain how oceans affect climate.
+- Oceans cover about **71%** of Earth. They warm and cool **slowly**.
+- So places by the sea have **milder** weather than places inland.
+- **Currents** carry warm water from the equator toward the poles. The **Gulf Stream** helps keep western Europe mild.
+- Oceans supply most of the water that falls as rain, and they soak up heat and carbon dioxide.
+> Two towns are at the same distance from the equator. One is by the sea. Which has a smaller change from summer to winter? => The one **by the sea**.
+~ current = a river of water moving through the ocean
+? Which heats up faster on a sunny day? | Sand | Sea water | Both the same | Neither :: That is why sand burns your feet.
+? What does the Gulf Stream carry? | Warm water | Ice | Sand | Cold air :: From the tropics northeast.
+! A city far from the sea will have | hotter summers and colder winters | milder weather | no weather | more waves :: Land heats and cools fast.
+! About how much of Earth is covered by ocean? | 71% | 30% | 50% | 97% :: Most of the surface.
+! Most of the water in rain came from | the ocean | rivers | lakes | plants :: It is the biggest source.
+@g5 Fresh water and protecting Earth | Little of Earth's water is ours to drink, so guard it.
+#
+^ I can describe where Earth's water is.
+- About **97%** of all water is **salty** ocean. Only about **3%** is **fresh**.
+- Of that fresh water, about **two thirds** is ice, and most of the rest is **groundwater**. Rivers and lakes hold far less than 1%.
+- A bar graph makes this easy to see.
+- An **aquifer** is rock or sand that holds groundwater. **Wells** reach it.
+> If all Earth's water were 100 cups, how many would be fresh? => About **3**, and 2 of them would be frozen.
+~ fresh water = water with very little salt
+~ groundwater = water held underground
+~ aquifer = a layer of rock or sand that holds water
+? Most of Earth's water is | in the ocean | in lakes | in clouds | in rivers :: About 97%.
+? Where is most fresh water? | In ice | In rivers | In lakes | In the air :: Glaciers and ice caps.
+!n In 1,000 liters of Earth's water, about 970 are salty. How many are fresh? | 30 | L | 0 :: 1000 − 970 = 30
+! Water stored underground is | groundwater | runoff | sea water | vapor :: Wells bring it up.
+! Why can't we just drink the ocean? | It is too salty | It is too cold | It is too deep | It is too blue :: Salt makes your body lose water.
+#
+^ I can explain how water is made clean.
+- **Treatment plant**: 1 screens take out trash, 2 dirt **settles**, 3 **filters** of sand and gravel, 4 germs are **killed** with chlorine or light.
+- **Wastewater** from homes is cleaned too before it goes back to a river.
+- **Wetlands** filter water naturally.
+- **Desalination** takes salt out of sea water, but it uses much energy.
+> You filter muddy water until it looks clear. Is it safe to drink? => **Not yet.** Germs are too small to see. It must be boiled or treated.
+~ desalination = taking salt out of water
+~ wetland = land covered with shallow water, such as a marsh
+? What does a filter remove? | Small solid bits | All germs | Salt | Color only :: Germs need another step.
+? Why is chlorine added? | To kill germs | For taste | For color | To add salt :: It makes water safe.
+! Which is nature's water filter? | A wetland | A desert | A parking lot | A volcano :: Plants and soil trap dirt.
+! Clear water is always safe. | False | True | Only in summer | Only in bottles :: Germs cannot be seen.
+! Why don't all dry countries use desalination? | It costs a lot of energy | It makes salt water | It is slow by a year | It is not possible :: Plants are costly to run.
+#
+^ I can describe what communities do to help.
+- **Laws** protect air and water: in the U.S., the **Clean Air Act** and the **Clean Water Act**.
+- Cities build **rain gardens**, plant trees, protect land in **parks**, add buses and bike lanes.
+- Farmers use less spray and plant **cover crops** to hold soil.
+- Groups clean beaches, and scientists watch the water.
+> Rain washes oil from a parking lot into a stream. What could the town do? => Add a **rain garden** that soaks up and filters the water.
+~ conservation = protecting and saving nature
+~ cover crop = plants grown to protect soil between main crops
+? What does the Clean Water Act do? | Limits pollution in water | Sells water | Makes rain | Closes beaches :: It is a U.S. law.
+? How do cover crops help? | They hold soil in place | They make noise | They stop rain | They use up soil :: Roots keep it from washing away.
+! Why does a city plant trees along its streets? | They clean and cool the air | To hide signs | To make smoke | For wood each week :: Shade also saves energy.
+! Which is something a community, not one person, does? | Builds a sewage plant | Turns off a tap | Picks up a can | Walks to school :: It takes many people and money.
+! A town wants cleaner air. Which plan fits best? | More buses and bike lanes | More parking lots | Burning trash | Wider roads for trucks :: Fewer cars.
+#
+^ I can reduce my own waste.
+- **Reduce** (use less) is best, then **reuse**, then **recycle**. **Rot**: compost food scraps.
+- An American throws out about **4 to 5 pounds** of trash a day.
+- Save water: turn off the tap while you brush, take short showers, fix leaks.
+- Pick things with less **packaging**. Repair before you buy.
+> A leaky tap wastes 3 gallons a day. How much in 30 days? => 3 × 30 = **90 gallons**
+~ compost = rotted plant scraps that feed soil
+~ packaging = the wrapping around things you buy
+? Which is the best choice of all? | Reduce | Recycle | Burn | Throw away :: No waste is made.
+?n A shower uses 8 L a minute. How many liters do you save by cutting 5 minutes? | 40 | L | 0 :: 8 × 5 = 40
+! Which can go in compost? | Apple cores | A plastic fork | Foil | Glass :: Plants rot and feed soil.
+!n A class of 25 each uses 2 paper cups a day. How many cups are saved in 5 days with reusable cups? | 250 | cups | 0 :: 25 × 2 × 5 = 250
+! Using a glass jar to hold pencils is | reusing | recycling | reducing trash to zero | composting :: Same item, new job.
+@g5 Stars and constellations | Read the night sky and know why down is down.
+#
+^ I can explain why the Sun looks so bright.
+. Look at the Sun and Earth. The Sun is a star, just far closer to us than any other. | {"layers":{"light":true}}
+- The **Sun is a star**, medium in size and brightness.
+- It looks huge and bright because it is **close**: about **93 million miles**. The next star is about **270,000 times** farther.
+- A star's **apparent brightness** depends on how much light it gives off **and** how far away it is.
+- Light from the next star takes over **4 years** to reach us. From the Sun it takes about **8 minutes**.
+> Two flashlights are the same. One is far away. Which looks dimmer? => The **far** one. Stars work the same way.
+~ star = a giant ball of hot gas that makes its own light
+~ apparent brightness = how bright a star looks from Earth
+? Why does the Sun look brighter than other stars? | It is much closer | It is the biggest star | It is the hottest star | It is yellow :: Distance matters.
+? What is the Sun? | A star | A planet | A moon | A fire on a rock :: It makes its own light.
+! Star A gives off more light than star B, but looks dimmer. A must be | farther away | closer | smaller | colder :: Distance makes it look dim.
+! Why can't we see stars by day? | The Sun's light in our sky hides them | They turn off | They move away | They are on the other side always :: They are still there.
+! About how long does sunlight take to reach Earth? | 8 minutes | 1 second | 4 years | 1 day :: Light is fast, but the Sun is far.
+#
+^ I can explain why stars change with the seasons.
+. Move the hour, then turn on the orbit. As Earth goes around, night faces a new part of space. | {"params":{"hour":0},"layers":{"orbit":true,"axis":true}}
+- Earth **spins** once a day, so stars seem to rise in the **east** and set in the **west**.
+- Earth **orbits** the Sun once a year, so at night we look toward **different stars** in each season.
+- **Orion** is a winter constellation in the Northern Hemisphere. **Scorpius** is a summer one.
+- **Polaris**, the North Star, hardly moves, because Earth's axis points at it. The **Big Dipper** helps you find it.
+> Why can't you see Orion on a summer night? => It is up in the **daytime** then, in the same part of the sky as the Sun.
+~ constellation = a pattern of stars with a name
+~ orbit = travel around something in space
+? Why do stars seem to move across the sky at night? | Earth spins | They fly | The Moon pulls them | Wind :: We are the ones turning.
+? Which star hardly moves? | Polaris | The Sun | Sirius | Betelgeuse :: It sits over the North Pole.
+! Why do we see different stars in winter and summer? | Earth moves around the Sun | Stars freeze | The Sun spins | Clouds change :: Night faces a new way.
+! Which constellation is best seen on a winter evening in the U.S.? | Orion | Scorpius | None | The Sun :: Look for three stars in a row.
+! Stars rise in the | east | west | north | south :: Like the Sun.
+#
+^ I can describe the planets.
+. Look at how small Earth is beside the Sun. | {"layers":{"orbit":true}}
+- In order: **Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune**. (*My Very Excellent Mother Just Served Us Noodles.*)
+- The inner four are small and **rocky**. The outer four are **giants** of gas and ice.
+- Mercury is smallest, **Venus** hottest, **Jupiter** biggest, **Saturn** has the brightest rings, Neptune is farthest.
+- Planets **reflect** sunlight. They do not make their own light.
+- **Pluto** is a **dwarf planet**.
+> Why does Mars take longer to go around the Sun than Earth? => It is **farther out**, so its path is longer and it moves more slowly.
+~ planet = a large round body that orbits a star
+~ dwarf planet = a round body that orbits the Sun but has not cleared its path
+? Which planet is closest to the Sun? | Mercury | Venus | Mars | Neptune :: Then Venus, Earth, Mars.
+? Which is a rocky planet? | Mars | Jupiter | Saturn | Neptune :: The inner four are rocky.
+! Which is the biggest planet? | Jupiter | Saturn | Earth | Uranus :: More than 1,000 Earths would fit inside.
+! Why does Venus shine in our sky? | It reflects sunlight | It is a star | It is on fire | It has lights :: Planets make no light of their own.
+! Which planet has the longest year? | Neptune | Mercury | Earth | Mars :: It is the farthest out.
+#
+^ I can explain that gravity points down everywhere.
+. Turn Earth. People on every side stand with feet toward the center. | {"layers":{"axis":true}}
+- **Down** means **toward the center of Earth**, wherever you are.
+- So people in Argentina and in China both feel right side up. No one falls off.
+- Gravity pulls things at the surface toward the center, which is also why Earth is **round**.
+- Gravity holds the **Moon** and all the **planets** in their orbits.
+> Draw a ball dropped at the South Pole. Which way does it fall? => **Toward the center of Earth**, which is *up* on a flat page.
+~ gravity = the pull between things that have mass
+? Which way is *down* in Australia? | Toward the center of Earth | Out to space | Toward the North Pole | Sideways :: The same rule everywhere.
+? Why is Earth round? | Gravity pulls it in from all sides | Wind shaped it | People carved it | The Moon rolled it :: It pulls evenly toward the center.
+! What keeps the Moon going around Earth? | Gravity | Air | Magnets | Wind :: Without it the Moon would fly off.
+! Why do we not feel upside down? | Gravity pulls everyone toward the center | We hold on | Air glues us | Earth is flat :: There is no real up or down in space.
+! A tunnel goes straight to Earth's center. A stone dropped in would fall | toward the center | to the other pole and out | up | not at all :: Down ends at the center.
+@g5 Body systems | How your systems team up to keep you going.
+#
+^ I can explain how breathing works.
+. Watch the blood layer. Blood goes to the lungs, picks up oxygen and comes back red. | {"layers":{"blood":true,"vessels":true}}
+- The **respiratory** system brings in **oxygen** and gets rid of **carbon dioxide**.
+- Path: nose or mouth → **trachea** (windpipe) → **bronchi** → tiny air sacs called **alveoli**.
+- The **diaphragm**, a muscle under the lungs, pulls **down** to let air in.
+- In the alveoli, oxygen goes into the blood and carbon dioxide comes out.
+> Why do you breathe faster when you run? => Muscles need more **oxygen** and make more **carbon dioxide**.
+~ trachea = the windpipe
+~ alveoli = tiny air sacs in the lungs
+~ diaphragm = the muscle that makes you breathe
+? Which muscle makes you breathe in? | Diaphragm | Biceps | Heart | Tongue :: It moves down.
+? What gas do you breathe out more of? | Carbon dioxide | Oxygen | Helium | Hydrogen :: It is waste.
+! Where does oxygen enter the blood? | Alveoli | Trachea | Nose | Stomach :: The walls are very thin.
+! What is another name for the trachea? | Windpipe | Food pipe | Voice | Rib :: Air goes down it.
+! Which order is right? | Trachea, bronchi, alveoli | Alveoli, trachea, bronchi | Bronchi, trachea, nose | Alveoli, bronchi, trachea :: Big tubes to tiny sacs.
+#
+^ I can explain how digestion feeds the body.
+. Blood carries nutrients too. Follow it from the heart to the body. | {"layers":{"blood":true,"vessels":true}}
+- The **digestive** system breaks food into **nutrients** and passes them to the **blood**.
+- Mouth → esophagus → stomach → **small intestine** (nutrients go in) → large intestine (water goes back).
+- **Liver, gallbladder** and **pancreas** add juices.
+- The **kidneys** filter waste from the blood and make **urine**.
+> Which two systems meet at the small intestine? => **Digestive** and **circulatory**: nutrients pass into the blood.
+~ nutrient = something in food that the body uses
+~ kidneys = organs that clean the blood
+? Where do nutrients pass into the blood? | Small intestine | Stomach | Mouth | Kidney :: It has millions of villi.
+? What do kidneys make? | Urine | Bile | Saliva | Blood sugar :: It carries waste out.
+! What does the large intestine do? | Takes back water | Makes acid | Pumps blood | Chews :: Then waste leaves.
+! Which organ is not a part of the food path but helps digestion? | Pancreas | Stomach | Esophagus | Small intestine :: It sends juices in.
+! Your blood is filtered all day by your | kidneys | lungs | bones | teeth :: Two bean-shaped organs.
+#
+^ I can explain how blood moves.
+. Slow down the heart. Follow blood through the right side, then the left. | {"params":{"heartRate":70},"layers":{"blood":true,"valves":true}}
+- The **circulatory** system: **heart, blood, vessels**.
+- **Arteries** carry blood **away** from the heart. **Veins** carry it **back**. **Capillaries** are tiny, and oxygen and food pass through their walls.
+- The **right** side pumps to the **lungs**. The **left** side pumps to the **body**.
+- **Red cells** carry oxygen, **white cells** fight germs, **platelets** stop bleeding.
+> Trace blood from the lungs. => Lungs → **left side** of heart → arteries → capillaries → veins → **right side** → lungs.
+~ artery = a vessel that carries blood away from the heart
+~ vein = a vessel that carries blood to the heart
+~ capillary = a very thin vessel where things pass in and out
+? Arteries carry blood | away from the heart | to the heart | only to the brain | nowhere :: A for away.
+? Which cells fight germs? | White blood cells | Red blood cells | Platelets | Skin cells :: They are your guards.
+!n A heart beats 72 times a minute. How many beats in 5 minutes? | 360 | beats | 0 :: 72 × 5 = 360
+! Which side of the heart pumps to the whole body? | Left | Right | Both | Neither :: It has the thicker wall.
+! What do platelets do? | Help stop bleeding | Carry oxygen | Digest food | Make sound :: They help form a scab.
+#
+^ I can explain how nerves and the brain control the body.
+. Turn on the nerve layer. The heart has its own electric signal, and the brain can speed it up. | {"layers":{"nerve":true}}
+- The **nervous** system: **brain, spinal cord, nerves**.
+- **Cerebrum**: thinking, senses, memory. **Cerebellum**: balance. **Brain stem**: breathing and heartbeat.
+- Signals travel up to about 270 miles an hour.
+- **All systems work together**: to kick a ball you need eyes, brain, nerves, muscles, bones, blood and lungs.
+> You trip and throw out your hands. Name the systems. => **Nervous** (signal), **muscular** (moves), **skeletal** (holds).
+~ spinal cord = the bundle of nerves in your backbone
+~ cerebellum = the part of the brain for balance
+? Which part controls breathing while you sleep? | Brain stem | Cerebrum | Skull | Spine bone :: It never takes a break.
+? Which part helps you balance on a beam? | Cerebellum | Brain stem | Lungs | Kidneys :: At the back of the brain.
+! What protects the spinal cord? | The backbone | The ribs | The skin only | The stomach :: A tunnel of bones.
+! Which systems work together to bring oxygen to your legs? | Respiratory and circulatory | Digestive and skeletal | Nervous and digestive | Only muscular :: Lungs load it, blood carries it.
+! Where do you do your thinking? | Cerebrum | Cerebellum | Brain stem | Spinal cord :: It is the largest part.
+@g5 Native civilizations of the Americas | Great cities and nations before 1492.
+#
+^ I can describe the Maya.
+- **Where**: southern Mexico, Guatemala and nearby. **When**: strongest about 250–900 CE.
+- **City-states** with stone temples: **Tikal, Palenque, Chichén Itzá**.
+- They used **glyphs** for writing, the number **zero**, and exact **calendars** from watching the sky.
+- They grew **corn (maize)**, beans and cacao.
+- Many cities were left around 900, likely from **drought, war** and overfarming. The Maya people did not vanish: **millions** live today.
+> Why was zero so important? => It lets you write **large numbers** and do math with place value.
+~ glyph = a picture or sign used in writing
+~ maize = corn
+? Which number idea did the Maya use? | Zero | Fractions only | Roman numerals | The decimal point :: Very few ancient peoples had it.
+? Where did the Maya live? | Southern Mexico and Central America | Peru | Canada | Spain :: In rain forest and plains.
+! Tikal was a Maya | city | king | food | god only :: With tall stone temples.
+! Do Maya people live today? | Yes, millions | No | Only ten | Only in museums :: Many speak Maya languages.
+! What probably hurt many Maya cities around 900? | Drought and war | An ice age | Columbus | A comet :: Farming failed.
+#
+^ I can describe the Aztec.
+- **Where**: central Mexico. **When**: 1300s to **1521**.
+- Capital: **Tenochtitlan**, built on an island in a lake, with about 200,000 people. **Mexico City** stands there now.
+- **Chinampas** were gardens built up in the shallow lake.
+- They ruled other peoples and took **tribute** (goods paid to them). They also offered human sacrifices to their gods.
+- They called themselves the **Mexica**.
+> How did the Aztec farm on a lake? => They built **chinampas**, raised beds of mud and plants.
+~ chinampa = a farm plot built in a shallow lake
+~ tribute = goods that conquered people must pay
+? What was the Aztec capital? | Tenochtitlan | Cuzco | Tikal | Cahokia :: On an island.
+? What modern city is on its site? | Mexico City | Lima | Miami | Havana :: The Spanish built over it.
+! What is tribute? | Payment from conquered people | A song | A boat | A garden :: Food, cloth and gold.
+! Why did some peoples help Cortés fight the Aztec? | They hated paying tribute | They were Spanish | They were lost | They liked horses :: The Aztec had enemies.
+! What was grown on chinampas? | Corn and vegetables | Wheat | Rice | Coffee :: Several crops each year.
+#
+^ I can describe the Inca.
+- **Where**: the **Andes** Mountains, from Ecuador to Chile. Capital: **Cuzco**. **When**: 1400s to the 1530s.
+- The largest empire in the Americas, with about 10 million people.
+- **Roads**: about 25,000 miles, with rope bridges. **Runners** carried news.
+- **Quipu**: knotted strings to keep records. **Terraces** for farming steep hills: potatoes, corn, quinoa.
+- **Llamas** carried loads. **Machu Picchu** still stands.
+> How did the Inca send news without horses or wheels? => **Relay runners** passed it on, up to about 150 miles a day.
+~ quipu = knotted strings used to record facts
+~ terrace = a flat step cut into a hill
+? What did the Inca use to keep records? | Knotted strings | Paper books | Clay tablets | Coins :: Called quipu.
+? Which mountains did they live in? | Andes | Alps | Rockies | Himalaya :: In South America.
+! Why build terraces? | To farm steep land | To play | To hide gold | To stop llamas :: They also saved water.
+! Which food did the Andes give the world? | Potatoes | Wheat | Rice | Bananas :: They had thousands of kinds.
+! Which was the largest empire in the Americas? | Inca | Aztec | Maya | Iroquois :: Along the west of South America.
+#
+^ I can describe peoples of North America.
+- **Mississippian** people built huge earth **mounds** at **Cahokia**, near today's St. Louis. Around 1100 it had perhaps 10,000 to 20,000 people.
+- **Ancestral Puebloans** built cliff homes at **Mesa Verde** and big stone houses at **Chaco Canyon**.
+- The **Haudenosaunee** joined five nations (later six) in a **confederacy** with a council.
+- **Northwest coast** peoples had salmon, cedar and totem poles. **Plains** peoples hunted buffalo. **Inuit** lived in the Arctic.
+- Trade networks reached across the continent: shells from the Gulf have been found far to the north.
+> What shows that Cahokia was an important city? => Its giant mounds took **thousands of workers** and good planning.
+~ confederacy = a group of nations joined for a purpose
+~ mound = a large hill built by people
+? What was Cahokia? | A large city with mounds | An Inca road | An island | A tribe in Alaska :: Near the Mississippi River.
+? Who built homes in the cliffs at Mesa Verde? | Ancestral Puebloans | Inca | Vikings | Aztec :: In today's Colorado.
+! What did the Haudenosaunee council do? | Made choices for all the nations | Sold land to Spain | Built pyramids | Ruled Mexico :: Peace among them, strength together.
+! Shells from the Gulf found in Ohio show that people | traded over long distances | lived in the sea | flew | made fake shells :: They passed from group to group.
+! Were all Native peoples of North America alike? | No, ways of life fit each place | Yes | Only their food | Only their homes :: Hundreds of nations.
+@g5 Colonial life | Thirteen colonies, many ways of living.
+#
+^ I can compare the regions of the colonies.
+- **New England** (MA, CT, RI, NH): cold, rocky; fishing, ships, small farms; Puritans; town schools.
+- **Middle** (NY, PA, NJ, DE): rich soil; wheat; many religions and peoples; Philadelphia, New York.
+- **Southern** (VA, MD, NC, SC, GA): warm; **tobacco, rice, indigo**; plantations; most enslaved people.
+- **William Penn** founded Pennsylvania as a safe place for Quakers and others. **Roger Williams** founded Rhode Island for religious freedom.
+> Which region would you choose to build ships in? => **New England**: forests, harbors and skilled workers.
+~ cash crop = a crop grown to sell
+~ Puritans = a strict religious group that settled Massachusetts
+? Which was a cash crop in the South? | Tobacco | Cod | Maple syrup | Wool :: It was sold to England.
+? Who founded Pennsylvania? | William Penn | Roger Williams | John Smith | King George :: He was a Quaker.
+! Which region had the most mix of religions and peoples? | Middle | New England | Southern | None :: Dutch, German, English, Quaker, Jewish and more.
+! Why were farms small in New England? | Rocky soil and short summers | No rain | Too many cows | A law :: So people turned to the sea.
+! Which colony was in the South? | Georgia | New York | Rhode Island | Delaware :: It was the last of the 13.
+#
+^ I can explain how the colonies were governed.
+- The **king** and **Parliament** in England were in charge, but far away.
+- Each colony had a **governor** and an elected **assembly**. The first was Virginia's **House of Burgesses** (1619).
+- New England had **town meetings**: direct democracy for the men who could vote.
+- Only **white men who owned land** could usually vote.
+- For years Britain left them mostly alone. The colonists got used to ruling themselves.
+> Why does this matter later? => When Britain took more control, colonists felt they were **losing rights** they already had.
+~ assembly = a group elected to make laws
+~ Parliament = the lawmaking body of Britain
+? What was the first elected assembly in the colonies? | House of Burgesses | Congress | Parliament | Supreme Court :: In Virginia, 1619.
+? Who could usually vote? | White men with land | Everyone | Women | Enslaved people :: Most people could not.
+! A town meeting is an example of | direct democracy | a kingdom | an empire | a court :: Voters decide for themselves.
+! Who was at the very top of colonial government? | The king | The governor | The mayor | The assembly :: The governor often worked for him.
+! What did colonists learn from their assemblies? | How to govern themselves | How to sail | How to farm rice | How to obey always :: It prepared them for independence.
+#
+^ I can explain trade and slavery in the colonies.
+- **Triangular trade**: Europe sent goods to Africa. Ships took **enslaved Africans** to the Americas. The Americas sent sugar, tobacco and rum to Europe.
+- About **12.5 million** Africans were forced onto ships. Nearly **2 million** died on the way. Most went to the **Caribbean and Brazil**. About 400,000 came to what became the U.S.
+- By 1770, about **1 in 5** people in the 13 colonies was enslaved.
+- **Olaudah Equiano** wrote of his capture and helped people see the cruelty.
+- The **Stono Rebellion** (1739, South Carolina) was one of many revolts.
+> How did northern colonies gain from slavery even with fewer enslaved people? => They built **ships**, sold **food** to plantations, and made **rum** from sugar grown by enslaved people.
+~ triangular trade = the trade routes linking Europe, Africa and the Americas
+~ rebellion = an uprising against those in power
+? What was the Middle Passage? | The voyage of enslaved Africans across the Atlantic | A trail to Ohio | A canal | A town :: The middle leg of the triangle.
+? Who was Olaudah Equiano? | A writer who had been enslaved | A king | A ship's captain who sold people | A judge :: His book was read widely.
+! Where were most enslaved Africans taken? | Caribbean and Brazil | New England | Canada | Spain :: To sugar plantations.
+! What was the Stono Rebellion? | An uprising by enslaved people | A tea protest | A war with France | A storm :: In 1739.
+! How did slavery shape the economy? | Much wealth came from unpaid work | It had no effect | It made workers rich | It ended trade :: In every region.
+#
+^ I can describe daily life.
+- Most families **farmed**. Everyone worked from sunrise to dark.
+- **Children** did chores, had few toys, and often wore clothes like small adults. In New England many learned to read the Bible. In the South, rich children had tutors.
+- **Women** cooked, made cloth, soap and candles, and cared for the sick.
+- **Craftspeople**: cooper (barrels), blacksmith (iron), cobbler (shoes), printer. **Benjamin Franklin** was a printer.
+- The **Great Awakening** (1730s–40s) was a wave of religious feeling that crossed all the colonies.
+> A boy of 12 goes to live with a printer for seven years to learn the trade. What is he? => An **apprentice**.
+~ cooper = a barrel maker
+~ apprentice = someone who works to learn a trade
+? What did a cooper make? | Barrels | Shoes | Bread | Horseshoes :: Goods were shipped in them.
+? How did most colonists make a living? | Farming | Fishing for whales | Teaching | Mining gold :: About 9 in 10.
+! Why did many New England children learn to read? | To read the Bible | To use phones | To vote | To write novels :: Massachusetts made towns start schools.
+! Which worker made iron tools? | Blacksmith | Cobbler | Cooper | Tailor :: He used a hot forge.
+! What was the Great Awakening? | A religious movement | A sunrise | A war | A new kind of clock :: It spread through all 13 colonies.
+@g5 The American Revolution | How thirteen colonies became a new nation.
+#
+^ I can explain taxes and protest.
+- After the **French and Indian War** (1754–1763), Britain was in debt and **taxed** the colonies: **Stamp Act** (1765, paper), **Townshend Acts** (1767, glass, tea).
+- Colonists had no members in Parliament: **"No taxation without representation!"**
+- **Boycotts**: they refused to buy British goods. **Boston Massacre** (1770): soldiers killed five, including **Crispus Attucks**. **Boston Tea Party** (1773): 342 chests of tea went into the harbor.
+- Britain answered with the **Intolerable Acts** (1774), and closed Boston's port.
+> Was it only about the cost of tea? => **No.** It was about **who has the right to tax**.
+~ boycott = refuse to buy as a protest
+~ representation = having someone speak for you in government
+? What did "No taxation without representation" mean? | We should not be taxed if we have no vote | Taxes are too high for tea | We love taxes | Only kings pay :: They had no one in Parliament.
+? What was thrown into Boston Harbor? | Tea | Stamps | Cannons | Sugar :: In December 1773.
+! Why did Britain tax the colonies? | To pay war debts | For fun | To buy tea | To build schools :: The French and Indian War cost a lot.
+! Who died in the Boston Massacre? | Crispus Attucks and four others | George Washington | Paul Revere | King George :: Attucks was of African and Native descent.
+! What is a boycott? | Refusing to buy something | A kind of ship | A tax | A battle :: It hurt British sellers.
+#
+^ I can explain the Declaration of Independence.
+- **Lexington and Concord**, April 1775: the first shots.
+- **Thomas Paine's** *Common Sense* (January 1776) argued in plain words for leaving Britain.
+- The **Second Continental Congress** approved the **Declaration** on **July 4, 1776**. **Thomas Jefferson** wrote most of it.
+- It says all are **created equal** with rights to **"Life, Liberty and the pursuit of Happiness,"** that government gets its power from the **people**, and it **lists** the king's wrongs.
+- It left out women, Native people and the enslaved. Jefferson himself held people in slavery. Later movements used its words to demand change.
+> What are the three main parts? => **Ideas** about rights, **complaints** against the king, and the **announcement** of independence.
+~ independence = freedom from another country's rule
+~ liberty = freedom
+? Who wrote most of the Declaration? | Thomas Jefferson | George Washington | Thomas Paine | King George III :: With help from Adams and Franklin.
+? Where were the first shots of the war? | Lexington and Concord | Yorktown | Philadelphia | New York :: In Massachusetts, 1775.
+! According to the Declaration, where does government get its power? | From the people | From the king | From the army | From money :: Consent of the governed.
+! What did *Common Sense* do? | Convinced many to want independence | Set taxes | Ended the war | Made peace :: It sold over 100,000 copies.
+! What date is on the Declaration? | July 4, 1776 | December 16, 1773 | April 19, 1775 | September 17, 1787 :: Now a holiday.
+#
+^ I can describe the war.
+- **Patriots** wanted independence. **Loyalists** backed the king. Many people took no side.
+- Britain had a strong army and navy. The Americans knew the land, had a cause, and **George Washington**.
+- **Trenton** (Dec 1776): a surprise after crossing the Delaware. **Saratoga** (1777): the **turning point**, because **France** then joined. **Valley Forge** (winter 1777–78): cold and hunger, but better training. **Yorktown** (1781): Cornwallis gave up.
+- Women ran farms, nursed, spied and followed the army. Black soldiers fought on **both** sides, many hoping for freedom. The Native nations were split too.
+> Why was Saratoga the turning point? => It convinced **France** to send soldiers, ships and money.
+~ Patriot = a colonist who wanted independence
+~ Loyalist = a colonist loyal to the king
+? Which battle brought France into the war? | Saratoga | Trenton | Yorktown | Bunker Hill :: It showed the Americans could win.
+? Who led the Continental Army? | George Washington | Cornwallis | Paul Revere | Jefferson :: He kept it together.
+! What was the last major battle? | Yorktown | Lexington | Saratoga | Trenton :: In Virginia, 1781.
+! What was a Loyalist? | Someone who backed Britain | A French soldier | A spy for Spain | A farmer :: Many moved to Canada later.
+! Why was Valley Forge hard? | Cold, hunger and sickness | A huge battle | Too much heat | Floods :: About 2,000 died.
+#
+^ I can explain the results.
+- **Treaty of Paris** (1783): Britain accepted U.S. independence. The new nation reached the **Mississippi River**.
+- It showed the world that people could **replace a king**. It inspired **France, Haiti** and **Latin America**.
+- Some northern states began to **end slavery**, but it grew in the South.
+- Women asked for more: **Abigail Adams** wrote "**Remember the Ladies**."
+- Native nations lost land in a treaty they did not sign.
+> Did the Revolution bring freedom to all? => **No.** It set out ideals that people kept fighting to make real.
+~ treaty = a written agreement between nations
+? What ended the war? | The Treaty of Paris, 1783 | The Stamp Act | The Constitution | The Mayflower Compact :: Britain gave up its claim.
+? What was the new western border? | The Mississippi River | The Pacific | The Rockies | The Hudson River :: It doubled the size.
+! Who wrote "Remember the Ladies"? | Abigail Adams | Betsy Ross | Martha Washington | Phillis Wheatley :: To her husband John.
+! Which country had its own revolution in 1789, partly inspired by America? | France | Japan | Russia | Egypt :: Ideas crossed the ocean.
+! Who gained the least from the Revolution? | Native nations and enslaved people | Landowning men | Merchants | Soldiers with land grants :: Its promises were not for all.
+@g5 The Constitution | A plan for government that still runs the country.
+#
+^ I can explain why it was needed.
+- The first plan, the **Articles of Confederation** (1781), made a **weak** national government. It could **not tax**, had no president and no courts, and needed 9 of 13 states to pass laws.
+- **Shays' Rebellion** (1786–87): farmers in debt rose up, and the nation could hardly respond.
+- In **1787**, leaders met in **Philadelphia** and wrote a new plan.
+- **Great Compromise**: House by **population**, Senate with **two** per state.
+- **Three-Fifths Compromise**: enslaved people counted as 3/5 for seats and taxes, while having no rights. It gave slave states more power.
+> Large states wanted votes by population. Small states wanted equal votes. Who won? => **Both**: a two-house Congress.
+~ Articles of Confederation = the first U.S. plan of government
+~ compromise = an agreement where each side gives up something
+? What could Congress not do under the Articles? | Tax | Meet | Write letters | Make peace :: So it had no money.
+? What did the Great Compromise create? | Two houses of Congress | A king | The army | Two presidents :: House and Senate.
+! What did Shays' Rebellion show? | The government was too weak | Farmers were rich | Britain was back | Taxes were low :: Leaders grew worried.
+! Where was the Constitution written? | Philadelphia | New York | Boston | Washington, D.C. :: In the summer of 1787.
+! What did the Three-Fifths Compromise do? | Counted enslaved people as part of a person for seats | Freed them | Gave them votes | Ended the slave trade at once :: It helped the slave states.
+#
+^ I can describe the three branches.
+- **Article I, Legislative**: Congress makes laws. **House** 435 members, 2-year terms. **Senate** 100 members, 6-year terms.
+- **Article II, Executive**: the president carries out laws, leads the military and makes treaties. 4-year term, at most two elections.
+- **Article III, Judicial**: the Supreme Court and lower courts explain laws. Judges serve for life.
+- The **Preamble** begins **"We the People"** and lists the goals.
+> How many senators does Wyoming have, with the fewest people? => **2**, like every state.
+~ preamble = an opening that tells the purpose
+~ term = how long someone serves
+?n There are 50 states with 2 senators each. How many senators? | 100 | senators | 0 :: 50 × 2 = 100
+? Which branch explains what laws mean? | Judicial | Legislative | Executive | State :: Courts.
+! How long is a term in the House? | 2 years | 4 years | 6 years | Life :: They face voters often.
+! What are the first three words of the Constitution? | We the People | Life and liberty | In Congress today | All men are :: Power comes from the people.
+! Who is commander of the military? | The president | The Chief Justice | The Speaker | A governor :: Part of the executive branch.
+#
+^ I can explain checks and balances.
+- Each branch can **limit** the others:
+- President can **veto** laws; Congress can **override** with two thirds.
+- President picks judges; the **Senate** must approve.
+- Courts can strike down laws that break the Constitution (**judicial review**).
+- Congress controls **money**, and can **impeach** (charge) a president or judge.
+> The president names a new Supreme Court judge. Who checks this? => The **Senate** votes yes or no.
+~ checks and balances = ways each branch limits the others
+~ judicial review = the power of courts to throw out laws
+~ impeach = charge an official with wrongdoing
+? How can Congress check a veto? | Vote to override by two thirds | Fire the president | Ignore it | Ask the mayor :: In both houses.
+? Which branch can say a law is unconstitutional? | Judicial | Legislative | Executive | None :: That is judicial review.
+! Who approves the president's picks for judges? | The Senate | The House | The voters | The army :: Advice and consent.
+! Who controls spending? | Congress | The Supreme Court | The president alone | The states :: The power of the purse.
+! Why have checks and balances? | So no branch gets too strong | To save time | To make more jobs | To please the king :: The writers feared a new king.
+#
+^ I can explain the Bill of Rights.
+- Some states would not **ratify** (approve) the Constitution without a list of rights. **Federalists** wanted it as it was. **Anti-Federalists** feared a strong government.
+- **James Madison** wrote the first ten **amendments**, added in **1791**.
+- **1** religion, speech, press, assembly, petition. **2** bear arms. **3** no soldiers in homes. **4** no unfair searches. **5** no being tried twice; stay silent. **6** speedy, fair trial and a lawyer. **7** jury in civil cases. **8** no cruel punishment. **9** other rights exist too. **10** the rest belongs to states or people.
+> Police want to search a house. Which amendment matters? => The **Fourth**. They usually need a **warrant**.
+~ ratify = approve officially
+~ warrant = a judge's written permission to search or arrest
+? Which amendment protects free speech? | First | Second | Fourth | Tenth :: With religion, press, assembly and petition.
+? Who wrote the Bill of Rights? | James Madison | King George | Paul Revere | Abraham Lincoln :: Called the Father of the Constitution.
+! The right to a lawyer is in the | Sixth | Second | Third | Ninth :: Fair trial rights.
+! Who wanted a bill of rights before they would approve? | Anti-Federalists | Federalists | Loyalists | The British :: They feared too much power.
+! What does the Tenth Amendment say? | Other powers belong to the states or the people | Women can vote | Slavery is over | You may remain silent :: It limits the federal government.
+@g5 Westward expansion | A growing nation, and who paid for it.
+#
+^ I can describe trails and settlers.
+- **Louisiana Purchase** (1803): Jefferson bought land from France for $15 million and **doubled** the country.
+- **Lewis and Clark** (1804–06) explored to the Pacific. **Sacagawea**, a Shoshone woman, helped as interpreter.
+- **Oregon Trail**: about 2,000 miles by wagon, 4 to 6 months. The biggest killer was **disease**, mostly cholera.
+- **Gold Rush** (1849): people from around the world, including **China**, went to California.
+- **Homestead Act** (1862): 160 acres free if you lived on and farmed it for 5 years.
+> Why take the risk of the Oregon Trail? => For **land**, gold, religious freedom (Mormons), or a new start.
+~ pioneer = one of the first of a group to settle a place
+~ homestead = land given to a settler to farm
+? From whom did the U.S. buy Louisiana? | France | Spain | Britain | Mexico :: From Napoleon.
+? What was the biggest danger on the Oregon Trail? | Disease | Bears | Floods | Snakes :: Dirty water spread cholera.
+! Who helped Lewis and Clark as an interpreter? | Sacagawea | Pocahontas | Harriet Tubman | Abigail Adams :: She was Shoshone.
+! What did the Homestead Act offer? | Free land for farming it | Gold | Train tickets | Ships :: For five years of work.
+!n Wagons went about 15 miles a day. How many days for 2,100 miles? | 140 | days | 0 :: 2100 ÷ 15 = 140
+#
+^ I can explain how the country gained land.
+- **Manifest Destiny**: the belief that the U.S. was meant to reach the Pacific. It was used to excuse taking land from others.
+- **Texas** broke from Mexico (1836, the Alamo) and joined the U.S. in 1845.
+- **Oregon** was split with Britain (1846). **Mexican–American War** (1846–48): Mexico lost about **half** its land (California, Arizona, New Mexico, Nevada, Utah and more).
+- **Treaty of Guadalupe Hidalgo** ended it. Mexicans living there were promised rights, but many lost their land.
+- **Gadsden Purchase** (1853) and **Alaska** (1867, from Russia) came later.
+> Why did some Americans, such as Abraham Lincoln, question the war with Mexico? => They thought the U.S. had **started it to take land**, and it might spread slavery.
+~ Manifest Destiny = the belief that the U.S. should stretch from sea to sea
+~ annex = add land to a country
+? What did Manifest Destiny claim? | The U.S. should reach the Pacific | Texas should be free | The king rules | Slavery must end :: From sea to shining sea.
+? Which land came from the war with Mexico? | California | Florida | Louisiana | Alaska :: And most of the Southwest.
+! From whom did the U.S. buy Alaska? | Russia | Canada | Japan | France :: In 1867.
+! What treaty ended the Mexican–American War? | Guadalupe Hidalgo | Paris | Fort Laramie | Ghent :: In 1848.
+! What was the Alamo? | A battle for Texan independence | A gold mine | A railroad | A treaty :: In 1836.
+#
+^ I can explain the effects on Native nations.
+- **Indian Removal Act** (1830), pushed by President **Andrew Jackson**. The Cherokee won in the Supreme Court, but were forced out anyway. On the **Trail of Tears** (1838–39) about **4,000** of 16,000 Cherokee died.
+- The U.S. made hundreds of **treaties** and broke most.
+- Hunters killed nearly all the **buffalo**, from about 30 million to under 1,000.
+- **Little Bighorn** (1876): Lakota, Cheyenne and Arapaho beat Custer. **Wounded Knee** (1890): soldiers killed about 250 to 300 Lakota, many of them women and children.
+- Children were sent to **boarding schools** that tried to erase their culture.
+> Why did killing the buffalo hurt Plains nations so much? => It was their **food, homes, clothing and faith**.
+~ removal = forcing people off their land
+~ reservation = land set aside for a Native nation
+? What was the Trail of Tears? | The forced march of the Cherokee | A wagon route for settlers | A river | A railroad :: Thousands died.
+? Which president pushed Indian removal? | Andrew Jackson | Thomas Jefferson | Abraham Lincoln | George Washington :: The law passed in 1830.
+! Who won at Little Bighorn? | The Lakota and their allies | Custer | Mexico | The settlers :: In 1876.
+! What did boarding schools for Native children try to do? | Erase their culture | Teach their languages | Feed the buffalo | Give back land :: Children were punished for speaking their languages.
+! The Supreme Court sided with the Cherokee, but | they were removed anyway | they moved by choice | the land was returned | the army left :: The ruling was ignored.
+#
+^ I can explain what the railroad changed.
+- The **transcontinental railroad** was finished on **May 10, 1869**, at Promontory Summit, Utah.
+- **Central Pacific** built east from California, with about 90% **Chinese** workers. **Union Pacific** built west, with many **Irish** workers and war veterans.
+- A trip that took **months** took about a **week**.
+- It moved goods, cattle and settlers, and made towns. It also took Native land and split buffalo herds.
+- Chinese workers were paid less. In 1882 the **Chinese Exclusion Act** banned Chinese workers from coming.
+> Why did railroads use standard time zones? => Each town set its own clock, so **schedules clashed**. Railroads set four zones in 1883.
+~ transcontinental = across a continent
+~ immigrant = a person who moves to a new country to live
+? Where did the two lines meet? | Utah | Texas | Ohio | California :: At Promontory Summit.
+? Who built most of the line from California? | Chinese workers | Soldiers | Cowboys | Miners from Spain :: They blasted through the Sierra Nevada.
+! What did the Chinese Exclusion Act do? | Banned Chinese workers from entering | Paid them more | Gave them land | Built a school :: In 1882.
+! How long did crossing the country take by rail? | About a week | Six months | One day | A year :: Down from months.
+! How did the railroad hurt Plains nations? | It brought settlers and split the herds | It was loud only | It carried their mail | It did not :: And it took land.
+@g5 Civil War and slavery | A nation split over human freedom.
+#
+^ I can describe slavery and resistance.
+- By 1860 about **4 million** people were enslaved in the U.S.
+- The **cotton gin** (1793) made cotton pay, so slavery **grew**.
+- Laws gave them no rights. Families were sold apart. Teaching them to read was against the law in most slave states.
+- **Resistance**: slowing work, learning in secret, escaping, revolts such as **Nat Turner's** (1831).
+- **Underground Railroad**: secret paths and safe houses. **Harriet Tubman** went back about 13 times and led around 70 people out. **Frederick Douglass** escaped and became a great speaker and writer.
+> Was the Underground Railroad a train? => **No.** It was a network of people. *Conductors* guided, and *stations* were safe houses.
+~ abolitionist = a person who worked to end slavery
+~ Underground Railroad = secret routes to freedom
+? What made slavery grow in the 1800s? | The cotton gin | The telephone | The steam train only | The Gold Rush :: More cotton, more demand for labor.
+? Who led about 70 people to freedom? | Harriet Tubman | Nat Turner | Jefferson Davis | Clara Barton :: She was a conductor.
+! What did an abolitionist want? | To end slavery | To spread slavery | To grow cotton | To leave the Union :: Frederick Douglass was one.
+! Why was it a crime to teach enslaved people to read? | Owners feared it would lead to freedom | Books were costly | Schools were full | No reason :: Reading gives power.
+! About how many people were enslaved in 1860? | 4 million | 4,000 | 40 million | 400 :: Nearly 1 in 8 people in the country.
+#
+^ I can explain the causes of the war.
+- The main cause was **slavery**, above all whether it would **spread west**.
+- **Missouri Compromise** (1820): a line across the map. **Compromise of 1850**: California free, and a harsh **Fugitive Slave Act**. **Kansas–Nebraska Act** (1854): settlers vote; violence followed ("Bleeding Kansas"). **Dred Scott** (1857): the Court said Black people could not be citizens.
+- *Uncle Tom's Cabin* (1852) and **John Brown's** raid (1859) raised anger.
+- **Abraham Lincoln** won in **1860**. Eleven states **seceded** and formed the **Confederacy**.
+> Some say the war was about states' rights. Rights to do what? => Above all, to **keep and spread slavery**. The seceding states said so themselves.
+~ secede = leave a country or group
+~ Confederacy = the southern states that left the Union
+? What was the main cause of the war? | Slavery | Tea | Gold | Railroads :: It was behind the other quarrels.
+? What did states do after Lincoln won? | Some seceded | They all cheered | They moved | They joined Mexico :: South Carolina was first.
+! What did the Dred Scott decision say? | Black people could not be citizens | Slavery was over | Women could vote | Kansas was free :: The 14th Amendment later undid it.
+! Who wrote *Uncle Tom's Cabin*? | Harriet Beecher Stowe | Harriet Tubman | Sojourner Truth | Mary Lincoln :: It turned many against slavery.
+! What did the Fugitive Slave Act force people to do? | Return people who escaped | Pay taxes | Join the army | Move west :: Even in free states.
+#
+^ I can describe the war.
+- **April 1861**, Fort Sumter → **April 1865**, Appomattox.
+- **Union** (North): more people, factories, railroads. **Confederacy** (South): fought on home ground, strong generals.
+- **Antietam** (1862): bloodiest single day. **Emancipation Proclamation** (Jan 1, 1863): freed people in rebel states and let Black men join the army; about **180,000** served. **Gettysburg** and **Vicksburg** (July 1863): turning points.
+- **Grant** beat **Lee**. **Sherman** marched through Georgia. **Clara Barton** nursed and later founded the American Red Cross.
+- About **620,000 to 750,000** soldiers died.
+> What did Lincoln say at Gettysburg? => That the nation was "**conceived in Liberty**" and that government "**of the people, by the people, for the people**" must not die.
+~ Union = the United States; the northern side
+~ emancipation = being set free
+? Where did the war begin? | Fort Sumter | Gettysburg | Richmond | Atlanta :: In South Carolina, April 1861.
+? What was one advantage of the North? | More factories | Better cotton | Fewer people | Home ground :: It made more weapons.
+! What did the Emancipation Proclamation do? | Freed enslaved people in rebel states | Ended the war | Freed people everywhere at once | Made Lincoln president :: The 13th Amendment freed all.
+! Which battle was a turning point in July 1863? | Gettysburg | Fort Sumter | Bull Run | Yorktown :: Lee never invaded the North again.
+! Who surrendered at Appomattox? | Robert E. Lee | Ulysses S. Grant | Abraham Lincoln | William Sherman :: To Grant, April 9, 1865.
+#
+^ I can explain what came after.
+- Lincoln was shot in **April 1865**.
+- **13th** Amendment: ended slavery (1865). **14th**: citizenship and equal protection (1868). **15th**: no one kept from voting because of race (1870).
+- **Reconstruction** (1865–1877): the South was rebuilt. The **Freedmen's Bureau** built schools. Black men voted and served in Congress.
+- Then troops left. **Jim Crow** laws, **sharecropping** debt and **Ku Klux Klan** violence took rights away for almost 100 years.
+- **Juneteenth** marks June 19, 1865, when news of freedom reached Galveston, Texas.
+> Match: 13, 14, 15. => **Free, citizens, vote.**
+~ Reconstruction = the time of rebuilding after the war
+~ Jim Crow = laws that kept Black and white people apart
+~ sharecropping = farming someone's land for part of the crop
+? Which amendment ended slavery? | 13th | 14th | 15th | 1st :: Free, citizens, vote.
+? What does Juneteenth celebrate? | The end of slavery reaching Texas | Lincoln's birthday | The first shot | The end of school :: June 19, 1865.
+! What did the Freedmen's Bureau build? | Schools | Forts | Railroads only | Ships :: For formerly enslaved people.
+! Why did sharecroppers stay poor? | They owed more each year | They owned the land | They grew nothing | They were paid gold :: Debt kept them tied to the land.
+! What did Jim Crow laws do? | Forced segregation | Gave land | Ended the Klan | Built parks for all :: They lasted into the 1960s.
+@g5 Economics | How people decide what to make, buy and save.
+#
+^ I can explain supply and demand.
+- **Law of demand**: when the price goes **up**, people buy **less**. **Law of supply**: when the price goes up, sellers want to sell **more**.
+- Where they meet is the **market price**.
+- **Shortage**: not enough. **Surplus**: too much.
+- In a **market economy**, people and businesses decide. In a **command economy**, the government does. Most countries **mix** the two.
+> A cold snap ruins strawberries. What happens? => Supply falls, so there is a **shortage** and the **price rises**.
+~ shortage = when people want more than there is
+~ surplus = more than people want
+~ market economy = one where buyers and sellers decide
+? The price of a game drops by half. Demand will likely | go up | go down | vanish | stay the same :: More people can buy.
+? A store has 200 coats left in May. This is a | surplus | shortage | tax | wage :: So it cuts the price.
+! Which makes the price of umbrellas go up? | A week of rain | A new factory making umbrellas | Sunny weather | People lose interest :: Demand rises.
+! In a command economy, who decides what is made? | The government | Shoppers | Shops | No one :: North Korea is close to this.
+! When sellers can get a high price, they want to | sell more | sell less | close | give it away :: The law of supply.
+#
+^ I can explain why people trade.
+- **Specialization**: doing what you do best, then trading for the rest. It makes more for everyone.
+- **Imports** come in, **exports** go out. A **tariff** is a tax on imports.
+- Trade needs a way to pay. **Barter** is swapping goods. **Money** makes it easier.
+- Trade links countries. A problem in one can raise prices in another.
+> Ana bakes 10 loaves an hour, and Bo fixes 3 bikes. Should each do both jobs? => Better to **specialize** and trade: more bread and more fixed bikes.
+~ specialization = working at what you do best
+~ tariff = a tax on goods from other countries
+~ barter = trade without money
+? Trading two apples for a sandwich is | barter | a tariff | an import | saving :: No money.
+? A tax on goods from other countries is a | tariff | surplus | loan | budget :: It makes imports cost more.
+! Why does specialization help? | People get fast and good at one job | Everyone does the same job | It ends trade | It needs no tools :: Total output grows.
+! Japan sells cars to the U.S. For Japan, the cars are | exports | imports | barter | taxes :: They go out.
+! A storm closes a chip factory in Taiwan. In the U.S., phones may | cost more | cost less | stop ringing | get bigger :: Economies are linked.
+#
+^ I can make and keep a budget.
+- List **income** and **expenses**. **Fixed** expenses stay the same (rent). **Variable** ones change (snacks).
+- One plan is **50–30–20**: 50% needs, 30% wants, 20% savings.
+- **Gross** income is before taxes. **Net** is what you take home.
+- If expenses are more than income, cut something or earn more.
+> You earn $40. Save 20%. How much is that? => 0.20 × 40 = **$8**
+~ fixed expense = a cost that stays the same
+~ net income = money left after taxes
+?n Income is $60. Expenses are $22, $15 and $8. How many dollars are left? | 15 | dollars | 0 :: 60 − 22 − 15 − 8 = 15
+? Which is a fixed expense? | Rent | Candy | A movie | Gifts :: It is the same each month.
+!n You earn $50 and save 20%. How many dollars do you save? | 10 | dollars | 0 :: 0.20 × 50 = 10
+!n Gross pay is $300 and taxes are $45. What is net pay in dollars? | 255 | dollars | 0 :: 300 − 45 = 255
+! You spend $70 and earn $65. What should you do? | Cut a want | Nothing | Buy more | Skip a need :: Bring it into balance.
+#
+^ I can think like an entrepreneur.
+- An **entrepreneur** starts a business and takes the **risk**.
+- Find a **need**, make a **plan**, get **money** to start, **advertise**.
+- **Revenue** = price × number sold. **Profit** = revenue − costs. If costs are higher, it is a **loss**.
+- **Competition** pushes sellers to do better and charge less.
+- **Madam C. J. Walker** built a hair care business and became one of the first American women to become a millionaire on her own.
+> You sell 20 cups at $1. Lemons and cups cost $8. What is the profit? => 20 − 8 = **$12**
+~ entrepreneur = a person who starts a business
+~ profit = money left after costs
+~ competition = when sellers try to win the same buyers
+?n You sell 15 bracelets for $3 each. Supplies cost $18. What is the profit in dollars? | 27 | dollars | 0 :: 15 × 3 − 18 = 27
+? What does an entrepreneur take? | A risk | A test | A nap | A tax from others :: The business might fail.
+! What usually happens to prices when a second store opens next door? | They go down | They go up | They stop | Nothing ever :: Competition.
+!n Costs are $30. You sell 12 cards for $2 each. How many dollars do you lose? | 6 | dollars | 0 :: 30 − 12 × 2 = 6
+! Who was Madam C. J. Walker? | A successful businesswoman | A president | An explorer | A painter :: She sold hair products.
+@g5 Elements of art | Seven building blocks behind every picture.
+#
+^ I can use line, shape and form.
+- The seven elements: **line, shape, form, color, value, texture, space**.
+- **Line**: a moving point. It can be thick, thin, broken. **Contour** lines show edges. **Implied** lines are only suggested.
+- **Shape** is flat (2-D). **Form** has depth (3-D).
+- **Geometric** (circle, cube) or **organic** (leaf, cloud).
+- Curved lines feel soft, zigzags tense, horizontals calm.
+> How do you turn a circle into a form? => **Shade** it so it looks like a sphere.
+~ element of art = a basic building block of a picture
+~ form = a shape with depth
+~ implied line = a line that is suggested but not drawn
+? Which is a form? | Cube | Square | Line | Dot :: It has depth.
+? Which lines feel full of energy? | Diagonal zigzags | Flat lines | A calm horizon | None :: They seem to move.
+! People in a painting all look at a baby. Their gaze makes | an implied line | a frame | a texture | a value :: Your eye follows.
+! A cloud is an example of an | organic shape | geometric shape | cube | element of music :: No straight edges.
+! How many elements of art are there in the usual list? | 7 | 3 | 10 | 5 :: Line, shape, form, color, value, texture, space.
+#
+^ I can show space.
+- **Positive** space is the subject. **Negative** space is the area around it.
+- Show depth with **overlap, size, placement, detail, color** (pale far away) and **perspective**.
+- **One-point perspective**: lines go back to one **vanishing point** on the horizon.
+- The vase-or-two-faces picture plays with both spaces.
+> You draw a hallway. Where do the floor and ceiling lines go? => They all meet at the **vanishing point**.
+~ negative space = the empty area around a subject
+~ perspective = a way to show depth on a flat page
+? The space around a drawn chair is | negative space | positive space | texture | form :: The chair is positive.
+? In one-point perspective, lines meet at | the vanishing point | the corners | the frame | the artist :: On the horizon line.
+! Which makes a mountain look far off? | Pale, bluish color | Bright red | Sharp detail | Drawing it at the bottom :: Air makes far things pale.
+! Which way of showing depth uses one thing in front of another? | Overlap | Color | Line weight | Pattern :: The covered one looks behind.
+! A logo has a hidden arrow between two letters. It uses | negative space | perspective | texture | value :: The space is the picture.
+#
+^ I can use value.
+- **Value** runs from white to black. A **value scale** has 5 to 10 steps.
+- **Contrast** (dark next to light) draws the eye.
+- Shade by **hatching, cross-hatching, stippling** (dots) or **blending**.
+- **Chiaroscuro** is strong light and dark, as in Rembrandt and Caravaggio.
+- **Texture**: how a surface feels, or looks as if it feels.
+> Which stands out more on a black page: gray or white? => **White.** The contrast is greater.
+~ value = how light or dark something is
+~ stippling = shading with dots
+~ contrast = a strong difference
+? Shading with dots is | stippling | hatching | blending | tracing :: Closer dots look darker.
+? Strong contrast in a picture | draws your eye | hides the subject | makes it pale | adds sound :: Dark by light.
+! What is chiaroscuro? | Bold light and dark | A pasta | A kind of clay | A soft color :: Rembrandt used it.
+! A value scale goes from | light to dark | big to small | near to far | warm to cool :: White to black.
+! How can a pencil drawing look like fur? | Short strokes that show texture | One flat gray | Big circles | A ruler :: Implied texture.
+#
+^ I can describe an artwork.
+- **Describe** (what is there), **analyze** (how the elements work), **interpret** (what it means), **evaluate** (how well it works and why).
+- Use art words and **point to evidence**.
+- Learn the **context**: who, when, where, why.
+- **Jacob Lawrence** used flat shapes and bold color for *The Migration Series*. **Hokusai** used curved lines in *The Great Wave*.
+> *The wave's claw-like lines make the boats look tiny and in danger.* Which step? => **Analyze and interpret.**
+~ interpret = explain what something means
+~ context = the time and place something came from
+? *There are three boats and a huge wave.* Which step is this? | Describe | Interpret | Evaluate | Title :: Only what is there.
+? Who made *The Great Wave*? | Hokusai | Lawrence | Picasso | Monet :: A Japanese printmaker, about 1831.
+! Which sentence analyzes? | The red draws your eye to the door. | There is a door. | I like it. | It costs a lot. :: It tells how color works.
+! What did Jacob Lawrence's *Migration Series* show? | African Americans moving north | Birds flying | Ships at sea | A family of kings :: The Great Migration.
+! Why learn the context? | It helps explain why it was made | To know its price | To copy it | It is a rule :: Time and place shape art.
+@g5 Reading music | Notes, silences and louds and softs.
+#
+^ I can read notes on the treble clef.
+- **Lines**: E G B D F. **Spaces**: F A C E.
+- **Ledger lines** extend the staff: **middle C** is one ledger line below.
+- **Sharp (♯)** raises a note a half step. **Flat (♭)** lowers it. **Natural (♮)** cancels.
+- A **key signature** at the start tells which notes are always sharp or flat.
+- The **bass clef** is for low notes. Its lines are G B D F A.
+> A note sits on the middle line. What is it? => **B**
+~ ledger line = a short line for notes above or below the staff
+~ sharp = the sign that raises a note a half step
+~ flat = the sign that lowers a note a half step
+? Which note is in the bottom space? | F | E | A | C :: FACE from the bottom.
+? What does ♯ do? | Raises a half step | Lowers a half step | Makes it louder | Stops it :: Flat lowers it.
+! Which note is on the top line? | F | E | G | D :: Every Good Bird Does Fly.
+! What is F♯ on the piano? | The black key just right of F | The white key E | The key left of F | Any black key :: A half step higher.
+! Where does middle C sit in treble clef? | One line below the staff | On the top line | In the third space | Above the staff :: On a ledger line.
+#
+^ I can count rests and rhythms.
+- Whole 4, half 2, quarter 1, eighth ½, **sixteenth ¼**. Rests match them.
+- Count eighths **1-and-2-and**. Count sixteenths **1-e-and-a**.
+- A **dot** adds half. A **tie** joins two notes of the same pitch into one long note.
+- **Syncopation** puts stress on weak beats. Jazz loves it.
+> Count: dotted quarter, eighth, half. => 1½ + ½ + 2 = **4 beats**
+~ tie = a curved line joining two notes of the same pitch
+~ syncopation = stress on the weak beats
+?n How many sixteenth notes fill one quarter-note beat? | 4 | notes | 0 :: 1 ÷ 0.25 = 4
+?n How many beats: half rest, quarter, quarter? | 4 | beats | 0 :: 2 + 1 + 1 = 4
+!n How many beats is a dotted quarter note? | 1.5 | beats | 0 :: 1 + 0.5 = 1.5
+!n A half note is tied to a quarter note. How many beats is it held? | 3 | beats | 0 :: 2 + 1 = 3
+! Stressing the *and* instead of the beat is | syncopation | a rest | a tie | harmony :: Off the beat.
+#
+^ I can follow dynamics and other marks.
+- From soft to loud: **pp, p, mp, mf, f, ff**. *Piano* soft, *forte* loud, *mezzo* medium.
+- **Crescendo (<)** gets louder. **Decrescendo (>)** gets softer.
+- **Tempo**: *largo* slow, *andante* walking, *allegro* fast.
+- **Staccato** (dot) short. **Legato** (slur) smooth. **Fermata** hold. **Repeat sign** go back.
+> A song starts *pp*, then <, then *ff*. What happens? => It grows from **very soft to very loud**.
+~ crescendo = getting louder bit by bit
+~ staccato = short and separate
+~ legato = smooth and joined
+? What does *mf* mean? | Medium loud | Very soft | Fast | My friend :: Mezzo forte.
+? Which means slow? | Largo | Allegro | Presto | Forte :: Allegro is fast.
+! A dot above a note means | short | long | loud | sharp :: Staccato.
+! Put in order from soft: f, pp, mp. | pp, mp, f | f, mp, pp | mp, pp, f | pp, f, mp :: Very soft, medium soft, loud.
+! What do you do at a fermata? | Hold the note longer | Skip it | Play it twice | Whisper :: The conductor decides how long.
+#
+^ I can compose a short tune.
+- Pick a **key** (C is easy) and a **time signature** (4/4). Plan **4 measures**.
+- Start and end on **do** (C).
+- Use mostly **steps**, with a few leaps. **Repeat** a short idea, then change it.
+- Make measures 1–2 a **question** (end on G) and 3–4 an **answer** (end on C).
+- Play it, change it, play it again.
+> Fill the measure in 4/4: half note + ? => 4 − 2 = **2 beats**: a half note or two quarters.
+~ compose = make up music
+~ motif = a short musical idea that comes back
+? A tune in C most often ends on | C | B | F | D :: It feels like home.
+? How do you check each measure in 4/4? | It adds to 4 beats | It has 4 notes | It is loud | It starts with G :: Count the beats, not the notes.
+! What makes a tune easy to remember? | A short idea that repeats | All leaps | No pattern | Only one note :: That is a motif.
+! *Question* phrases often end on | a note that is not home | C | silence | the first note :: They feel unfinished.
+!n You write 8 measures in 3/4. How many beats in all? | 24 | beats | 0 :: 8 × 3 = 24
+@g5 Growing up and puberty | What changes, what is normal and who to ask.
+#
+^ I can explain how bodies change.
+- **Puberty** is when a child's body becomes an adult's. It starts at different ages: often **8–13** for girls and **9–14** for boys. Early or late can both be normal.
+- **Hormones**, chemical messengers, start it.
+- **Everyone**: growth spurt, body hair, more sweat, oily skin, pimples, a deeper voice (mostly boys).
+- **Girls**: breasts grow, hips widen, **periods** (menstruation) begin. **Boys**: shoulders widen, testicles and penis grow, voice "cracks".
+- A period is when the lining of the uterus leaves the body, about once a month. It is **healthy**, not an illness.
+> A friend is shorter than everyone. Is something wrong? => Most likely not. **Bodies grow on their own clocks.**
+~ puberty = the time when a child's body becomes an adult body
+~ hormone = a chemical that carries messages in the body
+~ menstruation = the monthly bleeding from the uterus; a period
+? What starts puberty? | Hormones | Food | Birthdays | Sports :: Signals from the brain.
+? Does puberty start at the same age for everyone? | No | Yes, at 10 | Yes, at 13 | Only for twins :: There is a wide normal range.
+! Which happens to nearly everyone in puberty? | More sweat and body hair | Shrinking | Losing hearing | New teeth only :: Hormones cause it.
+! What is a period? | A normal monthly part of a healthy body | A sickness | An injury | A kind of food :: The uterus sheds its lining.
+! Why does a voice crack? | The voice box is growing | It is sad | Too much water | It is broken :: It settles with time.
+#
+^ I can handle changing feelings.
+- Hormones and a growing brain can make feelings **strong and quick to change**.
+- You may care more about friends, want privacy, or have a **crush**. All normal.
+- Help yourself: name the feeling, breathe, move, write, sleep **9 to 12 hours**, talk.
+- Comparing yourself with pictures online can hurt. Many are edited.
+- If you feel sad or worried **most days for two weeks**, or think of hurting yourself, tell a trusted adult **right away**. In the U.S. you can call or text **988** any time.
+> You snap at your brother, then feel bad. What can you do? => Take a breath, **say sorry**, and tell him you had a hard day.
+~ mood swing = a fast change in feelings
+~ body image = how you think and feel about your body
+? Mood swings in puberty are | common | a disease | rare | your fault :: Hormones play a part.
+? What is a healthy way to handle anger? | Go for a run | Hit a wall | Post something mean | Hold it in for weeks :: Movement helps.
+! Why can online pictures make you feel bad? | Many are edited and not real life | They are too small | They are old | They are drawings :: Do not compare.
+! You have felt hopeless for two weeks. You should | tell a trusted adult now | wait a year | hide it | sleep less :: Help works.
+! What is a *crush*? | Liking someone in a new way | An injury | A drink | A game :: It is normal to have one, or not to.
+#
+^ I can keep my changing body clean.
+- **Shower** daily, and after sports. Use **deodorant** under your arms.
+- Wash your **face** gently twice a day. Do not squeeze pimples.
+- Clean **clothes**, underwear and socks each day.
+- **Period care**: change pads or tampons every 4 to 8 hours. Keep supplies in your bag.
+- Brush and floss. Do not share razors or towels.
+> Why do you need deodorant now, when you did not before? => New sweat glands wake up, and **germs on the skin** make the smell.
+~ deodorant = something that stops body odor
+~ acne = pimples
+? What causes body odor? | Germs breaking down sweat | Soap | Water | Food only :: Washing removes them.
+? How should you treat pimples? | Wash gently | Squeeze them | Scrub hard | Use toothpaste :: Squeezing can leave scars.
+! How often should a pad be changed? | Every 4 to 8 hours | Once a day | Once a week | Never :: More often if needed.
+! Which should not be shared? | A razor | A pencil | A book | A ball :: It can carry blood and germs.
+! When is a shower most needed? | After playing sports | After reading | Before dinner always | Only on Sundays :: You sweat.
+#
+^ I can find people I can trust.
+- **Trusted adults**: a parent or caregiver, school nurse, counselor, doctor, teacher, relative.
+- **Your body belongs to you.** No one should touch your private parts, except a doctor or caregiver for health reasons, with your knowledge. No one should ask you to keep it secret.
+- If something feels wrong: say **NO, GO** away, and **TELL**. Keep telling until someone helps. It is **never your fault**.
+- Never send private pictures. If someone asks, tell an adult.
+- The internet has wrong answers. Ask, or use sites by doctors.
+> Someone older says, "Keep this our secret." You feel bad about it. What do you do? => **Tell a trusted adult.** Safe adults do not ask kids to keep such secrets.
+~ trusted adult = a grown-up who listens and keeps you safe
+~ consent = giving permission freely
+? Who can you ask about puberty? | The school nurse | A stranger online | No one | A TV ad :: They answer such questions every day.
+? If the first adult does not help, you should | tell another | give up | feel guilty | forget it :: Keep telling.
+! Someone online asks for a private photo. You should | say no and tell an adult | send it | ask for theirs | keep it a secret :: It is against the law to ask a child.
+! Whose fault is it if someone touches you in a wrong way? | Theirs, never yours | Yours | Both | No one's :: Always the person who did it.
+! Where are the best facts on health? | Sites run by doctors and hospitals | Any video | Jokes | Rumors :: Check who wrote it.
+@g5 Breathing system | From the air outside to every cell inside.
+#
+^ I can trace air through the airways.
+- **Nose**: warms, wets and cleans air with hairs and **mucus**. **Pharynx** (throat). **Larynx** (voice box). **Trachea**. Two **bronchi**. Smaller **bronchioles**. **Alveoli**.
+- The **epiglottis** is a flap that covers the windpipe when you swallow.
+- Tiny hairs called **cilia** sweep dirt up and out.
+- The right lung has 3 parts (lobes), and the left has 2 to leave room for the **heart**.
+> Food "goes down the wrong way" and you cough. What happened? => Food got past the **epiglottis** into the windpipe.
+~ epiglottis = the flap that covers the windpipe when you swallow
+~ mucus = sticky liquid that traps dirt and germs
+~ cilia = tiny hairs that sweep out dirt
+? What covers your windpipe when you swallow? | Epiglottis | Tongue | Diaphragm | Larynx :: It keeps food out.
+? What does mucus do? | Traps dust and germs | Makes sound | Moves blood | Digests food :: Cilia then sweep it away.
+! Why is it better to breathe through your nose? | It cleans and warms the air | It is louder | It is shorter | It adds food :: Hairs and mucus help.
+! Where are your vocal cords? | Larynx | Lungs | Nose | Stomach :: Air makes them vibrate.
+! Why is the left lung a bit smaller? | It leaves room for the heart | It is weaker | It is older | It holds food :: The heart tilts left.
+#
+^ I can explain how oxygen is exchanged.
+- You have about **300 to 500 million alveoli**. Spread flat, they would cover about half a tennis court.
+- Their walls are **one cell thick** and wrapped in **capillaries**.
+- **Oxygen** moves from high to low: air → blood. **Carbon dioxide** goes the other way. This is **diffusion**.
+- **Hemoglobin** in red cells carries oxygen.
+- Air in: about **21%** oxygen. Air out: about **16%**.
+> Why are alveoli so many and so thin? => Many → **large surface**. Thin → gas **crosses fast**.
+~ diffusion = movement from where there is more to where there is less
+~ hemoglobin = the part of red blood cells that carries oxygen
+? Which way does oxygen move in the lungs? | From air to blood | From blood to air | It stays | From bones to air :: From more to less.
+? What wraps around each alveolus? | Capillaries | Muscles | Bones | Hair :: Blood flows close by.
+! Do you breathe out some oxygen? | Yes, about 16% of the air | No, none | Only at night | Only carbon dioxide :: That is why mouth-to-mouth works.
+! What carries oxygen in the blood? | Hemoglobin | Platelets | Sugar | Mucus :: It is red.
+! What if the walls of the alveoli were thick? | Less oxygen would get through | More would get through | Nothing | You would sneeze :: Thin is better.
+#
+^ I can explain what exercise does.
+- At rest you take about **12 to 20** breaths a minute. In hard exercise, 40 or more.
+- Muscles use more oxygen and make more carbon dioxide. The **brain** senses the carbon dioxide and speeds up breathing.
+- Regular **aerobic** exercise (running, swimming, cycling) makes heart and breathing muscles stronger.
+- **Asthma** makes airways tight. An **inhaler** opens them. Many top athletes have it.
+> At rest: 16 breaths a minute. After running: 40. How many more each minute? => 40 − 16 = **24**
+~ aerobic exercise = exercise that uses a lot of oxygen
+~ asthma = a condition in which airways get tight
+?n You take 15 breaths in a minute. How many in an hour? | 900 | breaths | 0 :: 15 × 60 = 900
+? Which is aerobic? | Swimming laps | Reading | Sleeping | Lifting one book :: It keeps up for a while.
+! What tells your body to breathe faster? | More carbon dioxide in the blood | Loud music | Hunger | Cold feet :: The brain senses it.
+! A classmate with asthma is wheezing. You should | help them use their inhaler and get an adult | tell them to run | leave them | give them food :: Stay calm and act fast.
+! What does regular exercise do for your lungs and heart? | Helps them work better | Shrinks them | Nothing | Wears them out :: You get less out of breath.
+#
+^ I can explain the dangers of smoking.
+- Smoke has thousands of chemicals. **Tar** coats the lungs, **carbon monoxide** takes oxygen's place in blood, **nicotine** is **addictive**.
+- It damages **cilia**, so dirt stays: *smoker's cough*. It causes **cancer, heart disease** and **emphysema** (broken alveoli).
+- **Vapes** have nicotine too, plus other harmful chemicals. The mist is **not** just water.
+- **Secondhand** smoke hurts people nearby.
+- Quitting helps at **any** age. Lungs begin to heal within weeks.
+> "It's only flavored water." What do you say? => **No.** Most vapes have **nicotine**, which hooks young brains fast.
+~ nicotine = the addictive drug in tobacco and most vapes
+~ addictive = hard to stop using
+~ secondhand smoke = smoke breathed in by people nearby
+? What makes tobacco hard to quit? | Nicotine | Tar | Mucus | Oxygen :: It is addictive.
+? What does tar do? | Coats the lungs | Cleans them | Makes oxygen | Feeds cells :: It is sticky and causes cancer.
+! Why do smokers cough so much? | Their cilia are damaged | They talk a lot | They have no mucus | They are cold :: Dirt cannot be swept out.
+! Who can be hurt by secondhand smoke? | Anyone who breathes it | Only smokers | No one | Only adults :: Children most of all.
+! A friend offers you a vape. What is a good answer? | "No thanks, I'm good." and walk away | "Just one." | "Maybe later." | "Okay." :: Short and clear.
+@g5 Functions and games | Break a big program into small, tested parts.
+#
+^ I can break a problem down.
+- **Decomposition** means splitting a big job into small ones.
+- A game: *draw player, move player, make coins, check for a hit, keep score, end the game*.
+- Do one part at a time. **Test** each before you go on.
+- Write a **plan** first in plain words. This is called **pseudocode**.
+> Break down *make a birthday card program*. => **Draw a cake, show a name, play a song, wait for a click.**
+~ decomposition = breaking a problem into smaller parts
+~ pseudocode = a plan for a program in plain words
+? What is decomposition? | Splitting a big problem into parts | Deleting code | Adding color | Guessing :: Small parts are easier.
+? Which is a part of a maze game? | Check if the player hits a wall | Buy a computer | Eat lunch | Name your friend :: It is one small job.
+! Why build one part at a time? | It is easier to find bugs | It uses more paper | It is slower | Rules say so :: You know what changed last.
+! Pseudocode is | a plan in plain words | a secret code | a finished program | a bug :: Not for the computer to run.
+! What should you do first? | Plan | Add sounds | Publish | Pick a font :: Know your goal.
+#
+^ I can write and use functions.
+- A **function** is a named set of steps you can use again and again. In some tools it is called **my block** or a **procedure**.
+- **Define** it once. **Call** it many times.
+- **Parameters** let you pass in values: *jump(height)*, *drawSquare(50)*.
+- Fix it in one place and it is fixed everywhere.
+> *function star(size): repeat 5 [move size, turn 144].* How do you draw a big one and a small one? => Call **star(100)** and **star(20)**.
+~ function = a named set of steps
+~ call = tell a function to run
+~ parameter = a value you give to a function
+? Why use functions? | To reuse code | To make code longer | To add bugs | To slow it down :: Write once, use often.
+? In *jump(30)*, what is 30? | A value passed in | The function's name | A loop | An error :: It fills the parameter.
+!n *function hop(n): move n × 2.* How far does hop(15) move? | 30 | steps | 0 :: 15 × 2 = 30
+!n *drawSquare* uses 4 lines. You call it 6 times. How many lines are drawn? | 24 | lines | 0 :: 6 × 4 = 24
+! Your function has a bug and you call it 10 times. How many places must you fix? | One | Ten | None | Eleven :: Only the definition.
+#
+^ I can keep score with variables.
+- **score**, **lives**, **time**, **level** are common.
+- Set the start values: *score = 0, lives = 3*.
+- Change when something happens: *if touching coin: score + 1*.
+- Check: *if lives = 0: game over*. *if score = 10: level + 1*.
+- Be careful: a coin touched for one second may count **many** times. Hide or move it at once.
+> lives = 3. The player is hit twice and picks up one heart. => 3 − 2 + 1 = **2 lives**
+~ variable = a named place that holds a value
+~ initialize = set a starting value
+?n Coins are worth 5 and gems 20. You get 6 coins and 2 gems. What is the score? | 70 | points | 0 :: 6 × 5 + 2 × 20 = 70
+? Where do you set lives to 3? | At the start | In the loop that checks hits | At game over | Never :: Only once per game.
+!n score = 40. You lose 15, then double it. What is the score? | 50 | points | 0 :: (40 − 15) × 2 = 50
+! One coin adds 30 points instead of 1. Why? | It counts again and again while you touch it | Coins are heavy | The variable is full | The name is wrong :: Remove the coin after one hit.
+! When should the game end? | if lives = 0 | if lives = 3 | if score = 0 at the start | if time > 0 :: No lives left.
+#
+^ I can test and improve a game.
+- Test **each rule**: Can you win? Lose? Go through walls?
+- Try **odd** things: press two keys, do nothing, go off the edge.
+- **Watch** someone play without helping. Note where they get stuck.
+- Fix the worst bug first. Then ask: Is it fun? Too hard? Too easy?
+- Making it, testing it and changing it again is called **iteration**.
+> Players keep dying on level 1. What do you change? => Make it **easier** or add a hint, then **test again**.
+~ playtest = watch people try your game
+~ iteration = doing it again, a little better each time
+? Why watch quietly? | To see where the game is unclear | To be rude | To save time | To win :: If you help, you hide the problem.
+? Iteration means | improving step by step | doing it once | giving up | copying :: Make, test, change.
+! Which bug should you fix first? | The game crashes at the start | A star is the wrong yellow | A sound is a bit low | A typo in the credits :: No one can play it.
+! A tester says "I didn't know I could jump." You should | add instructions | tell them off | remove jumping | do nothing :: The game should teach it.
+! What is an *edge case*? | An unusual input, like holding two keys | The side of the screen only | The end | A bug report :: Test the odd ones.
+@g5 Spreadsheets | Let a grid do the math and tell the story.
+#
+^ I can find my way around cells.
+- A **spreadsheet** is a grid. **Columns** go down (A, B, C). **Rows** go across (1, 2, 3).
+- A **cell** is named by column then row: **B3**.
+- A **range** is a group: **B2:B6** is five cells.
+- Row 1 usually holds **headers**.
+- You can **sort** (put in order) and **filter** (show only some).
+> What is in C2 if row 2 is *Ana, 10, blue*? => Third column: **blue**
+~ cell = one box in a spreadsheet
+~ range = a group of cells, such as B2:B6
+? Which cell is in column D, row 7? | D7 | 7D | D:7 | 4,7 :: Letter first.
+?n How many cells are in A1:A9? | 9 | cells | 0 :: 9 − 1 + 1 = 9
+! What does *filter* do? | Shows only rows that match | Deletes rows | Adds numbers | Changes colors :: The rest are hidden.
+!n How many cells are in B2:C5? | 8 | cells | 0 :: 2 × 4 = 8
+! What goes in the header row? | Names of the columns | The totals | The first student | Nothing :: Such as Name, Age, Score.
+#
+^ I can use formulas.
+- Every formula starts with **=**. `=B2+C2`, `=A1*3` (star is times), `/` is divide.
+- **Functions**: *=SUM(B2:B6)*, *=AVERAGE(B2:B6)*, *=MAX( )*, *=MIN( )*, *=COUNT( )*.
+- Use cell **names**, not numbers. Then the answer updates when the data changes.
+- Drag the corner to copy a formula down. It changes B2 to B3 by itself.
+> B2:B4 holds 4, 6, 11. What is =SUM(B2:B4)? => **21**. =AVERAGE is 21 ÷ 3 = **7**.
+~ formula = a rule that works out a cell's value
+~ function = a ready-made formula such as SUM
+? What must a formula start with? | = | + | # | A letter :: Or it is only text.
+?n A1 = 8 and B1 = 5. What does `=A1*B1` show? | 40 |  | 0 :: 8 × 5 = 40
+!n C1:C4 holds 10, 20, 30, 40. What does =AVERAGE(C1:C4) show? | 25 |  | 0 :: (10 + 20 + 30 + 40) ÷ 4 = 25
+! Why write `=B2*3` and not =12*3? | It updates if B2 changes | It is shorter | It looks better | 12 is not allowed :: Cell names stay live.
+! You copy =B2+C2 one row down. It becomes | =B3+C3 | =B2+C2 | =C2+D2 | =B1+C1 :: The row number moves.
+#
+^ I can choose the right chart.
+- **Bar/column**: compare groups. **Line**: change over time. **Pie**: parts of a whole. **Scatter**: how two numbers are linked.
+- Select the data with its headers, then **Insert → Chart**.
+- Give it a **title** and **axis labels**.
+- A bar chart that does not start at **0** can mislead.
+> Show how a puppy's weight changed each week. => A **line chart**.
+~ axis = a labeled side of a chart
+? Which chart shows change over time best? | Line | Pie | Table only | Map :: Points joined in order.
+? Which chart shows parts of a whole? | Pie | Line | Scatter | None :: The slices make 100%.
+! Compare how many pets of each kind your class has. Use a | bar chart | line chart | scatter plot | timeline :: Groups, not time.
+! A bar chart starts at 90, and 92 looks twice as tall as 91. This is | misleading | clearer | wrong math | a pie chart :: The small gap looks huge.
+! What does every chart need? | A title and labels | Ten colors | A picture | A border :: So readers know what it shows.
+#
+^ I can ask questions of data.
+- Start with a **question**. Collect data. **Clean** it (fix typos, empty cells). Look for **patterns**. Answer.
+- Watch for an **outlier**, a value far from the rest. Is it a mistake or real?
+- Two things that rise together are **linked**, but one may not **cause** the other.
+- Do not share people's **private** data.
+> Ages in a class: 10, 11, 10, 110, 11. What do you notice? => **110** is an outlier, most likely a typo for 11 or 10.
+~ outlier = a value far from the others
+~ clean data = data with its mistakes fixed
+? What comes first? | A question | A chart | A color | The answer :: It tells you what to collect.
+? Heights: 140, 142, 139, 14, 141. Which is an outlier? | 14 | 139 | 142 | 140 :: Someone left off a digit.
+! Ice cream sales and sunburns both rise in July. Why? | Hot, sunny weather leads to both | Ice cream burns skin | Sunburns make you hungry | By magic :: Linked, not caused.
+! Which question can class data answer? | Which lunch is most popular? | What is the meaning of life? | Will it rain in 2050? | Who is the best person? :: You can count it.
+! You share a chart of the class. You should leave out | names next to private facts | the title | the labels | the numbers :: Protect privacy.
+@g5 Internet and networks | How messages travel and how to stay safe.
+#
+^ I can explain how data travels.
+- A **network** is computers that are linked. The **internet** is a network of networks.
+- A message is cut into small **packets**. Each finds its own way through **routers**, and they are put back in order at the end.
+- Each device has an **IP address**. **DNS** turns names (*nasa.gov*) into addresses.
+- Most data crosses oceans in **cables** on the sea floor, not by satellite.
+- The **web** is pages on the internet. They are not the same thing.
+> Why cut a photo into packets? => If one is lost, only **that piece** is sent again.
+~ packet = a small piece of a message
+~ router = a device that sends packets on their way
+~ IP address = a number that names a device on a network
+? What does a router do? | Directs packets | Prints pages | Makes electricity | Stores photos :: Like a post office.
+? How does most data cross the ocean? | Undersea cables | Balloons | Ships | Birds :: Thin glass fibers with light.
+! What turns *nasa.gov* into a number? | DNS | Wi-Fi | A packet | A mouse :: Like a phone book.
+! Two packets of one photo take different paths. What happens? | They are put back in order | The photo is lost | The photo is blurry | The first is deleted :: Each has a number.
+! The internet is | a network of networks | one big computer | only websites | a satellite :: The web runs on it.
+#
+^ I can make a strong password.
+- **Long** is strong: 12 or more characters. Try four random words: *Cactus-Violin-Rocket-Soup*.
+- Do not use your **name, birthday** or *password123*.
+- Use a **different** one for each account. A **password manager** can remember them.
+- **Two-factor**: a code as well as your password.
+- Share only with a parent or guardian. **Phishing** is a fake message that tries to steal it.
+> *"Your account is locked! Send your password now."* What is it? => **Phishing.** Do not reply. Tell an adult.
+~ phishing = a trick message that tries to steal your information
+~ two-factor = using a second proof, such as a code
+? Which is the strongest? | Purple-Kayak-Lantern-93 | sam2015 | 12345678 | password :: It is long and random.
+? Who may know your password? | A parent or guardian | Your best friend | Anyone who asks | Your team :: Friends can fall out.
+! Why use a different password for each site? | If one is stolen, the others are safe | To forget them | Sites demand it | It is prettier :: One leak does not open all.
+! Which is a sign of phishing? | It rushes you and asks for a password | It uses your teacher's voice in class | It has a date | It is short :: Real companies do not ask.
+! What does two-factor add? | A second check | A longer name | Two accounts | A new screen :: Something only you have.
+#
+^ I can manage my digital footprint.
+- Your **digital footprint** is everything about you online: posts, photos, searches, likes.
+- It can **last** and be **copied**, even if you delete it.
+- Before posting: Is it **true, kind, private**? Would I show Grandma?
+- Keep private: full name, address, school, phone, where you are right now.
+- Check **privacy settings**. Turn off **location**.
+> A photo shows you in your school shirt in front of your house. What does it give away? => Your **school** and **where you live**.
+~ digital footprint = the trail you leave online
+~ privacy settings = controls for who can see what
+? If you delete a post, is it always gone? | No, someone may have saved it | Yes | After an hour | If you ask nicely :: Screenshots last.
+? Which is safe to share with strangers? | Your favorite book | Your address | Your school | Your phone number :: It does not help them find you.
+! Before you post a photo of a friend you should | ask them | tag their school | make it funny | post it fast :: It is their footprint too.
+! Who might look at your footprint one day? | Colleges and bosses | No one | Only robots | Only you :: Post things you are proud of.
+! An app wants your location to play a drawing game. You should | say no | say yes | give your address too | turn up the sound :: It does not need it.
+#
+^ I can be kind online.
+- There is a **person** behind the screen. If you would not say it face to face, do not type it.
+- **Cyberbullying**: hurting someone online again and again.
+- If it happens: **Stop** (do not reply), **Save** (screenshot), **Block**, **Tell** an adult.
+- Be an **upstander**: check on the person, do not share it, report it.
+- Jokes can sound mean in text, because no one can hear your voice.
+> A group chat is making fun of a classmate. What can you do? => **Do not join in.** Message the person kindly, save proof and tell an adult.
+~ cyberbullying = being cruel online again and again
+~ upstander = someone who acts to help
+? What should you do first when someone is cruel online? | Do not reply | Be cruel back | Post their address | Delete the proof :: Replies feed it.
+? Why take a screenshot? | It is proof | To share the joke | To edit it | For a prize :: Adults can act on it.
+! Which is an upstander? | Someone who reports a cruel post | Someone who laughs | Someone who shares it | Someone who only watches :: They act.
+! Why can a joke hurt more in text? | No one can hear your tone | Text is louder | Jokes are banned | It is longer :: Add care or leave it out.
+! You wrote something mean when you were angry. What now? | Delete it and say sorry | Hide | Blame a friend | Write more :: Own it.

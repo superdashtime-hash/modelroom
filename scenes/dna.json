@@ -1,0 +1,194 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "dna",
+ "model": {
+  "type": "dna",
+  "alt": "A twisted ladder of DNA. Two blue-gray outer strands are joined by colored rungs, each rung made of two bases. It can untwist and unzip from the top. A purple messenger strand and a column of pale beads for the protein can be shown.",
+  "note": "A made-up gene of 21 base pairs. Real genes are usually thousands long."
+ },
+ "look": {
+  "backdrop": "#22203a",
+  "tone": "dark",
+  "accent": "#ff9a6b",
+  "exposure": 1.05,
+  "environment": 0.65,
+  "keyLight": 2
+ },
+ "params": [
+  {
+   "id": "twist",
+   "label": "Twist",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 100,
+   "unit": "%"
+  },
+  {
+   "id": "open",
+   "label": "Unzip",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 0,
+   "unit": "%"
+  },
+  {
+   "id": "mutation",
+   "label": "Mutation",
+   "min": 0,
+   "max": 4,
+   "step": 1,
+   "default": 0,
+   "discrete": true,
+   "names": [
+    "None",
+    "First",
+    "Second",
+    "Third",
+    "Fourth"
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "id": "rna",
+   "label": "mRNA (needs unzipping)",
+   "default": false
+  },
+  {
+   "id": "protein",
+   "label": "Protein",
+   "default": false
+  }
+ ],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "front": {
+   "azimuth": 20,
+   "elevation": 6,
+   "distance": 5.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "near": {
+   "azimuth": 24,
+   "elevation": 4,
+   "distance": 3.2,
+   "target": [
+    0,
+    -0.4,
+    0
+   ]
+  },
+  "wide": {
+   "azimuth": 0,
+   "elevation": 4,
+   "distance": 6.4,
+   "target": [
+    0.4,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "dna",
+  "rna",
+  "protein",
+  "mutation"
+ ],
+ "hotspots": [
+  {
+   "id": "backbone",
+   "part": "backbone",
+   "label": "Backbone",
+   "alt": "Outer strand of the ladder.",
+   "text": {
+    "simple": "Alternating sugar (deoxyribose) and phosphate. The two strands run in opposite directions: they are antiparallel.",
+    "formal": "Alternating sugar (deoxyribose) and phosphate. The two strands run in opposite directions: they are antiparallel."
+   }
+  },
+  {
+   "id": "bases",
+   "part": "bases",
+   "label": "Base pair",
+   "alt": "Colored rung of the ladder.",
+   "text": {
+    "simple": "A pairs with T (two hydrogen bonds) and G with C (three). Red A, yellow T, blue G, green C.",
+    "formal": "A pairs with T (two hydrogen bonds) and G with C (three). Red A, yellow T, blue G, green C."
+   }
+  },
+  {
+   "id": "rna",
+   "part": "rna",
+   "label": "mRNA",
+   "alt": "Purple single strand beside the open DNA.",
+   "text": {
+    "simple": "A working copy of the gene. It uses U in place of T and carries the code to a ribosome.",
+    "formal": "A working copy of the gene. It uses U in place of T and carries the code to a ribosome."
+   },
+   "layer": "rna",
+   "measures": [
+    "rna"
+   ]
+  },
+  {
+   "id": "codon",
+   "part": "rna",
+   "label": "Codon",
+   "alt": "First three bases of the mRNA.",
+   "text": {
+    "simple": "Three bases code for one amino acid. AUG means start, and also methionine.",
+    "formal": "Three bases code for one amino acid. AUG means start, and also methionine."
+   },
+   "layer": "rna"
+  },
+  {
+   "id": "protein",
+   "part": "protein",
+   "label": "Amino acids",
+   "alt": "Column of pale beads.",
+   "text": {
+    "simple": "Joined in the order the codons give. The order decides how the protein folds and works.",
+    "formal": "Joined in the order the codons give. The order decides how the protein folds and works."
+   },
+   "layer": "protein",
+   "measures": [
+    "protein"
+   ]
+  },
+  {
+   "id": "mutation",
+   "part": "bases",
+   "label": "Changed base",
+   "alt": "The rung where the sequence was changed.",
+   "text": {
+    "simple": "One changed base can do nothing, swap one amino acid, or stop the protein early.",
+    "formal": "One changed base can do nothing, swap one amino acid, or stop the protein early."
+   },
+   "measures": [
+    "mutation",
+    "protein"
+   ]
+  }
+ ],
+ "tutor": {
+  "focus": "Sequence is information: DNA to mRNA to protein.",
+  "misconceptions": [
+   "RNA contains thymine.",
+   "All mutations are harmful.",
+   "Translation happens in the nucleus."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

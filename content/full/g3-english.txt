@@ -1,0 +1,513 @@
+@g3 Subject and verb agreement | Match who with what they do.
+#
+^ I can find the subject of a sentence.
+- The **subject** is who or what the sentence is about. The **verb** tells what it does or is.
+- Find the verb first. Then ask, "Who or what does that?"
+- *The old dog by the gate barks.* Who barks? The **dog**, not the gate.
+- In a command, the subject is *you*, but we do not say it: *(You) Sit down.*
+> Find the subject: *After lunch, the twins play chess.* => Who plays? **The twins.**
+~ subject = who or what the sentence is about
+~ verb = what the subject does or is
+? What is the subject? *The birds in the tree sing.* | birds | tree | sing | in :: The birds sing, not the tree.
+? What is the subject? *Yesterday my uncle baked bread.* | uncle | Yesterday | bread | baked :: Who baked? My uncle.
+! What is the subject? *The box of crayons is empty.* | box | crayons | empty | of :: The box is empty.
+! What is the subject? *Close the door.* | you (not said) | door | close | the :: It is a command.
+! What helps you find the subject? | Ask who or what does the verb | Pick the first word | Pick the longest word | Look for a comma :: The first word is not always the subject.
+#
+^ I can match one or many with the right verb.
+- One (*he, she, it, the cat*): the verb adds **-s**: *The cat **runs**.*
+- Many (*they, we, the cats*): no -s: *The cats **run**.*
+- *I* and *you* take no -s: *I run. You run.*
+- **is / are, was / were, has / have, does / do**: the first is for one, the second for many.
+- Funny trick: usually an -s goes on the noun **or** the verb, not both.
+> *The girls (walk, walks) home.* => Many girls: **walk**.
+~ singular = one
+~ plural = more than one
+? Which is right? *The bus ___ at nine.* | leaves | leave | leaving | are leaving :: One bus.
+? Which is right? *My friends ___ funny.* | are | is | was | am :: Many friends.
+! Which sentence is right? | The dogs bark at night. | The dogs barks at night. | The dog bark at night. | The dogs is barking. :: Many dogs, no -s on the verb.
+! Which is right? *She ___ two brothers.* | has | have | haves | are :: She is one person.
+! Which sentence is wrong? | He don't like peas. | They don't like peas. | He doesn't like peas. | I don't like peas. :: He is one, so use doesn't.
+#
+^ I can handle tricky subjects.
+- Two subjects joined by **and** make many: *Sam and Ana **are** here.*
+- **Everyone, someone, nobody, each** count as **one**: *Everyone **is** ready.*
+- Words between the subject and the verb do not change it: *One of the boys **is** late.*
+- With **or**, match the closer one: *The cats or the dog **eats** first.*
+- *There is* one. *There are* many.
+> *Each of the cups (is, are) clean.* => The subject is *each*, which is one: **is**.
+~ compound subject = two or more subjects joined together
+? Which is right? *Mia and Leo ___ to school.* | walk | walks | walking | is walking :: And makes many.
+? Which is right? *Everybody ___ cake.* | likes | like | are liking | liking :: Everybody counts as one.
+! Which is right? *There ___ three owls.* | are | is | was | be :: Three is many.
+! Which is right? *The bag of apples ___ heavy.* | is | are | were | am :: The bag is heavy.
+! Which is right? *Nobody ___ the answer.* | knows | know | are knowing | knowing :: Nobody counts as one.
+#
+^ I can use past, present and future verbs.
+- **Present**: *I jump, she jumps.* **Past**: *I jumped.* **Future**: *I will jump.*
+- Many past verbs add **-ed**. Drop a silent e first (*bake → baked*), double after a short vowel (*stop → stopped*), or change y (*cry → cried*).
+- **Irregular** verbs change: *bring → brought, catch → caught, see → saw, take → took*.
+- Stay in **one** time unless the time really changes.
+> Fix: *We went to the lake and swim.* => *We went to the lake and **swam**.*
+~ tense = the time a verb shows
+~ irregular verb = a verb that does not add -ed for the past
+? What is the past of *catch*? | caught | catched | cought | catch :: It is irregular.
+? Which is in the future? | They will sing. | They sang. | They sing. | They are singing. :: Will shows the future.
+! Which is spelled right? | stopped | stoped | stoppt | stopd :: Double the p.
+! Which sentence stays in one time? | He ran in and shut the door. | He ran in and shuts the door. | He runs in and shut the door yesterday. | He run in and will shutted. :: Ran and shut are both past.
+! *Last week I ___ a deer.* | saw | seen | seed | see :: Seen needs a helper: have seen.
+@g3 Compound and complex sentences | Join ideas in clear, complete sentences.
+#
+^ I can write a complete simple sentence.
+- A **complete sentence** has a **subject** and a **verb** and makes a whole thought.
+- A **fragment** is missing a part: *Under the bed.* *Ran home fast.*
+- A simple sentence can be long: *The tiny brown mouse with the torn ear hid under the bed.*
+- Four kinds: **statement** (.), **question** (?), **command** (. or !), **exclamation** (!).
+> Fix the fragment: *The boy with the red cap.* => What did he do? *The boy with the red cap **waved to us**.*
+~ fragment = part of a sentence written as if it were whole
+~ statement = a sentence that tells something
+? Which is a complete sentence? | Birds fly. | Over the hill. | The big blue bus. | Running fast. :: It has a subject and a verb.
+? What is missing? *Jumped over the puddle.* | Who did it | The verb | A period | Nothing :: There is no subject.
+! Which is a fragment? | Because it was late. | It was late. | We went home. | Go home. :: Because leaves the thought unfinished.
+! *Please pass the salt.* What kind is it? | Command | Question | Exclamation | Fragment :: It tells someone to do something.
+! Which needs a question mark? | Where are my shoes | I lost my shoes | Find my shoes | What nice shoes :: It asks.
+#
+^ I can join two sentences with and, but, or, so.
+- A **compound** sentence is two complete sentences joined by a **comma** and a joining word.
+- **and** adds, **but** shows a difference, **or** gives a choice, **so** shows a result.
+- *I called, **but** no one came.*
+- No comma if the second part is not a full sentence: *I ran and jumped.*
+> Join: *It was cold. We wore coats.* => *It was cold**, so** we wore coats.*
+~ conjunction = a word that joins, such as and, but, or, so
+~ compound sentence = two sentences joined into one
+? Which word fits? *I like tea, ___ Dad likes coffee.* | but | or | so | because of :: It shows a difference.
+? Which word fits? *You can walk, ___ you can ride.* | or | so | but then | and so :: It is a choice.
+! Which is written right? | It rained, so we stayed in. | It rained so, we stayed in. | It rained we stayed in. | It, rained so we stayed in. :: The comma goes before so.
+! Which one is a compound sentence? | Ben sang, and Eva danced. | Ben sang and danced. | Ben and Eva sang. | Ben sang loudly. :: Each side has a subject and a verb.
+! Which word shows a result? | so | or | but | and :: The second thing happens because of the first.
+#
+^ I can use because, when and if.
+- A **complex** sentence has a main part and a part that cannot stand alone.
+- That part starts with words like **because, when, if, after, before, although, while**.
+- *I smiled **because** I won.* If that part comes **first**, put a comma after it: ***When** I won, I smiled.*
+- *Because I won* alone is a fragment.
+> Join with *although*: *He was tired. He kept going.* => ***Although** he was tired, he kept going.*
+~ complex sentence = a main sentence and a part that needs it
+~ clause = a group of words with a subject and a verb
+? Which word fits? *Wash your hands ___ you eat.* | before | because | although | but :: It tells when.
+? Which part cannot stand alone? | when the bell rang | the bell rang | we lined up | the kids ran :: When leaves you waiting.
+! Which is written right? | If it snows, we will sled. | If it snows we, will sled. | If it snows. We will sled. | It snows if, we will sled. :: The comma goes after the first part.
+! *Although it was dark, Mei was not afraid.* What does although show? | Something surprising | A choice | A list | A question :: You might expect her to be afraid.
+! Which one is a complex sentence? | We left after the show ended. | We left, and they stayed. | We left early. | We sang and danced. :: After the show ended cannot stand alone.
+#
+^ I can fix run-on sentences.
+- A **run-on** is two sentences stuck together with nothing between them: *I got up I ate.*
+- Joining with only a comma is a mistake too: *I got up, I ate.*
+- Fix it three ways: a **period**; a **comma + joining word**; or a word like **after** or **because**.
+- Read aloud. Your voice stops where a sentence ends.
+> Fix: *The door opened a cat came in.* => *The door opened**, and** a cat came in.* Or: *The door opened**.** **A** cat came in.*
+~ run-on = two sentences joined the wrong way
+? Which is a run-on? | We won we cheered. | We won, and we cheered. | We won. We cheered. | When we won, we cheered. :: Nothing separates the two.
+? How can you fix *It is late, go to bed*? | It is late, so go to bed. | It is late go, to bed. | It is, late go to bed. | It is late go to bed. :: Add a joining word.
+! Which is right? | The sun set. The stars came out. | The sun set the stars came out. | The sun set, the stars came out. | The sun, set the stars came out. :: Two sentences with periods.
+! Is every long sentence a run-on? | No, it depends on how it is joined | Yes | Yes, over ten words | Only with commas :: Long can be correct.
+! *I looked under the bed I found my shoe.* Where does the first sentence end? | after bed | after looked | after under | after found :: I looked under the bed.
+@g3 Dialogue and commas | Punctuate talk, lists, dates and short forms.
+#
+^ I can use quotation marks.
+- **Quotation marks** " " go around the **exact** words someone says.
+- Start the spoken words with a **capital**: *Ali said, "**W**e are here."*
+- The end mark goes **inside**: *"Run!" she said.*
+- Start a **new paragraph** each time a new person speaks.
+- No marks when you only report: *Ali said that they were here.*
+> Add the marks: *Mom asked, Are you hungry?* => *Mom asked, **"**Are you hungry?**"***
+~ dialogue = words that characters say to each other
+~ quotation marks = the marks " " around spoken words
+? Which is right? | "I am ready," said Kim. | I am ready, "said Kim." | "I am ready, said Kim." | "i am ready," said Kim. :: Only the spoken words go inside.
+? Which needs no quotation marks? | He said that he was cold. | He said, I am cold. | I am cold, he said. | Are you cold? he asked. :: It does not give his exact words.
+! When do you start a new paragraph in dialogue? | When a new person speaks | After every word | Only at the end | When someone shouts :: It shows who is talking.
+! Where does the question mark go? *"Where is it" he asked.* | After it, inside the marks | After asked | Before Where | Outside the marks, after a comma :: "Where is it?" he asked.
+! Which is right? | Dad yelled, "Look out!" | Dad yelled "look out"! | Dad yelled, "look out!" | "Dad yelled, Look out!" :: Comma, capital, mark inside.
+#
+^ I can put commas in dialogue.
+- Speaker **first**: comma after *said*: *Jo said**,** "I see it."*
+- Speaker **last**: comma inside the marks in place of a period: *"I see it**,**" said Jo.*
+- If the words end in **?** or **!**, do not add a comma: *"I see it!" said Jo.*
+- After the quote, *said* and *he* start with a small letter.
+> Fix: *"Come in." said Gran.* => *"Come in**,**" said Gran.*
+~ speaker tag = the words that tell who is talking
+? Where does the comma go? *Tom said "It is hot."* | After said | After Tom | After hot | After It :: Tom said, "It is hot."
+? Which is right? | "Let's go," said Pam. | "Let's go." said Pam. | "Let's go" said Pam. | "Let's go", said Pam. :: In American style, the comma goes inside.
+! Which is right? | "Is it far?" asked Ray. | "Is it far?," asked Ray. | "Is it far," asked Ray. | "Is it far?" Asked Ray. :: No comma after a question mark.
+! *Lily whispered, "Be quiet."* What is the speaker tag? | Lily whispered | Be quiet | Lily | quiet :: It tells who and how.
+! Which one is wrong? | "Stop!", he said. | "Stop!" he said. | He said, "Stop!" | "Stop," he said. :: Do not use both marks.
+#
+^ I can use commas in lists, dates and addresses.
+- **List** of three or more: *red**,** blue**,** and green*. The last comma, before *and*, is used in most American schools.
+- **Date**: *May 5**,** 2026*. **Place**: *Austin**,** Texas*.
+- **Letters**: *Dear Ana**,*** and *Love**,***
+- After opening words such as *yes, no* and *well*: *Yes**,** I can.*
+- When you speak **to** someone: *Sam**,** come here.*
+> Add commas: *On July 4 2025 we saw drums flags and boats.* => *On July 4**,** 2025**,** we saw drums**,** flags**,** and boats.*
+~ comma = a mark that shows a small pause
+? Which list is right? | eggs, milk, and jam | eggs milk, and jam | eggs, milk and, jam | eggs, milk, and, jam :: A comma after each item but the last.
+? Which date is right? | June 9, 2027 | June, 9 2027 | June 9 2027, | June 9,2,027 :: Between the day and the year.
+! Which is right? | We live in Tampa, Florida. | We live in, Tampa Florida. | We live, in Tampa Florida. | We live in Tampa Florida. :: Between the city and the state.
+! What does the comma change? *Let's eat Grandma. Let's eat, Grandma.* | The second one talks to Grandma | Nothing | The first is a question | The second is a list :: Commas can save lives!
+! Which letter ending is right? | Your friend, Lee | Your, friend Lee | Your friend Lee, | Your friend. Lee :: The comma goes after the closing words.
+#
+^ I can use apostrophes.
+- A **contraction** joins two words. The **'** shows where letters are missing: *do not → don't, I am → I'm*.
+- A **possessive** shows who owns: *the cat's bed* (one), *the cats' bed* (many).
+- **it's** = it is. **its** = belonging to it: *The dog wagged its tail.*
+- **you're** = you are. **your** = belonging to you. **they're** = they are.
+> *(Its, It's) time to feed the fish. (Its, It's) tank is clean.* => ***It's** time* (it is). ***Its** tank* (belongs to it).
+~ contraction = two words made into one shorter word
+? What is *we will* as a contraction? | we'll | well | wel'l | we'ill :: The letters wi are left out.
+? Which is right? | It's raining. | Its raining. | Its' raining. | It raining. :: It is raining.
+! Which is right? | You're a good friend. | Your a good friend. | Youre a good friend. | Your' a good friend. :: You are.
+! *They're* means | they are | belonging to them | over there | they were :: Their is for owning.
+! What does *won't* stand for? | will not | was not | would not | want not :: It is an unusual one.
+@g3 Main idea and details | Find what matters most and tell it in a few words.
+#
+^ I can tell the topic from the main idea.
+- The **topic** is a word or two: *honeybees*.
+- The **main idea** is what the writer says **about** the topic: *Honeybees work together to keep the hive alive.*
+- The main idea is a whole sentence.
+- Check: do most of the details fit it? If not, it is too small, too big or wrong.
+> *Camels can go days without water. Their feet do not sink in sand. Long lashes keep out dust.* => Topic: camels. Main idea: **Camels are built for life in the desert.**
+~ topic = what a text is about
+~ main idea = the most important thing it says about the topic
+? Which is a topic and not a main idea? | Wild horses | Wild horses live in groups | Horses can run fast | Horses need space :: It is only a few words.
+? *Trees clean the air. They give shade. They are homes for animals.* What is the main idea? | Trees help in many ways | Trees give shade | Animals live in trees | Air is clean :: It covers all three.
+! *Bamboo grows fast. People use it to build, eat and make cloth.* What is the main idea? | Bamboo is a very useful plant | Bamboo grows | People eat | Cloth is soft :: All the details show its uses.
+! A main idea that fits only one sentence of the text is | too small | too big | just right | a title :: It must cover most details.
+! Which is too big for a text about how owls hunt? | Animals are interesting | Owls hunt well at night | Owls use ears and eyes to hunt | Owls are quiet hunters :: It is about far more than owls.
+#
+^ I can find details that support the main idea.
+- **Key details** prove, explain or give examples of the main idea.
+- Ask: Does this help me understand the main idea?
+- Details can be facts, numbers, examples or reasons.
+- Some details are just **interesting**. They are not key.
+> Main idea: *Sleep helps kids learn.* Which detail supports it? *The brain stores new facts at night* or *Some beds are bunk beds*? => **The brain stores new facts at night.**
+~ support = help show that something is true
+~ key detail = an important fact about the main idea
+? Main idea: *Sharks are in danger.* Which supports it? | People catch about 100 million a year | Sharks have fins | Sharks live in the sea | I like sharks :: It shows the danger.
+? Main idea: *Rome had great builders.* Which does not support it? | Romans ate fish | Roman roads still exist | They built huge arenas | They moved water with stone arches :: Eating is not building.
+! Main idea: *Bikes are good for cities.* Which is a key detail? | Bikes make no smoke | Some bikes are red | My bike has a bell | Bikes have two wheels :: It shows why they are good.
+! Which question helps you find key details? | How do I know the main idea is true? | Who drew this? | How long is it? | What font is it? :: Details are proof.
+! A text says, "For example, ants can lift 20 times their weight." The words *for example* tell you | a detail is coming | the text is over | it is an opinion | the topic changes :: It is a signal.
+#
+^ I can write a summary.
+- A **summary** tells the main idea and the key details in **your own words**.
+- Keep it **short**, about 2 to 4 sentences.
+- Leave out small details and your **opinion**.
+- For a story: **Somebody, wanted, but, so, then.**
+> Summarize *The Tortoise and the Hare*. => Hare wanted to win a race, but he was so sure of himself that he napped, so Tortoise kept going and **won**.
+~ summary = a short telling of the most important parts
+? What does not belong in a summary? | Your opinion | The main idea | A key detail | Your own words :: Just tell what the text says.
+? About how long should a summary of one page be? | A few sentences | One word | One page | Three pages :: Short but complete.
+! Which is the best summary of a text on how bees make honey? | Bees collect nectar, take it to the hive and dry it into honey. | Bees are cool. | A bee has six legs, and it landed on a rose at noon. | Honey. :: It gives the main steps.
+! In *Somebody, wanted, but, so, then*, what does *but* tell? | The problem | The character | The ending | The title :: It gets in the way of the want.
+! Why use your own words? | It shows you understand | It is longer | It hides mistakes | Copying takes less time :: Copying does not show that you got it.
+#
+^ I can use text features to learn more.
+- **Headings, bold words, captions, charts, maps, diagrams** and **sidebars** hold facts too.
+- A **sidebar** is a box beside the main text with extra facts.
+- On a web page: a **menu**, **links** and a **search box** help you find things.
+- Before you read, look at the features and guess the main idea.
+> You need to know how many teeth a shark has. Where would you look first? => A **chart** or the **index** for *teeth*.
+~ sidebar = a box with extra facts
+~ diagram = a drawing with labels that shows parts or steps
+? What does a diagram show best? | The parts of a plant | A joke | The writer's name | The date :: Labels point to each part.
+? On a web page, what takes you to another page? | A link | A caption | A bold word | A period :: Click it.
+! Why are some words in bold? | They are important, and may be in the glossary | They are wrong | They are names of cities | To save ink :: Stop and learn them.
+! What does a map in a text about whales most likely show? | Where whales travel | What whales weigh | How whales sing | Who found whales :: Maps show places.
+! Headings: *What Snakes Eat, How Snakes Move, Snakes in Danger.* What is the whole text about? | Snakes | Food | Danger | Moving :: All the headings share it.
+@g3 Theme and lesson | Find the big message inside a story.
+#
+^ I can tell a myth from a fable.
+- A **myth** is an old story that explains something in nature or tells about gods and heroes. Greek, Norse and Native American peoples all have them.
+- A **fable** is short, often has animals that talk, and teaches a **moral**.
+- A **folktale** is a story passed down by word of mouth.
+- These old stories are called **traditional literature**.
+> A story tells how spiders began, when a goddess turned the weaver Arachne into one. What kind is it? => A **myth**. It explains something in nature.
+~ myth = an old story that explains nature or tells of gods and heroes
+~ moral = the lesson of a fable
+? Which would a myth most likely explain? | Why there is thunder | How to bake bread | Who won a game | What two plus two is :: Myths often explain nature.
+? Which has talking animals and a moral? | Fable | Myth | Biography | Recipe :: Think of Aesop.
+! A hero cuts off the head of Medusa with help from the gods. This is | a myth | a fable | a news story | a fact text :: Gods and heroes.
+! How were folktales first shared? | By word of mouth | In newspapers | On stage only | By email :: People told them again and again.
+! How are myths and fables alike? | Both are old and teach or explain something | Both must have gods | Both are true | Both are poems :: Each has a purpose beyond fun.
+#
+^ I can tell what a character learns.
+- Look at the character at the **start** and at the **end**. What is different?
+- Find the **turning point**: the moment that changes them.
+- What they learn often comes from a **mistake**.
+- Their actions make things happen in the story.
+> King Midas wished that all he touched would turn to gold. Then he could not eat, and he touched his daughter. What did he learn? => **Some things matter more than gold.**
+~ turning point = the moment when things change
+~ character trait = what a person is like, such as brave or greedy
+? At first Ty would not share. He had no one to play with. Then he shared. What did Ty learn? | Sharing helps you make friends | Toys are bad | It is good to be alone | Friends are mean :: His life got better when he changed.
+? Where do you look for how a character changed? | The start and the end | Only the title | The cover | The middle page only :: Compare them.
+! A boy cries "Wolf!" as a joke. No one comes when it is real. What is the turning point? | The real wolf comes | He gets a job | He looks at sheep | The sun sets :: That is when his lie costs him.
+! Ria hid her bad test. Later she told her dad, and he helped her. She is now more | honest | greedy | lazy | proud :: She learned to tell the truth.
+! What often teaches a character a lesson? | A mistake | The weather | A new hat | The narrator's name :: Things go wrong, and they learn.
+#
+^ I can find the theme.
+- The **theme** is the big message about life.
+- It is a **sentence**, not one word. *Friendship* is a topic. *True friends help in hard times* is a theme.
+- It fits people **outside** the story too.
+- Common themes: *Be kind to others. Do not give up. Be yourself. Honesty matters.*
+> An ugly duckling is teased, then grows into a swan. What is the theme? => **Do not judge others by how they look**, or everyone has worth.
+~ theme = the big message of a story
+? Which is a theme? | Hard work pays off | A rabbit | The forest | Once upon a time :: It is a message about life.
+? Which is only a topic? | Courage | It takes courage to tell the truth | Be brave when others are not | Courage grows with practice :: It is one word.
+! A small girl plants seeds each day on a bare hill. Years later there is a forest. What is the theme? | Small acts can make a big change | Trees are tall | Hills are bare | Girls like seeds :: It fits many lives.
+! Why is *Jack climbed the beanstalk* not a theme? | It only tells what happened | It is too short | It is not true | It has a name in it and names are banned :: A theme is a message.
+! Two stories: a mouse saves a lion, and a tiny tugboat saves a ship. What theme do they share? | The small can help the mighty | Lions are weak | Boats are fast | Mice can swim :: Both show it.
+#
+^ I can prove a theme with words from the text.
+- Good readers point to **evidence**: what characters say, do or learn.
+- Say it like this: *The theme is ___. I know because on page ___ ...*
+- Use at least **two** pieces of evidence.
+- A quote is the exact words in quotation marks.
+> Theme: *Do not give up.* Evidence? => "The spider fell six times. **On the seventh, she reached the top.**"
+~ evidence = words in the text that prove your idea
+? Theme: *Be honest.* Which is the best evidence? | "I broke it," Sam said, and his mom hugged him. | Sam had brown hair. | It was a sunny day. | The vase was blue. :: It shows honesty and a good result.
+? How many pieces of evidence are best? | Two or more | None | Zero to one | Ten for each word :: One may be by chance.
+! Which sentence gives evidence? | I know because Lin gave her last coin away. | I just think so. | My friend told me. | It is a good book. :: It points to the story.
+! Theme: *Teamwork gets results.* Which line fits? | "Together they pushed, and the rock rolled free." | "The rock was gray." | "It was noon." | "One of them was tall." :: Together is the key.
+! What do quotation marks tell the reader? | These are the exact words | This is a guess | This is the title | This is false :: You copied them from the text.
+@g3 Words in context | Work out new words and choose just the right one.
+#
+^ I can use clues in the sentence.
+- **Context clues** are words nearby that help you guess a meaning.
+- **Definition**: *A habitat, or home, …* **Example**: *citrus fruits, such as lemons*.
+- **Opposite**: *Unlike her shy sister, Ann is outgoing.*
+- **General sense**: think what would make sense there.
+- Try your guess in the sentence.
+> *The soup was scalding, so we waited for it to cool.* => They waited for it to cool, so scalding means **very hot**.
+~ context clue = a hint near a word that helps you understand it
+? *The path was so narrow that only one could walk at a time.* Narrow means | not wide | long | dark | steep :: Only one fits.
+? *Unlike the noisy street, the library was tranquil.* Tranquil means | quiet | loud | huge | old :: Unlike shows the opposite.
+! *She collects gems, such as rubies and emeralds.* Gems are | precious stones | flowers | birds | coins :: The examples tell you.
+! *He was famished and ate three plates of rice.* Famished means | very hungry | very full | sleepy | angry :: He ate a lot.
+! *The nocturnal owl, which is active at night, hunts mice.* What kind of clue is it? | A definition | An opposite | A list | No clue :: The meaning is right there.
+#
+^ I can use root words and word parts.
+- A **root** or base word holds the main meaning. *Act* is in *action, actor, react*.
+- **Prefixes**: *un-, dis-, in-* (not), *re-* (again), *mis-* (wrong), *pre-* (before).
+- **Suffixes**: *-ful* (full of), *-less* (without), *-able* (can be), *-er* (one who), *-ly* (in that way).
+- Some words share a root: *tele* (far) is in *telephone, telescope*.
+> What does *misplace* mean? => mis = wrong, place = put. **Put in the wrong spot**.
+~ root = the main part of a word
+? What does *preview* mean? | See before | See again | Not see | See far :: pre means before.
+? Which word means *can be washed*? | washable | washless | rewash | washer :: -able means can be.
+! *Mislead* means to | lead the wrong way | lead again | lead before | stop leading :: mis means wrong.
+! Which words share a root? | sign, signal, signature | car, carpet, care | sun, sum, sunk | ant, antler, want :: All are about marks or signs.
+! *Disconnect* is the opposite of | join | break | call | repeat :: dis means not or undo.
+#
+^ I can see small differences between words.
+- Words with close meanings are **synonyms**: *big, large, huge*. Opposites are **antonyms**.
+- They have **shades of meaning**: *warm → hot → boiling*.
+- *Knew, believed* and *wondered* show how sure someone is.
+- Choose the word that fits best. *Whispered* is not the same as *said*.
+- Some words mean more than they say: *It's raining cats and dogs* means it is raining hard. This is an **idiom**.
+> Order from weakest to strongest: *furious, annoyed, angry.* => **annoyed, angry, furious**
+~ synonym = a word that means almost the same
+~ antonym = a word that means the opposite
+~ idiom = words that mean something different from what they say
+? Which is the strongest? | freezing | cool | chilly | cold :: It is the coldest.
+? Which is an antonym of *ancient*? | modern | old | dusty | huge :: Ancient is very old.
+! Which shows someone is least sure? | I wonder if it is true. | I know it is true. | I am certain. | I believe it. :: Wonder means not sure.
+! *Break a leg* before a play means | good luck | fall down | go home | run away :: It is an idiom.
+! Which word fits best? *The thief ___ past the guard.* | crept | skipped | marched | danced :: He does not want to be seen.
+#
+^ I can use a dictionary.
+- Words are in **ABC order**. If the first letters match, look at the second, then the third.
+- **Guide words** at the top show the first and last word on the page.
+- An entry shows how to **say** it, the **part of speech** and the **meanings**.
+- Many words have more than one meaning. Pick the one that fits.
+- A **thesaurus** lists synonyms.
+> Guide words are *melon* and *mix*. Is *mild* on the page? => me… mi-l… mi-x: *mild* comes after *melon* and before *mix*. **Yes.**
+~ guide words = the words at the top of a dictionary page
+~ thesaurus = a book of synonyms
+? Which comes first? | stamp | stop | street | stump :: a comes before o, r and u.
+? Where do you look for a better word than *nice*? | A thesaurus | A map | An index | A clock :: It lists synonyms.
+! *Bat: 1 a flying animal. 2 a stick for hitting a ball.* Which meaning fits *He swung the bat*? | 2 | 1 | Both | Neither :: You swing a stick.
+! Guide words are *cable* and *camp*. Which word is on the page? | cake | cat | bird | candy :: cak comes between cab and cam.
+! What does *n.* after a word mean? | It is a noun | It is new | It is not a word | It is nice :: v. is verb and adj. is adjective.
+@g3 Informative writing | Teach your reader about something real.
+#
+^ I can start with a clear topic.
+- **Informative** writing teaches facts. It does not tell a story or argue.
+- Pick a topic that is not too big: *how beavers build dams*, not *animals*.
+- Your **topic sentence** tells what you will teach.
+- Start with a hook: a surprising fact or a question.
+> Which is a better topic for one page: *space* or *why the Moon has craters*? => **Why the Moon has craters.** You can cover it well.
+~ informative = giving facts
+~ topic sentence = the sentence that says what it is about
+? Which is a good topic sentence? | Beavers are expert builders. | I like beavers. | Beavers! | Once there was a beaver named Bob. :: It tells what you will teach.
+? Which topic is too big for one page? | The history of the world | How to make slime | Why cats purr | What bees eat :: It needs many books.
+! Which is the best hook? | Did you know that an octopus has three hearts? | This is about an octopus. | Octopus is a word. | The end. :: It makes the reader want more.
+! Informative writing should have | facts | made-up people | only opinions | rhymes :: You are teaching.
+! *Soccer is the best sport.* Why does this not fit informative writing? | It is an opinion | It is too short | Soccer is not real | It is a question :: You cannot prove best.
+#
+^ I can group my facts.
+- Put facts that go together in one **paragraph**.
+- Each group needs its own small topic: *what they eat, where they live, how they grow*.
+- A **web** or chart helps you sort your notes.
+- **Headings** and pictures help the reader.
+- Take out facts that do not fit.
+> Notes on frogs: *eat flies; live near water; long sticky tongue; lay eggs in ponds.* Group them. => **Eating**: flies, tongue. **Home**: near water, eggs in ponds.
+~ category = a group of things that go together
+? Which fact fits under *What Pandas Eat*? | They chew bamboo all day | They live in China | They are black and white | A cub is tiny :: It is about food.
+? Why use headings? | To show what each part is about | To make it long | To hide facts | To end the text :: Readers find things fast.
+! In a text about trains, which fact should be cut? | My uncle has a truck | Trains run on tracks | Some use electricity | The first ones used steam :: It is not about trains.
+! Which two facts belong together? | Bats sleep upside down. Bats sleep in caves. | Bats eat bugs. Bats have wings. | Bats are small. Owls fly. | Bats squeak. Caves are dark. :: Both tell about sleeping.
+! What helps you sort notes? | A web | A ruler | A clock | A stamp :: Put the topic in the middle.
+#
+^ I can link my ideas and explain them.
+- Linking words: *also, another, and, more, but, for example, because*.
+- **Explain** each fact. Say what it means or why it matters.
+- Give the meaning of special words: *They are nocturnal, which means active at night.*
+- Use exact facts: *15 feet long*, not *really big*.
+> Add a link: *Ants are strong. An ant can lift 20 times its weight.* => *Ants are strong. **For example**, an ant can lift 20 times its weight.*
+~ explain = tell more so it is clear
+? Which word shows a difference? | but | also | and | more :: It turns the idea.
+? Which is the most exact? | The tree is 90 feet tall | The tree is very tall | The tree is huge | The tree is big :: It gives a number.
+! *Koalas are marsupials.* What should you add? | What marsupial means | Your phone number | A joke | Nothing, ever :: Readers may not know it.
+! *Kites can be made of paper. ___, some are made of silk.* | Also | Because | But not | So that :: It adds a fact.
+! Which sentence explains *why*? | Penguins huddle because it keeps them warm. | Penguins huddle. | Penguins are birds. | Also penguins swim. :: Because gives the reason.
+#
+^ I can write a conclusion.
+- The **conclusion** ends the text. It says the main idea again in **new words**.
+- You can end with why it matters or something to think about.
+- Do not add a new fact group.
+- Words that help: *in short, as you can see, now you know*.
+> Topic: how recycling helps. Write a conclusion. => *As you can see, **one bottle in the right bin can help the whole planet**.*
+~ conclusion = the end part that wraps up the ideas
+? What does a conclusion do? | Says the main idea again in new words | Starts a new topic | Lists every fact | Tells a joke :: It wraps up.
+? Which phrase starts a conclusion? | In short | First of all | Another fact is | For example :: It signals the end.
+! Text: how to stay safe in the sun. Which is the best ending? | A hat, shade and sunscreen will keep your skin happy. | The moon is cold. | First, get a hat. | I have a hat. :: It sums up the text.
+! What is wrong? *In short, owls are great hunters. Also, owls lay round eggs.* | It adds a new fact at the end | It is too short | It has no topic | It says owls twice :: Eggs belong earlier.
+! Which order is right? | Topic, groups of facts, conclusion | Conclusion, facts, topic | Facts, topic, conclusion | Topic, conclusion, facts :: Tell, teach, wrap up.
+@g3 Narrative writing | Tell a story that pulls the reader in.
+#
+^ I can set the scene.
+- A **narrative** tells a story, real or made up.
+- Early on, show **who**, **where** and **when**, and hint at a **problem**.
+- Start with action, talk or a sound: *CRACK! The branch broke.*
+- Decide who tells it: **I** (a character) or **he/she** (someone outside).
+> Make this opening stronger: *I was at camp.* => ***"Did you hear that?"** Zoe whispered. Something was scratching at our tent.*
+~ narrative = writing that tells a story
+~ narrator = the one who tells the story
+? Which opening starts with action? | The raft hit the rock and spun. | This is a story about a raft. | My name is Lu. | It was a day. :: Something is happening.
+? What should the start of a story show? | Who and where | The lesson | The ending | Every detail :: Readers need to know that first.
+! Which tells the setting? | Snow covered the empty station. | Pia was brave. | "Run!" | He wanted a dog. :: It shows where and when.
+! *I gripped the rope.* Who is telling the story? | A character in it | Someone outside | The reader | No one :: It says I.
+! Which hints at a problem? | The key was gone. | The door was blue. | Tom had a hat. | It was May. :: Now what will they do?
+#
+^ I can put events in order.
+- Tell events in an order that makes sense.
+- Use time words: *at first, a moment later, meanwhile, by evening*.
+- **Slow down** at the most exciting part. **Skip** the boring parts.
+- Things should get harder before they get better.
+> Which part should you slow down: brushing teeth, or the bear coming closer? => **The bear.** Show each step and sound.
+~ event = something that happens in a story
+~ climax = the most exciting part
+? Which phrase skips boring time? | Three days later | At that second | Slowly, slowly | In the same breath :: It jumps ahead.
+? *Meanwhile* means | at the same time | long before | never | at the end :: Two things happen at once.
+! Put in order: 1 The boat tipped. 2 We climbed in. 3 We swam to shore. | 2, 1, 3 | 1, 2, 3 | 3, 2, 1 | 1, 3, 2 :: In, tip, swim.
+! Where should you add the most detail? | The exciting part | The drive there | Getting dressed | The title :: Readers want to live it.
+! What keeps a reader interested? | The problem gets harder | Nothing goes wrong | The same event again | A long list of names :: They want to see if it works out.
+#
+^ I can use dialogue and feelings.
+- **Dialogue** shows what characters are like and moves the story on.
+- Pick strong tags: *muttered, begged, cheered*. *Said* is fine too.
+- Mix talk with **action**: *"I'm fine," he said, wiping his eyes.*
+- Show **thoughts**: *What if no one comes?*
+- Leave out talk that does nothing: *"Hi." "Hi." "How are you?"*
+> Show that Ned is nervous with talk and action. => *"D-do we have to go in?" Ned asked, **holding my sleeve**.*
+~ thoughts = what a character thinks but does not say
+? *"I'm not scared," said Lu, hiding behind the couch.* How does Lu feel? | Scared | Brave | Bored | Sleepy :: The action tells the truth.
+? Which tag fits a secret? | whispered | roared | cheered | sang :: Soft and quiet.
+! Which dialogue moves the story on? | "The bridge is out!" | "Hello." | "Nice day." | "Hi, how are you?" :: It brings a problem.
+! Which sentence shows a thought? | I'll never find it, she thought. | She looked. | "Help!" she cried. | It was gone. :: She does not say it aloud.
+! Which mixes talk and action? | "Catch!" yelled Bo, tossing the keys. | "Catch!" | Bo had keys. | Bo is ten. :: He talks and does something.
+#
+^ I can write a good ending.
+- A good ending **solves** the problem and shows how someone **changed** or felt.
+- It should come from what the character **does**, not from luck.
+- Avoid *Then I woke up. It was all a dream.*
+- You can end with a line of talk, a thought, or a link back to the beginning.
+> The story began with a lost kitten and a quiet house. Write an ending. => *That night the house was not quiet at all. **It purred.***
+~ resolution = how the problem is solved
+? What should an ending do? | Solve the problem | Start a new one | Name the author | Repeat the title :: Readers want to know what happened.
+? Which is the weakest ending? | It was all a dream. | She put the medal around her brother's neck. | They laughed the whole way home. | He never locked that door again. :: It throws the story away.
+! Which ending comes from what the character did? | Kay used her belt to pull him out | The storm just stopped | A wizard fixed it | Everyone forgot :: Kay solved it.
+! *I used to hate the dark. Now I leave the light off.* This ending shows | how the character changed | the setting | a new problem | the title :: Used to and now.
+! The story opens with a broken kite. Which ending links back? | The patched kite climbed above the trees | We ate dinner | My shoes were wet | It was Tuesday :: The kite returns.
+@g3 Poetry and plays | Read verse and drama and bring them to life.
+#
+^ I can name the parts of a poem.
+- A poem is written in **lines**. A group of lines is a **stanza**.
+- Many poems have **rhyme** at the ends of lines and a beat called **rhythm**.
+- **Free verse** has no set rhyme or rhythm.
+- Name a rhyme pattern with letters: lines that rhyme share a letter, like **ABAB** or **AABB**.
+> *The cat sat still / upon the sill / and watched the snow / fall soft and slow.* What is the rhyme pattern? => still/sill, snow/slow: **AABB**.
+~ stanza = a group of lines in a poem
+~ rhythm = the beat of a poem
+~ free verse = a poem with no set rhyme or beat
+? What is a stanza like in a story? | A paragraph | A title | A comma | A cover :: It groups lines.
+? Lines end: *day, tree, play, me.* What is the pattern? | ABAB | AABB | AAAA | ABCD :: Lines 1 and 3, then 2 and 4.
+! A poem with no rhyme is | free verse | not a poem | a stanza | a play :: Many poems do not rhyme.
+! A poem has 3 stanzas of 4 lines. How many lines? | 12 | 7 | 4 | 3 :: 3 × 4.
+! Which word rhymes with *stone*? | grown | stop | store | ton :: Same end sound, different spelling.
+#
+^ I can understand similes and other word pictures.
+- A **simile** compares using **like** or **as**: *as quiet as a mouse*.
+- A **metaphor** says one thing **is** another: *The moon is a silver coin.*
+- **Personification** gives human actions to things: *The wind whispered.*
+- **Onomatopoeia** is a sound word: *buzz, crash*. **Alliteration** repeats first sounds: *silly snakes slide*.
+- The words are not literal. Ask what they make you see or feel.
+> *Her smile was like sunshine.* What does it mean? => Her smile was **warm and bright** and made people happy.
+~ simile = a comparison with like or as
+~ personification = making a thing act like a person
+? Which is a simile? | He runs like the wind. | He runs fast. | The wind ran. | Run, Ron, run! :: It uses like.
+? *The leaves danced.* This is | personification | a simile | a rhyme | a fact :: Leaves cannot dance as people do.
+! *As light as a feather* means | not heavy at all | bright | made of feathers | flying :: A feather weighs very little.
+! Which is onomatopoeia? | sizzle | bacon | hot | pan :: You can hear it.
+! *My brother is a bear in the morning* means he | is grumpy | has fur | eats fish | lives in a cave :: Not literal.
+#
+^ I can read a play.
+- A **play** is a story written to be acted. The written form is a **script**.
+- It has a **cast** (list of characters), **scenes**, and sometimes **acts**.
+- The character's **name** comes before each speech. No quotation marks are used.
+- **Stage directions**, often in *(italics)*, tell actors what to do. You do not say them aloud.
+- A new scene often means a new time or place.
+> *FOX (sneaking in): What a fine smell!* What does the actor say? => Only **"What a fine smell!"** Sneaking is what the actor does.
+~ script = the written words of a play
+~ scene = part of a play in one place and time
+~ stage directions = notes that tell actors what to do
+? How do you know who is speaking in a play? | The name before the words | Quotation marks | The page number | You must guess :: FOX: means Fox speaks.
+? What do you do with stage directions? | Do them, not say them | Shout them | Skip them always | Sing them :: They are for action.
+! A new scene often shows | a new place or time | the end | a mistake | a new author :: Curtain, change, go.
+! How is a play different from a story? | It is told mostly through dialogue | It has no characters | It has no problem | It cannot be read :: Actors speak the story.
+! What is the cast? | The list of characters | The stage | The ending | A kind of poem :: It is at the start.
+#
+^ I can read aloud with expression.
+- Read the **punctuation**: pause at commas, stop at periods, go up for most questions.
+- In a poem, do not always stop at the end of a line. Stop where the **sense** stops.
+- Match your **speed, loudness** and **tone** to the feeling.
+- Practice hard words first.
+- In a play, stay in your part and listen for your **cue**.
+> *Creep, creep, creep went the cat. POUNCE!* How do you read it? => **Slow and soft**, then **sudden and loud**.
+~ expression = feeling in your voice
+~ cue = the words that tell you it is your turn
+? What does an exclamation mark tell your voice? | Show strong feeling | Whisper always | Stop for a minute | Ask :: It could be joy, fear or surprise.
+? A line of a poem ends with no punctuation. You should | read on to the next line | stop for a long time | start over | shout :: The thought goes on.
+! What is a cue? | The words just before your turn | A costume | A mistake | The first scene :: Listen for it.
+! A sad poem should be read | slowly and softly | fast and loud | like a robot | with giggles :: Match the mood.
+! What should you do before reading to a group? | Practice | Hide the page | Eat | Change the words :: It helps you read smoothly.

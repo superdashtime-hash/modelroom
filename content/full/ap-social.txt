@@ -1,0 +1,1568 @@
+@ap AP US Government and Politics > Unit 1, Foundations of American democracy | The ideas and bargains behind the Constitution.
+#
+^ I can explain democratic ideals.
+- **Ideas**: **natural rights**, **popular sovereignty**, **social contract**, **limited government**, **republicanism**; stated in the **Declaration of Independence**.
+- **Models**: **participatory** (broad involvement), **pluralist** (groups compete), **elite** (few with money and education lead).
+- The Constitution mixes all three: an elected House, many places for groups to press, and an indirectly chosen president.
+- On the exam, connect a model to a detail. Town meetings and initiatives fit the participatory model, interest groups the pluralist one, and the Electoral College the elite one.
+> People may replace a government that breaks its duty => **social contract**
+~ popular sovereignty = government power comes from the people
+~ republicanism = people elect others to govern for them
+? Thousands of groups lobbying Congress best fits the ___ model. | pluralist | elite | participatory | absolutist :: Groups.
+? The Declaration mainly draws its natural rights ideas from | Locke | Hobbes | Marx | Hamilton :: Life, liberty.
+! A ballot initiative is an example of ___ democracy. | participatory | elite | pluralist only | limited :: Direct.
+! Limited government means that | rulers must obey the law | taxes are low | the state is small in area | voting is rare :: Constitution.
+! The Electoral College reflects the ___ model. | elite | participatory | pluralist | direct :: Filter.
+#
+^ I can compare Federalists and Anti-Federalists.
+- **Federalist No. 10** (Madison): **factions** are natural; a **large republic** controls them because no one group can easily win everywhere.
+- **Brutus No. 1**: a large republic is too far from its people; the **necessary and proper** and **supremacy** clauses will swallow the states.
+- Federalists: strong national government. Anti-Federalists: strong states and a **Bill of Rights**.
+- Their quarrel continues today whenever people argue about federal power. Know both documents well enough to quote one main idea from each in an essay.
+> Many factions check one another => **Fed. 10**
+~ faction = a group moved by an interest against others' rights or the common good
+~ Anti-Federalist = one who opposed the new Constitution
+? Brutus 1 feared that a large republic would | lose touch with the people | be too weak | have no taxes | end slavery :: Distance.
+? Madison's cure for the harm of factions was | an extended republic | banning them | one religion | a king :: Control effects.
+! The Anti-Federalists' lasting success was the | Bill of Rights | Electoral College | national bank | Senate :: 1791.
+! Which clause did Brutus warn about? | Necessary and proper | Commerce with tribes | Oath | Census :: Power grows.
+! Federalist writers aimed to | win approval of the Constitution | keep the Articles | defend Britain | end states :: Ratify.
+#
+^ I can explain the move from Articles to Constitution.
+- **Articles**: no power to tax, regulate trade, or enforce law; **Shays' Rebellion** showed the danger.
+- **Compromises**: **Great** (two houses), **Three-Fifths**, **Electoral College**, slave imports to 1808.
+- **Amendment** (Article V): ⅔ of Congress propose, ¾ of states approve.
+- Each compromise solved a real dispute in 1787 but left questions still argued today, such as equal Senate seats for small states and the Electoral College.
+> Large vs. small states => **Great Compromise**
+~ Article V = the part that explains how to amend the Constitution
+~ bicameral = having two houses
+? Under the Articles Congress could | make treaties | tax citizens | regulate trade | draft soldiers :: States held the rest.
+? How many states must approve an amendment? | Three fourths | Two thirds | Half | All :: 38.
+! Shays' Rebellion mattered since the national government | could not raise an army to stop it | caused it on purpose | won easily | freed Shays :: Weak.
+! The House is based on population and the Senate on | equal votes for states | wealth | land area | party :: Two each.
+! The Constitution's framers made amending it | hard but possible | impossible | easy by court | yearly :: 27 times.
+#
+^ I can explain checks and balances.
+- **Separation of powers**: Congress makes, president enforces, courts interpret. **Checks**: veto and override (⅔), confirm judges, impeach, judicial review.
+- **Federalist No. 51**: *ambition must counteract ambition*; if men were angels, no government would be needed.
+- **Access points**: people can press Congress, agencies, courts or states.
+- Impeachment happens in the House by majority; the Senate tries the case and needs two thirds to remove. The design makes government slow on purpose, to protect liberty.
+> Senate rejects a nominee => **check** on the president
+~ checks and balances = each branch can limit the others
+~ impeach = to charge an official with wrongdoing
+? Federalist 51 argues that liberty is protected by | dividing power between and within governments | good leaders | one party | elections only :: Double security.
+? Overriding a veto takes | two thirds of both houses | a simple majority | the Court | the states :: Hard.
+! The Senate's part in impeachment is to | hold the trial | bring the charges | sign it | advise the House :: ⅔ to convict.
+! The Court's main check on Congress is | judicial review | the veto | budgets | impeachment :: *Marbury*.
+! A slow lawmaking process was | intended by the framers | an accident | added in 1900 | illegal :: Liberty.
+#
+^ I can explain federalism.
+- **Powers**: **enumerated**, **implied** (elastic clause), **reserved** (10th Amendment), **concurrent**. **Supremacy clause**.
+- **Cases**: ***McCulloch v. Maryland*** (implied powers, supremacy); ***United States v. Lopez*** (commerce power has limits).
+- **Money**: **categorical grants** (strings), **block grants** (freedom), **mandates**, some unfunded.
+- States can try new policies, and citizens have more places to be heard, but rules may differ from state to state. Money is the national government's strongest tool for steering states.
+> Drinking age 21 or lose highway funds => **conditions of aid**
+~ federalism = sharing power between nation and states
+~ block grant = federal money for a broad purpose with few rules
+? *Lopez* struck down a federal law on | guns near schools | banks | voting | railways :: Not commerce.
+? States usually prefer | block grants | categorical grants | unfunded mandates | no aid :: Flexible.
+! The power to tax belongs to both levels, so it is | concurrent | reserved | implied | denied :: Shared.
+! The 10th Amendment supports | state powers | federal courts | the president | Congress's taxes :: Reserved.
+! *McCulloch* ruled that Congress could create a bank under | implied powers | the 10th Amendment | state law | the veto :: Elastic.
+@ap AP US Government and Politics > Unit 2, Interactions among branches | How policy gets made, blocked and carried out.
+#
+^ I can explain how Congress works.
+- **House**: 435, two-year terms, strict rules (**Rules Committee**), money bills. **Senate**: 100, six years, **filibuster** and **cloture** (60), holds, confirms and ratifies.
+- **Committees** do most work; Speaker, majority leaders and whips guide parties. **Pork barrel**, **logrolling**.
+- **Budget**: mandatory (Social Security, Medicare) grows and squeezes **discretionary** spending.
+- **Representation**: **delegate**, **trustee**, **politico**. Districts: ***Baker v. Carr*** (one person, one vote) and ***Shaw v. Reno*** (race cannot be the main reason). Polarization and divided government cause gridlock.
+> Vote as voters wish, against own view => **delegate**
+~ filibuster = long debate used to block a Senate vote
+~ logrolling = trading votes
+? Ending a filibuster on most bills needs | 60 votes | 51 | 67 | 50 plus the VP :: Cloture.
+? Which spending is mandatory? | Social Security | Defense | Education grants | Space :: Set by law.
+! *Baker v. Carr* opened the courts to cases about | fair district size | race in hiring | speech | guns :: Equal votes.
+! The House committee that sets terms of debate is | Rules | Ways and Means | Judiciary | Ethics :: Floor.
+! A member who follows personal judgment acts as a | trustee | delegate | whip | lobbyist :: Burke.
+#
+^ I can explain the presidency.
+- **Formal powers**: veto, commander in chief, treaties, appointments, pardons. **Informal**: **executive orders**, **signing statements**, **executive agreements**, persuasion.
+- **Federalist No. 70** argues for one energetic executive. **22nd Amendment** limits terms; **War Powers Resolution** 1973 limits troop use.
+- **Bully pulpit**: speeches and social media speak straight to the public. Cabinet and White House staff help.
+- An executive order lasts only as long as presidents allow it, while a law lasts until it is repealed. Presidents use such tools most when Congress is controlled by the other party.
+> Deal with another country, no Senate vote => **executive agreement**
+~ executive order = a rule by the president with the force of law for the government
+~ bully pulpit = the president's power to get attention
+? Hamilton in Federalist 70 wanted a single executive for | speed and responsibility | royal style | lower cost | long debate :: Energy.
+? A pocket veto happens when Congress has left and the president | does not sign for ten days | signs late | calls it back | tears the bill :: No override.
+! Presidents with a Congress of the other party more often use | executive orders | treaties | amendments | cloture :: Go alone.
+! The War Powers Resolution says troops must leave without approval after about | 60 days | 1 year | 10 days | 4 years :: Plus 30.
+! Appointing judges is powerful since they | serve for life | write laws | follow orders | are elected :: Legacy.
+#
+^ I can explain the judiciary.
+- **Federalist No. 78**: courts have neither sword nor purse; life terms keep them independent. ***Marbury v. Madison***: **judicial review**.
+- **Precedent** (*stare decisis*). **Activism** vs. **restraint**. Four justices agree to hear a case.
+- **Checks**: Congress can change laws, propose amendments, change the number of justices or jurisdiction; presidents appoint and enforce.
+- The Court depends on others to carry out its rulings, so public respect matters. When presidents appoint new justices, the Court may overturn older cases, which raises debate about its legitimacy.
+> Ruling follows an older case => **stare decisis**
+~ judicial review = power to declare acts unconstitutional
+~ judicial restraint = judges avoid overturning elected branches
+? Federalist 78 calls the judiciary the | least dangerous branch | strongest branch | people's branch | first branch :: No army.
+? Congress can answer a constitutional ruling it dislikes by | proposing an amendment | firing justices | vetoing | appealing :: Article V.
+! Life terms are meant to protect judges from | political pressure | hard work | crime | taxes :: Independence.
+! Overturning laws often in order to bring change is called | judicial activism | restraint | cloture | federalism :: Debate.
+! A writ of certiorari is granted by agreement of ___ justices. | 4 | 5 | 9 | 2 :: Rule of four.
+#
+^ I can explain the bureaucracy.
+- **Who**: 15 Cabinet departments, independent agencies, commissions, government corporations; mostly **merit** civil service (Pendleton Act).
+- **What**: write **regulations**, enforce, settle disputes. **Discretionary** and **rule-making authority** come from Congress.
+- **Iron triangle**: agency, committee, interest group. **Issue networks** are looser.
+- **Oversight**: Congress holds hearings and controls money (**power of the purse**); presidents appoint heads; courts review rules. Congress writes broad laws, so the experts who fill in the details hold real power.
+> EPA sets a limit on lead in water => **rule-making**
+~ bureaucracy = the many offices and workers that carry out laws
+~ iron triangle = close ties among an agency, a committee and interest groups
+? Congress checks agencies mostly by | hearings and budgets | vetoes | pardons | elections of staff :: Oversight.
+? Civil service workers are hired by | merit | party loyalty | election | lottery :: Exam.
+! Bureaucratic discretion means that agencies can | decide how to carry out vague laws | ignore all laws | tax freely | declare war :: Interpret.
+! Which is one side of an iron triangle? | A congressional committee | The Supreme Court | A foreign state | The voters :: Three.
+! A president's best direct control of an agency is | choosing its leader | writing its budget alone | firing all staff | closing courts :: Appoint.
+@ap AP US Government and Politics > Unit 3, Civil liberties and civil rights | Freedoms from government, and equal treatment by it.
+#
+^ I can explain First Amendment cases.
+- **Religion**: ***Engel v. Vitale*** (no school-led prayer: **establishment**); ***Wisconsin v. Yoder*** (Amish may leave school after 8th grade: **free exercise**).
+- **Speech**: ***Schenck v. United States*** (*clear and present danger*); ***Tinker v. Des Moines*** (students' **symbolic speech** protected).
+- **Press**: ***New York Times v. United States***: strong presumption against **prior restraint**.
+- Rights are not absolute: courts balance freedom against order. Government may set neutral limits on **time, place and manner** but not punish a view because it dislikes it.
+> Armbands against war => ***Tinker***
+~ civil liberties = freedoms the government may not take away
+~ prior restraint = stopping something before it is published
+? State-written prayer in class breaks the | establishment clause | free exercise clause | press clause | 10th Amendment :: *Engel*.
+? *Yoder* put religious freedom above | a school attendance law | tax law | speech | the draft :: Amish.
+! The Pentagon Papers case protected | newspapers from being stopped in advance | spies | students | advertisers :: Prior restraint.
+! Schools may limit student expression that | seriously disrupts learning | is unpopular | is about war | uses color :: *Tinker* test.
+! Which law would most likely be upheld? | No loudspeakers in neighborhoods after midnight | No criticism of the mayor | Only approved news | No protest signs :: Neutral.
+#
+^ I can explain the Second and Fourth Amendments.
+- **Second**: ***McDonald v. Chicago*** (2010) applied the right to keep a gun for self-defense at home to the states.
+- **Fourth**: no **unreasonable searches**; **warrant** with probable cause. **Exclusionary rule**: illegal evidence is thrown out.
+- Exceptions: consent, plain view, emergency. New technology: phone records and location need warrants in most cases.
+- **Eighth** bars cruel and unusual punishment. These cases weigh **individual liberty** against **public safety**, a tension the exam likes you to name directly.
+> Search with no warrant, evidence tossed => **exclusionary rule**
+~ probable cause = good reason to believe a crime took place
+~ exclusionary rule = illegally gathered evidence can't be used in court
+? *McDonald* is important for | applying the 2nd Amendment to states | banning guns | ending searches | jury trials :: Incorporation.
+? Police usually need a ___ to search a phone. | warrant | tax form | jury | senator :: *Riley*.
+! Metadata collection after 9/11 raised concern under the ___ Amendment. | Fourth | Second | Tenth | First only :: Privacy.
+! *Plain view* means that police may seize | evidence they can lawfully see | anything at home | only guns | cars :: Exception.
+! The Eighth Amendment is argued in cases on the | death penalty | press | draft | census :: Punishment.
+#
+^ I can explain due process and incorporation.
+- **Selective incorporation**: the **14th Amendment's due process clause** applies most of the Bill of Rights to states, one case at a time.
+- ***Gideon v. Wainwright***: a lawyer for poor defendants. ***Miranda***: rights must be read.
+- **Privacy**: ***Roe v. Wade*** 1973 found a right to abortion; ***Dobbs*** 2022 overturned it and returned the matter to the states.
+- **Procedural** due process asks whether fair steps were followed; **substantive** due process asks whether the law itself takes away a basic liberty.
+> State must give Gideon a lawyer => **6th** through the 14th
+~ selective incorporation = applying the Bill of Rights to states case by case
+~ due process = fair treatment by the law
+? Before incorporation the Bill of Rights limited only | the national government | states | cities | schools :: *Barron*.
+? *Gideon* concerns the right to | an attorney | silence | bail | privacy :: Sixth.
+! Incorporation relies on the | 14th Amendment | 10th | 1st | 5th only :: Due process.
+! The *Miranda* warning protects mainly the | 5th Amendment right not to accuse oneself | 2nd | 3rd | 8th :: Silence.
+! *Dobbs v. Jackson* shows that the Court can | overturn precedent | amend the Constitution | write state laws | ignore cases :: Stare decisis has limits.
+#
+^ I can explain equal protection.
+- **14th Amendment equal protection clause**. ***Brown v. Board*** (1954): segregated schools are unequal by nature, overturning *Plessy*.
+- **King's *Letter from Birmingham Jail***: unjust laws should be broken openly and peacefully; *justice too long delayed is justice denied*.
+- **Scrutiny**: **strict** for race, intermediate for sex, rational basis for most others.
+- **Affirmative action**: long allowed in limited form, but *Students for Fair Admissions v. Harvard* (2023) ended the use of race in most college admissions. The debate is over whether the Constitution must be color-blind.
+> King answers clergy who say *wait* => **Letter from Birmingham Jail**
+~ civil rights = protection from unequal treatment
+~ strict scrutiny = the hardest test a law can face in court
+? *Brown* was decided on the basis of the | equal protection clause | commerce clause | 1st Amendment | 10th Amendment :: 14th.
+? King defended breaking a law only if it is | unjust and done openly and lovingly | costly | old | federal :: Accept penalty.
+! Laws that classify by race must pass | strict scrutiny | rational basis | no test | a vote :: Compelling.
+! *Brown* overturned | *Plessy v. Ferguson* | *Marbury* | *Gideon* | *Schenck* :: 1896.
+! The 2023 admissions ruling limited | race-based affirmative action | scholarships for sport | testing | women's colleges :: SFFA.
+#
+^ I can explain civil rights laws.
+- **Civil Rights Act of 1964**: no discrimination in jobs and public places. **Title IX** 1972: sex equality in schools with federal funds. **Voting Rights Act of 1965**: ended literacy tests, federal review.
+- **ADA** 1990 for disabled people. ***Obergefell*** 2015: same-sex marriage.
+- Movements press all branches: NAACP in court, NOW, marches, Congress.
+- The government has both **protected** and **limited** minority rights. *Shelby County v. Holder* (2013) ended advance federal review of voting changes in certain states, and states have passed new voting rules since.
+> Equal sports funding for girls => **Title IX**
+~ Title IX = law against sex discrimination in education
+~ Voting Rights Act = 1965 law protecting minority voters
+? The Civil Rights Act of 1964 rests largely on Congress's power over | commerce | war | coins | patents :: *Heart of Atlanta*.
+? *Shelby County* weakened the | Voting Rights Act | ADA | Title IX | Equal Pay Act :: Preclearance.
+! Which movement won Title IX? | Women's rights | Pro-gun | Temperance | Farm workers :: 1972.
+! Congress answers a social movement chiefly by | passing laws | hearing appeals | issuing pardons | picketing :: Policy.
+! The amendment that gave women the vote is the | 19th | 15th | 24th | 26th :: 1920.
+@ap AP US Government and Politics > Unit 4, Ideologies and beliefs | Where opinions come from and how they become policy.
+#
+^ I can explain political socialization.
+- **Core values**: **individualism**, **equality of opportunity**, **free enterprise**, **rule of law**, limited government. People share them but read them differently.
+- **Socialization**: **family** first, then schools, peers, media, religion, civic groups. 
+- **Generational effects** (events when young) vs. **life-cycle effects** (change with age).
+- Globalization has carried U.S. values abroad and brought other views in. To tell the two effects apart, ask whether a whole age group keeps a view for life or whether people shift as they grow older.
+> Raised in the Depression, trusts government for life => **generational** effect
+~ political socialization = the way people form political beliefs
+~ rule of law = everyone, even leaders, must follow the law
+? The strongest early influence on party choice is usually | family | news | employers | courts :: Home.
+? Caring more about Medicare as one ages is a | life-cycle effect | generational effect | poll error | party rule :: Stage.
+! *People should succeed by their own effort* expresses | individualism | equality of result | rule of law | pluralism :: Value.
+! 9/11's effect on people who were teens then is | generational | life-cycle | random | regional only :: Shared event.
+! Free enterprise means | markets with little government control | free goods | state shops | no money :: Economy.
+#
+^ I can judge public opinion polls.
+- **Types**: benchmark, tracking, entrance and **exit polls**, **focus groups**.
+- **Good poll**: **random sample**, neutral wording, large enough, reports **margin of error** (about ±3 with 1,000 people).
+- **Problems**: leading questions, low response, **bandwagon effect**, people hiding true views.
+- If two candidates are closer together than the margin allows, the race is too close to call. A large sample that is not random is worse than a small one that is.
+> 48% vs. 46%, margin ±3 => **statistical tie**
+~ margin of error = how far the poll may be from the true value
+~ exit poll = asking people how they voted as they leave
+? The best way to get a fair sample is | random selection | volunteers online | asking friends | larger numbers only :: Equal chance.
+? A poll asking *Do you support wasteful spending?* suffers from | biased wording | small sample | margin | timing :: Loaded.
+! Polls taken daily during a campaign are | tracking polls | benchmark | exit | focus groups :: Trend.
+! The bandwagon effect happens when people | support whoever seems to be winning | refuse polls | change parties by age | stay home by law :: Leaders.
+! Raising the sample from 500 to 2,000 will | shrink the margin of error | remove all bias | raise the margin | change wording :: Size.
+#
+^ I can compare party ideologies.
+- **Liberals** (mostly Democrats): more government action in the economy, less in private morals. **Conservatives** (mostly Republicans): less in the economy, more support for tradition and order. **Libertarians**: little in either.
+- **Liberty vs. order** and **liberty vs. equality** lie under most disputes.
+- Platforms change over time; many voters hold mixed views.
+- Use careful words: ideology is a set of beliefs, a party is an organization that wants to win. Moderates and independents often decide close elections.
+> Low taxes **and** legal drugs => **libertarian**
+~ ideology = a connected set of political beliefs
+~ party platform = a party's list of positions
+? Support for higher minimum wage and stronger safety net is usually | liberal | conservative | libertarian | anarchist :: Government role.
+? Libertarians would most likely oppose | both business rules and moral laws | free speech | low taxes | private property :: Small.
+! Conservatives generally prefer solving problems through | markets and states | new federal agencies | higher taxes | world bodies :: Local.
+! Party and ideology differ since a party | seeks to win office | is a belief only | never changes | is a law :: Organization.
+! Security cameras in cities raise the balance of | liberty and order | equality and growth | trade and peace | states and courts :: Trade-off.
+#
+^ I can explain economic and social policy.
+- **Fiscal policy**: taxes and spending by Congress and president. **Keynesian**: spend in a slump. **Supply-side**: cut taxes to raise output.
+- **Monetary policy**: the **Federal Reserve** changes interest rates and money supply, independent of elections.
+- **Social policy**: Social Security, Medicare, education, health; liberals favor more federal help, conservatives more private choice.
+- Policy reflects which people take part and who holds office at the time. Ask who decides, who pays and who gains when you explain any policy.
+> Fed raises rates => slows **inflation**
+~ fiscal policy = government taxing and spending
+~ monetary policy = the central bank's control of money and interest
+? Who sets monetary policy? | The Federal Reserve | Congress | Treasury voters | The states :: Independent.
+? In a recession a Keynesian would favor | more government spending | tax rises | spending cuts | higher interest :: Demand.
+! Supply-side economists expect tax cuts to | raise investment and output | end trade | lower supply | raise rates :: Incentive.
+! Raising interest rates tends to | cool the economy | cause a boom | cut unemployment at once | raise spending :: Borrow less.
+! A conservative approach to health care might stress | private insurance and choice | one national plan | higher payroll tax | price limits :: Market.
+@ap AP US Government and Politics > Unit 5, Political participation | Voting, parties, groups, campaigns and news.
+#
+^ I can explain voting rights and turnout.
+- **Amendments**: **15th** race, **17th** senators, **19th** women, **24th** no poll tax, **26th** age 18.
+- **Models**: **rational choice** (self-interest), **retrospective** (past record), **prospective** (promises), **party-line**.
+- **Turnout** higher with age, education, income, presidential years; lowered by registration rules, voter ID laws, weekday voting, weak **political efficacy**.
+- States run elections, so rules on mail ballots, registration and ID differ. Compared with many democracies, U.S. turnout is lower partly because voters must register on their own and vote often.
+> "Am I better off than four years ago?" => **retrospective**
+~ political efficacy = belief that your vote matters
+~ turnout = the share of possible voters who vote
+? The 24th Amendment ended | poll taxes in federal elections | literacy tests | age limits | primaries :: 1964.
+? Voting by promises about the future is ___ voting. | prospective | retrospective | party-line | random :: Ahead.
+! Turnout is usually highest in | presidential elections | midterms | primaries | local races :: Interest.
+! Which group votes at the lowest rate? | 18- to 24-year-olds | retired people | college graduates | the wealthy :: Age.
+! Same-day registration would probably | raise turnout | lower it | end parties | need an amendment :: Fewer steps.
+#
+^ I can explain political parties.
+- **Functions**: pick candidates, raise money, mobilize voters, write platforms, organize government. **Linkage institution**.
+- **Candidate-centered** campaigns and **primaries** weakened party leaders. **Realignment**: lasting shift in who supports a party, after a **critical election** (1932).
+- **Third parties** fail because of **winner-take-all**, single-member districts, ballot rules; big parties adopt their ideas.
+- Data and social media now let parties target voters directly. Remember that structure, not lack of ideas, is what keeps two parties in control.
+> New Deal wins cities, workers, Black voters => **realignment**
+~ linkage institution = a channel connecting people to government
+~ winner-take-all = the candidate with most votes gets everything
+? The biggest barrier to third parties is | single-member, winner-take-all districts | lack of issues | a law against them | the Senate :: No seats for 20%.
+? Direct primaries took power from | party leaders | voters | the Court | the press :: Nomination.
+! When a major party takes up a third party's issue, the third party usually | fades | wins | grows | joins the Court :: Absorbed.
+! Parties, interest groups, elections and media are all | linkage institutions | branches | federal agencies | courts :: Connect.
+! A critical election is one that | reshapes party loyalties for years | has a tie | is held early | the Court decides :: 1932.
+#
+^ I can explain interest groups.
+- **Do**: **lobby**, give information, write bills, file **amicus briefs**, fund campaigns, organize members.
+- **Kinds**: economic, public interest, single-issue, professional. **Free-rider problem**: people gain without joining, so groups offer **selective benefits**.
+- Power comes from money, size, information, access; inequality of resources.
+- Parties try to win offices across many issues; interest groups try to influence policy on a few. Social movements begin more loosely and may later become formal groups.
+> Gets clean air without paying dues => **free rider**
+~ lobbying = trying to influence officials directly
+~ amicus brief = a *friend of the court* paper from an outside group
+? Unlike parties, interest groups do not | run candidates under their own name | raise money | have members | care about laws :: Offices.
+? A magazine and discounts for members are | selective benefits | public goods | bribes | grants :: Join.
+! Lobbyists are most useful to lawmakers as sources of | expert information | votes in Congress | vetoes | court rulings :: Knowledge.
+! The free-rider problem is worst for groups that seek | public goods | licenses for members | trade shows | insurance :: All gain.
+! A small group may beat a large one if its members | care strongly and are well funded | are spread out | never vote | are silent :: Intensity.
+#
+^ I can explain elections and campaigns.
+- **Presidential**: primaries (**open**, **closed**) and **caucuses**, conventions, general election, **Electoral College** 270 of 538, winner-take-all in 48 states: **swing states** get attention.
+- **Congress**: **incumbents** win often: name, money, casework, safe districts. **Midterms** usually hurt the president's party.
+- Campaigns are long, costly, run by professionals, and shaped by social media.
+- A candidate can win the popular vote and lose, as in 2000 and 2016. Supporters say the system protects states and forms clear winners; critics say it makes some votes count for more.
+> Early win in Iowa brings money => **momentum** (front-loading)
+~ incumbent = the person now holding the office
+~ swing state = one that either party could win
+?n How many electoral votes does a state with 11 House members have? | 13 | votes | 0 :: 11 + 2 = 13
+? In a closed primary, voters | must be party members | may choose any party | vote by mail only | meet in groups :: Registered.
+! Incumbents' strongest edge is | name recognition and money | youth | a lottery | court help :: Access.
+! Candidates visit swing states most because of | winner-take-all electoral votes | good weather | a law | higher population always :: Strategy.
+! In midterm elections the president's party usually | loses House seats | gains many | wins the Senate | is banned :: Pattern.
+#
+^ I can explain campaign finance and media.
+- **BCRA** (2002) limited soft money and ads. ***Citizens United v. FEC*** (2010): independent political spending by corporations and unions is protected speech → **super PACs**. **Dark money** hides donors.
+- **PACs** may give limited sums directly; super PACs may not coordinate.
+- **Media roles**: **gatekeeper** (what is news), **scorekeeper** (who is ahead), **watchdog**.
+- **Horse-race** coverage, narrow news aimed at one side, and social media can deepen polarization and spread false claims, so citizens must judge sources for themselves.
+> Unlimited ads, no contact with candidate => **super PAC**
+~ super PAC = a group that may raise and spend without limit, but not with a candidate
+~ horse-race journalism = news about who is winning rather than issues
+? *Citizens United* rested on | the First Amendment | the Tenth | commerce | equal protection :: Speech.
+? A reporter who exposes corruption acts as a | watchdog | scorekeeper | gatekeeper | lobbyist :: Investigate.
+! Deciding which stories to run is | gatekeeping | scorekeeping | framing polls | lobbying :: Agenda.
+! Supporters of spending limits worry most about | unequal influence and corruption | low turnout only | short campaigns | too few ads :: Money.
+! A regular PAC differs from a super PAC in that it | can give limited money to candidates | has no limits | can't be reported | is run by the state :: Direct.
+@ap AP Comparative Government and Politics > Unit 1, Political systems and regimes | Six countries compared: China, Iran, Mexico, Nigeria, Russia and the United Kingdom.
+#
+^ I can tell states, nations and regimes apart.
+- **State**: permanent institutions with **sovereignty** over land. **Nation**: people with a shared identity. **Government**: those now in office. **Regime**: the basic rules of the system.
+- **Regime change** alters the rules (Iran 1979; Mexico's democratization by 2000); change of **government** only replaces people.
+- **Data**: quantitative and qualitative; **empirical** vs. **normative** statements; correlation is not cause.
+- The six course countries are chosen to contrast: the UK is a democracy; Mexico and Nigeria became democratic with weaknesses; Russia, Iran and China are authoritarian in different ways.
+> Shah falls, clerics write new constitution => **regime change**
+~ sovereignty = supreme authority within a territory
+~ regime = the fundamental rules of a political system
+? A UK election that replaces the prime minister is a change of | government | regime | state | nation :: Rules stay.
+? *Countries should be democratic* is a ___ statement. | normative | empirical | causal | statistical :: Value.
+! The Igbo in Nigeria are best called a | nation or ethnic group | state | regime | government :: Identity.
+! Which is a quantitative measure? | GDP per person | An interview | A speech | A novel :: Number.
+! Mexico in 2000 is often cited for | a peaceful turnover after decades of one-party rule | a coup | a new religion | joining the EU :: PRI loses.
+#
+^ I can compare democracy and authoritarianism.
+- **Democracy**: fair elections, competing parties, civil liberties, rule of law, transparent government: **UK**; **Mexico, Nigeria** with flaws.
+- **Authoritarian types**: **illiberal/hybrid** (Russia), **one-party** (China), **theocracy** (Iran), military (Nigeria's past), **totalitarian**.
+- **Rule of law** (law binds rulers) vs. **rule by law** (rulers use law as a tool).
+- Do not judge by elections alone, since all six countries hold them. Ask whether opponents can really win, whether courts are independent, and whether citizens can speak and organize without fear.
+> Vote held, rivals jailed, press controlled => **illiberal** regime
+~ illiberal democracy = elections without real freedoms
+~ theocracy = rule in the name of religion
+? Which best shows rule *by* law? | Courts punishing critics under vague security laws | A court ruling against a president | A free press | A fair vote count :: Tool.
+? Iran combines elected offices with | unelected religious authority | a monarchy | one communist party | military rule only :: Supreme Leader.
+! China is best described as | a one-party authoritarian state | a theocracy | a democracy | a military regime :: CCP.
+! A sign of consolidated democracy is | losers accept election results | one party always wins | army courts | state media only :: Norms.
+! Transparency means that | citizens can see what government does | glass buildings | no taxes | secret votes in parliament :: Openness.
+#
+^ I can explain sources of power.
+- **Sources**: constitution, religion, military, party, popular support, tradition. **China**: party and its army. **Iran**: clergy and **Revolutionary Guard**. **UK**: unwritten constitution, common law, Parliament.
+- **Nigeria**: 1999 constitution after military rule. **Russia**: 1993 constitution, strong president; changes in 2020 let Putin stay. **Mexico**: 1917 constitution.
+- **Coercion** vs. **consent**.
+- **Change** may come by reform, revolution or coup. A **coup** replaces leaders by force with a small group, while a **revolution** involves many people and overturns the whole order.
+> Army officers seize the palace at night => **coup d'état**
+~ coup d'état = sudden seizure of power by a small group
+~ revolution = mass uprising that overturns the system
+? The UK's constitution is unusual as it | is not in a single document | is religious | was written in 1993 | bans courts :: Laws, customs.
+? In China the army answers first to the | Communist Party | president alone | courts | voters :: Party army.
+! Iran's 1979 change is called a revolution because | broad crowds overturned the whole system | a few officers acted | votes decided | Britain left :: Mass.
+! Nigeria was often ruled before 1999 by | the military | clergy | a king | Britain :: Coups.
+! Power that rests on fear of punishment is based on | coercion | consent | tradition | charisma :: Force.
+#
+^ I can compare federal and unitary systems.
+- **Federal**: power constitutionally shared: **Mexico, Nigeria, Russia** (weak in practice). **Unitary**: center holds power: **China, Iran, UK**.
+- **Devolution** in the UK: Scotland, Wales and Northern Ireland have assemblies, but Parliament could take back powers.
+- Reasons: ethnic variety, size, history. Nigeria's **federal character** principle spreads jobs among regions.
+- Federalism can calm divisions by giving groups some control, yet it can also deepen regional identity or let resources be shared unfairly. Unitary systems act quickly but may ignore local needs.
+> Scottish Parliament set up in 1999 => **devolution**
+~ unitary system = one where the center holds final power
+~ devolution = passing some powers down to regions
+? Which pair are both federal? | Mexico and Nigeria | China and Iran | UK and Iran | China and Nigeria :: Constitution.
+? Russia's federalism is weak because | the center has taken control of regions | regions print money | it has none in law | states can leave :: *Asymmetric*.
+! Devolved powers in the UK can in law be | changed by Parliament | never changed | set by the EU | given by courts :: Unitary.
+! Nigeria's federal system was built mainly to manage | ethnic and religious division | small size | cold weather | sea trade :: Hausa, Yoruba, Igbo.
+! An advantage of unitary government is | uniform and quick policy | local control | more parties | weaker center :: Speed.
+#
+^ I can explain legitimacy and stability.
+- **Legitimacy**: people accept the right to rule. **Sources**: elections, constitution, **economic growth** (China), religion (Iran), nationalism (Russia), tradition (UK).
+- **Weakened by** corruption, fraud, poor services, inflation, violence (**Boko Haram**, drug cartels, Chechnya).
+- **Stability tools**: reform, repression, co-opting rivals, anti-corruption campaigns.
+- Power without legitimacy is expensive, because rulers must watch and punish constantly. So even authoritarian leaders hold elections and praise tradition in order to look rightful.
+> Growth slows, protests rise in China => loss of **performance** legitimacy
+~ legitimacy = the belief that a government has the right to rule
+~ co-optation = winning over rivals with jobs or benefits
+? Iran's leaders base their legitimacy mainly on | religious authority | economic success | a royal family | British law :: Clergy.
+? Election fraud harms a government mostly by | lowering its legitimacy | raising taxes | adding parties | changing maps :: Trust.
+! Boko Haram is a threat to stability in | Nigeria | Mexico | China | Russia :: North.
+! Giving opposition leaders cabinet posts is | co-optation | devolution | a coup | federalism :: Absorb.
+! The Chinese party's legitimacy since 1978 has depended greatly on | rising incomes | free elections | religion | monarchy :: Reform era.
+@ap AP Comparative Government and Politics > Unit 2, Political institutions | Who leads, who makes law and who judges.
+#
+^ I can compare parliamentary and presidential systems.
+- **Parliamentary (UK)**: legislature chooses the prime minister; **fusion** of powers; may fall by **vote of no confidence**.
+- **Presidential (Mexico, Nigeria)**: president elected separately, fixed term, **separation** of powers, impeachment. **Semi-presidential (Russia)**: president plus prime minister.
+- Iran and China do not fit these types neatly.
+- Parliamentary systems pass laws easily because the leader has a majority, but checks are weaker. Presidential systems have more checks but may face gridlock when parties split control.
+> Prime minister loses a confidence vote => must **resign or call election**
+~ vote of no confidence = parliament removes the government by majority
+~ semi-presidential = having both a strong elected president and a prime minister
+? The UK prime minister is chosen as | leader of the majority in the Commons | by direct national vote | by the monarch freely | by judges :: Fusion.
+? Gridlock is more likely in | presidential systems with divided government | the UK | one-party states | theocracies :: Separate.
+! Russia is called semi-presidential since it has | a president and a prime minister | two parliaments of equal power | a king | no executive :: Dual.
+! Mexico's president serves | one six-year term | two four-year terms | for life | five years twice :: *Sexenio*.
+! The way to remove a Nigerian president before the term ends is | impeachment | no confidence | a royal order | referendum yearly :: Legislature.
+#
+^ I can compare executives.
+- **Head of state** vs. **head of government**: UK king and prime minister; Russia president and prime minister; Mexico and Nigeria one person for both.
+- **Iran**: the **Supreme Leader** controls army, courts and media; president runs daily affairs. **China**: the president is also party **general secretary** and head of the military commission; term limits ended 2018.
+- **Term limits** guard against personal rule but may weaken long-term plans.
+- Always look past the title and ask who controls the army, budget and appointments. In Iran and China real power flows from religious or party office rather than from the presidency.
+> Appoints judges, commands the army, serves for life => Iran's **Supreme Leader**
+~ head of state = the symbol and formal representative of the country
+~ head of government = the person who runs policy
+? In the UK the head of state is the | monarch | prime minister | speaker | chief justice :: Ceremonial.
+? Xi Jinping's strongest post is | general secretary of the party | president | mayor | premier :: Party first.
+! In 2018 China removed | presidential term limits | its constitution | its army | elections of mayors :: Two terms.
+! In which country can the elected president be overruled by a cleric? | Iran | Mexico | Nigeria | Russia :: Supreme Leader.
+! Term limits are defended because they | prevent personal dictatorship | cost less | raise turnout | make experts :: Rotate.
+#
+^ I can compare legislatures.
+- **Bicameral**: UK (Commons strong, **Lords** only delay), Mexico (Chamber, Senate), Nigeria (House, Senate), Russia (**Duma**, Federation Council). **Unicameral**: Iran's **Majles**, China's **National People's Congress**.
+- **Iran**: **Guardian Council** checks bills and candidates; **Expediency Council** settles disputes. **China**: Standing Committee acts; full body mostly approves.
+- Independence ranges from strong (UK Commons question time) to weak (Russia, China).
+- A legislature that never defeats a proposal still has uses for rulers: it gives a look of consent, lets groups share benefits and warns leaders of discontent.
+> Bars most reform candidates before the vote => **Guardian Council**
+~ Majles = Iran's elected parliament
+~ House of Lords = the UK's appointed upper house
+? The House of Lords can | delay but not finally stop most bills | veto all laws | choose the king | remove judges :: One year.
+? China's National People's Congress is best described as | formally supreme but controlled by the party | fully independent | elected directly | a court :: Approves.
+! Which legislature has one chamber? | Iran's | Nigeria's | Mexico's | Russia's :: Majles.
+! Laws of the Majles must agree with Islam as judged by the | Guardian Council | president | army | Duma :: Review.
+! Prime Minister's Questions is a form of | legislative oversight | judicial review | devolution | election :: Accountability.
+#
+^ I can compare judiciaries.
+- **UK**: common law; Supreme Court cannot strike down acts of Parliament (**parliamentary sovereignty**). **Mexico, Nigeria**: judicial review, weakened by corruption; Mexico began electing judges in 2025.
+- **Russia, China**: courts follow political leaders. **Iran**: **sharia**; judges are clerics; northern **Nigeria** has sharia courts too.
+- **Independence** depends on how judges are chosen, term length, pay and removal.
+- Independent courts protect rights and also help the economy, since investors trust contracts. If judges can be punished for a ruling, judicial review exists only on paper.
+> Rival arrested just before the vote on old charges => courts **not independent**
+~ common law = law built from past court decisions
+~ sharia = law based on Islamic teaching
+? The UK Supreme Court cannot | overturn an act of Parliament | hear appeals | interpret laws | review ministers :: Sovereignty.
+? Which has a legal system based on Islamic law nationwide? | Iran | Russia | Mexico | China :: Theocracy.
+! Judicial independence is strengthened by | secure terms for judges | judges chosen by party for one year | secret trials | army courts :: Protection.
+! China's courts can best be described as | an arm of the party-state | equal to parliament | supreme | religious :: Rule by law.
+! Sharia courts operate beside other courts in | northern Nigeria | Scotland | Siberia | Mexico City :: Federal.
+@ap AP Comparative Government and Politics > Unit 3, Political culture and participation | How citizens think, join in and divide.
+#
+^ I can explain civil society.
+- **Civil society**: voluntary groups outside the state: charities, religious bodies, unions, news groups. They voice needs, watch leaders and train citizens.
+- **Strong**: UK, growing in Mexico and Nigeria. **Restricted**: Russia (**foreign agent** laws), China (must register, no foreign control), Iran.
+- **Media freedom** varies in the same way; China's **Great Firewall**.
+- Not every group is political or good, but the more a state fears independent groups, the more it limits money, registration and meetings. NGOs are often a first target when a regime hardens.
+> NGO labeled *foreign agent* => **Russia**
+~ civil society = groups independent of the government
+~ NGO = nongovernmental organization
+? Civil society helps democracy by | holding government to account | replacing courts | choosing the army | printing money :: Watch.
+? The Great Firewall limits | internet access in China | trade with Mexico | migration to the UK | oil in Nigeria :: Censorship.
+! Which would not be part of civil society? | The tax office | A human rights group | A village choir | A labor union :: State.
+! Authoritarian states allow some NGOs because they | provide services | criticize leaders | win elections | control the army :: Useful.
+! Journalists are often killed for reporting on cartels in | Mexico | the UK | China | Iran :: Danger.
+#
+^ I can explain political culture and ideology.
+- **Political culture**: shared beliefs about politics, shaped by history, religion and geography. **Socialization**: family, school, media, party.
+- **Ideologies**: individualism, neoliberalism, communism, socialism, fascism, **populism**.
+- **China**: patriotic education, Confucian order. **Russia**: strong leader, suspicion of the West. **Iran**: Shi'a identity. **UK**: tolerance, rule of law, class.
+- **Populism** claims to speak for ordinary people against corrupt elites and may come from left or right. **Post-materialism** grows when richer societies care more about environment and rights than income.
+> *The people* against *the elite* => **populism**
+~ political culture = widely shared attitudes about government
+~ post-materialism = valuing self-expression and quality of life over wealth
+? Neoliberalism supports | free markets and less state control | state farms | religious rule | tariffs :: Market.
+? Schools in China teach patriotism as a form of | political socialization | devolution | pluralism | federalism :: Values.
+! Which value would a post-materialist put first? | Clean environment | Higher pay | Cheap food | Strong army :: Quality.
+! Fascism puts above all the | nation and its leader | individual | working class of the world | market :: Extreme.
+! Political culture tends to change | slowly over generations | daily | only by law | never :: Deep.
+#
+^ I can compare participation.
+- **Formal**: voting, **referendums** (Brexit 2016; Russia 2020), party membership. **Informal**: protest, social media, petition. **Forced or guided** participation in authoritarian states.
+- **Protest**: Iran 2022 (*Woman, Life, Freedom*), Russia 2011 and 2022, Nigeria **#EndSARS** 2020, China's 2022 lockdown protests.
+- Citizens weigh cost: arrest is likelier in Russia, China, Iran.
+- Authoritarian rulers want participation that shows support and prevent the kind that makes demands. In democracies the same act, such as a march, is a normal way to influence policy.
+> UK citizens vote directly on leaving the EU => **referendum**
+~ referendum = a direct vote by the people on one question
+~ political efficacy = belief that taking part can make a difference
+? #EndSARS was a protest against | police brutality in Nigeria | Brexit | Chinese censorship | Mexican cartels :: 2020.
+? Authoritarian governments hold elections largely to | gain legitimacy and information | lose power | please foreign courts | save money :: Show.
+! Protests in Iran in 2022 began after | a woman died in morality police custody | an oil spill | a lost match | a coup :: Mahsa Amini.
+! Which is informal participation? | A street march | Voting | Joining parliament | Jury service :: Outside.
+! Turnout may be high in an authoritarian state because of | pressure to vote | real choice | trust in rivals | high efficacy :: Mobilized.
+#
+^ I can explain rights and cleavages.
+- **Cleavages**: ethnic (Nigeria: Hausa-Fulani, Yoruba, Igbo), religious (Nigeria north/south; Iran minorities), regional (Mexico, UK), class (UK). **China**: Han and **Uyghurs**, Tibetans. **Russia**: Chechens.
+- **Cross-cutting** divisions soften conflict; **coinciding** ones deepen it.
+- **Civil rights**: women's dress in Iran; LGBTQ limits in Russia, Nigeria, Iran; Mexico and UK quotas or equal laws.
+- States respond with autonomy, power-sharing, quotas or force. Recognizing groups can calm them, but it may also harden identity, so weigh short-term peace against long-term unity.
+> Region + religion + ethnicity line up in Nigeria => **coinciding** cleavages
+~ cleavage = a lasting division in society
+~ gender quota = rule that parties name a share of women
+? Cross-cutting cleavages usually | lower conflict | raise it | end voting | create new states :: Shared ties.
+? Mass detention of Uyghurs has taken place in | Xinjiang, China | Scotland | Chechnya | Oaxaca :: West China.
+! Mexico raised the number of women in its legislature by | gender parity rules for candidates | court order in 1917 | a referendum on Brexit | sharia :: Near 50%.
+! Chechnya fought for independence from | Russia | Iran | China | Nigeria :: 1990s.
+! Scottish nationalism in the UK is an example of a ___ cleavage. | regional | religious only | gender | age :: Territory.
+@ap AP Comparative Government and Politics > Unit 4, Parties, elections and citizen groups | Rules decide who wins, and groups decide what they want.
+#
+^ I can compare electoral systems.
+- **First past the post** (UK, Nigeria's legislature): one winner per district; two large parties, strong local link. **Proportional representation**: seats match votes; many parties. **Mixed**: Mexico, Russia.
+- **Presidents**: Mexico plurality; Russia majority with runoff; Iran majority with runoff; Nigeria needs a plurality **and 25% in two thirds of states**.
+- **China**: only local direct elections. Election bodies: Mexico's INE, Nigeria's INEC, Iran's Guardian Council.
+- To see the effect, imagine a party with 15 percent everywhere: under proportional rules it wins about 15 percent of seats, but under first past the post it may win none.
+> 25% in ⅔ of states required => forces **national** appeal in Nigeria
+~ proportional representation = seats given by share of votes
+~ runoff = second vote between the top two
+? First past the post tends to produce | two main parties | many small parties | one-party states | coalitions always :: Duverger.
+?n Under pure proportional rules a party with 20% of votes wins how many of 200 seats? | 40 | seats | 0 :: 200 × 0.2 = 40
+! Nigeria's rule for electing a president aims to | prevent purely regional winners | cut costs | help the army | end parties :: Spread.
+! Mexico's lower house is chosen by | a mix of districts and lists | lists only | districts only | governors :: 300 + 200.
+! In Iran candidates must be approved by | the Guardian Council | the Majles | the UN | voters by petition :: Vetting.
+#
+^ I can compare party systems.
+- **UK**: Labour, Conservatives; smaller Liberal Democrats, **SNP**, Reform UK. **Mexico**: PRI ruled 1929–2000; now **Morena**, PAN. **Nigeria**: APC, PDP.
+- **Russia**: **United Russia** dominates. **China**: Communist Party only (small loyal parties exist). **Iran**: loose factions, reformists and hard-liners.
+- **One-party, dominant-party, two-party, multiparty**.
+- Dominant parties win by using state money, media control, favors and rules about who may run. Losing power without violence, as the PRI did, is a key test of democratic change.
+> 71 years in office until 2000 => **PRI**
+~ dominant party system = many parties exist but one always wins
+~ patron-client relationship = favors given in return for support
+? Russia is best called a ___ system. | dominant-party | two-party | no-party | pure one-party :: United Russia.
+? The SNP is an example of a | regional party | religious party | communist party | military party :: Scotland.
+! Giving jobs or food for votes is | clientelism | pluralism | devolution | federalism :: Patronage.
+! Parties in Iran are | weak and change often | two strong ones | banned by the UN | led by the king :: Factions.
+! Mexico's PRI kept power partly through | patronage and control of elections | foreign armies | sharia | royal support :: Corporatist.
+#
+^ I can explain social movements.
+- **Social movement**: many people pressing for change, often outside formal channels: LGBTQ and environmental groups, Niger Delta (**MEND**), **Zapatistas** in Chiapas, Iran's **Green Movement** 2009.
+- **Tools**: marches, strikes, social media. **State response**: concede, ignore, repress.
+- **Grassroots** starts from below; **astroturf** pretends to.
+- Compare movements with interest groups: movements are broad and loose, groups have staff and narrow aims. A movement succeeds more often when leaders of the state are divided.
+> NAFTA begins, rebels rise in Chiapas => **Zapatistas**
+~ social movement = a large, loosely organized push for change
+~ grassroots = coming from ordinary people
+? The Green Movement of 2009 protested | a disputed presidential election in Iran | pollution in China | Brexit | oil spills only :: Where is my vote?
+? MEND demanded a fairer share of | oil wealth | water | votes in the UN | school places :: Niger Delta.
+! Social media helps movements by | lowering the cost of organizing | ending police | writing laws | choosing winners :: Speed.
+! The Zapatistas stood for the rights of | Indigenous people in southern Mexico | landlords | soldiers | bankers :: 1994.
+! An authoritarian state's usual answer to a movement demanding elections is | arrests and censorship | a referendum | funding | silence always :: Repress.
+#
+^ I can compare pluralism and corporatism.
+- **Pluralist** (UK, more recently Mexico, Nigeria): many groups compete freely for influence. **Corporatist**: state recognizes a few official groups (Mexico under PRI; China's official union; Russia's oligarch ties).
+- **State corporatism** (control from above) vs. **neo-corporatism** (bargaining in some democracies).
+- Interest groups give information and money; may be unequal.
+- Moving from corporatism to pluralism is one sign of democratization, because groups no longer need the state's permission to speak for their members.
+> One legal trade union run by the party => **corporatism**
+~ pluralism = many independent groups compete
+~ corporatism = the state picks which groups may speak
+? In a pluralist system groups are | independent and compete | run by the state | illegal | religious only :: Free.
+? The PRI kept workers and farmers loyal through | official organizations tied to the party | free unions | courts | sharia :: Sectors.
+! China's All-China Federation of Trade Unions is | controlled by the Communist Party | an independent union | a party rival | foreign :: Official.
+! A criticism of pluralism is that | wealthy groups have more influence | no groups exist | the state picks groups | it bans lobbying :: Unequal.
+! Movement from state corporatism to pluralism in Mexico went along with | democratization | a coup | leaving NAFTA | sharia :: 1990s–2000.
+@ap AP Comparative Government and Politics > Unit 5, Economic and political change | Markets, welfare, people and resources reshape politics.
+#
+^ I can explain globalization.
+- **Globalization**: tighter links of trade, money, people and ideas; **multinational corporations**; **WTO, IMF, World Bank, EU, ECOWAS, OPEC, USMCA**.
+- **Effects**: growth and jobs, but inequality, cultural worry, loss of control. **Backlash**: Brexit, nationalism, censorship.
+- **IMF loans** come with **structural adjustment**: cut spending, privatize, open trade.
+- States respond differently: China joined world trade while controlling information; Iran and Russia face **sanctions** and seek other partners. Ask who gains and who loses inside each country.
+> Loan with rules to cut subsidies => **structural adjustment**
+~ structural adjustment = market reforms required for international loans
+~ economic sanction = trade or money limits used as pressure
+? Brexit is often explained as a reaction to | loss of sovereignty to the EU | OPEC | the IMF | NATO :: Borders, laws.
+? A state joining the WTO gives up some | control over tariffs | army units | religion | judges :: Rules.
+! ECOWAS is a regional group for | West Africa | Asia | the Gulf | Latin America :: Nigeria.
+! Protests against IMF programs usually follow | cuts in subsidies and jobs | tax gifts | free food | higher wages :: Austerity.
+! Sanctions on Iran mainly limit its | oil sales and banking | elections | schools | rainfall :: Pressure.
+#
+^ I can explain economic liberalization.
+- **Liberalization**: private property, fewer controls, open trade. **China**: Deng's reforms 1978, **special economic zones**, state firms still key. **Russia**: **shock therapy** 1990s → **oligarchs**; later state control of energy. **Mexico**: from import substitution to NAFTA. **UK**: Thatcher.
+- **Rentier states**: Nigeria, Iran, Russia live on oil: **resource curse**: corruption, weak taxes, price shocks.
+- **Command vs. market** economy.
+- Economic freedom does not always bring political freedom: China is the best counterexample. Growth can create a middle class that asks for rights or one that is content to leave politics alone.
+> Oil income replaces taxes => rulers need citizens **less**
+~ rentier state = one that gets much income from selling natural resources
+~ special economic zone = an area with freer business rules
+? Shock therapy in Russia meant | very fast change to markets | slow reform | health policy | war :: 1992.
+? The resource curse suggests that oil wealth often | feeds corruption and weak institutions | builds democracy | ends inequality | raises farming :: Nigeria.
+! China's reform differs from Russia's as it was | gradual and led by the party | sudden | forced by the IMF | democratic :: 1978.
+! Import substitution means | making at home what was once imported | free trade | selling oil | foreign loans :: Mexico to 1980s.
+! Privatization is | selling state firms to private owners | secret voting | taking over firms | closing borders :: Market.
+#
+^ I can compare social policies.
+- **Areas**: health, education, poverty, gender, population. **UK**: NHS, welfare. **Mexico**: cash payments to poor families (*Oportunidades*, *Prospera*). **China**: ended the one-child policy; wider health insurance.
+- **Iran**: strong schooling for women but legal limits. **Nigeria**: uneven services. **Russia**: payments for births.
+- Measures: **HDI**, **Gini index**, GDP per person.
+- Services can buy legitimacy. When governments cut them, as in **austerity**, protests often follow. Compare results as well as laws, since a promise in a constitution may not reach poor regions.
+> Money if children attend school => Mexico's **conditional cash transfer**
+~ Gini index = a measure of income inequality from 0 to 1
+~ conditional cash transfer = payment to families who meet certain duties
+? A higher Gini index means | more inequality | more wealth | better health | more schools :: Gap.
+? China ended its one-child policy mainly over | an aging, shrinking workforce | too few houses | foreign law | religion :: 2016.
+! The UK's National Health Service is paid for mostly by | taxes | private insurance | oil | user fees only :: Universal.
+! The Human Development Index joins income, schooling and | life expectancy | votes | exports | weather :: Three.
+! Austerity means | cutting public spending | raising benefits | printing money | free trade :: Deficit.
+#
+^ I can explain demographic change and resources.
+- **Demographics**: Nigeria **young and growing**; Russia and China **aging and shrinking**; UK and Russia draw migrants; Iran has many graduates without work.
+- **Migration**: rural to urban in China (***hukou*** limits services), Mexico to U.S., **brain drain** from Iran, Nigeria.
+- **Environment and resources**: pollution in China, oil in the Niger Delta.
+- Population shapes policy: young countries need schools and jobs, old ones pensions and workers. If a government fails to meet these needs, pressure for change grows.
+> Migrant workers can't use city schools => ***hukou***
+~ hukou = China's household registration system
+~ brain drain = skilled people leaving a country
+? A large youth population without jobs most often brings | political unrest | higher pensions | labor shortage | lower crime :: Demand.
+? Low birth rates in Russia worry leaders because of | fewer workers and soldiers | crowded schools | too much oil | more migrants leaving cities :: Decline.
+! Oil spills have caused conflict in the | Niger Delta | Scottish Highlands | Gobi | Yucatán :: Shell.
+! China's cities grew chiefly from | rural people moving in | births in cities | tourists | foreign migration :: Factories.
+! Which policy suits an aging country? | Raising the retirement age | Building many primary schools | Limiting births | Closing hospitals :: Workforce.
+@ap AP Human Geography > Unit 1, Thinking geographically | The tools and ideas geographers use to study people and places.
+#
+^ I can read maps and judge projections.
+. Every flat map distorts a round Earth. Turn on the lines and look at how the grid curves. | {"params":{},"layers":{"lines":true}}
+- **Reference maps** show places; **thematic maps** show data: **choropleth** (shaded areas), **dot density**, **graduated symbol**, **isoline**, **cartogram**.
+- **Projections** distort shape, area, distance or direction. **Mercator**: true direction, high latitudes far too large. **Gall-Peters**: true area. **Robinson**: compromise.
+- **Absolute** location (coordinates) vs. **relative** location.
+- Every map leaves things out, so ask who made it and why. A choropleth can mislead because it suggests that the whole area is alike, and changing the categories changes the message.
+> Greenland looks as large as Africa => **Mercator**
+~ choropleth map = one that shades areas by value
+~ projection = a way of showing the round Earth on a flat map
+? To show population by making countries larger or smaller, use a | cartogram | choropleth | isoline map | reference map :: Size = data.
+? Lines joining places of equal temperature make an | isoline map | dot map | cartogram | street map :: Iso = equal.
+! Sailors favored the Mercator projection for its | true directions | true areas | round shape | color :: Compass.
+! A weakness of dot density maps is that dots | may not mark exact places | show no pattern | need color | are always wrong :: Average.
+! *Ten minutes from the airport* is a ___ location. | relative | absolute | mathematical | polar :: Compared.
+#
+^ I can use geographic data.
+. Satellites see the whole globe. Rotate it as they do. | {"params":{},"layers":{"lines":true}}
+- **GPS** finds position by satellites; **remote sensing** gathers images from above; **GIS** layers data to find patterns.
+- **Quantitative** (census counts) and **qualitative** (interviews, field notes, landscape). 
+- Sources: governments, companies, individuals. Uses: route planning, voting maps, disaster help.
+- Location data can also be misused, for example to track people or target ads. Good researchers ask how data were collected, how old they are, and who was left out of the count.
+> Overlay flood zones, schools, roads => **GIS**
+~ GIS = computer system that layers and analyzes map data
+~ remote sensing = collecting data from a distance, as by satellite
+? Tracking forest loss over 20 years is best done with | remote sensing | interviews | a paper atlas | a census :: Images.
+? Which is qualitative data? | A resident's description of a street | Average income | Birth rate | Rainfall :: Words.
+! A phone app that guides drivers relies mainly on | GPS | a census | cartograms | Mercator :: Position.
+! Census data can be unreliable for | groups who are hard to count | city streets | rivers | past years only :: Undercount.
+! GIS is most useful for | seeing how several kinds of data relate | measuring heat | taking photos | writing laws :: Layers.
+#
+^ I can use spatial concepts.
+. Think about how far apart places are, and how linked. | {"params":{},"layers":{"lines":true}}
+- **Site** (physical features) and **situation** (relation to others). **Place**, **sense of place**, **placelessness**.
+- **Distance decay**: contact falls with distance; **time-space compression** makes distance matter less.
+- **Environmental determinism** (nature decides) was replaced by **possibilism** (nature offers choices).
+- **Pattern** describes how things are arranged; **density** how many in an area; **flow** how things move. Use these exact words in free responses, since they carry points.
+> Fewer visits to a store farther away => **distance decay**
+~ time-space compression = places feel closer because of faster links
+~ possibilism = the environment limits but people choose
+? *New Orleans lies near the mouth of a great river system* describes its | situation | site | climate only | scale :: Relative.
+? Dubai growing in a desert supports | possibilism | determinism | distance decay | placelessness :: Technology.
+! Identical fast-food strips in many towns show | placelessness | sense of place | site | density :: No identity.
+! The internet weakens the effect of | distance decay | density | scale | site :: Contact.
+! Environmental determinism is rejected today partly since it | was used to support racism | uses maps | is new | favors cities :: Climate and *character*.
+#
+^ I can use scale.
+. Zoom from the whole planet to one country in your mind. | {"params":{},"layers":{"lines":true}}
+- **Map scale**: **large scale** = small area, much detail; **small scale** = large area, little detail.
+- **Scale of analysis**: global, regional, national, local. The **pattern changes with scale**.
+- A country may look wealthy while some districts are poor.
+- On free-response questions, always state the scale of the data shown and what a finer scale might reveal. Conclusions drawn at one scale may be false at another.
+> National map: low unemployment; county map: some very high => **scale** matters
+~ scale of analysis = the level at which data are grouped
+~ large-scale map = one showing a small area in detail
+? Which map has the largest scale? | A campus map | A world map | A map of Asia | A U.S. map :: Detail.
+? Changing from state data to county data | may show hidden differences | changes facts | makes the map smaller scale | removes error :: Finer.
+!n On a 1 : 50,000 map two towns are 4 cm apart. How many kilometers is that? | 2 | km | 0 :: 4 × 50000 ÷ 100000 = 2
+! Global data on hunger could hide | hungry areas in rich countries | the equator | oceans | time zones :: Averages.
+! Scale of analysis refers to | how data are grouped | the paper size | the legend's color | north :: Level.
+#
+^ I can compare regions.
+. Regions are drawn by people. Where would you draw a line here? | {"params":{},"layers":{"lines":true}}
+- **Formal (uniform)**: shared trait: French-speaking Quebec, corn belt. **Functional (nodal)**: around a center: airport hub, pizza delivery area. **Perceptual (vernacular)**: in people's minds: *the Middle East*, *the South*.
+- Boundaries are often **transitional, contested and overlapping**.
+- Region helps generalize but hides variety.
+- Test yourself by asking: is there one measured trait, a center with links, or only a feeling? The same area can be more than one kind of region at once.
+> Area served by one TV station => **functional**
+~ formal region = area with a common measured trait
+~ perceptual region = area defined by people's ideas
+? A state with one governor and law is a ___ region. | formal | perceptual | functional only | false :: Uniform law.
+? *Dixie* is an example of a | perceptual region | functional | nodal | climate region :: Opinion.
+! A subway system and its stations form a | functional region | perceptual region | formal region | biome :: Node.
+! The edges of perceptual regions are | unclear and argued over | fixed by treaty | rivers | straight :: Vary.
+! The Corn Belt is formal because it | shares a common crop | has a capital | is imagined | has a hub :: Trait.
+@ap AP Human Geography > Unit 2, Population and migration | Where people live, how numbers change and why people move.
+#
+^ I can explain distribution and density.
+- **Clusters**: East Asia, South Asia, Europe, Southeast Asia. People avoid places too dry, cold, wet or high.
+- **Arithmetic density** (people ÷ land), **physiological** (people ÷ arable land), **agricultural** (farmers ÷ arable land).
+- **Carrying capacity**. Effects: services, pollution, political power.
+- High physiological but low arithmetic density, as in Egypt, means that most people crowd onto a little good land. Low agricultural density usually means machines do much of the farm work.
+> Egypt: 100 per km² overall, thousands per km² of farmland => **physiological** density
+~ arable land = land that can be farmed
+~ physiological density = people per unit of arable land
+?n A country has 6,000,000 people, 30,000 km² of land and 5,000 km² arable. What is its physiological density per km²? | 1200 | people | 0 :: 6000000 ÷ 5000 = 1200
+?n What is its arithmetic density per km²? | 200 | people | 0 :: 6000000 ÷ 30000 = 200
+! A high agricultural density suggests | many farmers and little machinery | large farms | few people | cities :: Labor.
+! Most people on Earth live | at low elevation near water | on mountains | in deserts | near the poles :: Ecumene.
+! Which is a physical factor in where people live? | Climate | Jobs | Government | Religion :: Nature.
+#
+^ I can read population pyramids.
+- **Shape**: wide base = fast growth; column = stable; narrow base = shrinking. Bulges show baby booms; dents show war or migration.
+- **Dependency ratio**: people under 15 and over 64 compared with workers. **Sex ratio**.
+- Gulf states: many working-age male migrants. College towns: bulge at 18–22.
+- Use the pyramid to predict needs: a wide base calls for schools and later jobs; a wide top calls for pensions and health care. Always explain the reason for any odd bulge.
+> Large male bulge at 25–50 => **labor migrants**, Qatar
+~ dependency ratio = dependents compared with workers
+~ population pyramid = a graph of ages and sexes
+? A pyramid with a very wide base belongs to a country like | Niger | Japan | Germany | Italy :: High births.
+? A country with many elderly people will need more | pensions and health care | primary schools | maternity wards | playgrounds :: Aging.
+!n A country has 20 million under 15, 10 million over 64, and 60 million between. How many dependents are there per 100 workers? | 50 |  | 0 :: (20 + 10) ÷ 60 × 100 = 50
+! Missing men aged 40 to 60 may be due to | a past war | birth control | tourism | farming :: Dent.
+! Column-shaped pyramids show ___ growth. | slow or zero | rapid | exponential | no births :: Stable.
+#
+^ I can use the demographic transition model.
+- **Stage 1** high births and deaths; **2** deaths fall, fast growth; **3** births fall; **4** both low; **5** births below deaths.
+- **CBR, CDR, TFR** (replacement about 2.1), **IMR**, **doubling time** = 70 ÷ rate. **NIR** = (CBR − CDR) ÷ 10.
+- **Epidemiological transition**: from infection and famine to long-term diseases, with possible return of infections.
+- The model came from Europe's history, so it may not fit all countries. Medicine reached many places quickly, so their death rates fell much faster than Europe's did.
+> CBR 40, CDR 10 => stage **2**, NIR **3%**
+~ total fertility rate = average number of children per woman
+~ natural increase rate = growth from births minus deaths, as a percent
+?n CBR is 28 and CDR is 8 per 1,000. What is the natural increase rate in percent? | 2 | % | 0 :: (28 − 8) ÷ 10 = 2
+?n At 2% growth, how many years does it take to double? | 35 | years | 0 :: 70 ÷ 2 = 35
+! Population grows fastest in stage | 2 | 1 | 4 | 5 :: Gap.
+! A country with TFR 1.3 and falling numbers is in stage | 5 | 2 | 3 | 1 :: Decline.
+! Heart disease and cancer are the main causes of death in | later stages | stage 1 | stage 2 | no stage :: Long lives.
+#
+^ I can explain Malthus and population policy.
+- **Malthus** 1798: people grow geometrically, food arithmetically → famine. **Neo-Malthusians** point to resources; critics (**Boserup**) say need drives invention.
+- **Pro-natalist**: France, Sweden: paid leave, cash. **Anti-natalist**: China's one-child, family planning in India, Iran.
+- **Fertility falls** with women's education, jobs, contraception, city life. Aging: more dependents.
+- Malthus missed the farm machines, fertilizer and trade that raised food supply. A strong answer gives both sides and then uses an example from a real country.
+> Payment for a third child => **pro-natalist**
+~ anti-natalist policy = one meant to lower births
+~ neo-Malthusian = one who believes growth will use up resources
+? Malthus was wrong so far mainly because of | farm technology | fewer births at once | war | less food :: Output.
+? China's one-child policy led to | an aging population and more boys than girls | rapid growth | higher fertility | more farmland :: Effects.
+! The strongest long-term factor lowering births is | education for women | fines | war | cold climate :: Choice.
+! Boserup believed that population growth | leads farmers to produce more | always brings famine | ends trade | lowers skill :: Intensify.
+! Which country would most likely adopt a pro-natalist policy? | Japan | Nigeria | Niger | Uganda :: Low TFR.
+#
+^ I can explain migration.
+- **Push** and **pull** factors: economic, political, environmental, cultural. **Intervening obstacle** and **opportunity**. **Forced** (refugees, asylum seekers, IDPs, slavery) vs. **voluntary** (chain, step, guest worker, transhumance, internal).
+- **Ravenstein**: most move short distances, in steps, toward cities. **Gravity model**.
+- **Effects**: **remittances**, brain drain, new cultures, tension; quotas and visas.
+- A **refugee** has crossed a border in fear; an **internally displaced person** has not. Always say whether an effect is felt in the place left or the place entered.
+> Cousin helps family join them => **chain migration**
+~ remittance = money migrants send home
+~ intervening opportunity = something good on the way that makes a migrant stop
+? A person who flees war but stays in their country is | internally displaced | a refugee | a guest worker | a tourist :: Border.
+? Remittances help mainly | families in the home country | the host's factories | airlines | border guards :: Money.
+! A migrant heading for Canada takes a job in Mexico City and stays. This is | intervening opportunity | a push factor | transhumance | chain migration :: Stop.
+! Seasonal movement of herders between highland and lowland is | transhumance | step migration | asylum | brain drain :: Pasture.
+! Ravenstein found that most migrants | go short distances | cross oceans | are elderly | go to villages :: Laws.
+@ap AP Human Geography > Unit 3, Cultural patterns | How culture shows on the land and spreads.
+#
+^ I can read cultural landscapes.
+- **Culture**: practices, beliefs, objects (**artifacts, sociofacts, mentifacts**). **Cultural relativism** vs. **ethnocentrism**.
+- **Landscape**: buildings, fields, signs, religion, language, **ethnic neighborhoods**, gendered spaces. **Sequent occupance**: each group leaves a layer.
+- **Folk** (small, local, slow) vs. **popular** (wide, fast, uniform) culture.
+- When shown a photo, describe what you see, then explain what it tells about the people: religion, wealth, history or values. Attitudes to gender shape who uses which space.
+> Mosque built as church, later museum => **sequent occupance**
+~ cultural landscape = land as changed by people
+~ sequent occupance = layers left by groups over time
+? A wedding custom is best called a | sociofact | artifact | biome | mentifact only :: Social behavior.
+? Judging others by your own culture's standards is | ethnocentrism | relativism | diffusion | possibilism :: Bias.
+! Which is most typical of folk culture? | Local building style using nearby stone | Global fashion brand | Pop song | Fast food :: Traditional.
+! Bilingual street signs show | more than one language group | folk housing | a lack of culture | distance decay :: Evidence.
+! Popular culture spreads fast mainly through | media and the internet | farming | mountains | old age :: Hierarchy.
+#
+^ I can explain diffusion.
+- **Relocation**: people move and carry it. **Expansion**: spreads but stays strong at the source: **contagious** (person to person), **hierarchical** (leaders or cities first), **stimulus** (idea changes).
+- **Hearth**: origin. Historic: trade, colonialism, imperialism; now: media, internet.
+- **Convergence** (more alike) and **divergence**.
+- To choose the type, ask whether people moved. If not, ask whether it spread evenly to neighbors, jumped from important places, or changed on the way.
+> McDonald's sells no beef in India => **stimulus**
+~ hierarchical diffusion = spread from large or powerful places to smaller ones
+~ hearth = the place where something began
+? Amish farming in new states shows | relocation diffusion | contagious | hierarchical | stimulus :: Movers.
+? A video going viral among friends is | contagious diffusion | relocation | stimulus | reverse hierarchical only :: Contact.
+! Fashion moving from Paris to large cities to towns is | hierarchical | contagious | relocation | stimulus :: Rank.
+! Colonialism spread European languages by | relocation and force | the internet | stimulus only | distance decay :: Settlers.
+! When cultures grow more alike through contact there is | convergence | divergence | isolation | a hearth :: Alike.
+#
+^ I can explain language patterns.
+- **Family → branch → group → dialect**. **Indo-European** most widespread; **Sino-Tibetan** second. **Isogloss** marks word-use edges. **Isolate**: Basque.
+- **Lingua franca** (English, Swahili), **pidgin**, **creole**, **official language**, toponyms.
+- **Language loss**: globalization, states; revival: Hebrew, Welsh, Maori.
+- Languages spread by farming, conquest and trade. A country may use an official language to unite people or to open world trade, but this can push smaller languages out.
+> Haitian Creole, once a mix, now native => **creole**
+~ lingua franca = a shared language between groups
+~ isogloss = a line marking where a word or sound changes
+? *Soda* vs. *pop* is a difference of | dialect | family | branch | creole :: Regional words.
+? A simple trade language with no native speakers is a | pidgin | creole | dialect | isolate :: Mix.
+! English and Hindi belong to the same language | family | branch | dialect | region :: Indo-European.
+! Hebrew is known as an example of | language revival | extinction | a pidgin | an isolate :: Israel.
+! Swahili in East Africa serves as a | lingua franca | dead language | dialect of English | toponym :: Trade.
+#
+^ I can explain religious patterns.
+- **Universalizing** (seek converts): **Christianity, Islam, Buddhism, Sikhism**. **Ethnic** (tied to a people): **Hinduism, Judaism**.
+- **Hearths**: South Asia and Middle East. Spread: missionaries, trade, conquest, migration.
+- **Landscape**: sacred places, cemeteries, churches, temples, minarets; pilgrimage. **Conflict**: Jerusalem, Kashmir, Northern Ireland.
+- Universalizing faiths spread by expansion and relocation; ethnic faiths mostly by relocation, as families move. Religion shapes food, land use, dress, holidays and law.
+> Hinduism in Trinidad => **relocation** by indentured workers
+~ universalizing religion = one that tries to appeal to all people
+~ ethnic religion = one linked to a particular people or place
+? Which religion is ethnic? | Judaism | Islam | Buddhism | Christianity :: A people.
+? Buddhism began in | South Asia | China | Rome | Arabia :: India/Nepal.
+! The largest Muslim population by country is in | Indonesia | Saudi Arabia | Iran | Egypt :: Southeast Asia.
+! Cows walking freely in Indian streets reflects | Hindu belief on the landscape | a lack of farms | Islam | secularism :: Sacred.
+! The two main branches of Islam are | Sunni and Shi'a | Orthodox and Catholic | Theravada and Zen | Reform and Hasidic :: Split.
+#
+^ I can explain effects of diffusion.
+- **Acculturation** (adopt some, keep own), **assimilation** (lose own), **syncretism** (blend), **multiculturalism**.
+- **Resistance**: taboos, nativism, laws protecting language (Quebec, France). **Cultural appropriation**.
+- **Centripetal** forces unite; **centrifugal** forces divide.
+- The same element can do both: a national religion joins the majority but may shut out a minority. Look for blended food, music and faith as evidence of syncretism.
+> Mexican Day of the Dead => Aztec + Catholic = **syncretism**
+~ acculturation = taking on some traits while keeping your own culture
+~ centrifugal force = something that pulls a state apart
+? Grandchildren who no longer speak the family's language show | assimilation | acculturation only | syncretism | diffusion's end :: Loss.
+? A shared national team is a ___ force. | centripetal | centrifugal | physical | stimulus :: Unite.
+! Quebec's language laws are an attempt to | resist the spread of English | teach Spanish | end French | join the U.S. :: Protect.
+! Tex-Mex food is an example of | syncretism | taboo | assimilation | ethnocentrism :: Blend.
+! Multiculturalism means | several cultures live together and are respected | one culture rules | no culture | only folk ways :: Diversity.
+@ap AP Human Geography > Unit 4, Political patterns | How people divide the land and govern it.
+#
+^ I can tell states and nations apart.
+- **State**: borders, people, government, sovereignty. **Nation**: shared culture. **Nation-state**: both match (Japan, Iceland). **Multinational state** (Canada, Russia). **Multistate nation** (Koreans, Hungarians). **Stateless nation** (**Kurds**, Palestinians).
+- **Autonomous region**: Greenland, Nunavut.
+- **History**: colonialism, **Berlin Conference**, self-determination, devolution shaped today's map.
+- **Territoriality** ties people to land. **Neocolonialism** controls through money; **shatterbelts** and **choke points** are places where outside powers compete.
+> Kurds in four countries, none of their own => **stateless nation**
+~ nation-state = a state whose people form one nation
+~ choke point = a narrow passage that is easy to control
+? Belgium with its Flemish and Walloons is a | multinational state | nation-state | stateless nation | colony :: Two nations.
+? The Strait of Hormuz is important as a | choke point | shatterbelt nation | hearth | buffer city :: Oil.
+! Sovereignty means | the right to rule without outside control | a common language | a king | an army of any size :: Authority.
+! Koreans today are best described as a | multistate nation | stateless nation | nation-state | colony :: Two states.
+! African borders that split ethnic groups come mostly from | European colonialism | rivers | the UN | ancient kingdoms :: Berlin.
+#
+^ I can classify boundaries.
+- **Antecedent** (before settlement), **subsequent** (after, fits culture), **consequent** (to divide groups), **superimposed** (forced by outsiders), **relic** (no longer works), **geometric**.
+- **Making one**: define, delimit, demarcate, administer. **Disputes**: definitional, locational, operational, allocational.
+- **Law of the Sea**: territorial sea **12** nautical miles, **EEZ 200**.
+- Boundaries affect trade, migration and identity on both sides. In the South China Sea several states claim the same waters and islands because of fish, oil and sea routes.
+> Berlin Wall's line today => **relic**
+~ superimposed boundary = one drawn by outside powers over existing groups
+~ exclusive economic zone = sea to 200 nautical miles where a state controls resources
+? The 49th parallel between the U.S. and Canada is | geometric | relic | superimposed only | physical :: Latitude.
+? Two states quarrel over who may drill an oil field under a border. This dispute is | allocational | definitional | operational | relic :: Resource.
+! Within how many nautical miles does a state have sole rights to fish? | 200 | 12 | 24 | 3 :: EEZ.
+! Physically marking a border with a fence is | demarcation | delimitation | definition | devolution :: On ground.
+! The border between North and South Korea is best called | superimposed and militarized | antecedent | relic | open :: War powers.
+#
+^ I can explain gerrymandering and governance.
+- **Redistricting** after each census. **Gerrymandering**: **packing** (crowd rivals in few districts) and **cracking** (split them).
+- **Reapportionment** = seats per state. 
+- **Unitary** states (France) vs. **federal** (U.S., Germany, India): size, diversity.
+- Voting districts are a favorite example of boundaries inside states. Odd shapes may come from unfair plans or from an effort to give a minority group a voice, so shape alone is not proof.
+> 60% party wins 1 of 4 seats after lines change => **gerrymander**
+~ gerrymandering = drawing districts to favor one side
+~ redistricting = redrawing voting areas
+? Putting nearly all of a party's voters in one district is | packing | cracking | stacking tax | devolution :: Waste votes.
+? A large, varied country often chooses a ___ system. | federal | unitary | tribal | colonial :: Share.
+! Cracking weakens a group by | spreading it over many districts | giving it one | ending its vote | moving it :: Minority everywhere.
+! In a unitary state most power lies with | the central government | regions | cities | the UN :: France.
+! In the U.S. districts are usually redrawn every | 10 years | 4 years | 2 years | 25 years :: Census.
+#
+^ I can explain devolution.
+- **Devolution**: power moves from center to regions: **UK, Spain (Catalonia), Belgium, Nigeria, Sudan**. **Balkanization**: breakup into hostile units: Yugoslavia.
+- **Causes**: ethnic separatism, geography (islands, distance), economic gaps, terrorism, **irredentism**.
+- **Centripetal** (language, schools, roads, symbols) vs. **centrifugal** (inequality, religion).
+- A state may give autonomy to prevent a full split. Whether that calms a region or whets its desire for independence is a common question, with Scotland and Catalonia as cases.
+> Russia claims land for Russian speakers abroad => **irredentism**
+~ irredentism = claiming land abroad because your people live there
+~ balkanization = breaking a state into small, often hostile parts
+? Catalonia wants more autonomy partly because it | has its own language and a strong economy | is poor | is an island | is Portuguese :: Culture + money.
+? South Sudan's independence in 2011 followed | ethnic and religious conflict | an EU vote | a merger | Balkan wars :: Civil war.
+! Which is a centripetal force? | A good national road system | Unequal wealth | Separate schools by faith | Regional parties :: Join.
+! Islands such as Corsica show devolution encouraged by | physical separation | equality | shared language | nearness :: Distance.
+! The breakup of Yugoslavia is the source of the term | balkanization | gentrification | federalism | shatter line :: 1990s.
+#
+^ I can explain supranationalism.
+- **Supranational organizations**: states give up some sovereignty for shared goals: **UN, EU, NATO, ASEAN, African Union, Arctic Council**.
+- **Gains**: trade, defense, peace, standards. **Costs**: loss of control, unequal power, money.
+- Technology and global problems weaken borders; **Brexit** and terrorism test them.
+- Name the kind of cooperation: economic, military, political or environmental. Then give one benefit and one cost for a named member, which is how the exam scores such questions.
+> Open borders and one currency => **EU**
+~ supranationalism = states working together beyond national borders
+~ sovereignty = full control of a state's own affairs
+? NATO's purpose is mainly | military | cultural | farming | religious :: Defense.
+? A cost of joining the EU is | giving up some control over laws | losing all trade | leaving the UN | ending elections :: Sovereignty.
+! ASEAN promotes cooperation in | Southeast Asia | Africa | Europe | the Arctic :: Trade.
+! The Arctic Council exists because of shared interest in | environment and resources as ice melts | rice | rail | language :: Eight states.
+! Which weakens state sovereignty? | Global companies and climate problems | Strong borders | National anthems | Local farms :: Beyond.
+@ap AP Human Geography > Unit 5, Agriculture and rural land use | Who grows our food, where and how.
+#
+^ I can describe agricultural regions.
+- **Intensive** (much labor or money per area): market gardening, plantation, mixed crop and livestock, **paddy rice**. **Extensive**: **shifting cultivation**, nomadic herding, ranching, wheat.
+- **Climate** ties: Mediterranean → olives, grapes; tropics → plantation; dry → herding.
+- **Settlement patterns**: clustered, dispersed, linear. **Survey**: metes and bounds, **township and range**, long lot.
+- **Subsistence** farmers feed their families; **commercial** farmers sell. Link each farming type to climate, land cost and distance to market rather than learning lists.
+> Narrow farms reaching back from a river => **long lots**
+~ shifting cultivation = clearing a plot, farming it for a few years, then moving on
+~ intensive agriculture = high labor or money on a small area
+? Which is extensive? | Ranching | Market gardening | Paddy rice | Dairy near a city :: Much land.
+? Long-lot survey is common along rivers in | Quebec and Louisiana | Kansas | Japan | Egypt only :: French.
+! Olives and grapes suit a ___ climate. | Mediterranean | tropical wet | polar | taiga :: Dry summer.
+! Slash-and-burn becomes harmful when | population pressure shortens the rest period | rain falls | land is left to rest | plots are small :: Soil.
+! Square fields in the U.S. Midwest come from | township and range | metes and bounds | long lots | feudalism :: 1785.
+#
+^ I can explain origins and revolutions.
+- **Hearths**: Fertile Crescent (wheat), Southeast Asia, Indus, Central America (maize). Spread: Columbian Exchange.
+- **First**: farming begins. **Second**: 1700s+: rotation, machines, enclosure → more food, workers for cities. **Green Revolution**: 1960s: high-yield seeds, fertilizer, irrigation: Asia, Mexico.
+- **Biotech** today: GMOs.
+- The Green Revolution prevented famine in India, but it favored farmers who could buy inputs, used much water, and did little for Africa, whose crops and soils differ.
+> IR8 rice doubles harvests in Asia => **Green Revolution**
+~ Green Revolution = new seeds, chemicals and irrigation that raised yields after 1960
+~ domestication = taming plants or animals for human use
+? The Second Agricultural Revolution helped industry by | freeing farm workers for factories | ending trade | creating nomads | raising births only :: Labor.
+? A criticism of the Green Revolution is that it | harmed soil, water and poor farmers | lowered yields | used no science | began in Europe :: Inputs.
+! Wheat was first domesticated in the | Fertile Crescent | Andes | Yangtze only | Great Plains :: Southwest Asia.
+! The Green Revolution had least effect in | sub-Saharan Africa | India | Mexico | the Philippines :: Crops, roads.
+! Potatoes and maize reached Europe through the | Columbian Exchange | Silk Road | Green Revolution | Crusades :: 1492.
+#
+^ I can use the Von Thünen model.
+- Rings around a **market city**: **1** dairy and vegetables (spoil, heavy), **2** forest (fuel, heavy), **3** grain, **4** ranching (walks to market).
+- **Bid rent**: land costs more near the market, so nearby farming must be **intensive**.
+- **Assumes** flat land, one market, equal transport.
+- Today refrigeration, trucks and world trade stretch the rings, yet the idea still works: costly land near cities holds greenhouses and flowers, while grain and cattle lie far away.
+> Strawberries near the city, wheat far away => **transport cost + spoilage**
+~ bid-rent theory = land price falls with distance from the center
+~ perishable = quick to spoil
+? Why was forest close to the city in 1826? | Wood was heavy and needed for fuel | For beauty | Soil was poor | To stop cattle :: Weight.
+? Ranching lies in the outer ring since it | needs much cheap land | spoils fast | needs workers | uses greenhouses :: Extensive.
+! Refrigerated trucks mean that milk can now come from | farther away | only ring 1 | the forest | cities :: Changed.
+! The model assumes | flat land with one market | mountains and rivers | many cities | free transport :: Simplify.
+! As distance from the market grows, land rent | falls | rises | stays | doubles :: Bid rent.
+#
+^ I can explain global agriculture.
+- **Agribusiness**: large firms link seed, farm, factory, store: **commodity chains**, **economies of scale**; fewer family farms.
+- **Export crops**: coffee, cocoa, bananas from poorer lands: **luxury crops**, price risk; **fair trade**. Subsidies, tariffs, infrastructure.
+- **Effects on land**: desertification, soil salinity, deforestation, terraces, drained wetlands.
+- When farmland grows export crops, a country may have to import food. Follow one product from field to shop and ask who keeps most of the money along the way.
+> Coffee farmer gets a few cents per cup => unequal **commodity chain**
+~ agribusiness = farming run as part of a large industry
+~ commodity chain = the steps from production to consumer
+? Economies of scale favor | large farms with machines | tiny plots | nomads | hand tools :: Cost per unit.
+? Depending on one export crop is risky because | world prices may fall | it needs no water | it grows fast | locals eat it :: Vulnerable.
+! Too much irrigation in dry areas can cause | salty soil | thicker forest | cooler air | glaciers :: Salinization.
+! Fair trade labels promise | better pay and conditions for growers | lower prices | organic only | local food :: Ethics.
+! Government subsidies to U.S. farmers may hurt | farmers in poorer countries | U.S. shoppers | seed firms | ranchers in Texas :: Cheap exports.
+#
+^ I can explain women and food challenges.
+- **Women** do much farm work worldwide but often own little land and get less credit, training and machinery.
+- **Food insecurity**, **food deserts**, waste, distance; loss of farmland to **suburbs**.
+- **Debates**: GMOs, organic, aquaculture, **local food**, value-added crops, water use, biodiversity.
+- When women gain equal access to land and loans, farm output and children's health both rise. Hunger usually comes from poverty and poor distribution rather than from too little food on Earth.
+> No fresh food shop within a mile, no car => **food desert**
+~ food desert = an area where fresh, affordable food is hard to reach
+~ food security = reliable access to enough healthy food
+? Giving women farmers equal resources would most likely | raise food output | lower it | end trade | shrink farms :: FAO.
+? World hunger today is caused mostly by | poverty and distribution | lack of total food | GMOs | cities :: Access.
+! Supporters of GMOs point to | higher yields and pest resistance | seed freedom | no company control | tradition :: Tech.
+! Urban sprawl threatens food supply by | building on farmland | adding farms | cooling air | cutting demand :: Loss.
+! Aquaculture means | farming fish | watering lawns | desert crops | rice terraces :: Water.
+@ap AP Human Geography > Unit 6, Cities and urban land use | Where cities grow, how they are laid out and what troubles them.
+#
+^ I can explain the origin and growth of cities.
+- **Site and situation**, surplus food, trade. **Urbanization** driven by migration, economy, transport, policy.
+- **Megacity** over **10 million**, **metacity** over 20: mostly in Asia, Africa, Latin America. **World cities**: New York, London, Tokyo link the global economy.
+- **Suburbs, edge cities, exurbs, boomburbs**; transport: walking → streetcar → car (Borchert).
+- A large city is not always a world city. Lagos is huge, but world cities are ranked by banks, headquarters, media and influence rather than by population.
+> Offices and malls at a highway junction outside town => **edge city**
+~ megacity = a city with over 10 million people
+~ world city = a control center of the global economy
+? The fastest growth of megacities is now in | Asia and Africa | Europe | North America | Australia :: Migration.
+? Suburbs in the U.S. spread after 1945 mainly due to | cars, highways and home loans | streetcars | farms | war damage :: Policy.
+! A city's river crossing is part of its | site | situation only | rank | hinterland :: Physical.
+! World cities are identified by their | economic and cultural influence | area | age | population alone :: Network.
+! The first cities needed | a farm surplus | steel | cars | the internet :: Division of labor.
+#
+^ I can use rank-size and primate cities.
+- **Rank-size rule**: the *n*th largest city has **1/n** the population of the largest: U.S., Germany. **Primate city**: more than **twice** the second: Paris, Bangkok, Mexico City.
+- **Gravity model**: interaction rises with size, falls with distance.
+- **Christaller's central place theory**: **threshold** (people needed), **range** (distance they will travel); **hexagons**.
+- Rank-size suggests services spread evenly; a primate city often means that investment gathers in one place and the rest of the country is neglected.
+> Largest 8 million; 4th => **2 million**
+~ primate city = a city far larger than any other in the country
+~ threshold = the smallest number of customers a service needs
+?n The largest city has 9 million people. Under the rank-size rule, how many millions has the third? | 3 | million | 0 :: 9 ÷ 3 = 3
+? A luxury car dealer compared with a bakery has a | larger threshold and range | smaller range | equal threshold | lower order :: High-order.
+! Christaller used hexagons because they | cover space with no gaps or overlaps | look nice | match rivers | are small :: Market areas.
+! A country with one city of 10 million and the next at 2 million has a | primate city | rank-size pattern | central place | edge city :: Over double.
+! The gravity model predicts most movement between cities that are | large and near | small and far | small and near | equal in age :: Size ÷ distance.
+#
+^ I can compare urban models.
+- **Burgess concentric zone**: rings from **CBD**; **Hoyt sector**: wedges along transport; **Harris–Ullman multiple nuclei**; **galactic (peripheral)**: edge cities, beltway.
+- **Latin American**: spine of wealth, **disamenity zone**, outer squatter settlements. **African**: three CBDs (colonial, traditional, market). **Southeast Asian**: port, no single CBD.
+- **Bid rent** explains tall centers.
+- In many U.S. cities the poor have lived near the center and the rich in suburbs, while in Latin America it is often the reverse. No model fits perfectly, so name one way that a real city differs.
+> Industry follows the rail line as a wedge => **Hoyt**
+~ CBD = central business district, the costly core of a city
+~ disamenity zone = a very poor area without services
+? Several business centers for different uses fit the ___ model. | multiple nuclei | concentric zone | sector | bid rent :: Harris–Ullman.
+? In the Latin American model the richest housing lies | along a spine from the center | in the outer ring | near factories | in the port :: Elite sector.
+! Buildings are tallest downtown because | land there costs most | soil is firm | law says so | few people come :: Build up.
+! The galactic city model depends on | cars and highways | rivers | walking | streetcars :: Edge.
+! Three central business districts are typical of the ___ model. | sub-Saharan African | Burgess | Hoyt | European :: Colonial.
+#
+^ I can explain infrastructure and sustainability.
+- **Density** and design: walkable, **mixed-use**, **transit-oriented**, **smart growth**, **New Urbanism**, **greenbelts**. Infrastructure affects economy and access.
+- **Problems**: **sprawl**, air and water pollution, energy, sanitation, climate.
+- **Fixes**: regional planning, **brownfield** cleanup, growth boundaries, farmland protection.
+- Critics say such plans can raise prices, push out poorer people and make places look alike. Data help cities decide: counts show change, and surveys and stories show how people feel about it.
+> Old factory land cleaned for parks and homes => **brownfield** redevelopment
+~ sprawl = low-density growth spreading outward
+~ greenbelt = protected open land around a city
+? Mixed-use areas reduce | car trips | housing | jobs | walking :: Near.
+? A criticism of New Urbanism is that it | can be too costly for the poor | bans shops | adds sprawl | removes sidewalks :: Affordability.
+! Greenbelts are meant to | limit outward growth | add highways | store water | hold factories :: Boundary.
+! The best data for how residents feel about change are | interviews | census counts | tax maps | satellite photos :: Qualitative.
+! Sprawl raises pollution mostly since people | drive farther | live closer | use trains | farm :: Cars.
+#
+^ I can explain urban challenges.
+- **Housing discrimination**: **redlining**, **blockbusting**, restrictive covenants. **White flight**. **Gentrification**: wealthier people move in; prices rise; longtime residents displaced.
+- **Squatter settlements** (favelas): no legal ownership (**land tenure**), few services. **Inclusionary zoning**, rent control.
+- **Zones of abandonment**, environmental injustice, crime, homelessness.
+- Judge gentrification from several sides: owners and city tax income gain, renters and small shops may lose. Good policy answers name who is helped and what the side effects might be.
+> Cafés open, rents double, old tenants leave => **gentrification**
+~ gentrification = renewal of an area that raises costs and displaces residents
+~ redlining = refusing loans to people in certain areas
+? Blockbusting relied on | fear of racial change to make owners sell cheaply | public housing | parks | rent control :: Agents' profit.
+? Squatter settlements form mainly as | cities grow faster than housing | rents are low | farms expand | laws demand them :: Migration.
+! Placing waste sites near poor neighborhoods is | environmental injustice | zoning reform | smart growth | gentrification :: Unequal harm.
+! Giving squatters legal title to land tends to encourage them to | improve their homes | leave | farm | protest :: Security.
+! Inclusionary zoning requires builders to | include some low-cost homes | build only offices | leave land empty | add walls :: Affordable.
+@ap AP Human Geography > Unit 7, Industry and development | How countries grow rich, or do not.
+#
+^ I can explain the Industrial Revolution.
+- **Began in Britain** 1700s: coal, iron, water power, capital, colonies. Spread to Europe, North America, Japan.
+- **Effects**: city growth, new classes, more food, longer life, colonialism for materials and markets.
+- **Diffusion** followed coal and railways.
+- Industry changed the map as well as the economy: people moved from farms to coalfield towns, and world trade split between places that made goods and places that supplied raw materials.
+> Mills need cotton => empire in **India, Egypt**
+~ Industrial Revolution = change from hand to machine production
+~ cottage industry = making goods at home
+? Early factories stood near rivers and coal since they | needed power and transport | liked views | needed farms | avoided cities :: Energy.
+? Industrialization in Europe pushed colonialism through demand for | raw materials and markets | soldiers | schools | farmland for the poor :: Trade.
+! Which happened first with industry? | Movement from country to city | Smaller cities | More farm jobs | Falling trade :: Urbanize.
+! The Industrial Revolution reached Japan in the | late 1800s | 1500s | 1700s | 1960s :: Meiji.
+! Industry raised population growth mainly by | lowering death rates | raising births to 10 | migration only | war :: Food, health.
+#
+^ I can use economic sectors and Weber's theory.
+- **Sectors**: **primary** (extract), **secondary** (make), **tertiary** (service), **quaternary** (information), **quinary** (top decisions). Rich countries shift upward.
+- **Weber least cost**: transport, labor, **agglomeration**. **Bulk-reducing** (copper, steel): near raw materials. **Bulk-gaining** (soda, cars): near market.
+- **Break-of-bulk point**: port. **Footloose** industry; **just-in-time**.
+- Ask whether the product weighs more or less than its inputs, then place the factory. Low wages can outweigh transport costs, which is why much clothing is made far from buyers.
+> Bottled drinks: add water near buyers => **bulk-gaining**
+~ agglomeration = firms gathering to share benefits
+~ break-of-bulk point = where goods change from one transport to another
+? Copper smelting is located near mines because | ore loses weight in processing | buyers live there | labor is cheap | it is footloose :: Bulk-reducing.
+? A software designer works in the ___ sector. | quaternary | primary | secondary | quinary :: Information.
+! Silicon Valley firms cluster to share | skilled workers and ideas | coal | rivers | farmland :: Agglomeration.
+! A country with 70% of workers in primary jobs is probably | less developed | highly developed | post-industrial | a world city :: Farming.
+! Clothing makers move to Bangladesh chiefly for | low labor cost | nearness to buyers | heavy inputs | coal :: Weber's labor.
+#
+^ I can measure development.
+- **Economic**: **GDP, GNI per person (PPP)**, sectors, formal vs. **informal economy**, energy use. **Social**: literacy, infant mortality, life expectancy, fertility.
+- **HDI**: life expectancy, schooling, income. **GII**: gender inequality: health, empowerment, work.
+- **Women** and development: more jobs, unequal pay; **microloans**.
+- No single number tells the whole story. A country rich from oil may score lower on HDI than its income suggests if schooling is poor or women are left out.
+> Street seller not counted in GDP => **informal economy**
+~ HDI = measure combining life expectancy, education and income
+~ microloan = a small loan to a poor person to start a business
+? High infant mortality usually goes with | low development | high GNI | strong health care | low fertility :: Indicator.
+? The Gender Inequality Index includes | reproductive health, empowerment and work | rainfall | exports | city size :: Three.
+! GNI at PPP adjusts for | the cost of living | population age | climate | area :: Buying power.
+! Microloans go mostly to | poor women | large banks | governments | miners :: Grameen.
+! A high GDP per person with a low HDI suggests that | wealth is not reaching health and schooling | data are perfect | all are rich | births are low :: Uneven.
+#
+^ I can compare Rostow and Wallerstein.
+- **Rostow**: five stages: traditional, preconditions, **take-off**, drive to maturity, **mass consumption**.
+- **Wallerstein world systems**: **core** (high skill, controls), **semi-periphery** (Brazil, India, China), **periphery** (raw materials, low wages). **Dependency theory**: rich countries keep others poor. **Commodity dependence**.
+- Rostow: each country can climb. Wallerstein: positions depend on each other.
+- Critics say that Rostow copied Europe's path and ignored colonialism, while world systems theory says less about what a country can do for itself. South Korea is a good test of both.
+> Exports copper, imports phones => **periphery**, commodity dependent
+~ core = wealthy countries that control the world economy
+~ take-off = Rostow's stage when industry begins to grow quickly
+? Which country is semi-periphery? | Brazil | Germany | Chad | Japan :: Middle.
+? Dependency theorists blame poverty on | unequal relations with rich countries | climate | laziness | high births :: Exploit.
+! A key criticism of Rostow is that he | assumed every country follows the same path | used maps | ignored Europe | favored colonies :: Linear.
+! Most low-wage assembly is done in the | periphery and semi-periphery | core | poles | world cities :: Labor.
+! A country relying on one export for 60% of income shows | commodity dependence | mass consumption | agglomeration | core status :: Risk.
+#
+^ I can explain trade and sustainability.
+- **Complementarity, comparative advantage**; **neoliberal** policy, **WTO, NAFTA/USMCA, EU, Mercosur**; tariffs. **Outsourcing, offshoring**, **export processing zones, maquiladoras**, special economic zones.
+- **New international division of labor**; core **deindustrialization**; growth poles, high-tech clusters. **Fordism → post-Fordism** (flexible).
+- **Sustainable development**: UN goals; ecotourism; energy limits.
+- Trade can raise total wealth while some regions lose, such as the Rust Belt. Sustainable development asks that today's growth not spoil the resources that later generations will need.
+> Parts enter Mexico tax-free, TVs go north => **maquiladora**
+~ outsourcing = paying another firm to do part of the work
+~ ecotourism = travel that protects nature and helps locals
+? Deindustrialization in the U.S. Midwest came mainly as | factories moved to lower-wage places and used machines | farms grew | coal ran out | people had more children :: Rust Belt.
+? Post-Fordist production is marked by | flexible teams and just-in-time parts | one huge line for years | hand work | state farms :: Flexible.
+! Countries set up special economic zones to | attract foreign investment | keep firms out | grow food | raise taxes :: Shenzhen.
+! Comparative advantage means producing what you | give up least to make | make most of | sell cheapest at any cost | like :: Opportunity cost.
+! Ecotourism succeeds when | local people gain and nature is protected | hotels are huge | visitors are many | forests are cut :: Balance.
+@ap AP Psychology > Unit 1, Biological bases of behavior | Genes, neurons, brain, sleep and senses.
+#
+^ I can explain heredity and environment.
+- **Nature and nurture** work together. **Twin, family and adoption studies** compare genetic and environmental influence. **Heritability** describes differences in a group, not one person.
+- **Evolutionary psychology**: traits that helped survival spread. Its misuse, **eugenics**, was harmful and unscientific.
+- **Epigenetics**: experience can switch genes on or off.
+- Identical twins raised apart who are alike suggest genetic influence; adopted children who resemble their adoptive parents suggest environmental influence. Neither ever acts entirely alone.
+> Identical twins more alike than fraternal => **genetic** influence
+~ heritability = share of differences in a group due to genes
+~ epigenetics = changes in how genes work without changing the DNA
+? If adopted children resemble birth parents more in a trait, this points to | genes | parenting | school | culture :: Adoption study.
+? A heritability of 60% means | 60% of variation in the group is linked to genes | 60% of your trait is genetic | 40% of people lack it | it can't change :: Group.
+! Fear of snakes explained by survival value is an ___ view. | evolutionary | epigenetic | behavioral | social :: Adaptive.
+! Fraternal twins share about ___ of their genes. | half | all | none | a quarter :: Like siblings.
+! Eugenics is rejected because it | is unscientific and denied people rights | was about twins | used surveys | was about sleep :: Ethics.
+#
+^ I can explain the nervous system and neurons.
+- **CNS** brain, spinal cord; **PNS**: **somatic** (voluntary), **autonomic**: **sympathetic** (arouse), **parasympathetic** (calm).
+- **Neuron**: dendrites → axon (myelin) → terminals. **Action potential**: threshold, **depolarization**, **refractory**, **all-or-none**. Synapse, **reuptake**. MS, myasthenia gravis.
+- **Neurotransmitters**: dopamine, serotonin, norepinephrine, **glutamate** (excite), **GABA** (inhibit), endorphins, substance P, acetylcholine. **Agonist, antagonist**; stimulants, depressants, hallucinogens, opioids.
+- A stronger stimulus does not make a stronger signal, because neurons fire fully or not at all; it makes more neurons fire and more often. **Hormones** such as adrenaline, leptin, ghrelin, melatonin and oxytocin act more slowly through the blood.
+> Drug blocks serotonin reuptake => **more serotonin** in the synapse
+~ action potential = the electrical signal that travels down a neuron
+~ agonist = a substance that increases a neurotransmitter's effect
+? Heart slows after danger passes due to the ___ system. | parasympathetic | sympathetic | somatic | central :: Rest.
+? Which neurotransmitter mainly calms brain activity? | GABA | glutamate | dopamine | substance P :: Inhibitory.
+! Damage to myelin causes | multiple sclerosis | Parkinson's | insomnia | narcolepsy :: Slow signals.
+! *All-or-none* means that a neuron | fires completely or not at all | fires weakly at first | needs all neighbors | rests always :: Threshold.
+! An opioid that acts like endorphins is | an agonist | an antagonist | a reuptake pump | a hormone :: Mimic.
+#
+^ I can explain the brain.
+- **Brainstem/medulla** (breathing), **reticular system** (alert), **cerebellum** (balance), **thalamus** (relay), **hypothalamus** (hunger, temperature), **hippocampus** (memory), **amygdala** (fear).
+- **Lobes**: **frontal** (plan, motor), **parietal** (touch), **occipital** (vision), **temporal** (hearing). **Broca** (speak), **Wernicke** (understand). **Split brain**: corpus callosum cut.
+- **Plasticity**. Scans: **EEG** (waves), **fMRI** (activity).
+- The left half controls the right side of the body and usually language. A split-brain patient can name an object seen in the right visual field but may only be able to draw one seen in the left.
+> Understands but can't form words => **Broca's aphasia**
+~ plasticity = the brain's ability to change
+~ corpus callosum = fibers joining the two halves of the brain
+? A person cannot form new memories after harm to the | hippocampus | cerebellum | medulla | thalamus :: Memory.
+? Fluent speech with no meaning suggests damage to | Wernicke's area | Broca's area | the occipital lobe | the amygdala :: Comprehension.
+! Walking unsteadily after an injury points to the | cerebellum | frontal lobe | hypothalamus | hippocampus :: Balance.
+! An fMRI shows | which areas are active | only bones | electrical waves on the scalp | hormones :: Blood flow.
+! In split-brain patients an image shown to the left visual field goes to the ___ half. | right | left | both | front :: Crossed.
+#
+^ I can explain sleep.
+- **Circadian rhythm** about 24 hours. **Stages**: NREM 1 (hypnagogic sensations), 2, 3 (deep), **REM** (vivid dreams, active brain, still body: **paradoxical**). REM grows through the night.
+- **Why sleep**: **memory consolidation**, restoration. **Dreams**: activation-synthesis, consolidation.
+- **Disorders**: insomnia, **narcolepsy**, **sleep apnea**, REM sleep behavior disorder, somnambulism.
+- Losing sleep harms attention, mood, memory and immunity. **REM rebound** means that after going without REM you spend longer in it the next night, which suggests that the body needs it.
+> Stops breathing many times a night => **sleep apnea**
+~ circadian rhythm = the body's daily cycle
+~ REM sleep = stage with rapid eye movement and vivid dreams
+? REM is called paradoxical since the brain is active but the | muscles are nearly paralyzed | eyes are still | heart stops | person is awake :: Body still.
+? Deepest sleep occurs in | NREM stage 3 | REM | stage 1 | waking :: Slow waves.
+! Sudden sleep attacks during the day are a sign of | narcolepsy | insomnia | apnea | jet lag :: Sudden REM.
+! Activation-synthesis theory says that dreams are | the brain making sense of random signals | wishes | messages | memories only :: Neural.
+! Jet lag comes from disturbing the | circadian rhythm | REM rebound | thalamus | retina :: Clock.
+#
+^ I can explain sensation.
+- **Transduction**: energy to neural signals. **Absolute threshold** (half the time), **difference threshold** (**Weber's law**: proportion), **sensory adaptation**. **Synesthesia**.
+- **Vision**: **rods** (dim), **cones** (color, fovea), blind spot; **trichromatic** vs. **opponent-process** theory. **Hearing**: pitch: **place, frequency, volley**; conduction vs. **sensorineural** loss.
+- **Smell** skips the thalamus; taste; touch; pain: **gate control**; **vestibular**, **kinesthesis**.
+- Both color theories are right at different stages: cones work in threes, and later cells work in opposing pairs, which explains afterimages. Weber's law says you notice a change by its proportion, not its amount.
+> Stare at green, then see red on white => **opponent-process**
+~ transduction = turning stimulus energy into neural signals
+~ absolute threshold = the weakest stimulus noticed half the time
+?n If Weber's fraction for weight is 0.02, what change in grams is just noticeable on 500 g? | 10 | g | 0 :: 500 × 0.02 = 10
+? You stop feeling your watch because of | sensory adaptation | transduction | synesthesia | the blind spot :: Constant.
+! Cones are concentrated in the | fovea | edges of the retina | lens | optic nerve :: Sharp color.
+! The balance sense uses the | semicircular canals | cochlea | thalamus | iris :: Vestibular.
+! Rubbing a hurt elbow eases pain according to | gate-control theory | place theory | Weber's law | volley theory :: Block.
+@ap AP Psychology > Unit 2, Cognition | Perceiving, thinking, remembering and testing the mind.
+#
+^ I can explain perception.
+- **Bottom-up** (from data) vs. **top-down** (from expectations: **schema, perceptual set, context**). **Attention**: selective, **cocktail party effect**, **inattentional blindness**, change blindness.
+- **Gestalt**: figure-ground, closure, proximity, similarity. **Constancy**: size, shape, color.
+- **Depth**: **binocular** (**retinal disparity, convergence**), **monocular** (linear perspective, interposition, relative size, texture, clarity). Apparent motion.
+- Perception is something the brain builds, so two people can truly see the same scene differently. Culture and experience shape these expectations as much as the eyes do.
+> Miss the gorilla while counting passes => **inattentional blindness**
+~ perceptual set = readiness to see things in a certain way
+~ retinal disparity = the difference between the two eyes' images
+? Reading a badly printed word by its sentence uses | top-down processing | bottom-up only | convergence | transduction :: Context.
+? Which depth cue needs both eyes? | Convergence | Interposition | Linear perspective | Texture :: Binocular.
+! Seeing a circle though part is missing is | closure | proximity | similarity | figure-ground :: Fill in.
+! A door still looks rectangular when open because of | shape constancy | disparity | adaptation | priming :: Constancy.
+! Hearing your name across a noisy room is the | cocktail party effect | halo effect | Stroop effect | volley principle :: Selective.
+#
+^ I can explain thinking and decisions.
+- **Concepts, prototypes, schemas**: **assimilation, accommodation**. **Algorithm** (sure, slow) vs. **heuristic** (quick): **representativeness**, **availability**.
+- **Errors**: **mental set**, **functional fixedness**, **framing**, **priming**, **sunk-cost**, **gambler's fallacy**.
+- **Executive functions**. **Creativity**: **divergent** vs. **convergent** thinking.
+- Heuristics are not foolish; they usually work and save time. They fail in predictable ways, as when news of plane crashes makes flying feel more dangerous than driving.
+> "95% fat-free" beats "5% fat" => **framing**
+~ availability heuristic = judging by how easily examples come to mind
+~ functional fixedness = seeing an object only for its usual use
+? Assuming a quiet man with glasses is a librarian rather than a farmer uses | representativeness | availability | an algorithm | sunk cost :: Prototype.
+? After five heads, expecting tails is the | gambler's fallacy | sunk-cost fallacy | halo effect | framing effect :: Independent.
+! Staying at a bad film because you paid is | the sunk-cost fallacy | priming | mental set | divergent thinking :: Past cost.
+! Listing many uses for a brick shows | divergent thinking | convergent | fixation | accommodation :: Many.
+! Using a method that worked before though a simpler one exists is | mental set | availability | framing | priming :: Habit.
+#
+^ I can explain memory.
+- **Encoding, storage, retrieval**. **Explicit** (episodic, semantic) vs. **implicit** (procedural), **prospective**. **Long-term potentiation**.
+- **Multi-store**: sensory (iconic, echoic) → short-term → long-term. **Working memory** (Baddeley). **Levels of processing**: deep is best.
+- **Aids**: **chunking**, mnemonics, **method of loci**, **spacing effect**, testing effect. **Serial position**: primacy, recency.
+- Retrieval works best when conditions match: same place (context), mood or body state. To study well, space your sessions, test yourself and connect ideas to meaning rather than rereading.
+> Recall first and last items best => **serial position effect**
+~ chunking = grouping items into meaningful units
+~ working memory = active holding and use of information
+? Knowing how to ride a bicycle is a(n) ___ memory. | procedural | episodic | semantic | iconic :: Implicit.
+? Which way of studying lasts longest? | Short sessions over days | One long night | Rereading | Highlighting :: Spacing.
+! Remembering your tenth birthday is | episodic | semantic | procedural | echoic :: Event.
+! Thinking about a word's meaning rather than its font is | deep processing | shallow | sensory | priming :: Encode.
+! Recalling better in the room where you studied is | context-dependent memory | mood congruence | primacy | the testing effect :: Match.
+#
+^ I can explain forgetting.
+- **Ebbinghaus curve**: fast loss, then slow. **Encoding failure**, decay, **interference**: **proactive** (old blocks new), **retroactive** (new blocks old). **Tip of the tongue**.
+- **Amnesia**: **anterograde** (no new), **retrograde** (lost past); **infantile**. Alzheimer's.
+- **Constructive memory**: **misinformation effect** (**Loftus**), **source amnesia**, imagination inflation.
+- Memory is rebuilt each time, not replayed, so a confident witness can still be wrong. In Loftus's study the verb *smashed* led people to remember higher speeds and even broken glass.
+> Keep typing your old password => **proactive** interference
+~ misinformation effect = later information changes a memory
+~ anterograde amnesia = inability to form new memories
+? New phone number makes you forget the old one: | retroactive interference | proactive | encoding failure | decay :: New blocks old.
+? Not being able to draw a coin from memory shows | encoding failure | amnesia | repression | priming :: Never stored.
+! Loftus's work is most important for | eyewitness testimony | sleep | taste | language :: Courts.
+! Remembering a fact but not where you heard it is | source amnesia | retrograde amnesia | the recency effect | chunking :: Origin.
+! According to Ebbinghaus most forgetting takes place | soon after learning | after years | at a steady rate | during sleep :: Curve.
+#
+^ I can explain intelligence.
+- **Theories**: Spearman's **g**, many abilities (Gardner). **IQ** once mental ÷ chronological age × 100; now by comparison: mean **100**, SD **15**.
+- **Good test**: **standardized**, **reliable** (consistent: test-retest, split-half), **valid** (measures what it claims: construct, predictive). 
+- **Flynn effect**: scores rose. **Stereotype threat**; bias; **achievement** vs. **aptitude**. **Growth mindset**.
+- Differences between group averages reflect unequal schooling, wealth and test conditions, and say nothing about any one person. A test may be reliable without being valid, but not the reverse.
+> Scale always 5 kg too high => **reliable, not valid**
+~ validity = a test measures what it is supposed to
+~ stereotype threat = fear of confirming a stereotype lowers performance
+?n Using the old formula, what is the IQ of a 10-year-old with a mental age of 12? | 120 |  | 0 :: 12 ÷ 10 × 100 = 120
+?n With mean 100 and SD 15, what score is 2 standard deviations above the mean? | 130 |  | 0 :: 100 + 2 × 15 = 130
+! A driving exam is an ___ test. | achievement | aptitude | personality | projective :: Learned.
+! Dweck's growth mindset is the belief that ability | can improve with effort | is fixed | is genetic only | is luck :: Learn.
+! The Flynn effect is best explained by | better schooling, health and nutrition | new genes | easier life for elderly | shorter tests :: Environment.
+@ap AP Psychology > Unit 3, Development and learning | How people change over life and learn from experience.
+#
+^ I can explain research on development.
+- **Themes**: **stability vs. change**, **nature vs. nurture**, **continuous vs. stages**.
+- **Cross-sectional**: different ages at one time: quick, but **cohort effects**. **Longitudinal**: same people over years: shows change, but costly and people drop out.
+- Used to ask how thinking and behavior grow over life.
+- When a study finds that older people use technology less, ask whether age itself is the cause or whether that generation simply grew up without it. That is the cohort problem.
+> Test the same 200 children at 5, 10, 15 => **longitudinal**
+~ longitudinal study = follows the same people over time
+~ cohort effect = differences due to the time people were born
+? Comparing 20-, 40- and 60-year-olds today is | cross-sectional | longitudinal | an experiment | a case study :: One time.
+? The main drawback of longitudinal studies is | time, cost and dropouts | cohort effects | small age range | no change seen :: Years.
+! Piaget's idea of growth is | stage-like | fully continuous | about genes only | about adults :: Discontinuous.
+! Whether a shy child becomes a shy adult is a question of | stability and change | stages | nature only | cohort :: Theme.
+! Cross-sectional studies may confuse age with | generation | sex | income only | place :: Cohort.
+#
+^ I can explain physical and cognitive development.
+- **Prenatal**: **teratogens** (alcohol). Infant **reflexes** (rooting), motor milestones, visual cliff; **critical/sensitive periods**. **Adolescence**: puberty; prefrontal cortex matures late. Adult: menopause, slower reaction.
+- **Piaget**: **sensorimotor** (**object permanence**), **preoperational** (pretend, egocentric, no **conservation**), **concrete operational**, **formal operational** (abstract).
+- **Vygotsky**: **zone of proximal development**, **scaffolding**. **Fluid** intelligence falls with age; **crystallized** stays.
+- Piaget thought children discover by themselves, while Vygotsky stressed help from others. Later research shows that babies understand more, and earlier, than Piaget believed.
+> Tall glass "has more" => lacks **conservation**
+~ object permanence = knowing things exist when out of sight
+~ zone of proximal development = what a child can do with help
+? A child who searches for a hidden toy has gained | object permanence | conservation | theory of gravity | formal logic :: Sensorimotor.
+? Vocabulary in old age usually | holds up or grows | drops fast | vanishes | equals fluid ability :: Crystallized.
+! A teacher gives hints, then fewer as the student improves: | scaffolding | assimilation | egocentrism | imprinting :: Vygotsky.
+! Reasoning about justice in an imaginary world needs the ___ stage. | formal operational | concrete | preoperational | sensorimotor :: Abstract.
+! Teens' risk-taking is linked to late growth of the | prefrontal cortex | cerebellum | occipital lobe | medulla :: Control.
+#
+^ I can explain language development.
+- **Parts**: **phoneme** (sound), **morpheme** (meaning), **semantics**, **grammar/syntax**. 
+- **Stages**: cooing, **babbling**, one word, **telegraphic speech**; **overgeneralization** (*goed*).
+- **Critical period**; nonverbal gestures. Views: learning (imitate, reinforce) vs. inborn ability (Chomsky).
+- Children say *goed* although adults never do. That mistake shows they have found a rule on their own rather than copying, which is strong evidence that language is more than imitation.
+> "Want cookie" => **telegraphic speech**
+~ phoneme = the smallest unit of sound
+~ morpheme = the smallest unit of meaning
+?n How many morphemes are in *unhelpful*? | 3 |  | 0 :: 1 + 1 + 1 = 3
+? *I runned home* is an example of | overgeneralization | babbling | telegraphic speech | cooing :: Rule.
+! Children everywhere babble at a similar age, which supports | a biological basis | pure imitation | punishment | culture only :: Maturation.
+! Adults find a second accent hard because of | a sensitive period | low effort | morphemes | short memory :: Age.
+! *Dogs* has two morphemes since *-s* | carries meaning | is a sound only | is a word | is silent :: Plural.
+#
+^ I can explain attachment and social development.
+- **Ecological systems** (Bronfenbrenner). **Parenting**: **authoritarian, authoritative** (best results in much U.S. research), **permissive**. **Temperament**.
+- **Attachment**: **secure**, **avoidant, anxious, disorganized** (Ainsworth); **Harlow**: comfort over food; separation anxiety. **Peers**: parallel play; adolescent egocentrism: **imaginary audience, personal fable**.
+- **Erikson's** eight stages: trust, autonomy, initiative, industry, **identity**, intimacy, generativity, integrity. **ACEs**. Social clock.
+- Harlow's monkeys clung to the soft cloth mother even when the wire one gave milk, so attachment is about comfort, not food alone. Culture affects which parenting style works best.
+> "Everyone is staring at my pimple" => **imaginary audience**
+~ secure attachment = trust in the caregiver as a safe base
+~ authoritative parenting = warm, with clear and explained rules
+? *Because I said so* fits ___ parenting. | authoritarian | authoritative | permissive | secure :: Strict.
+? Erikson's task for adolescents is | identity vs. role confusion | trust vs. mistrust | integrity vs. despair | industry vs. inferiority :: Who am I?
+! A baby upset when the parent leaves and easily calmed on return is | securely attached | avoidant | disorganized | permissive :: Ainsworth.
+! *That could never happen to me* shows the | personal fable | imaginary audience | social clock | scaffolding :: Unique.
+! In Bronfenbrenner's theory family and school belong to the | microsystem | macrosystem | chronosystem | exosystem :: Direct.
+#
+^ I can explain classical and operant conditioning.
+- **Classical** (Pavlov): **UCS → UCR**; pair with neutral → **CS → CR**. **Acquisition, extinction, spontaneous recovery, generalization, discrimination, higher-order**. **Taste aversion**, preparedness; one trial. Little Albert, counterconditioning.
+- **Operant** (Skinner, Thorndike's **law of effect**): **positive** = add, **negative** = remove; **reinforcement** raises, **punishment** lowers behavior. **Shaping**; instinctive drift; **superstitious** behavior; learned helplessness.
+- **Schedules**: **fixed ratio, variable ratio** (gambling: strongest), **fixed interval, variable interval**.
+- Classical links two events and involves automatic responses; operant links an action to its result. Negative reinforcement is not punishment: it takes away something unpleasant, so the behavior grows.
+> Seat belt stops the beeping => **negative reinforcement**
+~ conditioned stimulus = a once-neutral signal that now causes a response
+~ reinforcement = anything that makes a behavior more likely
+? Slot machines pay on a ___ schedule. | variable ratio | fixed ratio | fixed interval | variable interval :: Unpredictable count.
+? A child bitten by one dog fears all dogs. This is | generalization | discrimination | extinction | shaping :: Similar.
+! In Pavlov's study after training, the bell was the | conditioned stimulus | unconditioned stimulus | conditioned response | reinforcer :: Learned.
+! Taking away a phone to reduce lateness is | negative punishment | positive punishment | negative reinforcement | extinction :: Remove, lower.
+! A coffee card with a free drink after ten is | fixed ratio | variable ratio | fixed interval | variable interval :: Set number.
+#
+^ I can explain social and cognitive learning.
+- **Observational learning** (**Bandura**, Bobo doll): modeling, **vicarious** reinforcement. 
+- **Insight learning** (Köhler). **Latent learning** and **cognitive maps** (**Tolman**): learned without reward, shown when useful.
+- **Mirror neurons** may help.
+- These findings showed that Skinner's account was incomplete, because thinking matters even without reward. People copy models most when the models are liked, similar to them or rewarded.
+> Rat explores maze unrewarded, later solves it fast => **latent learning**
+~ modeling = learning by watching others
+~ latent learning = learning that shows only when there is a reason
+? In the Bobo doll study children who saw an aggressive adult | acted more aggressively | became calm | ignored the doll | cried :: Imitate.
+? Suddenly seeing the answer to a puzzle is | insight | shaping | latent learning | extinction :: Aha.
+! Working harder after a classmate is praised is due to | vicarious reinforcement | negative punishment | classical conditioning | instinct :: Observed.
+! A mental picture of your school's layout is a | cognitive map | schema of self | mental set | prototype :: Tolman.
+! Latent learning challenges the idea that | learning needs reinforcement | rats can learn | memory exists | children imitate :: Skinner.
+@ap AP Psychology > Unit 4, Social psychology and personality | How others change us, and what makes us ourselves.
+#
+^ I can explain attribution.
+- **Dispositional** (person) vs. **situational** causes. **Fundamental attribution error**: blame character for others. **Actor-observer bias**; **self-serving bias**. **Explanatory style**: optimistic, pessimistic.
+- **Locus of control**: **internal** vs. **external**.
+- **Person perception**: mere exposure, **self-fulfilling prophecy**, **upward/downward social comparison**, relative deprivation.
+- To test for the error, ask whether the situation was ignored. It is weaker in collectivist cultures, where people pay more attention to context.
+> "He's late, he's lazy" when a train failed => **fundamental attribution error**
+~ self-serving bias = taking credit for success and blaming luck for failure
+~ locus of control = belief about whether you control your outcomes
+? *I aced it because I'm smart; I failed because it was unfair* shows | self-serving bias | actor-observer bias only | halo effect | external locus always :: Protect self.
+? A teacher expects a pupil to do well, and the pupil does. This is a | self-fulfilling prophecy | placebo | mere exposure | deindividuation :: Expectation.
+! Believing that your grades depend on luck shows | external locus of control | internal locus | optimism | insight :: Outside.
+! Comparing yourself with someone worse off is | downward comparison | upward comparison | relative deprivation | attribution :: Feel better.
+! Liking a song more after hearing it often is the | mere exposure effect | framing effect | testing effect | halo effect :: Familiar.
+#
+^ I can explain attitudes.
+- **Stereotype** (belief), **prejudice** (feeling), **discrimination** (act); **implicit** attitudes. **In-group/out-group bias**, **ethnocentrism**, **just-world phenomenon**, out-group homogeneity.
+- **Cognitive dissonance** (**Festinger**): discomfort when action and belief clash → change the belief. **Belief perseverance**, confirmation bias.
+- **Persuasion**: **central route** (facts) vs. **peripheral** (looks, fame), **foot-in-the-door**, **door-in-the-face**, halo effect.
+- In Festinger's study people paid only 1 dollar to call a dull task fun later liked it more than those paid 20. With little outside reason for the lie, they changed their attitude.
+> Smoker says "it isn't that bad" => reducing **dissonance**
+~ cognitive dissonance = tension when beliefs and actions conflict
+~ central route = persuasion by careful reasons
+? Small request first, then a large one: | foot-in-the-door | door-in-the-face | central route | halo effect :: Step.
+? Believing victims must have deserved it is the | just-world phenomenon | in-group bias | mere exposure | dissonance :: Fairness.
+! A perfume ad with a film star uses the ___ route. | peripheral | central | implicit | logical :: Cue.
+! *They are all alike* shows | out-group homogeneity | in-group bias | attribution | insight :: Others.
+! Refusing to hire someone because of race is | discrimination | prejudice only | stereotype only | dissonance :: Action.
+#
+^ I can explain group influence.
+- **Conformity** (**Asch**): **normative** (fit in) and **informational** (be right). **Obedience** (**Milgram**): authority near, victim far. **Social norms**.
+- **Group effects**: **social facilitation**, **social loafing**, **deindividuation**, **group polarization**, **groupthink**, **diffusion of responsibility**, **false consensus**. 
+- **Bystander effect**; altruism: **social reciprocity**, **social responsibility** norms. **Superordinate goals**; social traps; burnout.
+- About two thirds of Milgram's participants went to the highest shock. His work shows the power of situations but raised strong ethical concerns about stress and deception.
+> 30 watch, nobody calls for help => **diffusion of responsibility**
+~ groupthink = a group keeps harmony instead of judging well
+~ social facilitation = doing easy tasks better with others watching
+? Doing less in a group project is | social loafing | facilitation | polarization | obedience :: Hidden effort.
+? Asch's participants went along even with wrong answers mainly from | normative influence | authority | reward | deindividuation :: Fit in.
+! Milgram's obedience fell most when | another person refused | the room was large | pay rose | shocks were cheap :: Dissent.
+! After talking together, a mildly cautious group grows very cautious. This is | group polarization | groupthink only | facilitation | conformity :: Stronger.
+! Rival teams who must cooperate to fix the water supply share a | superordinate goal | scapegoat | social trap | norm :: Sherif.
+#
+^ I can compare personality theories.
+- **Psychodynamic** (Freud): unconscious; id, ego, superego; **defense mechanisms**: denial, displacement, projection, rationalization, reaction formation, regression, repression, sublimation. **Projective tests**.
+- **Humanistic** (**Rogers**, Maslow): **unconditional positive regard**, **self-actualizing tendency**.
+- **Social-cognitive** (**Bandura**): **reciprocal determinism**, **self-efficacy**. **Trait**: **Big Five: OCEAN**: openness, conscientiousness, extraversion, agreeableness, neuroticism; personality inventories, factor analysis.
+- Freud's ideas are hard to test, humanistic ones are hopeful but vague, and traits describe rather than explain. The Big Five has the strongest research support across cultures.
+> Angry at boss, yells at dog => **displacement**
+~ self-efficacy = belief that you can do a task
+~ reciprocal determinism = person, behavior and environment affect each other
+? A person who dislikes someone but claims *they hate me* uses | projection | denial | regression | sublimation :: Own feeling.
+? High conscientiousness would mean being | organized and careful | outgoing | anxious | creative :: C.
+! Accepting someone whatever they do is Rogers's | unconditional positive regard | self-efficacy | id | halo :: Humanistic.
+! Turning anger into sculpture is | sublimation | repression | projection | denial :: Acceptable.
+! Which method finds clusters of related traits? | Factor analysis | Free association | Inkblots | Case study :: Statistics.
+#
+^ I can explain motivation.
+- **Drive-reduction** (needs → homeostasis), **arousal** (**Yerkes–Dodson**: medium best), **self-determination**: **intrinsic** vs. **extrinsic**; **incentive**, **instinct**. **Lewin's conflicts**: approach–approach, approach–avoidance, avoidance–avoidance. Sensation seeking.
+- **Hunger**: hypothalamus; **ghrelin** up, **leptin** down; external cues.
+- **Overjustification**: rewards can weaken inner interest.
+- For the Yerkes–Dodson law, remember that hard tasks go best with lower arousal and easy tasks with higher. That is why calm helps in an exam but excitement helps in a sprint.
+> Two good colleges, choose one => **approach–approach**
+~ intrinsic motivation = doing something for its own sake
+~ homeostasis = keeping a steady inner state
+? A child paid to read later reads less for fun because of | overjustification | drive reduction | arousal | instinct :: Reward.
+? The hormone that signals hunger is | ghrelin | leptin | melatonin | oxytocin :: Stomach.
+! Wanting cake but not the calories is an ___ conflict. | approach–avoidance | approach–approach | avoidance–avoidance | incentive :: Both.
+! Best performance usually comes at ___ arousal. | moderate | very high | zero | random :: Curve.
+! Drinking because you are thirsty fits | drive-reduction theory | self-determination | incentive only | sensation seeking :: Need.
+#
+^ I can explain emotion.
+- **Theories**: body first (James–Lange type), together (Cannon–Bard type), **label** (Schachter two-factor, cognitive appraisal). **Facial feedback**.
+- **Universal** faces (Ekman): anger, disgust, sadness, happiness, surprise, fear; evidence is mixed. **Display rules** differ by culture and gender.
+- **Broaden-and-build**: positive emotions widen thinking.
+- The theories differ about order and about whether you must interpret your body's arousal. Mistaking a racing heart from a scary bridge for attraction is evidence that labels matter.
+> Heart pounds, notice, then feel fear => **physiological first**
+~ display rules = cultural rules for showing emotion
+~ facial feedback hypothesis = facial movements affect feelings
+? Holding a smile and feeling a bit happier supports the | facial feedback hypothesis | two-factor theory | display rules | drive theory :: Face.
+? Emotion = arousal + label is the ___ theory. | two-factor | facial feedback | evolutionary | trait :: Schachter.
+! Hiding disappointment over a gift follows | display rules | broaden-and-build | instincts | reflexes :: Culture.
+! Broaden-and-build theory concerns | positive emotions | fear | hunger | pain :: Fredrickson.
+! Ekman's work suggests that some facial expressions are | widely recognized across cultures | learned in school | only Western | never shared :: Universal.
+@ap AP Psychology > Unit 5, Mental and physical health | Stress, strength, disorders and treatment.
+#
+^ I can explain stress and coping.
+- **Health psychology**. **Eustress** and **distress**. **General adaptation syndrome** (**Selye**): **alarm, resistance, exhaustion**. **Tend-and-befriend** vs. fight-or-flight. High blood pressure, weak immunity.
+- **Coping**: **problem-focused** (change it) vs. **emotion-focused** (calm yourself).
+- Traumatic events, daily hassles, **ACEs**.
+- Problem-focused coping works best when you can change the situation, and emotion-focused coping when you cannot. Long-lasting stress does most harm because the body never leaves the resistance stage to recover.
+> Make a study plan for the test => **problem-focused**
+~ eustress = helpful, motivating stress
+~ general adaptation syndrome = the body's three-stage response to stress
+? Falling ill after months of pressure is Selye's ___ stage. | exhaustion | alarm | resistance | recovery :: Worn out.
+? Meditating before surgery is ___ coping. | emotion-focused | problem-focused | avoidant only | none :: Can't change.
+! Long-term stress makes illness more likely by | weakening the immune system | raising IQ | adding sleep | lowering cortisol :: Cortisol.
+! Seeking support from friends under stress is | tend-and-befriend | fight-or-flight | alarm | denial :: Taylor.
+! Excitement before a game is an example of | eustress | distress | burnout | trauma :: Good.
+#
+^ I can explain positive psychology.
+- Studies **well-being, resilience, strengths**, not only illness. **Subjective well-being**. 
+- **Gratitude**, exercise, close relationships, purpose, use of **signature strengths** raise it. **Virtues**: wisdom, courage, humanity, justice, temperance, transcendence. **Posttraumatic growth**.
+- Money adds less once needs are met.
+- People adapt to good and bad events, so happiness often drifts back toward its usual level. Habits such as writing down things you are grateful for show small but real gains in studies.
+> Finds new purpose after illness => **posttraumatic growth**
+~ resilience = recovering from difficulty
+~ subjective well-being = how satisfied a person feels with life
+? Which best predicts lasting happiness? | Close relationships | A new car | Fame | Winning once :: Social.
+? Positive psychology asks mainly | what helps people thrive | what drugs work | how to diagnose | how rats learn :: Seligman.
+! Writing weekly about things you are thankful for tends to | raise well-being | lower it | cure all disorders | change IQ :: Gratitude.
+! Kindness and love belong to the virtue of | humanity | justice | wisdom | temperance :: Category.
+! Posttraumatic growth means | positive change after struggling with crisis | no pain | a disorder | forgetting :: Growth.
+#
+^ I can explain how disorders are understood.
+- **Criteria**: **dysfunction, distress, deviation** from norms. **DSM** and **ICD** classify. Labels help treatment but bring **stigma**; **Rosenhan**.
+- **Perspectives**: behavioral, psychodynamic, humanistic, cognitive, evolutionary, sociocultural, biological. **Eclectic**.
+- **Biopsychosocial** model; **diathesis–stress**: vulnerability + stress.
+- Behavior that is odd is not automatically a disorder; it must cause real distress or make daily life hard, and culture must be considered. Different views may all explain part of one case.
+> Genetic risk + job loss → depression => **diathesis–stress**
+~ DSM = the manual used to classify mental disorders
+~ diathesis–stress model = disorders come from vulnerability plus stress
+? A cognitive psychologist would explain depression by | negative thought patterns | brain chemistry | unconscious conflict | rewards :: Thinking.
+? The biopsychosocial model joins | biological, psychological and social causes | two drugs | body and soul only | DSM and ICD :: Whole.
+! A benefit of diagnosis is that it | guides treatment and research | ends stigma | cures | is perfect :: Shared terms.
+! The sociocultural view would look at | poverty and discrimination | neurons | dreams | reflexes :: Context.
+! Why might twin sisters differ, one ill and one not? | Different stress on a shared vulnerability | Different genes entirely | The DSM | Luck of names :: Model.
+#
+^ I can describe categories of disorders.
+- **Neurodevelopmental**: ADHD, autism. **Schizophrenia spectrum**: **positive** (delusions, hallucinations, disorganized speech) and **negative** symptoms (flat affect), dopamine. **Depressive**; **bipolar I, II** (mania, hypomania).
+- **Anxiety**: phobia, agoraphobia, **panic**, social, **generalized**. **OCD**, hoarding. **Dissociative**: amnesia, identity. **Trauma**: **PTSD**. **Eating**: anorexia, bulimia.
+- **Personality**: **cluster A** odd (paranoid, schizoid, schizotypal), **B** dramatic (antisocial, borderline, histrionic, narcissistic), **C** anxious (avoidant, dependent, obsessive-compulsive).
+- *Positive* symptoms are added experiences and *negative* ones are missing abilities, not good and bad. These lists are for study; only a trained professional can diagnose. If you are struggling, talk with someone you trust.
+> Hands washed 50 times to stop dread => **OCD** (compulsion)
+~ delusion = a false belief held in spite of evidence
+~ compulsion = an act a person feels driven to repeat
+? Sudden attacks of terror without clear cause suggest | panic disorder | OCD | bipolar disorder | ADHD :: Attacks.
+? Days of high energy, little sleep and wild spending, then depression, suggest | bipolar disorder | schizophrenia | PTSD | anorexia :: Mania.
+! Hearing voices is a ___ symptom of schizophrenia. | positive | negative | depressive | dissociative :: Added.
+! Flashbacks after combat are typical of | PTSD | hoarding | autism | dependent personality :: Trauma.
+! Lack of guilt and disregard for others' rights fits ___ personality disorder. | antisocial | avoidant | schizoid | dependent :: Cluster B.
+#
+^ I can describe treatment.
+- **Psychodynamic**: free association, dream interpretation. **Humanistic**: **person-centered**: active listening. **Behavioral**: **exposure**, **systematic desensitization**, aversion, **token economy**, biofeedback. **Cognitive**: restructuring; **CBT, DBT, REBT**. Group; hypnosis for pain.
+- **Biomedical**: **antidepressants** (SSRIs), **antianxiety**, **lithium**, **antipsychotics** (**tardive dyskinesia**); **ECT**, **TMS**; psychosurgery rare.
+- **Ethics**: do no harm, confidentiality, respect. **Deinstitutionalization**. **Evidence-based**; therapeutic alliance; cultural humility.
+- Drugs and talking therapy together often work better than either alone. When judging a treatment, ask for a comparison group, since many people improve with time or because they expect to.
+> Relax while moving closer to a spider step by step => **systematic desensitization**
+~ cognitive therapy = changing harmful thought patterns
+~ token economy = rewards that can be exchanged for goods
+? Which drug group is used for bipolar disorder? | Lithium | Antipsychotics only | Stimulants | Antihistamines :: Mood stabilizer.
+? A therapist who challenges *I always fail* is using | cognitive restructuring | free association | aversion | ECT :: Thoughts.
+! Uncontrolled movements after long use of antipsychotics are | tardive dyskinesia | mania | apraxia | a phobia :: Side effect.
+! Closing large mental hospitals from the 1950s is called | deinstitutionalization | eclecticism | biofeedback | exposure :: Community care.
+! The bond of trust between client and therapist is the | therapeutic alliance | transference only | token economy | placebo :: Key factor.
+@ap AP Psychology > Science practices, Research methods | How psychologists find out what is true.
+#
+^ I can design experiments and name variables.
+- **Hypothesis** (testable), **independent** variable (changed), **dependent** (measured), **operational definitions**, **confounding** variables.
+- **Random assignment** makes groups equal; **random sampling** lets results generalize. **Control group, placebo, single- and double-blind**.
+- Only experiments show **cause**. **Falsifiable**, **replication**, peer review.
+- Keep the two *randoms* apart: sampling decides who is in the study, assignment decides which group they join. The exam asks for this difference again and again.
+> Neither patients nor doctors know who got the drug => **double-blind**
+~ operational definition = exactly how a variable is measured
+~ confounding variable = another factor that could explain the result
+? To test whether music helps memory, the independent variable is | music or no music | memory score | age | room size :: Changed.
+? Random assignment is used to | make groups alike before treatment | pick from the population | measure results | remove placebos :: Equal.
+! *Stress measured by cortisol level in saliva* is | an operational definition | a hypothesis | a confound | a placebo :: Precise.
+! If the music group also slept longer, sleep is | a confounding variable | the dependent variable | a control | random :: Alternate.
+! Only an experiment allows a conclusion about | cause and effect | averages | opinions | correlation :: Manipulate.
+#
+^ I can use correlation and other designs.
+- **Correlation** r from −1 to +1: direction and strength; **not cause**: **third variable**, **directionality**. **Case study** (deep, rare), **survey** (wording, **social desirability**, self-report), **naturalistic observation**, **meta-analysis**.
+- **Sampling**: random, stratified, **convenience**. **Bias**: sampling, **hindsight**, **confirmation**, **overconfidence**, experimenter. **Hawthorne effect**.
+- **Quantitative** (**Likert**) and **qualitative** (interview).
+- A correlation of −0.8 is stronger than one of +0.5, because strength is the distance from zero. Case studies give ideas for research but cannot be applied to everyone.
+> Ice cream and drowning rise together => **third variable**: heat
+~ correlation coefficient = a number showing the strength and direction of a link
+~ hindsight bias = *I knew it all along*
+? Which correlation is strongest? | −0.85 | +0.60 | +0.10 | −0.30 :: Farthest from 0.
+? Studying one person with a rare brain injury is a | case study | survey | meta-analysis | experiment :: Depth.
+! Asking only your classmates is a ___ sample. | convenience | random | stratified | blind :: Easy.
+! A study joining the results of 40 studies is a | meta-analysis | case study | survey | replication failure :: Combine.
+! People acting better since they know they are watched is a problem for | observation | archives | meta-analysis | blind review :: Reactivity.
+#
+^ I can use statistics in psychology.
+- **Center**: mean, median, mode. **Spread**: **range, standard deviation**. **Normal curve**: 68–95–99.7. **Skew**: mean pulled to the tail. **Percentile rank**. Bimodal. **Regression toward the mean**.
+- **Statistical significance**: p < 0.05: unlikely by chance. **Effect size**: how large.
+- Larger samples, more trust.
+- A result can be significant but too small to matter, so report the effect size as well. When a few very high values stretch the data, use the median to describe the typical person.
+> Incomes with one billionaire => use the **median**
+~ standard deviation = typical distance from the mean
+~ statistical significance = a result unlikely to be due to chance
+?n Scores are 4, 6, 7, 7 and 11. What is the mean? | 7 |  | 0 :: (4 + 6 + 7 + 7 + 11) ÷ 5 = 7
+?n In a normal curve with mean 50 and SD 10, what percent lie between 40 and 60? | 68 | % | 0 :: 34 + 34 = 68
+! In a positively skewed distribution the mean is | higher than the median | lower | equal | zero :: Tail right.
+! p < 0.05 means that | the result is unlikely if chance alone acted | it is important | it is proved | 5% of people changed :: Chance.
+! A 90th percentile score is | equal to or better than about 90% of scores | 90% correct | 90 points | top 90 people :: Rank.
+#
+^ I can explain ethics.
+- **IRB** review (people), **IACUC** (animals). **Informed consent** (**assent** for minors), **protection from harm**, right to leave, **confidentiality/anonymity**, limited **deception** with **debriefing**.
+- **Confederates** act as participants.
+- Past abuses: Milgram, Little Albert, Tuskegee led to rules.
+- For an exam study, state one guideline and show exactly how the researcher met or broke it. Deception is allowed only when needed, harmless and explained afterward.
+> Explain the true purpose afterward => **debriefing**
+~ informed consent = agreeing after being told what the study involves
+~ debriefing = explaining the study and any deception afterward
+? A board that must approve research with people is the | IRB | DSM | APA journal | FDA :: Review.
+? Participants under 18 need | parental consent and their own assent | nothing | only assent | payment :: Minors.
+! Storing data without names protects | confidentiality | validity | random assignment | replication :: Privacy.
+! A person in on the study who pretends to be a participant is a | confederate | control | cohort | placebo :: Asch.
+! A participant who wishes to stop halfway | must be allowed to leave | must finish | loses credit | is replaced secretly :: Right.

@@ -1,0 +1,715 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "cardiac-physiology",
+ "title": "Cardiac physiology",
+ "subject": "Biology and health",
+ "grade": "university",
+ "level": "year-3",
+ "scene": "heart",
+ "summary": "Connect the electrical, mechanical and pressure events of one heartbeat, then regulate it.",
+ "standards": [
+  "Vision & Change: Structure & Function",
+  "Systems; AAMC Foundational Concept 3"
+ ],
+ "chapters": [
+  {
+   "id": "pump-design-and-circulation",
+   "title": "Pump design and circulation",
+   "goal": "I can relate chamber structure to pressure, resistance and flow.",
+   "activity": {
+    "text": "Pull the heart apart and compare the two ventricular walls. Same flow, very different pressure.",
+    "camera": "apart",
+    "set": {
+     "explode": 0.8,
+     "section": 0.56,
+     "playing": true
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the chamber that has to push blood the farthest.",
+     "accept": [
+      "lv"
+     ],
+     "wrong": {
+      "rv": "This one only pushes blood to the lungs, right next door. Which wall is thicker?",
+      "la": "The atria just pass blood down to the room below. Look lower.",
+      "ra": "The atria just pass blood down to the room below. Look lower."
+     },
+     "hints": [
+      "Pushing farther takes more muscle.",
+      "Look at the cut edges. One wall is about twice as thick as the others."
+     ],
+     "success": "You read the job from the shape: the longest trip needs the thickest wall."
+    }
+   },
+   "notes": [
+    "The circuits are in **series**, so left and right cardiac outputs are equal over time.",
+    "**Flow**: Q = ΔP/R. Systemic resistance is about 5–6 times pulmonary, so the LV generates ~120 mmHg and the RV ~25 mmHg.",
+    "**Poiseuille**: R = 8ηL/(πr⁴). Halving the radius raises resistance **16-fold**; arterioles are the main site of control.",
+    "**Laplace**: wall stress σ = Pr/(2h). Chronic pressure overload causes **concentric** hypertrophy (h rises); volume overload causes **eccentric** (r rises).",
+    "MAP ≈ DBP + ⅓(SBP − DBP), and MAP − CVP = CO × TPR.",
+    "**Coronary flow** to the LV occurs mostly in **diastole**, when wall compression is lowest."
+   ],
+   "example": {
+    "q": "BP is 130/70 mmHg, CO is 5 L/min and CVP is 5 mmHg. Find TPR.",
+    "a": "MAP = 70 + 60/3 = 90. TPR = (90 − 5)/5 = **17 mmHg·min/L**."
+   },
+   "words": [
+    [
+     "total peripheral resistance",
+     "the resistance of the whole systemic circuit"
+    ],
+    [
+     "afterload",
+     "the wall stress the ventricle must develop to eject"
+    ],
+    [
+     "preload",
+     "end-diastolic stretch of the myocardium"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "An arteriole's radius falls by half. Its resistance is multiplied by…",
+     "options": [
+      "16",
+      "2",
+      "4",
+      "8"
+     ],
+     "why": "R ∝ 1/r⁴."
+    },
+    {
+     "q": "BP is 120/75 mmHg. What is the mean arterial pressure?",
+     "number": 90.0,
+     "unit": "mmHg",
+     "tolerance": 0.0,
+     "why": "75 + 45/3."
+    }
+   ],
+   "test": [
+    {
+     "q": "CO is 6 L/min, MAP is 95 and CVP is 5 mmHg. Find TPR in mmHg·min/L.",
+     "number": 15.0,
+     "unit": "mmHg·min/L",
+     "tolerance": 0.0,
+     "why": "90/6."
+    },
+    {
+     "q": "Chronic aortic stenosis most directly leads to…",
+     "options": [
+      "concentric LV hypertrophy",
+      "eccentric LV dilation",
+      "RV hypertrophy",
+      "LV atrophy"
+     ],
+     "why": "Pressure overload adds sarcomeres in parallel, increasing h."
+    },
+    {
+     "q": "Why does tachycardia threaten LV perfusion?",
+     "options": [
+      "It shortens diastole more than systole",
+      "It lowers viscosity",
+      "It raises coronary radius",
+      "It stops ventricular systole"
+     ],
+     "why": "Left coronary flow depends on diastolic time."
+    }
+   ],
+   "from": "heart/apart"
+  },
+  {
+   "id": "cardiac-electrophysiology",
+   "title": "Cardiac electrophysiology",
+   "goal": "I can explain pacemaker and ventricular action potentials and the ECG.",
+   "activity": {
+    "text": "Follow the impulse. It stalls at the AV node, then races through the ventricles.",
+    "camera": "nerve",
+    "highlight": [
+     "saNode",
+     "avNode"
+    ],
+    "set": {
+     "layers": {
+      "nerve": true,
+      "muscle": true,
+      "vessels": false,
+      "blood": false,
+      "valves": false
+     },
+     "explode": 0,
+     "section": 0.56,
+     "playing": true,
+     "params": {
+      "slowmo": 0.2
+     }
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "Why is it useful for the spark to pause in the middle?",
+     "options": [
+      {
+       "text": "It lets the heart rest",
+       "feedback": "Rest comes later, while the ventricles fill. The pause is much shorter than that."
+      },
+      {
+       "text": "The top rooms can empty before the bottom rooms squeeze",
+       "feedback": "",
+       "correct": true
+      },
+      {
+       "text": "The spark runs out of energy",
+       "feedback": "It leaves the node and speeds up again, so it has not run down."
+      }
+     ],
+     "hints": [
+      "Watch what the atria are doing during the pause."
+     ],
+     "success": "A delay at one point puts the two squeezes in the right order."
+    }
+   },
+   "notes": [
+    "**SA node** phase 4: funny current **I_f** (Na⁺ in), then T-type Ca²⁺. Phase 0 is **L-type Ca²⁺**, so the upstroke is slow. Phase 3 is K⁺ out.",
+    "**Ventricular myocyte**: 0 fast Na⁺ in; 1 transient K⁺ out; **2 plateau**, Ca²⁺ in balancing K⁺ out; 3 K⁺ out; 4 rest near −90 mV (I_K1).",
+    "The long **refractory period** prevents tetanus.",
+    "Conduction: SA → atria → **AV node (~100 ms delay)** → His → bundle branches → **Purkinje** (fastest). Ventricles activate endocardium to epicardium and repolarize in reverse, so the **T wave is upright**.",
+    "**ECG**: P atrial depolarization; PR 120–200 ms; QRS < 120 ms ventricular depolarization; T repolarization. Rate = 300 ÷ large boxes between R waves.",
+    "**AV block**: first degree, long PR; Mobitz I, PR lengthens then drops; Mobitz II, sudden drops; third degree, dissociation."
+   ],
+   "example": {
+    "q": "RR is 4 large boxes and PR is 0.28 s, constant, with every P followed by QRS. Interpret.",
+    "a": "Rate = 300/4 = **75 bpm**. PR > 0.20 s with 1:1 conduction: **first-degree AV block**."
+   },
+   "words": [
+    [
+     "funny current",
+     "the hyperpolarization-activated inward current that drives pacemaking"
+    ],
+    [
+     "refractory period",
+     "the time when a cell cannot fire again"
+    ],
+    [
+     "Nernst potential",
+     "the voltage at which net flux of an ion is zero"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Phase 0 in SA node cells is mainly carried by…",
+     "options": [
+      "L-type Ca²⁺",
+      "Fast Na⁺",
+      "K⁺",
+      "Cl⁻"
+     ],
+     "why": "Fast Na⁺ channels are largely inactivated at nodal voltages."
+    },
+    {
+     "q": "The plateau of the ventricular action potential reflects…",
+     "options": [
+      "Ca²⁺ entry balanced by K⁺ exit",
+      "Na⁺ entry alone",
+      "a closed K⁺ channel only",
+      "the Na⁺/K⁺ pump stopping"
+     ],
+     "why": "It couples excitation to contraction."
+    }
+   ],
+   "test": [
+    {
+     "q": "R waves are 5 large boxes apart in a regular rhythm. What is the rate?",
+     "number": 60.0,
+     "unit": "bpm",
+     "tolerance": 0.0,
+     "why": "300/5."
+    },
+    {
+     "q": "P waves march through at 80/min and QRS complexes at 35/min with no relationship. This is…",
+     "options": [
+      "third-degree AV block",
+      "first-degree block",
+      "Mobitz I",
+      "atrial fibrillation"
+     ],
+     "why": "Atria and ventricles are dissociated."
+    },
+    {
+     "q": "Why is the T wave normally upright in leads where QRS is upright?",
+     "options": [
+      "Repolarization runs epicardium to endocardium",
+      "Repolarization runs the same way as depolarization",
+      "The atria repolarize then",
+      "K⁺ enters the cell"
+     ],
+     "why": "Opposite direction and opposite polarity give the same sign."
+    }
+   ],
+   "from": "heart/spark"
+  },
+  {
+   "id": "the-cardiac-cycle",
+   "title": "The cardiac cycle",
+   "goal": "I can align valve events, pressures, volumes and heart sounds.",
+   "activity": {
+    "text": "Scrub through the beat slowly. The valves respond only to pressure differences.",
+    "camera": "valves",
+    "highlight": [
+     "mitral",
+     "tricuspid"
+    ],
+    "set": {
+     "explode": 0,
+     "section": 0.6,
+     "playing": false,
+     "time": 0.7,
+     "layers": {
+      "valves": true,
+      "muscle": true,
+      "blood": true,
+      "nerve": false
+     }
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "The left ventricle is about to squeeze. Click the valve that stops blood going back up into the left atrium.",
+     "accept": [
+      "mitral"
+     ],
+     "wrong": {
+      "tricuspid": "Right idea, wrong side. This one guards the right atrium. Remember that left and right are the patient’s.",
+      "aorticValve": "This is the way out. It has to open when the ventricle squeezes.",
+      "pulmonaryValve": "This one leads to the lungs, from the other ventricle.",
+      "lv": "That is the ventricle itself. Look for the pale flaps above it.",
+      "la": "That is the room being protected. Look at its floor."
+     },
+     "hints": [
+      "It sits between the upper and lower rooms.",
+      "On screen, the patient’s left is on your right.",
+      "It has two flaps. The one on the other side has three."
+     ],
+     "success": "The squeeze that would push blood backward is the same squeeze that slams the door."
+    }
+   },
+   "notes": [
+    "**Isovolumetric contraction**: mitral closes (**S1**); all valves shut; pressure rises.",
+    "**Ejection**: the aortic valve opens when LV pressure > aortic pressure.",
+    "**Isovolumetric relaxation**: the aortic valve closes (**S2**, dicrotic notch); all valves shut.",
+    "**Filling**: the mitral valve opens when LV < LA pressure. Rapid filling, diastasis, then atrial kick (~20%).",
+    "**S3**: rapid filling of a volume-loaded ventricle. **S4**: atrial kick into a stiff one.",
+    "**JVP**: a (atrial contraction), c, x descent, v (venous filling), y descent.",
+    "**Murmurs**: aortic stenosis, systolic crescendo–decrescendo; mitral regurgitation, holosystolic; aortic regurgitation, early diastolic; mitral stenosis, diastolic rumble with opening snap."
+   ],
+   "example": {
+    "q": "LV is 100 mmHg, aorta 85, LA 10. Which valves are open, and in which phase?",
+    "a": "LV > aorta: aortic **open**. LV > LA: mitral **closed**. This is **ejection**."
+   },
+   "words": [
+    [
+     "isovolumetric",
+     "with no change in volume because all valves are closed"
+    ],
+    [
+     "dicrotic notch",
+     "the dip in aortic pressure at aortic valve closure"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "S1 is produced by closure of the…",
+     "options": [
+      "AV valves",
+      "semilunar valves",
+      "aortic valve only",
+      "atrial septum"
+     ],
+     "why": "S2 is the semilunar valves."
+    },
+    {
+     "q": "During isovolumetric relaxation the LV volume equals…",
+     "options": [
+      "ESV",
+      "EDV",
+      "SV",
+      "zero"
+     ],
+     "why": "Ejection is over and filling has not begun."
+    }
+   ],
+   "test": [
+    {
+     "q": "LV pressure 40, aortic 80, LA 8 mmHg, with LV pressure rising. The phase is…",
+     "options": [
+      "isovolumetric contraction",
+      "ejection",
+      "rapid filling",
+      "isovolumetric relaxation"
+     ],
+     "why": "Above LA, below aorta, and rising."
+    },
+    {
+     "q": "A holosystolic murmur loudest at the apex, radiating to the axilla, suggests…",
+     "options": [
+      "mitral regurgitation",
+      "aortic stenosis",
+      "mitral stenosis",
+      "aortic regurgitation"
+     ],
+     "why": "Flow from LV to LA lasts all systole."
+    },
+    {
+     "q": "An S4 implies…",
+     "options": [
+      "a stiff ventricle",
+      "a dilated compliant ventricle",
+      "an open ductus",
+      "atrial fibrillation"
+     ],
+     "why": "It needs an effective atrial contraction."
+    }
+   ],
+   "from": "heart/doors"
+  },
+  {
+   "id": "pressure-volume-loops",
+   "title": "Pressure–volume loops",
+   "goal": "I can compute stroke volume, EF and work and predict loop shifts.",
+   "activity": {
+    "text": "Watch ventricular volume. Picture plotting it against pressure: up on the right, across the top, down on the left, back along the bottom.",
+    "camera": "left",
+    "set": {
+     "section": 0.56,
+     "explode": 0,
+     "playing": true,
+     "params": {
+      "heartRate": 70,
+      "strokeVolume": 70,
+      "slowmo": 0.35
+     },
+     "layers": {
+      "muscle": true,
+      "vessels": true,
+      "valves": true,
+      "blood": true,
+      "nerve": false
+     }
+    }
+   },
+   "notes": [
+    "**SV = EDV − ESV**. **EF = SV/EDV**, normally 55–70%. **CO = HR × SV**.",
+    "**Stroke work** ≈ loop area ≈ MAP × SV.",
+    "**Preload up**: EDV rises, SV rises, same ESPVR.",
+    "**Afterload up**: ESV rises, SV falls, taller narrow loop.",
+    "**Contractility up**: ESPVR is steeper, ESV falls, SV and EF rise.",
+    "**Compliance down** (diastolic dysfunction): the EDPVR shifts up; high filling pressure with preserved EF.",
+    "**Fick**: CO = V̇O₂/(CaO₂ − CvO₂)."
+   ],
+   "example": {
+    "q": "EDV 140 mL, ESV 60 mL, HR 75. Find SV, EF and CO.",
+    "a": "SV = **80 mL**. EF = 80/140 = **57%**. CO = 6,000 mL/min = **6.0 L/min**."
+   },
+   "words": [
+    [
+     "ejection fraction",
+     "stroke volume ÷ end-diastolic volume"
+    ],
+    [
+     "ESPVR",
+     "the end-systolic pressure–volume relationship, whose slope indexes contractility"
+    ],
+    [
+     "Fick principle",
+     "flow equals uptake divided by the arteriovenous difference"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Increased afterload alone first causes…",
+     "options": [
+      "ESV up, SV down",
+      "ESV down, SV up",
+      "EDV down, SV up",
+      "no change"
+     ],
+     "why": "The ventricle stops ejecting earlier on the ESPVR."
+    },
+    {
+     "q": "EDV is 120 mL and ESV is 50 mL. What is the EF in percent?",
+     "number": 58.3,
+     "unit": "%",
+     "tolerance": 0.5,
+     "why": "70/120."
+    }
+   ],
+   "test": [
+    {
+     "q": "V̇O₂ is 250 mL/min, arterial O₂ is 200 mL/L and mixed venous is 150 mL/L. What is CO in L/min?",
+     "number": 5.0,
+     "unit": "L/min",
+     "tolerance": 0.0,
+     "why": "250/50."
+    },
+    {
+     "q": "A drug steepens the ESPVR without changing EDV or afterload. It is a…",
+     "options": [
+      "positive inotrope",
+      "venodilator",
+      "volume expander",
+      "pure vasoconstrictor"
+     ],
+     "why": "Greater contractility lowers ESV."
+    },
+    {
+     "q": "A patient has an EF of 62%, high filling pressures and dyspnea. This suggests…",
+     "options": [
+      "HFpEF, with reduced compliance",
+      "HFrEF",
+      "normal physiology",
+      "reduced contractility"
+     ],
+     "why": "Systolic emptying is preserved."
+    }
+   ]
+  },
+  {
+   "id": "regulation-of-output",
+   "title": "Regulation of output",
+   "goal": "I can explain Frank–Starling, autonomic control and the Guyton analysis.",
+   "activity": {
+    "text": "Find the stroke volume an athlete needs. Then ask what physiological change could produce it.",
+    "camera": "left",
+    "highlight": [
+     "lv"
+    ],
+    "set": {
+     "layers": {
+      "nerve": false,
+      "muscle": true,
+      "vessels": true,
+      "blood": true,
+      "valves": true
+     },
+     "explode": 0,
+     "section": 0.56,
+     "playing": true,
+     "params": {
+      "heartRate": 70,
+      "strokeVolume": 60,
+      "slowmo": 0.35
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "This athlete’s heart beats only 50 times a minute at rest. Find the blood per beat that still delivers 5 liters.",
+     "goal": {
+      "all": [
+       {
+        "param": "heartRate",
+        "op": "between",
+        "value": [
+         49.5,
+         50.5
+        ]
+       },
+       {
+        "measure": "output",
+        "op": "between",
+        "value": [
+         4.9,
+         5.1
+        ]
+       }
+      ]
+     },
+     "watch": "output",
+     "hold": 0.6,
+     "hints": [
+      "Set the heart rate to 50 first.",
+      "You need 5,000 mL from 50 beats. How much is that for each beat?"
+     ],
+     "success": "5,000 ÷ 50 = 100 mL. Training makes each beat bigger, so the heart can beat less often."
+    },
+    "formula": "CO = HR × SV"
+   },
+   "notes": [
+    "**Frank–Starling**: greater EDV gives greater SV, through length-dependent Ca²⁺ sensitivity and overlap. It matches the two ventricles beat by beat.",
+    "**E–C coupling**: Ca²⁺ enters through L-type channels and triggers **RyR2** release (CICR); Ca²⁺ binds troponin C; **SERCA** and **NCX** remove it.",
+    "**Sympathetic (β₁, Gs, cAMP, PKA)**: raises I_f and Ca²⁺ current; phosphorylates **phospholamban**, so relaxation also speeds up (lusitropy).",
+    "**Parasympathetic (M₂, Gi)**: opens I_{K,ACh}; slows SA and AV nodes, with little effect on ventricular contractility.",
+    "**Baroreflex**: carotid sinus (IX) and aortic arch (X) → NTS. Falling pressure lowers firing, raising sympathetic and lowering vagal tone. **RAAS**, ADH and ANP act over hours to days.",
+    "**Guyton**: venous return = (P_msf − RAP)/RVR. Steady state is where cardiac function and venous return curves cross."
+   ],
+   "example": {
+    "q": "P_msf is 8 mmHg, RAP is 1 and RVR is 1.4 mmHg·min/L. Find venous return.",
+    "a": "7/1.4 = **5 L/min**."
+   },
+   "words": [
+    [
+     "inotropy",
+     "the strength of contraction at a given preload and afterload"
+    ],
+    [
+     "lusitropy",
+     "the rate of relaxation"
+    ],
+    [
+     "mean systemic filling pressure",
+     "the pressure everywhere if flow stopped"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Phosphorylating phospholamban…",
+     "options": [
+      "relieves inhibition of SERCA",
+      "blocks RyR2",
+      "opens Na⁺ channels",
+      "inhibits troponin C"
+     ],
+     "why": "Faster uptake gives faster relaxation and larger stores."
+    },
+    {
+     "q": "Standing up suddenly lowers MAP. Baroreceptor firing…",
+     "options": [
+      "decreases",
+      "increases",
+      "is unchanged",
+      "becomes irregular only"
+     ],
+     "why": "Less stretch, less firing, more sympathetic drive."
+    }
+   ],
+   "test": [
+    {
+     "q": "Atropine raises heart rate by…",
+     "options": [
+      "blocking M₂ receptors",
+      "activating β₁ receptors",
+      "blocking α₁ receptors",
+      "opening I_{K,ACh}"
+     ],
+     "why": "It removes vagal tone."
+    },
+    {
+     "q": "P_msf is 7 mmHg, RAP is 2 and RVR is 1.0 mmHg·min/L. What is venous return in L/min?",
+     "number": 5.0,
+     "unit": "L/min",
+     "tolerance": 0.0,
+     "why": "(7 − 2)/1.0."
+    },
+    {
+     "q": "Hemorrhage shifts the venous return curve…",
+     "options": [
+      "down and to the left",
+      "up and to the right",
+      "not at all",
+      "only in slope"
+     ],
+     "why": "Lower blood volume lowers P_msf."
+    }
+   ],
+   "from": "heart/output"
+  },
+  {
+   "id": "failure-shock-and-pharmacology",
+   "title": "Failure, shock and pharmacology",
+   "goal": "I can predict hemodynamics in disease and the effect of major drugs.",
+   "activity": {
+    "text": "This heart is fast with a small stroke volume. Read the output. Is the compensation enough?",
+    "camera": "valves",
+    "set": {
+     "section": 0.6,
+     "explode": 0,
+     "playing": true,
+     "params": {
+      "heartRate": 110,
+      "strokeVolume": 45
+     },
+     "layers": {
+      "muscle": true,
+      "vessels": true,
+      "valves": true,
+      "blood": true,
+      "nerve": false
+     }
+    }
+   },
+   "notes": [
+    "**HFrEF**: low contractility → low CO → RAAS and sympathetic activation → Na⁺ and water retention and **remodeling**. Backward failure: LV → pulmonary edema; RV → peripheral edema, high JVP.",
+    "**Starling forces**: J_v = K_f[(P_c − P_i) − σ(π_c − π_i)]. High P_c or low π_c causes edema.",
+    "**Shock** (CO, PCWP, SVR): hypovolemic ↓↓↑; cardiogenic ↓↑↑; distributive (early septic) ↑ ↓/normal ↓; obstructive ↓, variable, ↑.",
+    "**Drugs**: β-blockers lower HR, contractility and renin; ACE inhibitors lower afterload and remodeling; loop diuretics lower preload; nitrates mainly venodilate; **digoxin** inhibits Na⁺/K⁺-ATPase, slowing NCX and raising Ca²⁺.",
+    "**Ischemia**: O₂ demand rises with HR, contractility and wall stress. Extraction is already near maximal, so supply rises only through **flow**."
+   ],
+   "example": {
+    "q": "CO is 2.5 L/min, PCWP 28 mmHg, SVR high, skin cold. Which kind of shock?",
+    "a": "Low output with **high** left-sided filling pressure: **cardiogenic**."
+   },
+   "words": [
+    [
+     "pulmonary capillary wedge pressure",
+     "an estimate of left atrial pressure"
+    ],
+    [
+     "remodeling",
+     "maladaptive change in ventricular size, shape and structure"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which profile fits early septic shock?",
+     "options": [
+      "High CO, low SVR",
+      "Low CO, high SVR",
+      "Low CO, high PCWP",
+      "High SVR, high PCWP"
+     ],
+     "why": "Vasodilation is the primary problem."
+    },
+    {
+     "q": "Digoxin raises contractility by first inhibiting…",
+     "options": [
+      "Na⁺/K⁺-ATPase",
+      "SERCA",
+      "the L-type channel",
+      "β₁ receptors"
+     ],
+     "why": "Higher Na⁺ inside slows Ca²⁺ extrusion."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which lowers myocardial O₂ demand most directly by reducing preload?",
+     "options": [
+      "Nitrates",
+      "Digoxin",
+      "Phenylephrine",
+      "Dobutamine"
+     ],
+     "why": "Venodilation reduces EDV and wall stress."
+    },
+    {
+     "q": "Low CO, low PCWP and high SVR after trauma suggest…",
+     "options": [
+      "hypovolemic shock",
+      "cardiogenic shock",
+      "septic shock",
+      "anaphylaxis"
+     ],
+     "why": "Filling is inadequate."
+    },
+    {
+     "q": "Nephrotic syndrome causes edema mainly by lowering…",
+     "options": [
+      "plasma oncotic pressure",
+      "capillary hydrostatic pressure",
+      "K_f",
+      "interstitial oncotic pressure"
+     ],
+     "why": "Albumin is lost in urine."
+    }
+   ]
+  }
+ ]
+}

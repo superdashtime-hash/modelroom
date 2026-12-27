@@ -1,0 +1,401 @@
+@g4 Factors, multiples and patterns | Break numbers apart and spot the rules inside them.
+#
+^ I can find all the factor pairs of a number.
+. Set the view to Rows. Make 3 rows of 4, then 2 rows of 6. Both use 12 counters. | {"params":{"a":3,"b":4,"view":2},"layers":{"grid":true}}
+- A **factor** divides a number with nothing left over. 3 is a factor of 12 because 3 × 4 = 12.
+- Factors come in **pairs**: 1 × 12, 2 × 6, 3 × 4.
+- To find them all, try 1, 2, 3, 4 … and stop when the pairs start to repeat.
+- **Quick tests**: even numbers have factor 2; numbers ending in 0 or 5 have factor 5; if the digits add to a multiple of 3, so is the number.
+> Find all factors of 18. => 1 × 18, 2 × 9, 3 × 6. Next is 4 (no), 5 (no), 6 (repeat). **1, 2, 3, 6, 9, 18**
+~ factor = a number that divides another with no remainder
+~ factor pair = two numbers that multiply to a number
+? Which is a factor of 20? | 5 | 3 | 6 | 8 :: 5 × 4 = 20.
+?n One factor of 24 is 6. What is its partner? | 4 |  | 0 :: 24 ÷ 6 = 4
+! Which list has all the factors of 10? | 1, 2, 5, 10 | 2, 5 | 1, 10 | 10, 20, 30 :: Two pairs: 1 × 10 and 2 × 5.
+! Is 3 a factor of 141? | Yes, 1 + 4 + 1 = 6 | No, it ends in 1 | No, it is odd | Only 5 is :: The digits add to a multiple of 3.
+!n How many factors does 16 have? | 5 |  | 0 :: 1, 2, 4, 8 and 16: 1 + 1 + 1 + 1 + 1 = 5
+#
+^ I can list multiples and use them.
+. Make 4 rows, then change the number in each row from 1 to 5. The totals are multiples of 4. | {"params":{"a":4,"b":3,"view":2},"layers":{"grid":true}}
+- **Multiples** are what you get when you count by a number. Multiples of 6: 6, 12, 18, 24 …
+- Factors are **few**. Multiples go on **forever**.
+- If 6 is a factor of 30, then 30 is a multiple of 6.
+- A **common multiple** belongs to two lists: 12 is a multiple of 3 and of 4.
+> What is the first common multiple of 4 and 6? => 4, 8, **12** … 6, **12** … So **12**.
+~ multiple = the result of multiplying a number by a whole number
+~ common multiple = a multiple of two or more numbers
+? Which is a multiple of 7? | 42 | 1 | 24 | 17 :: 7 × 6 = 42.
+?n What is the 5th multiple of 8? | 40 |  | 0 :: 8 × 5 = 40
+! Which is a multiple of both 3 and 5? | 30 | 9 | 20 | 25 :: 3 × 10 and 5 × 6.
+! Which is true? | 8 is a factor of 32 | 32 is a factor of 8 | 8 is a multiple of 32 | 32 is a factor of 4 :: 8 × 4 = 32.
+!n Buns come in packs of 8 and burgers in packs of 6. What is the smallest number that lets you buy the same of each? | 24 |  | 0 :: 8 × 3 = 24
+#
+^ I can tell prime from composite.
+. Try to arrange 7 counters in equal rows. Only 1 row of 7 works. | {"params":{"a":1,"b":7,"view":2},"layers":{"grid":true}}
+- A **prime** number has exactly **two** factors: 1 and itself. 2, 3, 5, 7, 11, 13, 17, 19 …
+- A **composite** number has **more than two**.
+- **1** is neither. It has only one factor.
+- **2** is the only even prime.
+- To test a number, try dividing by 2, 3, 5 and 7.
+> Is 51 prime? => 5 + 1 = 6, so 3 is a factor: 3 × 17 = 51. **Composite.**
+~ prime = having exactly two factors
+~ composite = having more than two factors
+? Which is prime? | 13 | 9 | 15 | 1 :: Only 1 × 13.
+? Which is composite? | 21 | 2 | 19 | 11 :: 3 × 7 = 21.
+! Which is the only even prime? | 2 | 0 | 4 | 6 :: Every other even number has factor 2.
+! Which number is neither prime nor composite? | 1 | 2 | 3 | 9 :: It has one factor.
+!n How many primes are there from 1 to 10? | 4 |  | 0 :: 2, 3, 5 and 7: 1 + 1 + 1 + 1 = 4
+#
+^ I can follow and explain a number pattern.
+. Set 1 row of 3, then 2 rows, then 3 rows. The rule is add 3. | {"params":{"a":2,"b":3,"view":2},"layers":{"grid":true}}
+- A pattern has a **start** and a **rule**. Start 1, rule *add 3*: 1, 4, 7, 10 …
+- To find the rule, look at the change from each number to the next. Check it **every** time.
+- Rules can multiply too: 2, 6, 18, 54 (× 3).
+- Look for extra facts: in 1, 4, 7, 10 the numbers go odd, even, odd, even.
+> What are the next two: 50, 44, 38 …? => Rule: subtract 6. **32, 26**.
+~ rule = what you do each time to get the next number
+~ term = one number in a pattern
+?n What comes next: 5, 10, 20, 40, …? | 80 |  | 0 :: 40 × 2 = 80
+? What is the rule: 81, 27, 9, 3? | Divide by 3 | Subtract 54 | Subtract 6 | Divide by 9 :: 81 ÷ 3 = 27, and so on.
+!n Start at 4 and add 7 each time. What is the 4th number? | 25 |  | 0 :: 4 + 7 + 7 + 7 = 25
+! The rule is add 2, starting at 5. What is true of every number? | It is odd | It is even | It ends in 5 | It is prime :: Odd plus 2 stays odd.
+!n Shapes repeat: circle, square, star. What place in line is the 4th star? | 12 |  | 0 :: 3 × 4 = 12
+@g4 Decimals and tenths | Numbers between the whole numbers.
+#
+^ I can read tenths and hundredths.
+. If the big square is 1 whole, each stick is a tenth and each small cube is a hundredth. Show 135 and read it as 1.35. | {"params":{"n":135},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- Cut 1 into 10 equal parts: each is a **tenth**, 0.1. Cut a tenth into 10 parts: each is a **hundredth**, 0.01.
+- The **decimal point** splits wholes from parts.
+- 3.47 has 3 ones, 4 tenths, 7 hundredths. Say "three **and** forty-seven hundredths."
+- Each place is worth **10 times** the place to its right.
+> What is the 6 worth in 2.68? => It is in the tenths place: **6 tenths**, 0.6.
+~ tenth = one of ten equal parts
+~ hundredth = one of a hundred equal parts
+~ decimal point = the dot that splits wholes from parts
+? What is the 5 worth in 7.35? | 5 hundredths | 5 tenths | 5 ones | 5 tens :: Second place after the point.
+? How do you write four and nine tenths? | 4.9 | 4.09 | 49 | 0.49 :: And means the point.
+! Which is *six hundredths*? | 0.06 | 0.6 | 6.00 | 600 :: Hundredths is the second place.
+! In 8.24, which digit is in the tenths place? | 2 | 8 | 4 | 0 :: Just right of the point.
+!n How many hundredths make 1 whole? | 100 |  | 0 :: 10 × 10 = 100
+#
+^ I can change fractions to decimals.
+. Set 25. Think of it as 25 out of 100, which is 0.25. | {"params":{"n":25},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- 3/10 = 0.3. 27/100 = 0.27. 4/100 = 0.04.
+- 3/10 = 30/100, so **0.3 = 0.30**.
+- To add 3/10 + 4/100, change to hundredths: 30/100 + 4/100 = 34/100.
+- Good ones to know: 1/2 = 0.5, 1/4 = 0.25, 3/4 = 0.75.
+> Write 2 7/100 as a decimal. => 2 ones, 0 tenths, 7 hundredths: **2.07**.
+~ equal = worth the same
+? What is 9/10 as a decimal? | 0.9 | 0.09 | 9.10 | 9.0 :: Nine tenths.
+? What is 0.45 as a fraction? | 45/100 | 45/10 | 4/5 | 5/45 :: Forty-five hundredths.
+! Which equals 0.7? | 70/100 | 7/100 | 70/10 | 7/1 :: Seven tenths is seventy hundredths.
+! What is 1/2 as a decimal? | 0.5 | 0.2 | 1.2 | 0.12 :: 5 tenths is half of 10 tenths.
+! What is 2/10 + 5/100? | 25/100 | 7/110 | 7/100 | 7/10 :: 20/100 + 5/100.
+#
+^ I can compare decimals.
+. Show 40, then 38. As parts of 100, 0.40 is more than 0.38. | {"params":{"n":40},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- Line up the **points**. Compare from the **left**, one place at a time.
+- Add a zero so both have the same number of places: 0.4 = 0.40.
+- **More digits does not mean bigger**: 0.4 > 0.38.
+- On a number line, bigger is farther right.
+> Which is greater, 0.5 or 0.47? => 0.50 and 0.47: 5 tenths beats 4 tenths. **0.5**
+~ compare = decide which is greater, less or equal
+? Which is true? | 0.6 > 0.59 | 0.6 < 0.59 | 0.6 = 0.59 | 0.59 > 0.7 :: 60 hundredths beats 59.
+? Which is the least? | 0.08 | 0.8 | 0.18 | 0.81 :: It has 0 tenths.
+! Put in order from least: 1.2, 1.02, 1.12. | 1.02, 1.12, 1.2 | 1.2, 1.12, 1.02 | 1.02, 1.2, 1.12 | 1.12, 1.02, 1.2 :: Tenths are 0, 1 and 2.
+! Which equals 3.5? | 3.50 | 3.05 | 35 | 3.55 :: A zero at the end adds nothing.
+! Runner A finishes in 9.8 s and B in 9.75 s. Who is faster? | B | A | It is a tie | Can't tell :: Less time is faster, and 9.75 < 9.80.
+#
+^ I can use decimals with money.
+. Show 100 as one dollar, 10 as a dime and 1 as a penny. Set $3.42. | {"params":{"n":342},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- A **dime** is one tenth of a dollar. A **penny** is one hundredth.
+- $4.05 is 4 dollars and 5 cents. The **0** matters!
+- To add or subtract, line up the points.
+- To make change, count up from the price.
+> You buy a $3.65 snack with $5. What is the change? => $3.65 to $4 is $0.35, then $1 more: **$1.35**.
+~ cent = one hundredth of a dollar
+? How do you write 7 dollars and 8 cents? | $7.08 | $7.8 | $78 | $0.78 :: 8 hundredths.
+?n What is $2.50 + $1.25, in dollars? | 3.75 | dollars | 0 :: 2.50 + 1.25 = 3.75
+!n You pay $10 for a $6.40 toy. What is the change, in dollars? | 3.6 | dollars | 0 :: 10 − 6.40 = 3.6
+!n How many cents are 3 quarters and 2 dimes? | 95 | cents | 0 :: 3 × 25 + 2 × 10 = 95
+! Which is more money? | $0.60 | $0.06 | $0.16 | $0.56 :: 6 dimes.
+@g4 Angles | Measure turns in degrees.
+#
+^ I can measure an angle.
+. Turn the dial to 90, then 180, then 360. A full turn is 360°. | {"params":{"angle":90},"layers":{"triangle":true}}
+- An **angle** is made by two **rays** that share an end, the **vertex**. It measures how far one ray turns from the other.
+- We measure in **degrees** (°). A full turn is **360°**, a half turn **180°**, a quarter turn **90°**.
+- With a **protractor**: put the center on the vertex, the 0 line on one ray, and read where the other ray crosses. Use the scale that starts at 0 on your ray.
+- Longer rays do **not** make a bigger angle.
+> A clock hand moves from 12 to 3. How many degrees? => A quarter turn: 360 ÷ 4 = **90°**.
+~ vertex = the point where two rays meet
+~ degree = a unit for measuring angles
+~ protractor = a tool for measuring angles
+?n How many degrees are in a half turn? | 180 | ° | 0 :: 360 ÷ 2 = 180
+? What tool measures angles? | Protractor | Ruler | Scale | Compass that points north :: It shows 0 to 180.
+!n A pizza is cut in 8 equal slices. How many degrees is each angle? | 45 | ° | 0 :: 360 ÷ 8 = 45
+! You make both rays of an angle longer. The angle | stays the same | gets bigger | gets smaller | becomes 90° :: Only the turn matters.
+! Where does the center of the protractor go? | On the vertex | On the end of a ray | Between the rays | Off the page :: It lines up with the point.
+#
+^ I can name acute, right and obtuse angles.
+. Set 40, 90, 130 and 180. Name each one. | {"params":{"angle":40},"layers":{"triangle":true}}
+- **Acute**: less than 90°. **Right**: exactly 90°, a square corner. **Obtuse**: between 90° and 180°. **Straight**: exactly 180°.
+- A small square in the corner marks a right angle.
+- Test with the corner of a sheet of paper.
+> Name an angle of 105°. => It is more than 90° and less than 180°: **obtuse**.
+~ acute = less than 90°
+~ right angle = exactly 90°
+~ obtuse = more than 90° and less than 180°
+? What kind of angle is 35°? | Acute | Right | Obtuse | Straight :: Less than 90°.
+? What kind of angle is the corner of a book? | Right | Acute | Obtuse | Straight :: A square corner.
+! Which is obtuse? | 120° | 90° | 60° | 180° :: Between 90 and 180.
+! At 2 o'clock, the hands make an angle that is | acute | right | obtuse | straight :: 2 × 30 = 60 degrees.
+! A straight line has an angle of | 180° | 90° | 360° | 0.5° :: It is half a turn.
+#
+^ I can add angles and find missing ones.
+. Set 60. How much more to reach 90? To reach 180? | {"params":{"angle":60},"layers":{"triangle":true}}
+- Angles that sit side by side **add up**.
+- Two that make a **right** angle add to **90°**. Two that make a **straight** line add to **180°**. All around a point: **360°**.
+- To find a missing part, **subtract**.
+> A right angle is split in two. One part is 35°. Find the other. => 90 − 35 = **55°**.
+~ adjacent = side by side, sharing a ray
+?n Angles of 40° and 25° are side by side. How many degrees in all? | 65 | ° | 0 :: 40 + 25 = 65
+?n A straight angle is split into 110° and another part. How many degrees is it? | 70 | ° | 0 :: 180 − 110 = 70
+!n A right angle has parts of 20°, 30° and a missing part. How big is it? | 40 | ° | 0 :: 90 − 20 − 30 = 40
+!n Four angles around a point: 90°, 90°, 100° and one more. How big is it? | 80 | ° | 0 :: 360 − 90 − 90 − 100 = 80
+!n Three equal angles make a straight line. How many degrees is each? | 60 | ° | 0 :: 180 ÷ 3 = 60
+#
+^ I can draw an angle.
+. Set the dial to 75 without looking at the number first. Then check your guess. | {"params":{"angle":75},"layers":{"triangle":true}}
+- 1 Draw a **ray** and mark the vertex. 2 Put the protractor on it. 3 Find the degrees on the scale that starts at 0. 4 Make a **dot**. 5 Join the vertex to the dot. 6 Label it.
+- **Estimate** first: is it more or less than 90°?
+- If you wanted 50° and it looks obtuse, you read the wrong scale. 50 and 130 sit in the same spot.
+> You draw 70° but it looks obtuse. What happened? => You used the other scale and made 180 − 70 = **110°**.
+~ ray = a line with one end that goes on forever the other way
+~ estimate = a careful guess
+? What do you draw first? | A ray | The label | A circle | The dot for the degrees :: It is the first side.
+?n On a protractor, which number shares a spot with 40? | 140 |  | 0 :: 180 − 40 = 140
+! A 20° angle should look | very narrow | square | wide | flat :: It is far less than 90°.
+! You draw a 150° angle. It should be | obtuse | acute | right | straight :: Between 90 and 180.
+!n Lee draws an angle on the wrong scale. Lee wanted 65°. What did Lee draw? | 115 | ° | 0 :: 180 − 65 = 115
+@g4 Lines and symmetry | Name lines, sort triangles and fold shapes in half.
+#
+^ I can name points, lines, segments and rays.
+- A **point** is an exact spot. Name it with a capital letter.
+- A **line** goes on forever both ways (arrows on both ends). A **line segment** has two ends. A **ray** has one end.
+- Name them with two points: line AB, segment AB, ray AB (starts at A).
+- An **angle** is two rays from one point. Angle ABC has its vertex at **B**, the middle letter.
+> A flashlight beam starts at the bulb and keeps going. What is it like? => A **ray**.
+~ line = a straight path that goes on forever both ways
+~ line segment = part of a line with two ends
+? Which has two ends? | Segment | Line | Ray | Point :: You can measure it.
+? The edge of a ruler is most like a | segment | line | ray | point :: It starts and stops.
+! Angle PQR. Which point is the vertex? | Q | P | R | None :: The middle letter.
+! How many ends does a line have? | None | One | Two | Four :: It never stops.
+! Ray CD starts at | C | D | the middle | both :: The first letter is the end.
+#
+^ I can spot parallel and perpendicular lines.
+- **Parallel** lines never meet. They stay the same distance apart, like train tracks.
+- **Intersecting** lines cross.
+- **Perpendicular** lines cross at **right angles**, like a plus sign.
+- Shapes have them too: a rectangle has 2 pairs of parallel sides and 4 right angles.
+> Which sides of the letter **H** are parallel? => The two **tall** sides. The bar is perpendicular to both.
+~ parallel = always the same distance apart
+~ perpendicular = crossing at a right angle
+~ intersect = cross
+? The rungs of a ladder are | parallel | perpendicular to each other | curved | crossing :: They never meet.
+? The letter T has lines that are | perpendicular | parallel | curved | missing :: They make square corners.
+! Which shape has just one pair of parallel sides? | Trapezoid | Square | Rhombus | Rectangle :: The others have two pairs.
+! Two lines cross and make a 60° angle. They are | intersecting but not perpendicular | parallel | perpendicular | the same line :: Perpendicular needs 90°.
+! Which letter has parallel lines? | Z | L | V | T :: Its top and bottom.
+#
+^ I can sort triangles.
+- By **angles**: **right** (one 90°), **acute** (all less than 90°), **obtuse** (one more than 90°).
+- By **sides**: **equilateral** (3 equal), **isosceles** (at least 2 equal), **scalene** (none equal).
+- A triangle gets a name from each list: a *right scalene* triangle.
+- A triangle can never have two right angles.
+> Sides 5, 5, 8. One angle is 106°. Name it. => Two equal sides, one obtuse angle: **obtuse isosceles**.
+~ equilateral = all sides equal
+~ isosceles = with at least two equal sides
+~ scalene = with no equal sides
+? Sides 3, 4, 5. By sides it is | scalene | isosceles | equilateral | a square :: None are equal.
+? Angles 90°, 45°, 45°. It is | a right triangle | obtuse | equilateral | acute :: It has one right angle.
+! Angles 60°, 60°, 60°. It is | acute and equilateral | right | obtuse | scalene :: All are less than 90° and all sides match.
+! How many obtuse angles can a triangle have? | At most one | Two | Three | It must have two :: Two would be too wide to close.
+! Sides 7, 7, 3. It is | isosceles | scalene | equilateral | right for sure :: Two are equal.
+#
+^ I can find lines of symmetry.
+- A **line of symmetry** splits a shape into two parts that **match** when folded.
+- **Square**: 4. **Rectangle**: 2. **Equilateral triangle**: 3. **Regular hexagon**: 6. **Circle**: endless.
+- The diagonal of a plain rectangle is **not** a line of symmetry. Fold a sheet of paper and see.
+- To finish a half picture, make each point the **same distance** on the other side.
+> How many lines of symmetry does the letter **X** have? => Up and down, side to side, and both slants if its arms are equal and square: a plain X has at least **2**.
+~ line of symmetry = a fold line that makes two matching halves
+? How many lines of symmetry does a square have? | 4 | 2 | 1 | 0 :: Two through the sides and two through the corners.
+? Which letter has a line of symmetry? | A | F | G | R :: Fold it down the middle.
+! How many lines of symmetry does a rectangle that is not a square have? | 2 | 4 | 0 | 1 :: Its diagonals do not work.
+! Which shape has endless lines of symmetry? | Circle | Star | Triangle | Hexagon :: Any fold through the center.
+! A point is 3 squares left of the line of symmetry. Its match is | 3 squares right | 3 squares up | 6 squares right | on the line :: The same distance away.
+@g4 Converting units | Change between big and small units.
+#
+^ I can change metric units.
+- **Length**: 1 km = 1,000 m, 1 m = 100 cm. **Mass**: 1 kg = 1,000 g. **Volume**: 1 L = 1,000 mL.
+- Big unit → small unit: **multiply**. You need more of the small ones.
+- *Kilo-* means 1,000. *Centi-* means a hundredth. *Milli-* means a thousandth.
+- Choose units that fit: cm for a pencil, km for a trip.
+> How many centimeters are in 4 m? => 4 × 100 = **400 cm**.
+~ convert = change to another unit
+~ metric = the system that uses meters, grams and liters
+?n How many grams are in 5 kg? | 5000 | g | 0 :: 5 × 1000 = 5000
+? Which is best to measure the distance between two cities? | Kilometers | Centimeters | Grams | Milliliters :: It is the biggest length unit.
+!n How many meters are in 3 km? | 3000 | m | 0 :: 3 × 1000 = 3000
+!n How many centimeters are in 2 m and 35 cm? | 235 | cm | 0 :: 2 × 100 + 35 = 235
+!n A 2 L bottle fills 250 mL cups. How many cups? | 8 | cups | 0 :: 2000 ÷ 250 = 8
+#
+^ I can change customary units.
+- **Length**: 1 ft = 12 in, 1 yd = 3 ft, 1 mi = 5,280 ft.
+- **Weight**: 1 lb = 16 oz, 1 ton = 2,000 lb.
+- **Volume**: 1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 2 cups.
+- Again: big → small, **multiply**. Make a two-column table to help.
+> How many inches are in 5 ft 4 in? => 5 × 12 + 4 = **64 in**.
+~ customary = the system that uses feet, pounds and gallons
+~ ounce = a small unit of weight, 16 in a pound
+?n How many feet are in 6 yards? | 18 | ft | 0 :: 6 × 3 = 18
+?n How many ounces are in 3 pounds? | 48 | oz | 0 :: 3 × 16 = 48
+!n How many cups are in 1 gallon? | 16 | cups | 0 :: 4 × 2 × 2 = 16
+!n How many inches are in 3 feet 7 inches? | 43 | in | 0 :: 3 × 12 + 7 = 43
+!n How many pounds are in 4 tons? | 8000 | lb | 0 :: 4 × 2000 = 8000
+#
+^ I can change units of time.
+- 1 min = 60 s, 1 h = 60 min, 1 day = 24 h, 1 week = 7 days, 1 year = 12 months, about 52 weeks, 365 days.
+- Time does **not** go by tens! 1.5 hours is 90 minutes, not 150.
+- For elapsed time, jump along a number line: to the next hour, then whole hours, then extra minutes.
+> How many minutes are in 2 h 15 min? => 2 × 60 + 15 = **135 min**.
+~ elapsed time = how much time passed
+?n How many seconds are in 5 minutes? | 300 | s | 0 :: 5 × 60 = 300
+?n How many hours are in 3 days? | 72 | h | 0 :: 3 × 24 = 72
+!n How many minutes are in 3 h 20 min? | 200 | min | 0 :: 3 × 60 + 20 = 200
+! A movie starts at 6:45 and lasts 1 h 50 min. When does it end? | 8:35 | 8:95 | 7:35 | 8:25 :: 7:45, then 50 more minutes.
+!n How many days are in 8 weeks? | 56 | days | 0 :: 8 × 7 = 56
+#
+^ I can solve word problems with units.
+- **Make the units match first.** Change the bigger unit to the smaller one.
+- Then choose the operation. Then check that the answer makes sense.
+- Fractions can help: half a pound is 8 oz; a quarter hour is 15 min.
+> A 3 ft board is cut into 4-inch pieces. How many? => 3 ft = 36 in. 36 ÷ 4 = **9 pieces**.
+~ unit = what you measure with
+?n A rope is 2 m long. You cut off 45 cm. How many centimeters are left? | 155 | cm | 0 :: 200 − 45 = 155
+?n Sam drinks 500 mL three times a day. How many milliliters is that? | 1500 | mL | 0 :: 500 × 3 = 1500
+!n A baby weighs 7 lb 6 oz. How many ounces is that? | 118 | oz | 0 :: 7 × 16 + 6 = 118
+!n You run 400 m 5 times. How many kilometers is that? | 2 | km | 0 :: 400 × 5 ÷ 1000 = 2
+!n One gallon of milk is shared by 8 people. How many cups does each get? | 2 | cups | 0 :: 16 ÷ 8 = 2
+@g4 Large numbers | Read, round and add numbers up to a million.
+#
+^ I can read numbers to one million.
+. Look at hundreds, tens and ones. The same three places repeat in the thousands. | {"params":{"n":426},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- Places: ones, tens, hundreds, **thousands, ten thousands, hundred thousands, millions**.
+- Commas make groups of three. Read each group, then say its name: 426,315 is "four hundred twenty-six **thousand**, three hundred fifteen."
+- Each place is worth **10 times** the place to its right.
+- **Expanded form**: 52,070 = 50,000 + 2,000 + 70.
+> How many times greater is the 7 in 7,000 than the 7 in 700? => **10 times**.
+~ expanded form = a number written as a sum of its parts
+~ digit = any of the symbols 0 to 9
+? What is the 8 worth in 385,200? | 80,000 | 8,000 | 800 | 800,000 :: Ten thousands place.
+? Which is sixty thousand, forty? | 60,040 | 6,040 | 60,400 | 600,040 :: No hundreds; 4 tens.
+!n What is 300000 + 4000 + 50 + 6? | 304056 |  | 0 :: 300000 + 4000 + 50 + 6 = 304056
+!n The 5 in 50,000 is worth how many times the 5 in 500? | 100 |  | 0 :: 50000 ÷ 500 = 100
+! Which number has a 9 in the hundred thousands place? | 912,034 | 192,034 | 129,034 | 12,934 :: It is the sixth place from the right.
+#
+^ I can compare large numbers.
+. Set 409 and 490. The tens decide. | {"params":{"n":409},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- More digits means **greater** (for whole numbers): 100,000 > 99,999.
+- With the same number of digits, start at the **left**. The first place that differs decides.
+- **<** less than, **>** greater than, **=** equal.
+> Compare 482,915 and 482,951. => Same until the tens: 1 < 5. **482,915 < 482,951**
+~ greater than = more than, shown by >
+? Which is greatest? | 71,203 | 17,320 | 70,999 | 9,999 :: 71 thousand.
+? Which sign fits? 56,078 ___ 56,708 | < | > | = | + :: 0 hundreds is less than 7 hundreds.
+! Put in order from least: 30,300; 3,330; 33,000. | 3,330; 30,300; 33,000 | 33,000; 30,300; 3,330 | 3,330; 33,000; 30,300 | 30,300; 3,330; 33,000 :: Fewest digits first.
+! Which digit makes this true? 6_4,100 > 684,100 | 9 | 8 | 7 | 0 :: Only 9 is more than 8.
+! What is the greatest number you can make with 4, 0, 9, 2? | 9,420 | 9,402 | 4,920 | 9,240 :: Biggest digits on the left.
+#
+^ I can round to any place.
+. Set 648. To the nearest hundred it is 600, because the tens digit is 4. | {"params":{"n":648},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- Find the place. Look at the digit to its **right**. 0–4: keep. 5–9: add 1. All digits to the right become 0.
+- 37,482 to the nearest thousand: look at 4 → **37,000**.
+- If you add 1 to a 9, carry: 39,700 to the nearest thousand is **40,000**.
+- Rounding helps you **estimate**.
+> Round 265,310 to the nearest ten thousand. => The 6 is in that place. Next is 5, so go up: **270,000**.
+~ round = change to a near, easier number
+? Round 4,382 to the nearest hundred. | 4,400 | 4,300 | 4,000 | 4,380 :: 8 is 5 or more.
+? Round 72,150 to the nearest ten thousand. | 70,000 | 80,000 | 72,000 | 75,000 :: 2 is less than 5.
+! Round 199,620 to the nearest thousand. | 200,000 | 199,000 | 190,000 | 199,600 :: 6 rounds up, and 199 becomes 200.
+! Which number rounds to 50,000 to the nearest ten thousand? | 45,300 | 44,900 | 55,200 | 40,500 :: 45,000 to 54,999.
+!n Round 8,749 to the nearest ten. | 8750 |  | 0 :: 8749 + 1 = 8750
+#
+^ I can add and subtract large numbers.
+. Set 275 and add 48 more on the dial. Watch ten ones become a ten. | {"params":{"n":275},"layers":{"hundreds":true,"tens":true,"ones":true}}
+- Line up the **places**. Start with the ones.
+- **Adding**: 10 or more in a place? Carry 1 to the next.
+- **Subtracting**: not enough? Take 1 from the next place, worth 10 here. With zeros, go left until you find a digit.
+- **Check** subtraction by adding.
+> 40,002 − 1,538 => Borrow across the zeros: **38,464**. Check: 38,464 + 1,538 = 40,002.
+~ regroup = trade 10 of one place for 1 of the next
+?n What is 24,680 + 13,475? | 38155 |  | 0 :: 24680 + 13475 = 38155
+?n What is 50,000 − 12,345? | 37655 |  | 0 :: 50000 − 12345 = 37655
+!n What is 368,207 + 95,418? | 463625 |  | 0 :: 368207 + 95418 = 463625
+!n A town had 81,240 people. 6,875 moved away. How many are left? | 74365 | people | 0 :: 81240 − 6875 = 74365
+! Which is the best estimate of 48,912 + 31,087? | 80,000 | 70,000 | 90,000 | 8,000 :: 49,000 + 31,000.
+@g4 Area and perimeter formulas | Quick rules for measuring rectangles.
+#
+^ I can use a formula for area.
+- **Area** is the space inside, in **square** units.
+- For a rectangle: **A = l × w** (length times width).
+- For a square, both are the same: 6 cm by 6 cm = 36 cm².
+- Units matter: feet × feet = **square feet** (ft²).
+> A rug is 8 ft by 5 ft. What is its area? => 8 × 5 = **40 ft²**.
+~ area = the space inside a flat shape
+~ formula = a rule written with symbols
+?n A rectangle is 12 cm by 4 cm. What is its area? | 48 | cm² | 0 :: 12 × 4 = 48
+? Which unit fits area? | Square meters | Meters | Liters | Grams :: It covers a surface.
+!n A square has sides of 9 in. What is its area? | 81 | in² | 0 :: 9 × 9 = 81
+!n A garden is 15 m by 6 m. What is its area? | 90 | m² | 0 :: 15 × 6 = 90
+!n Tile costs $3 for each square foot. How many dollars for a 10 ft by 8 ft floor? | 240 | dollars | 0 :: 10 × 8 × 3 = 240
+#
+^ I can use a formula for perimeter.
+- **Perimeter** is the distance **around**, in plain units.
+- For a rectangle: **P = 2 × l + 2 × w**, or 2 × (l + w).
+- For a square: **P = 4 × side**.
+- Fence, frame, ribbon around → perimeter. Paint, grass, carpet → area.
+> A field is 100 m by 60 m. How far is it around? => 2 × (100 + 60) = **320 m**.
+~ perimeter = the distance around a shape
+?n A rectangle is 7 cm by 3 cm. What is its perimeter? | 20 | cm | 0 :: 2 × (7 + 3) = 20
+? Which job needs perimeter? | Putting a fence around a yard | Painting a wall | Laying carpet | Planting grass :: It goes around.
+!n A square has sides of 11 in. What is its perimeter? | 44 | in | 0 :: 4 × 11 = 44
+!n A picture is 8 in by 10 in. How many inches of frame? | 36 | in | 0 :: 2 × (8 + 10) = 36
+! Both a 6 by 2 and a 4 by 4 rectangle have perimeter 16. Which has more area? | 4 by 4 | 6 by 2 | They are the same | Neither has area :: 16 is more than 12.
+#
+^ I can find a missing side.
+- Know the area and one side? **Divide**: w = A ÷ l.
+- Know the perimeter? **Halve** it, then subtract the side you know.
+- Write an equation with a letter: 8 × *w* = 56.
+- Square: side = P ÷ 4.
+> The perimeter is 30 cm and the length is 9 cm. Find the width. => 30 ÷ 2 = 15. 15 − 9 = **6 cm**.
+~ unknown = the number you must find
+?n The area is 56 m² and the length is 8 m. What is the width? | 7 | m | 0 :: 56 ÷ 8 = 7
+?n A square has a perimeter of 48 ft. How long is one side? | 12 | ft | 0 :: 48 ÷ 4 = 12
+!n The perimeter is 26 in and the width is 5 in. What is the length? | 8 | in | 0 :: 26 ÷ 2 − 5 = 8
+!n The area is 72 cm² and the width is 6 cm. What is the length? | 12 | cm | 0 :: 72 ÷ 6 = 12
+!n A pen has area 40 m² and length 8 m. How many meters of fence go around it? | 26 | m | 0 :: 2 × (8 + 40 ÷ 8) = 26
+#
+^ I can measure combined shapes.
+- **Area**: cut the shape into rectangles, find each area and **add**. Or find the big rectangle and **subtract** the hole.
+- **Perimeter**: add only the **outside** sides. Do not count the cut lines.
+- Find missing sides first, using the sides across from them.
+> An L shape is a 6 × 4 rectangle and a 3 × 2 rectangle. What is the area? => 24 + 6 = **30** square units.
+~ composite shape = a shape made of simpler shapes
+?n A shape is made of a 5 × 3 and a 4 × 2 rectangle. What is its area? | 23 | square units | 0 :: 5 × 3 + 4 × 2 = 23
+?n A 10 × 8 yard has a 3 × 2 pond. What area is grass? | 74 | square units | 0 :: 10 × 8 − 3 × 2 = 74
+!n A 9 × 6 wall has a 2 × 3 window. What area needs paint? | 48 | square units | 0 :: 9 × 6 − 2 × 3 = 48
+! Why not count the cut line in the perimeter? | It is inside the shape | It is too long | It is a curve | It has no length :: Perimeter is only the outside.
+!n Two 4 × 4 squares are joined side by side. What is the perimeter? | 24 | units | 0 :: 2 × (8 + 4) = 24

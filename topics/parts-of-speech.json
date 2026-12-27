@@ -1,0 +1,336 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "parts-of-speech",
+ "title": "Parts of speech",
+ "subject": "English",
+ "grade": "elementary",
+ "level": "grade-3",
+ "scene": "page",
+ "summary": "Learn the job each kind of word does in a sentence.",
+ "standards": [
+  "CCSS L.3.1"
+ ],
+ "chapters": [
+  {
+   "id": "nouns-and-pronouns",
+   "title": "Nouns and pronouns",
+   "goal": "I can find nouns and use the right pronoun.",
+   "activity": {},
+   "notes": [
+    "A **noun** names a person, place, thing or idea. **Proper nouns** get capitals: Texas, Maria.",
+    "Ideas are nouns too: **bravery, childhood**. These are **abstract nouns**.",
+    "Plurals: add -s; add -es after s, x, ch, sh; change y to ies (baby, babies). Some change completely: child, children; mouse, mice.",
+    "A **pronoun** stands in for a noun: he, she, it, they, him, us."
+   ],
+   "example": {
+    "q": "Replace the noun: \"Maya lost Maya's hat, so Maya looked for the hat.\"",
+    "a": "**\"Maya lost her hat, so she looked for it.\"**"
+   },
+   "words": [
+    [
+     "abstract noun",
+     "a noun for an idea or feeling you cannot touch"
+    ],
+    [
+     "pronoun",
+     "a word that takes the place of a noun"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is an abstract noun?",
+     "options": [
+      "kindness",
+      "kitchen",
+      "teacher",
+      "pencil"
+     ],
+     "why": "You cannot touch kindness."
+    },
+    {
+     "q": "What is the plural of \"berry\"?",
+     "options": [
+      "berries",
+      "berrys",
+      "berryes",
+      "berris"
+     ],
+     "why": "Change y to i and add -es."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which word is a pronoun? \"They found a shell on the beach.\"",
+     "options": [
+      "They",
+      "found",
+      "shell",
+      "beach"
+     ],
+     "why": "They stands for some people."
+    },
+    {
+     "q": "What is the plural of \"fox\"?",
+     "options": [
+      "foxes",
+      "foxs",
+      "foxies",
+      "foxen"
+     ],
+     "why": "Add -es after x."
+    },
+    {
+     "q": "Which pronoun fits? \"The boys lost ___ ball.\"",
+     "options": [
+      "their",
+      "his",
+      "they",
+      "them"
+     ],
+     "why": "More than one boy owns the ball."
+    }
+   ]
+  },
+  {
+   "id": "verbs-and-tenses",
+   "title": "Verbs and tenses",
+   "goal": "I can use past, present and future verbs.",
+   "activity": {},
+   "notes": [
+    "**Action verbs** show doing. **Linking verbs** like *is, are, was* join the subject to a describing word.",
+    "**Past**: walked. **Present**: walk or walks. **Future**: will walk.",
+    "**Irregular verbs** change: go, went; see, saw; bring, brought.",
+    "Keep the same tense unless the time changes."
+   ],
+   "example": {
+    "q": "Put in the past: \"She runs home and eats soup.\"",
+    "a": "run → ran, eat → ate. **\"She ran home and ate soup.\"**"
+   },
+   "words": [
+    [
+     "tense",
+     "whether a verb is past, present or future"
+    ],
+    [
+     "irregular verb",
+     "a verb that does not just add -ed in the past"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the past tense of \"bring\"?",
+     "options": [
+      "brought",
+      "bringed",
+      "brang",
+      "bringing"
+     ],
+     "why": "It is irregular."
+    },
+    {
+     "q": "Which sentence is in the future?",
+     "options": [
+      "He will swim.",
+      "He swims.",
+      "He swam.",
+      "He is wet."
+     ],
+     "why": "\"Will\" shows the future."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which verb is a linking verb?",
+     "options": [
+      "is",
+      "jump",
+      "carry",
+      "shout"
+     ],
+     "why": "It links the subject to a description."
+    },
+    {
+     "q": "Pick the right verb: \"Yesterday we ___ a whale.\"",
+     "options": [
+      "saw",
+      "see",
+      "seen",
+      "seed"
+     ],
+     "why": "Yesterday needs the past: saw."
+    },
+    {
+     "q": "Which sentence keeps one tense?",
+     "options": [
+      "He opened the door and smiled.",
+      "He opened the door and smiles.",
+      "He opens the door and smiled.",
+      "He will open the door and smiled."
+     ],
+     "why": "Both verbs are past."
+    }
+   ]
+  },
+  {
+   "id": "adjectives-and-adverbs",
+   "title": "Adjectives and adverbs",
+   "goal": "I can tell which word an adjective or adverb describes.",
+   "activity": {},
+   "notes": [
+    "An **adjective** describes a noun: a **cold** wind, **three** cats.",
+    "An **adverb** describes a verb. It tells how, when or where: ran **quickly**, left **early**.",
+    "Many adverbs end in **-ly**, but not all: fast, soon, here.",
+    "Comparing two: **-er** or *more*. Comparing three or more: **-est** or *most*."
+   ],
+   "example": {
+    "q": "\"The tired hiker slowly climbed.\" Which is the adjective and which the adverb?",
+    "a": "**Tired** describes the hiker (noun), so it is an adjective. **Slowly** tells how the hiker climbed (verb), so it is an adverb."
+   },
+   "words": [
+    [
+     "adjective",
+     "a word that describes a noun"
+    ],
+    [
+     "adverb",
+     "a word that tells how, when or where something is done"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which word is an adverb? \"The choir sang loudly.\"",
+     "options": [
+      "loudly",
+      "choir",
+      "sang",
+      "The"
+     ],
+     "why": "It tells how they sang."
+    },
+    {
+     "q": "Pick the right word: \"This is the ___ of the three hills.\"",
+     "options": [
+      "tallest",
+      "taller",
+      "tall",
+      "more tall"
+     ],
+     "why": "Three things need -est."
+    }
+   ],
+   "test": [
+    {
+     "q": "In \"a brave young knight\", which words are adjectives?",
+     "options": [
+      "brave and young",
+      "knight only",
+      "a and knight",
+      "brave only"
+     ],
+     "why": "Both describe the knight."
+    },
+    {
+     "q": "Which is right?",
+     "options": [
+      "She sings beautifully.",
+      "She sings beautiful.",
+      "She beautiful sings.",
+      "She sings beauty."
+     ],
+     "why": "An adverb describes the verb."
+    },
+    {
+     "q": "Pick the right word: \"A cheetah is ___ than a dog.\"",
+     "options": [
+      "faster",
+      "fastest",
+      "more fast",
+      "most fast"
+     ],
+     "why": "Two things are compared."
+    }
+   ]
+  },
+  {
+   "id": "joining-words",
+   "title": "Joining words",
+   "goal": "I can use conjunctions and prepositions.",
+   "activity": {},
+   "notes": [
+    "**Coordinating conjunctions** join equal parts: *for, and, nor, but, or, yet, so* (FANBOYS).",
+    "**Subordinating conjunctions** start a part that needs the rest: *because, when, if, although*.",
+    "To join two full sentences with *and, but, so*, put a **comma** before the joining word.",
+    "**Prepositions** show place or time: *under, between, after, during*."
+   ],
+   "example": {
+    "q": "Join: \"It rained. We stayed inside.\"",
+    "a": "One caused the other: **\"It rained, so we stayed inside.\"**"
+   },
+   "words": [
+    [
+     "conjunction",
+     "a word that joins words or ideas"
+    ],
+    [
+     "preposition",
+     "a word that shows where or when"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which word is a conjunction?",
+     "options": [
+      "because",
+      "quickly",
+      "table",
+      "under"
+     ],
+     "why": "It joins a reason to a sentence."
+    },
+    {
+     "q": "Which word is a preposition? \"The cat hid under the bed.\"",
+     "options": [
+      "under",
+      "cat",
+      "hid",
+      "bed"
+     ],
+     "why": "It shows where."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which is written right?",
+     "options": [
+      "I was tired, but I kept going.",
+      "I was tired but, I kept going.",
+      "I was tired, but, I kept going.",
+      "I was tired I kept going."
+     ],
+     "why": "The comma goes before \"but\"."
+    },
+    {
+     "q": "Pick the best word: \"___ it was late, we finished the game.\"",
+     "options": [
+      "Although",
+      "So",
+      "Or",
+      "Under"
+     ],
+     "why": "It shows a surprise: late, yet finished."
+    },
+    {
+     "q": "Pick the best word: \"We ate lunch ___ the movie.\"",
+     "options": [
+      "before",
+      "because",
+      "and",
+      "but"
+     ],
+     "why": "It shows time."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "place-value",
+ "model": {
+  "type": "blocks",
+  "data": {
+   "mode": "place"
+  },
+  "alt": "Number blocks. Flat squares are worth 100, sticks are worth 10 and small cubes are worth 1. Together they show the number on the slider."
+ },
+ "look": {
+  "backdrop": "#e3d3bb",
+  "tone": "light",
+  "accent": "#1f5f8b",
+  "exposure": 0.95,
+  "environment": 0.75,
+  "keyLight": 1.9
+ },
+ "params": [
+  {
+   "id": "n",
+   "label": "Number",
+   "min": 0,
+   "max": 999,
+   "step": 1,
+   "default": 124,
+   "discrete": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "hundreds",
+   "label": "Hundreds",
+   "default": true
+  },
+  {
+   "id": "tens",
+   "label": "Tens",
+   "default": true
+  },
+  {
+   "id": "ones",
+   "label": "Ones",
+   "default": true
+  }
+ ],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "front": {
+   "azimuth": 0,
+   "elevation": 34,
+   "distance": 9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "above": {
+   "azimuth": 0,
+   "elevation": 80,
+   "distance": 9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "number",
+  "words",
+  "expanded"
+ ],
+ "hotspots": [
+  {
+   "id": "hundred",
+   "part": "hundreds",
+   "label": "Hundred",
+   "alt": "Flat square of 100 cubes.",
+   "text": {
+    "simple": "One flat is 10 sticks, or 100 small cubes.",
+    "formal": "One flat is 10 sticks, or 100 small cubes."
+   },
+   "layer": "hundreds"
+  },
+  {
+   "id": "ten",
+   "part": "tens",
+   "label": "Ten",
+   "alt": "Stick of 10 cubes.",
+   "text": {
+    "simple": "One stick is 10 small cubes.",
+    "formal": "One stick is 10 small cubes."
+   },
+   "layer": "tens"
+  },
+  {
+   "id": "one",
+   "part": "ones",
+   "label": "One",
+   "alt": "Single small cube.",
+   "text": {
+    "simple": "One small cube is 1.",
+    "formal": "One small cube is 1."
+   },
+   "layer": "ones"
+  }
+ ],
+ "tutor": {
+  "focus": "The place of a digit decides its value; ten of one unit make one of the next.",
+  "misconceptions": [
+   "The 3 in 352 is worth 3.",
+   "A zero can be left out of 305."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

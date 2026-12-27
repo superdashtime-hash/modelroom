@@ -1,0 +1,318 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "supply-demand",
+ "title": "Supply and demand",
+ "subject": "Social studies",
+ "grade": "high",
+ "level": "grade-12",
+ "scene": "page",
+ "summary": "Predict prices, and see what taxes, limits and shocks do to a market.",
+ "standards": [
+  "AP Microeconomics Unit 2"
+ ],
+ "chapters": [
+  {
+   "id": "demand",
+   "title": "Demand",
+   "goal": "I can tell a shift in demand from a movement along it.",
+   "activity": {},
+   "notes": [
+    "**Law of demand**: price up, quantity demanded down, other things equal.",
+    "A change in the **price of the good** moves you **along** the curve.",
+    "**Shifters**: income, tastes, prices of related goods, expectations, number of buyers.",
+    "**Substitutes** (tea, coffee): if one gets dearer, demand for the other rises. **Complements** (printers, ink): it falls.",
+    "**Normal** goods: demand rises with income. **Inferior** goods: it falls."
+   ],
+   "example": {
+    "q": "The price of coffee rises. What happens to demand for tea?",
+    "a": "They are substitutes, so tea demand **shifts right**."
+   },
+   "words": [
+    [
+     "substitute",
+     "a good used in place of another"
+    ],
+    [
+     "complement",
+     "a good used together with another"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The price of apples falls. What changes for apples?",
+     "options": [
+      "Quantity demanded rises along the curve",
+      "Demand shifts right",
+      "Demand shifts left",
+      "Supply shifts right"
+     ],
+     "why": "The good's own price never shifts its own curve."
+    },
+    {
+     "q": "Incomes fall and people buy more instant noodles. Noodles are…",
+     "options": [
+      "an inferior good",
+      "a normal good",
+      "a complement",
+      "a luxury"
+     ],
+     "why": "Demand moves opposite to income."
+    }
+   ],
+   "test": [
+    {
+     "q": "The price of gasoline jumps. Demand for large cars…",
+     "options": [
+      "shifts left",
+      "shifts right",
+      "does not change",
+      "becomes vertical"
+     ],
+     "why": "They are complements."
+    },
+    {
+     "q": "Which does NOT shift the demand for bikes?",
+     "options": [
+      "A change in the price of bikes",
+      "A rise in income",
+      "A new bike lane craze",
+      "A fall in scooter prices"
+     ],
+     "why": "That is a movement along the curve."
+    },
+    {
+     "q": "People expect phone prices to drop next month. Demand today…",
+     "options": [
+      "shifts left",
+      "shifts right",
+      "stays the same",
+      "becomes perfectly elastic"
+     ],
+     "why": "They wait."
+    }
+   ]
+  },
+  {
+   "id": "supply-and-equilibrium",
+   "title": "Supply and equilibrium",
+   "goal": "I can find equilibrium and predict what shifts do.",
+   "activity": {},
+   "notes": [
+    "**Law of supply**: price up, quantity supplied up.",
+    "**Shifters**: input costs, technology, taxes and subsidies, number of sellers, expectations.",
+    "**Equilibrium** is where quantity demanded = quantity supplied.",
+    "Above it there is a **surplus** and the price falls. Below it there is a **shortage** and the price rises.",
+    "If both curves shift, one of price or quantity is certain and the other is **indeterminate**."
+   ],
+   "example": {
+    "q": "Q_d = 100 − 2P, Q_s = 20 + 2P.",
+    "a": "80 = 4P, **P = 20, Q = 60**."
+   },
+   "words": [
+    [
+     "equilibrium",
+     "the price where the amounts bought and sold match"
+    ],
+    [
+     "shortage",
+     "quantity demanded is more than quantity supplied"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Qd = 60 − P and Qs = 2P. What is the equilibrium price?",
+     "number": 20.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "60 ÷ 3 = 20"
+    },
+    {
+     "q": "A frost destroys oranges. In the orange market…",
+     "options": [
+      "price rises, quantity falls",
+      "price falls, quantity rises",
+      "both rise",
+      "both fall"
+     ],
+     "why": "Supply shifts left."
+    }
+   ],
+   "test": [
+    {
+     "q": "Qd = 90 − 3P and Qs = 10 + 2P. What is the equilibrium quantity?",
+     "number": 42.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "10 + 2 × 80 ÷ 5 = 42"
+    },
+    {
+     "q": "Qd = 60 − P and Qs = 2P. How large is the shortage at a price of 10?",
+     "number": 30.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(60 − 10) − 2 × 10 = 30"
+    },
+    {
+     "q": "Demand and supply both increase. What is certain?",
+     "options": [
+      "Quantity rises",
+      "Price rises",
+      "Price falls",
+      "Quantity falls"
+     ],
+     "why": "The price depends on which shifts more."
+    }
+   ]
+  },
+  {
+   "id": "elasticity",
+   "title": "Elasticity",
+   "goal": "I can calculate and use elasticity.",
+   "activity": {},
+   "notes": [
+    "**Price elasticity** = % change in quantity ÷ % change in price (use the size).",
+    "More than 1 is **elastic**, less than 1 **inelastic**, 1 is unit elastic.",
+    "Elastic when there are many substitutes, it is a big share of income, or there is time to adjust.",
+    "**Total revenue** = P × Q. If demand is inelastic, raising the price raises revenue. If elastic, it lowers it."
+   ],
+   "example": {
+    "q": "Price rises 10%, quantity falls 25%.",
+    "a": "25 ÷ 10 = **2.5, elastic**; revenue falls."
+   },
+   "words": [
+    [
+     "elastic",
+     "quantity responds a lot to price"
+    ],
+    [
+     "total revenue",
+     "price times quantity sold"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Price rises 20% and quantity falls 5%. What is the elasticity (size)?",
+     "number": 0.25,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "5 ÷ 20 = 0.25"
+    },
+    {
+     "q": "Which has the most inelastic demand?",
+     "options": [
+      "Insulin",
+      "One brand of soda",
+      "Movie tickets",
+      "Restaurant meals"
+     ],
+     "why": "It is needed and has no close substitute."
+    }
+   ],
+   "test": [
+    {
+     "q": "A bus company raises fares and its revenue rises. Demand is…",
+     "options": [
+      "inelastic",
+      "elastic",
+      "unit elastic",
+      "perfectly elastic"
+     ],
+     "why": "Few riders were lost."
+    },
+    {
+     "q": "Elasticity is 1.5. Price rises 10%. By what percent does quantity fall?",
+     "number": 15.0,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "1.5 × 10 = 15"
+    },
+    {
+     "q": "In the long run, demand for gasoline is…",
+     "options": [
+      "more elastic than in the short run",
+      "less elastic",
+      "perfectly inelastic",
+      "unchanged"
+     ],
+     "why": "People can switch cars or move."
+    }
+   ]
+  },
+  {
+   "id": "government-and-markets",
+   "title": "Government and markets",
+   "goal": "I can show the effects of price controls and taxes.",
+   "activity": {},
+   "notes": [
+    "A **price ceiling** below equilibrium causes a **shortage**. A **price floor** above it causes a **surplus**.",
+    "A ceiling above equilibrium, or a floor below, has **no effect**.",
+    "A **tax** raises the buyers' price, lowers the sellers' price and shrinks the quantity.",
+    "The side that is **more inelastic pays more** of the tax.",
+    "**Deadweight loss** is the lost gain from trades that no longer happen."
+   ],
+   "example": {
+    "q": "Rent is capped at $800 when equilibrium is $1,000.",
+    "a": "More people want homes than are offered: a **shortage**."
+   },
+   "words": [
+    [
+     "price ceiling",
+     "a legal maximum price"
+    ],
+    [
+     "deadweight loss",
+     "the total surplus lost when a market is moved from equilibrium"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The equilibrium price is $5. A ceiling of $7 causes…",
+     "options": [
+      "no change",
+      "a shortage",
+      "a surplus",
+      "a higher price"
+     ],
+     "why": "It is not binding."
+    },
+    {
+     "q": "A minimum wage above equilibrium creates…",
+     "options": [
+      "a surplus of labor",
+      "a shortage of labor",
+      "no change",
+      "lower wages"
+     ],
+     "why": "More people want jobs than firms offer."
+    }
+   ],
+   "test": [
+    {
+     "q": "A tax falls on a good with very inelastic demand. Who pays most of it?",
+     "options": [
+      "Buyers",
+      "Sellers",
+      "The government",
+      "Nobody"
+     ],
+     "why": "Buyers cannot easily walk away."
+    },
+    {
+     "q": "A $6 tax raises the buyers' price from $20 to $24. How much of the tax do sellers bear, per unit?",
+     "number": 2.0,
+     "unit": "dollars",
+     "tolerance": 0.0,
+     "why": "6 − (24 − 20) = 2"
+    },
+    {
+     "q": "A $4 tax cuts sales from 100 to 80. With straight-line curves, what is the deadweight loss in dollars?",
+     "number": 40.0,
+     "unit": "dollars",
+     "tolerance": 0.0,
+     "why": "4 × (100 − 80) ÷ 2 = 40"
+    }
+   ]
+  }
+ ]
+}

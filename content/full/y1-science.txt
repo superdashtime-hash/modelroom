@@ -1,0 +1,711 @@
+@y1 Mechanics | Predict motion from forces and conservation laws.
+#
+^ I can use vectors and kinematics.
+. Watch the velocity arrow: its direction changes even when its length does not. | {"params":{"speed":29.8},"layers":{"path":true,"velocity":true}}
+- r, **v = dr/dt**, **a = dv/dt**. Constant a: v = v₀ + at; Δx = v₀t + ½at²; v² = v₀² + 2aΔx.
+- **Projectiles**: horizontal and vertical motion are independent.
+- **Relative velocity** v_AC = v_AB + v_BC. **Centripetal** a = v²/r = ω²r.
+- Check units and limits of every answer.
+> Boat 4 m/s across, current 3 m/s => ground speed **5 m/s**, 37° downstream
+~ centripetal acceleration = acceleration toward the center of a circle
+~ relative velocity = velocity measured from a moving frame
+?n A ball is thrown straight up at 20 m/s with g = 10. How high does it go? | 20 | m | 0 :: 20 × 20 ÷ (2 × 10) = 20
+?n A car rounds a 50 m curve at 10 m/s. What is its acceleration? | 2 | m/s² | 0 :: 10 × 10 ÷ 50 = 2
+!n A ball leaves a table horizontally at 3 m/s and falls for 0.4 s. How far out does it land? | 1.2 | m | 0 :: 3 × 0.4 = 1.2
+! At the top of a projectile's path, acceleration is | g downward | zero | g upward | along v :: Always g.
+!n x = 2t² − 8t. At what t is the object at rest? | 2 | s | 0 :: 8 ÷ 4 = 2
+#
+^ I can apply Newton's laws.
+. Gravity supplies the inward force that keeps this orbit curved. | {"params":{"speed":29.8},"layers":{"path":true,"gravity":true}}
+- **ΣF = ma** per axis. Draw a **free-body diagram** of one body; list only forces **on** it.
+- Friction: f_s ≤ μ_s N; f_k = μ_k N. **Incline**: mg sin θ along, mg cos θ into.
+- **Connected** bodies share |a|; ideal string, one tension.
+- **Third law** pairs act on different bodies. Circular: ΣF_in = mv²/r.
+> Atwood: 3 kg and 2 kg, g = 10 => a = 10/5 = **2 m/s²**
+~ free-body diagram = a sketch of all forces on one object
+~ normal force = the push of a surface at right angles
+?n A 60 kg person stands in a lift accelerating up at 2 m/s² (g = 10). What is the scale force? | 720 | N | 0 :: 60 × (10 + 2) = 720
+?n A flat curve has r = 40 m and μ = 0.4 (g = 10). What is the greatest speed squared? | 160 | m²/s² | 0 :: 0.4 × 10 × 40 = 160
+! A book rests on a table. The reaction to its weight is | the book pulling up on Earth | the normal force | friction | the table's weight :: Same type, other body.
+!n A 5 kg block on a frictionless 30° incline (g = 10): what is a? | 5 | m/s² | 0 :: 10 × 0.5 = 5
+! At constant velocity the net force is | zero | mg | forward | backward :: First law.
+#
+^ I can use energy methods.
+. Turn on the well: where the planet is deep, it is fast. | {"params":{"speed":26},"layers":{"well":true,"path":true}}
+- **Work–energy** W_net = ΔK. **Conservative** forces have U: gravity mgh, spring ½kx², −GMm/r.
+- **E = K + U** constant if only conservative forces act; otherwise ΔE = W_nc (friction −f d).
+- **F = −dU/dx**. **Power** P = Fv.
+- Choose energy when time is not asked.
+> Loop of radius R: least release height => **2.5R**
+~ conservative force = one whose work does not depend on path
+~ potential energy = stored energy of position
+?n A 2 kg ball falls 5 m from rest (g = 10). What is its kinetic energy at the bottom? | 100 | J | 0 :: 2 × 10 × 5 = 100
+?n A spring with k = 800 N/m is pressed 0.1 m. How much energy does it store? | 4 | J | 0 :: 0.5 × 800 × 0.1 × 0.1 = 4
+!n A 4 kg block at 5 m/s stops after 10 m on a rough floor. What is the friction force? | 5 | N | 0 :: 0.5 × 4 × 25 ÷ 10 = 5
+!n A 1,000 kg car travels at 20 m/s against 500 N of drag. What power is needed? | 10000 | W | 0 :: 500 × 20 = 10000
+! The work done by the normal force on a sliding block on a fixed surface is | zero | positive | negative | mgh :: Perpendicular.
+#
+^ I can use momentum.
+. The star is pulled as hard as the planet; together their momentum is constant. | {"params":{"speed":29.8,"mass":1},"layers":{"gravity":true,"path":true}}
+- **p = mv**; ΣF_ext = dp/dt; **impulse** J = ∫F dt. No external force ⇒ total p constant.
+- **Elastic**: K conserved, relative speed reverses. **Perfectly inelastic**: stick.
+- **Center of mass** moves as if all external force acted there. **Rocket** Δv = v_ex ln(m₀/m).
+- Ballistic pendulum: momentum, **then** energy.
+> 2 kg at 6 m/s sticks to 1 kg at rest => **4 m/s**; K 36 → 24 J
+~ impulse = change in momentum
+~ center of mass = the mass-weighted average position
+?n A 0.15 kg ball at 40 m/s returns at 40 m/s. What is the size of the impulse? | 12 | N·s | 0 :: 0.15 × (40 + 40) = 12
+? Equal masses, elastic head-on, one at rest: afterwards | they swap velocities | both stop | they stick | both reverse :: Newton's cradle.
+!n A 50 kg skater throws a 2 kg ball at 10 m/s. How fast does the skater recoil? | 0.4 | m/s | 0 :: 2 × 10 ÷ 50 = 0.4
+! In a perfectly inelastic collision, what is conserved? | Momentum only | Kinetic energy only | Both | Neither :: Heat.
+!n Masses 1 kg at x = 0 and 3 kg at x = 4 m. Where is the center of mass? | 3 | m | 0 :: 3 × 4 ÷ (1 + 3) = 3
+#
+^ I can analyze rotation.
+. Equal areas in equal times is angular momentum staying constant. | {"params":{"speed":26},"layers":{"areas":true,"path":true}}
+- θ, ω, α mirror x, v, a. **I = Σmr²**; **τ = rF sin θ = Iα**; K = ½Iω²; **L = Iω**.
+- **Rolling** v = ωR; K = ½mv² + ½Iω².
+- **Static equilibrium**: ΣF = 0 and Στ = 0 about any point.
+- No external torque ⇒ **L constant**.
+> Merry-go-round I 200, ω 2; a child adds 50 => ω = **1.6 rad/s**
+~ moment of inertia = resistance to angular acceleration
+~ torque = the turning effect of a force
+?n A 10 N force acts at right angles 0.3 m from an axle. What is the torque? | 3 | N·m | 0 :: 10 × 0.3 = 3
+?n I = 0.5 kg·m² and ω = 6 rad/s. What is the rotational kinetic energy? | 9 | J | 0 :: 0.5 × 0.5 × 36 = 9
+!n A 30 kg child sits 2 m from a pivot. How far should a 40 kg child sit? | 1.5 | m | 0 :: 30 × 2 ÷ 40 = 1.5
+! A solid sphere and hoop roll down together. First at the bottom: | the sphere | the hoop | tie | the heavier :: Less energy in spin.
+! A skater pulls in their arms. Kinetic energy | rises, from work by the muscles | falls | stays the same | becomes zero :: L²/2I.
+@y1 Electricity and magnetism | From a rubbed balloon to a beam of light.
+#
+^ I can use Coulomb's and Gauss's laws.
+- **F = kq₁q₂/r²**, k = 9 × 10⁹. **E = F/q**; superpose as vectors. Dipole p = qd; field falls as 1/r³.
+- **Gauss**: ∮E·dA = Q_enc/ε₀. Sphere kQ/r²; line λ/2πε₀r; sheet σ/2ε₀.
+- **Conductors** in balance: E = 0 inside, charge on the surface, field perpendicular.
+- Choose a surface where E is constant or tangent.
+> Two equal charges, distance tripled => force **÷ 9**
+~ electric field = force per unit charge
+~ Gauss's law = total flux out equals enclosed charge over ε₀
+?n Two 1 μC charges are 0.3 m apart. What force acts, in newtons? | 0.1 | N | 0 :: 0.009 ÷ (0.3 × 0.3) = 0.1
+? Outside a uniformly charged sphere the field is that of | a point charge at its center | a sheet | a line | zero :: Shell theorem.
+! A neutral metal shell has +q at its center. The charge on its outer surface is | +q | −q | 0 | 2q :: Inner −q.
+!n The field 2 m from a long charged wire is 60 N/C. What is it at 6 m? | 20 | N/C | 0 :: 60 × 2 ÷ 6 = 20
+! Zero net flux through a closed surface means | the enclosed charge is zero | E = 0 everywhere on it | no charges exist | E is constant :: Net.
+#
+^ I can use electric potential.
+- **V = U/q = Σkq/r** (scalar); ΔV = −∫E·dl; **E = −∇V**. Equipotentials ⟂ field lines.
+- **Capacitance** C = Q/V; parallel plate ε₀A/d; dielectric κ. U = ½CV²; energy density ½ε₀E².
+- Capacitors: parallel add; series reciprocals.
+- 1 eV = 1.6 × 10^{−19} J.
+> Midway between +q and −q => V = **0** but E ≠ 0
+~ electric potential = potential energy per unit charge
+~ capacitance = charge stored per volt
+?n A field of 500 V/m spans plates 0.02 m apart. What is the voltage? | 10 | V | 0 :: 500 × 0.02 = 10
+?n What energy is stored by 10 μF at 100 V, in joules? | 0.05 | J | 0 :: 0.5 × 0.00001 × 100 × 100 = 0.05
+!n 3 μF and 6 μF are in series. What is the total in μF? | 2 | μF | 0 :: 3 × 6 ÷ (3 + 6) = 2
+! A charged capacitor is disconnected, then its plates are pulled apart. Its voltage | rises | falls | stays | is 0 :: Q fixed, C falls.
+! Moving a charge along an equipotential takes | no work | qE work | negative work | infinite work :: ΔV = 0.
+#
+^ I can analyze circuits.
+- **I = dq/dt**; J = nqv_d; V = IR; R = ρL/A; P = IV.
+- **Kirchhoff**: ΣI = 0 at a junction; ΣV = 0 round a loop. Real battery: V = ε − Ir.
+- **RC**: τ = RC; q = Cε(1 − e^{−t/τ}).
+- Meters: ammeter series, low R; voltmeter parallel, high R.
+> 6 Ω ∥ 3 Ω, then 4 Ω in series on 12 V => 6 Ω: **2 A**
+~ time constant = RC, the time to reach about 63% of the change
+~ drift velocity = the slow average speed of charges in a wire
+?n R = 2,000 Ω and C = 5 μF. What is the time constant in seconds? | 0.01 | s | 0 :: 2000 × 0.000005 = 0.01
+?n A 12 V battery with r = 0.5 Ω delivers 4 A. What is the terminal voltage? | 10 | V | 0 :: 12 − 4 × 0.5 = 10
+!n A wire is replaced by one twice as long and twice the area. By what factor does R change? | 1 |  | 0 :: 2 ÷ 2 = 1
+!n What power does a 10 Ω resistor use at 3 A? | 90 | W | 0 :: 3 × 3 × 10 = 90
+! Just after closing the switch, an empty capacitor acts like | a wire | an open circuit | a battery | a resistor :: V = 0.
+#
+^ I can explain magnetism.
+- **F = qv × B** (no work); r = mv/(qB). Wire: F = IL × B. Loop torque μ × B, μ = IA.
+- **Biot–Savart**; **Ampère** ∮B·dl = μ₀I. Wire μ₀I/2πr; solenoid μ₀nI.
+- Parallel currents same way attract.
+- ∮B·dA = 0.
+> Electron enters B at right angles => **circle** at constant speed
+~ magnetic moment = current times area of a loop
+~ Ampère's law = circulation of B equals μ₀ times enclosed current
+? Doubling the speed of a charge in a uniform field makes its period | unchanged | double | half | four times :: T = 2πm/qB.
+?n A 0.5 m wire carries 4 A at right angles to 0.3 T. What force acts? | 0.6 | N | 0 :: 4 × 0.5 × 0.3 = 0.6
+! A magnetic force can never change a charge's | speed | direction | velocity | momentum direction :: No work.
+!n A solenoid's field is 2 mT. What is it if current triples and turns per meter halve? | 3 | mT | 0 :: 2 × 3 ÷ 2 = 3
+! Inside a coaxial cable with equal opposite currents, the field outside is | zero | large | μ₀I/2πr | uniform :: Net 0.
+#
+^ I can explain induction and light.
+- **Faraday** ε = −dΦ/dt; **Lenz** opposes the change. Moving rod BLv. **Inductor** ε = −L dI/dt; U = ½LI². LR: τ = L/R.
+- **AC**: rms = peak/√2; **transformer** V ∝ N. LC: ω = 1/√(LC).
+- **Maxwell** added displacement current ⇒ waves with c = 1/√(ε₀μ₀); E ⟂ B ⟂ direction; E = cB.
+- Intensity ∝ E².
+> 200 turns, flux 0.01 → 0 Wb in 0.1 s => **20 V**
+~ Lenz's law = induced current opposes the change that made it
+~ displacement current = the effect of a changing electric field in Ampère's law
+?n A rod 0.5 m long moves at 6 m/s across 0.4 T. What is the EMF? | 1.2 | V | 0 :: 0.4 × 0.5 × 6 = 1.2
+? A magnet falls slowly through a copper pipe because of | eddy currents | air | gravity loss | static charge :: Lenz.
+!n An outlet peaks at 170 V. About what is the rms voltage? | 120 | V | 1 :: 170 ÷ 1.4142 = 120.2
+! Transformers need | alternating current | direct current | a battery | resistors :: Changing flux.
+!n A 2 H inductor's current changes at 5 A/s. How large is its EMF? | 10 | V | 0 :: 2 × 5 = 10
+@y1 Waves, optics and heat | Oscillation, light and the energy of jiggling molecules.
+#
+^ I can describe oscillations.
+. Follow one mark on the rope: up and down like a spring. | {"params":{"amp":0.4,"freq":1},"layers":{"rope":true,"marks":true}}
+- **x = A cos(ωt + φ)**; ω = √(k/m) or √(g/L); T = 2π/ω, independent of amplitude (small angles).
+- E = ½kA². v_max = ωA.
+- **Damping** e^{−bt/2m}; **resonance** near natural frequency; Q factor.
+- Any stable minimum is approximately a spring: k = U''(x₀).
+> Pendulum on the Moon (g/6) => T × √6 = **2.45 times**
+~ simple harmonic motion = motion with a restoring force proportional to displacement
+~ damping = loss of oscillation energy
+?n A 0.5 kg mass is on a 50 N/m spring. What is ω? | 10 | rad/s | 0 :: 50 ÷ 0.5 ÷ 10 = 10
+? Four times the mass on a spring gives a period | 2 times | 4 times | half | the same :: √m.
+!n Amplitude triples. By what factor does energy grow? | 9 |  | 0 :: 3 × 3 = 9
+! Soldiers break step on a bridge to avoid | resonance | damping | friction | reflection :: Driving.
+! Speed is greatest | at equilibrium | at the ends | at half amplitude | nowhere :: All K.
+#
+^ I can describe waves.
+. Change length and frequency; add the second wave to interfere. | {"params":{"amp":0.3,"length":1.2,"freq":1,"amp2":0.3},"layers":{"rope":true,"second":true}}
+- **y = A sin(kx − ωt)**, k = 2π/λ, **v = fλ = ω/k**. String v = √(T/μ). Intensity ∝ A²; point source 1/r².
+- **Superposition**; **standing**: string f_n = nv/2L; closed pipe odd nv/4L.
+- **Beats** |f₁ − f₂|; **Doppler** f' = f(v ± v_o)/(v ∓ v_s).
+- **dB** = 10 log(I/I₀).
+> Closed pipe 0.85 m, 340 m/s => fundamental **100 Hz**
+~ node = a point that never moves in a standing wave
+~ wave number = 2π divided by wavelength
+?n A 2 m string has wave speed 100 m/s. What is its fundamental? | 25 | Hz | 0 :: 100 ÷ (2 × 2) = 25
+?n Forks of 440 and 443 Hz sound together. How many beats per second? | 3 | Hz | 0 :: 443 − 440 = 3
+!n Tension is made 4 times larger. By what factor does wave speed grow? | 2 |  | 0 :: 4 ÷ 2 = 2
+!n Intensity is 100 times greater. How many more decibels? | 20 | dB | 0 :: 10 × 2 = 20
+! An ambulance moving away sounds | lower | higher | louder | the same :: Stretched.
+#
+^ I can use geometric and wave optics.
+. Waves in step add; half a wavelength apart they cancel. | {"params":{"amp":0.3,"amp2":0.3,"phase":180},"layers":{"rope":true,"second":true}}
+- **Snell** n₁ sin θ₁ = n₂ sin θ₂; critical angle; **1/f = 1/d_o + 1/d_i**, m = −d_i/d_o. Lensmaker.
+- **Double slit** d sin θ = mλ; Δy = λL/d. **Single slit** minima a sin θ = mλ. **Grating**: sharp. **Thin film**: half-wave shift at higher n.
+- **Resolution** θ = 1.22λ/D. **Polarization** I = I₀ cos²θ; Brewster.
+- Instruments: eye, microscope, telescope M = f_o/f_e.
+> f 10 cm, d_o 30 => d_i **15 cm**, inverted, half size
+~ diffraction = spreading of waves at an opening
+~ Rayleigh criterion = the smallest angle two points can be told apart
+?n An object is 20 cm from a lens with f = 10 cm. Where is the image? | 20 | cm | 0 :: 1 ÷ (0.1 − 0.05) = 20
+?n λ = 500 nm, L = 2 m, d = 0.5 mm. What is the fringe spacing in mm? | 2 | mm | 0 :: 0.0005 × 2000 ÷ 0.5 = 2
+!n Polarized light meets a polarizer at 60°. What fraction passes? | 0.25 |  | 0 :: 0.5 × 0.5 = 0.25
+! A telescope sees finer detail with | a larger mirror | a smaller mirror | longer wavelength | less light :: λ/D.
+!n A telescope has f_o = 1,000 mm and f_e = 25 mm. What is its magnification? | 40 |  | 0 :: 1000 ÷ 25 = 40
+#
+^ I can use kinetic theory.
+. Heat makes random motion faster; sound is organized motion of the same air. | {"params":{"amp":0.3},"layers":{"air":true}}
+- **PV = nRT = NkT**. **½m⟨v²⟩ = (3/2)kT**; v_rms = √(3RT/M). **Maxwell–Boltzmann** spread.
+- **Equipartition**: ½kT per degree of freedom: C_V = 3R/2 monatomic, 5R/2 diatomic; C_P = C_V + R; γ.
+- Q = mcΔT, mL; conduction kAΔT/L; radiation σAT⁴.
+- **Mean free path**.
+> T (K) doubles => v_rms × **1.41**
+~ equipartition = energy shared equally among degrees of freedom
+~ rms speed = the square root of the average squared speed
+?n Absolute temperature is quadrupled. By what factor does rms speed grow? | 2 |  | 0 :: 4 ÷ 2 = 2
+? At the same temperature, helium compared with argon moves | faster | slower | the same | not at all :: Lighter.
+!n A gas in a fixed volume goes from 300 K to 450 K at 2 atm. What is the new pressure? | 3 | atm | 0 :: 2 × 450 ÷ 300 = 3
+! γ for a monatomic gas is | 5/3 | 7/5 | 3/2 | 1 :: 5R/2 ÷ 3R/2.
+!n How much heat warms 0.2 kg of water by 10 K with c = 4,200? | 8400 | J | 0 :: 0.2 × 4200 × 10 = 8400
+#
+^ I can use the first law and engines.
+. Energy carried by a wave can end as heat; none is lost. | {"params":{"amp":0.5},"layers":{"air":true}}
+- **ΔU = Q − W** (W by gas = ∫P dV); ideal gas ΔU = nC_VΔT.
+- **Isobaric** PΔV; **isochoric** 0; **isothermal** nRT ln(V_f/V_i); **adiabatic** PV^{γ} constant, Q = 0.
+- **Engine** e = W/Q_h ≤ **1 − T_c/T_h**. Second law: ΔS ≥ 0; dS = dQ/T.
+- Cycle work = PV area.
+> 600 K / 300 K, Q_h 1,000 J => at most **500 J** of work
+~ adiabatic = without heat transfer
+~ Carnot efficiency = the greatest possible efficiency between two temperatures
+?n A gas takes in 400 J and does 150 J of work. What is ΔU? | 250 | J | 0 :: 400 − 150 = 250
+?n An engine takes 800 J and dumps 600 J. What percent is its efficiency? | 25 | % | 0 :: (800 − 600) ÷ 800 × 100 = 25
+! In a free expansion of an ideal gas the temperature | stays the same | falls | rises | doubles :: Q = W = 0.
+!n 1,200 J flows reversibly at 300 K. What is the entropy change? | 4 | J/K | 0 :: 1200 ÷ 300 = 4
+! Over a full cycle ΔU is | 0 | Q | −W | the area :: State function.
+@y1 General chemistry I | Atoms, bonds and the accounting of matter.
+#
+^ I can explain atoms and periodicity.
+. Add protons one at a time and watch the shells fill. | {"params":{"protons":11,"neutrons":12,"electrons":11},"layers":{"nucleus":true,"electrons":true}}
+- **E = hν = hc/λ**; Bohr E_n = −2.18 × 10^{−18}/n² J; **quantum numbers** n, l, m_l, m_s.
+- **Aufbau, Pauli, Hund**; Cr, Cu exceptions. Ions lose n first.
+- **Z_eff** explains radius ↓, IE ↑ across; reverse down. Dips at B, O.
+- Isotopes, average mass.
+> Fe²⁺ => [Ar]**3d⁶**
+~ effective nuclear charge = the net pull an outer electron feels
+~ orbital = a region where an electron is likely found
+?n How many orbitals are in the n = 3 shell? | 9 |  | 0 :: 3 × 3 = 9
+? Why is oxygen's first ionization energy below nitrogen's? | Paired 2p electrons repel | More protons | Smaller n | Larger mass :: Hund.
+!n How many unpaired electrons has Mn (d⁵s²)? | 5 |  | 0 :: 7 − 2 = 5
+! Largest radius: | S²⁻ | Cl⁻ | Ar | K⁺ :: Same electrons, fewest protons.
+! Which set of quantum numbers is not allowed? | n = 2, l = 2 | n = 3, l = 1 | n = 4, l = 0 | n = 3, l = 2 :: l < n.
+#
+^ I can explain bonding.
+. Outer electrons decide everything about how this atom bonds. | {"params":{"protons":6,"neutrons":6,"electrons":6},"layers":{"electrons":true}}
+- **Ionic** (lattice energy) vs. **covalent**; ΔEN. **Lewis**, formal charge, resonance.
+- **VSEPR** shapes; **hybridization**; σ, π. Polarity.
+- **MO theory**: bond order = (bonding − antibonding)/2; O₂ is **paramagnetic**.
+- Bond energy: ΔH ≈ broken − formed.
+> N₂: 8 bonding, 2 antibonding => order **3**
+~ molecular orbital = an orbital spread over the whole molecule
+~ paramagnetic = drawn to a magnet because of unpaired electrons
+?n O₂ has 8 bonding and 4 antibonding valence electrons. What is its bond order? | 2 |  | 0 :: (8 − 4) ÷ 2 = 2
+? Lewis structures fail to predict that O₂ | is magnetic | has two O atoms | has a double bond | is a gas :: Unpaired π*.
+! He₂ does not exist since its bond order is | 0 | 1 | 2 | 1/2 :: 2 − 2.
+! The hybridization of P in PCl₅ (hybrid model) is | sp³d | sp³ | sp² | sp :: 5 domains.
+!n Breaking bonds takes 1,370 kJ and forming releases 1,850 kJ. What is ΔH in kJ? | -480 | kJ | 0 :: 1370 − 1850 = -480
+#
+^ I can do stoichiometry.
+. The proton count fixes the element; its molar mass links grams to atoms. | {"params":{"protons":8,"neutrons":8,"electrons":8},"layers":{"nucleus":true}}
+- **Mole** 6.022 × 10²³; g ↔ mol ↔ particles. Empirical and molecular formulas; combustion analysis.
+- **Limiting reactant**, theoretical and % yield.
+- **Molarity**; dilution M₁V₁ = M₂V₂; titration; net ionic; **oxidation numbers**, redox balancing by half-reactions.
+- Significant figures.
+> 40% C, 6.7% H, 53.3% O => **CH₂O**
+~ limiting reactant = the one that runs out first
+~ empirical formula = the simplest whole-number ratio of atoms
+?n How many moles are in 36 g of water (18 g/mol)? | 2 | mol | 0 :: 36 ÷ 18 = 2
+?n 2H₂ + O₂ → 2H₂O. With 3 mol H₂ and 1 mol O₂, how many moles of water form? | 2 | mol | 0 :: 1 × 2 = 2
+!n How many mL of 12 M HCl make 600 mL of 0.5 M? | 25 | mL | 0 :: 0.5 × 600 ÷ 12 = 25
+!n The oxidation number of Mn in MnO₄⁻ is what? | 7 |  | 0 :: 4 × 2 − 1 = 7
+!n Theoretical yield 25 g, actual 20 g. What is the percent yield? | 80 | % | 0 :: 20 ÷ 25 × 100 = 80
+#
+^ I can use the gas laws.
+. Noble gas atoms like helium come closest to an ideal gas. | {"params":{"protons":2,"neutrons":2,"electrons":2},"layers":{"electrons":true}}
+- **PV = nRT**, R = 0.08206 L·atm/(mol·K). M = dRT/P. **Dalton** P_i = X_{i}P. Collect over water: subtract vapor pressure.
+- **Graham**: rate ∝ 1/√M.
+- **Real**: (P + an²/V²)(V − nb) = nRT; deviates at **high P, low T**.
+- STP 22.4 L/mol.
+> 0.5 mol, 300 K, 12.3 L => **1 atm**
+~ partial pressure = the pressure one gas would exert alone
+~ van der Waals equation = a gas law corrected for attraction and volume
+?n Total 760 mmHg over water at 25°C (24 mmHg). What is the dry gas pressure? | 736 | mmHg | 0 :: 760 − 24 = 736
+? In van der Waals, *a* corrects for | attractions | molecule size | temperature | moles :: b is volume.
+!n H₂ (2 g/mol) effuses how many times as fast as O₂ (32 g/mol)? | 4 |  | 0 :: 32 ÷ 2 ÷ 4 = 4
+!n A gas mixture has 1 mol He and 3 mol Ne at 8 atm. What is the partial pressure of He? | 2 | atm | 0 :: 8 × 1 ÷ 4 = 2
+! Which behaves least ideally? | NH₃ | He | H₂ | Ne :: Strong attractions.
+#
+^ I can use thermochemistry.
+. Pulling an electron from this atom takes energy; adding one may release it. | {"params":{"protons":17,"neutrons":18,"electrons":18},"layers":{"electrons":true}}
+- q = mcΔT; coffee cup (ΔH), bomb (ΔU). ΔU = q + w; w = −PΔV.
+- **Hess**: add equations. **ΔH° = ΣnΔH_f°(prod) − ΣnΔH_f°(react)**; elements 0.
+- **Born–Haber** cycle gives lattice energy.
+- Sign: exothermic −.
+> C + O₂ → CO₂ −394; CO + ½O₂ → CO₂ −283 => C + ½O₂ → CO **−111 kJ**
+~ enthalpy of formation = heat change making 1 mole from elements
+~ Hess's law = enthalpy change does not depend on path
+?n 100 g of solution warms 5°C (c = 4.2). How much heat is released, in J? | 2100 | J | 0 :: 100 × 4.2 × 5 = 2100
+? ΔH_f° is zero for | O₂(g) | O₃(g) | CO₂(g) | H₂O(l) :: Element, standard form.
+!n ΔH_f: CO₂ −394, H₂O −286, CH₄ −75. What is ΔH for burning CH₄ (kJ)? | -891 | kJ | 0 :: 75 − 394 − 2 × 286 = -891
+! Reversing a reaction makes ΔH | change sign | double | become 0 | stay :: Hess.
+! In chemistry's sign convention, work done **on** the system is | positive | negative | zero | heat :: ΔU = q + w.
+@y1 General chemistry II | How fast, how far and why reactions go.
+#
+^ I can use kinetics.
+. A reaction needs molecules like this to collide the right way round. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true}}
+- **rate = k[A]^{m}[B]^{n}**. Integrated: 0 line [A]; 1 line ln[A], t½ = ln 2/k; 2 line 1/[A], t½ = 1/(k[A]₀).
+- **Arrhenius** ln(k₂/k₁) = (E_a/R)(1/T₁ − 1/T₂).
+- **Mechanism**: elementary steps, slow step, steady state. **Catalyst**.
+- Pseudo-first order with a large excess.
+> [A] × 3, rate × 9 => order **2**
+~ activation energy = the energy barrier of a reaction
+~ rate-determining step = the slowest step
+?n First-order, half-life 10 min. What percent remains after 40 min? | 6.25 | % | 0 :: 100 ÷ (2 × 2 × 2 × 2) = 6.25
+? Which plot is linear for a second-order reaction? | 1/[A] vs. t | ln[A] vs. t | [A] vs. t | [A]² vs. t :: Slope k.
+!n Second order: k = 0.5 /(M·min), [A]₀ = 0.2 M. What is the first half-life in minutes? | 10 | min | 0 :: 1 ÷ (0.5 × 0.2) = 10
+! A catalyst does not change | ΔH | E_a | the mechanism | the rate :: State function.
+! Rate = k[NO]²[O₂]. Doubling both raises the rate | 8 times | 4 times | 6 times | 2 times :: 4 × 2.
+#
+^ I can use equilibrium.
+. Bonds form and break at equal rates at equilibrium. | {"params":{"bonds":3,"lone":1},"layers":{"atoms":true,"lone":true}}
+- **K** from activities; omit solids, liquids. K_p = K_c(RT)^{Δn}. **Q vs. K**.
+- **ICE** with approximations; quadratic when needed.
+- **Le Châtelier**; **van 't Hoff** ln(K₂/K₁) = −(ΔH/R)(1/T₂ − 1/T₁).
+- **K_sp**, common ion, selective precipitation, complex ions.
+> K 0.25 for A ⇌ 2B; [A] = 4 M => [B] = **1 M**
+~ reaction quotient = the K expression at any moment
+~ solubility product = K for a solid dissolving
+?n [NO₂] = 0.2 M and [N₂O₄] = 0.1 M at equilibrium for N₂O₄ ⇌ 2NO₂. What is K? | 0.4 |  | 0 :: 0.2 × 0.2 ÷ 0.1 = 0.4
+? Heating an exothermic equilibrium makes K | smaller | larger | the same | 0 :: Heat is a product.
+!n K = 9 for a reaction. What is K for half of it? | 3 |  | 0 :: 9 ÷ 3 = 3
+! Adding inert argon at constant volume | does nothing | shifts to fewer moles | shifts right | raises K :: Partial pressures same.
+! PbI₂ with solubility s has K_sp = | 4s³ | s² | 2s³ | s³ :: s(2s)².
+#
+^ I can use acids and bases.
+. A lone pair like this accepts a proton: a Brønsted base. | {"params":{"bonds":3,"lone":1},"layers":{"atoms":true,"lone":true}}
+- **Brønsted** pairs; **Lewis** acid takes a pair. pH + pOH = 14; K_{a}K_b = K_w.
+- Weak: [H⁺] ≈ √(K_{a}C). **Polyprotic**. Salt hydrolysis.
+- **Buffer**: **Henderson–Hasselbalch**; capacity; choose pK_a ± 1.
+- **Titration** curves: half-equivalence pH = pK_a.
+> 0.2 M acetic / 0.2 M acetate => pH **4.74**
+~ buffer = a weak acid with its conjugate base that resists pH change
+~ Lewis acid = an electron-pair acceptor
+?n What is the pH of 0.01 M HNO₃? | 2 |  | 0 :: 14 − 12 = 2
+?n pKₐ = 6.0 and [A⁻]/[HA] = 100. What is the pH? | 8 |  | 0 :: 6 + 2 = 8
+! The pH of 0.1 M NaCH₃COO is | above 7 | below 7 | 7 | 1 :: Weak base.
+! BF₃ acts as a Lewis acid because boron | lacks an octet | has H⁺ | is a metal | has a lone pair :: Accepts.
+! Best buffer at pH 7.2 uses an acid with pKₐ | 7.2 | 4.7 | 9.3 | 2.1 :: H₂PO₄⁻.
+#
+^ I can use thermodynamics.
+. More ways to arrange molecules means more entropy. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true}}
+- **S = k ln W**; ΔS_univ > 0 spontaneous. **ΔG = ΔH − TΔS**; **ΔG° = −RT ln K**; ΔG = ΔG° + RT ln Q.
+- ΔG°_f tables. At a phase change ΔG = 0: ΔS = ΔH/T.
+- ΔG = maximum useful work.
+- Coupling reactions.
+> ΔG° = 0 => K = **1**
+~ Gibbs free energy = enthalpy minus temperature times entropy
+~ spontaneous = favorable without outside work
+?n Ice melts at 273 K with ΔH = 6,006 J/mol. What is ΔS? | 22 | J/(mol·K) | 0.01 :: 6006 ÷ 273 = 22
+?n ΔH = 90 kJ and ΔS = 0.3 kJ/K. Above what temperature is it spontaneous? | 300 | K | 0 :: 90 ÷ 0.3 = 300
+! Q < K means ΔG is | negative | positive | zero | equal to ΔG° :: Forward.
+! Dissolving salts that cool the water are driven by | entropy | enthalpy | pressure | catalysts :: ΔH > 0.
+! ΔG° more negative means K is | larger | smaller | negative | 1 :: Exponential.
+#
+^ I can use electrochemistry.
+. Electrons leave one species and join another; bonds rearrange. | {"params":{"bonds":2,"lone":2},"layers":{"atoms":true,"lone":true}}
+- Balance half-reactions (H₂O, H⁺, e⁻; add OH⁻ for base). **E° = E°_cat − E°_an**; ΔG° = −nFE°.
+- **Nernst** E = E° − (0.0592/n) log Q; ln K = nFE°/RT.
+- **Electrolysis**: mol e⁻ = It/F. Batteries: Pb, Li-ion, fuel cell. Corrosion.
+- Cell notation: anode ∥ cathode.
+> Sn²⁺/Sn −0.14, Ag⁺/Ag +0.80 => **0.94 V**
+~ standard reduction potential = tendency to gain electrons, against hydrogen
+~ fuel cell = a cell fed steadily with fuel and oxygen
+?n E° = 1.10 V, n = 2, Q = 100. What is E? | 1.041 | V | 0.0005 :: 1.1 − 0.0592 ÷ 2 × 2 = 1.0408
+? In Zn ∣ Zn²⁺ ∥ Cu²⁺ ∣ Cu the anode is | Zn | Cu | Cu²⁺ | the bridge :: Left.
+!n How many moles of electrons pass when 10 A flows for 9,650 s (F = 96,500)? | 1 | mol | 0 :: 10 × 9650 ÷ 96500 = 1
+! Which is the strongest oxidizing agent? | F₂ | Cl₂ | Li⁺ | Zn²⁺ :: Highest E°.
+! In a hydrogen fuel cell the product is | water | CO₂ | H₂O₂ | ozone :: Clean.
+@y1 Cell and molecular biology | The machinery inside every living cell.
+#
+^ I can describe macromolecules.
+. The nucleus and ribosomes inside build and use these molecules. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Proteins**: 20 amino acids; peptide bonds; primary → secondary (H-bonds) → tertiary (R groups, hydrophobic effect, S–S) → quaternary. Chaperones; misfolding (prions).
+- **Nucleic acids** 5'→3'; **carbohydrates** α/β links; **lipids** amphipathic.
+- **Water**: polarity, pH, buffers. Weak bonds add up.
+- **Enzyme** kinetics: K_m, V_max.
+> Leucine in water-loving surroundings => folds to the **inside**
+~ hydrophobic effect = nonpolar parts cluster away from water
+~ chaperone = a protein that helps others fold
+? Secondary structure is held by | backbone hydrogen bonds | disulfide bonds | peptide bonds only | R-group salt bridges :: α, β.
+? A mutation from valine to aspartate in a protein core likely | disrupts folding | has no effect | strengthens it | adds a chain :: Charge inside.
+!n A peptide has 51 amino acids in one chain. How many peptide bonds? | 50 |  | 0 :: 51 − 1 = 50
+! Humans cannot digest cellulose because of its | β-1,4 links | α-1,4 links | size only | nitrogen :: No enzyme.
+! Low K_m means | high affinity | low affinity | fast V_max | denatured :: Half-speed at little substrate.
+#
+^ I can explain membranes.
+. Peel back the surface to see what sits in the membrane. | {"params":{"kind":0},"layers":{"surface":true}}
+- **Fluid mosaic**: phospholipids, cholesterol, proteins (integral, peripheral), glycocalyx.
+- **Diffusion, channels, carriers**; **active**: Na⁺/K⁺ pump (3 out, 2 in), secondary (symport). **Electrochemical gradient**; Nernst potential.
+- **Endomembrane**: ER → Golgi → vesicles (SNARE); endocytosis; lysosome.
+- **Signal sequence** sends proteins to the ER.
+> Glucose enters gut cells with Na⁺ => **secondary active** transport
+~ electrochemical gradient = combined concentration and voltage difference
+~ signal sequence = a tag that directs a protein in the cell
+? The Na⁺/K⁺ pump makes the inside | more negative | more positive | neutral | acidic :: 3 out, 2 in.
+? Which crosses a bare lipid bilayer fastest? | O₂ | Na⁺ | glucose | a protein :: Small, nonpolar.
+! Shorter, unsaturated tails make a membrane | more fluid | stiffer | thicker | charged :: Loose packing.
+! A secreted protein travels | rough ER → Golgi → vesicle → outside | Golgi → ER → nucleus | mitochondria → outside | nucleus → Golgi :: Pathway.
+! Aquaporins speed | water by osmosis | Na⁺ pumping | ATP making | lipid flips :: Channels.
+#
+^ I can explain metabolism.
+. Mitochondria here hold the proton gradient that makes ATP. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Catabolic/anabolic**; ATP coupling; NAD⁺/NADH, FAD.
+- **Glycolysis** (net 2 ATP), **PDH**, **citric acid cycle**, **oxidative phosphorylation** (complexes I–IV, ATP synthase). ~30 ATP.
+- **PFK** controlled by ATP (−), AMP (+). **Fermentation**. Fat β-oxidation → acetyl-CoA.
+- **Photosynthesis**: light + Calvin.
+> High ATP => slows **phosphofructokinase**
+~ phosphofructokinase = the main control enzyme of glycolysis
+~ proton-motive force = the stored energy of the H⁺ gradient
+? The direct energy source for ATP synthase is | the proton gradient | O₂ | NADH | glucose :: Chemiosmosis.
+? During hard exercise lactate forms to | regenerate NAD⁺ | make O₂ | store fat | cool muscle :: Fermentation.
+!n Glycolysis makes 4 ATP and uses 2. What is the net per glucose? | 2 |  | 0 :: 4 − 2 = 2
+! A poison that blocks complex IV stops | electron flow to O₂ | glycolysis at once | diffusion | Calvin only :: Cyanide.
+! Fat gives more ATP per gram than sugar because it is | more reduced | more oxidized | watery | shorter :: More H.
+#
+^ I can explain replication.
+. Before it divides, the cell copies all the DNA in this nucleus. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Semiconservative** (Meselson–Stahl). **Helicase, SSB, topoisomerase, primase, DNA pol III** (5'→3'), pol I, **ligase**. **Leading/lagging**: Okazaki.
+- **Proofreading** 3'→5'; mismatch, excision repair. Error ~10^{−9}–10^{−10}.
+- **Telomeres**, telomerase.
+- **Cell cycle**: cyclins–CDKs, checkpoints; mitosis, meiosis.
+> No ligase => **fragments** stay unjoined
+~ Okazaki fragment = a short piece of the lagging strand
+~ telomerase = an enzyme that lengthens chromosome ends
+? DNA polymerase needs | a primer with a free 3' OH | a 5' OH | ribosomes | tRNA :: RNA primer.
+?n After 2 rounds in light medium, what percent of ¹⁵N DNA molecules are hybrid? | 50 | % | 0 :: 2 ÷ 4 × 100 = 50
+! Which relieves twisting ahead of the fork? | Topoisomerase | Ligase | Primase | Helicase :: Supercoils.
+! Cancer cells often switch on | telomerase | p53 | ligase loss | apoptosis :: Endless division.
+! A cell stopped at the metaphase checkpoint has | unattached chromosomes | no DNA | two nuclei | no spindle ever :: Spindle.
+#
+^ I can explain gene expression.
+. The message leaves the nucleus and meets a ribosome out here. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Transcription**: promoter, RNA polymerase (II + factors in eukaryotes), terminator. **Processing**: cap, poly-A, splicing.
+- **Translation**: ribosome A, P, E; start AUG; stop. Wobble. 
+- **Control**: operons (*lac, trp*); enhancers, chromatin, miRNA, protein breakdown (ubiquitin).
+- **Tools**: PCR, gels, cloning, CRISPR, GFP, RNA-seq.
+> mRNA 5'-AUG GGC UAA-3' => **Met–Gly**, stop
+~ transcription factor = a protein that controls transcription
+~ ubiquitin = a tag marking proteins for breakdown
+?n An mRNA's coding part is 303 nucleotides, including the stop codon. How many amino acids? | 100 |  | 0 :: 303 ÷ 3 − 1 = 100
+? In *lac*, a mutant repressor that cannot bind DNA makes the genes | always on (if glucose is low) | always off | lost | on only with lactose :: Constitutive.
+! Which happens only in eukaryotes? | Splicing by a spliceosome | Transcription | Translation | Use of AUG :: Introns.
+! GFP fused to a protein lets you | see where it goes in live cells | cut DNA | count genes | stop translation :: Glow.
+! Bacterial antibiotics can target ribosomes safely since bacterial ones are | 70S, not 80S | larger | absent | made of DNA :: Different.
+@y1 Evolution and biodiversity | How life diversified, and what it became.
+#
+^ I can explain natural selection.
+- Requires **variation, heredity, differential reproduction**. **Fitness** is relative; acts on phenotype.
+- **Modes**: directional, stabilizing, disruptive, **sexual**, balancing. Evidence: fossils, homology, biogeography, direct (Grants' finches).
+- **Hardy–Weinberg** null model; **drift, mutation, gene flow**.
+- Not goal-directed; trade-offs; constrained by history.
+> Finch beaks grew deeper after the 1977 drought => **directional**
+~ fitness = relative contribution to the next generation
+~ balancing selection = selection that keeps several alleles
+? Which is the only source of brand-new alleles? | Mutation | Drift | Selection | Gene flow :: Raw material.
+? Drift is strongest in | small populations | large | mobile | sexual only :: Chance.
+!n In a population q² = 0.04. What percent are carriers? | 32 | % | 0 :: 2 × 0.8 × 0.2 × 100 = 32
+! Human birth weight shows ___ selection. | stabilizing | directional | disruptive | sexual :: Middle best.
+! *Giraffes stretched, so babies have long necks* is | Lamarck's idea | Darwin's | drift | cladistics :: Acquired.
+#
+^ I can explain speciation.
+- **Species concepts**: biological (interbreed), morphological, phylogenetic.
+- **Allopatric** (barrier) → divergence → **reproductive isolation**; **sympatric** (polyploidy, host shift). **Prezygotic, postzygotic** barriers; reinforcement; hybrid zones.
+- **Adaptive radiation** (cichlids, finches); **gradual vs. punctuated**.
+- **Extinction**: background vs. 5 mass.
+> Tetraploid plant cannot breed with diploid parent => **instant** species
+~ adaptive radiation = rapid splitting into many forms filling niches
+~ reproductive isolation = barriers that stop gene flow
+? The biological species concept cannot be used for | fossils and asexual life | birds | mammals | fish :: Breeding.
+? Fireflies with different flash patterns are separated by ___ isolation. | behavioral | temporal | mechanical | hybrid :: Prezygotic.
+! After the dinosaurs died out, mammals show | adaptive radiation | stabilizing selection | drift only | hybrid zones :: Open niches.
+!n A diploid plant has 14 chromosomes. How many has its autotetraploid? | 28 |  | 0 :: 14 × 2 = 28
+! The largest mass extinction was at the end of the | Permian | Cretaceous | Triassic | Devonian :: ~90% marine.
+#
+^ I can build phylogenies.
+- **Synapomorphy** = shared derived trait. **Mono-, para-, polyphyletic**. **Parsimony, likelihood, Bayesian**. Outgroup roots.
+- **Molecular clocks** with fossils. **Horizontal gene transfer** complicates bacteria.
+- **Domains**: Bacteria, Archaea, Eukarya. **Endosymbiosis**.
+- Read nodes, not tip order.
+> *Reptilia* without birds => **paraphyletic**
+~ synapomorphy = a derived trait shared by a clade
+~ paraphyletic = an ancestor with only some of its descendants
+? Archaea are more closely related to | Eukarya | Bacteria | viruses | fungi only :: Shared machinery.
+? Feathers define | a clade within dinosaurs | all animals | mammals | reptiles only today :: Derived.
+! A tree needing 7 changes is preferred to one needing 10 by | parsimony | drift | the clock | homoplasy :: Fewest.
+! Similar streamlined shape in sharks and dolphins is | homoplasy | synapomorphy | ancestral | vestigial :: Convergence.
+! Genes jumping between bacteria are | horizontal transfer | vertical descent | meiosis | radiation :: Plasmids.
+#
+^ I can compare plant groups.
+- **Green algae → bryophytes** (no vessels) → **ferns** (vascular) → **gymnosperms** (seeds) → **angiosperms** (flowers, fruit).
+- **Alternation of generations**: gametophyte n, sporophyte 2n; sporophyte becomes dominant. **Double fertilization**.
+- **Adaptations** to land: cuticle, stomata, lignin, mycorrhizae.
+- **Transport** cohesion–tension; pressure flow. Hormones: auxin, ethylene.
+> Moss needs water because => **swimming** sperm
+~ sporophyte = the diploid, spore-making plant stage
+~ mycorrhiza = a helpful fungus–root partnership
+? Which first had seeds? | Gymnosperms | Mosses | Ferns | Angiosperms :: Naked seeds.
+? In mosses the dominant stage is | the haploid gametophyte | the sporophyte | the seed | the flower :: Green part.
+! Double fertilization makes | a zygote and endosperm | two seeds | two flowers | spores :: 2n + 3n.
+! Water rises in xylem mainly by | transpiration pull | root pumping | diffusion | gravity :: Cohesion.
+! Ripening fruit gives off | ethylene | auxin | gibberellin | oxygen :: A gas hormone.
+#
+^ I can compare animal groups.
+- **Traits**: symmetry, germ layers (diplo-/triploblastic), **coelom**, **protostome/deuterostome**, segmentation.
+- **Phyla**: Porifera, Cnidaria, Platyhelminthes, Mollusca, Annelida, Nematoda, **Arthropoda** (largest), Echinodermata, **Chordata**.
+- **Chordates**: notochord, dorsal nerve cord, pharyngeal slits, tail. Jaws → lungs → limbs → **amniotic egg** → fur/feathers.
+- **Hominins**: bipedal ~6–7 mya; *Homo sapiens* ~300,000 y.
+> Starfish are closer to you than insects => both **deuterostomes**
+~ amniotic egg = an egg with a membrane that keeps it from drying out
+~ deuterostome = an animal whose first opening becomes the anus
+? The amniotic egg freed vertebrates from | breeding in water | breathing air | eating plants | cold :: Land.
+? Jointed legs and an exoskeleton mark | arthropods | mollusks | annelids | chordates :: Molt.
+! Which has radial symmetry and stinging cells? | Cnidarians | Sponges | Flatworms | Nematodes :: Jellyfish.
+! In human evolution, which came first? | Walking upright | Large brains | Fire | Writing :: Lucy.
+! All chordates have at some stage | a notochord | bones | lungs | hair :: Definition.
+@y1 Human anatomy | Name it, place it, and say what it does.
+#
+^ I can use terminology and tissues.
+. This organ has all four tissue types: lining, muscle, connective, nerve. | {"layers":{"muscle":true,"nerve":true}}
+- **Anatomical position**; superior/inferior, anterior/posterior, medial/lateral, proximal/distal, superficial/deep. **Planes**. **Cavities**: thoracic, abdominopelvic; serous membranes.
+- **Tissues**: epithelium (simple squamous → alveoli; stratified → skin; columnar → gut; transitional → bladder), connective, muscle, nervous.
+- **Integument**: epidermis layers, melanocytes, burns.
+- 9 abdominal regions, 4 quadrants (appendix RLQ).
+> Knee is ___ to the ankle => **proximal**
+~ serous membrane = a thin double sheet lining closed body cavities
+~ transitional epithelium = tissue that stretches, as in the bladder
+? A cut dividing front from back is | frontal (coronal) | sagittal | transverse | oblique :: Coronal.
+? The heart lies in the | mediastinum | pleural cavity | abdominal cavity | cranial cavity :: Between lungs.
+! Lining of the small intestine is | simple columnar | stratified squamous | transitional | cartilage :: Absorb.
+! Tendons are ___ connective tissue. | dense regular | loose | adipose | reticular :: Parallel fibers.
+! Pain in the right lower quadrant suggests | the appendix | the spleen | the liver | the stomach :: RLQ.
+#
+^ I can describe the skeleton.
+. Your ribs and breastbone wrap around this heart. | {"layers":{"vessels":true}}
+- **Axial** 80: skull, vertebrae **7 C, 12 T, 5 L**, sacrum, coccyx, ribs 12 pairs. **Appendicular** 126.
+- **Bone**: osteon, compact/spongy, periosteum, marrow; growth plate; remodeling: osteoblast/clast, **PTH, calcitonin**, vitamin D.
+- **Joints**: fibrous, cartilaginous, **synovial**: hinge, pivot, ball-and-socket…
+- Wrist: 8 carpals; ankle: 7 tarsals.
+> Calcium in blood low => **PTH** frees it from bone
+~ osteon = a unit of compact bone around a canal
+~ synovial joint = a freely moving joint with fluid
+?n How many vertebrae are in the neck, chest and lower back together? | 24 |  | 0 :: 7 + 12 + 5 = 24
+? The shoulder joint trades stability for | range of motion | strength | size | warmth :: Shallow socket.
+! The atlas (C1) and axis (C2) form a ___ joint. | pivot | hinge | saddle | gliding :: Turn head.
+! Bone-building cells are | osteoblasts | osteoclasts | osteocytes only | chondrocytes :: Build.
+! The thigh bone is the | femur | tibia | humerus | fibula :: Longest.
+#
+^ I can describe muscles.
+. Cardiac muscle here is striped like skeletal muscle but works on its own. | {"layers":{"muscle":true}}
+- **Fiber → fascicle → muscle**; sarcomere: Z lines, A band constant, **I and H shorten**.
+- **NMJ**: ACh → action potential → T tubule → SR Ca²⁺ → troponin → cross-bridge.
+- **Prime mover, antagonist, synergist**; origin, insertion. Actions: flex, extend, abduct, rotate.
+- **Major**: deltoid, pectoralis major, biceps/triceps brachii, rectus abdominis, gluteus maximus, quadriceps, hamstrings, gastrocnemius, **diaphragm**.
+> Botox blocks ACh release => muscle **cannot contract**
+~ neuromuscular junction = where a nerve meets a muscle
+~ insertion = a muscle's attachment on the moving bone
+? Which muscle group straightens the knee? | Quadriceps | Hamstrings | Gastrocnemius | Gluteals :: Front thigh.
+? During contraction the A band | stays the same length | shortens | vanishes | doubles :: Myosin.
+! Moving an arm away from the midline is | abduction | adduction | flexion | pronation :: Away.
+! The main muscle of breathing in is the | diaphragm | rectus abdominis | trapezius | pectoralis :: Domed.
+! Ca²⁺ in muscle fibers is stored in the | sarcoplasmic reticulum | mitochondria | nucleus | T tubule :: SR.
+#
+^ I can describe the nervous system.
+. Turn on the conduction system: the heart's own wiring, tuned by nerves. | {"layers":{"nerve":true}}
+- **Brain**: cerebrum lobes, diencephalon (thalamus relay, hypothalamus), brainstem (midbrain, pons, medulla), cerebellum. **Meninges** dura, arachnoid, pia; CSF.
+- **Cord**: dorsal = sensory in, ventral = motor out; 31 pairs spinal nerves; 12 cranial (**vagus X**).
+- **Autonomic**. Motor cortex precentral; sensory postcentral; tracts **cross**.
+- Glia: oligodendrocyte (CNS), Schwann (PNS).
+> Left motor cortex stroke => **right** side weak
+~ meninges = three membranes around the brain and cord
+~ cranial nerve = one of 12 pairs from the brain
+? Breathing and heart centers are in the | medulla | cerebellum | thalamus | frontal lobe :: Brainstem.
+?n How many spinal nerves in all (31 pairs)? | 62 |  | 0 :: 31 × 2 = 62
+! A cut dorsal root causes loss of | sensation | movement | speech | vision :: In.
+! Vision is processed in the ___ lobe. | occipital | frontal | parietal | temporal :: Back.
+! The nerve that slows the heart is the | vagus | optic | facial | sciatic :: X.
+#
+^ I can describe the organs.
+. Trace blood through the four chambers and valves. | {"layers":{"valves":true,"blood":true}}
+- **Heart** chambers, coronary arteries; **lungs**: 3 right lobes, 2 left. **GI**: esophagus → stomach → duodenum, jejunum, ileum → colon; **liver, gallbladder, pancreas**.
+- **Kidney**: cortex, medulla, **nephron**: glomerulus → PCT → loop → DCT → collecting.
+- **Endocrine**: pituitary, thyroid, adrenal, islets. **Lymph, spleen, thymus**. **Reproductive**.
+- Portal vein: gut → liver.
+> Most absorption of food => **small intestine**
+~ nephron = the filtering unit of the kidney
+~ hepatic portal vein = the vein from gut to liver
+? Bile is made in the | liver | gallbladder | pancreas | stomach :: Stored in gallbladder.
+? The valve between left atrium and ventricle is the | mitral | tricuspid | aortic | pulmonary :: Bicuspid.
+! T cells mature in the | thymus | spleen | marrow | tonsil :: T.
+! Blood is first filtered in the | glomerulus | ureter | loop of Henle | bladder :: Bowman's.
+! Insulin comes from | beta cells of the pancreas | the adrenal gland | the liver | the thyroid :: Islets.
+@y1 Nutrition science | What food does in the body, and how strong the evidence is.
+#
+^ I can explain macronutrients.
+- **Carbs** 4 kcal/g (45–65% of energy); fiber 25–38 g; glycemic index. **Fat** 9 (20–35%); essential **ω-6, ω-3**; saturated <10%; trans none. **Protein** 4 (10–35%); **0.8 g/kg**; 9 **essential** amino acids; complete/complementary.
+- **Alcohol** 7. Water.
+- Digestion: amylase, pepsin, bile + lipase; villi; chylomicrons.
+> Rice + beans => **complementary** proteins
+~ essential nutrient = one the body cannot make enough of
+~ glycemic index = how fast a food raises blood sugar
+?n How many grams of protein does a 70 kg adult need by the 0.8 g/kg guide? | 56 | g | 0 :: 70 × 0.8 = 56
+?n A bar has 30 g carbohydrate, 10 g fat and 5 g protein. How many kcal? | 230 | kcal | 0 :: 30 × 4 + 10 × 9 + 5 × 4 = 230
+! Soluble fiber helps lower | LDL cholesterol | vitamin C | water intake | bone mass :: Binds bile.
+! Bile's role is to | emulsify fat | break protein | absorb sugar | kill germs :: Droplets.
+! An omega-3 source: | salmon | butter | corn oil | rice :: EPA, DHA.
+#
+^ I can explain micronutrients.
+- **Fat-soluble** A, D, E, K (stored; toxicity); **water-soluble** B group, C.
+- **Deficiency**: A → night blindness; D → rickets; C → scurvy; B₁ → beriberi; B₃ → pellagra; B₁₂ → anemia, nerves; **folate** → neural tube defects; K → bleeding.
+- **Minerals**: Ca, **Fe** (heme absorbs better; C helps), I (goiter), Zn, Na, K.
+- **RDA, AI, UL**. Supplements: need-based.
+> Which vitamin must a strict vegan diet add? => **B₁₂**, found only in animal or fortified foods
+~ RDA = daily amount that meets the needs of almost all healthy people
+~ UL = the highest daily amount unlikely to harm
+? Iron from spinach is absorbed better with | vitamin C | tea | calcium | bran :: Reduces Fe³⁺.
+? Which vitamin is most likely to be toxic in excess? | A | C | B₁ | B₂ :: Stored.
+! Folate is advised before pregnancy to prevent | neural tube defects | scurvy | goiter | rickets :: Early weeks.
+! Lack of iodine causes | goiter | anemia | pellagra | night blindness :: Thyroid.
+! Little sun and bone softening point to low | vitamin D | vitamin E | iron | zinc :: Calcium.
+#
+^ I can explain energy balance.
+- **TDEE = BMR (60–75%) + activity + TEF (~10%)**. BMR depends on lean mass, size, age, sex.
+- **BMI** = kg/m²: screening only: 18.5–24.9; misses muscle, fat place. Waist.
+- **Regulation**: **leptin** (fat, fullness), **ghrelin** (hunger), insulin, GLP-1. Body defends weight.
+- 3,500 kcal ≈ 1 lb is a rough start; adaptation slows loss.
+> 80 kg, 2 m => BMI **20**
+~ basal metabolic rate = energy used at complete rest
+~ leptin = a hormone from fat that signals fullness
+?n A person is 1.6 m tall and weighs 64 kg. What is their BMI? | 25 |  | 0 :: 64 ÷ (1.6 × 1.6) = 25
+? The largest part of daily energy use is | BMR | exercise | digesting food | thinking :: Rest.
+! Ghrelin rises | before meals | after meals | in sleep only | with fat gain :: Hunger.
+! BMI may mislead for | a muscular athlete | an average adult | groups | all people equally :: Muscle weighs.
+! GLP-1 drugs work by | raising fullness and slowing the stomach | burning fat directly | blocking all absorption | adding water :: Appetite.
+#
+^ I can link diet and disease.
+- **CVD**: saturated fat ↑ LDL; **DASH, Mediterranean** lower risk. **T2 diabetes**: weight, whole grains. **Cancer**: alcohol, processed meat (IARC 1), fiber. **Hypertension**: sodium <2,300 mg. Osteoporosis.
+- **Evidence**: cohort (confounding, recall), **RCT**, **Mendelian randomization**, meta-analysis. Relative vs. **absolute** risk.
+- **Food security**, policy: labels, taxes. Food deserts.
+- Allergy vs. intolerance; celiac.
+> *Raises risk 18%*: 5 in 100 → 5.9 => **relative** vs. absolute
+~ relative risk = risk in one group divided by risk in another
+~ food security = steady access to enough healthy food
+? The Mediterranean diet's heart benefit is backed by | cohort studies and trials | one blog | no data | animal tests only :: PREDIMED.
+? Best design to show cause: | randomized trial | case report | survey | ecological study :: Assignment.
+!n Risk goes from 4% to 5%. What is the relative rise in percent? | 25 | % | 0 :: (5 − 4) ÷ 4 × 100 = 25
+! Food diaries often | underreport intake | are perfect | overcount always | measure genes :: Self-report.
+! Celiac disease is | an immune reaction to gluten | a milk intolerance | a fad | an infection :: Autoimmune.
+@y1 Public health | Keeping whole populations well.
+#
+^ I can explain determinants.
+- **Social determinants**: income, education, housing, work, environment, racism, access. Outweigh medical care (~10–20%).
+- **Life course**; **social-ecological model**: person, relationships, community, policy. **Gradient**.
+- **Equity** ≠ equality. **Snow** 1854 Broad Street pump.
+- Data: census, vital statistics, surveys.
+> Life expectancy differs 20 years between nearby zip codes => **place** matters
+~ social determinants of health = conditions in which people live and grow
+~ health equity = everyone has a fair chance to be healthy
+? The social gradient means health | improves at each step up in income | is equal | depends on luck | falls with wealth :: Stairs.
+? A policy-level action is | a tax on tobacco | a pamphlet to one person | a doctor visit | a diet app :: Upstream.
+! John Snow linked cholera to | water | bad air | food | rats :: Map.
+! *Upstream* work aims at | causes | symptoms | billing | cures :: Prevent.
+! Giving everyone the same bus pass although some live without a bus is | equality without equity | equity | a determinant | a gradient :: Need.
+#
+^ I can plan prevention.
+- **Primary** (stop it: vaccine, seat belts), **secondary** (find early: screening), **tertiary** (limit harm: rehab).
+- **Screening** needs: serious, early stage, good test, treatment; **sensitivity, specificity**, lead-time bias, overdiagnosis.
+- **Rose's paradox**: many at low risk yield more cases than few at high.
+- **Behavior**: health belief, stages of change, **nudges**.
+> Mammogram => **secondary**
+~ primary prevention = stopping disease before it starts
+~ lead-time bias = seeming longer survival only because of earlier diagnosis
+? Cardiac rehab after a heart attack is | tertiary | primary | secondary | screening :: After.
+?n A test finds 90 of 100 sick people. What is its sensitivity in percent? | 90 | % | 0 :: 90 ÷ 100 × 100 = 90
+!n Of 900 healthy people, 45 test positive. What is the specificity in percent? | 95 | % | 0 :: (900 − 45) ÷ 900 × 100 = 95
+! Fluoride in water is a ___ strategy. | population-wide | high-risk | tertiary | curative :: Everyone.
+! Herd immunity protects those who | cannot be vaccinated | are immune only | travel | are old only :: Indirect.
+#
+^ I can explain epidemics.
+- **R₀, R_t**; threshold 1 − 1/R₀. **SIR**. **Incubation**, generation time; **serial interval**.
+- **Incidence, prevalence, CFR**; epidemic curve: point vs. propagated.
+- **Outbreak steps**: confirm, define a case, count, person–place–time, hypothesis, test, control, tell.
+- **Measures**: isolate, quarantine, trace, mask, vaccinate; **One Health**; communication, trust.
+> R₀ = 4 => **75%** immune
+~ epidemic curve = a graph of cases by date of onset
+~ quarantine = keeping apart people exposed but not yet ill
+?n R₀ = 5. What percent immunity stops spread? | 80 | % | 0 :: (1 − 1 ÷ 5) × 100 = 80
+?n 12 deaths among 400 cases: what is the case fatality in percent? | 3 | % | 0 :: 12 ÷ 400 × 100 = 3
+! A sharp single peak after a picnic suggests | a point source | person-to-person spread | an endemic | chance :: Same meal.
+! Keeping sick people apart is | isolation | quarantine | tracing | herd immunity :: Ill.
+! R_t = 0.8 means the epidemic | is shrinking | is growing | is steady | ended :: < 1.
+#
+^ I can compare health systems.
+- **Beveridge** (UK, tax, public), **Bismarck** (Germany, insurance), **National health insurance** (Canada, single payer), **out of pocket**; US mixes all: Medicare, Medicaid, employer.
+- **Triple aim**: access, cost, quality. US ~17–18% of GDP, lower life expectancy.
+- **WHO, CDC**, local departments: assessment, policy, assurance. **DALY, QALY**, cost-effectiveness.
+- **Ethics**: autonomy vs. common good; *Jacobson* 1905.
+> $50,000 for 2.5 QALYs => **$20,000** per QALY
+~ single payer = one public insurer pays for care
+~ QALY = one year of life in full health
+? The UK's NHS follows the | Beveridge model | Bismarck model | market model | out-of-pocket model :: Tax.
+!n Program A costs $90,000 more and adds 3 QALYs. What is the cost per QALY? | 30000 | $ | 0 :: 90000 ÷ 3 = 30000
+? US Medicaid mainly covers | people with low income | everyone over 65 | veterans | children only :: State + federal.
+! *Jacobson v. Massachusetts* allowed | vaccine requirements | free hospitals | soda taxes | patents :: 1905.
+! DALYs combine | years lost to death and to disability | cost and time | doctors and beds | births and deaths :: Burden.

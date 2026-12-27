@@ -1,0 +1,664 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "silk-road",
+ "title": "Trade routes and empires",
+ "subject": "Social studies",
+ "grade": "middle",
+ "level": "grade-6",
+ "scene": "globe-trade",
+ "summary": "Slide through 1,900 years of the Silk Road, the Mongols and the first ocean empires.",
+ "standards": [
+  "C3 D2.His.1.6-8",
+  "C3 D2.Geo.7.6-8"
+ ],
+ "chapters": [
+  {
+   "id": "a-network-not-a-road",
+   "title": "A network, not a road",
+   "goal": "I can explain what the Silk Road was and why it began.",
+   "activity": {
+    "text": "Drag the year. Routes light up while people used them and fade when they stopped. Tap the city dots along the red line.",
+    "camera": "asia",
+    "set": {
+     "time": 600,
+     "playing": false,
+     "section": 0,
+     "layers": {
+      "routes": true,
+      "empire": true,
+      "plates": false
+     }
+    }
+   },
+   "notes": [
+    "The **Silk Road** was a **network** of land routes joining China, Central Asia, India, the Middle East and the Mediterranean.",
+    "It opened around **130 BCE**, when China's **Han dynasty** sent the envoy **Zhang Qian** west to find allies and horses.",
+    "Few people traveled the whole way. Goods passed between many **merchants**, and the price rose each time.",
+    "**Caravans** of camels crossed deserts from **oasis** to oasis. **Caravanserais** gave travelers a safe place to rest.",
+    "The name is modern. A German geographer made it popular in 1877."
+   ],
+   "example": {
+    "q": "Why did silk cost so much more in Rome than in China?",
+    "a": "It passed through many merchants. Each added **transport costs, taxes and profit**."
+   },
+   "words": [
+    [
+     "caravan",
+     "a group of traders traveling together"
+    ],
+    [
+     "oasis",
+     "a place in a desert with water"
+    ],
+    [
+     "caravanserai",
+     "a roadside inn for caravans"
+    ],
+    [
+     "Han dynasty",
+     "the Chinese dynasty that opened the Silk Road"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The Silk Road is best described as…",
+     "options": [
+      "a network of trade routes",
+      "one paved road",
+      "a river",
+      "a Roman army road"
+     ],
+     "why": "It had many branches."
+    },
+    {
+     "q": "Which Chinese dynasty opened the Silk Road?",
+     "options": [
+      "Han",
+      "Ming",
+      "Qing",
+      "Song"
+     ],
+     "why": "Around 130 BCE."
+    }
+   ],
+   "test": [
+    {
+     "q": "Who was Zhang Qian?",
+     "options": [
+      "A Han envoy sent west",
+      "A Mongol ruler",
+      "A Roman trader",
+      "An Italian explorer"
+     ],
+     "why": "His reports helped open trade."
+    },
+    {
+     "q": "Why did goods become more expensive as they went west?",
+     "options": [
+      "Each merchant added costs and profit",
+      "They got heavier",
+      "They were rare in China",
+      "Camels were free"
+     ],
+     "why": "Many hands, many markups."
+    },
+    {
+     "q": "What was the main purpose of a caravanserai?",
+     "options": [
+      "Safe rest for travelers",
+      "Making silk",
+      "Training soldiers",
+      "Collecting rainwater"
+     ],
+     "why": "They stood about a day's travel apart."
+    }
+   ],
+   "from": "silk-road/slide"
+  },
+  {
+   "id": "goods-ideas-and-germs",
+   "title": "Goods, ideas and germs",
+   "goal": "I can describe what spread along the Silk Road and its effects.",
+   "activity": {
+    "text": "Tap Samarkand. Things that weigh nothing, like ideas, traveled this road too.",
+    "camera": "asia",
+    "set": {
+     "time": 700,
+     "playing": false,
+     "section": 0,
+     "layers": {
+      "routes": true,
+      "empire": true,
+      "plates": false
+     }
+    }
+   },
+   "notes": [
+    "**From China**: silk, porcelain, tea, paper, gunpowder. **From the west**: horses, glass, wool, gold and silver. **From India**: spices, cotton, gems.",
+    "Traders carried **luxury goods**: light, valuable and worth the trip.",
+    "**Cultural diffusion** is the spread of ideas. **Buddhism** spread from India to China. **Islam** spread across Central Asia.",
+    "**Technology** spread: papermaking reached the Islamic world after 751 CE and Europe later.",
+    "**Disease** spread as well. The **Black Death** (bubonic plague) reached Europe in 1347 and killed about a third or more of its people."
+   ],
+   "example": {
+    "q": "Why was silk traded over long distances but not rice?",
+    "a": "Silk is **light and valuable**. Rice is **heavy and cheap**, so carrying it would cost more than it earns."
+   },
+   "words": [
+    [
+     "cultural diffusion",
+     "the spread of ideas and customs from one culture to another"
+    ],
+    [
+     "luxury good",
+     "something valuable that people want but do not need"
+    ],
+    [
+     "Black Death",
+     "the plague that killed much of Europe's population from 1347"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which religion spread from India to China along the Silk Road?",
+     "options": [
+      "Buddhism",
+      "Christianity",
+      "Judaism",
+      "Shinto"
+     ],
+     "why": "Monks traveled with traders."
+    },
+    {
+     "q": "Which was made in China and wanted in the west?",
+     "options": [
+      "Silk",
+      "Wool",
+      "Glass",
+      "Horses"
+     ],
+     "why": "China kept silk-making secret for centuries."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is cultural diffusion?",
+     "options": [
+      "The spread of ideas between cultures",
+      "A kind of tax",
+      "The mixing of paints",
+      "A war over trade"
+     ],
+     "why": "Trade moves more than goods."
+    },
+    {
+     "q": "What harmful thing spread along trade routes in the 1300s?",
+     "options": [
+      "Plague",
+      "Paper",
+      "Buddhism",
+      "Horses"
+     ],
+     "why": "The Black Death."
+    },
+    {
+     "q": "Which would be the best trade good for a long camel trip?",
+     "options": [
+      "Spices",
+      "Bricks",
+      "Water",
+      "Hay"
+     ],
+     "why": "Light and valuable."
+    }
+   ]
+  },
+  {
+   "id": "sea-and-sand",
+   "title": "Sea and sand",
+   "goal": "I can compare Indian Ocean and trans-Saharan trade with the Silk Road.",
+   "activity": {
+    "text": "The purple line is the sea route. The line in Africa crosses the Sahara. Tap the dots.",
+    "camera": "indian",
+    "set": {
+     "time": 1000,
+     "playing": false,
+     "section": 0,
+     "layers": {
+      "routes": true,
+      "empire": false,
+      "plates": false
+     }
+    }
+   },
+   "notes": [
+    "**Indian Ocean trade** linked East Africa, Arabia, India, Southeast Asia and China.",
+    "Sailors used the **monsoon winds**, which blow one way in summer and the other way in winter.",
+    "Ships could carry **heavy goods** like timber, rice and pottery. Shipping was cheaper than camels.",
+    "Swahili city-states such as **Kilwa** grew rich in East Africa.",
+    "**Trans-Saharan trade** moved **gold** north from West Africa and **salt** south from the desert.",
+    "The empires of **Ghana, Mali and Songhai** taxed this trade. **Mansa Musa** of Mali made a famous pilgrimage to Mecca in 1324."
+   ],
+   "example": {
+    "q": "A sailor goes from Arabia to India in July. When can he sail back?",
+    "a": "He waits for the **winter monsoon**, which blows the other way, from about November."
+   },
+   "words": [
+    [
+     "monsoon",
+     "a wind that changes direction with the seasons"
+    ],
+    [
+     "Mansa Musa",
+     "the wealthy ruler of Mali who visited Mecca in 1324"
+    ],
+    [
+     "city-state",
+     "a city that rules itself"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which winds did Indian Ocean sailors use?",
+     "options": [
+      "Monsoons",
+      "Trade winds only",
+      "Tornadoes",
+      "Polar winds"
+     ],
+     "why": "They reverse twice a year."
+    },
+    {
+     "q": "What two goods were most important in trans-Saharan trade?",
+     "options": [
+      "Gold and salt",
+      "Silk and tea",
+      "Tobacco and sugar",
+      "Wool and glass"
+     ],
+     "why": "Gold went north and salt went south."
+    }
+   ],
+   "test": [
+    {
+     "q": "Why could ships carry heavier goods than camels?",
+     "options": [
+      "Water supports heavy loads cheaply",
+      "Ships are faster in deserts",
+      "Camels refuse food",
+      "Ships had engines"
+     ],
+     "why": "One ship could carry as much as many hundreds of camels."
+    },
+    {
+     "q": "Which West African ruler became famous for his pilgrimage to Mecca?",
+     "options": [
+      "Mansa Musa",
+      "Kublai Khan",
+      "Zhang Qian",
+      "Ibn Battuta"
+     ],
+     "why": "He gave away so much gold that its value fell in Cairo."
+    },
+    {
+     "q": "How did Ghana, Mali and Songhai become wealthy?",
+     "options": [
+      "They taxed the gold and salt trade",
+      "They conquered China",
+      "They built the Silk Road",
+      "They sold tobacco"
+     ],
+     "why": "They controlled the southern end of the routes."
+    }
+   ]
+  },
+  {
+   "id": "the-mongol-empire",
+   "title": "The Mongol Empire",
+   "goal": "I can explain how the Mongols rose and how they affected trade.",
+   "activity": {
+    "text": "Move the year from 1206 to 1279. The red area is the empire's rough outline.",
+    "camera": "steppe",
+    "highlight": [
+     "empire",
+     "silk"
+    ],
+    "set": {
+     "time": 1206,
+     "playing": false,
+     "layers": {
+      "empire": true,
+      "routes": true,
+      "plates": false
+     },
+     "section": 0
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find the first year when the empire is larger than 20 million km².",
+     "goal": {
+      "all": [
+       {
+        "measure": "empire",
+        "op": ">=",
+        "value": 20
+       },
+       {
+        "measure": "year",
+        "op": "<=",
+        "value": 1262
+       }
+      ]
+     },
+     "watch": "year",
+     "hold": 0.6,
+     "hints": [
+      "Start at 1206 and go forward.",
+      "The biggest jump comes between 1227 and 1259."
+     ],
+     "success": "From a homeland on the steppe to most of Asia in about fifty years."
+    }
+   },
+   "notes": [
+    "In **1206** Temujin united the tribes of the steppe and became **Genghis Khan**.",
+    "The Mongols won with fast **horse archers**, skilled planning, siege engineers and fear. Cities that resisted were often destroyed, and many people were killed.",
+    "It became the **largest connected land empire** in history, about 24 million km².",
+    "His grandson **Kublai Khan** conquered China and founded the **Yuan dynasty** (1271–1368).",
+    "During the **Pax Mongolica** (\"Mongol peace\") trade was safer. Travellers used the **yam**, a system of relay stations.",
+    "**Marco Polo** reached Kublai Khan's court in the 1270s. After about 1260 the empire split into four **khanates**."
+   ],
+   "example": {
+    "q": "Were the Mongols only destroyers? Give evidence for both sides.",
+    "a": "**Destroyed**: cities such as Baghdad (1258), with huge loss of life. **Built links**: safe roads, relay stations and religious tolerance that increased trade."
+   },
+   "words": [
+    [
+     "steppe",
+     "a wide, dry grassland"
+    ],
+    [
+     "Pax Mongolica",
+     "the period when Mongol rule made trade safer"
+    ],
+    [
+     "khanate",
+     "a land ruled by a khan"
+    ],
+    [
+     "Yuan dynasty",
+     "the Mongol dynasty in China, 1271–1368"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Who united the Mongols in 1206?",
+     "options": [
+      "Genghis Khan",
+      "Kublai Khan",
+      "Marco Polo",
+      "Attila"
+     ],
+     "why": "Genghis Khan means roughly \"universal ruler\"."
+    },
+    {
+     "q": "What was the Pax Mongolica?",
+     "options": [
+      "A time of safer trade under Mongol rule",
+      "A Mongol weapon",
+      "A peace treaty with Rome",
+      "A kind of tent"
+     ],
+     "why": "One power controlled most of the route."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which dynasty did Kublai Khan start in China?",
+     "options": [
+      "Yuan",
+      "Han",
+      "Ming",
+      "Tang"
+     ],
+     "why": "It lasted until 1368."
+    },
+    {
+     "q": "What was the yam?",
+     "options": [
+      "A relay system for messengers",
+      "A Mongol food",
+      "A type of ship",
+      "A city wall"
+     ],
+     "why": "Riders changed horses at stations."
+    },
+    {
+     "q": "Which gave the Mongols an advantage in war?",
+     "options": [
+      "Fast horse archers",
+      "A strong navy",
+      "Tanks",
+      "Large castles"
+     ],
+     "why": "They could move and shoot at speed."
+    }
+   ],
+   "from": "silk-road/empire"
+  },
+  {
+   "id": "the-turn-to-the-oceans",
+   "title": "The turn to the oceans",
+   "goal": "I can explain why trade shifted to the oceans and what followed.",
+   "activity": {
+    "text": "Around 1450 the land route fades. Tap Elmina on the African coast.",
+    "camera": "atlantic",
+    "set": {
+     "time": 1600,
+     "playing": false,
+     "layers": {
+      "routes": true,
+      "plates": false
+     },
+     "section": 0
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "It is 1600. Click the route that links Europe, Africa and the Americas.",
+     "accept": [
+      "atlantic"
+     ],
+     "wrong": {
+      "sahara": "This one stays in Africa, crossing the desert.",
+      "ocean": "This one links East Africa, India and China.",
+      "galleon": "This one crosses the Pacific, from Mexico to the Philippines.",
+      "earth": "Click right on a colored line."
+     },
+     "hints": [
+      "It is a closed loop.",
+      "Look across the Atlantic for the darkest line."
+     ],
+     "success": "By 1600, sea routes joined every inhabited continent except Australia."
+    }
+   },
+   "notes": [
+    "Land trade declined after the Mongol Empire broke up. In **1453** the **Ottomans** took **Constantinople**, and trade through it became more costly for Europeans.",
+    "Europeans looked for sea routes. **Vasco da Gama** reached India in **1498**. **Columbus** reached the Caribbean in **1492**.",
+    "China had also sent great fleets under **Zheng He** (1405–1433), but then stopped.",
+    "The **Columbian Exchange** moved crops, animals, people and disease between the hemispheres. Potatoes, maize and tomatoes went east; horses, wheat and sugar went west. Smallpox killed huge numbers of Indigenous people.",
+    "**Triangular trade** carried goods to Africa, enslaved Africans across the **Middle Passage** to the Americas, and sugar, tobacco and cotton to Europe. About **12.5 million** Africans were forced onto ships, and nearly 2 million died at sea."
+   ],
+   "example": {
+    "q": "Give one cause and one effect of European ocean exploration.",
+    "a": "**Cause**: the wish for direct access to Asian spices. **Effect**: the Columbian Exchange, including the spread of smallpox."
+   },
+   "words": [
+    [
+     "Columbian Exchange",
+     "the movement of plants, animals, people and disease between the hemispheres after 1492"
+    ],
+    [
+     "Middle Passage",
+     "the forced voyage of enslaved Africans across the Atlantic"
+    ],
+    [
+     "Ottoman Empire",
+     "the empire that took Constantinople in 1453"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What happened in 1453?",
+     "options": [
+      "The Ottomans took Constantinople",
+      "Columbus sailed",
+      "The Mongols took China",
+      "Rome was founded"
+     ],
+     "why": "It affected trade between Europe and Asia."
+    },
+    {
+     "q": "Which food came from the Americas to Europe?",
+     "options": [
+      "Potatoes",
+      "Wheat",
+      "Rice",
+      "Sugar cane"
+     ],
+     "why": "So did maize and tomatoes."
+    }
+   ],
+   "test": [
+    {
+     "q": "What was the Middle Passage?",
+     "options": [
+      "The forced voyage of enslaved Africans to the Americas",
+      "A mountain pass in Asia",
+      "A canal in Egypt",
+      "The middle of the Silk Road"
+     ],
+     "why": "Conditions were brutal and many died."
+    },
+    {
+     "q": "Who first sailed from Europe around Africa to India?",
+     "options": [
+      "Vasco da Gama",
+      "Christopher Columbus",
+      "Zheng He",
+      "Marco Polo"
+     ],
+     "why": "He arrived in 1498."
+    },
+    {
+     "q": "What caused the greatest loss of Indigenous lives in the Americas after 1492?",
+     "options": [
+      "Diseases such as smallpox",
+      "Volcanoes",
+      "Lack of horses",
+      "Trade taxes"
+     ],
+     "why": "People had no immunity to these diseases."
+    }
+   ],
+   "from": "silk-road/sea"
+  },
+  {
+   "id": "thinking-like-a-historian",
+   "title": "Thinking like a historian",
+   "goal": "I can use sources, dates and cause and effect.",
+   "activity": {
+    "text": "Look at the empire and the red route together. A map is a source too. What does it leave out?",
+    "camera": "steppe",
+    "set": {
+     "time": 1279,
+     "playing": false,
+     "section": 0,
+     "layers": {
+      "routes": true,
+      "empire": true,
+      "plates": false
+     }
+    }
+   },
+   "notes": [
+    "**Primary sources** come from the time: letters, coins, travelers' accounts. **Secondary sources** are written later, like textbooks.",
+    "Ask who made a source, when, why and for whom. This helps you find **bias**.",
+    "**BCE** years count down; **CE** years count up. There is no year 0.",
+    "Find **causes** (why it happened) and **effects** (what changed). Look for short-term and long-term ones.",
+    "**Timeline**: 130 BCE Silk Road opens; 751 papermaking spreads; 1206 Genghis Khan; 1271 Yuan; 1324 Mansa Musa; 1347 plague; 1453 Constantinople; 1492 Columbus; 1498 da Gama."
+   ],
+   "example": {
+    "q": "How many years passed between 130 BCE and 1206 CE?",
+    "a": "Add them and take away 1, because there is no year 0: 130 + 1206 − 1 = **1,335 years**."
+   },
+   "words": [
+    [
+     "primary source",
+     "evidence made at the time"
+    ],
+    [
+     "secondary source",
+     "a later account that uses other sources"
+    ],
+    [
+     "bias",
+     "a one-sided view"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is a primary source about the Mongol Empire?",
+     "options": [
+      "A letter written in 1246 by a visitor to the khan",
+      "A modern textbook",
+      "A film from 2007",
+      "A website"
+     ],
+     "why": "It was made at the time by someone there."
+    },
+    {
+     "q": "Which came first?",
+     "options": [
+      "The Silk Road opened",
+      "Genghis Khan became ruler",
+      "The Black Death",
+      "Columbus sailed"
+     ],
+     "why": "Around 130 BCE."
+    }
+   ],
+   "test": [
+    {
+     "q": "Put in order: Mansa Musa's pilgrimage, fall of Constantinople, Genghis Khan unites the Mongols.",
+     "options": [
+      "Genghis Khan, Mansa Musa, Constantinople",
+      "Mansa Musa, Genghis Khan, Constantinople",
+      "Constantinople, Genghis Khan, Mansa Musa",
+      "Genghis Khan, Constantinople, Mansa Musa"
+     ],
+     "why": "1206, 1324, 1453."
+    },
+    {
+     "q": "A Persian writer whose city was destroyed describes the Mongols as monsters. A historian should…",
+     "options": [
+      "use it but consider the writer's point of view",
+      "ignore it",
+      "treat every word as fact",
+      "decide the Mongols never existed"
+     ],
+     "why": "Every source has a viewpoint."
+    },
+    {
+     "q": "Which century is the year 1347 in?",
+     "options": [
+      "14th",
+      "13th",
+      "12th",
+      "15th"
+     ],
+     "why": "The 1300s are the 14th century."
+    }
+   ]
+  }
+ ]
+}

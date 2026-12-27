@@ -1,0 +1,492 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://modelroom.example/schema/topic.schema.json",
+  "title": "Topic",
+  "description": "Everything a student at one grade level needs for one topic. Each chapter is try, learn, practice; the test questions build the final.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "subject",
+    "grade",
+    "scene",
+    "summary",
+    "standards",
+    "chapters",
+    "level"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": "2.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject": {
+      "type": "string"
+    },
+    "grade": {
+      "enum": [
+        "elementary",
+        "middle",
+        "high",
+        "university"
+      ]
+    },
+    "scene": {
+      "$ref": "#/$defs/id"
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "standards": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "$ref": "#/$defs/chapter"
+      }
+    },
+    "level": {
+      "type": "string",
+      "pattern": "^((grade|year)-[0-9]+|ap)$"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9-]*$"
+    },
+    "unit": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "state": {
+      "description": "A partial scene state. Anything left out stays as the learner left it.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "params": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number"
+          }
+        },
+        "layers": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "boolean"
+          }
+        },
+        "explode": {
+          "$ref": "#/$defs/unit"
+        },
+        "section": {
+          "$ref": "#/$defs/unit"
+        },
+        "time": {
+          "type": "number"
+        },
+        "playing": {
+          "type": "boolean"
+        }
+      }
+    },
+    "condition": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "measure",
+            "op",
+            "value"
+          ],
+          "properties": {
+            "measure": {
+              "type": "string"
+            },
+            "op": {
+              "$ref": "#/$defs/op"
+            },
+            "value": {}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "param",
+            "op",
+            "value"
+          ],
+          "properties": {
+            "param": {
+              "type": "string"
+            },
+            "op": {
+              "$ref": "#/$defs/op"
+            },
+            "value": {}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "all"
+          ],
+          "properties": {
+            "all": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/condition"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "any"
+          ],
+          "properties": {
+            "any": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/condition"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "op": {
+      "enum": [
+        "!=",
+        "<",
+        "<=",
+        "==",
+        ">",
+        ">=",
+        "between"
+      ]
+    },
+    "challenge": {
+      "type": "object",
+      "required": [
+        "type",
+        "prompt",
+        "hints",
+        "success"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "pick",
+            "reach",
+            "choice"
+          ]
+        },
+        "prompt": {
+          "type": "string"
+        },
+        "hints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "success": {
+          "type": "string",
+          "description": "Names the idea they just used. Praise the reasoning, not the learner."
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "type": {
+              "const": "pick"
+            },
+            "accept": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            },
+            "wrong": {
+              "type": "object",
+              "description": "Feedback per wrong part id.",
+              "additionalProperties": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "accept"
+          ]
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "reach"
+            },
+            "goal": {
+              "$ref": "#/$defs/condition"
+            },
+            "watch": {
+              "type": "string",
+              "description": "Measure to show while they work."
+            },
+            "hold": {
+              "type": "number",
+              "description": "Seconds the goal must stay true."
+            }
+          },
+          "required": [
+            "goal"
+          ]
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "choice"
+            },
+            "options": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "text",
+                  "feedback"
+                ],
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "correct": {
+                    "type": "boolean"
+                  },
+                  "feedback": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "required": [
+            "options"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "chapter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "goal",
+        "activity",
+        "notes",
+        "example",
+        "words",
+        "practice",
+        "test"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "from": {
+          "type": "string",
+          "description": "Shared activity this came from."
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "goal": {
+          "type": "string",
+          "pattern": "^I can ",
+          "description": "What the student can do afterwards."
+        },
+        "activity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "camera": {
+              "type": "string",
+              "minLength": 1
+            },
+            "set": {
+              "$ref": "#/$defs/state"
+            },
+            "highlight": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "formula": {
+              "type": "string"
+            },
+            "challenge": {
+              "$ref": "#/$defs/challenge"
+            }
+          },
+          "description": "Empty when the topic has no 3D model."
+        },
+        "notes": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "example": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "q",
+            "a"
+          ],
+          "properties": {
+            "q": {
+              "type": "string",
+              "minLength": 1
+            },
+            "a": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "words": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "practice": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/question"
+          }
+        },
+        "test": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "$ref": "#/$defs/question"
+          },
+          "description": "Never shown in practice, so the first final is a fair test."
+        }
+      }
+    },
+    "question": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "q",
+            "why",
+            "options"
+          ],
+          "properties": {
+            "q": {
+              "type": "string",
+              "minLength": 1
+            },
+            "why": {
+              "type": "string",
+              "minLength": 1
+            },
+            "options": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": "The right answer is always first here. The app shuffles them."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "q",
+            "why",
+            "number",
+            "unit",
+            "tolerance"
+          ],
+          "properties": {
+            "q": {
+              "type": "string",
+              "minLength": 1
+            },
+            "why": {
+              "type": "string",
+              "minLength": 1
+            },
+            "number": {
+              "type": "number"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "tolerance": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        }
+      ]
+    }
+  }
+}

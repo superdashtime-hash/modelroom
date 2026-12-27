@@ -1,0 +1,192 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "solids",
+ "model": {
+  "type": "solids",
+  "alt": "A solid shape sitting in space: a box, cylinder, cone, square pyramid or sphere. Its faces can be pulled apart. A box can show the unit cubes that fill it, and a cone, pyramid or sphere can sit inside a clear shape of the same width and height."
+ },
+ "look": {
+  "backdrop": "#e3cfc0",
+  "tone": "light",
+  "accent": "#a63a16",
+  "exposure": 0.95,
+  "environment": 0.8,
+  "keyLight": 2
+ },
+ "params": [
+  {
+   "id": "shape",
+   "label": "Shape",
+   "min": 0,
+   "max": 4,
+   "step": 1,
+   "default": 0,
+   "discrete": true,
+   "names": [
+    "Box",
+    "Cylinder",
+    "Cone",
+    "Pyramid",
+    "Sphere"
+   ]
+  },
+  {
+   "id": "width",
+   "label": "Width (or diameter)",
+   "min": 1,
+   "max": 8,
+   "step": 1,
+   "default": 4,
+   "unit": "units",
+   "discrete": true
+  },
+  {
+   "id": "depth",
+   "label": "Depth (box only)",
+   "min": 1,
+   "max": 8,
+   "step": 1,
+   "default": 3,
+   "unit": "units",
+   "discrete": true
+  },
+  {
+   "id": "height",
+   "label": "Height",
+   "min": 1,
+   "max": 8,
+   "step": 1,
+   "default": 4,
+   "unit": "units",
+   "discrete": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "cubes",
+   "label": "Unit cubes",
+   "default": true
+  },
+  {
+   "id": "ghost",
+   "label": "Clear outer shape",
+   "default": false
+  }
+ ],
+ "stage": {
+  "explode": {
+   "label": "Pull apart"
+  }
+ },
+ "timeline": null,
+ "cameras": {
+  "three": {
+   "azimuth": 32,
+   "elevation": 24,
+   "distance": 5.2,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "front": {
+   "azimuth": 10,
+   "elevation": 10,
+   "distance": 5.2,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "above": {
+   "azimuth": 32,
+   "elevation": 46,
+   "distance": 5.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "shape",
+  "volume",
+  "area",
+  "base",
+  "radius",
+  "share"
+ ],
+ "hotspots": [
+  {
+   "id": "base",
+   "part": "base",
+   "label": "Base",
+   "alt": "Bottom or top face of the shape.",
+   "text": {
+    "simple": "The flat face the height is measured from. Volume of a prism or cylinder is base area × height.",
+    "formal": "The flat face the height is measured from. Volume of a prism or cylinder is base area × height."
+   },
+   "measures": [
+    "base"
+   ]
+  },
+  {
+   "id": "side",
+   "part": "side",
+   "label": "Side surface",
+   "alt": "Face or curved surface around the shape.",
+   "text": {
+    "simple": "Side faces add to surface area. A cylinder’s side unrolls into a rectangle.",
+    "formal": "Side faces add to surface area. A cylinder’s side unrolls into a rectangle."
+   },
+   "measures": [
+    "area"
+   ]
+  },
+  {
+   "id": "cubes",
+   "part": "cubes",
+   "label": "Unit cubes",
+   "alt": "Grid lines on the box.",
+   "text": {
+    "simple": "Each small cube is 1 cubic unit. Count them to find volume.",
+    "formal": "Each small cube is 1 cubic unit. Count them to find volume."
+   },
+   "layer": "cubes",
+   "measures": [
+    "volume"
+   ]
+  },
+  {
+   "id": "ghost",
+   "part": "ghost",
+   "label": "Clear outer shape",
+   "alt": "Clear shape around the solid.",
+   "text": {
+    "simple": "Same width and height as the solid inside it. Compare how much is filled.",
+    "formal": "Same width and height as the solid inside it. Compare how much is filled."
+   },
+   "layer": "ghost",
+   "measures": [
+    "share"
+   ]
+  }
+ ],
+ "tutor": {
+  "focus": "Volume fills, surface area covers; layers of the base make volume.",
+  "misconceptions": [
+   "Doubling every side doubles the volume.",
+   "Slant height and height are the same.",
+   "Volume is measured in square units."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

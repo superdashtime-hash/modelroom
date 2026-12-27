@@ -1,0 +1,999 @@
+{
+ "heart/watch": {
+  "camera": "front",
+  "set": {
+   "section": 0.56,
+   "explode": 0,
+   "layers": {
+    "muscle": true,
+    "vessels": true,
+    "valves": true,
+    "blood": true,
+    "nerve": false
+   },
+   "params": {
+    "slowmo": 0.35,
+    "heartRate": 70,
+    "strokeVolume": 70
+   },
+   "playing": true
+  }
+ },
+ "heart/apart": {
+  "camera": "apart",
+  "set": {
+   "explode": 0.8,
+   "section": 0.56,
+   "playing": true
+  },
+  "challenge": {
+   "type": "pick",
+   "prompt": "Click the chamber that has to push blood the farthest.",
+   "accept": [
+    "lv"
+   ],
+   "wrong": {
+    "rv": "This one only pushes blood to the lungs, right next door. Which wall is thicker?",
+    "la": "The atria just pass blood down to the room below. Look lower.",
+    "ra": "The atria just pass blood down to the room below. Look lower."
+   },
+   "hints": [
+    "Pushing farther takes more muscle.",
+    "Look at the cut edges. One wall is about twice as thick as the others."
+   ],
+   "success": "You read the job from the shape: the longest trip needs the thickest wall."
+  }
+ },
+ "heart/doors": {
+  "camera": "valves",
+  "highlight": [
+   "mitral",
+   "tricuspid"
+  ],
+  "set": {
+   "explode": 0,
+   "section": 0.6,
+   "playing": false,
+   "time": 0.7,
+   "layers": {
+    "valves": true,
+    "muscle": true,
+    "blood": true,
+    "nerve": false
+   }
+  },
+  "challenge": {
+   "type": "pick",
+   "prompt": "The left ventricle is about to squeeze. Click the valve that stops blood going back up into the left atrium.",
+   "accept": [
+    "mitral"
+   ],
+   "wrong": {
+    "tricuspid": "Right idea, wrong side. This one guards the right atrium. Remember that left and right are the patient’s.",
+    "aorticValve": "This is the way out. It has to open when the ventricle squeezes.",
+    "pulmonaryValve": "This one leads to the lungs, from the other ventricle.",
+    "lv": "That is the ventricle itself. Look for the pale flaps above it.",
+    "la": "That is the room being protected. Look at its floor."
+   },
+   "hints": [
+    "It sits between the upper and lower rooms.",
+    "On screen, the patient’s left is on your right.",
+    "It has two flaps. The one on the other side has three."
+   ],
+   "success": "The squeeze that would push blood backward is the same squeeze that slams the door."
+  }
+ },
+ "heart/spark": {
+  "camera": "nerve",
+  "highlight": [
+   "saNode",
+   "avNode"
+  ],
+  "set": {
+   "layers": {
+    "nerve": true,
+    "muscle": true,
+    "vessels": false,
+    "blood": false,
+    "valves": false
+   },
+   "explode": 0,
+   "section": 0.56,
+   "playing": true,
+   "params": {
+    "slowmo": 0.2
+   }
+  },
+  "challenge": {
+   "type": "choice",
+   "prompt": "Why is it useful for the spark to pause in the middle?",
+   "options": [
+    {
+     "text": "It lets the heart rest",
+     "feedback": "Rest comes later, while the ventricles fill. The pause is much shorter than that."
+    },
+    {
+     "text": "The top rooms can empty before the bottom rooms squeeze",
+     "feedback": "",
+     "correct": true
+    },
+    {
+     "text": "The spark runs out of energy",
+     "feedback": "It leaves the node and speeds up again, so it has not run down."
+    }
+   ],
+   "hints": [
+    "Watch what the atria are doing during the pause."
+   ],
+   "success": "A delay at one point puts the two squeezes in the right order."
+  }
+ },
+ "heart/output": {
+  "camera": "left",
+  "highlight": [
+   "lv"
+  ],
+  "set": {
+   "layers": {
+    "nerve": false,
+    "muscle": true,
+    "vessels": true,
+    "blood": true,
+    "valves": true
+   },
+   "explode": 0,
+   "section": 0.56,
+   "playing": true,
+   "params": {
+    "heartRate": 70,
+    "strokeVolume": 60,
+    "slowmo": 0.35
+   }
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "This athlete’s heart beats only 50 times a minute at rest. Find the blood per beat that still delivers 5 liters.",
+   "goal": {
+    "all": [
+     {
+      "param": "heartRate",
+      "op": "between",
+      "value": [
+       49.5,
+       50.5
+      ]
+     },
+     {
+      "measure": "output",
+      "op": "between",
+      "value": [
+       4.9,
+       5.1
+      ]
+     }
+    ]
+   },
+   "watch": "output",
+   "hold": 0.6,
+   "hints": [
+    "Set the heart rate to 50 first.",
+    "You need 5,000 mL from 50 beats. How much is that for each beat?"
+   ],
+   "success": "5,000 ÷ 50 = 100 mL. Training makes each beat bigger, so the heart can beat less often."
+  },
+  "formula": "CO = HR × SV"
+ },
+ "orbit/throw": {
+  "camera": "tilt",
+  "set": {
+   "params": {
+    "speed": 33,
+    "mass": 1
+   },
+   "layers": {
+    "path": true,
+    "velocity": true,
+    "gravity": true,
+    "areas": false,
+    "well": true
+   },
+   "playing": true
+  }
+ },
+ "orbit/fall": {
+  "camera": "close",
+  "highlight": [
+   "velocity",
+   "gravity"
+  ],
+  "set": {
+   "params": {
+    "speed": 34,
+    "mass": 1
+   },
+   "layers": {
+    "velocity": true,
+    "gravity": true,
+    "areas": false
+   }
+  },
+  "challenge": {
+   "type": "choice",
+   "prompt": "What would the planet do if the star suddenly vanished?",
+   "options": [
+    {
+     "text": "Fall straight down",
+     "feedback": "There is no “down” out here once the star has gone. What is left to pull it?"
+    },
+    {
+     "text": "Stop where it is",
+     "feedback": "Nothing is there to slow it. Look at the green arrow."
+    },
+    {
+     "text": "Leave in a straight line along the green arrow",
+     "feedback": "",
+     "correct": true
+    },
+    {
+     "text": "Keep circling",
+     "feedback": "Something has to keep bending the path. That was the star."
+    }
+   ],
+   "hints": [
+    "Take away the orange arrow. Which one is left?"
+   ],
+   "success": "Moving needs no push. Only turning does."
+  }
+ },
+ "orbit/circle": {
+  "camera": "top",
+  "highlight": [
+   "star"
+  ],
+  "set": {
+   "params": {
+    "speed": 36,
+    "mass": 1
+   },
+   "layers": {
+    "path": true,
+    "velocity": true,
+    "gravity": true,
+    "areas": false,
+    "well": false
+   },
+   "playing": true
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "Adjust the star’s mass until the orbit becomes a circle.",
+   "goal": {
+    "all": [
+     {
+      "measure": "eccentricity",
+      "op": "<=",
+      "value": 0.02
+     },
+     {
+      "param": "speed",
+      "op": "between",
+      "value": [
+       35.5,
+       36.5
+      ]
+     }
+    ]
+   },
+   "watch": "eccentricity",
+   "hold": 0.6,
+   "hints": [
+    "The path is too stretched because the pull is too weak to bend it.",
+    "Give the star more mass and watch the eccentricity fall toward 0.",
+    "Try somewhere between 1.4 and 1.5 Suns."
+   ],
+   "success": "For every speed there is exactly one pull that bends the path into a circle."
+  }
+ },
+ "orbit/slices": {
+  "camera": "slices",
+  "highlight": [
+   "areas"
+  ],
+  "set": {
+   "params": {
+    "speed": 36,
+    "mass": 1
+   },
+   "layers": {
+    "areas": true,
+    "velocity": true,
+    "gravity": false,
+    "well": false,
+    "path": true
+   },
+   "playing": true
+  },
+  "challenge": {
+   "type": "choice",
+   "prompt": "How do the areas compare?",
+   "options": [
+    {
+     "text": "Slices near the star are bigger",
+     "feedback": "They are wider, but also much shorter."
+    },
+    {
+     "text": "Slices far from the star are bigger",
+     "feedback": "They are longer, but also much thinner."
+    },
+    {
+     "text": "They are all the same",
+     "feedback": "",
+     "correct": true
+    }
+   ],
+   "hints": [
+    "Click a slice to read its area."
+   ],
+   "success": "What a slice loses in length it gains in width. That is Kepler’s second law."
+  }
+ },
+ "orbit/escape": {
+  "camera": "wide",
+  "highlight": [
+   "well"
+  ],
+  "set": {
+   "params": {
+    "speed": 38,
+    "mass": 1
+   },
+   "layers": {
+    "areas": false,
+    "well": true,
+    "velocity": true,
+    "gravity": true,
+    "path": true
+   },
+   "playing": true
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "With a star of 1 Sun, find the slowest launch that still escapes. Get within half a km/s.",
+   "goal": {
+    "all": [
+     {
+      "param": "mass",
+      "op": "between",
+      "value": [
+       0.99,
+       1.01
+      ]
+     },
+     {
+      "measure": "eccentricity",
+      "op": "between",
+      "value": [
+       1,
+       1.026
+      ]
+     }
+    ]
+   },
+   "watch": "eccentricity",
+   "hold": 0.6,
+   "hints": [
+    "When it escapes, “One lap” reads “never returns”.",
+    "The circle needed 29.8 km/s. The answer is about 1.4 times that."
+   ],
+   "success": "About 42.1 km/s, which is √2 times the circular speed. That ratio holds for every star."
+  },
+  "formula": "v_{escape} = √(2GM/r) = √2 · v_{circle}"
+ },
+ "orbit/kepler": {
+  "camera": "side",
+  "set": {
+   "params": {
+    "speed": 33,
+    "mass": 1
+   },
+   "layers": {
+    "areas": false,
+    "well": true,
+    "path": true
+   }
+  },
+  "challenge": {
+   "type": "choice",
+   "prompt": "Try three launch speeds and watch “T² ÷ a³”. What do you find?",
+   "options": [
+    {
+     "text": "It grows with the orbit",
+     "feedback": "Watch the number again while you move only the launch speed."
+    },
+    {
+     "text": "It stays the same until you change the star",
+     "feedback": "",
+     "correct": true
+    },
+    {
+     "text": "It changes with both",
+     "feedback": "Keep the mass still, then move only the speed."
+    }
+   ],
+   "hints": [
+    "Open the controls and move one slider at a time."
+   ],
+   "success": "You can weigh a star by timing anything that goes around it. That is how we know the Sun’s mass."
+  },
+  "formula": "T^{2} = (4π² / GM) · a^{3}"
+ },
+ "molecule/push": {
+  "camera": "three",
+  "set": {
+   "params": {
+    "bonds": 3,
+    "lone": 0,
+    "push": 1.25
+   },
+   "layers": {
+    "atoms": true,
+    "lone": true,
+    "angle": true,
+    "cage": false
+   }
+  }
+ },
+ "molecule/flat": {
+  "camera": "above",
+  "highlight": [
+   "angle"
+  ],
+  "set": {
+   "params": {
+    "bonds": 4,
+    "lone": 0
+   },
+   "layers": {
+    "cage": true,
+    "angle": true
+   }
+  },
+  "challenge": {
+   "type": "choice",
+   "prompt": "Why do four atoms leave the flat page?",
+   "options": [
+    {
+     "text": "Gravity pulls one down",
+     "feedback": "Gravity is far too weak to matter for a single molecule."
+    },
+    {
+     "text": "They can get farther apart using all three dimensions",
+     "feedback": "",
+     "correct": true
+    },
+    {
+     "text": "The atoms are too big to fit flat",
+     "feedback": "They would fit. They would just be closer than they need to be."
+    }
+   ],
+   "hints": [
+    "Compare 90° with the angle shown."
+   ],
+   "success": "In 3D they reach 109.5° instead of 90°. The page was the problem."
+  }
+ },
+ "molecule/invisible": {
+  "camera": "three",
+  "highlight": [
+   "lone"
+  ],
+  "set": {
+   "params": {
+    "bonds": 3,
+    "lone": 1,
+    "push": 1.25
+   },
+   "layers": {
+    "cage": true,
+    "lone": true,
+    "angle": true
+   }
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "Build water: an oxygen with two hydrogens and two lone pairs.",
+   "goal": {
+    "all": [
+     {
+      "measure": "bonds",
+      "op": "==",
+      "value": 2
+     },
+     {
+      "measure": "lone",
+      "op": "==",
+      "value": 2
+     }
+    ]
+   },
+   "watch": "shape",
+   "hold": 0.6,
+   "hints": [
+    "Two bonded atoms.",
+    "Then two lone pairs, so there are four groups in all."
+   ],
+   "success": "Water is bent because two of its four corners are taken by electrons you cannot see."
+  }
+ },
+ "molecule/tune": {
+  "camera": "front",
+  "highlight": [
+   "lone",
+   "angle"
+  ],
+  "set": {
+   "params": {
+    "bonds": 2,
+    "lone": 2,
+    "push": 1
+   },
+   "layers": {
+    "cage": false,
+    "lone": true,
+    "angle": true
+   }
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "Adjust the lone pair push until the angle matches real water, 104.5°.",
+   "goal": {
+    "all": [
+     {
+      "measure": "bonds",
+      "op": "==",
+      "value": 2
+     },
+     {
+      "measure": "lone",
+      "op": "==",
+      "value": 2
+     },
+     {
+      "measure": "angle",
+      "op": "between",
+      "value": [
+       104.2,
+       104.8
+      ]
+     }
+    ]
+   },
+   "watch": "angle",
+   "hold": 0.6,
+   "hints": [
+    "A stronger push squeezes the two hydrogens together.",
+    "Move the slider up slowly and watch the arc close."
+   ],
+   "success": "You just fitted a model to a measurement. That number now says how strong the push is."
+  },
+  "formula": "push(lone–lone) > push(lone–bond) > push(bond–bond)"
+ },
+ "molecule/predict": {
+  "camera": "near",
+  "set": {
+   "layers": {
+    "cage": true,
+    "lone": true,
+    "angle": true
+   }
+  },
+  "challenge": {
+   "type": "choice",
+   "prompt": "Ammonia has 3 bonds and 1 lone pair. Its angle should be…",
+   "options": [
+    {
+     "text": "Larger than 109.5°",
+     "feedback": "A lone pair pushes bonds together, not apart."
+    },
+    {
+     "text": "Between water’s and methane’s",
+     "feedback": "",
+     "correct": true
+    },
+    {
+     "text": "Smaller than water’s",
+     "feedback": "Water has two lone pairs pushing. Ammonia has one."
+    }
+   ],
+   "hints": [
+    "One lone pair squeezes less than two.",
+    "Now build it and check."
+   ],
+   "success": "One squeeze instead of two. Build it to see how close your model comes to 106.7°."
+  }
+ },
+ "silk-road/slide": {
+  "camera": "asia",
+  "set": {
+   "time": 600,
+   "playing": false,
+   "section": 0,
+   "layers": {
+    "routes": true,
+    "empire": true,
+    "plates": false
+   }
+  }
+ },
+ "silk-road/walk": {
+  "camera": "asia",
+  "highlight": [
+   "silk"
+  ],
+  "set": {
+   "time": 700,
+   "params": {
+    "pace": 30
+   },
+   "layers": {
+    "routes": true,
+    "plates": false
+   },
+   "section": 0
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "A merchant must cross before winter, in 120 days. How fast would they have to travel?",
+   "goal": {
+    "all": [
+     {
+      "measure": "silkDays",
+      "op": "between",
+      "value": [
+       115,
+       121
+      ]
+     }
+    ]
+   },
+   "watch": "silkDays",
+   "hold": 0.6,
+   "hints": [
+    "Faster pace, fewer days.",
+    "Divide the length of the road by 120."
+   ],
+   "success": "More than 50 km every day, with no rest. That is why goods changed hands along the way."
+  }
+ },
+ "silk-road/empire": {
+  "camera": "steppe",
+  "highlight": [
+   "empire",
+   "silk"
+  ],
+  "set": {
+   "time": 1206,
+   "playing": false,
+   "layers": {
+    "empire": true,
+    "routes": true,
+    "plates": false
+   },
+   "section": 0
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "Find the first year when the empire is larger than 20 million km².",
+   "goal": {
+    "all": [
+     {
+      "measure": "empire",
+      "op": ">=",
+      "value": 20
+     },
+     {
+      "measure": "year",
+      "op": "<=",
+      "value": 1262
+     }
+    ]
+   },
+   "watch": "year",
+   "hold": 0.6,
+   "hints": [
+    "Start at 1206 and go forward.",
+    "The biggest jump comes between 1227 and 1259."
+   ],
+   "success": "From a homeland on the steppe to most of Asia in about fifty years."
+  }
+ },
+ "silk-road/sea": {
+  "camera": "atlantic",
+  "set": {
+   "time": 1600,
+   "playing": false,
+   "layers": {
+    "routes": true,
+    "plates": false
+   },
+   "section": 0
+  },
+  "challenge": {
+   "type": "pick",
+   "prompt": "It is 1600. Click the route that links Europe, Africa and the Americas.",
+   "accept": [
+    "atlantic"
+   ],
+   "wrong": {
+    "sahara": "This one stays in Africa, crossing the desert.",
+    "ocean": "This one links East Africa, India and China.",
+    "galleon": "This one crosses the Pacific, from Mexico to the Philippines.",
+    "earth": "Click right on a colored line."
+   },
+   "hints": [
+    "It is a closed loop.",
+    "Look across the Atlantic for the darkest line."
+   ],
+   "success": "By 1600, sea routes joined every inhabited continent except Australia."
+  }
+ },
+ "silk-road/under": {
+  "camera": "cut",
+  "set": {
+   "layers": {
+    "plates": true,
+    "routes": false,
+    "empire": false
+   },
+   "section": 0.95,
+   "playing": false
+  },
+  "challenge": {
+   "type": "pick",
+   "prompt": "Click the liquid layer that makes Earth’s magnetic field, the one that guided sailors’ compasses.",
+   "accept": [
+    "outerCore"
+   ],
+   "wrong": {
+    "mantle": "The mantle is hot, but it is solid rock.",
+    "innerCore": "Close. The inner core is solid; the pressure is too great for it to melt.",
+    "crust": "The crust is the thin cold skin.",
+    "earth": "Click on the flat cut face."
+   },
+   "hints": [
+    "It is made of metal.",
+    "It surrounds the solid ball in the middle."
+   ],
+   "success": "Moving liquid metal makes the field that a compass follows."
+  }
+ },
+ "surface/bend": {
+  "camera": "three",
+  "set": {
+   "params": {
+    "a": 0.6,
+    "b": 0.6,
+    "c": 0,
+    "x": 0.9,
+    "y": -0.6
+   },
+   "section": 0,
+   "layers": {
+    "surface": true,
+    "contours": true,
+    "tangent": false,
+    "gradient": false,
+    "slice": false,
+    "floor": true
+   }
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "Turn this bowl into a saddle: up one way, down the other.",
+   "goal": {
+    "measure": "disc",
+    "op": "<",
+    "value": -0.3
+   },
+   "watch": "kind",
+   "hold": 0.6,
+   "hints": [
+    "A saddle curves up along one direction and down along the other.",
+    "Give a and b opposite signs."
+   ],
+   "success": "Two curves disagreeing at one point: that is a saddle."
+  }
+ },
+ "surface/slice": {
+  "camera": "side",
+  "highlight": [
+   "slice"
+  ],
+  "set": {
+   "params": {
+    "a": 0.7,
+    "b": -0.5,
+    "c": 0.4
+   },
+   "section": 0.5,
+   "layers": {
+    "slice": true,
+    "tangent": false,
+    "gradient": false,
+    "contours": false,
+    "surface": true
+   }
+  },
+  "challenge": {
+   "type": "choice",
+   "prompt": "Slide the cut from front to back. What stays the same about the curve?",
+   "options": [
+    {
+     "text": "Its height",
+     "feedback": "Watch the lowest point as you slide."
+    },
+    {
+     "text": "How sharply it bends",
+     "feedback": "",
+     "correct": true
+    },
+    {
+     "text": "Where its lowest point is",
+     "feedback": "That moves sideways. Set c to 0 and see what happens."
+    }
+   ],
+   "hints": [
+    "Compare the shape of the curve, not its position."
+   ],
+   "success": "The bend along x is always 2a. Slicing turns a hard 3D problem into easy 2D ones."
+  }
+ },
+ "surface/uphill": {
+  "camera": "top",
+  "highlight": [
+   "gradient"
+  ],
+  "set": {
+   "params": {
+    "a": 0.6,
+    "b": 0.3,
+    "c": 0,
+    "x": 0.9,
+    "y": 0.8
+   },
+   "section": 0,
+   "layers": {
+    "surface": true,
+    "contours": true,
+    "tangent": false,
+    "gradient": true,
+    "slice": false
+   }
+  },
+  "challenge": {
+   "type": "choice",
+   "prompt": "From above, how does the arrow meet the contour lines?",
+   "options": [
+    {
+     "text": "It runs along them",
+     "feedback": "Walking along a contour keeps you at the same height. The arrow climbs."
+    },
+    {
+     "text": "It crosses them at a right angle",
+     "feedback": "",
+     "correct": true
+    },
+    {
+     "text": "It depends on where you stand",
+     "feedback": "Move the point and check a few places."
+    }
+   ],
+   "hints": [
+    "Look at the arrow’s shadow against the dark line it starts on."
+   ],
+   "success": "The quickest way to change height is straight across the lines of equal height."
+  }
+ },
+ "surface/flat": {
+  "camera": "near",
+  "highlight": [
+   "tangent"
+  ],
+  "set": {
+   "params": {
+    "a": 0.6,
+    "b": -0.5,
+    "c": 0.5,
+    "x": 0.9,
+    "y": -0.6
+   },
+   "section": 0,
+   "layers": {
+    "surface": true,
+    "contours": true,
+    "tangent": true,
+    "gradient": true,
+    "slice": false
+   }
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "Move the point to where the tangent plane is perfectly level.",
+   "goal": {
+    "measure": "steep",
+    "op": "<",
+    "value": 0.05
+   },
+   "watch": "steep",
+   "hold": 0.6,
+   "hints": [
+    "Watch both slopes. You want both at zero.",
+    "Move x until one slope reaches zero, then y, then x again."
+   ],
+   "success": "Level in every direction, yet neither a top nor a bottom. Flat does not always mean highest or lowest."
+  }
+ },
+ "surface/test": {
+  "camera": "low",
+  "highlight": [
+   "surface"
+  ],
+  "set": {
+   "params": {
+    "a": 0.5,
+    "b": 0.5,
+    "c": 0,
+    "x": 0,
+    "y": 0
+   },
+   "section": 0,
+   "layers": {
+    "surface": true,
+    "contours": true,
+    "tangent": false,
+    "gradient": false,
+    "slice": false
+   }
+  },
+  "challenge": {
+   "type": "reach",
+   "prompt": "With a and b at 0.5, use only the twist to reach the exact edge between bowl and saddle.",
+   "goal": {
+    "all": [
+     {
+      "measure": "disc",
+      "op": "between",
+      "value": [
+       -0.045,
+       0.045
+      ]
+     },
+     {
+      "param": "a",
+      "op": "between",
+      "value": [
+       0.48,
+       0.52
+      ]
+     },
+     {
+      "param": "b",
+      "op": "between",
+      "value": [
+       0.48,
+       0.52
+      ]
+     }
+    ]
+   },
+   "watch": "disc",
+   "hold": 0.6,
+   "hints": [
+    "Watch 4ab − c² as you twist.",
+    "You want it to be zero. With a and b at 0.5, 4ab is 1."
+   ],
+   "success": "At c = ±1 the bowl opens into a trough. Positive means bowl or dome, negative means saddle."
+  },
+  "formula": "D = 4ab − c^{2}"
+ }
+}

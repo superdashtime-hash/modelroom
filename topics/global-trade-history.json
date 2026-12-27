@@ -1,0 +1,663 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "global-trade-history",
+ "title": "Premodern globalization",
+ "subject": "Humanities",
+ "grade": "university",
+ "level": "year-1",
+ "scene": "globe-trade",
+ "summary": "Test big arguments about trade, empire and world systems against the evidence.",
+ "standards": [
+  "AHA History Discipline Core; AP World themes extended"
+ ],
+ "chapters": [
+  {
+   "id": "frameworks-for-world-history",
+   "title": "Frameworks for world history",
+   "goal": "I can compare major frameworks for explaining long-distance connection.",
+   "activity": {
+    "text": "Slide from −200 to 1700. The map claims there was a \"system\". What would count as proof?",
+    "camera": "asia",
+    "set": {
+     "time": 600,
+     "playing": false,
+     "section": 0,
+     "layers": {
+      "routes": true,
+      "empire": true,
+      "plates": false
+     }
+    }
+   },
+   "notes": [
+    "**World-systems** (Wallerstein, 1974): a capitalist world-economy with **core, semi-periphery and periphery** emerges in the \"long sixteenth century\", centered on Europe.",
+    "**Abu-Lughod** (*Before European Hegemony*, 1989): a polycentric system of **eight overlapping circuits** existed c. 1250–1350. \"The Fall of the East preceded the Rise of the West.\"",
+    "**Gunder Frank** (*ReOrient*, 1998): Asia, above all China, was central until about 1800.",
+    "**Braudel**: *longue durée* structures, conjunctures and events.",
+    "\"Silk Road(s)\" (*Seidenstraße*) was made popular by **Richthofen** in 1877. Recent work by **Hansen** argues much trade was local and modest, and that states and religion mattered as much as merchants."
+   ],
+   "example": {
+    "q": "A scholar says Europe created the first world economy. Use Abu-Lughod to respond.",
+    "a": "By c. 1300, credit, shipping and manufactures already linked eight circuits from Flanders to China with **no single hegemon**. Europe joined an existing system. A supporter of Wallerstein would answer that exchange was in luxuries, without a single **division of labor**."
+   },
+   "words": [
+    [
+     "world-system",
+     "an integrated economic zone with an unequal division of labor"
+    ],
+    [
+     "polycentric",
+     "having several centers of power"
+    ],
+    [
+     "longue durée",
+     "slow-changing structures over centuries"
+    ],
+    [
+     "historiography",
+     "the study of how history has been written"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Who argued that a polycentric world system existed c. 1250–1350?",
+     "options": [
+      "Janet Abu-Lughod",
+      "Immanuel Wallerstein",
+      "Adam Smith",
+      "Ferdinand von Richthofen"
+     ],
+     "why": "In Before European Hegemony."
+    },
+    {
+     "q": "In Wallerstein's model, the periphery mainly…",
+     "options": [
+      "supplies raw materials with coerced labor",
+      "controls finance",
+      "exports manufactures",
+      "has no contact with the core"
+     ],
+     "why": "Surplus flows to the core."
+    }
+   ],
+   "test": [
+    {
+     "q": "Hansen's reading of documents from oasis towns suggests that Silk Road trade was often…",
+     "options": [
+      "local and small-scale",
+      "a constant flow of Roman merchants",
+      "entirely by sea",
+      "state-free"
+     ],
+     "why": "Chinese armies paying in silk were a major source of wealth."
+    },
+    {
+     "q": "Frank's ReOrient mainly criticizes…",
+     "options": [
+      "Eurocentrism",
+      "environmental history",
+      "microhistory",
+      "oral history"
+     ],
+     "why": "It puts Asia at the center until about 1800."
+    },
+    {
+     "q": "Which question separates Wallerstein from Abu-Lughod most sharply?",
+     "options": [
+      "Whether an integrated system existed before 1500",
+      "Whether silk was traded",
+      "Whether China had cities",
+      "Whether Columbus sailed"
+     ],
+     "why": "They disagree on when, and how central Europe was."
+    }
+   ],
+   "from": "silk-road/slide"
+  },
+  {
+   "id": "overland-exchange-and-afro-eurasian-empires",
+   "title": "Overland exchange and Afro-Eurasian empires",
+   "goal": "I can analyze how states, nomads and religions shaped overland exchange.",
+   "activity": {
+    "text": "Around 100 CE, Rome, Parthia, the Kushans and the Han form a chain. No one empire sees the whole route.",
+    "camera": "asia",
+    "set": {
+     "time": 100,
+     "playing": false,
+     "section": 0,
+     "layers": {
+      "routes": true,
+      "empire": false,
+      "plates": false
+     }
+    }
+   },
+   "notes": [
+    "**Han–Xiongnu** relations drove the Han west. *Heqin* gifts of silk and Zhang Qian's missions (from 138 BCE) were diplomacy before commerce.",
+    "**Transaction costs**: tolls, risk and transport favored a high **value-to-weight** ratio. Empires lowered protection costs.",
+    "**Sogdians** ran trade diasporas from Samarkand and Panjikent. Their \"Ancient Letters\" date from the early 4th century.",
+    "**Religions** traveled through institutions: Buddhist monasteries gave credit and lodging. Manichaeism, the Church of the East and Islam followed.",
+    "**Pastoral nomads** were traders, breeders and state-builders, not simply raiders.",
+    "After the **Battle of Talas** (751), papermaking spread west; the story of captured papermakers is debated."
+   ],
+   "example": {
+    "q": "Explain why empire size mattered for trade, using transaction costs.",
+    "a": "Each border meant a new toll, currency and risk. One authority over a long stretch means **fewer payments and more secure contracts**, so more goods are worth moving."
+   },
+   "words": [
+    [
+     "trade diaspora",
+     "a scattered merchant community linked by culture and trust"
+    ],
+    [
+     "transaction cost",
+     "the cost of making and enforcing an exchange"
+    ],
+    [
+     "heqin",
+     "Han marriage and gift diplomacy with the Xiongnu"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which group dominated Central Asian trade networks c. 300–800?",
+     "options": [
+      "Sogdians",
+      "Vikings",
+      "Venetians",
+      "Swahili"
+     ],
+     "why": "Their language was a lingua franca along the road."
+    },
+    {
+     "q": "What first motivated Zhang Qian's mission?",
+     "options": [
+      "An alliance against the Xiongnu",
+      "Buying spices",
+      "Spreading Buddhism",
+      "Mapping Rome"
+     ],
+     "why": "Strategy came before trade."
+    }
+   ],
+   "test": [
+    {
+     "q": "Buddhist monasteries helped trade mainly by providing…",
+     "options": [
+      "lodging, credit and trust",
+      "armies",
+      "coins only",
+      "camels for sale"
+     ],
+     "why": "Institutions reduce risk."
+    },
+    {
+     "q": "A trade diaspora solves which problem?",
+     "options": [
+      "Enforcing agreements among distant strangers",
+      "A shortage of goods",
+      "Low population",
+      "Lack of literacy"
+     ],
+     "why": "Shared community makes cheating costly."
+    },
+    {
+     "q": "Which good best fits a high value-to-weight ratio?",
+     "options": [
+      "Musk",
+      "Grain",
+      "Timber",
+      "Bricks"
+     ],
+     "why": "It could bear the cost of overland transport."
+    }
+   ]
+  },
+  {
+   "id": "the-indian-ocean-and-africa",
+   "title": "The Indian Ocean and Africa",
+   "goal": "I can evaluate the Indian Ocean and trans-Saharan worlds as systems.",
+   "activity": {
+    "text": "The purple line follows the monsoon. Compare its length with the land route, and think about the cost per ton.",
+    "camera": "indian",
+    "set": {
+     "time": 1100,
+     "playing": false,
+     "section": 0,
+     "layers": {
+      "routes": true,
+      "empire": false,
+      "plates": false
+     }
+    }
+   },
+   "notes": [
+    "**Monsoon seasonality** forced merchants to wait in port, creating mixed diaspora communities and *emporia* such as Calicut, Malacca and Kilwa.",
+    "**Chaudhuri** and **Pearson** see the ocean as a unit, like Braudel's Mediterranean. It was mostly **not** controlled by one state, and armed trade was the exception until 1498.",
+    "**Institutions**: *commenda* and *qirad* partnerships, *hawala* transfers, *karimi* merchants, Islamic law as shared commercial code. The **Geniza** letters document this.",
+    "**Swahili** cities are now understood as **African** and cosmopolitan, not Arab colonies.",
+    "**Trans-Saharan**: camels, gold, salt, copper, textiles and **enslaved people**. Ghana, Mali, Songhai; Timbuktu as a center of scholarship.",
+    "Sources: **Ibn Battuta**, al-Bakri, the *Periplus*, shipwrecks such as **Belitung** (c. 830), which carried about 60,000 Tang ceramics."
+   ],
+   "example": {
+    "q": "What does the Belitung wreck add that written sources do not?",
+    "a": "It shows **mass-produced** export ceramics in an Arab- or Persian-style ship, so the trade was not only in small luxuries."
+   },
+   "words": [
+    [
+     "emporium",
+     "a port where merchants meet and store goods"
+    ],
+    [
+     "qirad",
+     "an Islamic partnership where one side gives capital and the other labor"
+    ],
+    [
+     "Geniza",
+     "a store of documents from the Cairo synagogue, rich in merchant letters"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does the Belitung shipwreck show?",
+     "options": [
+      "Large-scale export of Tang ceramics",
+      "Roman trade with Mali",
+      "Viking travel to China",
+      "Portuguese gunnery"
+     ],
+     "why": "Tens of thousands of bowls."
+    },
+    {
+     "q": "Why did merchant diasporas form in Indian Ocean ports?",
+     "options": [
+      "Merchants waited months for the monsoon",
+      "They were banned from sailing",
+      "Ports were cold",
+      "Goods grew there"
+     ],
+     "why": "Seasonal winds set the calendar."
+    }
+   ],
+   "test": [
+    {
+     "q": "Current scholarship sees Swahili city-states as…",
+     "options": [
+      "African societies with wide connections",
+      "Arab colonies",
+      "Portuguese foundations",
+      "Chinese outposts"
+     ],
+     "why": "Archaeology shows local origins."
+    },
+    {
+     "q": "Which best supports the claim that the Indian Ocean was not simply a \"Muslim lake\"?",
+     "options": [
+      "Evidence of Gujarati, Tamil, Jewish and Chinese merchants",
+      "Use of the lateen sail",
+      "The existence of Mecca",
+      "The monsoon"
+     ],
+     "why": "Many communities took part."
+    },
+    {
+     "q": "Qirad contracts mainly allowed merchants to…",
+     "options": [
+      "share risk between capital and labor",
+      "avoid all taxes",
+      "own ships only",
+      "buy land"
+     ],
+     "why": "Investors risked money; agents risked effort."
+    }
+   ]
+  },
+  {
+   "id": "mongols-and-the-fourteenth-century-crisis",
+   "title": "Mongols and the fourteenth-century crisis",
+   "goal": "I can weigh the Mongol exchange against its costs and assess the plague's effects.",
+   "activity": {
+    "text": "Slide from 1206 to 1279 and watch the area. Then keep going past 1347.",
+    "camera": "steppe",
+    "highlight": [
+     "empire",
+     "silk"
+    ],
+    "set": {
+     "time": 1206,
+     "playing": false,
+     "layers": {
+      "empire": true,
+      "routes": true,
+      "plates": false
+     },
+     "section": 0
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find the first year when the empire is larger than 20 million km².",
+     "goal": {
+      "all": [
+       {
+        "measure": "empire",
+        "op": ">=",
+        "value": 20
+       },
+       {
+        "measure": "year",
+        "op": "<=",
+        "value": 1262
+       }
+      ]
+     },
+     "watch": "year",
+     "hold": 0.6,
+     "hints": [
+      "Start at 1206 and go forward.",
+      "The biggest jump comes between 1227 and 1259."
+     ],
+     "success": "From a homeland on the steppe to most of Asia in about fifty years."
+    }
+   },
+   "notes": [
+    "**Allsen**: the Mongols were active agents who moved astronomers, cooks, physicians, textiles and maps. \"Mongol peace\" describes some periods, not constant order.",
+    "**Costs**: sacks of Merv, Baghdad (1258) and north China. Death tolls in chronicles are uncertain and often inflated.",
+    "**Ortogh** merchants, **yam** relays, paper money (*jiaochao*) and religious exemptions.",
+    "**Black Death**: ancient DNA links a burst of *Yersinia pestis* lineages to the Tian Shan region, with burials at Issyk-Kul in 1338–39. It killed roughly 30–60% in much of Europe.",
+    "**Effects** differed: labor scarcity raised wages in England; elites strengthened serfdom in eastern Europe (the **Brenner debate**). A **Malthusian** reading alone cannot explain the difference.",
+    "The system Abu-Lughod describes broke down with the plague and Mongol fragmentation."
+   ],
+   "example": {
+    "q": "Plague cut population across Europe, yet serfdom faded in the west and grew in the east. What does that imply?",
+    "a": "Demography alone does not determine outcomes. **Class relations and political institutions** shaped the response, which is Brenner's argument."
+   },
+   "words": [
+    [
+     "ortogh",
+     "merchants in partnership with Mongol elites"
+    ],
+    [
+     "Brenner debate",
+     "the dispute over class structure and demography in European change"
+    ],
+    [
+     "Malthusian model",
+     "the view that population pressure on resources drives wages"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Thomas Allsen's main argument is that the Mongols…",
+     "options": [
+      "actively directed cultural exchange",
+      "only destroyed cities",
+      "had no role in trade",
+      "copied everything from Rome"
+     ],
+     "why": "They were agents, not just a passive channel."
+    },
+    {
+     "q": "What evidence points to a Central Asian origin for the Black Death strain?",
+     "options": [
+      "Ancient DNA from Issyk-Kul graves",
+      "Marco Polo's diary",
+      "Roman coins",
+      "Portuguese maps"
+     ],
+     "why": "Published in 2022."
+    }
+   ],
+   "test": [
+    {
+     "q": "Brenner argues that differences after the plague came mainly from…",
+     "options": [
+      "class relations",
+      "climate",
+      "religion",
+      "diet"
+     ],
+     "why": "Similar population shocks led to different results."
+    },
+    {
+     "q": "Why should chronicle death tolls for Mongol conquests be handled with care?",
+     "options": [
+      "Authors had motives and no reliable counts",
+      "Chronicles never existed",
+      "The Mongols wrote them all",
+      "Numbers were not yet invented"
+     ],
+     "why": "Compare them with archaeology and tax records."
+    },
+    {
+     "q": "In most of western Europe, real wages after 1350…",
+     "options": [
+      "rose",
+      "collapsed",
+      "stayed the same",
+      "were abolished"
+     ],
+     "why": "Labor was scarce."
+    }
+   ],
+   "from": "silk-road/empire"
+  },
+  {
+   "id": "atlantic-empires-silver-and-slavery",
+   "title": "Atlantic empires, silver and slavery",
+   "goal": "I can analyze the Atlantic system and global silver flows.",
+   "activity": {
+    "text": "In 1600 the Atlantic route is lit, and another line crosses the Pacific. That one carried silver.",
+    "camera": "atlantic",
+    "set": {
+     "time": 1600,
+     "playing": false,
+     "layers": {
+      "routes": true,
+      "plates": false
+     },
+     "section": 0
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "It is 1600. Click the route that links Europe, Africa and the Americas.",
+     "accept": [
+      "atlantic"
+     ],
+     "wrong": {
+      "sahara": "This one stays in Africa, crossing the desert.",
+      "ocean": "This one links East Africa, India and China.",
+      "galleon": "This one crosses the Pacific, from Mexico to the Philippines.",
+      "earth": "Click right on a colored line."
+     },
+     "hints": [
+      "It is a closed loop.",
+      "Look across the Atlantic for the darkest line."
+     ],
+     "success": "By 1600, sea routes joined every inhabited continent except Australia."
+    }
+   },
+   "notes": [
+    "**Columbian Exchange** (Crosby): Indigenous population fell by perhaps 80–90% in many regions over about 150 years, from disease **together with** war, enslavement and displacement.",
+    "**Potosí** (from 1545) and the *mita* labor draft. **Flynn and Giráldez** date globalization to **1571**, when Manila linked the Americas directly to Asia.",
+    "China's demand for silver, partly from the **Single Whip** tax reform, drew in perhaps a third or more of American silver.",
+    "**Slave trade**: about **12.5 million** embarked and **10.7 million** arrived (Trans-Atlantic Slave Trade Database). Brazil received by far the most; about 4% went to mainland North America.",
+    "**Williams thesis** (*Capitalism and Slavery*, 1944): slavery's profits helped fund British industrialization, and abolition followed economic decline. The scale is debated; **Inikori** stresses markets, **Eltis and Engerman** see a smaller direct effect.",
+    "**African agency and coercion**: African states took part as traders, and also resisted. Europe's demand and guns reshaped politics."
+   ],
+   "example": {
+    "q": "Of 12.5 million embarked, 10.7 million arrived. What was the average mortality at sea?",
+    "a": "(12.5 − 10.7)/12.5 = **14.4%**. It excludes deaths during capture, on the march and in the first year."
+   },
+   "words": [
+    [
+     "Williams thesis",
+     "the argument that slavery helped fund British industrial capitalism"
+    ],
+    [
+     "mita",
+     "the rotating labor draft used at Potosí"
+    ],
+    [
+     "Manila galleon",
+     "the ships that linked Acapulco and Manila, 1565–1815"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Why do Flynn and Giráldez choose 1571 for the birth of globalization?",
+     "options": [
+      "Manila linked the Americas and Asia",
+      "Columbus landed",
+      "The Suez Canal opened",
+      "The Dutch founded the VOC"
+     ],
+     "why": "All populated continents were then linked."
+    },
+    {
+     "q": "Which place received the most enslaved Africans?",
+     "options": [
+      "Brazil",
+      "Mainland North America",
+      "Mexico",
+      "Spain"
+     ],
+     "why": "More than 4 million."
+    }
+   ],
+   "test": [
+    {
+     "q": "About 12.5 million embarked and 10.7 million arrived. How many million died at sea?",
+     "number": 1.8,
+     "unit": "million",
+     "tolerance": 0.01,
+     "why": "The difference."
+    },
+    {
+     "q": "What pulled American silver toward China?",
+     "options": [
+      "Tax and monetary demand",
+      "Mining technology",
+      "Chinese colonies in Peru",
+      "Lack of silk"
+     ],
+     "why": "Silver was worth more there against gold."
+    },
+    {
+     "q": "Which statement fits recent work on Indigenous depopulation?",
+     "options": [
+      "Disease acted together with violence, forced labor and displacement",
+      "Disease alone explains everything",
+      "Population did not fall",
+      "War alone explains everything"
+     ],
+     "why": "\"Virgin soil\" explanations on their own are criticized."
+    }
+   ],
+   "from": "silk-road/sea"
+  },
+  {
+   "id": "divergence-evidence-and-argument",
+   "title": "Divergence, evidence and argument",
+   "goal": "I can evaluate the Great Divergence and build a historical argument.",
+   "activity": {
+    "text": "It is 1700. Most of the world's manufacturing is still in Asia. Why does that change?",
+    "camera": "pacific",
+    "set": {
+     "time": 1700,
+     "playing": false,
+     "section": 0,
+     "layers": {
+      "routes": true,
+      "empire": false,
+      "plates": false
+     }
+    }
+   },
+   "notes": [
+    "**Great Divergence** (**Pomeranz**, 2000): the Yangzi delta and England were comparable until about 1750–1800. **Coal** location and **\"ghost acres\"** in the Americas made the difference.",
+    "**Alternatives**: high wages and cheap energy (**Allen**), institutions (**North; Acemoglu and Robinson**), culture of knowledge (**Mokyr**), military competition (**Hoffman**). Newer wage data place the gap earlier, by about 1700.",
+    "**Joint-stock companies**: the EIC (1600) and **VOC** (1602) joined trade with sovereign violence.",
+    "**Source criticism**: provenance, purpose, audience, silence. Beware **anachronism**, **teleology** and *post hoc* reasoning.",
+    "**Argument**: a contestable claim, evidence, reasoning, and a serious answer to the best counterargument.",
+    "**Counterfactuals** and **comparison** test causes. Change one factor and hold the rest as constant as you can."
+   ],
+   "example": {
+    "q": "Write a thesis on: \"Did geography cause the Great Divergence?\"",
+    "a": "\"Geography gave Britain accessible coal, but it became decisive only through **colonial land and coerced labor** and through institutions that rewarded energy-using invention; geography was **necessary, not sufficient**.\" It is contestable, ranks causes and sets up evidence."
+   },
+   "words": [
+    [
+     "Great Divergence",
+     "the growing gap in income between western Europe and the rest after about 1750"
+    ],
+    [
+     "ghost acres",
+     "land outside a country that supplies its food and raw materials"
+    ],
+    [
+     "teleology",
+     "treating the outcome as if it had been inevitable"
+    ],
+    [
+     "provenance",
+     "the origin and history of a source"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Pomeranz stresses which two factors?",
+     "options": [
+      "Coal and New World resources",
+      "Religion and race",
+      "Climate and diet",
+      "Silk and tea"
+     ],
+     "why": "Location of coal and \"ghost acres\"."
+    },
+    {
+     "q": "\"Europe was always destined to dominate\" is an example of…",
+     "options": [
+      "teleology",
+      "source criticism",
+      "comparison",
+      "microhistory"
+     ],
+     "why": "It reads the outcome back into the past."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which is the strongest thesis?",
+     "options": [
+      "Silver mattered more than spices in linking world markets after 1571, because it joined Asian demand to American supply",
+      "Trade was important in history",
+      "Many goods were traded",
+      "This essay is about silver"
+     ],
+     "why": "It is specific, arguable and gives a reason."
+    },
+    {
+     "q": "Allen explains British industrialization mainly by…",
+     "options": [
+      "high wages and cheap coal",
+      "Protestant ethics",
+      "naval victories",
+      "better soil"
+     ],
+     "why": "It paid to replace labor with energy."
+    },
+    {
+     "q": "An East India Company report describes local rulers as \"disorderly\". The best first question is…",
+     "options": [
+      "who wrote it, for whom and why?",
+      "is it long enough?",
+      "is it in English?",
+      "does it agree with me?"
+     ],
+     "why": "The company had an interest in justifying control."
+    }
+   ]
+  }
+ ]
+}

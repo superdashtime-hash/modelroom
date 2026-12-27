@@ -1,0 +1,668 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "trig-functions",
+ "title": "Trigonometric functions",
+ "subject": "Math",
+ "grade": "high",
+ "level": "grade-11",
+ "scene": "circle",
+ "summary": "Turn a point around a circle and watch it draw every sine and cosine graph.",
+ "standards": [
+  "CCSS HSF-TF.A",
+  "HSF-TF.B",
+  "HSF-TF.C",
+  "HSG-SRT.C",
+  "HSG-SRT.D"
+ ],
+ "chapters": [
+  {
+   "id": "right-triangles",
+   "title": "Right triangles",
+   "goal": "I can use sine, cosine and tangent to solve right triangles.",
+   "activity": {
+    "text": "The three arrows make a right triangle with a hypotenuse of 1. Turn the angle and watch the two legs trade length.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "angle": 37,
+      "amp": 1,
+      "freq": 1,
+      "shift": 0
+     },
+     "layers": {
+      "triangle": true,
+      "sine": false,
+      "cosine": false,
+      "helix": false
+     }
+    }
+   },
+   "notes": [
+    "**SOH-CAH-TOA**: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent.",
+    "To find an **angle**, use an inverse: θ = tan⁻¹(opposite/adjacent).",
+    "**Special triangles**: 45-45-90 has sides 1 : 1 : √2; 30-60-90 has 1 : √3 : 2.",
+    "**Cofunctions**: sin θ = cos(90° − θ).",
+    "An **angle of elevation** is measured up from horizontal."
+   ],
+   "example": {
+    "q": "From 50 m away, the angle of elevation to a tower's top is 32°. How tall is it?",
+    "a": "tan 32° = h/50, so h = 50 × 0.6249 = **31.2 m**."
+   },
+   "words": [
+    [
+     "sine",
+     "opposite ÷ hypotenuse"
+    ],
+    [
+     "cosine",
+     "adjacent ÷ hypotenuse"
+    ],
+    [
+     "tangent",
+     "opposite ÷ adjacent, or sine ÷ cosine"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "In a 3-4-5 triangle, θ is opposite the side of length 3. What is sin θ?",
+     "options": [
+      "3/5",
+      "4/5",
+      "3/4",
+      "5/3"
+     ],
+     "why": "Opposite over hypotenuse."
+    },
+    {
+     "q": "sin 25° equals…",
+     "options": [
+      "cos 65°",
+      "cos 25°",
+      "sin 65°",
+      "tan 65°"
+     ],
+     "why": "25° + 65° = 90°."
+    }
+   ],
+   "test": [
+    {
+     "q": "A ladder 10 m long makes a 60° angle with the ground. How high does it reach, in meters?",
+     "number": 8.66,
+     "unit": "m",
+     "tolerance": 0.02,
+     "why": "10 sin 60°."
+    },
+    {
+     "q": "A right triangle has legs of 5 (opposite θ) and 12 (adjacent). Find θ in degrees.",
+     "number": 22.6,
+     "unit": "°",
+     "tolerance": 0.1,
+     "why": "tan⁻¹(5/12)."
+    },
+    {
+     "q": "In a 30-60-90 triangle the shortest side is 7. The hypotenuse is…",
+     "options": [
+      "14",
+      "7√3",
+      "7√2",
+      "21"
+     ],
+     "why": "1 : √3 : 2."
+    }
+   ]
+  },
+  {
+   "id": "radians-and-arc-length",
+   "title": "Radians and arc length",
+   "goal": "I can convert between degrees and radians and find arc lengths.",
+   "activity": {
+    "text": "The circle has radius 1, so the distance walked along it equals the angle in radians. How far is halfway around?",
+    "camera": "front",
+    "set": {
+     "params": {
+      "angle": 60
+     },
+     "layers": {
+      "triangle": true,
+      "sine": false,
+      "cosine": false,
+      "helix": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Turn the point through exactly π/2 radians.",
+     "goal": {
+      "measure": "deg",
+      "op": "between",
+      "value": [
+       89.5,
+       90.5
+      ]
+     },
+     "watch": "rad",
+     "hold": 0.6,
+     "hints": [
+      "π radians is 180°.",
+      "Half of 180° is 90°."
+     ],
+     "success": "A quarter turn: π/2 ≈ 1.571 radians."
+    }
+   },
+   "notes": [
+    "One **radian** is the angle whose arc equals the radius. **2π rad = 360°**, so **π rad = 180°**.",
+    "Degrees to radians: × π/180. Radians to degrees: × 180/π.",
+    "Know: 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2.",
+    "With θ in radians: **arc length s = rθ**, **sector area A = ½r²θ**.",
+    "**Angular speed** ω = θ/t and linear speed v = rω."
+   ],
+   "example": {
+    "q": "Find the arc length for a 135° angle in a circle of radius 8.",
+    "a": "135° = 3π/4. s = 8 × 3π/4 = **6π ≈ 18.8**."
+   },
+   "words": [
+    [
+     "radian",
+     "the angle whose arc length equals the radius"
+    ],
+    [
+     "sector",
+     "a slice of a circle"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "150° in radians is…",
+     "options": [
+      "5π/6",
+      "2π/3",
+      "3π/4",
+      "5π/3"
+     ],
+     "why": "150 × π/180."
+    },
+    {
+     "q": "Convert π/5 radians to degrees.",
+     "number": 36.0,
+     "unit": "°",
+     "tolerance": 0.0,
+     "why": "180 ÷ 5."
+    }
+   ],
+   "test": [
+    {
+     "q": "A circle has a radius of 6 and an angle of 2 radians. What is the arc length?",
+     "number": 12.0,
+     "unit": "units",
+     "tolerance": 0.0,
+     "why": "s = rθ."
+    },
+    {
+     "q": "Find the area of a sector with r = 4 and θ = 1.5 radians.",
+     "number": 12.0,
+     "unit": "square units",
+     "tolerance": 0.0,
+     "why": "½ × 16 × 1.5."
+    },
+    {
+     "q": "7π/4 radians equals…",
+     "options": [
+      "315°",
+      "270°",
+      "225°",
+      "330°"
+     ],
+     "why": "7 × 45°."
+    }
+   ]
+  },
+  {
+   "id": "the-unit-circle",
+   "title": "The unit circle",
+   "goal": "I can find exact trig values in every quadrant.",
+   "activity": {
+    "text": "Go past 90°. The triangle flips but the definitions still work. Watch the signs.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "angle": 45
+     },
+     "layers": {
+      "triangle": true,
+      "sine": false,
+      "cosine": false,
+      "helix": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find an angle where sine is positive and cosine is negative, with sine equal to 0.5.",
+     "goal": {
+      "all": [
+       {
+        "measure": "sin",
+        "op": "between",
+        "value": [
+         0.49,
+         0.51
+        ]
+       },
+       {
+        "measure": "cos",
+        "op": "<",
+        "value": 0.0
+       }
+      ]
+     },
+     "watch": "sin",
+     "hold": 0.6,
+     "hints": [
+      "Which quadrant is up and to the left?",
+      "The reference angle is 30°."
+     ],
+     "success": "150° has a reference angle of 30° in quadrant II."
+    }
+   },
+   "notes": [
+    "For any θ, the point on the unit circle is **(cos θ, sin θ)**, and tan θ = sin θ / cos θ.",
+    "**First quadrant**: 0° (1, 0); 30° (√3/2, ½); 45° (√2/2, √2/2); 60° (½, √3/2); 90° (0, 1).",
+    "The **reference angle** is the acute angle to the x-axis. Use it with the quadrant's signs: **A**ll, **S**ine, **T**angent, **C**osine are positive in I, II, III, IV.",
+    "**Coterminal** angles differ by 360°, or 2π.",
+    "**Reciprocals**: csc = 1/sin, sec = 1/cos, cot = 1/tan."
+   ],
+   "example": {
+    "q": "Find cos 240° exactly.",
+    "a": "Quadrant III, reference angle 60°. Cosine is negative there: **−½**."
+   },
+   "words": [
+    [
+     "unit circle",
+     "a circle of radius 1 centered at the origin"
+    ],
+    [
+     "reference angle",
+     "the acute angle between the terminal side and the x-axis"
+    ],
+    [
+     "coterminal",
+     "sharing the same terminal side"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is sin 270°?",
+     "options": [
+      "−1",
+      "0",
+      "1",
+      "Undefined"
+     ],
+     "why": "The point is (0, −1)."
+    },
+    {
+     "q": "In which quadrant are sine and cosine both negative?",
+     "options": [
+      "III",
+      "I",
+      "II",
+      "IV"
+     ],
+     "why": "Left and down."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is sin(5π/4)?",
+     "options": [
+      "−√2/2",
+      "√2/2",
+      "−½",
+      "−√3/2"
+     ],
+     "why": "225° is in QIII with a reference angle of 45°."
+    },
+    {
+     "q": "tan θ is undefined at…",
+     "options": [
+      "90°",
+      "0°",
+      "45°",
+      "180°"
+     ],
+     "why": "cos 90° = 0."
+    },
+    {
+     "q": "sin θ = 3/5 and θ is in quadrant II. What is cos θ?",
+     "options": [
+      "−4/5",
+      "4/5",
+      "−3/5",
+      "5/4"
+     ],
+     "why": "cos²θ = 1 − 9/25 = 16/25, and cosine is negative in QII."
+    }
+   ]
+  },
+  {
+   "id": "graphs-of-sine-and-cosine",
+   "title": "Graphs of sine and cosine",
+   "goal": "I can graph and write y = A sin(B(x − C)) + D.",
+   "activity": {
+    "text": "The height of the point is carried back to the red curve. Turn the angle and watch it trace the wave.",
+    "camera": "wave",
+    "set": {
+     "params": {
+      "angle": 90,
+      "amp": 1,
+      "freq": 1,
+      "shift": 0
+     },
+     "layers": {
+      "triangle": true,
+      "sine": true,
+      "cosine": false,
+      "helix": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make a sine wave with amplitude 1.5 and a period of 180°.",
+     "goal": {
+      "all": [
+       {
+        "param": "amp",
+        "op": "between",
+        "value": [
+         1.47,
+         1.53
+        ]
+       },
+       {
+        "measure": "period",
+        "op": "between",
+        "value": [
+         178.0,
+         182.0
+        ]
+       }
+      ]
+     },
+     "watch": "period",
+     "hold": 0.6,
+     "hints": [
+      "Amplitude is A.",
+      "The period is 360° ÷ B."
+     ],
+     "success": "B = 2 fits two full waves in 360°."
+    }
+   },
+   "notes": [
+    "**Amplitude** = |A|. **Period** = 2π/|B| (or 360°/|B|). **Phase shift** = C, to the right if positive. **Midline** y = D.",
+    "Amplitude = (max − min)/2 and midline = (max + min)/2.",
+    "Factor out B first: sin(2x − π) = sin(2(x − π/2)), so the shift is **π/2**.",
+    "cos x = sin(x + π/2): cosine is sine shifted left by a quarter period.",
+    "**Tangent** has period π, with vertical asymptotes at odd multiples of π/2.",
+    "Domain of sine and cosine: all reals. Range: [−1, 1]."
+   ],
+   "example": {
+    "q": "A tide goes from 2 m to 8 m and back every 12 hours, and is highest at t = 0. Write a model.",
+    "a": "A = 3, D = 5, B = 2π/12 = π/6: **h = 3 cos(πt/6) + 5**."
+   },
+   "words": [
+    [
+     "amplitude",
+     "half the distance between maximum and minimum"
+    ],
+    [
+     "period",
+     "the length of one full cycle"
+    ],
+    [
+     "midline",
+     "the horizontal line halfway between max and min"
+    ],
+    [
+     "phase shift",
+     "the horizontal shift of a wave"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the amplitude of y = −4 sin 3x?",
+     "options": [
+      "4",
+      "−4",
+      "3",
+      "2π/3"
+     ],
+     "why": "Amplitude is never negative."
+    },
+    {
+     "q": "What is the period of y = cos 4x?",
+     "options": [
+      "π/2",
+      "4",
+      "8π",
+      "2π"
+     ],
+     "why": "2π/4."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the phase shift of y = sin(3x − π)?",
+     "options": [
+      "π/3 to the right",
+      "π to the right",
+      "π/3 to the left",
+      "3π to the right"
+     ],
+     "why": "Factor out 3."
+    },
+    {
+     "q": "A sine curve has a maximum of 11 and a minimum of 3. Its amplitude and midline are…",
+     "options": [
+      "4 and y = 7",
+      "8 and y = 7",
+      "4 and y = 8",
+      "7 and y = 4"
+     ],
+     "why": "Half the difference, and the average."
+    },
+    {
+     "q": "A Ferris wheel turns once in 40 seconds. For h = A cos(Bt) + D, what is B in radians per second? Round to 3 decimals.",
+     "number": 0.157,
+     "unit": "rad/s",
+     "tolerance": 0.001,
+     "why": "2π/40."
+    }
+   ]
+  },
+  {
+   "id": "identities-and-equations",
+   "title": "Identities and equations",
+   "goal": "I can use identities to simplify and solve equations.",
+   "activity": {
+    "text": "The two legs and the radius are a right triangle at every angle. That gives you one identity that is always true.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "angle": 30
+     },
+     "layers": {
+      "triangle": true,
+      "sine": false,
+      "cosine": false,
+      "helix": false
+     }
+    }
+   },
+   "notes": [
+    "**Pythagorean**: **sin²θ + cos²θ = 1**; 1 + tan²θ = sec²θ; 1 + cot²θ = csc²θ.",
+    "**Even/odd**: cos(−θ) = cos θ; sin(−θ) = −sin θ.",
+    "**Sum**: sin(a ± b) = sin a cos b ± cos a sin b; cos(a ± b) = cos a cos b ∓ sin a sin b.",
+    "**Double angle**: sin 2θ = 2 sin θ cos θ; cos 2θ = cos²θ − sin²θ = 1 − 2sin²θ.",
+    "**Solving**: isolate the function, find the reference angle, list **all** solutions in the interval, then add multiples of the period.",
+    "sin⁻¹ gives only [−90°, 90°] and cos⁻¹ only [0°, 180°]. Use symmetry for the rest."
+   ],
+   "example": {
+    "q": "Solve 2 sin²x − sin x − 1 = 0 on [0, 2π).",
+    "a": "(2 sin x + 1)(sin x − 1) = 0. sin x = 1: x = π/2. sin x = −½: x = 7π/6, 11π/6. So **π/2, 7π/6, 11π/6**."
+   },
+   "words": [
+    [
+     "identity",
+     "an equation that is true for every allowed value"
+    ],
+    [
+     "double-angle formula",
+     "a formula for a trig function of 2θ"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "sin²θ + cos²θ equals…",
+     "options": [
+      "1",
+      "0",
+      "tan²θ",
+      "2"
+     ],
+     "why": "Pythagoras on the unit circle."
+    },
+    {
+     "q": "Simplify (1 − cos²x)/sin x.",
+     "options": [
+      "sin x",
+      "cos x",
+      "tan x",
+      "1"
+     ],
+     "why": "1 − cos²x = sin²x."
+    }
+   ],
+   "test": [
+    {
+     "q": "Solve cos x = −½ on [0°, 360°).",
+     "options": [
+      "120° and 240°",
+      "60° and 300°",
+      "120° only",
+      "150° and 210°"
+     ],
+     "why": "Reference angle 60° in quadrants II and III."
+    },
+    {
+     "q": "sin θ = 3/5 in quadrant I. What is sin 2θ?",
+     "options": [
+      "24/25",
+      "6/5",
+      "12/25",
+      "7/25"
+     ],
+     "why": "2 × 3/5 × 4/5."
+    },
+    {
+     "q": "Which is sin 75° exactly?",
+     "options": [
+      "(√6 + √2)/4",
+      "(√6 − √2)/4",
+      "√3/2",
+      "(√3 + 1)/2"
+     ],
+     "why": "sin(45° + 30°)."
+    }
+   ]
+  },
+  {
+   "id": "any-triangle",
+   "title": "Any triangle",
+   "goal": "I can use the laws of sines and cosines and the area formula.",
+   "activity": {
+    "text": "At 110° the triangle has an obtuse angle. The cosine is negative there, and that is just what the law of cosines needs.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "angle": 110
+     },
+     "layers": {
+      "triangle": true,
+      "sine": false,
+      "cosine": false,
+      "helix": false
+     }
+    }
+   },
+   "notes": [
+    "**Law of sines**: a/sin A = b/sin B = c/sin C. Use with ASA, AAS and SSA.",
+    "**Law of cosines**: c² = a² + b² − 2ab cos C. Use with SAS and SSS. When C = 90° it becomes the Pythagorean theorem.",
+    "**Area** = ½ab sin C.",
+    "**SSA is ambiguous**: there may be 0, 1 or 2 triangles. Check if 180° − B also works."
+   ],
+   "example": {
+    "q": "Two sides are 7 and 10 with an angle of 60° between them. Find the third side and the area.",
+    "a": "c² = 49 + 100 − 2(70)(½) = 79, so c = **8.89**. Area = ½ × 70 × sin 60° = **30.3**."
+   },
+   "words": [
+    [
+     "law of sines",
+     "the ratio of a side to the sine of its opposite angle is constant"
+    ],
+    [
+     "law of cosines",
+     "c² = a² + b² − 2ab cos C"
+    ],
+    [
+     "ambiguous case",
+     "SSA, which can give two different triangles"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "You know two sides and the angle between them. Which should you use first?",
+     "options": [
+      "Law of cosines",
+      "Law of sines",
+      "SOH-CAH-TOA",
+      "None works"
+     ],
+     "why": "SAS."
+    },
+    {
+     "q": "Which information may give two triangles?",
+     "options": [
+      "SSA",
+      "SAS",
+      "SSS",
+      "ASA"
+     ],
+     "why": "The ambiguous case."
+    }
+   ],
+   "test": [
+    {
+     "q": "In triangle ABC, A = 30°, B = 45° and a = 10. Find b.",
+     "number": 14.14,
+     "unit": "units",
+     "tolerance": 0.05,
+     "why": "10 sin 45° ÷ sin 30°."
+    },
+    {
+     "q": "Sides 5 and 8 meet at a 30° angle. What is the area?",
+     "number": 10.0,
+     "unit": "square units",
+     "tolerance": 0.0,
+     "why": "½ × 5 × 8 × ½."
+    },
+    {
+     "q": "A triangle has sides 3, 5 and 7. Find the largest angle in degrees.",
+     "number": 120.0,
+     "unit": "°",
+     "tolerance": 0.1,
+     "why": "cos C = (9 + 25 − 49)/30 = −½."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1254 @@
+@ap AP US History > Period 1, 1491 to 1607 | Native America, Spain's arrival and the exchange that changed two worlds.
+#
+^ I can describe Native societies before 1492.
+. Find North America on the globe and picture many different societies there. | {"params":{}}
+- **Environment shaped life**: maize spread from Mexico to the **Southwest** (irrigation, pueblos); **Great Basin/Plains** mobile hunters; **Northeast, Mississippi Valley** mixed farming, villages (**Cahokia**); **Northwest, California** fishing, permanent towns.
+- Hundreds of languages; trade networks.
+- Maize → settlement, social classes.
+- No single "Indian" culture.
+- On the exam, link each way of life to its environment: dry land led to irrigation, open grassland to hunting, and rich rivers and coasts to settled villages. Maize gave a reliable surplus, which allowed larger towns, specialized work and social ranks.
+> Dry Southwest => **irrigated maize**, adobe towns
+~ maize = corn, first grown in Mexico
+~ Cahokia = a large Mississippian city near today's St. Louis
+? The spread of maize led many peoples to | settle and build complex societies | move more | give up trade | sail :: Food surplus.
+? Permanent villages without farming were found in the | Pacific Northwest | Great Basin | Plains | desert :: Salmon.
+! Great Plains peoples before horses were mostly | mobile hunters and gatherers, some farmers | city builders | sailors | miners :: Grassland.
+! The Iroquois in the Northeast combined | farming, hunting and village life | only fishing | herding | silver mining :: Mixed.
+! The best word for Native America in 1491 is | diverse | empty | uniform | industrial :: Many.
+#
+^ I can explain European exploration.
+. Turn on the routes and follow ships west from Spain. | {"params":{},"layers":{"routes":true}}
+- **Causes**: wealth, **new trade routes to Asia**, religion (**Reconquista**, conversion), rivalry; **God, gold, glory**.
+- **Tools**: caravel, compass, joint-stock companies.
+- **Treaty of Tordesillas** 1494. Spain: Cortés, Pizarro.
+- Effects: feudalism → capitalism.
+- Europe was ready to explore by the 1490s because newly unified kingdoms had money and rivals, merchants wanted Asian goods without middlemen, and better ships and maps made long voyages possible. Spain then built its power on American silver.
+> Ottomans control routes east => sail **west**
+~ Reconquista = Christian retaking of Spain, finished in 1492
+~ joint-stock company = many investors share cost and risk
+? Tordesillas split new lands between | Spain and Portugal | France and England | Spain and England | Dutch and French :: 1494.
+? American silver helped Europe shift toward | capitalism | feudalism | isolation | nomadism :: Money.
+! Which was NOT a main motive for exploration? | Spreading democracy | Riches | Religion | Rivalry :: Not then.
+! Joint-stock companies mattered because they | spread risk among investors | were run by the Pope | freed slaves | banned trade :: Later colonies.
+! A caravel was | a fast ship | a cannon | a map | a coin :: Sailing.
+#
+^ I can trace the Columbian Exchange.
+. Watch goods, people and germs cross the Atlantic both ways. | {"params":{"pace":80},"layers":{"routes":true}}
+- **To Europe**: maize, potatoes, tomatoes, tobacco, silver → **population growth**. **To the Americas**: horses, wheat, sugar, cattle, **smallpox**, enslaved Africans.
+- **Disease** killed perhaps 90% in places.
+- **Horse** changed Plains life.
+- The exchange was unequal. Europe gained crops that fed a growing population and silver that helped capitalism grow, while the Americas lost most of their people to disease. Those deaths, in turn, made conquest easier and raised the demand for enslaved labor.
+> Potatoes → Europe => more **food and people**
+~ Columbian Exchange = movement of plants, animals, people and germs after 1492
+~ immunity = the body's protection against a disease
+? The largest cause of Native population loss was | disease | war | hunger alone | migration :: No immunity.
+? Horses helped Plains peoples to | hunt bison and make war widely | farm rice | sail | mine :: Mobility.
+! Which came from the Americas? | Maize | Wheat | Sugar | Horses :: Mexico.
+! In Europe the exchange led to | population growth | famine | feudalism's rise | fewer cities :: Calories.
+! Sugar's arrival in the Caribbean increased demand for | enslaved labor | silver | horses | timber only :: Plantations.
+#
+^ I can explain labor, slavery and caste.
+. Follow the route from Africa to the plantations. | {"params":{"pace":60},"layers":{"routes":true}}
+- **Encomienda**: Spaniards got Native labor for *protecting* and converting. Replaced partly by **African slavery**.
+- **Casta** system: peninsulares, creoles, mestizos, mulattoes, Africans, Natives.
+- **Sepúlveda vs. Las Casas** (1550).
+- Spanish colonies needed workers for mines and farms. When disease, overwork and resistance reduced Native labor, planters turned to enslaved Africans. A strict ranking by ancestry grew because Spaniards, Natives and Africans had children together in every colony.
+> Las Casas => argued Natives should be treated **humanely**
+~ encomienda = a grant of Native labor to a Spanish colonist
+~ caste system = ranking people by ancestry
+? Sepúlveda argued that Native people were | fit to be ruled by force | equals | Christians already | free traders :: Debate.
+? Mestizo meant | mixed Spanish and Native | born in Spain | African | English :: Casta.
+! Africans were brought in larger numbers after | Native deaths and flight | Spain banned sugar | the encomienda grew | gold ended :: Labor.
+! The encomienda was most like | feudal forced labor | wage work | a town council | a school :: Land + labor.
+! The casta system shows that Spanish America had | mixing with strict rank | no mixing | equality | English law :: Hierarchy.
+#
+^ I can explain cultural interaction.
+. Two worlds met here, and each misread the other. | {"params":{}}
+- **Different views**: land use vs. ownership, gender (some matrilineal), religion, family.
+- **Adopted**: horses, metal, crops; blended faith. Tried to keep independence through **diplomacy, war**.
+- **Pueblo Revolt 1680** comes later.
+- Europeans used race and religion to justify.
+- Both sides first tried to fit the other into ideas they already had. Over time Native peoples traded, made alliances, fought and moved to protect their independence, while Europeans argued among themselves about how Native people should be treated.
+> "Selling" land => Natives meant **sharing use**
+~ matrilineal = tracing family through the mother
+~ cultural misunderstanding = reading another's ways by your own
+? Most Native peoples saw land as | for shared use | private property | the king's | worthless :: Not deeded.
+? Natives resisted Spain through | war and diplomacy | elections | newspapers | navies :: Autonomy.
+! Europeans often justified conquest by claims of | religious and racial superiority | equality | science of soil | treaties with all :: Belief.
+! Blending Catholic and Native beliefs is called | syncretism | nullification | mercantilism | secession :: Mix.
+! An example of Native adoption of European goods is | metal tools and horses | maize | canoes | tobacco :: From Europe.
+@ap AP US History > Period 2, 1607 to 1754 | Four empires, thirteen colonies, and the growth of slavery.
+#
+^ I can compare European colonizers.
+- **Spanish**: conversion, extraction, missions, caste. **French, Dutch**: few settlers, **fur trade**, alliances, marriage. **English**: many families, **farming**, land taken, separation.
+- **Pueblo Revolt 1680** → Spain more accommodating.
+- Compare by goal. Spain wanted souls and silver, France and the Netherlands wanted furs and so needed Native partners, and England sent whole families who wanted land. That is why conflict over territory was sharpest near the English colonies.
+> French trader marries Ojibwe woman => **trade alliance**
+~ fur trade = exchanging European goods for beaver pelts
+~ Pueblo Revolt = 1680 uprising that drove Spain from New Mexico
+? The colonizer with the most settlers seeking farmland was | England | France | the Netherlands | Spain :: Families.
+? After the Pueblo Revolt the Spanish | allowed more Pueblo customs | left forever | freed slaves | joined France :: Accommodation.
+! French relations with Natives were generally better because the French | needed them as partners in trade | had no religion | took more land | were many :: Fur.
+! New Netherland later became | New York | Georgia | Quebec | Florida :: 1664.
+! English settlers tended to | live apart from Natives | marry widely with them | trade only | convert all :: Separation.
+#
+^ I can compare the British regions.
+- **Chesapeake** (Jamestown 1607): **tobacco, indentured servants**. **New England**: Puritans, towns, mixed farms, trade. **Middle**: grain, diverse, tolerant (Quakers). **Lower South/West Indies**: rice, sugar, **enslaved majority**.
+- **Bacon's Rebellion 1676** → more slavery.
+- Town meetings; **House of Burgesses** 1619.
+- Climate and purpose shaped each region. Long growing seasons in the South favored cash crops and bound labor; short seasons and religious families in New England favored towns and small farms; the Middle Colonies exported grain and drew many faiths and nations.
+> Tobacco + freed servants wanting land => **Bacon's Rebellion**
+~ indentured servant = one who worked for years to pay for passage
+~ Puritans = Protestants who wanted to purify the Church of England
+? The most ethnically and religiously mixed region was the | Middle Colonies | New England | Chesapeake | Carolina :: Pennsylvania.
+? Bacon's Rebellion encouraged planters to turn to | enslaved Africans | more servants | wage labor | machines :: Control.
+! New England's economy rested on | small farms, trade, fishing | rice | sugar | tobacco :: Rocky soil.
+! The House of Burgesses is an early example of | representative government | theocracy | a royal court | slavery :: 1619.
+! South Carolina's early main crop was | rice | wheat | cod | silk :: African skill.
+#
+^ I can explain transatlantic trade.
+- **Triangular trade**: rum, enslaved people, sugar. **Mercantilism**: colonies serve Britain; **Navigation Acts**. **Salutary neglect** → smuggling, self-rule.
+- Goods tied colonies to Britain: **anglicization**, consumer goods.
+- Native economies changed: guns, alcohol, debt.
+- Britain wanted colonies to send raw goods and buy British ones, but for decades it enforced its laws loosely. Trade drew the colonies closer to British culture, while weak enforcement taught their assemblies to govern themselves. Both facts matter after 1763.
+> Must ship on English ships => **Navigation Acts**
+~ mercantilism = belief that colonies exist to enrich the home country
+~ salutary neglect = loose enforcement of British laws
+? Salutary neglect led colonists to | get used to governing themselves | love Parliament | stop trading | move home :: Later conflict.
+? Molasses from the Caribbean became ___ in New England. | rum | rice | iron | tobacco :: Distill.
+! Under mercantilism a colony should | send raw goods and buy finished ones | make its own cloth for export | trade with all | print money :: Favor balance.
+! Trade changed Native societies by | dependence on European goods | ending war | equal wealth | keeping all as before :: Firearms.
+! Colonists got around the Navigation Acts mostly by | smuggling | voting | fasting | war :: Dutch, French.
+#
+^ I can explain slavery in the colonies.
+- **All colonies** had slavery; most in South. Causes: labor shortage, tobacco/rice, fewer servants, racism. **Slave codes**: for life, **child follows mother**.
+- **Middle Passage**. Culture: family, music, language (Gullah), religion.
+- **Resistance**: overt **Stono 1739**; covert: slow work, escape.
+- Virginia 1662, 1705.
+- Slavery hardened step by step as laws made it lifelong, tied it to race and passed it from mother to child. Enslaved people resisted in daily ways as well as in open revolt, and kept family, faith and customs alive.
+> Work slow, break tools => **covert** resistance
+~ chattel slavery = people treated as property for life
+~ Stono Rebellion = 1739 uprising in South Carolina
+? Slave codes made slavery | lifelong, racial and inherited | temporary | illegal | voluntary :: Law.
+? After Stono, South Carolina | tightened its codes | ended slavery | freed rebels | left Britain :: Fear.
+! The largest numbers of enslaved Africans went to | the Caribbean and Brazil | New England | Georgia | Canada :: Sugar.
+! Gullah culture shows that enslaved people | kept and blended African traditions | lost all culture | spoke only English | were free :: Survive.
+! Slavery in the North was | present but smaller | absent | the majority | banned in 1700 :: Ports.
+#
+^ I can describe colonial society.
+- **Great Awakening** 1730s–40s: Edwards, **Whitefield**; emotion, personal choice, new churches; questioned authority. **Enlightenment**: reason, **Franklin**, Locke.
+- Pluralism; print; **Zenger** 1735. Halfway Covenant, Salem 1692.
+- Distrust of Britain grows with local rule.
+- Two movements shaped colonial thinking. The Great Awakening taught people to trust their own religious feeling, and the Enlightenment taught them to trust reason. Both encouraged colonists to question inherited authority, which helps explain the Revolution.
+> Revival tents in every colony => first **shared** event
+~ Great Awakening = a wave of emotional religious revival
+~ Enlightenment = trust in reason and natural rights
+? The Great Awakening encouraged people to | question established authority | obey bishops | leave religion | stop reading :: Choice.
+? Natural rights ideas came mainly from | John Locke | Jonathan Edwards | King George | Bacon :: Life, liberty, property.
+! The Zenger case supported | freedom of the press | slavery | a state church | taxes :: Truth.
+! Anglicization means becoming more | English in habits | French | Native | democratic :: Culture.
+! Benjamin Franklin best stands for the | Enlightenment | Awakening | Puritans | Loyalists :: Science.
+@ap AP US History > Period 3, 1754 to 1800 | From loyal colonies to a new republic.
+#
+^ I can explain the Seven Years' War.
+- **1754–63** over the Ohio Valley. Britain won Canada; France out. **Debt → taxes**; end of salutary neglect.
+- **Pontiac's War** → **Proclamation of 1763**: no settling past Appalachians.
+- Natives lose French ally. **Albany Plan** fails.
+- Think of the war as a turning point with three effects: Britain had a huge debt, it now ruled a large new territory with angry Native nations, and colonists no longer needed protection from France. Each one led toward conflict.
+> War debt => **Stamp Act 1765**
+~ Proclamation of 1763 = ban on settlement west of the Appalachians
+~ Albany Plan = Franklin's 1754 idea to unite the colonies
+? The war's main effect on colonies: | Britain began taxing and controlling them more | independence at once | French rule | end of trade :: Debt.
+? Colonists disliked the Proclamation as it | closed western land | raised tea tax | freed slaves | sent troops to France :: Land.
+! Native nations were hurt by the war's result because | they could no longer play France against Britain | they won land | Spain left | furs vanished :: Leverage.
+! Pontiac led | a Native uprising against the British | the French navy | colonists | a church :: 1763.
+! The Albany Plan was rejected mainly as colonies | feared losing power | hated Franklin | were at peace | had a king :: Local.
+#
+^ I can explain the causes of the Revolution.
+- **Sugar, Stamp, Townshend, Tea, Coercive (Intolerable) Acts**. **No taxation without representation**; virtual representation. Boycotts, **Sons and Daughters of Liberty**, Boston Massacre, Tea Party.
+- **Common Sense** (Paine), Enlightenment, republicanism. **Declaration 1776**.
+- Olive Branch Petition refused.
+- The quarrel grew in steps: Britain taxed or punished, colonists organized and resisted, and Britain answered more harshly. Colonists first defended their rights as English subjects, and only in 1776 did most leaders turn to the claim of natural rights.
+> What followed the Boston Tea Party? => **Coercive Acts**, then the First Continental Congress
+~ virtual representation = claim that Parliament speaks for all British subjects
+~ republicanism = belief in government by virtuous citizens, not kings
+? *Common Sense* mattered as it | argued plainly for independence | defended the king | set taxes | freed slaves :: 1776.
+? The Coercive Acts punished | Massachusetts | Virginia | Georgia | Canada :: Tea.
+! The colonists' first aim was | rights as Englishmen | full independence | French rule | socialism :: Then 1776.
+! The Declaration's ideas come largely from | Locke | Hobbes | Machiavelli | Edwards :: Natural rights.
+! Boycotts gave women political influence by | making homespun and refusing British goods | voting | leading armies | sitting in Congress :: Economy.
+#
+^ I can explain winning independence.
+- **Patriots, Loyalists**, neutral. Advantages: home ground, Washington, cause, **French alliance after Saratoga 1777**. **Yorktown 1781**; **Treaty of Paris 1783** to Mississippi.
+- Black soldiers both sides; **Dunmore**. Most Natives with Britain.
+- **Republican motherhood**; Northern gradual **emancipation**; Haiti, France inspired.
+- The Patriots did not have to conquer Britain; they had to last until Britain gave up, and French ships, soldiers and money made that possible. The language of equality then gave enslaved people and women words to claim rights the new nation denied them.
+> Saratoga => **France** joins
+~ Loyalist = a colonist who stayed true to Britain
+~ republican motherhood = duty of mothers to raise good citizens
+? The turning point battle was | Saratoga | Bunker Hill | Yorktown | Lexington :: French aid.
+? Dunmore's Proclamation offered freedom to | enslaved people who joined the British | Loyalists | Natives | women :: 1775.
+! After the war Northern states began to | end slavery gradually | expand it | import more | ban churches :: Ideals.
+! The Treaty of Paris gave the U.S. land to the | Mississippi | Pacific | Rockies | Ohio only :: 1783.
+! Republican motherhood raised support for | women's education | votes for women | wages | divorce :: Teach sons.
+#
+^ I can compare the Articles and the Constitution.
+- **Articles**: weak: no tax, no trade power, no executive, all must agree; success: **Northwest Ordinance 1787**. **Shays' Rebellion**.
+- **Constitution**: **Great Compromise, 3/5, slave trade to 1808**; separation of powers, federalism.
+- **Federalist Papers** vs. **Anti-Federalists** → **Bill of Rights 1791**.
+- The Articles were weak on purpose, because Americans had just fought a strong government. Debt, trade fights and Shays' Rebellion convinced many leaders that they had gone too far. The Constitution is a set of compromises between large and small, free and slave states.
+> Farmers rebel, no army => **Shays**
+~ federalism = power shared by nation and states
+~ Three-Fifths Compromise = counted enslaved people as 3/5 for seats and taxes
+? The Northwest Ordinance | banned slavery north of the Ohio and set the way to statehood | taxed tea | sold Florida | ended Congress :: 1787.
+? Anti-Federalists demanded | a bill of rights | a king | slavery's end | a bank :: Fear.
+! The Great Compromise set up | a House by population and a Senate with equal votes | one house | a president for life | courts :: Large, small.
+! Shays' Rebellion convinced many that | a stronger national government was needed | Britain was right | taxes should rise | farmers must rule :: Order.
+! Under the Articles Congress could not | tax | make war | sign treaties | run a post office :: Asked states.
+#
+^ I can describe the new republic.
+- **Washington**: precedents, neutrality, **Farewell** (no parties, no permanent alliances); **Whiskey Rebellion**. **Hamilton**: bank, assumption, tariff vs. **Jefferson**: farmers, strict.
+- **Federalists vs. Democratic-Republicans**. Jay's, Pinckney's Treaties. **XYZ**, **Alien and Sedition Acts** → **Kentucky and Virginia Resolutions**.
+- Native resistance: Ohio, Treaty of Greenville.
+- Parties grew out of the quarrel between Hamilton and Jefferson over money, the meaning of the Constitution, and whether to favor Britain or France. Washington's choices, such as two terms and neutrality, became customs that later presidents followed.
+> National bank legal? Hamilton => **loose**; Jefferson => strict
+~ strict construction = the government may do only what the Constitution says
+~ nullification = a state refusing a federal law
+? The Whiskey Rebellion showed | the new government could enforce its laws | weakness | British power | state rule :: Army.
+? The Alien and Sedition Acts mainly hurt | Democratic-Republicans | Federalists | bankers | the army :: Critics.
+! Hamilton's plan aimed to | build credit and tie the wealthy to the nation | help small farmers | end trade | free slaves :: Finance.
+! Washington's Farewell Address warned against | parties and permanent foreign alliances | banks | the West | churches :: 1796.
+! The Kentucky and Virginia Resolutions claimed states could | judge federal laws unconstitutional | tax imports | choose kings | free slaves :: Compact.
+@ap AP US History > Period 4, 1800 to 1848 | Democracy, markets and reform grow, and so does slavery.
+#
+^ I can explain Jefferson and the courts.
+- **1800**: peaceful transfer. **Louisiana Purchase 1803**, Lewis and Clark. **Embargo 1807**. **War of 1812** → nationalism, Era of Good Feelings.
+- **Marshall**: **Marbury** (judicial review), **McCulloch** (implied powers), **Gibbons** (interstate).
+- **Missouri Compromise 1820** 36°30′. **Monroe Doctrine 1823**.
+- Jefferson wanted small government but used broad power when he bought Louisiana, a favorite exam example of principle meeting practice. Meanwhile Chief Justice Marshall's Court steadily raised federal power above that of the states.
+> Strict Jefferson buys Louisiana => **loose** act
+~ judicial review = courts can strike down laws
+~ Monroe Doctrine = warning Europe against new colonies in the Americas
+? *Marbury v. Madison* set up | judicial review | the bank | slavery's end | the draft :: 1803.
+? *McCulloch v. Maryland* said states can't | tax the national bank | have courts | own land | vote :: Supremacy.
+! Marshall's rulings mostly strengthened | the national government | states | Congress's weakness | Britain :: Federal.
+! The Missouri Compromise kept balance by admitting | Missouri slave and Maine free | Texas | Kansas | two slave states :: 1820.
+! A result of the War of 1812 was | growth of U.S. manufacturing and pride | loss of land | Federalist strength | end of trade :: Hartford.
+#
+^ I can explain the market revolution.
+- **Transport**: Erie Canal 1825, steamboats, railroads. **Industry**: textile mills, **interchangeable parts**, telegraph, cotton gin, reaper.
+- **Lowell girls**; Irish, German immigrants; cities; middle class; **cult of domesticity**.
+- Regions specialize: North–Midwest tied; South cotton.
+- Panic 1819, 1837.
+- Better transport was the key that turned local farming into production for distant markets. It joined the Northeast and Midwest, pulled young women and immigrants into factories, and made the cotton South richer but more dependent on slavery.
+> Erie Canal => **New York–Midwest** linked
+~ market revolution = shift from making for home to making for sale
+~ cult of domesticity = ideal of women in the home
+? Lowell mills hired mostly | young farm women | enslaved people | children of bankers | soldiers :: Dorms.
+? The canal and railroads tied the Midwest most to | the Northeast | the South | Mexico | Canada :: East–west.
+! Cotton gin's effect was | to expand slavery | to end it | to help wheat | none :: Profit.
+! Nativists of the 1840s mostly opposed | Irish Catholics | Germans in farms only | the English | Mexicans :: Religion.
+! In the new economy, middle-class home and work became | separate spheres | one place | illegal | farms :: Men, women.
+#
+^ I can explain Jacksonian democracy.
+- **Votes for nearly all white men**; parties, rallies, spoils. **Jackson**: common man; **Bank War**; **Nullification Crisis 1832**; **Indian Removal Act 1830**; ***Worcester v. Georgia*** ignored → **Trail of Tears**.
+- **Whigs** (Clay): bank, tariff, improvements.
+- *Corrupt bargain* 1824.
+- Voting spread to nearly all white men, yet democracy narrowed for others: free Black men lost the vote in many states and Native nations were driven from their land. Jackson used strong presidential power while claiming to speak for ordinary people.
+> South Carolina voids tariff => **Nullification Crisis**
+~ spoils system = giving government jobs to supporters
+~ Trail of Tears = forced march of the Cherokee west, 1838
+? Whigs favored | active federal help for the economy | no bank | removal only | kings :: American System.
+? In *Worcester v. Georgia* the Court sided with | the Cherokee | Georgia | Jackson | settlers :: Sovereign.
+! *Jacksonian democracy* left out | women, Black and Native people | farmers | workers | westerners :: White men.
+! Jackson vetoed the Bank as | a tool of the rich | too poor | British | slave-run :: 1832.
+! Calhoun argued that states could | nullify federal laws | tax each other | choose presidents | coin gold :: Theory.
+#
+^ I can describe the Second Great Awakening and reform.
+- **Finney**: anyone can be saved, improve society. **Temperance, schools (Mann), asylums (Dix), abolition (Garrison, Douglass, Tubman), women: Seneca Falls 1848**. Utopias, Mormons.
+- **Transcendentalists**: Emerson, Thoreau. National culture.
+- Revival preachers said that each person could choose salvation and improve the world, and reformers applied that idea to drink, schools, prisons, slavery and women's rights. Women who spoke against slavery soon demanded rights of their own.
+> "All men **and women** are created equal" => **Seneca Falls**
+~ temperance = campaign against alcohol
+~ abolitionist = one who worked to end slavery
+? Religious revival led to reform by teaching that people could | perfect themselves and society | do nothing | obey kings | get rich :: Free will.
+? Garrison wanted | immediate end to slavery | gradual | colonization only | compromise :: *Liberator*.
+! Horace Mann worked for | public schools | prisons | canals | votes :: Education.
+! Many women's rights leaders began in | the abolition movement | banks | the army | mills :: Voice.
+! Thoreau's *Civil Disobedience* protested | the Mexican War and slavery | temperance | railroads | schools :: Tax.
+#
+^ I can explain slavery and Southern society.
+- **Cotton**; few planters held most; most whites owned none but backed the system (**yeoman**). **"Positive good"** (Calhoun).
+- Internal slave trade moved ~1 million west. Family, spirituals.
+- **Resistance**: Gabriel, Vesey, **Nat Turner 1831** → stricter laws.
+- After 1793 cotton made slavery more profitable, so it spread west rather than fading away. Most white Southerners owned no one, but many supported slavery because it gave them status, racial control and the hope of becoming planters.
+> Upper South → Deep South => **internal** trade
+~ yeoman farmer = one with a small farm and few or no enslaved people
+~ spiritual = a religious song of enslaved people, often with hidden meaning
+? About what share of white Southern families owned slaves? | One quarter | All | Three quarters | None :: By 1860.
+? After Nat Turner's revolt states | banned teaching enslaved people to read | freed them | ended cotton | left the Union :: Fear.
+! The South built few factories mainly as money went into | land and slaves | canals | schools | gold :: Profit.
+! *Positive good* was a claim that slavery | helped the enslaved | was a sin | would fade | was new :: Defense.
+! Enslaved people built communities through | family, faith and song | voting | newspapers | unions :: Culture.
+@ap AP US History > Period 5, 1844 to 1877 | Expansion, war and an unfinished freedom.
+#
+^ I can explain Manifest Destiny.
+- **Belief** in right to spread to the Pacific: race, religion, land. **Texas 1845, Oregon 1846**. **Gold Rush 1849**; Chinese, Hispanic, Native harmed. **Homestead Act, Pacific Railway 1862**.
+- Asia trade: **Perry in Japan**.
+- Expansion was driven by land hunger, trade with Asia and a belief in national destiny that rested partly on racism. Every new territory raised the same question of slave or free, so growth in land made the Union weaker.
+> Polk 1844 => **Texas, Oregon, California**
+~ Manifest Destiny = belief the U.S. was meant to cover the continent
+~ annexation = adding land to a country
+? The term was coined in | the 1840s | 1776 | 1812 | 1898 :: O'Sullivan.
+? Oregon was gained by | treaty with Britain | war | purchase from France | revolt :: 49th parallel.
+! The Gold Rush made California | grow fast and seek statehood | a colony | slave | empty :: 1850.
+! Expansion raised above all the question of | slavery in new land | tariffs | tea | canals :: Conflict.
+! The Homestead Act gave | 160 acres to settlers who farmed it | gold | slaves | tribal land back :: 1862.
+#
+^ I can explain the Mexican-American War.
+- **1846–48**: Texas border (Nueces/Rio Grande). **Guadalupe Hidalgo**: Mexican Cession. **Wilmot Proviso** (fails). Critics: Lincoln, Thoreau.
+- Mexicans there promised rights, often lost land.
+- Gadsden 1853.
+- The war added a huge region and with it the argument that led to disunion. The Wilmot Proviso never became law, but the vote split by section rather than by party, which showed how dangerous the issue had become.
+> Ban slavery in all won land => **Wilmot Proviso**
+~ Mexican Cession = land from California to New Mexico gained in 1848
+~ popular sovereignty = settlers vote on slavery
+? The Wilmot Proviso passed | the House but not the Senate | both | neither | the Court :: Sectional.
+? Free Soilers wanted to | keep slavery out of the West | abolish it everywhere at once | expand it | return land :: Labor.
+! The treaty promised Mexicans in the ceded land | property and citizenship rights | removal | slavery | a new state :: Often broken.
+! Northern critics saw the war as | a plot to spread slavery | self-defense | too short | for tea :: Slave power.
+! The war began after clashes near the | Rio Grande | Mississippi | Ohio | Hudson :: Border.
+#
+^ I can trace the road to disunion.
+- **Compromise of 1850** (California free, **Fugitive Slave Act**). ***Uncle Tom's Cabin***. **Kansas-Nebraska 1854** → Bleeding Kansas; **Republicans**. ***Dred Scott* 1857**. Lincoln–Douglas. **John Brown 1859**. **Lincoln 1860** → secession.
+- States' rights to own slaves.
+- Notice how each attempted settlement made matters worse: the Fugitive Slave Act angered the North, popular sovereignty brought bloodshed to Kansas, and *Dred Scott* removed the middle ground. By 1860 the parties themselves had split by section.
+> *Dred Scott* => Congress **can't ban** slavery in territories
+~ secession = leaving the Union
+~ Fugitive Slave Act = forced Northerners to return escapees
+? The Kansas–Nebraska Act ended the | Missouri Compromise line | Union | gag rule | Bank :: 36°30′.
+? Republicans of 1860 promised to | stop slavery's spread | abolish it in the South | expand it | leave the Union :: Free soil.
+! Lincoln won in 1860 | without Southern electoral votes | by a landslide in the South | with a majority of votes | as a Whig :: Split.
+! The Fugitive Slave Act mainly | angered the North | pleased all | ended escapes | freed people :: Personal.
+! Northerners' and Southerners' views of John Brown were | hero to some, terrorist to others | the same | unknown | none :: Harpers Ferry.
+#
+^ I can explain the Civil War.
+- **North**: people, industry, rails; **South**: defense, generals. **Antietam → Emancipation Proclamation 1863**: war for freedom; keeps Europe out; **180,000 Black soldiers**. **Gettysburg, Vicksburg**; Sherman; Appomattox 1865.
+- Lincoln suspended habeas corpus; draft riots. **13th Amendment**.
+- ~700,000 died.
+- The South needed only to survive; the North needed to conquer. Northern industry, railroads and numbers decided a long war. Emancipation changed its meaning from saving the Union to ending slavery and brought nearly 180,000 Black soldiers into the army.
+> Whom did the Emancipation Proclamation free? => Enslaved people in **rebelling** states only
+~ Emancipation Proclamation = freed enslaved people in Confederate areas
+~ total war = war on an enemy's economy and will too
+? The Union's greatest edge was | industry and population | cotton | generals | forts :: Resources.
+? The Proclamation helped keep Britain | out of the war | in the South's side | at war | in Canada :: Antislavery.
+! The Union gained the Mississippi by winning | Vicksburg | Antietam | Bull Run | Gettysburg :: 1863.
+! The amendment ending slavery is the | 13th | 14th | 15th | 10th :: 1865.
+! Lincoln at Gettysburg tied the war to | equality in the Declaration | cotton | the Constitution's age | tariffs :: New birth.
+#
+^ I can judge Reconstruction.
+- **14th** (citizenship, equal protection), **15th** (vote for men). **Radical Republicans**, military districts; **Freedmen's Bureau**; Black officeholders. **Johnson** impeached.
+- **Black Codes, sharecropping, KKK, poll tax**. **Compromise of 1877**: troops leave.
+- Women's movement split on 15th.
+- Long-run base for civil rights.
+- Judge Reconstruction by law and by practice. The amendments were revolutionary, and Black men voted and held office, but violence, debt and fading Northern interest let white Democrats retake control. The same amendments later supported the civil rights movement.
+> Work land for share, always in debt => **sharecropping**
+~ sharecropping = farming another's land for part of the crop
+~ Black Codes = laws that limited freed people's rights
+? Citizenship and equal protection are in the | 14th | 13th | 15th | 19th :: 1868.
+? Reconstruction ended when | federal troops left the South in 1877 | Lincoln died | the Klan was banned | Grant won :: Hayes.
+! Its most lasting gain was | amendments later used for civil rights | land for all | integration | Southern industry :: 1950s.
+! Most freed families ended up as | sharecroppers | landowners | factory owners | sailors :: No land.
+! The 15th Amendment divided women reformers since it | left out sex | freed slaves | taxed them | banned schools :: Stanton, Stone.
+@ap AP US History > Period 6, 1865 to 1898 | Industry, cities, immigrants and protest.
+#
+^ I can describe the West.
+- **Railroads, homesteads, mining, cattle**. **Native resistance**: Little Bighorn, **Wounded Knee 1890**; reservations; **Dawes Act 1887**: split tribal land, assimilate; boarding schools. Bison killed.
+- **Turner thesis 1893**.
+- Federal help built the West through land grants, homesteads and the army, so the story is not only one of lone pioneers. The same process took Native land, destroyed the bison and tried to replace Native cultures through schools and private farms.
+> Tribal land → 160-acre plots => **Dawes Act**
+~ assimilation = forcing a group to adopt the majority's ways
+~ reservation = land set aside for Native nations
+? The Dawes Act's result was | loss of much Native land | richer tribes | more bison | votes for all :: Sold.
+? Turner claimed democracy was shaped by the | frontier | city | South | navy :: 1893.
+! Railroads grew with help from | federal land grants | Native taxes | Britain only | farmers' gifts :: 1862.
+! The Ghost Dance ended in bloodshed at | Wounded Knee | Little Bighorn | Sand Creek | Alamo :: 1890.
+! Boarding schools for Native children aimed to | erase their culture | teach tribal law | train chiefs | save languages :: Carlisle.
+#
+^ I can describe the New South.
+- **Henry Grady**: industry; but **sharecropping** stays. ***Plessy v. Ferguson* 1896** separate but equal. Lynching: **Ida B. Wells**. Disfranchise: poll tax, literacy.
+- **Booker T. Washington** (work, accommodate) vs. **Du Bois** (rights now).
+- Leaders promised an industrial New South, but most people, Black and white, stayed poor farmers in debt. When the courts and Congress looked away, Southern states built a legal system of segregation and removed most Black voters.
+> "Cast down your bucket" => **Washington**
+~ Jim Crow = laws forcing racial separation
+~ disfranchise = to take away the vote
+? *Plessy* allowed | segregation | integration | Black votes | lynching :: 1896.
+? Ida B. Wells is known for | exposing lynching | mills | the Klan | railroads :: Journalist.
+! The New South's economy was still mostly | farming | steel | oil | film :: Cotton.
+! Du Bois differed from Washington by demanding | full civil rights at once | farm training | patience | segregation :: Niagara.
+! Poll taxes got round the | 15th Amendment | 13th | 19th | 1st :: Vote.
+#
+^ I can explain industrial capitalism.
+- **Carnegie** steel (**vertical** integration), **Rockefeller** oil (**horizontal**), Morgan. Trusts. **Social Darwinism, Gospel of Wealth**, laissez-faire.
+- Growth: resources, labor, tech, tariffs, rails. **Sherman Antitrust Act 1890** weak.
+- Lower prices, wider gap; middle class, white-collar women.
+- Large companies cut prices and built national markets, but their power over workers, farmers and politics alarmed many. Government spoke of staying out of business while helping it through tariffs, land grants and troops during strikes.
+> Own mines, ships, mills => **vertical**
+~ horizontal integration = buying out rivals in the same business
+~ laissez-faire = government leaves business alone
+? Buying competing refineries is | horizontal integration | vertical | socialism | a union :: Same level.
+? The Gospel of Wealth said the rich should | give for the public good | hide wealth | pay no wages | rule :: Carnegie.
+! The Sherman Act was at first used mostly against | unions | trusts | farmers | banks :: Courts.
+! Social Darwinists used *survival of the fittest* to | defend inequality | aid the poor | ban trusts | raise taxes :: Justify.
+! Which did government do for industry? | High tariffs and land grants | Strong safety rules | Income tax | Minimum wage :: Not hands-off.
+#
+^ I can explain labor and immigration.
+- **Knights of Labor** (all), **AFL** (Gompers: skilled, wages/hours). Strikes: **1877, Haymarket 1886, Homestead 1892, Pullman 1894**: government sided with owners.
+- **New immigrants**: S/E Europe, Asia. **Chinese Exclusion Act 1882**; nativism. **Settlement houses** (Addams), **political machines** (Tweed).
+- Workers faced long hours, danger and falling wages, yet unions usually lost because owners had courts and soldiers on their side. New immigrants filled the factories and built neighborhoods, while many native-born Americans demanded limits.
+> Jobs for votes => **political machine**
+~ nativism = hostility to immigrants
+~ settlement house = a center helping poor city dwellers
+? The AFL's goals were | better pay and hours | revolution | land | free silver only :: Bread and butter.
+? *New* immigrants came mostly from | southern and eastern Europe | Britain | Ireland | Germany :: 1880+.
+! Haymarket hurt the Knights since they were | blamed for a bomb | too rich | all skilled | banned from voting :: 1886.
+! In the Pullman strike the president | sent troops against strikers | joined them | closed rails for good | raised pay :: Injunction.
+! Machines kept power by | giving services to immigrants for votes | honest books | banning parties | war :: Tammany.
+#
+^ I can explain the Populists and politics.
+- **Farmers**: falling prices, rail rates, debt → Grange, Alliances → **Populist (Omaha Platform 1892)**: **free silver, income tax, direct election of senators, railroad ownership**. **Bryan 1896 loses to McKinley**.
+- Gilded Age: close votes, corruption; **Pendleton Act 1883**; ICC 1887.
+- Farmers grew more and earned less, and blamed railroads, banks and scarce money. The Populists wanted government to act for ordinary people. They lost in 1896, but many of their ideas became law within twenty years.
+> More money → higher crop prices => **free silver**
+~ Populist Party = a farmers' party of the 1890s
+~ civil service = government jobs given by merit
+? Bryan's *Cross of Gold* speech attacked the | gold standard | silver | tariff only | railroads :: 1896.
+? The Pendleton Act answered | the spoils system | trusts | strikes | drought :: Exam.
+! Farmers blamed their troubles on | railroads, banks and tight money | rain only | cities' art | unions :: 1890s.
+! Populist ideas later became law under the | Progressives | Whigs | Federalists | Know-Nothings :: Income tax.
+! The *Gilded Age* name suggests | shine over deep problems | gold mines | peace | true equality :: Twain.
+@ap AP US History > Period 7, 1890 to 1945 | Reform, two world wars and the New Deal.
+#
+^ I can explain American imperialism.
+- **Causes**: markets, **Mahan** navy, race, closed frontier. **Spanish-American War 1898**: Maine, **yellow journalism**; Philippines, Guam, Puerto Rico; Cuba **Platt**. Hawaii.
+- **Philippine war**; **Anti-Imperialist League**. **Open Door**. **Roosevelt Corollary**, Panama Canal; dollar diplomacy; Wilson moral.
+- Supporters of empire pointed to markets, naval bases and supposed duty; opponents said that ruling others without consent betrayed the Declaration. The war of 1898 was short, but the war against Filipinos who wanted independence was long and brutal.
+> "Big stick" => **T. Roosevelt**
+~ imperialism = control of other lands
+~ yellow journalism = exaggerated news to sell papers
+? The Open Door policy sought | equal trade in China | a colony | war with Japan | immigration :: Hay.
+? Anti-imperialists argued that empire | broke American ideals of self-rule | cost nothing | was Spain's | helped farmers :: Consent.
+! The Roosevelt Corollary let the U.S. | act as police in Latin America | join Europe | leave Cuba | free Asia :: 1904.
+! Filipinos after 1898 | fought U.S. rule | became a state | joined Spain | voted for Bryan :: War.
+! Mahan stressed | sea power | railways | farms | air power :: Navy.
+#
+^ I can explain the Progressives.
+- **Middle class, women, muckrakers** (Sinclair, Tarbell, Riis). **T. Roosevelt**: trust busting, conservation, Pure Food; Taft; **Wilson**: Federal Reserve, Clayton. **Amendments 16 tax, 17 senators, 18 dry, 19 women vote**.
+- Local: initiative, recall, referendum. **Triangle fire 1911**.
+- Limits: race; **NAACP 1909**.
+- Progressives shared a faith in facts, experts and active government rather than one single program. They made food safer, cities cleaner and voting more direct, but many accepted segregation, so Black reformers built their own organizations.
+> *The Jungle* => **Meat Inspection Act**
+~ muckraker = a reporter who exposed social ills
+~ initiative = voters propose a law themselves
+? The 17th Amendment gave | direct election of senators | income tax | women's vote | prohibition :: 1913.
+? The Federal Reserve was made to | steady banking and money | tax goods | break trusts | run rails :: 1913.
+! Progressives in general believed in | expert, active government | laissez-faire | revolution | isolation of poor :: Reform.
+! A major failing of Progressivism was | ignoring or supporting segregation | hating science | banning women | ending parks :: Wilson.
+! Conservation (Pinchot) differs from preservation (Muir): it | uses resources wisely | bans all use | sells all | ignores nature :: Manage.
+#
+^ I can explain World War I and the 1920s.
+- **1917**: submarines, **Zimmermann**, trade. Home: **Espionage and Sedition Acts**, **Schenck**; **Great Migration**. **Fourteen Points**; Senate rejects **League**.
+- **1920s**: radio, cars, consumer credit, **Harlem Renaissance**, flappers. Conflict: **Red Scare, quotas 1924, Klan, Scopes, Prohibition**.
+- Urban majority 1920.
+- The war made the federal government larger and dissent dangerous, and it drew Black Southerners to Northern jobs. The 1920s then brought a clash between modern city culture and those who feared immigrants, evolution, drink and change.
+> *Clear and present danger* => **Schenck**
+~ Great Migration = movement of Black Southerners to Northern cities
+~ quota = a limit on immigrants by country
+? The Senate rejected the League chiefly over | loss of power to declare war | cost | Germany | trade :: Article X.
+? The 1924 law favored immigrants from | northern Europe | Asia | Italy | Mexico only :: Quotas.
+! The Scopes trial was about | evolution in school | alcohol | votes | spying :: Modern vs. traditional.
+! The Harlem Renaissance celebrated | Black art and identity | flappers | business | jazz bans :: Hughes.
+! Black families moved north in WWI for | jobs and escape from Jim Crow | farms | gold | the draft :: Push, pull.
+#
+^ I can explain the Depression and New Deal.
+- **Causes**: speculation, overproduction, uneven income, weak banks, tariffs. **Hoover** limited; Bonus Army. **FDR: Relief, Recovery, Reform**: CCC, WPA, AAA, **FDIC, SEC, Social Security, Wagner**.
+- Critics: Long (more), Liberty League (less); **court packing**. Didn't end Depression.
+- **New Deal coalition**; bigger government.
+- Sort New Deal programs into relief for those in need now, recovery for the economy, and reform to prevent another crash. It did not end the Depression, but it changed what Americans expect from their government.
+> FDIC, Social Security => **Reform**, still here
+~ New Deal = FDR's programs against the Depression
+~ Dust Bowl = 1930s drought and dust storms on the Plains
+? The Wagner Act protected | unions | banks | farmers | the Court :: 1935.
+? What finally ended the Depression was | World War II spending | the CCC | Hoover | tariffs :: Defense.
+! The New Deal's lasting effect was | a larger federal role in the economy | socialism | smaller government | end of banks :: Safety net.
+! Black voters in the 1930s moved toward the | Democrats | Republicans | Populists | Whigs :: Coalition.
+! FDR's court plan failed as many saw it as | a threat to checks and balances | too small | Hoover's | unneeded by all :: 1937.
+#
+^ I can explain World War II.
+- **Neutrality → Lend-Lease → Pearl Harbor 1941**. Home: jobs, **Rosie**, **Double V**, bracero; **Japanese American incarceration, Korematsu**. D-Day; island hopping; **atomic bombs**.
+- Holocaust. Yalta. U.S. leads after.
+- Executive Order 8802.
+- War production ended unemployment and opened jobs to women and minorities, who then expected fair treatment at home. The same government that fought racism abroad imprisoned Japanese Americans without charge. Victory left the United States the strongest power on earth.
+> *Victory abroad and at home* => **Double V**
+~ Lend-Lease = aid to Allies before the U.S. entered the war
+~ Executive Order 9066 = led to incarceration of Japanese Americans
+? *Korematsu* ruled that the removal was | allowed in war | illegal | voluntary | a treaty :: 1944.
+? Women in the war | took industrial jobs in large numbers | were drafted to combat | left work | voted first :: Rosie.
+! Truman's stated reason for the bomb was to | end the war fast and save lives | punish Germany | test the USSR only | win votes :: Debate.
+! The bracero program brought | Mexican farm workers | Chinese miners | German scientists | British pilots :: Labor.
+! After the war the U.S. was | the strongest economy in the world | in ruins | isolated | poorer :: Undamaged.
+@ap AP US History > Period 8, 1945 to 1980 | Cold War abroad, struggle for rights at home.
+#
+^ I can explain the early Cold War.
+- **Containment** (Kennan): **Truman Doctrine, Marshall Plan, NATO**, Berlin airlift; **Korea 1950–53**. **Red Scare: HUAC, McCarthy**, Rosenbergs. Arms race; **military-industrial complex**.
+- CIA: Iran, Guatemala. Cuba 1962. Détente.
+- NSC-68.
+- Containment explains most choices of the era: give aid, make alliances and fight limited wars so that communism does not spread. Fear at home let officials accuse people without proof and harmed many careers.
+> Aid to rebuild Europe => **Marshall Plan**
+~ containment = stopping communism from spreading
+~ McCarthyism = accusing people of disloyalty without proof
+? The Truman Doctrine first aided | Greece and Turkey | Korea | Cuba | Vietnam :: 1947.
+? Eisenhower's farewell warned of | the military-industrial complex | labor | the Court | space :: 1961.
+! The Korean War ended with | the border about where it began | unification | Chinese rule | a U.S. defeat :: 38th.
+! McCarthy lost power after | televised hearings with the Army | an election | Korea | Stalin's fall :: 1954.
+! Détente meant | easing tension | total war | an arms race | invasion :: Nixon.
+#
+^ I can describe postwar economy and culture.
+- **GI Bill, baby boom, suburbs (Levittown), interstate highways 1956, Sun Belt**, consumer goods, TV. **Conformity**; critics: **Beats**, rock and roll.
+- **Redlining**, white flight. Friedan.
+- Affluence uneven: *The Other America*.
+- Cheap loans, highways and babies created a new suburban middle class. But the loans and suburbs were largely closed to Black families, which kept wealth and schools unequal long after segregation laws ended.
+> Black family refused a mortgage by area => **redlining**
+~ GI Bill = aid to veterans for college and homes
+~ Sun Belt = growing South and Southwest
+? Suburbs grew thanks to | cars, highways and cheap loans | trains only | farm jobs | bans on cities :: 1950s.
+? The Beats rejected | conformity and materialism | poetry | jazz | travel :: Kerouac.
+! Sun Belt growth raised the political power of | the South and West | New England | Midwest farms | cities of the Rust Belt :: Seats.
+! Rock and roll drew on | Black rhythm and blues | opera | marches | folk hymns only :: Youth.
+! GI Bill benefits reached Black veterans | far less in practice | equally | more | not in law :: Local control.
+#
+^ I can trace the civil rights movement.
+- ***Brown* 1954**, **Montgomery**, Little Rock, sit-ins (**SNCC**), Freedom Rides, Birmingham, **March on Washington**, **Selma**. **Civil Rights Act 1964, Voting Rights Act 1965**.
+- **King** nonviolence; **Malcolm X, Black Panthers**. Massive resistance.
+- **Chavez/UFW, AIM, Stonewall, women (NOW, Title IX, *Roe*)**.
+- The movement worked through courts, mass protest and new laws together, and each needed the others. After 1965, many activists turned to jobs, housing and pride, and other groups used the same methods for their own rights.
+> Bus boycott 381 days => **Montgomery**
+~ civil disobedience = breaking unjust laws peacefully
+~ Voting Rights Act = 1965 law against barriers to voting
+? *Brown v. Board* overturned | *Plessy* | *Marbury* | *Roe* | *Schenck* :: Separate not equal.
+? Black Power stressed | pride, self-defense and self-rule | nonviolence only | integration by courts | moving to Africa only :: 1966.
+! Television helped the movement by | showing violence against peaceful protesters | hiding it | selling ads | electing King :: Birmingham.
+! The Voting Rights Act sent | federal examiners to register voters | troops to Vietnam | money to schools | judges :: 1965.
+! César Chávez organized | farm workers | miners | teachers | veterans :: Grapes.
+#
+^ I can explain the Vietnam War.
+- **Domino theory**. **Gulf of Tonkin 1964**: LBJ escalates. **Tet 1968**: turns opinion; **credibility gap**. **Vietnamization**, Cambodia, **Kent State**; Pentagon Papers; 1973, 1975.
+- **War Powers Act 1973**. 26th Amendment. Counterculture.
+- Leaders escalated step by step because none wanted to be blamed for losing a country to communism. When television and leaked papers showed a different war from the one officials described, public trust fell and has never fully returned.
+> Military win, public loss => **Tet**
+~ credibility gap = difference between official words and the truth
+~ Vietnamization = turning fighting over to South Vietnam
+? The Tonkin resolution gave | the president wide war power | peace | Congress control | voters the draft :: Blank check.
+? The War Powers Act tried to limit | presidents sending troops | Congress | the Court | the press :: 48 hours.
+! The Tet Offensive mattered most because it | shook public trust | won the war for Hanoi at once | ended the draft | began the war :: TV.
+! The 26th Amendment | set the voting age at 18 | ended the draft | gave D.C. votes | limited terms :: 1971.
+! Kent State was | shooting of student protesters | a battle | a treaty | a trial :: 1970.
+#
+^ I can explain the Great Society and the 1970s.
+- **LBJ**: **Medicare, Medicaid, Head Start, War on Poverty, Immigration Act 1965**. **Warren Court**: Miranda, Gideon, Engel.
+- **1970s**: **stagflation, oil embargo 1973, Watergate** (Nixon resigns 1974), environment (**EPA, *Silent Spring***). Iran hostages.
+- **Conservative** rise: Goldwater, silent majority, religious right, tax revolt.
+- The 1960s expanded the federal role in health, schools and poverty. In the 1970s inflation, lost jobs, Watergate and rapid social change led many voters to doubt government, and that doubt opened the way for conservatives.
+> Prices up + jobs down => **stagflation**
+~ Great Society = LBJ's programs against poverty and injustice
+~ stagflation = high inflation with a weak economy
+? The Immigration Act of 1965 ended | national-origin quotas | all immigration | bracero farms only | visas :: Asia, Latin America.
+? Watergate led to | Nixon's resignation | impeachment conviction | war | a new party :: 1974.
+! *Silent Spring* warned about | pesticides | nuclear war | noise | oil :: Carson.
+! *Miranda* requires police to | tell suspects their rights | get warrants for all | free poor | film arrests :: 1966.
+! In the late 1970s many voters turned conservative over | inflation, taxes and social change | farm prices only | slavery | the canal alone :: Reagan.
+@ap AP US History > Period 9, 1980 to the present | Conservatism, a new world order and a changing people.
+#
+^ I can explain Reagan and conservatism.
+- **Supply-side**: tax cuts, deregulation; defense up; **deficits**; moral majority; weaker unions (**PATCO**). Social programs remain popular.
+- Clinton: NAFTA, welfare reform; Gingrich **Contract with America**.
+- Debate on size of government.
+- Conservatives joined people who wanted low taxes, those worried about religious and family values, and those who wanted a strong defense. They cut taxes and rules, but popular programs remained and the debt grew.
+> Cut taxes to grow supply => **Reaganomics**
+~ supply-side economics = growth through lower taxes on producers
+~ deregulation = removing government rules on business
+? In the 1980s the national debt | rose sharply | vanished | fell | froze :: Tax cuts + defense.
+? Reagan's base included | evangelical Christians, business and suburban voters | unions only | New Dealers | Populists :: Coalition.
+! *Government is not the solution…* was said by | Reagan | FDR | LBJ | Carter :: 1981.
+! Despite conservative goals, which grew or stayed? | Social Security and Medicare | Income tax rates at the top | Union power | EPA power greatly :: Popular.
+! Firing striking air controllers in 1981 signaled | less support for unions | more | war | a tax :: PATCO.
+#
+^ I can explain the end of the Cold War.
+- **Reagan**: buildup, SDI, *evil empire*, then talks with **Gorbachev** (INF 1987). **Glasnost, perestroika**. **Berlin Wall 1989; USSR ends 1991**.
+- Iran–Contra. **Gulf War 1991**; peacekeeping: Balkans.
+- Historians weigh Reagan's pressure against Gorbachev's reforms and the Soviet Union's own economic failure; a strong essay uses more than one cause. After 1991 the United States had no equal rival but no clear rule for when to act.
+> 1991 => 15 **new states**
+~ glasnost = Soviet policy of openness
+~ Strategic Defense Initiative = plan for a missile shield
+? Which most weakened the USSR from inside? | Economic trouble and reform | NATO invasion | Chinese war | The UN :: Gorbachev.
+? The Gulf War drove Iraq from | Kuwait | Iran | Israel | Turkey :: 1991.
+! Iran–Contra involved | secret arms sales to fund rebels in Nicaragua | the Berlin Wall | Watergate | oil taxes :: 1986.
+! After 1991 U.S. leaders debated | its role as sole superpower | joining the USSR | leaving NATO at once | isolation law :: Role.
+! Reagan's policy shifted from confrontation to | negotiation | surrender | détente's end | invasion :: INF.
+#
+^ I can explain economy and migration.
+- **Computers, internet**; productivity up, **wages flat, inequality**; manufacturing → **service**; NAFTA. Unions fall.
+- **Migration**: **Latin America, Asia**; to South and West. Debate; 1986 law.
+- Families: more women at work.
+- Computers and trade raised output, but factory jobs shrank and incomes grew most at the top. New immigration, chiefly from Latin America and Asia, and movement to the South and West changed the culture and the balance of political power.
+> Factory closes, call center opens => **service** economy
+~ globalization = growing links of trade, people and ideas
+~ Rust Belt = Midwest and Northeast areas that lost factories
+? Since 1980 most immigrants came from | Latin America and Asia | Germany | Ireland | Canada :: 1965 law.
+? Which happened as productivity grew after 1980? | Most wages rose slowly | Wages doubled | Unions grew | Inequality fell :: Gap.
+! Population has shifted toward the | South and West | Northeast | Plains | Great Lakes :: Sun Belt.
+! NAFTA linked the U.S. with | Canada and Mexico | the EU | Japan | China :: 1994.
+! The digital revolution's early center was | Silicon Valley | Detroit | Miami | Boston Harbor :: California.
+#
+^ I can describe 21st-century challenges.
+- **9/11** → Afghanistan, Iraq; **Patriot Act**, Homeland Security: security vs. liberty. **Great Recession 2008**; Affordable Care Act 2010. **Obergefell 2015**. Climate, energy.
+- Polarization; social media; COVID-19.
+- *Continuity and change* essays.
+- For recent events, tie each one to a longer theme: security against liberty after 9/11, government's role after 2008, or expanding rights in *Obergefell*. The exam rewards linking events across time more than naming the latest ones.
+> Phone data searches => **security vs. privacy**
+~ USA PATRIOT Act = 2001 law widening surveillance
+~ polarization = parties moving far apart
+? The 2008 crisis began in | housing and mortgages | oil | farms | tech only :: Subprime.
+? The Patriot Act was criticized for | limiting civil liberties | raising taxes | ending war | freeing prisoners :: Privacy.
+! *Obergefell v. Hodges* | legalized same-sex marriage nationwide | ended ACA | banned guns | limited votes :: 2015.
+! A strong DBQ uses documents to | support an argument | list facts | retell each one | avoid context :: Analysis.
+! Sourcing a document means explaining | how its author, purpose or audience matters | its length | its color | its spelling :: HIPP.
+@ap AP World History Modern > Unit 1, Global tapestry 1200 to 1450 | The states and beliefs of the world before the great voyages.
+#
+^ I can explain Song China.
+. Find East Asia, the richest region of this time. | {"params":{}}
+- **Confucian bureaucracy, civil service exam**; **filial piety**, foot binding. **Neo-Confucianism**. Buddhism: Theravada, Mahayana, Tibetan.
+- **Economy**: **Champa rice, Grand Canal**, steel, porcelain, paper money, printing.
+- Influence: Korea, Japan, Vietnam.
+- The Song kept old Confucian ideas but built an economy unlike any before it, with cheap iron, paper money and huge cities. For the exam, note both continuity in government and change in trade and farming.
+> Fast-growing rice => **population** boom
+~ civil service exam = test used to choose officials
+~ filial piety = duty and respect to parents and elders
+? Champa rice came from | Vietnam | Japan | India | Persia :: Two crops a year.
+? Neo-Confucianism joined Confucian ideas with | Buddhist and Daoist ones | Islam | Christianity | Hinduism :: Blend.
+! The exam system's base was | Confucian texts | mathematics | war skill | trade :: Merit, mostly rich.
+! Korea, Japan and Vietnam all | adapted Chinese ideas to local ways | rejected China | conquered it | were Muslim :: Select.
+! Song trade growth relied on | paper money and canals | gold only | camels only | slavery mostly :: Commercial.
+#
+^ I can explain Dar al-Islam.
+. Look from Spain to India: faith and trade tied this belt together. | {"params":{},"layers":{"routes":true}}
+- **Abbasid** weakens → Turkic states: **Seljuk, Mamluk, Delhi Sultanate**. Spread by **merchants, Sufis, military**.
+- **House of Wisdom**: Greek learning kept, algebra (**al-Khwarizmi**), medicine (Ibn Sina), **al-Tusi**. Spain: al-Andalus.
+- The single caliphate broke into many states, yet shared faith, law and Arabic learning still tied them together. Islam grew through trade and Sufi teachers as well as armies, so it often blended with local customs.
+> Mystics adapt to local customs => **Sufis**
+~ Dar al-Islam = the lands under Islamic rule
+~ Sufi = a Muslim mystic, often a missionary
+? As the Abbasids declined, power passed to | Turkic-led states | Rome | China | the Franks :: Seljuks.
+? Baghdad fell in 1258 to the | Mongols | Crusaders | Ottomans | Mamluks :: Hulegu.
+! Muslim scholars helped Europe by | preserving and adding to Greek learning | burning books | inventing Latin | banning math :: Spain.
+! Islam spread to Southeast Asia mostly through | traders and Sufis | war | the Mongols | Rome :: Peaceful.
+! Jizya was a tax on | non-Muslims | farmers only | Sufis | pilgrims :: Protected.
+#
+^ I can describe South and Southeast Asia.
+. India sits in the middle of the ocean trade. | {"params":{},"layers":{"routes":true}}
+- **Hinduism, Buddhism, Islam**; **Bhakti** and Sufi: personal devotion. **Delhi Sultanate, Vijayanagara, Rajputs**.
+- **Srivijaya, Majapahit** (sea, tribute), **Khmer: Angkor Wat** (Hindu → Buddhist), Sukhothai.
+- Muslim rulers governed a mostly Hindu population, so they usually had to compromise with local leaders. Farther east, rulers used Hindu or Buddhist temples to show their power, and sea states grew rich by taxing ships in narrow straits.
+> Angkor Wat => Hindu temple turned **Buddhist**
+~ Bhakti = Hindu movement of personal devotion to a god
+~ Majapahit = a sea-trading empire of Java
+? Bhakti and Sufism were alike in stressing | personal love of God | caste | priests' power | war :: Mystic.
+? Srivijaya's wealth came from | controlling the Strait of Malacca | wheat | silver mines | camels :: Tolls.
+! Vijayanagara was a Hindu state that | resisted Muslim sultanates | ruled China | was Buddhist | lay in Java :: South India.
+! The Khmer fed cities by | irrigation for rice | fishing only | trade in fur | maize :: Reservoirs.
+! Under the Delhi Sultanate most Indians remained | Hindu | Muslim | Buddhist | Christian :: Majority.
+#
+^ I can describe states in the Americas.
+. Cut off from the other continents, these states grew alone. | {"params":{}}
+- **Aztec (Mexica)**: Tenochtitlan, **tribute**, chinampas, sacrifice. **Inca**: **mit'a**, roads, quipu, terraces, bureaucracy. **Maya** city-states; **Cahokia**.
+- Different control: indirect vs. direct.
+- Without horses, iron or contact with other continents, these empires still fed millions. The Aztecs mostly took tribute and left local rulers in place; the Inca moved people, built roads and ruled directly. That contrast is a common exam question.
+> Labor tax => Inca **mit'a**
+~ mit'a = required labor for the Inca state
+~ chinampa = a farm plot built in a lake
+? The Aztecs ruled conquered peoples mostly by | tribute | direct governors everywhere | trade treaties | votes :: Resentment.
+? The Inca kept records with | quipu, knotted cords | paper | clay tablets | coins :: No writing.
+! Inca roads and storehouses show | strong central control | weak rule | trade by sea | feudalism :: Bureaucracy.
+! Chinampas let the Aztecs | farm on a lake | mine | sail | herd :: City food.
+! A shared feature of Aztec and Inca is | religion supporting rulers | horses | iron | alphabet :: Divine.
+#
+^ I can describe states in Africa.
+. See how East Africa meets the sea and West Africa meets the desert. | {"params":{},"layers":{"routes":true}}
+- **Mali** (gold, salt; Mansa Musa), **Great Zimbabwe** (gold to coast), **Ethiopia** (Christian), **Hausa** city-states, **Swahili** cities.
+- Islam among rulers, traders; mixed with local belief.
+- Trade explains much of African state building: Mali across the desert, Zimbabwe and the Swahili towns toward the Indian Ocean. Many rulers accepted Islam for its trade links while most farmers kept local beliefs and family-based government.
+> Swahili => **Bantu + Arabic**
+~ Swahili city-states = trading towns of the East African coast
+~ griot = a West African storyteller who keeps history
+? Great Zimbabwe grew rich from | gold and cattle | salt mines in the Sahara | silk | sugar :: Indian Ocean link.
+? Ethiopia stood out for being | Christian | Muslim | Buddhist | Hindu :: Lalibela.
+! Many African societies were organized by | kinship | written law codes only | caste | factories :: Chiefs.
+! Islam came to West Africa mainly by | trans-Saharan traders | Crusaders | sea from India | Mongols :: Camels.
+! The Swahili language shows | cultural blending through trade | conquest by China | isolation | Roman rule :: Mix.
+#
+^ I can describe medieval Europe.
+. Find Europe: small, divided, at the edge of the great routes. | {"params":{}}
+- **Feudalism, manorialism, serfs**; **Catholic Church** power; Crusades. Decentralized; England **Magna Carta**, France growing.
+- Three-field system; towns, guilds. **Black Death** later.
+- Jews, Muslims minorities; antisemitism.
+- In Europe power was split among many lords, and the Church was the one institution shared by all. Farming improvements and trade slowly raised towns, whose merchants later helped kings weaken the nobles.
+> Land for loyalty => **feudalism**
+~ feudalism = land given in return for military service
+~ serf = a peasant bound to the land
+? A lord's self-sufficient estate was a | manor | guild | parish | fief of the Pope :: Economy.
+? The Crusades' lasting effect was | more trade and contact with the East | Christian rule of Jerusalem | end of the Church | a new language :: Goods.
+! Compared with Song China, Europe in 1200 was | politically fragmented | more central | richer | more urban :: Many lords.
+! Magna Carta (1215) | limited the king | freed serfs | made a church | began a crusade :: Law.
+! The one institution across western Europe was | the Catholic Church | a single king | a parliament | a bank :: Unity.
+@ap AP World History Modern > Unit 2, Networks of exchange 1200 to 1450 | Roads of sand, sea and grass that joined Afro-Eurasia.
+#
+^ I can explain the Silk Roads.
+. Turn on the routes and trace the overland road from China west. | {"params":{"pace":60},"layers":{"routes":true}}
+- **Luxury**: silk, porcelain. **Caravanserai, credit, banking houses, flying money, bills of exchange**. Cities: **Samarkand, Kashgar**.
+- Demand raises production in China, Persia.
+- Most merchants did not cross the whole route; goods passed from hand to hand between cities a few weeks apart. Inns, credit and paper orders to pay lowered the risk, so the trade in luxury goods grew.
+> Inn for traders and animals => **caravanserai**
+~ caravanserai = a roadside inn for caravans
+~ bill of exchange = a written order to pay, so no coins are carried
+? Goods on the Silk Roads were mostly luxuries because | land transport was costly | silk was heavy | food was banned | kings ate them :: Weight.
+? Growing trade led China to | make more silk and porcelain | close shops | stop farming | invade Rome :: Demand.
+! Paper money and credit helped trade by | reducing need to carry coins | raising taxes | ending cities | banning theft :: Safe.
+! Samarkand grew rich as a | stop between China and the Mediterranean | port | mine | farm :: Location.
+! Besides goods, the routes spread | religions and disease | only silk | maize | steam engines :: Ideas.
+#
+^ I can explain the Mongol Empire.
+. Imagine one empire over most of this landmass. | {"params":{},"layers":{"routes":true}}
+- **Genghis 1206**: horse archers, terror, merit. **Khanates**: Golden Horde, Il-Khanate, Chagatai, **Yuan** (Kublai). **Pax Mongolica**: safe trade; tolerant.
+- Transfer: Greco-Islamic medicine, numerals, gunpowder, Uyghur script.
+- The Mongols killed great numbers while conquering, but afterward protected roads and merchants from China to Persia. Remember both sides: destruction first, then a century in which goods, skills and ideas moved farther and faster than before.
+> Marco Polo's trip => **Pax Mongolica**
+~ khanate = one of the parts of the Mongol Empire
+~ Pax Mongolica = peace and safe trade under the Mongols
+? The Mongols were generally tolerant of | different religions | rebels | cities that resisted | nobles :: Policy.
+? The Yuan dynasty ruled | China | Russia | Persia | India :: Kublai.
+! In Russia, Mongol rule helped the rise of | Moscow | Kiev | Paris | Vienna :: Tax collector.
+! The Mongols' largest effect on trade was to | connect Eurasia under safe rule | end it | tax it away | move it to sea :: Exchange.
+! Mongol military success rested on | mounted archers and discipline | navies | forts | elephants :: Speed.
+#
+^ I can explain Indian Ocean trade.
+. Watch how winds carry ships between Africa, India and China. | {"params":{"pace":90},"layers":{"routes":true}}
+- **Monsoons**; **lateen sail, dhow, junk, astrolabe, compass**. **Bulk** goods too: cotton, timber, spices.
+- **Diasporas**: Arabs in E. Africa, Chinese in SE Asia; **Gujarat, Swahili, Malacca**. **Zheng He 1405–33**.
+- Because the winds reversed twice a year, sailors could plan trips but had to wait in port for months. Those stays created mixed merchant communities, and through them Islam and other customs spread without conquest.
+> Wait months for wind => traders **settle and marry**
+~ monsoon = seasonal winds that reverse
+~ diaspora = a people living scattered from their homeland
+? Diaspora communities formed partly because sailors | waited for winds to change | feared home | were slaves | mined gold :: Season.
+? Zheng He's voyages showed | Ming wealth and power | Spanish skill | Mongol fear | Swahili rule :: Treasure ships.
+! Compared with Silk Road caravans, ships could carry | heavier, cheaper goods in bulk | only silk | less | only people :: Volume.
+! Malacca grew powerful through | taxes on ships in its strait | wheat | gold mines | war with Spain :: Choke point.
+! China stopped the voyages mainly since officials | saw them as costly and unneeded | ran out of wood | lost a war | became Muslim :: Turn inward.
+#
+^ I can explain trans-Saharan trade.
+. Trace a line across North Africa: camels made it a road. | {"params":{"pace":50},"layers":{"routes":true}}
+- The **camel saddle** let one animal carry heavy loads for days without water, and large **caravans** gave safety from raiders and thirst.
+- **Camel saddle, caravans**: **gold, salt**, enslaved people. **Mali**: **Mansa Musa's hajj 1324**, Timbuktu learning. Islam grows.
+- Camels made the desert crossable and gold made it worth crossing. Mali and later Songhai controlled the exchange points, taxed the trade, and used Islam to win trust, educated officials and links to distant rulers.
+> Gold floods Cairo => price **falls**
+~ caravan = a group traveling together for safety
+~ hajj = pilgrimage to Mecca
+? The key technology was the | camel saddle | compass | wheel | stirrup :: Load.
+? Mansa Musa's journey made Mali | famous for its wealth | poor and forgotten | Christian | a colony :: Maps.
+! Mali's rulers grew rich by | taxing the gold and salt trade | farming cotton | piracy | silver :: Control.
+! Timbuktu was known as a center of | Islamic learning | shipbuilding | silk | Buddhism :: Sankore.
+! Ibn Battuta's writing shows that | Muslim lands shared a wide culture | travel was impossible | Africa had no cities | all spoke Greek :: 75,000 miles.
+#
+^ I can explain effects of connection.
+. Germs ride the same routes as goods. | {"params":{"pace":70},"layers":{"routes":true}}
+- **Black Death** 1347+: ⅓ of Europe; labor scarce, wages up, serfdom weakens. **Crops**: bananas in Africa, citrus, Champa rice.
+- **Technology**: gunpowder, paper west. **Travelers**: Marco Polo, Ibn Battuta, Margery Kempe.
+- Cities rise and fall.
+- The same connections that carried paper, gunpowder and crops also carried plague. In much of Europe the survivors could demand better pay, while some states in Asia and the Middle East were weakened for generations.
+> Fewer workers => **higher wages**
+~ Black Death = bubonic plague of the 1300s
+~ cultural diffusion = spread of ideas and practices
+? The plague spread mainly along | trade routes | rivers of America | pilgrim roads only | walls :: Mongol link.
+? Bananas helped population growth in | sub-Saharan Africa | Europe | Peru | Japan :: Indonesia.
+! Gunpowder moved from China west through | Mongol contacts | Aztecs | Vikings | printing :: Transfer.
+! A long-term effect of the plague in western Europe was | weaker serfdom | stronger serfdom | end of cities | more people :: Bargain.
+! Which traveler was a Muslim scholar? | Ibn Battuta | Marco Polo | Margery Kempe | Columbus :: Morocco.
+@ap AP World History Modern > Unit 3, Land-based empires 1450 to 1750 | Empires built with guns, taxes and faith.
+#
+^ I can explain expansion with gunpowder.
+- **Ottoman** (1453 Constantinople, cannon), **Safavid** (Shi'a), **Mughal** (Babur, Panipat 1526), **Qing** (Manchu, 1644), **Russia** (Siberia, Cossacks), Songhai.
+- **Gunpowder empires**. Rivalry: Ottoman–Safavid (**Chaldiran 1514**).
+- Cannon broke old walls, but armies with guns were expensive, so only rulers who could collect steady taxes grew large. Religion often drew the line between rivals, as when the Sunni Ottomans fought the Shi'a Safavids.
+> Giant cannon breaks walls => **1453**
+~ gunpowder empire = a state that grew using cannons and muskets
+~ Janissary = an elite Ottoman soldier
+? Ottoman–Safavid conflict was both political and | religious: Sunni vs. Shi'a | racial | over silver | naval only :: Border.
+? The Qing were ruled by | Manchus | Han Chinese | Mongols | Japanese :: Outsiders.
+! Russia expanded east for | furs | spices | sugar | gold in Peru :: Siberia.
+! Babur founded the | Mughal Empire | Safavid | Ottoman | Ming :: 1526.
+! Gunpowder favored large states since cannon were | costly | light | rare in war | made of wood :: Central.
+#
+^ I can explain administration.
+- **Bureaucrats, soldiers**: **devshirme** (Christian boys → Janissaries), **samurai** salaried, exam (Qing), zamindars. **Divine right, art, buildings**: Versailles, Taj Mahal, Qing portraits.
+- **Tax**: **tax farming**, tribute, zamindar.
+- A ruler needed three things: people to run the state, money to pay them, and reasons to be obeyed. Match each example to one of these: devshirme staffed the state, tax farming paid for it, and palaces and mosques displayed its right to rule.
+> Palace to awe nobles => **Versailles**
+~ devshirme = taking Christian boys to serve the Ottoman state
+~ tax farming = private men collect taxes for the state
+? Rulers built huge monuments to | show power and legitimacy | house the poor | hide money | trade :: Glory.
+? The Tokugawa controlled lords by | making them spend time in Edo | killing all | elections | silver :: Alternate residence.
+! Zamindars in Mughal India were | tax collectors | priests | slaves | sailors :: Land.
+! Divine right means a king's power | comes from God | from voters | from trade | from nobles :: Absolute.
+! A problem with tax farming was | corruption and over-collecting | too little tax | too many clerks | no peasants :: Profit.
+#
+^ I can explain belief systems.
+- **Shared pattern**: rulers chose and enforced a faith to unite their people, and those who disagreed were taxed, exiled or fought.
+- **Protestant Reformation** (Luther 1517; Calvin) → **Counter-Reformation**, Jesuits, wars. **Sunni–Shi'a** split deepens. **Sikhism**: a new faith in Punjab (Guru Nanak), in a Hindu and Muslim setting. **Akbar**: tolerance.
+- Faith could divide or join. The Reformation split western Christianity and led to long wars, while the Mughal emperor Akbar tried to hold a diverse empire together through tolerance. Printing let new ideas travel faster than rulers could stop them.
+> Tax on non-Muslims ended => **Akbar**
+~ Reformation = the breakup of western Christianity after 1517
+~ Sikhism = a faith founded by Guru Nanak in Punjab
+? Luther's first protest was against | indulgences | printing | trade | Islam :: 95 Theses.
+? The Safavids forced their people to follow | Shi'a Islam | Sunni | Sikhism | Christianity :: Identity.
+! Aurangzeb, unlike Akbar, | brought back the tax on non-Muslims | was Hindu | freed all | lost Delhi first :: Jizya.
+! The Catholic answer to Protestants included | the Council of Trent and Jesuits | giving up Rome | banning monks | Islam :: Reform.
+! Luther's ideas spread fast through | printing | radio | armies only | silk routes :: Press.
+#
+^ I can compare empires.
+- **Same**: gunpowder, bureaucracy, taxes, monuments, religion for legitimacy. **Different**: treatment of minorities (**millet**; Akbar; Qing queue), succession, trade.
+- **Decline** later: weak rulers, costs, rivals.
+- Compare with evidence + why.
+- To earn full credit, compare the same feature in both empires and give a reason. For example, Ottoman and Mughal rulers both governed many non-Muslims, but later Mughal rulers dropped tolerance, which helped to provoke revolt.
+> Both Ottoman and Mughal => ruled many **non-Muslims**
+~ millet = a self-governing religious community under the Ottomans
+~ comparison = explaining likenesses and differences with reasons
+? The Qing forced Han men to | wear the queue hairstyle | become Muslim | leave China | serve as Janissaries :: Submission.
+? The best comparison thesis | makes a claim with a reason | lists dates | names one empire | asks a question :: Argue.
+! Ottoman minorities were organized in | millets | castes | guilds | manors :: Leaders.
+! Safavid power was limited compared with the Ottomans by | lack of a strong navy and smaller resources | no religion | no king | size of China :: Rival.
+! All these empires needed ___ to pay armies. | reliable taxes | colonies overseas | coal | voting :: Revenue.
+@ap AP World History Modern > Unit 4, Transoceanic interconnections 1450 to 1750 | Oceans become highways, with great profit and great suffering.
+#
+^ I can explain technology and exploration.
+. Turn on the routes and follow the first ocean voyages. | {"params":{"pace":70},"layers":{"routes":true}}
+- **Borrowed**: compass, astrolabe, lateen sail; **caravel, carrack, fluyt**. States sponsor: **Portugal** (Henry, da Gama), **Spain** (Columbus, Magellan); English, French, Dutch: northern routes.
+- Motives: spice, God, rivalry.
+- Europeans did not invent most of the tools; they combined ideas from China, India and the Islamic world and studied Atlantic winds. States paid for voyages because each hoped to pass its rivals and reach Asia's goods directly.
+> Around Africa to India 1498 => **da Gama**
+~ caravel = a small, quick ship used by the Portuguese
+~ astrolabe = a tool to find latitude from the stars
+? Portugal's early empire in Asia was mostly | trading posts | settler farms | mines | inland cities :: Forts.
+? Many European ship tools came from | Islamic and Asian sources | the Americas | Australia | nowhere else :: Diffusion.
+! Columbus sailed west hoping to reach | Asia | America | Africa | Russia :: Spices.
+! The Dutch fluyt was valued for | cheap cargo carrying | war | speed only | slaves only :: Trade.
+! The English and French searched for a | northwest passage | new faith | gold city in Asia | canal :: Asia.
+#
+^ I can explain the Columbian Exchange.
+. Follow crops and germs crossing here for the first time. | {"params":{"pace":100},"layers":{"routes":true}}
+- **Germs**: smallpox, measles: up to 90% of Natives. **Crops**: potatoes, maize, manioc → growth in Europe, Asia, **Africa**. **Animals**: horses, pigs, cattle.
+- **Cash crops**: sugar, tobacco by forced labor. Okra, rice by Africans.
+- Sort the exchange into diseases, food crops, animals and cash crops, and give an effect for each. American foods let populations grow in Europe, Africa and China, while disease in the Americas emptied land that plantations soon filled.
+> Sweet potato in China => **population** up
+~ cash crop = one grown to sell
+~ smallpox = the deadliest disease carried to the Americas
+? Population in Afro-Eurasia rose after 1500 partly due to | American food crops | silver | sugar | horses :: Calories.
+? Which moved from Afro-Eurasia to the Americas? | Cattle | Maize | Cacao | Potatoes :: Animals.
+! Manioc became a staple in | West Africa | Russia | Spain | Japan :: Drought-proof.
+! Native deaths from disease led colonists to seek | enslaved Africans | peace | machines | fewer crops :: Labor.
+! Sugar planting changed islands by | clearing forest and wearing out soil | adding trees | cooling air | feeding all :: Ecology.
+#
+^ I can explain maritime empires.
+. Silver, sugar and spices now cross every ocean. | {"params":{"pace":120},"layers":{"routes":true}}
+- **Mercantilism, joint-stock** (**VOC**, EIC), monopolies. **Silver** Potosí → Manila → China; price inflation. Atlantic system.
+- Asians resist or limit: **Tokugawa, Ming**. Africa: **Asante, Kongo** gain from trade.
+- Silver linked the world for the first time: mined by forced labor in Peru, it paid for Chinese goods. In Asia Europeans were often only one group of traders among many, while in the Americas they took land and rule.
+> Peru silver → China silk => **Manila galleons**
+~ Manila galleon = Spanish ships linking Mexico and the Philippines
+~ VOC = the Dutch East India Company
+? China's demand was mostly for | silver | sugar | guns | wool :: Taxes.
+? Joint-stock companies were useful as they | spread risk and raised large sums | were royal gifts | paid no tax | had no ships :: Capital.
+! Japan under the Tokugawa allowed limited trade with | the Dutch | Spain | Portugal | England only :: Nagasaki.
+! Mercantilists measured wealth by | gold and silver held | land area | people's health | votes :: Bullion.
+! Kongo's king first became Christian partly to | strengthen trade ties with Portugal | please Mali | fight Spain | end trade :: Afonso.
+#
+^ I can explain labor systems.
+. The thickest human traffic ran from Africa to the west. | {"params":{"pace":80},"layers":{"routes":true}}
+- **Chattel slavery**, **encomienda, hacienda**, **mit'a** (kept by Spain for Potosí), **indentured**. Older: serfdom, Indian Ocean slavery.
+- **Effects in Africa**: men taken, sex ratio, **polygyny**, states with guns.
+- 12.5 million shipped.
+- Plantations needed many workers and killed them quickly, so the trade in enslaved people kept growing. Compare systems by asking whether labor was for life, whether children inherited it, and whether the person was treated as property.
+> Inca labor tax used in mines => **mit'a** continues
+~ hacienda = a large Spanish estate
+~ chattel slavery = owning people as property for life
+? Chattel slavery in the Americas differed from many older forms as it was | race-based and inherited | short | paid | rare :: Property.
+? Most enslaved Africans were taken to | Brazil and the Caribbean | North America | Europe | India :: Sugar.
+! A demographic effect in West Africa was | more women than men | more men | no change | overcrowding :: Men taken.
+! Spain adapted the mit'a to supply | silver miners | sailors | priests | farmers in Spain :: Potosí.
+! Indentured servants differed from slaves in | being free after a set time | being paid well | being kings | race only :: Contract.
+#
+^ I can explain resistance and social change.
+. New societies formed on both shores. | {"params":{},"layers":{"routes":true}}
+- **Resistance**: **Pueblo Revolt, Maratha, Fronde, Cossack revolts, Metacom, Ana Nzinga, maroons** (Jamaica, Palmares).
+- **Hierarchies**: **casta**; Manchu over Han; Ottoman Jews from Spain; nobles weaken; Russian boyars.
+- **Syncretism**: Vodun, Virgin of Guadalupe.
+- People resisted by revolt, flight, blending of faiths and keeping their own customs. New empires also created new ranks, such as the casta system, and pushed older nobles down when rulers wanted more power for themselves.
+> Escaped slaves' free towns => **maroons**
+~ maroon = one who escaped slavery and lived in a free community
+~ syncretism = blending of beliefs
+? Queen Nzinga resisted | the Portuguese | the Dutch only | Spain | the Ottomans :: Angola.
+? The casta system ranked people by | ancestry | skill | age | faith only :: Birth.
+! Vodun blends | West African religion and Catholicism | Islam and Hinduism | Buddhism and Daoism | two European faiths :: Haiti.
+! Jews expelled from Spain in 1492 were welcomed by | the Ottomans | England | Portugal | Russia :: Skills.
+! Peter the Great reduced the power of the | boyars | serfs | samurai | Janissaries :: Nobles.
+@ap AP World History Modern > Unit 5, Revolutions 1750 to 1900 | New ideas and new machines remake states and lives.
+#
+^ I can explain the Enlightenment.
+- **Reason over tradition**: **Locke** (rights), **Montesquieu** (powers), **Rousseau** (general will), **Voltaire** (speech), **Smith** (free market), **Wollstonecraft** (women).
+- Led to revolutions, **abolition, suffrage**, end of serfdom.
+- Enlightenment writers asked whether kings, churches and customs could be justified by reason. Few of them demanded equality for women or enslaved people, but others soon used the same arguments to do so.
+> Government by consent => **Locke**
+~ social contract = people give power to a government to protect rights
+~ natural rights = life, liberty, property
+? Separation of powers came from | Montesquieu | Smith | Voltaire | Hobbes :: Branches.
+? Wollstonecraft argued for | women's education and rights | absolute kings | slavery | tariffs :: 1792.
+! Adam Smith opposed | mercantilism | markets | wages | trade :: Free trade.
+! The Enlightenment challenged rule based on | religion and birth | laws | reason | consent :: Tradition.
+! Abolitionists used the idea that | all people have natural rights | trade is good | kings know best | race sets rank :: Universal.
+#
+^ I can explain nationalism and revolutions.
+- **American 1776, French 1789, Haitian 1791–1804** (only successful slave revolt), **Latin American** (**Bolívar**, San Martín; creoles). Declarations; **Jamaica Letter**.
+- **Nationalism**: Italy, Germany unify; Balkans; Philippines (Rizal); Māori.
+- Causes: ideas, taxes, class.
+- The revolutions share a pattern: new ideas, money troubles and a group shut out of power. They differ in who gained: colonists with property in the United States, a broad public for a time in France, the enslaved in Haiti, and creole elites in Latin America.
+> Slaves free themselves => **Haiti, 1804**
+~ nationalism = loyalty to a people who share culture and want their own state
+~ creole = person of European descent born in the Americas
+? Latin American revolts were led mostly by | creoles | peninsulares | enslaved people | priests from Rome :: Excluded elite.
+? Toussaint Louverture led | Haiti | Mexico | Brazil | Peru :: 1790s.
+! After independence much of Latin America still had | strong class inequality | full equality | Spanish rule | no Church :: Elite.
+! Bismarck unified Germany through | war and diplomacy | votes only | the Pope | trade ban :: Blood and iron.
+! The French Revolution declared | rights of man and citizen | divine right | slavery's growth | empire for all :: 1789.
+#
+^ I can explain the Industrial Revolution.
+- **Why Britain**: coal, iron, rivers, colonies, capital, **enclosure** labor, laws. **Steam engine, spinning jenny, factory**. Spread: Belgium, U.S., Germany, **Russia (Trans-Siberian), Japan (Meiji)**, Egypt (Ali).
+- **Second**: steel, chemicals, electricity, oil.
+- India, Egypt textiles decline.
+- Britain had coal near water, colonies for cotton, money to invest, and farm workers without land. Other states copied the change in different ways: private business led in the United States, while the government led in Japan and Russia.
+> How did enclosure help industry? => Landless farmers became workers in **towns**
+~ enclosure = fencing common land into private farms
+~ Meiji Restoration = Japan's quick modernization after 1868
+? Meiji Japan industrialized largely | through state action | by British rule | without trade | by accident :: Top down.
+? Indian textile making declined because of | cheap British machine cloth | lack of cotton | drought | bans on wool :: Colonial.
+! A key mark of the second Industrial Revolution is | steel and electricity | wool | water wheels | canals :: Late 1800s.
+! Steam power's effect on factories was that they | could be away from rivers | needed wind | closed | shrank :: Coal.
+! Muhammad Ali tried to industrialize | Egypt | Persia | India | China :: Cotton.
+#
+^ I can explain economic change.
+- **Capitalism**; Smith; **transnational** firms (**HSBC, Unilever**); stock markets, limited liability. Consumer goods, higher standard for some.
+- **Marx**: class struggle, *Communist Manifesto* 1848.
+- Defenders of capitalism said free trade would raise wealth for all. Marx answered that owners grew rich by paying workers less than their work was worth. Most states ended up in between, keeping markets but adding rules and protections.
+> Owners of factories vs. workers => **bourgeoisie, proletariat**
+~ capitalism = private ownership and markets
+~ proletariat = industrial workers
+? Marx predicted that | workers would overthrow owners | kings would return | trade would end | farms would win :: Revolution.
+? HSBC, founded in Hong Kong, financed | trade in Asia | American railroads only | crusades | farms in France :: Global.
+! Limited liability encouraged people to | invest | save cash | farm | emigrate :: Less risk.
+! Laissez-faire supporters wanted government to | stay out of the economy | own factories | set wages | ban trade :: Hands off.
+! Which gained most early on from industry? | Factory owners | Child workers | Weavers at home | Serfs :: Capital.
+#
+^ I can explain society and reform.
+- **Problems**: slums, pollution, child labor. **Reforms**: **unions**, factory acts, vote, schools. **Women**: domestic ideal vs. work; **Seneca Falls**, suffrage. Classes: middle, working.
+- **Reform from above**: Tanzimat (Ottoman), **Self-Strengthening** (Qing), Meiji; opposition.
+- Reform came from below through unions and voters, and from above through rulers afraid of falling behind the West. Where reform was half-hearted, as in Qing China, conservatives blocked change; Japan changed its army, schools and laws together.
+> Western weapons, Chinese values => **Self-Strengthening**
+~ Tanzimat = Ottoman reforms of 1839–1876
+~ labor union = workers joined to bargain for pay and conditions
+? Self-Strengthening failed mainly since | conservatives resisted deep change | China had no coal | Japan helped | women led :: Limits.
+? Unions won over time | shorter hours and better pay | kings | colonies | free land :: Strikes.
+! The new middle class included | managers, doctors, shopkeepers | serfs | nobles | miners :: White collar.
+! Industrial cities at first had | poor sanitation and disease | clean air | wide parks | no jobs :: Cholera.
+! Compared with the Qing, Meiji reform was | faster and deeper | weaker | led by foreigners | ended by war :: Whole society.
+@ap AP World History Modern > Unit 6, Consequences of industrialization 1750 to 1900 | Machines at home, empires abroad, millions on the move.
+#
+^ I can explain reasons for imperialism.
+- **Economic** causes came with industry: factories needed cotton, rubber and metals, and owners wanted new buyers and places to invest.
+- **Raw materials, markets**; nationalism; **Social Darwinism, civilizing mission, White Man's Burden**, missionaries. Tools: **steamship, quinine, Maxim gun, telegraph**.
+- Separate the motives from the tools. Money, rivalry and racist ideas explain why states wanted empires; steamships, quinine and machine guns explain why they could take them so quickly after 1870.
+> Malaria drug opens Africa => **quinine**
+~ Social Darwinism = false idea that strong races should rule
+~ civilizing mission = claim of a duty to bring culture to others
+? Industrial states wanted colonies above all for | raw materials and markets | tourism | farmland for serfs | votes :: Economy.
+? *The White Man's Burden* was written by | Kipling | Marx | Darwin | Gandhi :: 1899.
+! Darwin's theory of nature was misused to | rank human groups | build ships | cure malaria | end slavery :: Pseudo-science.
+! The Maxim gun gave Europeans | huge military advantage | medicine | speed at sea | maps :: Machine gun.
+! Which is an ideological cause? | Belief in racial superiority | Need for rubber | Steamships | Quinine :: Idea.
+#
+^ I can explain state expansion.
+- **Berlin Conference 1884–85**: Africa split with no Africans. **Belgium → Congo Free State** (Leopold's cruelty). Britain **India Raj 1858**, Egypt; France Indochina, Algeria; **Japan, U.S., Russia** expand. Settler: Australia, NZ.
+- Company → state rule.
+- Ethiopia, Siam stay free.
+- By 1914 most of Africa.
+- Rule took different forms: direct government, control through local rulers, private companies, or settlers who took the land. Africans had no say at the Berlin Conference, and borders drawn there still cause trouble.
+> When did rule of India pass from the Company to the Crown? => After the **1857** rebellion
+~ Berlin Conference = meeting where Europeans divided Africa
+~ settler colony = one where many colonizers live
+? The Congo Free State was at first owned by | King Leopold II himself | Britain | France | a company of Africans :: Rubber.
+? The British Crown took direct control of India after | the 1857 rebellion | WWI | the Opium War | 1900 :: Sepoys.
+! Siam stayed independent partly as | a buffer between Britain and France | it had no trade | it was a colony of Japan | it was small :: Diplomacy.
+! Japan took over ___ by 1910. | Korea and Taiwan | India | Australia | Siberia :: Empire.
+! African borders drawn in Europe often | split or joined peoples without regard | followed languages | were asked for | were removed :: Later conflict.
+#
+^ I can explain Indigenous responses.
+- **1857 Rebellion**, **Túpac Amaru II**, **Zulu**, **Samory Touré**, **Yaa Asantewaa**, **Ghost Dance**, **Xhosa cattle killing**, **Mahdist Sudan**, **Boxer**, **Adwa 1896** (Ethiopia wins).
+- New states: Sokoto, Cherokee, Balkan.
+- Responses ranged from armed war to religious movements to making new states. Most failed against industrial weapons, but Ethiopia's victory at Adwa shows that unity and modern arms could succeed.
+> Ethiopia beats Italy => **Adwa**
+~ Boxer Rebellion = Chinese uprising against foreigners, 1899–1901
+~ Mahdi = a Sudanese religious leader who fought Egypt and Britain
+? The Xhosa Cattle Killing was | a prophecy-led response to colonial pressure | a British plan | a market | a festival :: 1857.
+? One trigger of the 1857 rebellion was | rifle cartridges greased with animal fat | salt tax | a vote | partition :: Faith.
+! The Ghost Dance took place among | Native Americans of the Plains | Zulus | Māori | Chinese :: 1890.
+! Ethiopia's win was helped by | modern weapons and unity | snow | British troops | disease alone :: Menelik.
+! These movements show that colonized people | actively resisted | accepted rule | did nothing | left :: Agency.
+#
+^ I can explain economic imperialism.
+- **Export economies** left local people buying food that they had once grown, so a bad harvest or a fall in world prices brought hardship.
+- **Opium Wars**: Britain → China; **unequal treaties**, Hong Kong, **spheres of influence**. Britain, U.S. in **Latin America**: railways, bananas; **export economies**: cotton (Egypt), rubber, palm oil, guano, copper.
+- A country could lose control of its economy without losing its flag. China was forced to open its ports, and many Latin American states depended on foreign loans, railways and the price of one or two exports.
+> Treaty of Nanjing 1842 => **ports open**
+~ sphere of influence = area where one foreign power has special trade rights
+~ export economy = one built on selling a few raw goods
+? Britain sold opium in China to | pay for tea without silver | cure pain | please Qing | end trade :: Balance.
+? A risk of depending on one export is | a price fall hurts all | too much food | no trade | high wages :: Vulnerable.
+! Egypt turned farmland over to | cotton | rice for home | tea | rubber :: Mills.
+! Economic imperialism in Argentina was mainly by | British investors | Spain | Japan | Russia :: Railways, beef.
+! After the Opium Wars foreigners in China had | extraterritorial rights | no rights | to leave | Qing jobs :: Own law.
+#
+^ I can explain migration.
+- **Why**: jobs, famine, pushed. **Free**: Irish, Italians to U.S., Argentina. **Coerced**: slavery (to 1888), **Chinese and Indian indentured**, convicts. Seasonal, return.
+- **Enclaves**: Chinatowns; Indians in Fiji, Caribbean, E. Africa. **Restrictions**: **Chinese Exclusion**, **White Australia**.
+- Women left behind take new roles.
+- Steamships made long moves cheap, while hunger, lost land and new jobs gave people reasons to go. As slavery ended, planters turned to contract workers from India and China, and receiving countries often answered with laws to keep Asians out.
+> Slavery ends in Caribbean => **Indian** indentured labor
+~ ethnic enclave = neighborhood where a migrant group keeps its culture
+~ indentured labor = work under a contract for years to pay passage
+? Convicts from Britain were sent to | Australia | Canada | India | Argentina :: Penal.
+? The White Australia policy | limited Asian immigration | welcomed all | freed convicts | sold land :: 1901.
+! Most migrants in this time were | men | women | children | elderly :: Work.
+! Indian merchants and workers settled in | East and southern Africa | Japan | Russia | Peru only :: Empire.
+! The Irish left in the 1840s mostly because of | potato famine | gold | war | plague :: Push.
+@ap AP World History Modern > Unit 7, Global conflict 1900 to the present | Two world wars and the horrors around them.
+#
+^ I can explain shifting power.
+- **Ottoman, Qing, Russian** empires fall: weak, reforms late, war. **1911 China** (Sun Yat-sen), **1917 Russia** (Bolsheviks, Lenin), **Mexican Revolution 1910** (land, Constitution 1917), Young Turks.
+- Land-based and sea-based order challenged.
+- Peasant and worker demands.
+- Old land empires fell because they changed too slowly, lost wars and could not meet the demands of peasants, workers and new middle classes. The revolutions in Mexico, China and Russia each promised land or bread as well as political change.
+> Peace, land, bread => **Bolsheviks**
+~ Bolsheviks = Lenin's communists who took power in 1917
+~ Mexican Revolution = fight for land and rights from 1910
+? The Qing dynasty ended in | 1911–12 | 1949 | 1842 | 1900 :: Republic.
+? Mexico's 1917 constitution promised | land reform and worker rights | monarchy | slavery | U.S. rule :: Article 27.
+! Russia's defeat by ___ in 1905 showed weakness. | Japan | Germany | China | Turkey :: Pacific.
+! The Young Turks wanted | a modern, Turkish-led state | sultan's full power | Arab rule | partition :: Nationalism.
+! A shared cause of these falls was | failure to modernize and meet demands | too much trade | plague | snow :: Internal + external.
+#
+^ I can explain World War I.
+- **MAIN**: militarism, alliances, imperialism, nationalism; **Sarajevo 1914**. **Trenches, machine guns, gas**; **total war**, propaganda; **colonial troops**.
+- 1917 U.S. in, Russia out. **Versailles 1919**: guilt, payments.
+- A local killing became a world war because alliances and war plans pulled in one state after another. Industrial weapons made attack nearly suicidal, so governments turned whole economies and empires toward the war.
+> India, Senegal soldiers => **colonial** troops
+~ total war = using all of a nation's people and resources
+~ propaganda = messages made to shape opinion
+? The spark of the war was | the killing of Archduke Franz Ferdinand | Pearl Harbor | Lusitania | invasion of Poland :: 1914.
+? Trench warfare led to | stalemate | quick victory | no deaths | naval peace :: Machine gun.
+! Colonized peoples who fought expected | more self-rule | new kings | land in France | nothing :: Disappointed.
+! The Treaty of Versailles blamed | Germany | Austria | Russia | Turkey :: Article 231.
+! Governments used propaganda to | keep up support and recruit | end war | teach math | lower taxes :: Home front.
+#
+^ I can explain the interwar years.
+- **Depression 1929**; government acts: New Deal, **fascist corporatism**, **Soviet Five-Year Plans** (famine Ukraine), Brazil, Mexico oil. **Mandates** in Middle East. **Anti-imperial**: **Gandhi**, INC, Kenya, Vietnam.
+- Japan: Manchuria 1931.
+- Peace left many people angry: Germans at the terms, Italians and Japanese at small gains, and colonized peoples at broken promises. The Depression then pushed voters toward leaders who promised order and national greatness.
+> Who ran former Ottoman lands after WWI? => Britain and France, as **mandates**
+~ mandate = territory run by a victor for the League of Nations
+~ Five-Year Plan = Soviet state goals for quick industry
+? Stalin's collective farms led to | famine | plenty | free markets | peace :: Holodomor.
+? Gandhi's Salt March protested | British salt tax and rule | Muslims | the League | Japan :: 1930.
+! In the Depression most governments | took a larger role in the economy | left it alone | ended money | joined unions :: Intervention.
+! The mandate system disappointed Arabs since they | had been promised independence | wanted Turkey | feared France only | were paid :: Broken.
+! Japan's invasion of Manchuria was mainly for | raw materials | religion | revenge on Russia | settlers' votes :: Resources.
+#
+^ I can explain World War II.
+- **Causes**: Versailles, Depression, fascism, **appeasement**, expansion. **1939 Poland**. Total war, **bombing of cities, atomic bombs**. Allies: Britain, USSR, U.S., China.
+- 60–80 million died. Ideology: fascism, communism, democracy.
+- Home fronts; women; repression.
+- UN 1945.
+- Compare the two wars: both were total wars, but in the second far more civilians died because of bombing, occupation and genocide. It ended with the use of atomic weapons and with Europe too weak to hold its colonies.
+> Munich 1938 => **appeasement**
+~ appeasement = giving in to demands to avoid war
+~ blitzkrieg = fast attack with tanks and planes
+? The turning point on the Eastern Front was | Stalingrad | Dunkirk | Midway | Verdun :: 1943.
+? The war in Asia began in | 1937 in China | 1941 | 1945 | 1929 :: Japan.
+! Fascism stresses | the nation over the individual and a strong leader | equality of classes | free elections | world peace :: Definition.
+! Firebombing and atomic bombs show | civilians as targets | precise war | less death | naval war :: Total war.
+! The war weakened | European colonial empires | the U.S. | the USSR's army forever | communism :: Independence next.
+#
+^ I can explain mass atrocities.
+- **Holocaust**: 6 million Jews; Roma, disabled and others. **Armenian genocide 1915**; **Holodomor**; **Nanjing**; **Cambodia** 1975–79; **Rwanda 1994**; Bosnia.
+- Steps: dehumanize, propaganda, state power, war, bystanders.
+- **UN Genocide Convention 1948**.
+- These crimes took planning by states and the silence or help of many ordinary people. Study the steps that led to each: naming an enemy, taking away rights, separating people and then killing. Accuracy and respect for victims matter here.
+> Radio calls people "cockroaches" => **dehumanizing**, Rwanda
+~ genocide = trying to destroy a people
+~ dehumanization = treating people as less than human
+? The Cambodian genocide was carried out by | the Khmer Rouge | Vietnam | Japan | the French :: Pol Pot.
+? In Rwanda most victims were | Tutsi | Hutu only | Belgian | Zulu :: 1994.
+! The Armenian genocide took place in the | Ottoman Empire | Russia | Balkans | Persia :: WWI.
+! What makes genocide different from other mass killing is | intent to destroy a group | number alone | weapons | war :: Law.
+! Early warning signs include | hate speech and stripping rights | elections | trade | schools :: Steps.
+@ap AP World History Modern > Unit 8, Cold War and decolonization | Two superpowers and dozens of new nations.
+#
+^ I can explain the rival superpowers.
+- **U.S.** (capitalist, democratic) vs. **USSR** (communist). **Truman Doctrine, Marshall Plan; NATO vs. Warsaw Pact**; arms and space race; **MAD**. Iron Curtain.
+- **Non-Aligned Movement**: Bandung 1955; **Sukarno, Nkrumah, Nehru, Tito**.
+- Both powers offered a model for how a modern country should be run and wanted others to follow it. Newly independent states often tried to take aid from both sides while avoiding the control of either.
+> Neither side => **Non-Aligned**
+~ Cold War = rivalry without direct war between superpowers
+~ Non-Aligned Movement = states that refused both blocs
+? NATO's Soviet answer was the | Warsaw Pact | EU | UN | OPEC :: 1955.
+? Mutually assured destruction meant | a nuclear war would kill both sides | treaty of trade | victory | spying :: Deter.
+! Ghana's Nkrumah tried to | avoid taking sides | join NATO | become Soviet | restore Britain :: Balance.
+! The Marshall Plan aimed to | rebuild Europe and block communism | punish Germany | free Asia | build Soviet industry :: Aid.
+! The Cuban Missile Crisis took place in | 1962 | 1945 | 1975 | 1989 :: 13 days.
+#
+^ I can explain proxy wars.
+- **Korea, Vietnam, Angola, Nicaragua, Afghanistan**. Superpowers back sides; local causes too.
+- Coups: Iran 1953, Chile 1973.
+- Weapons spread, long damage.
+- In each proxy war look for two layers: a local struggle over land, independence or power, and outside support that made it longer and deadlier. The superpowers avoided fighting each other directly because of nuclear weapons.
+> USSR + Cuba vs. U.S. + South Africa => **Angola**
+~ proxy war = a fight in which big powers support others
+~ Contras = U.S.-backed rebels in Nicaragua
+? The Korean War ended with | a divided Korea | unity | Soviet rule | Japan's return :: 1953.
+? Afghan fighters in the 1980s were armed by | the U.S. and allies | the USSR | China only | India :: Mujahideen.
+! Vietnam's war began as a struggle against | French colonial rule | China | Cambodia | Britain :: 1946.
+! Superpowers used proxies to | gain influence without nuclear war | spread faith | end trade | help the UN :: Limited.
+! A common result for the countries involved was | long instability | quick wealth | neutrality | new empires :: Damage.
+#
+^ I can explain the spread of communism.
+- **Cuba, Vietnam and Ethiopia** each joined land reform with one-party rule, and their leaders depended on Soviet or Chinese help.
+- **China 1949** (Mao): **Great Leap Forward** (famine), **Cultural Revolution**. Cuba 1959, Vietnam. **Land reform**: Iran's White Revolution, Kerala, Ethiopia's Mengistu.
+- Chinese communists won by promising land to peasants and fighting Japan. Mao's later campaigns ignored expert warnings and caused a vast famine. In other countries land reform was tried without a full communist revolution.
+> Backyard steel, communes => **Great Leap**
+~ Great Leap Forward = Mao's failed push for fast growth, 1958–62
+~ Cultural Revolution = Mao's 1966–76 campaign against *old* ideas
+? Mao differed from Marx by relying on | peasants | factory workers | merchants | nobles :: Rural.
+? The Great Leap Forward caused | tens of millions of deaths by famine | wealth | democracy | peace with USSR :: Communes.
+! The Red Guards were | students of the Cultural Revolution | Soviet troops | Qing soldiers | farmers of Cuba :: Attack old.
+! Communists won in China after | WWII and civil war with the Nationalists | an election | U.S. aid | the Boxer revolt :: 1949.
+! Land reform took land from | landlords to give to peasants | peasants for kings | cities | the Church only :: Redistribution.
+#
+^ I can explain independence movements.
+- **Negotiated**: **India 1947** (Gandhi, Nehru; **Partition**, Jinnah), **Ghana 1957**. **Armed**: **Algeria, Vietnam, Angola**. Israel 1948. Quebec, Biafra.
+- **State-led growth**: Nasser and Suez. Migration to former rulers.
+- Borders → conflict.
+- **South Africa**: Mandela, apartheid ends 1994. King; nonviolence.
+- Independence was more often peaceful where few settlers lived and more often violent where many did, as in Algeria. Borders drawn by empires, and sudden partition, led to new wars and millions of refugees.
+> India → India + Pakistan => **Partition**
+~ decolonization = colonies becoming independent
+~ apartheid = South Africa's system of racial separation
+? Algeria's independence came by | war with France | a vote in 1947 | UN gift | British help :: 1962.
+? Nasser took over the | Suez Canal | Panama Canal | Nile only | Red Sea :: 1956.
+! Partition in 1947 led to | mass migration and violence | calm | British return | one state :: 15 million.
+! Settler colonies often had violent struggles because settlers | refused to give up power | left early | were few | had no land :: Algeria.
+! Biafra tried to break away from | Nigeria | Ghana | Kenya | Congo :: 1967.
+#
+^ I can explain the end of the Cold War.
+- **Causes**: Soviet economy, **Afghanistan**, arms cost, **Gorbachev: glasnost, perestroika**, Solidarity, unrest. **1989, 1991**.
+- China: **Deng** markets, Tiananmen.
+- Economic decline, a costly arms race and the war in Afghanistan pushed Gorbachev to reform. Once people could speak and vote more freely, they used that freedom to leave. China took another road, opening markets but not politics.
+> Reform meant to save the USSR => **ended it**
+~ perestroika = Gorbachev's economic restructuring
+~ Solidarity = Polish trade union that won free elections
+? The Soviet war often called its *Vietnam* was in | Afghanistan | Hungary | Angola | Korea :: 1979–89.
+? Solidarity began in | Poland | Romania | East Germany | Ukraine :: Shipyard.
+! Deng Xiaoping kept one-party rule but opened | the economy | elections | the press | borders to all :: Markets.
+! Gorbachev did not send tanks in 1989, so | eastern European governments fell | USSR grew | war began | NATO ended :: Wall.
+! A long-term cause of Soviet collapse was | a weak economy | too many elections | trade with U.S. | gold loss :: Stagnation.
+@ap AP World History Modern > Unit 9, Globalization | A tightly linked world since 1900.
+#
+^ I can explain technology and disease.
+- **Radio, planes, internet, containers**; energy: oil, nuclear. **Green Revolution**; antibiotics, vaccines; birth control lowers fertility.
+- **Disease**: poverty (malaria, TB, cholera), epidemics (**1918 flu, HIV/AIDS, Ebola, COVID-19**), long life (heart, Alzheimer's).
+- New medicine and better crops let the world's population more than triple. Diseases of poverty continue where clean water and care are lacking, and fast travel can turn a local outbreak into a world problem in weeks.
+> Smallpox ends 1980 => **vaccination**
+~ Green Revolution = new seeds and chemicals that raised harvests
+~ pandemic = a disease spread across the world
+? Which is a disease linked to longer life? | Heart disease | Cholera | Malaria | Ebola :: Age.
+? Shipping containers made trade | cheaper and faster | rarer | local | slower :: Global.
+! The 1918 flu spread quickly due to | troop movement | the internet | planes | trade in silk :: WWI.
+! Birth control allowed women | more control over family and work | fewer rights | larger families | no school :: Fertility falls.
+! The Green Revolution's drawback was | chemical and water use, and cost | less food | no seeds | famine in India :: Inequality.
+#
+^ I can explain environmental change.
+- **Deforestation, desertification, pollution, water loss** (Aral Sea), **climate change**: greenhouse gases. **Greenpeace, Green Belt (Maathai)**, Kyoto, **Paris 2015**.
+- Rich vs. poor blame.
+- Environmental harm crosses borders, but the gains and losses are uneven: rich countries burned most of the fuel, while poor ones often suffer first. That is why world agreements are hard to reach and to enforce.
+> Trees planted by women in Kenya => **Green Belt**
+~ desertification = fertile land turning to desert
+~ Paris Agreement = 2015 pact to limit warming
+? The Aral Sea shrank because | rivers were diverted for cotton | of rain | tides | whales :: Soviet.
+? Wangari Maathai is known for | tree planting and rights | oil | space | cotton :: Nobel.
+! Nations disagree on climate action mostly over | who should pay and cut first | whether air exists | language | sport :: Fairness.
+! The main human cause of recent warming is | burning fossil fuels | nuclear tests | volcanoes | planting trees :: CO₂.
+! Which shows competition for resources? | Disputes over river water | Olympic games | Film exports | Language schools :: Scarcity.
+#
+^ I can explain economic change.
+- **Regional trade blocs** cut tariffs among members, and supply chains now spread the making of one product over many countries.
+- **Free market** turn: **Reagan, Thatcher, Deng, Pinochet**. **Knowledge economies** (Finland, Japan), **manufacturing to Asia, Latin America** (Vietnam, Mexico). **WTO, NAFTA, ASEAN, multinationals** (Nestlé, Nissan).
+- From the 1980s many governments sold state companies and lowered trade barriers. Factories moved to where wages were lower, so some countries grew quickly while older industrial regions lost work and small producers faced large rivals.
+> A phone is designed in the U.S. Where is it often assembled? => In **China** or elsewhere in Asia
+~ multinational corporation = a firm that works in many countries
+~ knowledge economy = one based on information and skill
+? Free market policies include | cutting tariffs and state control | five-year plans | closing ports | land seizure :: Liberalize.
+? The WTO works to | set trade rules and lower barriers | print money | keep peace | cure disease :: 1995.
+! Much manufacturing since 1970 moved to | Asia and Latin America | Britain | Scandinavia | Antarctica :: Lower wages.
+! ASEAN is a group of states in | Southeast Asia | Africa | Europe | South America :: Regional.
+! A knowledge economy depends most on | education and technology | coal | farmland | slaves :: Skill.
+#
+^ I can explain reform movements.
+- **Universal Declaration of Human Rights 1948**; **feminism**, votes, CEDAW; **civil rights** (U.S.), **anti-apartheid**, **caste reservation** (India), **liberation theology**, **Negritude**. Access to school, jobs.
+- Protest vs. inequality: fair trade; Zapatistas.
+- After 1945 the idea that rights belong to every person gave movements a shared language. Groups used it to fight racial laws, caste and limits on women, with protest at home and pressure from abroad working together.
+> Priests side with the poor => **liberation theology**
+~ human rights = rights all people have
+~ caste reservation = set-aside places for lower castes in India
+? The Universal Declaration was adopted by the | United Nations | EU | Vatican | USSR :: 1948.
+? Pressure on South Africa included | boycotts and sanctions | invasion | silence | partition :: 1980s.
+! Fair trade tries to | pay producers more justly | end trade | raise tariffs | ban coffee :: Response.
+! Women's share of school and work over the century | rose in most regions | fell | stayed | ended :: Uneven gains.
+! India's reservation policy helps | historically excluded castes | the British | the rich | tourists :: Access.
+#
+^ I can explain global culture and institutions.
+- **UN** 1945 (peace, health), World Bank, IMF. **Consumer & pop culture**: Hollywood, Bollywood, reggae, K-pop, World Cup, brands; social media.
+- **Resistance** to globalization: local, religious, economic; nationalism.
+- Culture flows many ways.
+- Culture now flows in many directions, not only from the West, and people mix global styles with local ones. Others push back, fearing the loss of language, faith, jobs or control over their own laws.
+> Bollywood fans in Nigeria => **non-Western** spread
+~ United Nations = body formed in 1945 to keep peace and cooperate
+~ popular culture = music, film, sport and fashion shared widely
+? The UN was created mainly to | prevent another world war | rule nations | run trade | spread English :: 1945.
+? Protests at trade summits often oppose | inequality and loss of local control | sports | peace | vaccines :: Critics.
+! Global culture is best described as | exchange in many directions | only American | unchanged | ended :: Mix.
+! The IMF mainly | lends to countries in money trouble | sends troops | runs films | sets borders :: Finance.
+! A nationalist reaction to globalization might be | leaving a trade union such as the EU | joining more | open borders | sharing money :: Brexit.

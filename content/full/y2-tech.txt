@@ -1,0 +1,601 @@
+@y2 Computer systems | See your program the way the machine does.
+#
+^ I can read machine representation.
+- **Two's complement**, sign extension, truncation; unsigned/signed traps in C. **IEEE 754** single: 1–8–23, bias 127; denormals, ∞, NaN; not associative. **Endian**; struct **alignment**, padding.
+- Shifts: logical/arithmetic. `sizeof`: char 1, int 4, pointer 8.
+- Bit tricks: `x & (x-1)` clears lowest 1; `x & -x` isolates.
+- Overflow of signed is undefined.
+> `(unsigned)-1 > 0` => **true**: 4,294,967,295
+~ padding = unused bytes added to line up fields
+~ little-endian = lowest byte stored first
+?n On a 64-bit machine, what is sizeof(struct { char c; int i; })? | 8 | bytes | 0 :: 1 + 3 + 4 = 8
+? `-1 < 0u` in C is | false | true | an error | random :: Converts to unsigned.
+!n What is the bias of an 8-bit exponent? | 127 |  | 0 :: 128 − 1 = 127
+! 0x12345678 on a little-endian machine has first byte | 0x78 | 0x12 | 0x56 | 0x34 :: Lowest first.
+! (3.14 + 1e20) − 1e20 gives | 0.0 | 3.14 | 1e20 | NaN :: Lost digits.
+#
+^ I can read assembly.
+- **x86-64**: `%rax` return; args `%rdi, %rsi, %rdx, %rcx, %r8, %r9`; `%rsp` stack. `mov, lea, add, cmp, jmp, call, ret`. Address **D(Rb, Ri, S)** = D + Rb + S·Ri.
+- **Loops, if** → jumps; switch → table. **Stack frame**: return address, saved registers, locals. **Buffer overflow**: canary, ASLR, NX.
+- `lea` for arithmetic.
+- Callee/caller saved.
+> `lea (%rdi,%rdi,4), %rax` => **5·x**
+~ stack frame = the stack area for one function call
+~ buffer overflow = writing past an array's end
+?n rb = 1000, ri = 3, scale 8, D = 16. What address? | 1040 |  | 0 :: 16 + 1000 + 8 × 3 = 1040
+? The first integer argument arrives in | %rdi | %rax | %rsp | %rcx :: Convention.
+! Overwriting a saved return address lets an attacker | redirect control | read the clock | free memory | speed code :: Smash.
+! A stack canary detects | overflow before return | leaks | deadlock | slow code :: Value changed.
+! `call` pushes onto the stack the | return address | first argument | frame size | flags :: Then jumps.
+#
+^ I can explain memory.
+- **Layout**: text, data, bss, **heap** ↑, libraries, **stack** ↓. **malloc/free**: leaks, use-after-free, double free; fragmentation; free lists, coalescing.
+- **Cache**: t–s–b bits; C = S × E × B; cold, conflict, capacity misses; blocking. **Virtual memory**: VPN→PPN, TLB, multi-level; protection; `mmap`, copy-on-write.
+- **Locality** in loops.
+- Valgrind.
+> 32 KB, 8-way, 64 B => **64 sets**
+~ heap = memory managed by malloc and free
+~ copy-on-write = sharing pages until one side writes
+?n A cache has 128 sets, 4 ways and 64-byte blocks. How many KB? | 32 | KB | 0 :: 128 × 4 × 64 ÷ 1024 = 32
+? Summing a matrix by columns in C is slow because of | poor spatial locality | overflow | recursion | the heap :: Row-major.
+! Using memory after freeing it is | undefined behavior | safe | a leak | a cache miss :: Bug.
+!n A 48-bit address with 4 KB pages: how many bits are the page number? | 36 |  | 0 :: 48 − 12 = 36
+! Two arrays mapping to the same sets cause ___ misses. | conflict | cold | capacity | no :: Associativity.
+#
+^ I can explain processes.
+- **Process** = program + state; own address space. `fork` (returns twice), `exec`, `wait`, zombies. **Context switch**. **Signals**; exceptions: interrupt, trap, fault, abort.
+- **Files**: descriptors, `dup2`, pipes. **Threads** share memory: races, **mutex**, semaphores, deadlock. Sockets.
+- `printf` buffer copied by fork.
+- Async-signal safety.
+> `fork(); fork();` => **4** processes
+~ fork = a call that copies the running process
+~ race condition = a result that depends on timing
+?n A program calls fork() three times in a row. How many processes at the end? | 8 |  | 0 :: 2 × 2 × 2 = 8
+? In the child, fork returns | 0 | 1 | its own PID | −1 :: Parent gets PID.
+! Two threads running `count++` without a lock may | lose updates | always work | crash the CPU | deadlock :: Load–add–store.
+! A finished child not waited for is a | zombie | daemon | thread | trap :: Reap.
+! The shell joins the programs `ls` and `wc` with a | pipe | signal | fork bomb | mutex :: fd.
+@y2 Databases | Store facts once, ask anything, lose nothing.
+#
+^ I can use the relational model.
+- **Relation** = set of tuples; schema; **keys**: super, candidate, primary, **foreign**; integrity. **Algebra**: σ select, π project, ⋈ join, ∪, −, ×, ρ, γ.
+- **ER design**: entities, relationships, cardinality, weak entities → tables (M:N needs its own).
+- NULL three-valued.
+- Set vs. bag.
+> Students M:N Courses => table **Enrolled(sid, cid, grade)**
+~ candidate key = a minimal set of columns that identifies a row
+~ join = combining rows of tables that match
+? π picks | columns | rows | tables | keys :: Project.
+? A foreign key must match | a key in another table or be NULL | any text | its own row | a number :: Reference.
+!n R has 5 rows and S has 4. How many rows has R × S? | 20 |  | 0 :: 5 × 4 = 20
+! `NULL = NULL` evaluates to | unknown | true | false | error :: Three-valued.
+! σ_{age>20}(π_{name}(R)) is wrong because | age was projected away | σ comes first always | names repeat | > is illegal :: Order.
+#
+^ I can write SQL.
+- `SELECT … FROM … JOIN … ON … WHERE … GROUP BY … HAVING … ORDER BY … LIMIT`. Logical order: FROM, WHERE, GROUP, HAVING, SELECT, ORDER.
+- **Joins**: inner, left/right/full, self. **Aggregates** skip NULL. **Subqueries**: `IN`, `EXISTS`, correlated; **CTE** `WITH`; **windows** `RANK() OVER (PARTITION BY …)`.
+- `INSERT, UPDATE, DELETE`; constraints; views; triggers.
+- Anti-join.
+> Customers without orders => `LEFT JOIN … WHERE o.id IS NULL`
+~ window function = an aggregate that keeps every row
+~ HAVING = a filter on groups
+? Departments with more than 5 staff: | GROUP BY dept HAVING COUNT(*) > 5 | WHERE COUNT(*) > 5 | ORDER BY 5 | LIMIT 5 :: After grouping.
+? `COUNT(col)` differs from `COUNT(*)` by | ignoring NULLs | counting distinct | being faster | counting tables :: NULL.
+! To keep all left rows even without a match use | LEFT JOIN | INNER JOIN | CROSS JOIN | UNION :: NULLs filled.
+! Top earner per department is easiest with | RANK() OVER (PARTITION BY dept ORDER BY pay DESC) | ORDER BY pay LIMIT 1 | WHERE MAX(pay) | DISTINCT dept :: Window.
+! `WHERE x = NULL` returns | no rows | NULL rows | all rows | an error always :: Use IS NULL.
+#
+^ I can normalize tables.
+- **Anomalies**: insert, update, delete. **FD** X → Y; closure X⁺; Armstrong. **1NF** atomic; **2NF** no partial; **3NF** no transitive (or prime); **BCNF** every determinant a superkey; 4NF.
+- **Decompose**: lossless (common attributes key of one), dependency preserving (3NF always; BCNF not).
+- **Denormalize** for speed knowingly.
+- Minimal cover.
+> R(sid, course, prof), prof → course => not **BCNF**
+~ functional dependency = X determines Y
+~ lossless decomposition = one whose join gives back exactly the original
+? Order(order, product, product_name): product → product_name breaks | 2NF | 1NF | nothing | 4NF only :: Partial.
+? With A → B and B → C, A⁺ = | ABC | AB | A | BC :: Closure.
+! emp → dept, dept → phone in one table breaks | 3NF | 1NF | 2NF | lossless join :: Transitive.
+! BCNF decomposition may lose | dependency preservation | rows | keys | data types :: Trade.
+! Storing each customer's address in every order causes ___ anomalies. | update | sort | index | view :: Copies.
+#
+^ I can explain transactions.
+- **ACID**. **Schedules**: conflict-serializable ⇔ acyclic precedence graph. **2PL** (strict): growing, shrinking; deadlock → detect, wait-die. **MVCC**.
+- **Isolation**: read uncommitted (dirty), committed (non-repeatable), repeatable (phantom), serializable. **Recovery**: **WAL**, ARIES: analysis, redo, undo; checkpoint.
+- **Indexes**: **B+ tree** (range), hash; clustered; query plans, join algorithms.
+- NoSQL, CAP.
+> Crash after commit but before page write => **redo** from log
+~ write-ahead logging = logging a change before writing it to disk
+~ serializable = having the same result as some one-at-a-time order
+? T1 reads data T2 wrote but has not committed: | dirty read | phantom | lost index | deadlock :: Uncommitted.
+? For `WHERE age BETWEEN 20 AND 30` the best index is a | B+ tree | hash | none | bitmap of names :: Range.
+! T1 holds A wants B; T2 holds B wants A: | deadlock | phantom | dirty read | cascade :: Cycle.
+! *Money leaves one account but not reaching the other* breaks | atomicity | durability | normal form | isolation only :: All or none.
+!n A B+ tree with fan-out 100 and 3 levels can index about how many keys? | 1000000 |  | 0 :: 100 × 100 × 100 = 1000000
+@y2 Software engineering | Build software with others, for years, without fear.
+#
+^ I can gather requirements.
+- **Functional** (what) vs. **non-functional** (how well: speed, security). **User stories** + acceptance (Given–When–Then); INVEST. Interviews, prototypes; **MoSCoW**.
+- **Process**: waterfall, **Agile/Scrum** (sprint, stand-up, review, retro), Kanban (WIP limits). Estimation: story points, velocity.
+- Cost of late change grows.
+- Traceability.
+> *Fast* → => *95% of searches answer in **under 300 ms***
+~ acceptance criteria = conditions that show a story is done
+~ velocity = work a team finishes per sprint
+? Which is non-functional? | Pages load in 1 s | Users can log in | Admin deletes posts | Cart shows total :: Quality.
+?n Backlog is 120 points and velocity 30 a sprint. How many sprints? | 4 |  | 0 :: 120 ÷ 30 = 4
+! The retrospective is for improving | the team's process | the product demo | code style only | salaries :: Learn.
+! Limiting work in progress is central to | Kanban | waterfall | UML | MoSCoW :: Flow.
+! Best time to find a misunderstanding: | before coding | after release | in testing | never :: Cheap.
+#
+^ I can use version control.
+- **Git**: working tree → staging → commit → push. **Branch, merge, rebase**, conflict. Small commits, clear messages. **Pull request**, review, protected main. `revert` vs. `reset`; `bisect`; `stash`; tags.
+- **Flows**: trunk-based, feature branches. **CI/CD**: build, test, lint, deploy. `.gitignore`; never commit secrets.
+- Never rebase shared history.
+- Semantic versions.
+> Bug appeared between v1 and v2 => `git bisect`: **binary search**
+~ merge conflict = two changes to the same lines
+~ continuous delivery = keeping code always ready to release
+? To undo a pushed commit safely use | git revert | git reset --hard | deleting .git | force push :: New commit.
+?n git bisect over 64 commits needs about how many tests? | 6 |  | 0 :: 5 + 1 = 6
+! A good commit message says | what and why | *fix* | the date | your name :: Context.
+! A password committed yesterday must be | rotated at once | deleted in a new commit only | ignored | encoded :: History keeps it.
+! Rebasing a branch others use | rewrites history and causes trouble | is safest | adds tests | signs tags :: Hashes.
+#
+^ I can test software.
+- **Pyramid**: unit, integration, E2E. **Black/white-box**; equivalence, boundary; branch coverage; **mutation**, property-based, fuzz. **Regression**, smoke, load, security, usability. **Test doubles**: stub, mock, fake.
+- **TDD**; flaky tests; determinism.
+- Static analysis, linters, types.
+- *Testing shows presence, not absence, of bugs* (Dijkstra).
+> `reverse(reverse(x)) == x` for random x => **property-based**
+~ mutation testing = changing code to see if tests notice
+~ stub = a fake that returns fixed answers
+? Statement coverage 100% but one `if` never false: missing | branch coverage | unit tests | lint | smoke :: Both ways.
+? A quick check that the build starts at all is a | smoke test | load test | fuzz test | unit test :: First.
+! Feeding random malformed input is | fuzzing | mocking | linting | TDD :: Crashes.
+!n For valid range 1–100, boundary testing picks 0, 1, 100 and what? | 101 |  | 0 :: 100 + 1 = 101
+! Many slow E2E tests and few unit tests form an | ice-cream cone, best avoided | ideal pyramid | mutation | CI :: Inverted.
+#
+^ I can use design patterns.
+- **SOLID, DRY, KISS, YAGNI**; coupling/cohesion. **Creational**: factory, builder, singleton (careful). **Structural**: adapter, decorator, facade, proxy. **Behavioral**: strategy, observer, command, state, iterator, template.
+- **Architecture**: layered, MVC, hexagonal, event-driven, **microservices** vs. monolith.
+- **Refactoring**, smells, **technical debt**.
+- Pattern only for a real problem.
+> Wrap old payment library to fit new interface => **Adapter**
+~ technical debt = future cost of quick choices
+~ facade = a simple front to a complex system
+? Undo/redo suits the ___ pattern. | Command | Singleton | Adapter | Proxy :: Action objects.
+? Adding milk, sugar, … to coffee at run time: | Decorator | Factory | Facade | State :: Wrap.
+! A class that must change for two different reasons breaks | single responsibility | Liskov | DRY only | YAGNI :: S.
+! *You aren't gonna need it* warns against | speculative features | tests | names | reviews :: YAGNI.
+! For a small new team, start usually with | a well-structured monolith | 40 microservices | no design | singletons :: Simple.
+@y2 Discrete structures | The mathematics under computer science.
+#
+^ I can reason about graphs.
+- Degree sum 2|E|; adjacency list/matrix; A^{k} counts walks. **Bipartite, planar** (V − E + F = 2; E ≤ 3V − 6), **coloring** χ; **matching** (Hall); connectivity; Euler/Hamilton. Isomorphism.
+- **BFS/DFS**, topological order of a DAG. Shortest paths.
+- K_n, C_n, K_{m,n}.
+- Ramsey R(3, 3) = 6.
+> K₅: E = 10 > 9 => **not planar**
+~ chromatic number = the fewest colors so neighbors differ
+~ DAG = a directed graph with no cycles
+?n How many edges has K₃,₄? | 12 |  | 0 :: 3 × 4 = 12
+? A cycle of odd length needs how many colors? | 3 | 2 | 1 | 4 :: Not bipartite.
+!n What is the most edges a simple planar graph on 10 vertices can have? | 24 |  | 0 :: 3 × 10 − 6 = 24
+! Course prerequisites are ordered by | topological sort | Euler circuit | matching | coloring :: DAG.
+! Exam scheduling with conflicts is | graph coloring | shortest path | matching | sorting :: Slots.
+#
+^ I can use trees.
+- n vertices, n − 1 edges; unique paths. **Rooted**: m-ary; full binary: leaves = internal + 1; height ≥ log₂ leaves. **Traversals**: pre, in, post, level. **BST**, heap.
+- **Spanning trees**: **Kruskal, Prim** (cut property). **Cayley** n^{n−2}. **Huffman** codes: prefix-free.
+- **Decision trees**: sorting needs log₂ n!.
+- Tries; expression trees.
+> Huffman: a .5, b .25, c .25 => **1.5** bits average
+~ spanning tree = a tree using all vertices of a graph
+~ prefix-free code = no codeword starts another
+?n A full binary tree has 15 internal nodes. How many leaves? | 16 |  | 0 :: 15 + 1 = 16
+? Inorder traversal of a BST gives | sorted order | reverse levels | root first | leaves only :: Left–root–right.
+!n How many labeled trees are on 4 vertices? | 16 |  | 0 :: 4 × 4 = 16
+! Kruskal's algorithm adds the cheapest edge that | makes no cycle | touches the tree | is longest | joins leaves :: Forest.
+!n Postorder of an expression is 3 4 + 5 ×. What is its value? | 35 |  | 0 :: (3 + 4) × 5 = 35
+#
+^ I can solve recurrences.
+- **Unroll, guess–induct, recursion tree**. **Linear**: characteristic roots: a_n = 5a_{n−1} − 6a_{n−2} → A2ⁿ + B3ⁿ; repeated: (A + Bn)rⁿ. **Master**: aT(n/b) + n^{d}: compare log_b a with d.
+- **Generating functions**; Fibonacci: φⁿ/√5. **Catalan** C(2n, n)/(n + 1).
+- Set up from combinatorics.
+- Hanoi.
+> T(n) = 3T(n/2) + n => **n^{1.585}**
+~ characteristic root = a number r with rⁿ solving the recurrence
+~ Catalan numbers = counts of balanced parentheses, among others
+? T(n) = 4T(n/2) + n² is | Θ(n² log n) | Θ(n²) | Θ(n³) | Θ(n) :: Tie.
+?n a₀ = 1, a_n = 2a_{n−1} + 1. What is a₄? | 31 |  | 0 :: 2 × 15 + 1 = 31
+!n How many ways are there to balance 3 pairs of parentheses? | 5 |  | 0 :: 20 ÷ 4 = 5
+! a_n = 4a_{n−1} − 4a_{n−2} has general solution | (A + Bn)2ⁿ | A2ⁿ + B4ⁿ | A4ⁿ | A + B2ⁿ :: Double root.
+!n Ways to climb 6 stairs taking 1 or 2 at a time? | 13 |  | 0 :: 8 + 5 = 13
+#
+^ I can use automata.
+- **DFA** (Q, Σ, δ, q₀, F), **NFA** (subset construction → ≤ 2ⁿ), **regular expressions**: all equal power. Closure: ∪, ∩, complement, concat, *. **Minimize**. **Pumping lemma**: aⁿbⁿ not regular.
+- **CFG/PDA**: aⁿbⁿ, balanced brackets; parse trees, ambiguity. **Turing machines**; halting.
+- **Chomsky hierarchy**.
+- Lexers, protocols.
+> Strings with even number of 1s => **2** states
+~ regular language = one accepted by a finite automaton
+~ pumping lemma = a property used to show a language is not regular
+? Which is not regular? | {aⁿbⁿ} | strings ending in 01 | (ab)* | even length strings :: Count.
+?n An NFA with 4 states gives a DFA with at most how many states? | 16 |  | 0 :: 2 × 2 × 2 × 2 = 16
+!n How many states has the smallest DFA for binary numbers divisible by 3? | 3 |  | 0 :: 1 + 1 + 1 = 3
+! `(0|1)*00` matches strings that | end in 00 | start with 00 | contain only 0 | have length 2 :: Suffix.
+! Balanced parentheses need at least a | pushdown automaton | DFA | NFA | regex :: Stack.
+@y2 Dynamics | Bodies in motion, from particles to machines.
+#
+^ I can use kinematics.
+. Break this motion into tangential and normal parts at each point. | {"params":{"speed":33},"layers":{"path":true,"velocity":true}}
+- **Rectilinear** v dv = a ds. **Coordinates**: x–y; **n–t**: a_t = v̇, a_n = v²/ρ; **polar**: a_r = r̈ − rθ̇², a_θ = rθ̈ + 2ṙθ̇. **Dependent**: rope length.
+- **Rigid plane**: v_B = v_A + ω × r; **instantaneous center**; a_B = a_A + α × r − ω²r. Rolling: v = ωr. **Coriolis** 2ω × v_rel.
+- Mechanisms: slider–crank.
+- Absolute vs. relative.
+> v 20 m/s, ρ 100 m, a_t 3 => a = √(9 + 16) = **5 m/s²**
+~ radius of curvature = the radius of the circle fitting the path at a point
+~ instantaneous center = the point of zero velocity at that moment
+?n v = 30 m/s on a curve with ρ = 150 m. What is the normal acceleration? | 6 | m/s² | 0 :: 30 × 30 ÷ 150 = 6
+? A wheel rolls without slipping at speed v. Its top moves at | 2v | v | 0 | v/2 :: IC at ground.
+!n One rope end holds a block on a movable pulley (2 strands). Pull 6 m of rope: how far does it rise? | 3 | m | 0 :: 6 ÷ 2 = 3
+!n v = 4s (m/s). What is the acceleration at s = 2 m? | 32 | m/s² | 0 :: 4 × 2 × 4 = 32
+! The term 2ṙθ̇ is the ___ acceleration. | Coriolis | centripetal | tangential | normal :: Sliding while turning.
+#
+^ I can use Newton's laws for bodies.
+. Gravity gives this body its curved path: ΣF = ma at every moment. | {"params":{"speed":29.8},"layers":{"gravity":true,"path":true}}
+- **FBD = kinetic diagram**. ΣF_n = mv²/ρ. **Rigid**: ΣF = ma_G; **ΣM_G = I_Gα**; fixed axis ΣM_O = I_Oα. I: rod mL²/12, disk ½mr²; parallel axis; k gyration.
+- **Rolling**: assume no slip, check f ≤ μN. Tipping while accelerating.
+- Conical pendulum, banked curve tan θ = v²/ρg.
+- D'Alembert.
+> A rope around a disk (mass m, radius r) is pulled with force F. Find α => Fr = ½mr²α, so α = **2F/(mr)**
+~ mass moment of inertia = resistance to angular acceleration
+~ radius of gyration = √(I/m)
+?n A 10 kg disk of radius 0.2 m has what I about its center? | 0.2 | kg·m² | 0 :: 0.5 × 10 × 0.04 = 0.2
+?n A torque of 6 N·m acts on I = 0.5 kg·m². What is α? | 12 | rad/s² | 0 :: 6 ÷ 0.5 = 12
+!n A 1,000 kg car crests a hill of ρ = 40 m at 10 m/s, g = 10. What is the normal force? | 7500 | N | 0 :: 1000 × (10 − 100 ÷ 40) = 7500
+! When a car brakes, load shifts to | the front wheels | the rear | neither | one side :: Moment about G.
+! If the friction needed for rolling exceeds μₛN the wheel | slips | stops | rolls faster | tips :: Check.
+#
+^ I can use work and energy.
+. Energy trades between fast and slow parts of the orbit. | {"params":{"speed":26},"layers":{"well":true,"path":true}}
+- **T₁ + ΣU = T₂**; T = ½mv_G² + ½I_Gω². Springs, gravity: V. Couples: Mθ. Friction in pure rolling does no work.
+- **Power** Fv = Mω; efficiency.
+- Best when position and speed are asked.
+- Systems: internal ideal joints cancel.
+> Rod length L falls from upright about its base => ω = **√(3g/L)**
+~ principle of work and energy = total work equals change in kinetic energy
+~ mechanical efficiency = output power over input power
+?n A spring of k = 500 N/m compressed 0.2 m launches a 0.8 kg block. What is its speed? | 5 | m/s | 0 :: 500 × 0.04 ÷ 0.8 ÷ 5 = 5
+?n A motor gives 20 N·m at 150 rad/s. What is its power in kW? | 3 | kW | 0 :: 20 × 150 ÷ 1000 = 3
+!n An 80% efficient hoist lifts 200 kg at 2 m/s (g = 10). What input power in kW? | 5 | kW | 0 :: 200 × 10 × 2 ÷ 0.8 ÷ 1000 = 5
+! A rolling cylinder's energy is split translation : rotation as | 2 : 1 | 1 : 1 | 1 : 2 | 3 : 1 :: ½ vs. ¼.
+! Work–energy does not directly give | time | speed | height | spring stretch :: Use impulse.
+#
+^ I can use impulse and momentum.
+. With no torque about the sun, angular momentum is fixed. | {"params":{"speed":34},"layers":{"areas":true,"path":true}}
+- **mv₁ + ∫F dt = mv₂**; angular H_O = I_Oω. **Impact**: **e** = separation/approach; oblique: tangential unchanged. e = 1 elastic, 0 plastic.
+- **Conservation** when no outside impulse. **Eccentric** impact: angular about fixed point. Center of percussion.
+- **Variable mass**: thrust = ṁu; jets on vanes.
+- Average force F = Δp/Δt.
+> Ball dropped 4 m, bounces 1 m => e = √(1/4) = **0.5**
+~ coefficient of restitution = relative speed after over before impact
+~ impulsive force = a very large force acting briefly
+?n A ball hits a wall at 10 m/s with e = 0.8. How fast does it rebound? | 8 | m/s | 0 :: 10 × 0.8 = 8
+?n A jet of 5 kg/s at 20 m/s stops on a plate. What force does it give? | 100 | N | 0 :: 5 × 20 = 100
+!n A ball with e = 0.9 falls from 10 m. How high is its first bounce? | 8.1 | m | 0 :: 0.9 × 0.9 × 10 = 8.1
+! In oblique smooth impact, the velocity along the surface is | unchanged | reversed | zero | halved :: No friction.
+!n A 2 kg blob at 6 m/s sticks at the end of a 1 m free rod pivoted at the other end (rod I = 1 kg·m²). What is ω? | 4 | rad/s | 0 :: 2 × 6 × 1 ÷ (1 + 2) = 4
+#
+^ I can analyze vibrations.
+. An orbit seen from the side is an undamped vibration. | {"params":{"speed":29.8},"layers":{"path":true}}
+- **mẍ + cẋ + kx = F₀ sin ωt**. ω_n = √(k/m); static δ: ω_n = √(g/δ). **ζ = c/(2√(km))**; ω_d = ω_n√(1 − ζ²); log decrement δ = 2πζ/√(1 − ζ²).
+- **Forced**: X/(F₀/k) = 1/√((1 − r²)² + (2ζr)²). **Isolation** r > √2. Rotating unbalance; critical speed.
+- Springs parallel add.
+- Energy method; tuned absorber.
+> δ 1 cm => ω_n = √(9.81/.01) = **31 rad/s**
+~ damping ratio = actual damping over critical damping
+~ transmissibility = share of force passed to the base
+?n m = 4 kg, k = 400 N/m, c = 16 N·s/m. What is ζ? | 0.2 |  | 0 :: 16 ÷ (2 × 40) = 0.2
+?n Undamped: r = ω/ω_n = 2. What is the size of the magnification factor? | 0.333 |  | 0.001 :: 1 ÷ (4 − 1) = 0.3333
+!n Two springs of 300 and 600 N/m are in series. What is k? | 200 | N/m | 0 :: 300 × 600 ÷ 900 = 200
+! To isolate a machine, choose mounts that are | soft, so ωₙ is well below ω | stiff | massless | tuned to ω :: r > √2.
+! ζ = 1 gives | the fastest return without overshoot | endless swing | resonance | slowest return :: Critical.
+@y2 Mechanics of materials | Will it stretch, twist, bend, buckle or break?
+#
+^ I can use stress and strain.
+- **σ = P/A; ε = δ/L; σ = Eε; δ = PL/AE**. **τ = V/A; γ; G = E/2(1 + ν)**; ν lateral. **Thermal** αΔT L; constrained σ = EαΔT.
+- **Curve**: proportional, yield (0.2%), ultimate, fracture; ductile/brittle; toughness. **Factor of safety**. Stress concentration K.
+- **Plane stress**: Mohr: σ_{1,2} = avg ± R; τ_max = R. **von Mises, Tresca**.
+- Indeterminate: compatibility.
+> σ_x 80, σ_y 0, τ 30 => 40 ± 50: **90, −10** MPa
+~ modulus of elasticity = stress over strain in the elastic range
+~ principal stress = the largest or smallest normal stress at a point
+?n 20 kN pulls a rod of 100 mm². What is the stress in MPa? | 200 | MPa | 0 :: 20000 ÷ 100 = 200
+?n That steel rod (E = 200,000 MPa) is 2,000 mm long. How much does it stretch? | 2 | mm | 0 :: 200 × 2000 ÷ 200000 = 2
+!n Steel (E = 200 GPa, α = 0.000012) is held fixed and warms 50°C. What stress in MPa? | 120 | MPa | 0 :: 200000 × 0.000012 × 50 = 120
+!n σ_x = 100, σ_y = 20, τ = 30 MPa. What is the maximum in-plane shear stress? | 50 | MPa | 0 :: (1600 + 900) ÷ 50 = 50
+! A brittle material fails with | little plastic strain | much necking | no stress | great stretch :: Glass.
+#
+^ I can analyze torsion.
+- Circular shafts: **τ = Tr/J; φ = TL/GJ**; J = πd⁴/32 (hollow D⁴ − d⁴). **P = Tω**. Zero at center, max at surface.
+- Brittle fails on **45°** helix; ductile flat.
+- **Thin tube** τ = T/(2tA_m). Gears: T ratio.
+- Hollow shafts save weight.
+> d doubled, same T => τ ÷ **8**, φ ÷ 16
+~ polar moment = J, a shape's resistance to twist
+~ angle of twist = how far one end turns relative to the other
+?n A shaft carries 10 kW at 100 rad/s. What is the torque? | 100 | N·m | 0 :: 10000 ÷ 100 = 100
+? Shear stress in a twisted round bar is greatest | at the surface | at the center | halfway | uniform :: ∝ r.
+!n Doubling both length and torque of a shaft multiplies its twist by what? | 4 |  | 0 :: 2 × 2 = 4
+! Chalk twisted to failure breaks along a | 45° helix | flat plane | straight lengthwise line | cone :: Tension.
+! Material near the center of a solid shaft carries | little of the torque | most | half | all :: Hollow.
+#
+^ I can analyze bending.
+- **σ = My/I**; neutral axis at centroid; S = I/c. I = bh³/12; parallel axis. **Shear** τ = VQ/It; rectangle 1.5V/A.
+- **V, M diagrams**. **Deflection** EIv'' = M: cantilever tip **PL³/3EI**, wL⁴/8EI; simple center **PL³/48EI**, 5wL⁴/384EI. Superposition.
+- Composite: transform n = E₂/E₁. Combined P/A ± My/I.
+- Deep beams efficient: I-shape.
+> Turn a 50×100 plank on edge => I × **4**
+~ neutral axis = the line in a beam with no bending stress
+~ section modulus = I/c, a shape's bending strength
+?n M = 6 kN·m, S = 60,000 mm³. What is the greatest bending stress in MPa? | 100 | MPa | 0 :: 6000000 ÷ 60000 = 100
+?n A beam 60 mm wide and 100 mm deep has what I in millions of mm⁴? | 5 |  | 0 :: 60 × 100 × 100 × 100 ÷ 12 ÷ 1000000 = 5
+!n Doubling a cantilever's length multiplies its tip deflection (same P) by what? | 8 |  | 0 :: 2 × 2 × 2 = 8
+! In a simple beam loaded downward, the bottom fibers are in | tension | compression | no stress | shear only :: Sag.
+!n V = 12 kN on a rectangular section of 6,000 mm². What is the maximum shear stress? | 3 | MPa | 0 :: 1.5 × 12000 ÷ 6000 = 3
+#
+^ I can analyze buckling.
+- **P_cr = π²EI/(KL)²**; K: pinned 1, fixed–free 2, fixed–pinned 0.7, fixed–fixed 0.5. Smallest I governs.
+- **Slenderness** KL/r; σ_cr = π²E/(KL/r)². Short: yield; medium: Johnson. Depends on **E, not strength**.
+- **Eccentric**: secant. Bracing halves L → ×4.
+- Lateral–torsional; local.
+> Fix both ends of a pinned column => **4×** the load
+~ slenderness ratio = effective length over radius of gyration
+~ effective length = the length between points of zero moment
+?n A pinned column holds 40 kN. What does it hold if its length is doubled? | 10 | kN | 0 :: 40 ÷ 4 = 10
+? Switching to stronger steel (same E) for a long column | does not raise its buckling load | doubles it | halves it | prevents buckling :: E.
+!n A fixed–free column compared to pinned–pinned carries what fraction? | 0.25 |  | 0 :: 1 ÷ (2 × 2) = 0.25
+! A rectangular column buckles about the axis with | least I | greatest I | no load | most area :: Weak.
+! A brace at mid-height of a pinned column raises the load | 4 times | 2 times | 8 times | not at all :: L/2.
+@y2 Thermodynamics | Energy, entropy and the limits of every engine.
+#
+^ I can find properties.
+. Warm and cool this substance and watch it cross phases. | {"params":{"temp":20,"space":70}}
+- **System** closed/open; state, process, cycle; intensive/extensive. **Phase**: saturated, compressed, superheated; **quality** x = m_g/m; v = v_f + x v_fg. P–v, T–s diagrams; critical point.
+- **Ideal gas** Pv = RT; Z. Δu = c_vΔT; Δh = c_pΔT; c_p − c_v = R; k.
+- **Tables**: find region first.
+- Zeroth law.
+> h_f 420, h_fg 2,260, x 0.5 => h = **1,550 kJ/kg**
+~ quality = the vapor share of a wet mixture by mass
+~ intensive property = one that does not depend on amount
+?n v_f = 0.001, v_g = 0.201 and x = 0.4. What is v? | 0.081 | m³/kg | 0 :: 0.001 + 0.4 × 0.2 = 0.081
+? If T > T_sat at the given pressure, the state is | superheated vapor | compressed liquid | wet mixture | solid :: Hot.
+!n Air (R = 0.287 kJ/kg·K) at 300 K and 100 kPa. What is v? | 0.861 | m³/kg | 0.0005 :: 0.287 × 300 ÷ 100 = 0.861
+! Which is extensive? | Total volume | Temperature | Pressure | Density :: Amount.
+! On a T–s diagram, area under a reversible path is | heat | work | pressure | quality :: ∫T ds.
+#
+^ I can use the first law.
+. Squeeze or heat the particles: work and heat both raise their energy. | {"params":{"temp":60,"space":55},"layers":{"lid":true}}
+- **Closed**: Q − W = ΔU. Boundary work ∫P dV; polytropic (P₂V₂ − P₁V₁)/(1 − n). **Open steady**: **q − w = Δh + ΔV²/2 + gΔz**. ṁ = ρAV.
+- **Devices**: turbine w = h₁ − h₂; compressor; **nozzle** V₂ = √(2Δh + V₁²); **throttle** h const; heat exchanger.
+- Transient filling: T₂ = kT_i.
+- Signs; kJ vs. J (1 kJ/kg = 1,000 m²/s²).
+> Steam h 3,200 → 2,400 at 5 kg/s => **4,000 kW**
+~ enthalpy = u + Pv, energy carried by flowing matter
+~ throttling = pressure drop with no work, enthalpy constant
+?n A piston expands at a constant 200 kPa from 0.1 to 0.4 m³. What work is done? | 60 | kJ | 0 :: 200 × (0.4 − 0.1) = 60
+?n A nozzle drops enthalpy by 45 kJ/kg from near rest. What is the exit speed? | 300 | m/s | 0 :: 2 × 45000 ÷ 300 = 300
+!n A closed tank receives 80 kJ of heat and 20 kJ of paddle work. What is ΔU? | 100 | kJ | 0 :: 80 + 20 = 100
+! Across a valve what stays the same? | Enthalpy | Pressure | Entropy | Volume :: Throttle.
+!n A compressor raises h from 300 to 480 kJ/kg at 2 kg/s. What power does it need? | 360 | kW | 0 :: 2 × (480 − 300) = 360
+#
+^ I can use the second law.
+. Mixed, spread-out particles never sort themselves again. | {"params":{"temp":80,"space":100}}
+- **Kelvin–Planck, Clausius**. **Carnot** η = 1 − T_L/T_H; COP_R = T_L/(T_H − T_L); COP_HP = COP_R + 1. **dS ≥ δQ/T**; S_gen ≥ 0.
+- **Δs** ideal gas = c_p ln(T₂/T₁) − R ln(P₂/P₁). **Isentropic** T₂/T₁ = (P₂/P₁)^{(k−1)/k}. **Isentropic efficiency** turbine = actual/ideal; compressor ideal/actual.
+- **Exergy**; lost work T₀S_gen.
+- Reversible: no friction, no ΔT.
+> 1,000 K → 300 K leak of 600 kJ => S_gen = 2 − 0.6 = **1.4 kJ/K**
+~ entropy generation = entropy made by irreversibility
+~ exergy = the most useful work possible in given surroundings
+?n A fridge holds 270 K in a 300 K room. What is the best COP? | 9 |  | 0 :: 270 ÷ (300 − 270) = 9
+?n A turbine's ideal work is 500 kJ/kg and actual 425. What is its isentropic efficiency? | 0.85 |  | 0 :: 425 ÷ 500 = 0.85
+!n An inventor claims 60% efficiency between 600 K and 300 K. What is the true limit in percent? | 50 | % | 0 :: (1 − 300 ÷ 600) × 100 = 50
+! S_gen < 0 for a process means it is | impossible | reversible | irreversible | isentropic :: Second law.
+!n An ideal compressor needs 160 kJ/kg and is 80% efficient. What is the real work? | 200 | kJ/kg | 0 :: 160 ÷ 0.8 = 200
+#
+^ I can analyze cycles.
+. Liquid to vapor and back: the heart of power plants and fridges. | {"params":{"temp":110,"space":80}}
+- **Rankine**: pump, boiler, turbine, condenser; superheat, reheat, regenerate. **Brayton** η = 1 − r_p^{−(k−1)/k}. **Otto** η = 1 − r^{1−k}; **Diesel**. Combined cycle ~60%.
+- **Refrigeration**: compressor, condenser, expansion valve, evaporator; COP = (h₁ − h₄)/(h₂ − h₁).
+- **Psychrometrics**; combustion.
+- Net work = area.
+> h₁ 240, h₂ 280, h₄ 100 => COP = 140/40 = **3.5**
+~ back-work ratio = compressor work over turbine work
+~ regeneration = using waste heat to preheat
+?n Turbine 900 kJ/kg, pump 10, heat added 2,966.7. What is Rankine efficiency in percent? | 30 | % | 0.01 :: (900 − 10) ÷ 2966.7 × 100 = 30.0
+? Raising an Otto engine's compression ratio is limited by | knock | cold | cost of air | pistons :: Self-ignite.
+!n A refrigerator with COP 4 uses 0.5 kW. How much heat does it remove? | 2 | kW | 0 :: 4 × 0.5 = 2
+! In a fridge heat is absorbed from food in the | evaporator | condenser | compressor | valve :: Boils cold.
+! Gas turbines have a large back-work ratio since | compressing gas takes much work | pumps are big | steam is wet | fuel is cold :: Vs. liquid pump.
+@y2 Circuit analysis | Systematic ways to solve any linear circuit.
+#
+^ I can use Kirchhoff's laws.
+. Voltage is a level; around any loop you return to the same level. | {"params":{"amp":0.4},"layers":{"rope":true}}
+- **KCL, KVL**; passive sign; p = vi. **Node voltage** (+ supernode), **mesh current** (+ supermesh). Dividers. **Dependent** sources. Δ–Y.
+- **Linearity, superposition** (kill sources: V short, I open).
+- Independent equations: n − 1 nodes, b − n + 1 meshes.
+- Check power sums to 0.
+> 12 V, 2 kΩ and 4 kΩ => **8 V** across 4 kΩ
+~ supernode = two nodes joined by a voltage source
+~ superposition = adding the effects of sources one at a time
+?n 10 mA enters 3 kΩ in parallel with 2 kΩ. What flows in the 2 kΩ? | 6 | mA | 0 :: 10 × 3 ÷ 5 = 6
+? In superposition a current source is turned off by making it | an open circuit | a short | a resistor | 1 A :: i = 0.
+!n A node has 2 A and 5 A entering and 4 A leaving on one branch. What leaves on the last? | 3 | A | 0 :: 2 + 5 − 4 = 3
+! Superposition does not apply directly to | power | voltage | current | node voltage :: Squared.
+!n A circuit has 5 nodes. How many node equations? | 4 |  | 0 :: 5 − 1 = 4
+#
+^ I can use Thévenin's theorem.
+. Any linear source looks, from outside, like one source and one resistance. | {"params":{"amp":0.3},"layers":{"rope":true}}
+- **V_th** open circuit; **R_th**: kill sources, or V_oc/I_sc; with dependent: test source. **Norton** I_N = V_th/R_th.
+- **Maximum power** R_L = R_th: **V_th²/4R_th**; efficiency 50%.
+- Source transformation.
+- Loading: measured voltage falls.
+> V_oc 20 V, I_sc 4 A => R_th **5 Ω**
+~ Thévenin equivalent = one voltage source with one series resistor
+~ short-circuit current = the current when output terminals are joined
+?n V_th = 12 V and R_th = 3 Ω. What is the greatest load power? | 12 | W | 0 :: 12 × 12 ÷ (4 × 3) = 12
+?n V_th = 10 V, R_th = 2 kΩ, load 8 kΩ. What is the load voltage? | 8 | V | 0 :: 10 × 8 ÷ (2 + 8) = 8
+!n What is the Norton current for V_th = 15 V and R_th = 5 Ω? | 3 | A | 0 :: 15 ÷ 5 = 3
+! To find R_th with a dependent source, use | a test source or V_oc/I_sc | just kill all sources | a guess | superposition only :: Keep it.
+! At maximum power transfer, efficiency is | 50% | 100% | 75% | 25% :: Equal R.
+#
+^ I can analyze transients.
+. Damp this oscillation in your mind: that is an RLC circuit switching on. | {"params":{"amp":0.5,"freq":1.5},"layers":{"rope":true}}
+- **v_C, i_L continuous**. First order: **x(t) = x(∞) + [x(0⁺) − x(∞)]e^{−t/τ}**; τ = RC, L/R. 5τ settled.
+- **RLC**: α = R/2L (series), 1/2RC (parallel); ω₀ = 1/√(LC). α > ω₀ over; = critical; < under, ω_d = √(ω₀² − α²).
+- DC steady: C open, L short.
+- Steps; pulses.
+> C 0 → 10 V, τ 2 ms: at 2 ms => **6.32 V**
+~ time constant = the time for a gap to shrink to 37%
+~ critically damped = settling fastest without ringing
+?n A capacitor goes from 2 V toward 12 V. What is it after one τ (e⁻¹ = 0.368)? | 8.32 | V | 0 :: 12 − 10 × 0.368 = 8.32
+? In DC steady state an inductor is | a short circuit | an open circuit | a source | a resistor :: di/dt = 0.
+!n A series RLC has α = 3 and ω₀ = 5. What is ω_d? | 4 | rad/s | 0 :: (25 − 9) ÷ 4 = 4
+! Opening a switch in series with a large inductor may cause | a spark | silence | a short | cooling :: Current must continue.
+!n R = 500 Ω and L = 1 H. What is τ in ms? | 2 | ms | 0 :: 1 ÷ 500 × 1000 = 2
+#
+^ I can analyze AC circuits.
+. Shift the second wave: that angle is the phase between voltage and current. | {"params":{"amp":0.4,"amp2":0.3,"phase":90},"layers":{"rope":true,"second":true}}
+- **Phasors**; **Z**: R, **jωL**, **1/(jωC)**. All DC methods hold. **ELI the ICE man**.
+- **Power**: P = V_rms I_rms cos θ; Q; S = P + jQ; **pf** correction with C. Max: Z_L = Z_th*.
+- **Resonance** ω₀ = 1/√(LC); Q = ω₀L/R; bandwidth ω₀/Q. **Filters**, Bode ±20 dB/dec. **Three-phase** V_L = √3V_φ. Transformers.
+- rms = peak/√2.
+> R 3, X_L 4 => Z = **5∠53°**, pf 0.6 lagging
+~ impedance = the complex ratio of voltage to current
+~ power factor = real power over apparent power
+?n R = 6 Ω, X_L = 12 Ω, X_C = 4 Ω in series. What is |Z|? | 10 | Ω | 0 :: (36 + 64) ÷ 10 = 10
+?n 120 V rms, 10 A rms, pf 0.8. What is the real power? | 960 | W | 0 :: 120 × 10 × 0.8 = 960
+!n ω₀ = 10,000 rad/s and Q = 50. What is the bandwidth? | 200 | rad/s | 0 :: 10000 ÷ 50 = 200
+! In a capacitor, current ___ voltage by 90°. | leads | lags | equals | opposes :: ICE.
+! Factories add capacitors to | improve power factor | raise frequency | lower voltage | store DC :: Motors lag.
+@y2 Materials science | Structure decides properties; processing decides structure.
+#
+^ I can describe structure.
+. Change lattice type and count neighbors: 6, 8 or 12. | {"params":{"type":1,"cells":2},"layers":{"atoms":true,"neighbors":true,"cell":true}}
+- **Bonds** → E, melting. **FCC** (4; 12; 0.74; a = 2√2R), **BCC** (2; 8; 0.68; 4R/√3), **HCP**. ρ = nA/(V_{c}N_A). **Miller** indices; slip planes FCC {111}⟨110⟩.
+- **Ceramics** (NaCl, silicates), **polymers** (crystallinity, T_g), glass. **XRD**: nλ = 2d sin θ.
+- Allotropes: iron BCC ↔ FCC 912°C.
+- Anisotropy.
+> d = a/√(h² + k² + l²): a 0.36, (200) => **0.18 nm**
+~ Miller indices = numbers naming a crystal plane
+~ atomic packing factor = share of the cell filled by atoms
+?n How many atoms belong to one BCC cell? | 2 |  | 0 :: 8 ÷ 8 + 1 = 2
+? FCC metals are usually ductile since they have | many close-packed slip systems | no bonds | few atoms | small grains :: 12.
+!n A cubic cell has a = 0.4 nm. What is d for the (200) plane? | 0.2 | nm | 0 :: 0.4 ÷ 2 = 0.2
+! A plane cutting x at 1, y at ½, parallel to z has indices | (120) | (210) | (110) | (112) :: Reciprocals.
+! Above its glass transition a polymer becomes | rubbery | brittle | a metal | a gas :: T_g.
+#
+^ I can explain defects.
+. Imagine one atom missing here: a vacancy lets others move. | {"params":{"type":2},"layers":{"atoms":true}}
+- **Point**: vacancy N_v = N e^{−Q/kT}; interstitial, substitutional (**Hume-Rothery**). **Line**: edge, screw; **Burgers**; motion = plastic flow. **Planar**: grain boundaries, twins.
+- **Diffusion**: **Fick** J = −D dC/dx; D = D₀e^{−Q/RT}; x ~ √(Dt); **carburizing** (erf).
+- Defects are useful: doping, strengthening.
+- Interstitial faster.
+> Same depth × 2 => time × **4**
+~ dislocation = a line defect whose motion lets metals deform
+~ vacancy = a missing atom
+?n Diffusion takes 2 h for 1 mm. How many hours for 3 mm at the same temperature? | 18 | h | 0 :: 2 × 9 = 18
+? Carbon in iron is a/an ___ solute. | interstitial | substitutional | vacancy | Frenkel :: Small.
+! Heating raises vacancies | exponentially | linearly | not at all | downward :: e^{−Q/kT}.
+! Metals bend at stresses far below theory because of | dislocations | vacancies only | oxygen | heat :: Move line by line.
+! Diffusion is fastest along | the surface | grain interiors | the lattice center | nowhere :: Loose.
+#
+^ I can read phase diagrams.
+. One arrangement or another wins at each temperature and composition. | {"params":{"type":1},"layers":{"cell":true}}
+- **Phase rule** F = C − P + 1 (fixed P). **Tie line** → compositions; **lever rule** → amounts. **Eutectic** L → α + β; eutectoid γ → α + Fe₃C (**0.76% C, 727°C**): **pearlite**. Steel vs. iron 2.14%.
+- **TTT**: pearlite, bainite, **martensite** (quench, BCT, hard) → **temper**. Hardenability (Jominy).
+- Precipitation: Al–Cu.
+- Hypo-: proeutectoid ferrite.
+> 40% B; α 20, L 60 => fraction L = 20/40 = **0.5**
+~ lever rule = finding phase amounts from distances on a tie line
+~ martensite = a hard phase from rapid cooling of steel
+?n Overall 30% B; α has 10% and β 90%. What fraction is β? | 0.25 |  | 0 :: (30 − 10) ÷ (90 − 10) = 0.25
+? Quenching steel then reheating gently is | tempering, for toughness | casting | annealing to pearlite | plating :: Less brittle.
+!n Two components, two phases at fixed pressure: what is F? | 1 |  | 0 :: 2 − 2 + 1 = 1
+! Slow cooling of 0.76% C steel gives | pearlite | martensite | pure ferrite | glass :: Layers.
+! At a eutectic point a liquid turns on cooling into | two solids at once | one solid | gas | another liquid :: Lowest melt.
+#
+^ I can explain mechanical properties.
+. Stack these planes and picture them sliding: that is yielding. | {"params":{"type":2,"plane":3},"layers":{"atoms":true}}
+- **Strengthening**: grain size **Hall–Petch** σ_y = σ₀ + k/√d; solid solution; **cold work** (%CW); precipitation. **Anneal**: recover, recrystallize, grow.
+- **Fracture**: K_IC = Yσ√(πa); ductile–brittle transition (Titanic). **Fatigue** S–N, endurance; Paris. **Creep** T > 0.4T_m; single crystals. Hardness.
+- **Composites**: E = V_{f}E_f + V_{m}E_m.
+- Corrosion.
+> 60% carbon fiber 230 GPa, epoxy 3 => **139 GPa** along fibers
+~ fracture toughness = resistance to crack growth
+~ creep = slow stretch under steady load at high temperature
+?n σ₀ = 100 MPa and k/√d = 80 MPa. Grain size falls to a quarter. What is the new yield strength? | 260 | MPa | 0 :: 100 + 80 × 2 = 260
+? Bending a paper clip back and forth makes it harder by | cold work | annealing | creep | alloying :: Dislocations tangle.
+!n V_f = 0.5, E_f = 70 and E_m = 4 GPa. What is E along the fibers? | 37 | GPa | 0 :: 0.5 × 70 + 0.5 × 4 = 37
+! Jet blades are single crystals to resist | creep | rust | light | weight :: No boundaries.
+! A crack 4 times longer lowers the failure stress to | half | a quarter | double | the same :: 1/√a.
+@y2 Fluid mechanics | Liquids and gases at rest and on the move.
+#
+^ I can use fluid statics.
+- **P = P₀ + ρgh**; gage/absolute; manometers; Pascal. **Force on plate** F = ρg h_c A; acts at y_cp = y_c + I/(y_{c}A). Curved: components.
+- **Buoyancy** = weight displaced; stability: metacenter. ρ, μ, ν; **τ = μ du/dy**; surface tension; capillary.
+- Rotating: z = ω²r²/2g.
+- Atmosphere.
+> Gate 2 × 3 m, top at surface => F = 9,810·1.5·6 = **88 kN**
+~ gage pressure = pressure above the atmosphere's
+~ viscosity = resistance to shearing flow
+?n What gage pressure is 10 m deep in water (ρg = 9.81 kN/m³)? | 98.1 | kPa | 0 :: 9.81 × 10 = 98.1
+?n A vertical gate 4 m wide holds water 2 m deep. What is the force, in kN? | 78.48 | kN | 0.01 :: 9.81 × 1 × 8 = 78.48
+!n A 0.5 m³ block floats with 60% under water. What is its mass? | 300 | kg | 0 :: 0.5 × 0.6 × 1000 = 300
+! The center of pressure on a vertical plate is ___ its centroid. | below | above | at | beside :: Pressure grows.
+!n A plate moves at 2 m/s over a 1 mm film with μ = 0.1. What is the shear stress? | 200 | Pa | 0 :: 0.1 × 2 ÷ 0.001 = 200
+#
+^ I can use Bernoulli's equation.
+- **Continuity** A₁V₁ = A₂V₂. **P + ½ρV² + ρgz = const**: steady, incompressible, inviscid, along a streamline. **Head** form + h_pump − h_turbine − h_loss.
+- **Torricelli** √(2gh); **Pitot** V = √(2ΔP/ρ); **Venturi**. Cavitation.
+- Lagrangian/Eulerian; material derivative.
+- Control volume RTT.
+> Pipe halves in diameter => V × **4**
+~ stagnation pressure = pressure where flow is brought to rest
+~ cavitation = vapor bubbles forming at low pressure
+?n Water leaves a hole 5 m below the surface (g = 10). How fast? | 10 | m/s | 0 :: 2 × 10 × 5 ÷ 10 = 10
+?n A Pitot tube in air (ρ = 1.2) reads 540 Pa. What is the speed? | 30 | m/s | 0 :: 2 × 540 ÷ 1.2 ÷ 30 = 30
+!n Flow is 0.02 m³/s in a pipe of area 0.005 m². What is V? | 4 | m/s | 0 :: 0.02 ÷ 0.005 = 4
+! Bernoulli fails when there is | strong friction | steady flow | water | a streamline :: Losses.
+! Where a pipe narrows, pressure | falls | rises | is constant | is zero :: Faster.
+#
+^ I can use the momentum equation.
+- **ΣF = Σ(ṁV)_out − Σ(ṁV)_in** for a control volume, include pressure forces, reactions. Bends, jets, vanes (relative V), rockets. Drag from wake. **Angular**: Euler turbine.
+- **Navier–Stokes**; Couette, Poiseuille. **Dimensional analysis**: Π; **Re, Fr, Ma, We**; similarity.
+- Draw CV wisely.
+- Vector!
+> Jet 10 kg/s, 30 m/s turned 90° => **300 N** each axis
+~ control volume = a fixed region used for bookkeeping flow
+~ Reynolds number = inertia over viscous forces
+?n A 20 kg/s jet at 15 m/s is turned back 180°. What force on the vane? | 600 | N | 0 :: 20 × (15 + 15) = 600
+?n V = 2 m/s, D = 0.05 m, ν = 0.000001 m²/s. What is Re? | 100000 |  | 0 :: 2 × 0.05 ÷ 0.000001 = 100000
+!n Five variables in 3 dimensions give how many Π groups? | 2 |  | 0 :: 5 − 3 = 2
+! Ship models are tested at equal ___ number. | Froude | Mach | Weber | Prandtl :: Waves.
+! Laminar pipe flow has a velocity profile that is | parabolic | flat | linear | zero :: Poiseuille.
+#
+^ I can analyze pipe flow and drag.
+- **Re < 2,300** laminar. **h_f = f(L/D)V²/2g**; f = **64/Re** laminar; **Moody** (ε/D) turbulent. Minor K V²/2g. ΔP laminar ∝ Q, 1/D⁴.
+- **Networks**: series add h; parallel same h. **Pumps**: curve × system; affinity Q ∝ N, h ∝ N²; NPSH.
+- **Boundary layer** δ ~ x/√Re; separation; **C_D, C_L** ½ρV²A. Golf dimples. Open channel: Manning.
+- Compressible: Mach.
+> Re 1,000 => f = **0.064**
+~ friction factor = a number for wall friction loss
+~ boundary layer = the thin slow layer next to a surface
+?n f = 0.02, L = 100 m, D = 0.2 m, V = 2 m/s, g = 10. What is the head loss? | 2 | m | 0 :: 0.02 × 500 × 4 ÷ 20 = 2
+?n Drag at 20 m/s is 300 N. What is it at 40 m/s (same C_D)? | 1200 | N | 0 :: 300 × 4 = 1200
+!n Pump speed rises 10%. By what factor does head rise? | 1.21 |  | 0 :: 1.1 × 1.1 = 1.21
+! Golf ball dimples cut drag by | making the layer turbulent so it separates later | adding weight | smoothing | cooling :: Small wake.
+! In fully rough flow f depends on | roughness only | Re only | temperature | both strongly :: Flat curves.

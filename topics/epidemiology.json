@@ -1,0 +1,315 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "epidemiology",
+ "title": "Epidemiology",
+ "subject": "Biology and health",
+ "grade": "university",
+ "level": "year-4",
+ "scene": "page",
+ "summary": "Measure disease, design studies, and judge whether a link is a cause.",
+ "standards": [
+  "Advanced undergraduate epidemiology"
+ ],
+ "chapters": [
+  {
+   "id": "measuring-disease",
+   "title": "Measuring disease",
+   "goal": "I can calculate and compare frequency measures.",
+   "activity": {},
+   "notes": [
+    "**Prevalence** = existing cases ÷ population. **Cumulative incidence** = new cases ÷ people at risk at the start. **Incidence rate** = new cases ÷ person-time.",
+    "In a steady state, prevalence ≈ **incidence rate × duration**.",
+    "A treatment that prolongs life without curing **raises** prevalence.",
+    "**Case fatality** = deaths ÷ cases. **Mortality rate** = deaths ÷ population.",
+    "**Age-standardize** before comparing populations."
+   ],
+   "example": {
+    "q": "200 people followed; 10 have it at the start; 19 of the rest get it. Cumulative incidence?",
+    "a": "19/190 = **10%**."
+   },
+   "words": [
+    [
+     "prevalence",
+     "the share of people who have a condition at a time"
+    ],
+    [
+     "person-time",
+     "the sum of the time each person was at risk"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "50 new cases arise in 10,000 person-years. What is the rate per 1,000 person-years?",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "50 ÷ 10000 × 1000 = 5"
+    },
+    {
+     "q": "A new drug keeps patients alive longer but does not cure. Prevalence…",
+     "options": [
+      "rises",
+      "falls",
+      "stays the same",
+      "becomes incidence"
+     ],
+     "why": "Longer duration means more existing cases."
+    }
+   ],
+   "test": [
+    {
+     "q": "Incidence is 4 per 1,000 per year and disease lasts 5 years. What is the approximate prevalence per 1,000?",
+     "number": 20.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "4 × 5 = 20"
+    },
+    {
+     "q": "400 cases and 12 deaths. What is the case fatality in percent?",
+     "number": 3.0,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "12 ÷ 400 × 100 = 3"
+    },
+    {
+     "q": "Florida has a higher crude death rate than Alaska mainly because",
+     "options": [
+      "its population is older",
+      "its care is worse",
+      "it is warmer",
+      "it counts better"
+     ],
+     "why": "Age-standardized rates are needed."
+    }
+   ]
+  },
+  {
+   "id": "study-designs",
+   "title": "Study designs",
+   "goal": "I can choose a design and its measure.",
+   "activity": {},
+   "notes": [
+    "**Cohort**: start with exposure, follow for disease. Gives incidence and **relative risk**. Good for rare exposures.",
+    "**Case–control**: start with disease, look back. Gives the **odds ratio**. Good for rare diseases; prone to recall bias.",
+    "**Cross-sectional**: one moment, gives prevalence; time order is unclear. **Ecological**: group data; beware the ecological fallacy.",
+    "**Randomized trial**: best for cause. Analyze by **intention to treat**."
+   ],
+   "example": {
+    "q": "A rare cancer, limited time. Which design?",
+    "a": "**Case–control**."
+   },
+   "words": [
+    [
+     "cohort study",
+     "following exposed and unexposed people over time"
+    ],
+    [
+     "intention to treat",
+     "analyzing people in the group they were assigned to"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which design suits a rare exposure, such as a factory chemical?",
+     "options": [
+      "Cohort",
+      "Case–control",
+      "Cross-sectional",
+      "Case report"
+     ],
+     "why": "Enroll people because they are exposed."
+    },
+    {
+     "q": "Which cannot directly give incidence?",
+     "options": [
+      "Case–control",
+      "Cohort",
+      "Randomized trial",
+      "Population registry"
+     ],
+     "why": "The investigator sets the number of cases."
+    }
+   ],
+   "test": [
+    {
+     "q": "Countries that eat more fat have more breast cancer. Concluding that women who eat more fat get it is",
+     "options": [
+      "the ecological fallacy",
+      "recall bias",
+      "lead-time bias",
+      "confounding by age only"
+     ],
+     "why": "Group data may not hold for individuals."
+    },
+    {
+     "q": "Why analyze by intention to treat?",
+     "options": [
+      "To keep the balance made by randomization",
+      "To drop those who quit",
+      "To raise power",
+      "To remove blinding"
+     ],
+     "why": "Dropping people brings back confounding."
+    },
+    {
+     "q": "Mothers of sick babies remember drug use better than other mothers. This is",
+     "options": [
+      "recall bias",
+      "selection bias",
+      "lead-time bias",
+      "confounding"
+     ],
+     "why": "Information differs by outcome."
+    }
+   ]
+  },
+  {
+   "id": "measures-of-association-and-screening",
+   "title": "Measures of association and screening",
+   "goal": "I can compute RR, OR, NNT and test accuracy.",
+   "activity": {},
+   "notes": [
+    "**RR** = risk in exposed ÷ risk in unexposed. **OR** = ad/bc. OR ≈ RR when disease is rare.",
+    "**Risk difference** = the subtraction; **NNT** = 1/|risk difference|.",
+    "**Sensitivity** = positives among the diseased. **Specificity** = negatives among the healthy.",
+    "**PPV** depends on **prevalence**: a rare disease gives many false positives.",
+    "Screening biases: **lead time** and **length**."
+   ],
+   "example": {
+    "q": "1,000 people, prevalence 1%, sensitivity 90%, specificity 90%. PPV?",
+    "a": "9/(9 + 99) = **8.3%**."
+   },
+   "words": [
+    [
+     "relative risk",
+     "the ratio of two risks"
+    ],
+    [
+     "positive predictive value",
+     "the chance of disease given a positive test"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Risk is 12% in smokers and 4% in others. What is the relative risk?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "12 ÷ 4 = 3"
+    },
+    {
+     "q": "A table has a = 30, b = 70, c = 10, d = 90. What is the odds ratio to 2 decimals?",
+     "number": 3.86,
+     "unit": "",
+     "tolerance": 0.01,
+     "why": "30 × 90 ÷ (70 × 10) = 3.86"
+    }
+   ],
+   "test": [
+    {
+     "q": "A drug cuts risk from 10% to 6%. What is the NNT?",
+     "number": 25.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "100 ÷ (10 − 6) = 25"
+    },
+    {
+     "q": "100 people have a disease and 85 test positive. What is the sensitivity in percent?",
+     "number": 85.0,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "85 ÷ 100 × 100 = 85"
+    },
+    {
+     "q": "A test is used in a population where the disease is rarer. Its PPV",
+     "options": [
+      "falls",
+      "rises",
+      "stays the same",
+      "becomes the sensitivity"
+     ],
+     "why": "More of the positives are false."
+    }
+   ]
+  },
+  {
+   "id": "bias-confounding-and-cause",
+   "title": "Bias, confounding and cause",
+   "goal": "I can judge whether an association is causal.",
+   "activity": {},
+   "notes": [
+    "A **confounder** is linked to the exposure, affects the outcome, and is **not on the causal path**. Control it by randomizing, restricting, matching, stratifying or modeling.",
+    "Do **not** adjust for a **mediator** or a **collider**.",
+    "**Effect modification**: the true effect differs between groups. Report it; do not adjust it away.",
+    "**Bradford Hill**: strength, consistency, temporality (the only essential one), dose–response, plausibility and others.",
+    "Epidemics: **R_0** and herd immunity threshold **1 − 1/R_0**."
+   ],
+   "example": {
+    "q": "R_0 = 4. Herd immunity threshold?",
+    "a": "1 − 1/4 = **75%**."
+   },
+   "words": [
+    [
+     "confounder",
+     "a common cause that distorts an association"
+    ],
+    [
+     "collider",
+     "a variable caused by both the exposure and the outcome"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Coffee drinkers get more lung cancer, but not after separating smokers from nonsmokers. Smoking is a",
+     "options": [
+      "confounder",
+      "mediator",
+      "collider",
+      "effect modifier"
+     ],
+     "why": "It is tied to coffee and causes cancer."
+    },
+    {
+     "q": "R₀ = 5. What percent must be immune for herd immunity?",
+     "number": 80.0,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "(1 − 1 ÷ 5) × 100 = 80"
+    }
+   ],
+   "test": [
+    {
+     "q": "Which Bradford Hill criterion is essential?",
+     "options": [
+      "Temporality",
+      "Strength",
+      "Specificity",
+      "Analogy"
+     ],
+     "why": "The cause must come first."
+    },
+    {
+     "q": "A vaccine works well in children but not in older adults. Age is an",
+     "options": [
+      "effect modifier",
+      "confounder",
+      "mediator",
+      "instrument"
+     ],
+     "why": "The effect itself differs by group."
+    },
+    {
+     "q": "Obesity raises blood pressure, which causes stroke. To find the total effect of obesity you should",
+     "options": [
+      "not adjust for blood pressure",
+      "adjust for blood pressure",
+      "match on stroke",
+      "exclude people with stroke"
+     ],
+     "why": "It is a mediator on the path."
+    }
+   ]
+  }
+ ]
+}

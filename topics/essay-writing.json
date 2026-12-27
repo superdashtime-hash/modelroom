@@ -1,0 +1,337 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "essay-writing",
+ "title": "Writing an essay",
+ "subject": "English",
+ "grade": "middle",
+ "level": "grade-6",
+ "scene": "page",
+ "summary": "Plan, build and polish an essay that makes a clear point.",
+ "standards": [
+  "CCSS W.6.1",
+  "CCSS W.6.2",
+  "CCSS W.6.5"
+ ],
+ "chapters": [
+  {
+   "id": "the-thesis",
+   "title": "The thesis",
+   "goal": "I can write a clear thesis statement.",
+   "activity": {},
+   "notes": [
+    "A **thesis** is one sentence that states your main point. It usually ends the introduction.",
+    "It must be something you can **support**, not just a fact or a topic.",
+    "Weak: \"This essay is about dogs.\" Strong: \"Schools should allow therapy dogs because they lower stress and help students focus.\"",
+    "The thesis hints at the order of your paragraphs."
+   ],
+   "example": {
+    "q": "Improve: \"Phones are interesting.\"",
+    "a": "Take a position and give reasons: **\"Phones should stay in lockers during class because they distract students and make cheating easier.\"**"
+   },
+   "words": [
+    [
+     "thesis",
+     "the sentence that states an essay's main point"
+    ],
+    [
+     "position",
+     "the side you take"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is the strongest thesis?",
+     "options": [
+      "School should start later because teens need more sleep.",
+      "This essay is about school.",
+      "School starts at 8.",
+      "Sleep is a thing people do."
+     ],
+     "why": "It takes a side and gives a reason."
+    },
+    {
+     "q": "Where does a thesis usually go?",
+     "options": [
+      "At the end of the introduction",
+      "In the last line of the essay",
+      "In the title only",
+      "In the middle of a body paragraph"
+     ],
+     "why": "It tells readers what is coming."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is wrong with \"Whales are mammals\" as an argument thesis?",
+     "options": [
+      "It is a fact nobody would argue with",
+      "It is too long",
+      "It uses a verb",
+      "It has no title"
+     ],
+     "why": "A thesis needs a point to support."
+    },
+    {
+     "q": "A thesis lists cost, then safety. What should the first body paragraph be about?",
+     "options": [
+      "Cost",
+      "Safety",
+      "The conclusion",
+      "A new topic"
+     ],
+     "why": "Follow the order you promised."
+    },
+    {
+     "q": "Which thesis is too broad?",
+     "options": [
+      "Technology has changed everything.",
+      "Tablets help sixth graders practice math.",
+      "City buses should be free for students.",
+      "Our library should open on Sundays."
+     ],
+     "why": "One essay cannot cover everything."
+    }
+   ]
+  },
+  {
+   "id": "body-paragraphs",
+   "title": "Body paragraphs",
+   "goal": "I can build a paragraph with evidence.",
+   "activity": {},
+   "notes": [
+    "Start with a **topic sentence** that supports the thesis.",
+    "Give **evidence**: facts, quotes, examples.",
+    "**Explain** how the evidence proves the point. This is what students most often forget.",
+    "End by linking back. One main idea per paragraph."
+   ],
+   "example": {
+    "q": "Evidence: \"Students who slept 9 hours scored higher.\" What should come next?",
+    "a": "An explanation: **\"This suggests that a later start could raise test scores.\"**"
+   },
+   "words": [
+    [
+     "topic sentence",
+     "the sentence that states a paragraph's main idea"
+    ],
+    [
+     "evidence",
+     "facts, quotes or examples that support a point"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What should follow a quote in a body paragraph?",
+     "options": [
+      "An explanation of what it shows",
+      "Another quote at once",
+      "The title",
+      "A new thesis"
+     ],
+     "why": "Readers need to see the link."
+    },
+    {
+     "q": "How many main ideas should a paragraph have?",
+     "options": [
+      "One",
+      "Three",
+      "As many as fit",
+      "None"
+     ],
+     "why": "A new idea starts a new paragraph."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which is the best evidence that recess helps learning?",
+     "options": [
+      "A study that found better focus after recess",
+      "My friend likes recess",
+      "Recess is fun",
+      "Everybody knows it"
+     ],
+     "why": "It is specific and can be checked."
+    },
+    {
+     "q": "Which sentence does not belong in a paragraph on saving water?",
+     "options": [
+      "My favorite color is blue.",
+      "Short showers save water.",
+      "Fixing leaks helps.",
+      "Lawns use a lot of water."
+     ],
+     "why": "It is off topic."
+    },
+    {
+     "q": "What is the job of a topic sentence?",
+     "options": [
+      "To state the paragraph's main idea",
+      "To end the essay",
+      "To list sources",
+      "To repeat the title"
+     ],
+     "why": "The rest of the paragraph supports it."
+    }
+   ]
+  },
+  {
+   "id": "introductions-conclusions-and-transitions",
+   "title": "Introductions, conclusions and transitions",
+   "goal": "I can open, close and link an essay.",
+   "activity": {},
+   "notes": [
+    "A good opening has a **hook** (a question, fact or short story), some background, then the thesis.",
+    "A **conclusion** restates the thesis in new words, and says why it matters. No new evidence.",
+    "**Transitions** show how ideas connect. Adding: *also, in addition*. Contrast: *however*. Cause: *therefore*. Example: *for instance*."
+   ],
+   "example": {
+    "q": "Link: \"Solar power is clean. It does not work at night.\"",
+    "a": "They contrast: **\"Solar power is clean. However, it does not work at night.\"**"
+   },
+   "words": [
+    [
+     "hook",
+     "an opening that grabs attention"
+    ],
+    [
+     "transition",
+     "a word or phrase that links ideas"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which transition shows contrast?",
+     "options": [
+      "However",
+      "Therefore",
+      "For example",
+      "In addition"
+     ],
+     "why": "It signals a difference."
+    },
+    {
+     "q": "What should a conclusion NOT do?",
+     "options": [
+      "Bring in new evidence",
+      "Restate the thesis",
+      "Say why it matters",
+      "Give a final thought"
+     ],
+     "why": "New evidence belongs in the body."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which is the best hook for an essay on ocean plastic?",
+     "options": [
+      "A garbage truck of plastic enters the sea every minute.",
+      "In this essay I will write about plastic.",
+      "Plastic is plastic.",
+      "The end."
+     ],
+     "why": "A striking fact pulls readers in."
+    },
+    {
+     "q": "Pick the transition: \"The bridge was unsafe. ___, the city closed it.\"",
+     "options": [
+      "Therefore",
+      "However",
+      "For example",
+      "Meanwhile"
+     ],
+     "why": "One caused the other."
+    },
+    {
+     "q": "What is the usual order of an introduction?",
+     "options": [
+      "Hook, background, thesis",
+      "Thesis, evidence, hook",
+      "Background, conclusion, hook",
+      "Evidence, thesis, sources"
+     ],
+     "why": "It narrows to the main point."
+    }
+   ]
+  },
+  {
+   "id": "revising-and-editing",
+   "title": "Revising and editing",
+   "goal": "I can improve a draft and give credit to sources.",
+   "activity": {},
+   "notes": [
+    "**Revise** first: ideas, order, support. **Edit** second: grammar, spelling, punctuation.",
+    "Use formal style. Avoid slang and \"I think\".",
+    "Vary sentence length. Cut words that add nothing.",
+    "**Plagiarism** is using someone's words or ideas without credit. Quote exactly, or **paraphrase** in your own words, and name the source both times."
+   ],
+   "example": {
+    "q": "Tighten: \"Due to the fact that it was raining, the game was canceled.\"",
+    "a": "**\"Because it was raining, the game was canceled.\"**"
+   },
+   "words": [
+    [
+     "revise",
+     "improve the ideas and order"
+    ],
+    [
+     "paraphrase",
+     "put someone's idea into your own words"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is revising, not editing?",
+     "options": [
+      "Moving a paragraph to a better place",
+      "Fixing a comma",
+      "Correcting spelling",
+      "Adding a capital letter"
+     ],
+     "why": "Revising changes ideas and order."
+    },
+    {
+     "q": "You paraphrase an idea from a website. Do you name the source?",
+     "options": [
+      "Yes, always",
+      "No, the words are yours",
+      "Only if it is long",
+      "Only for books"
+     ],
+     "why": "The idea still belongs to someone else."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which sentence suits a formal essay?",
+     "options": [
+      "Many students lack sleep.",
+      "Kids are super tired lol.",
+      "I think like, sleep is good.",
+      "You guys need sleep."
+     ],
+     "why": "It is clear and has no slang."
+    },
+    {
+     "q": "What is plagiarism?",
+     "options": [
+      "Using someone's work without credit",
+      "Using two sources",
+      "Writing a long essay",
+      "Disagreeing with a source"
+     ],
+     "why": "Always name the source."
+    },
+    {
+     "q": "What should you check first in a draft?",
+     "options": [
+      "Whether each paragraph supports the thesis",
+      "Commas",
+      "The font",
+      "Spelling"
+     ],
+     "why": "Fix big problems before small ones."
+    }
+   ]
+  }
+ ]
+}

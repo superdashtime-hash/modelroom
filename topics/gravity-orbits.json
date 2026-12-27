@@ -1,0 +1,728 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "gravity-orbits",
+ "title": "Gravity and orbits",
+ "subject": "Physics",
+ "grade": "high",
+ "level": "grade-11",
+ "scene": "orbit",
+ "summary": "Launch a planet and work out the laws that keep it in orbit.",
+ "standards": [
+  "NGSS HS-ESS1-4",
+  "HS-PS2-1",
+  "HS-PS2-4"
+ ],
+ "chapters": [
+  {
+   "id": "universal-gravitation",
+   "title": "Universal gravitation",
+   "goal": "I can use Newton's law of universal gravitation.",
+   "activity": {
+    "text": "Watch the pull arrow grow and shrink as the planet moves. Where is it longest?",
+    "camera": "tilt",
+    "set": {
+     "params": {
+      "speed": 33,
+      "mass": 1
+     },
+     "layers": {
+      "path": true,
+      "velocity": true,
+      "gravity": true,
+      "areas": false,
+      "well": true
+     },
+     "playing": true
+    }
+   },
+   "notes": [
+    "Every mass attracts every other: **F = GMm/r²**, with G = 6.67 × 10⁻¹¹ N·m²/kg².",
+    "r is measured **between centers**, not surfaces.",
+    "It is an **inverse-square law**: double r and the force falls to ¼; triple it and it falls to 1/9.",
+    "The forces on the two bodies are **equal and opposite** (Newton's third law). The lighter body accelerates more.",
+    "**Field strength**: g = GM/r². At Earth's surface g ≈ 9.8 m/s²."
+   ],
+   "example": {
+    "q": "Astronauts orbit 400 km above Earth (radius 6,400 km). Find g there.",
+    "a": "r goes from 6,400 to 6,800 km. g = 9.8 × (6400/6800)² = 9.8 × 0.886 = **8.7 m/s²**. They feel weightless because they are falling, not because gravity is gone."
+   },
+   "words": [
+    [
+     "inverse-square law",
+     "a quantity that falls with the square of distance"
+    ],
+    [
+     "gravitational field strength",
+     "force per kilogram at a point, GM/r²"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The distance between two masses triples. The force becomes…",
+     "options": [
+      "1/9 as large",
+      "1/3 as large",
+      "3 times larger",
+      "1/6 as large"
+     ],
+     "why": "1/3² = 1/9."
+    },
+    {
+     "q": "Earth pulls the Moon with force F. The Moon pulls Earth with…",
+     "options": [
+      "F",
+      "F/81",
+      "81F",
+      "zero"
+     ],
+     "why": "Newton's third law."
+    }
+   ],
+   "test": [
+    {
+     "q": "Both masses are doubled and the distance is doubled. The new force is how many times the old one?",
+     "number": 1.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × 2 ÷ 4 = 1."
+    },
+    {
+     "q": "Planet X has twice Earth's mass and twice its radius. What is g at its surface, in m/s²? Use 9.8.",
+     "number": 4.9,
+     "unit": "m/s²",
+     "tolerance": 0.05,
+     "why": "2/2² = ½ of 9.8."
+    },
+    {
+     "q": "Why do astronauts on the space station float?",
+     "options": [
+      "They and the station are in free fall together",
+      "There is no gravity there",
+      "The air holds them up",
+      "They are beyond Earth's field"
+     ],
+     "why": "g is still about 8.7 m/s²."
+    }
+   ],
+   "from": "orbit/throw"
+  },
+  {
+   "id": "falling-around",
+   "title": "Falling around",
+   "goal": "I can explain orbital motion with velocity and centripetal force.",
+   "activity": {
+    "text": "Look at the two arrows. The velocity points along the path, and gravity points at the star.",
+    "camera": "close",
+    "highlight": [
+     "velocity",
+     "gravity"
+    ],
+    "set": {
+     "params": {
+      "speed": 34,
+      "mass": 1
+     },
+     "layers": {
+      "velocity": true,
+      "gravity": true,
+      "areas": false
+     }
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "What would the planet do if the star suddenly vanished?",
+     "options": [
+      {
+       "text": "Fall straight down",
+       "feedback": "There is no “down” out here once the star has gone. What is left to pull it?"
+      },
+      {
+       "text": "Stop where it is",
+       "feedback": "Nothing is there to slow it. Look at the green arrow."
+      },
+      {
+       "text": "Leave in a straight line along the green arrow",
+       "feedback": "",
+       "correct": true
+      },
+      {
+       "text": "Keep circling",
+       "feedback": "Something has to keep bending the path. That was the star."
+      }
+     ],
+     "hints": [
+      "Take away the orange arrow. Which one is left?"
+     ],
+     "success": "Moving needs no push. Only turning does."
+    }
+   },
+   "notes": [
+    "An orbit is **free fall with sideways motion**. The planet keeps missing the star.",
+    "Velocity is **tangent** to the path. If gravity vanished, the planet would continue in a **straight line** (Newton's first law).",
+    "For a circle, acceleration points to the center: **a = v²/r**.",
+    "**Centripetal force** is not a new force. In an orbit it **is** gravity.",
+    "In a circular orbit speed is constant but velocity is not, because direction changes. Gravity does **no work** there."
+   ],
+   "example": {
+    "q": "A 1,000 kg satellite moves at 7,500 m/s in a circle of radius 7.0 × 10⁶ m. Find the net force.",
+    "a": "F = mv²/r = 1000 × (7500)² ÷ 7.0 × 10⁶ = **8.0 × 10³ N**, toward Earth."
+   },
+   "words": [
+    [
+     "centripetal force",
+     "the net force toward the center that keeps an object in a circle"
+    ],
+    [
+     "tangent",
+     "touching a curve at one point, along its direction there"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "In a circular orbit, acceleration points…",
+     "options": [
+      "toward the center",
+      "along the velocity",
+      "away from the center",
+      "nowhere; it is zero"
+     ],
+     "why": "Direction is changing toward the center."
+    },
+    {
+     "q": "What provides the centripetal force on a planet?",
+     "options": [
+      "Gravity",
+      "Its engine",
+      "Inertia",
+      "Air pressure"
+     ],
+     "why": "Centripetal is a role; gravity fills it."
+    }
+   ],
+   "test": [
+    {
+     "q": "An object moves in a circle of radius 4 m at 6 m/s. What is its acceleration?",
+     "number": 9.0,
+     "unit": "m/s²",
+     "tolerance": 0.0,
+     "why": "36 ÷ 4."
+    },
+    {
+     "q": "How much work does gravity do on a satellite in a circular orbit in one lap?",
+     "options": [
+      "Zero",
+      "mgh",
+      "GMm/r",
+      "½mv²"
+     ],
+     "why": "The force is always at right angles to the motion."
+    },
+    {
+     "q": "Speed doubles at the same radius. The centripetal force needed is…",
+     "options": [
+      "4 times larger",
+      "2 times larger",
+      "the same",
+      "half as large"
+     ],
+     "why": "F ∝ v²."
+    }
+   ],
+   "from": "orbit/fall"
+  },
+  {
+   "id": "circular-orbit-speed",
+   "title": "Circular orbit speed",
+   "goal": "I can derive and use v = √(GM/r).",
+   "activity": {
+    "text": "Balance the star's mass against the planet's speed until the path is a perfect circle.",
+    "camera": "top",
+    "highlight": [
+     "star"
+    ],
+    "set": {
+     "params": {
+      "speed": 36,
+      "mass": 1
+     },
+     "layers": {
+      "path": true,
+      "velocity": true,
+      "gravity": true,
+      "areas": false,
+      "well": false
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Adjust the star’s mass until the orbit becomes a circle.",
+     "goal": {
+      "all": [
+       {
+        "measure": "eccentricity",
+        "op": "<=",
+        "value": 0.02
+       },
+       {
+        "param": "speed",
+        "op": "between",
+        "value": [
+         35.5,
+         36.5
+        ]
+       }
+      ]
+     },
+     "watch": "eccentricity",
+     "hold": 0.6,
+     "hints": [
+      "The path is too stretched because the pull is too weak to bend it.",
+      "Give the star more mass and watch the eccentricity fall toward 0.",
+      "Try somewhere between 1.4 and 1.5 Suns."
+     ],
+     "success": "For every speed there is exactly one pull that bends the path into a circle."
+    }
+   },
+   "notes": [
+    "Set gravity equal to the centripetal force: GMm/r² = mv²/r, so **v = √(GM/r)**.",
+    "The satellite's own mass **cancels**. A bus and a bolt orbit at the same speed.",
+    "**Higher orbits are slower**.",
+    "Period: T = 2πr/v.",
+    "A **geostationary** satellite is above the equator with T = 24 h, at r ≈ 42,200 km."
+   ],
+   "example": {
+    "q": "Find the speed of a satellite at r = 7.0 × 10⁶ m. GM for Earth is 4.0 × 10¹⁴ m³/s².",
+    "a": "v = √(4.0 × 10¹⁴ ÷ 7.0 × 10⁶) = √(5.7 × 10⁷) = **7.6 × 10³ m/s**."
+   },
+   "words": [
+    [
+     "orbital speed",
+     "the speed for a circular orbit, √(GM/r)"
+    ],
+    [
+     "geostationary orbit",
+     "a 24-hour orbit that stays above one point on the equator"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Satellite A is in a higher circular orbit than B. A moves…",
+     "options": [
+      "slower",
+      "faster",
+      "at the same speed",
+      "only if it is heavier"
+     ],
+     "why": "v ∝ 1/√r."
+    },
+    {
+     "q": "A satellite's mass doubles. For the same circular orbit its speed must be…",
+     "options": [
+      "the same",
+      "doubled",
+      "halved",
+      "√2 times larger"
+     ],
+     "why": "Its mass cancels."
+    }
+   ],
+   "test": [
+    {
+     "q": "A satellite's orbital radius becomes 4 times larger. Its circular speed becomes what fraction of the old one?",
+     "number": 0.5,
+     "unit": "",
+     "tolerance": 0.001,
+     "why": "1/√4."
+    },
+    {
+     "q": "GM = 4.0 × 10¹⁴ m³/s² and r = 1.0 × 10⁷ m. What is the circular speed in m/s?",
+     "number": 6325.0,
+     "unit": "m/s",
+     "tolerance": 40.0,
+     "why": "√(4.0 × 10⁷) ≈ 6,325."
+    },
+    {
+     "q": "A star's mass is 4 times larger. At the same radius, the circular speed is…",
+     "options": [
+      "2 times larger",
+      "4 times larger",
+      "the same",
+      "16 times larger"
+     ],
+     "why": "v ∝ √M."
+    }
+   ],
+   "from": "orbit/circle"
+  },
+  {
+   "id": "kepler-s-first-and-second-laws",
+   "title": "Kepler's first and second laws",
+   "goal": "I can describe ellipses and equal areas.",
+   "activity": {
+    "text": "The colored slices all took the same time. Compare a short fat one with a long thin one.",
+    "camera": "slices",
+    "highlight": [
+     "areas"
+    ],
+    "set": {
+     "params": {
+      "speed": 36,
+      "mass": 1
+     },
+     "layers": {
+      "areas": true,
+      "velocity": true,
+      "gravity": false,
+      "well": false,
+      "path": true
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "How do the areas compare?",
+     "options": [
+      {
+       "text": "Slices near the star are bigger",
+       "feedback": "They are wider, but also much shorter."
+      },
+      {
+       "text": "Slices far from the star are bigger",
+       "feedback": "They are longer, but also much thinner."
+      },
+      {
+       "text": "They are all the same",
+       "feedback": "",
+       "correct": true
+      }
+     ],
+     "hints": [
+      "Click a slice to read its area."
+     ],
+     "success": "What a slice loses in length it gains in width. That is Kepler’s second law."
+    }
+   },
+   "notes": [
+    "**First law**: orbits are **ellipses** with the star at one **focus**, not the center.",
+    "**Eccentricity** e: 0 is a circle; between 0 and 1 is an ellipse.",
+    "**Perihelion** is the closest point, **aphelion** the farthest. The semi-major axis is a = (r_p + r_a)/2.",
+    "**Second law**: a line from star to planet sweeps **equal areas in equal times**, so planets move **fastest at perihelion**.",
+    "This follows from conservation of **angular momentum**: r_p v_p = r_a v_a."
+   ],
+   "example": {
+    "q": "A comet has r_p = 1 AU and v_p = 40 km/s. Find its speed at r_a = 5 AU.",
+    "a": "v_a = 1 × 40 ÷ 5 = **8 km/s**."
+   },
+   "words": [
+    [
+     "focus",
+     "one of the two fixed points that define an ellipse"
+    ],
+    [
+     "eccentricity",
+     "a measure of how stretched an ellipse is"
+    ],
+    [
+     "perihelion",
+     "the closest point to the Sun"
+    ],
+    [
+     "aphelion",
+     "the farthest point from the Sun"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Where is the star in an elliptical orbit?",
+     "options": [
+      "At one focus",
+      "At the center",
+      "At both foci",
+      "On the ellipse"
+     ],
+     "why": "The other focus is empty."
+    },
+    {
+     "q": "A planet moves fastest at…",
+     "options": [
+      "perihelion",
+      "aphelion",
+      "the end of the minor axis",
+      "the same speed everywhere"
+     ],
+     "why": "Close in, it must move faster to sweep equal area."
+    }
+   ],
+   "test": [
+    {
+     "q": "Perihelion is 2 AU and aphelion is 6 AU. What is the semi-major axis?",
+     "number": 4.0,
+     "unit": "AU",
+     "tolerance": 0.0,
+     "why": "The average of the two."
+    },
+    {
+     "q": "A planet moves at 30 km/s at 1.0 AU (perihelion). What is its speed at 1.5 AU (aphelion)?",
+     "number": 20.0,
+     "unit": "km/s",
+     "tolerance": 0.1,
+     "why": "30 × 1.0 ÷ 1.5."
+    },
+    {
+     "q": "Which quantity is conserved throughout an elliptical orbit?",
+     "options": [
+      "Angular momentum",
+      "Speed",
+      "Kinetic energy",
+      "Gravitational force"
+     ],
+     "why": "Gravity exerts no torque about the star."
+    }
+   ],
+   "from": "orbit/slices"
+  },
+  {
+   "id": "kepler-s-third-law",
+   "title": "Kepler's third law",
+   "goal": "I can relate orbital period and distance.",
+   "activity": {
+    "text": "Change only the launch speed. Every number moves except one.",
+    "camera": "side",
+    "set": {
+     "params": {
+      "speed": 33,
+      "mass": 1
+     },
+     "layers": {
+      "areas": false,
+      "well": true,
+      "path": true
+     }
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "Try three launch speeds and watch “T² ÷ a³”. What do you find?",
+     "options": [
+      {
+       "text": "It grows with the orbit",
+       "feedback": "Watch the number again while you move only the launch speed."
+      },
+      {
+       "text": "It stays the same until you change the star",
+       "feedback": "",
+       "correct": true
+      },
+      {
+       "text": "It changes with both",
+       "feedback": "Keep the mass still, then move only the speed."
+      }
+     ],
+     "hints": [
+      "Open the controls and move one slider at a time."
+     ],
+     "success": "You can weigh a star by timing anything that goes around it. That is how we know the Sun’s mass."
+    },
+    "formula": "T^{2} = (4π² / GM) · a^{3}"
+   },
+   "notes": [
+    "**Third law**: **T² ∝ a³**. For the Sun, in years and AU, **T² = a³**.",
+    "Newton's form: **T² = 4π²a³/(GM)**. It depends on the **star's** mass, not the planet's.",
+    "It works for any system with the same central body: moons of Jupiter, or satellites of Earth.",
+    "Rearranged, it lets us **weigh** stars and planets from an orbiting object."
+   ],
+   "example": {
+    "q": "Jupiter is 5.2 AU from the Sun. Find its period.",
+    "a": "T² = 5.2³ = 140.6, so T = **11.9 years**."
+   },
+   "words": [
+    [
+     "semi-major axis",
+     "half the longest diameter of an ellipse"
+    ],
+    [
+     "astronomical unit",
+     "the average Earth–Sun distance, about 1.5 × 10¹¹ m"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Kepler's third law says…",
+     "options": [
+      "T² ∝ a³",
+      "T ∝ a",
+      "T³ ∝ a²",
+      "T² ∝ a"
+     ],
+     "why": "Period squared, distance cubed."
+    },
+    {
+     "q": "A planet orbits the Sun at 4 AU. What is its period in years?",
+     "number": 8.0,
+     "unit": "years",
+     "tolerance": 0.0,
+     "why": "4³ = 64 and √64 = 8."
+    }
+   ],
+   "test": [
+    {
+     "q": "A planet has a period of 27 years around the Sun. How far away is it, in AU?",
+     "number": 9.0,
+     "unit": "AU",
+     "tolerance": 0.0,
+     "why": "27² = 729 and ∛729 = 9."
+    },
+    {
+     "q": "Two planets orbit the same star at the same distance, but one is 10 times heavier. Their periods are…",
+     "options": [
+      "the same",
+      "10 times different",
+      "√10 times different",
+      "100 times different"
+     ],
+     "why": "The planet's mass cancels."
+    },
+    {
+     "q": "A star has 4 times the Sun's mass. A planet orbits it at 1 AU. What is its period in years?",
+     "number": 0.5,
+     "unit": "years",
+     "tolerance": 0.001,
+     "why": "T² = a³/M = ¼."
+    }
+   ],
+   "from": "orbit/kepler"
+  },
+  {
+   "id": "energy-and-escape",
+   "title": "Energy and escape",
+   "goal": "I can use energy to find escape speed and compare orbits.",
+   "activity": {
+    "text": "Launch faster and faster. At some speed the path stops closing. The planet never comes back.",
+    "camera": "wide",
+    "highlight": [
+     "well"
+    ],
+    "set": {
+     "params": {
+      "speed": 38,
+      "mass": 1
+     },
+     "layers": {
+      "areas": false,
+      "well": true,
+      "velocity": true,
+      "gravity": true,
+      "path": true
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "With a star of 1 Sun, find the slowest launch that still escapes. Get within half a km/s.",
+     "goal": {
+      "all": [
+       {
+        "param": "mass",
+        "op": "between",
+        "value": [
+         0.99,
+         1.01
+        ]
+       },
+       {
+        "measure": "eccentricity",
+        "op": "between",
+        "value": [
+         1,
+         1.026
+        ]
+       }
+      ]
+     },
+     "watch": "eccentricity",
+     "hold": 0.6,
+     "hints": [
+      "When it escapes, “One lap” reads “never returns”.",
+      "The circle needed 29.8 km/s. The answer is about 1.4 times that."
+     ],
+     "success": "About 42.1 km/s, which is √2 times the circular speed. That ratio holds for every star."
+    },
+    "formula": "v_{escape} = √(2GM/r) = √2 · v_{circle}"
+   },
+   "notes": [
+    "**Gravitational potential energy**: U = −GMm/r. It is zero at infinity and negative closer in.",
+    "Total energy E = ½mv² − GMm/r is **conserved**.",
+    "**E < 0** is bound (circle or ellipse); **E = 0** just escapes (parabola); **E > 0** escapes with speed left (hyperbola).",
+    "**Escape speed**: v = √(2GM/r) = **√2 × circular speed**. From Earth's surface it is **11.2 km/s**.",
+    "In a circular orbit K = −E and U = 2E. To move to a higher orbit you must **add** energy, even though the final speed is lower."
+   ],
+   "example": {
+    "q": "At 1 AU, Earth's circular speed is 29.8 km/s. Find the escape speed from the Sun there.",
+    "a": "√2 × 29.8 = **42.1 km/s**."
+   },
+   "words": [
+    [
+     "escape speed",
+     "the minimum speed to leave without returning"
+    ],
+    [
+     "bound orbit",
+     "an orbit with negative total energy"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "An object launched at exactly escape speed has total energy…",
+     "options": [
+      "zero",
+      "negative",
+      "positive",
+      "infinite"
+     ],
+     "why": "Its kinetic energy just cancels its potential energy."
+    },
+    {
+     "q": "Escape speed is how many times the circular speed at the same radius?",
+     "options": [
+      "√2",
+      "2",
+      "½",
+      "4"
+     ],
+     "why": "√(2GM/r) ÷ √(GM/r)."
+    }
+   ],
+   "test": [
+    {
+     "q": "The circular speed at some radius is 10 km/s. What is the escape speed there?",
+     "number": 14.1,
+     "unit": "km/s",
+     "tolerance": 0.1,
+     "why": "10 × 1.414."
+    },
+    {
+     "q": "A satellite moves to a higher circular orbit. Its kinetic energy and total energy…",
+     "options": [
+      "decrease; increase",
+      "increase; increase",
+      "decrease; decrease",
+      "increase; decrease"
+     ],
+     "why": "It is slower, but less tightly bound."
+    },
+    {
+     "q": "A planet has the same radius as Earth and 4 times its mass. Its escape speed is about…",
+     "options": [
+      "22.4 km/s",
+      "11.2 km/s",
+      "44.8 km/s",
+      "5.6 km/s"
+     ],
+     "why": "v ∝ √M, so 2 × 11.2."
+    }
+   ],
+   "from": "orbit/escape"
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "special-relativity",
+ "title": "Special relativity and four-vectors",
+ "subject": "Physics",
+ "grade": "university",
+ "level": "year-4",
+ "scene": "page",
+ "summary": "From Einstein's two postulates to invariant mass and particle collisions.",
+ "standards": [
+  "Advanced undergraduate relativity"
+ ],
+ "chapters": [
+  {
+   "id": "postulates-and-time-dilation",
+   "title": "Postulates and time dilation",
+   "goal": "I can apply time dilation and length contraction.",
+   "activity": {},
+   "notes": [
+    "Postulates: the laws of physics are the same in all inertial frames; **c is the same for every inertial observer**.",
+    "**γ = 1/√(1 − β^{2})**, β = v/c.",
+    "**Time dilation**: Δt = γ Δτ, where τ is **proper time**, measured by one clock present at both events.",
+    "**Length contraction**: L = L_0/γ, only along the motion.",
+    "**Simultaneity is relative** for events at different places."
+   ],
+   "example": {
+    "q": "β = 0.6.",
+    "a": "γ = 1/√0.64 = **1.25**."
+   },
+   "words": [
+    [
+     "proper time",
+     "time between events on a clock present at both"
+    ],
+    [
+     "Lorentz factor",
+     "γ, which grows without limit as v nears c"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is γ for β = 0.8? Give 2 decimals.",
+     "number": 1.67,
+     "unit": "",
+     "tolerance": 0.01,
+     "why": "1 ÷ 0.6 = 1.67"
+    },
+    {
+     "q": "A clock flies past you. You measure its ticks as",
+     "options": [
+      "slower than yours",
+      "faster",
+      "the same",
+      "stopped"
+     ],
+     "why": "Moving clocks run slow by γ."
+    }
+   ],
+   "test": [
+    {
+     "q": "A 100 m ship moves at 0.6c. What length do you measure?",
+     "number": 80.0,
+     "unit": "m",
+     "tolerance": 0.0,
+     "why": "100 × 0.8 = 80"
+    },
+    {
+     "q": "A muon lives 2.2 μs at rest. With γ = 5, how long does it live in the lab?",
+     "number": 11.0,
+     "unit": "μs",
+     "tolerance": 0.0,
+     "why": "2.2 × 5 = 11"
+    },
+    {
+     "q": "Two events are simultaneous but 1 km apart in frame S. In a frame moving along that line they are",
+     "options": [
+      "not simultaneous",
+      "simultaneous",
+      "in the same place",
+      "reversed for every speed"
+     ],
+     "why": "Δt′ = −γvΔx/c²."
+    }
+   ]
+  },
+  {
+   "id": "lorentz-transformations-and-spacetime",
+   "title": "Lorentz transformations and spacetime",
+   "goal": "I can transform events and use the interval.",
+   "activity": {},
+   "notes": [
+    "x′ = γ(x − vt), t′ = γ(t − vx/c^{2}), y′ = y, z′ = z.",
+    "**Interval**: s^{2} = c^{2}Δt^{2} − Δx^{2} is the same in every frame. **Timelike** (s^{2} > 0) can be causal; **spacelike** (s^{2} < 0) cannot; **lightlike** = 0.",
+    "**Velocity addition**: u = (u′ + v)/(1 + u′v/c^{2}). It never exceeds c.",
+    "**Rapidity** φ = artanh β adds simply along a line."
+   ],
+   "example": {
+    "q": "0.5c + 0.5c",
+    "a": "1.0/1.25 = **0.8c**."
+   },
+   "words": [
+    [
+     "invariant interval",
+     "the spacetime separation all observers agree on"
+    ],
+    [
+     "spacelike",
+     "separated so that no signal can link the events"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A ship at 0.6c fires a probe forward at 0.6c. What is the probe's speed, in units of c?",
+     "number": 0.882,
+     "unit": "c",
+     "tolerance": 0.001,
+     "why": "1.2 ÷ 1.36 = 0.882"
+    },
+    {
+     "q": "Δt = 5 s and Δx = 3 light-seconds. The interval is",
+     "options": [
+      "timelike",
+      "spacelike",
+      "lightlike",
+      "undefined"
+     ],
+     "why": "25 − 9 > 0."
+    }
+   ],
+   "test": [
+    {
+     "q": "Two events are 5 s and 3 light-seconds apart. What is the proper time between them?",
+     "number": 4.0,
+     "unit": "s",
+     "tolerance": 0.0,
+     "why": "√(25 − 9) is √16."
+    },
+    {
+     "q": "Two events are spacelike separated. Then",
+     "options": [
+      "their time order depends on the frame",
+      "one causes the other",
+      "they occur at the same place in some frame",
+      "light can join them"
+     ],
+     "why": "No cause can link them."
+    },
+    {
+     "q": "A light beam is sent forward from a ship at 0.9c. You measure its speed as",
+     "options": [
+      "c",
+      "1.9c",
+      "0.9c",
+      "0.1c"
+     ],
+     "why": "The second postulate."
+    }
+   ]
+  },
+  {
+   "id": "energy-and-momentum",
+   "title": "Energy and momentum",
+   "goal": "I can use relativistic energy and momentum.",
+   "activity": {},
+   "notes": [
+    "**E = γmc^{2}**, **p = γmv**, kinetic energy K = (γ − 1)mc^{2}.",
+    "**E^{2} = (pc)^{2} + (mc^{2})^{2}**. For massless particles E = pc.",
+    "β = pc/E.",
+    "At low speed K → ½mv^{2}. As v → c the energy grows without limit."
+   ],
+   "example": {
+    "q": "An electron (0.511 MeV) has γ = 3. K?",
+    "a": "2 × 0.511 = **1.022 MeV**."
+   },
+   "words": [
+    [
+     "rest energy",
+     "mc²"
+    ],
+    [
+     "invariant mass",
+     "√(E² − p²c²)/c², the same in all frames"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A particle has pc = 3 GeV and mc² = 4 GeV. What is E?",
+     "number": 5.0,
+     "unit": "GeV",
+     "tolerance": 0.0,
+     "why": "√(9 + 16) is √25."
+    },
+    {
+     "q": "A particle has pc = 3 GeV and total energy 5 GeV. What is its speed, in units of c?",
+     "number": 0.6,
+     "unit": "c",
+     "tolerance": 0.0,
+     "why": "3 ÷ 5 = 0.6"
+    }
+   ],
+   "test": [
+    {
+     "q": "A proton (938 MeV) has K = 938 MeV. What is γ?",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "938 ÷ 938 + 1 = 2"
+    },
+    {
+     "q": "A photon has",
+     "options": [
+      "momentum but no mass",
+      "mass but no momentum",
+      "neither",
+      "rest energy hf"
+     ],
+     "why": "E = pc."
+    },
+    {
+     "q": "Doubling the momentum of an ultra-relativistic particle about",
+     "options": [
+      "doubles its energy",
+      "quadruples its energy",
+      "leaves its energy the same",
+      "doubles its speed"
+     ],
+     "why": "E ≈ pc."
+    }
+   ]
+  },
+  {
+   "id": "four-vectors-and-collisions",
+   "title": "Four-vectors and collisions",
+   "goal": "I can solve collisions with invariants.",
+   "activity": {},
+   "notes": [
+    "**Four-momentum** P = (E/c, **p**), with P·P = m^{2}c^{2}. Total P is conserved.",
+    "The **invariant** s = (P_1 + P_2)^{2} is the same in every frame; √s is the energy in the center-of-mass frame.",
+    "**Threshold**: products at rest in the CM frame, so √s = Σm_f c^{2}.",
+    "A collider beats a fixed target: √s = 2E versus √s ≈ √(2Emc^{2}).",
+    "A photon cannot turn into e⁺e⁻ in empty space: energy and momentum cannot both balance."
+   ],
+   "example": {
+    "q": "Two 7 TeV beams meet head-on.",
+    "a": "√s = **14 TeV**."
+   },
+   "words": [
+    [
+     "four-momentum",
+     "energy and momentum joined in one vector"
+    ],
+    [
+     "threshold energy",
+     "the least energy that makes a reaction possible"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Two photons of 4 GeV and 9 GeV meet head-on. What is √s?",
+     "number": 12.0,
+     "unit": "GeV",
+     "tolerance": 0.0,
+     "why": "√s is 2√(4 × 9), or 2 × 6."
+    },
+    {
+     "q": "Which is conserved but not invariant?",
+     "options": [
+      "Total energy",
+      "Rest mass",
+      "The interval",
+      "The speed of light"
+     ],
+     "why": "It is the same over time but differs between frames."
+    }
+   ],
+   "test": [
+    {
+     "q": "A particle at rest of mass 10 GeV/c² decays into two photons. What is the energy of each?",
+     "number": 5.0,
+     "unit": "GeV",
+     "tolerance": 0.0,
+     "why": "10 ÷ 2 = 5"
+    },
+    {
+     "q": "Why are colliders better than fixed targets for making heavy particles?",
+     "options": [
+      "More of the energy is available in the CM frame",
+      "Beams are denser",
+      "Momentum is larger",
+      "Targets melt"
+     ],
+     "why": "No energy is tied up in the motion of the debris."
+    },
+    {
+     "q": "Pair production needs a nucleus nearby to",
+     "options": [
+      "take up momentum",
+      "give charge",
+      "absorb the photon's mass",
+      "slow the photon"
+     ],
+     "why": "Otherwise conservation fails."
+    }
+   ]
+  }
+ ]
+}

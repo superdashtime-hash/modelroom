@@ -1,0 +1,413 @@
+@g8 Energy | It changes form and moves, but the total never changes.
+#
+^ I can compare kinetic and potential energy.
+- **KE = ½mv²** (joules). Double the mass → 2 times. Double the **speed → 4 times**.
+- **Gravitational PE = mgh**, g ≈ 9.8 (often 10) N/kg. **Elastic** PE: stretched or squeezed.
+- **Chemical** energy is stored in bonds.
+- Total energy of motion and position = **mechanical energy**.
+> 2 kg at 3 m/s => ½ × 2 × 9 = **9 J**
+~ kinetic energy = energy of motion
+~ potential energy = stored energy due to position or state
+~ joule = the unit of energy
+?n What is the kinetic energy of a 4 kg ball at 5 m/s? | 50 | J | 0 :: 0.5 × 4 × 5 × 5 = 50
+? A car's speed triples. Its kinetic energy is | 9 times | 3 times | 6 times | the same :: 3².
+!n Use g = 10 N/kg. What is the PE of a 3 kg book 2 m up? | 60 | J | 0 :: 3 × 10 × 2 = 60
+! Which has elastic potential energy? | A drawn bow | A rolling ball | A hot cup | A lit bulb :: Stretched.
+! A coaster has the most PE at | the highest hill | the bottom | the end | mid-slope :: mgh.
+#
+^ I can track conservation of energy.
+- **Law**: energy is **not created or destroyed**, only transferred or transformed.
+- Pendulum, coaster: PE ⇄ KE. Friction turns some to **thermal** energy.
+- **Efficiency** = useful out ÷ total in × 100%.
+- Draw a system boundary: what goes in, what goes out?
+> 100 J of PE at top; at bottom 90 J KE => **10 J** became heat and sound
+~ conservation of energy = total energy stays the same
+~ efficiency = the share of energy that does the useful job
+?n A bulb takes 60 J and gives 9 J of light. What is its efficiency? | 15 | % | 0 :: 9 ÷ 60 × 100 = 15
+? A bouncing ball rises lower each time because | energy goes to heat and sound | energy vanishes | gravity grows | it gains mass :: Transferred.
+!n A 200 J swing at its lowest point has 150 J of KE left at the same height. How many joules went to other forms? | 50 | J | 0 :: 200 − 150 = 50
+! With no friction, a ball falling 5 m has at the bottom KE equal to | the PE it lost | zero | double the PE | half the PE :: All converted.
+! No machine can run forever without fuel because | some energy always leaves as heat | of rust only | batteries are weak | it is illegal :: Efficiency < 100%.
+#
+^ I can explain heat and temperature.
+- **Temperature**: average kinetic energy of particles. **Heat**: energy moving from **hot to cold** until equal (**thermal equilibrium**).
+- **Thermal energy** depends on temperature **and amount**: a lake holds more than a cup of tea.
+- **Specific heat**: energy to warm 1 g by 1°C. Water's is high (4.18 J): coasts have mild weather.
+- **Q = mcΔT**.
+> Heat 100 g of water by 10°C => 100 × 4.18 × 10 = **4,180 J**
+~ specific heat = energy needed to warm 1 gram by 1°C
+~ thermal equilibrium = when two things reach the same temperature
+? Heat flows from | hot to cold | cold to hot | big to small | up to down :: Always on its own.
+? A metal spoon feels colder than wood at the same temperature because metal | conducts heat from your hand faster | is colder | has no heat | is heavier :: Conduction.
+!n How many joules warm 50 g of water by 20°C? Use 4.18. | 4180 | J | 0 :: 50 × 4.18 × 20 = 4180
+! Sand heats faster than water because sand has | lower specific heat | higher specific heat | more mass | less color :: Needs less energy.
+!n Equal amounts of water at 20°C and 60°C are mixed. What temperature results? | 40 | °C | 0 :: (20 + 60) ÷ 2 = 40
+#
+^ I can compare energy sources.
+- **Nonrenewable**: coal, oil, gas, uranium. **Renewable**: solar, wind, hydro, geothermal, biomass.
+- Most plants spin a **turbine** → **generator** → electricity. **Solar cells** do not.
+- Trade-offs: cost, CO_2, land, reliability, waste.
+- **Batteries**, pumped water store it.
+> Wind: no fuel, no CO_2 while running; but? => **Not always blowing**
+~ generator = a machine that turns motion into electricity
+~ renewable = replaced by nature quickly
+? Which does not use a turbine? | Solar panels | Coal plant | Hydro dam | Nuclear plant :: Light to electricity directly.
+? Which is nonrenewable but gives little CO_2? | Nuclear | Coal | Oil | Gas :: Uranium.
+! A big drawback of coal is | CO_2 and air pollution | it needs sun | it is rare | noise only :: Burning carbon.
+! Grid batteries matter because | sun and wind vary | wires leak | coal is wet | homes move :: Store for later.
+! Best place for geothermal? | Near young volcanoes, like Iceland | A flat old plain | A desert of sand | An iceberg :: Hot rock near the surface.
+@g8 Magnetism and electricity | Two forces that turn out to be one.
+#
+^ I can explain magnets and fields.
+- **Poles**: like repel, opposite attract. A cut magnet makes **two magnets**, never a single pole.
+- **Field lines** go from **N to S** outside; closer lines = stronger.
+- **Domains**: tiny regions; lined up → magnetized. Heat or blows mix them.
+- Earth is a magnet: compass, auroras. Iron, nickel, cobalt.
+> Cut a bar magnet in half. => Each half has **both** poles
+~ magnetic field = the region where a magnet acts
+~ magnetic domain = a region where atoms' magnetism lines up
+? Two N poles | repel | attract | do nothing | cancel :: Like poles.
+? Where is a bar magnet's field strongest? | At the poles | In the middle | Everywhere the same | Far away :: Lines crowd there.
+! Why does heating a magnet weaken it? | Domains get mixed | Atoms vanish | It melts always | Poles swap :: Particles jiggle.
+! Which is pulled by a magnet? | Nickel | Copper | Gold | Glass :: Magnetic metal.
+! Earth's field protects us by | turning aside charged particles from the sun | blocking light | making gravity | warming air :: Magnetosphere.
+#
+^ I can explain electromagnets.
+- **Current makes a magnetic field** (Ørsted, 1820). **Coil + iron core** = electromagnet.
+- Stronger: more **turns**, more **current**, iron core. Can switch **off**; reverse the current → poles swap.
+- Uses: cranes, doorbells, speakers, MRI, **motors** (electric → motion).
+> 20 turns lift 8 clips; 40 turns? => About **twice**: 16
+~ electromagnet = a magnet made by current in a coil
+~ motor = a device that turns electrical energy into motion
+? Which makes an electromagnet stronger? | More turns | A wooden core | Less current | A thinner nail only :: Fields add.
+? What shows that current makes a field? | A compass needle moves near a wire | The wire glows | The wire is long | The bulb is off :: Ørsted.
+! Why use one in a scrapyard? | It can let go when switched off | It is lighter | It never needs power | It lifts plastic :: Controllable.
+! Reversing the battery | swaps the poles | removes the field | doubles strength | melts it :: Direction matters.
+! In a test of turns, what must stay the same? | Current and core | Number of turns | Clips lifted | Nothing :: Controls.
+#
+^ I can explain generators and transformers.
+- **Electromagnetic induction** (Faraday): a **changing** field or moving magnet in a coil makes current.
+- Faster, stronger magnet, more turns → more **voltage**.
+- **Generator**: motion → electricity. Produces **AC**; batteries give **DC**.
+- **Transformer** changes AC voltage: V_s/V_p = N_s/N_p. High voltage wastes less in long lines.
+> 100 turns at 10 V to 500 turns => **50 V**
+~ induction = making current with a changing magnetic field
+~ transformer = a device that raises or lowers AC voltage
+? A magnet resting still in a coil makes | no current | steady current | AC | sparks :: No change.
+? A generator is like a motor | run backward | without wire | with no magnet | that is hot :: Motion in, current out.
+!n A transformer has 200 turns at 120 V and 20 turns on the other side. What voltage comes out? | 12 | V | 0 :: 120 × 20 ÷ 200 = 12
+! Power lines use high voltage to | waste less energy as heat | go faster | be safer to touch | save paint :: Less current.
+! Which needs changing current to work? | A transformer | A battery | A flashlight | A resistor :: DC gives no change.
+#
+^ I can use Ohm's law.
+- **V = IR**. **Current** I (amps): flow. **Voltage** V: push. **Resistance** R (ohms, Ω).
+- **Power** P = VI (watts). **Energy** kWh = kW × hours.
+- **Series**: same current, R adds. **Parallel**: same voltage; more branches → more total current.
+- **Fuse/breaker** opens when current is too big.
+> 12 V, 4 Ω => I = **3 A**; P = 36 W
+~ resistance = how much something slows current
+~ watt = a joule per second
+?n What current flows with 9 V across 3 Ω? | 3 | A | 0 :: 9 ÷ 3 = 3
+?n What resistance lets 0.5 A flow from 120 V? | 240 | Ω | 0 :: 120 ÷ 0.5 = 240
+!n Two 6 Ω bulbs are in series on 24 V. What is the current? | 2 | A | 0 :: 24 ÷ (6 + 6) = 2
+!n What does a 1500 W heater use in 4 hours, in kWh? | 6 | kWh | 0 :: 1.5 × 4 = 6
+! One bulb burns out and the rest stay on. They are | in parallel | in series | in a fuse | off :: Separate paths.
+@g8 Chemical reactions and conservation | Atoms swap partners, but none are lost.
+#
+^ I can explain bonds.
+. Each stick is a shared pair of electrons. Change how many bonds the center atom has. | {"params":{"bonds":4,"lone":0}}
+- Atoms bond to fill their **outer shell** (usually 8). **Valence electrons** do it.
+- **Ionic**: metal **gives** electrons to nonmetal: Na⁺Cl⁻; crystals, high melting point, conduct when dissolved.
+- **Covalent**: nonmetals **share**: H_2O, CO_2.
+- **Metallic**: a sea of shared electrons; conducts, bends.
+> Mg gives 2, Cl takes 1 => **MgCl_2**
+~ valence electron = an electron in the outer shell
+~ ion = a charged atom
+~ covalent bond = a shared pair of electrons
+? Table salt has | ionic bonds | covalent bonds | metallic bonds | no bonds :: Na gives to Cl.
+? Water's bonds are | covalent | ionic | metallic | magnetic :: Shared.
+! Sodium (1 valence electron) tends to | lose 1 | gain 7 | share 4 | gain 1 :: Becomes Na⁺.
+! Noble gases rarely react because | their outer shell is full | they are heavy | they are cold | they have no electrons :: Stable.
+! What formula do Ca (gives 2) and F (takes 1) make? | CaF_2 | Ca_2F | CaF | Ca_2F_2 :: Two F take two.
+#
+^ I can balance equations.
+. Count atoms on this molecule. A balanced equation keeps those counts on both sides. | {"params":{"bonds":4,"lone":0}}
+- **Mass is conserved** (Lavoisier): atoms in = atoms out.
+- Change only **coefficients** (in front), never **subscripts**.
+- Order: metals, nonmetals, H, then O. Use the smallest whole numbers.
+- 2H_2 + O_2 → 2H_2O.
+> CH_4 + O_2 → CO_2 + H_2O => **CH_4 + 2O_2 → CO_2 + 2H_2O**
+~ coefficient = the number in front of a formula
+~ reactant = a starting substance
+~ product = a substance formed
+? N_2 + 3H_2 → | 2NH_3 | NH_3 | 3NH_3 | N_2H_3 :: 2 N, 6 H.
+? Why not change H_2O to H_2O_2 to balance? | It becomes another substance | It is heavier | It is rare | It is fine :: Hydrogen peroxide.
+!n How many oxygen atoms are in 3CO_2? | 6 | atoms | 0 :: 3 × 2 = 6
+! Balance: Fe + O_2 → Fe_2O_3 | 4, 3, 2 | 2, 3, 1 | 1, 1, 1 | 4, 2, 3 :: 4 Fe, 6 O.
+!n 12 g of carbon and 32 g of oxygen react fully. How many grams of CO_2 form? | 44 | g | 0 :: 12 + 32 = 44
+#
+^ I can tell energy-releasing from energy-absorbing reactions.
+. Pull at a bond in your mind: breaking it takes energy; making it gives energy back. | {}
+- **Exothermic**: gives out heat; surroundings warm: burning, hand warmers. **Endothermic**: takes in; feels cold: cold packs, photosynthesis, baking.
+- **Breaking** bonds takes energy; **forming** releases it. The balance decides.
+- **Activation energy**: the push to start.
+- **Signs of reaction**: color, gas, solid (precipitate), heat, light.
+> Temperature falls 22 → 15°C on mixing => **endothermic**
+~ exothermic = giving out energy
+~ endothermic = taking in energy
+~ activation energy = energy needed to start a reaction
+? A burning candle is | exothermic | endothermic | neither | physical only :: Heat and light.
+? Forming bonds | releases energy | takes energy | does nothing | destroys atoms :: More stable.
+! A match starts a fire by giving | activation energy | oxygen | fuel | a catalyst :: The push.
+! In a cold pack, the products have ___ energy than the reactants. | more | less | the same | no :: Energy went in.
+! Which is not proof of a chemical change? | Melting | A gas forming | A precipitate | Color change with new odor :: Same substance.
+#
+^ I can explain reaction rates.
+. Think of these molecules crashing together: more and harder crashes, faster reaction. | {}
+- Particles must **collide** with enough energy and the right way: **collision theory**.
+- Faster: higher **temperature**, higher **concentration**, more **surface area** (powder), a **catalyst**.
+- **Catalyst**: lowers activation energy; not used up. **Enzymes** are biological catalysts. **Inhibitors** slow.
+- Food in a fridge spoils slowly.
+> Whole tablet vs. crushed => **Crushed** fizzes faster
+~ catalyst = something that speeds a reaction without being used up
+~ concentration = how much is dissolved in a given volume
+? Raising temperature speeds reactions because particles | move faster and hit harder | grow | get lighter | stick :: More energy.
+? A catalyst works by | lowering activation energy | heating | adding fuel | being eaten :: Easier path.
+! Which burns fastest? | Wood dust | A log | A plank | A branch :: Surface area.
+! After the reaction, a catalyst is | still there | gone | a product | a gas :: Reusable.
+!n A tablet dissolves in 60 s at 20°C and 30 s at 30°C. By what factor did the rate grow? | 2 | times | 0 :: 60 ÷ 30 = 2
+@g8 Evolution and natural selection | How populations change over many generations.
+#
+^ I can explain natural selection.
+- **Darwin and Wallace**. Four steps: **variation** → **inheritance** → **more offspring than survive** (competition) → **differential survival**: helpful traits spread.
+- **Populations** evolve, not individuals. No plan or wish.
+- **Fitness** = leaving more offspring.
+- **Antibiotic resistance**: resistant bacteria survive and multiply.
+> Dark and light mice on dark rock; hawks hunt => Dark survive more; over generations **more dark**
+~ natural selection = helpful inherited traits becoming more common
+~ fitness = success at leaving offspring
+? What evolves? | A population | One animal | A rock | A habitat :: Over generations.
+? A giraffe stretching its neck will | not pass that on | have long-necked young | evolve | become fit :: Acquired traits are not inherited.
+! Taking half your antibiotics is risky because | the hardiest bacteria survive | it tastes bad | it is weaker | viruses grow :: Selection.
+! Where does new variation come from? | Mutations and mixing of genes | Need | Practice | Weather :: DNA changes.
+! *Survival of the fittest* means fittest = | best suited to that environment | strongest always | fastest | biggest :: Depends on place.
+#
+^ I can weigh the evidence.
+- **Fossils** (order in time, **transitional** forms: *Tiktaalik*, early whales with legs). **Homologous** structures: same bones in arm, wing, flipper. **Vestigial**: whale hips. **Embryos**. **DNA** similarity (chimps about 98–99%). **Direct observation**: finches, bacteria.
+- **Analogous**: same job, different origin (bird and insect wings): not close relatives.
+- A **theory** in science: well-tested explanation.
+> Bat wing and human arm share bones => **Common ancestor**
+~ homologous structure = the same basic part from a shared ancestor
+~ vestigial = left over with little or no use
+? Which are homologous? | Whale flipper and human arm | Bee wing and bird wing | Shark fin and dolphin fin | Eye and ear :: Same bones.
+? Best evidence of how closely related two species are: | DNA | color | size | home :: Compare the code.
+! *Tiktaalik* has fins with wrist bones. It is a | transitional fossil | fake | mammal | vestige :: Fish toward land animals.
+! Why are deeper layers useful? | They are older, so show order | They are softer | They hold DNA | They are newer :: Superposition.
+! Humans | share an ancestor with chimps | came from today's chimps | are not related to apes | evolved from monkeys alive now :: Cousins.
+#
+^ I can identify adaptations.
+- **Adaptation**: an inherited trait that helps survival or reproduction. **Structural** (thick fur), **behavioral** (migrating), **physiological** (venom).
+- **Camouflage**, **mimicry**, **warning colors**.
+- **Sexual selection**: peacock's tail.
+- Not perfect: trade-offs.
+- **Artificial selection**: humans choose: dogs from wolves, corn from teosinte.
+> A harmless fly looks like a wasp => **Mimicry**
+~ adaptation = an inherited trait that helps an organism survive
+~ artificial selection = people choosing which organisms breed
+? A cactus storing water is | structural | behavioral | learned | acquired :: Body part.
+? Dog breeds come from | artificial selection | natural selection | cloning | chance only :: People chose.
+! Bright red frogs that are poisonous show | warning colors | camouflage | vestiges | mimicry of leaves :: Do not eat.
+! Birds flying south is | behavioral | structural | homologous | vestigial :: An action.
+! A peacock's tail makes it easy to catch, yet it lasts because | females choose it | it helps flight | it is new | it hides him :: More offspring.
+#
+^ I can explain how new species form.
+- **Species**: can breed and have **fertile** young.
+- **Speciation**: population **splits** (river, island) → different selection, mutation, chance → no longer interbreed.
+- Galápagos finches: one ancestor, many beaks: **adaptive radiation**.
+- **Cladogram**: branching tree; nearer branch point = closer kin. **Extinction**: over 99% of species ever.
+> Squirrels on two rims of the Grand Canyon => **Geographic isolation**
+~ speciation = the forming of a new species
+~ cladogram = a branching diagram of relationships
+? A mule cannot reproduce, so horse and donkey are | different species | the same species | plants | extinct :: Young not fertile.
+? The first step in most speciation is | isolation | extinction | cloning | migration back :: Gene flow stops.
+! On a cladogram, the branch point stands for | a common ancestor | an extinction | today | a mutation only :: Where lines split.
+! Finch beaks differ mainly because of | different foods | different ages | training | color :: Selection by food.
+! Mass extinctions are often followed by | new species filling empty roles | nothing | fewer niches forever | end of evolution :: Mammals after dinosaurs.
+@g8 Genetics | How traits pass on, written in DNA.
+#
+^ I can describe DNA, genes and chromosomes.
+. Turn the ladder and read the rungs: A with T, C with G. | {}
+- **DNA**: double helix; bases **A–T**, **C–G**. A **gene** is a stretch that codes for a **protein**. **Chromosome**: packed DNA; humans have **46** (23 pairs).
+- Proteins do the work → traits.
+- **Alleles**: versions of a gene.
+- Order: base < gene < chromosome < genome.
+> Strand ATTGC → partner => **TAACG**
+~ gene = a section of DNA that codes for a protein
+~ allele = a version of a gene
+~ chromosome = a long packed piece of DNA
+? The partner of GGCAT is | CCGTA | GGCAT | CCGAT | TTACG :: G–C, A–T.
+?n A human egg has how many chromosomes? | 23 | chromosomes | 0 :: 46 ÷ 2 = 23
+!n A DNA sample is 30% A. What percent is G? | 20 | % | 0 :: (100 − 30 − 30) ÷ 2 = 20
+! A gene tells the cell to build | a protein | a sugar | a chromosome | water :: Code.
+! Smallest to largest: | base, gene, chromosome, genome | gene, base, genome, chromosome | genome, gene, base, chromosome | chromosome, gene, base, genome :: Nested.
+#
+^ I can use Punnett squares.
+. Each parent hands over one strand's worth of alleles. | {}
+- **Dominant** (B) shows with one copy; **recessive** (b) needs two. **Genotype**: Bb; **phenotype**: brown.
+- **Homozygous** BB, bb; **heterozygous** Bb.
+- **Bb × Bb** → 1 BB : 2 Bb : 1 bb → **3 : 1** show.
+- **Mendel's** peas. Each child is a **new** chance. **Sex**: XX, XY.
+> Bb × bb => ½ Bb, ½ bb: **50%** recessive
+~ genotype = the alleles an organism has
+~ phenotype = the trait you see
+~ heterozygous = having two different alleles
+?n Tt × Tt: what percent of offspring are expected to be short (tt)? | 25 | % | 0 :: 1 ÷ 4 × 100 = 25
+? A purple flower (P dominant) may be | PP or Pp | only PP | pp | only Pp :: Either shows.
+!n Pp × Pp gives 80 plants. How many are expected to be purple? | 60 | plants | 0 :: 80 × 3 ÷ 4 = 60
+! TT × tt gives | all Tt | half tt | all TT | 3 to 1 :: One from each.
+! Two brown-eyed parents (simple model) with a blue-eyed child must both be | Bb | BB | bb | XX :: Each gave b.
+#
+^ I can explain mutations.
+. Set one mutation and find the rung that changed. | {"params":{"mutation":1}}
+- **Mutation**: a change in DNA. **Substitution**, **insertion**, **deletion**. May be **harmful, helpful or neutral**; most have little effect.
+- DNA change → maybe a different protein → maybe a trait.
+- Causes: copy errors, **UV**, X-rays, chemicals.
+- Only in **sperm or egg** can it pass on.
+> Sickle-cell: one base changed → odd hemoglobin. One copy **protects from malaria** => Harm **and** help
+~ mutation = a change in the DNA sequence
+~ mutagen = something that causes mutations
+? ATTG → ATCG is a | substitution | deletion | insertion | duplication :: T became C.
+? A skin cell mutation from the sun is | not passed to children | always passed on | impossible | in the egg :: Body cell.
+! A mutation that changes no protein is | neutral | harmful | helpful | impossible :: No effect.
+! Adding one base shifts all later letters. It is a | frameshift from an insertion | substitution | neutral change | clone :: Read in threes.
+! Why do mutations matter for evolution? | They make new alleles | They kill all | They stop change | They copy exactly :: Raw variation.
+#
+^ I can discuss genetic technology.
+. Tools can cut this ladder at a chosen place and change it. | {"params":{"open":40}}
+- **Genetic engineering**: move genes: **GMO** crops, bacteria that make **insulin**. **CRISPR** cuts and edits DNA. **Cloning**: Dolly the sheep, 1996. **Gene therapy** treats disease. **DNA testing**: family, crime.
+- **Selective breeding** is old and slow; engineering is direct.
+- Ethics: safety, fairness, privacy, editing embryos.
+> Insulin gene put in bacteria => Lots of **human insulin**
+~ genetic engineering = changing an organism's DNA directly
+~ clone = a genetic copy
+? CRISPR is a tool to | edit DNA | see stars | breed dogs | test blood sugar :: Cut and change.
+? Dolly was | a clone | a GMO corn | a robot | a mouse :: Copy of a sheep.
+! Selective breeding differs because it | uses mating over generations | changes DNA in a lab | is instant | moves genes between species :: Slow.
+! A privacy worry about DNA tests is | who can see your data | spit | cost of stamps | color :: Personal.
+! Identical twins are | natural clones | half the same | GMOs | mutants :: From one egg.
+@g8 Solar system and gravity | Falling around the sun, forever.
+#
+^ I can explain what gravity depends on.
+. Change the mass of the star and watch the pull change the path. | {"params":{"mass":2},"layers":{"gravity":true}}
+- Every mass pulls every other. **More mass** → stronger. **More distance** → much weaker (double → ¼).
+- **Weight** changes with place; **mass** does not. Moon: 1/6 of Earth's weight.
+- Astronauts in orbit are **falling**, not free of gravity.
+- Pulls are equal and opposite.
+> 60 kg person: Earth 600 N => Moon: **100 N**; mass still 60 kg
+~ gravity = the pull between masses
+~ weight = the force of gravity on an object
+? At 3 times the distance, gravity is | 1/9 | 1/3 | 3 times | 1/6 :: 3².
+? On the moon your mass is | the same | 1/6 | zero | 6 times :: Amount of matter.
+!n Something weighs 90 N on Earth. What does it weigh on the moon (1/6)? | 15 | N | 0 :: 90 ÷ 6 = 15
+! Astronauts float in the station because | they and it fall together | there is no gravity | air holds them | they are light :: Free fall.
+! Doubling one mass makes the force | 2 times | 4 times | ½ | the same :: Proportional.
+#
+^ I can explain orbits.
+. Change the speed: too slow falls in, too fast flies off. | {"params":{"speed":28},"layers":{"velocity":true}}
+- **Orbit** = forward motion (**inertia**) + pull of gravity.
+- No gravity → straight line. No speed → falls in.
+- Orbits are **ellipses**; faster when **closer** (Kepler). Farther planets have longer **years**.
+> Sun vanishes: Earth would go => **straight** on its tangent
+~ orbit = the path of one body around another
+~ inertia = the tendency to keep moving the same way
+? What two things make an orbit? | Forward motion and gravity | Air and heat | Spin and light | Magnetism and mass :: Balanced.
+? A comet moves fastest | nearest the sun | farthest away | always the same | at the edge :: Stronger pull.
+! Which year is longest? | Neptune's | Earth's | Mars's | Jupiter's :: Farthest: 165 years.
+! The shape of Earth's orbit is | nearly a circle, slightly an ellipse | a square | a spiral | a long thin ellipse :: 3% change.
+! A satellite that slows down will | drop lower | fly off | stay | stop gravity :: Gravity wins.
+#
+^ I can compare planets.
+. This is one star and one planet. Imagine eight, each farther and slower. | {}
+- **Inner, rocky**: Mercury, Venus, Earth, Mars. **Outer**: Jupiter, Saturn (gas giants); Uranus, Neptune (ice giants).
+- Venus is **hottest** (greenhouse CO_2). Jupiter largest. **Dwarf**: Pluto, Ceres. **Asteroid belt** between Mars and Jupiter; **Kuiper Belt** past Neptune.
+- **AU**: Earth–sun distance, 150 million km.
+- Formed 4.6 billion years ago from a spinning **nebula**.
+> Why is Venus hotter than Mercury? => **Thick CO_2 air** traps heat
+~ astronomical unit = the average Earth–sun distance
+~ nebula = a cloud of gas and dust in space
+? Which are gas giants? | Jupiter and Saturn | Mars and Venus | Earth and Mars | Pluto and Ceres :: Hydrogen and helium.
+? Between Mars and Jupiter is | the asteroid belt | the Kuiper Belt | Pluto | the moon :: Rock.
+!n Jupiter is 5.2 AU from the sun. How many million km is that (1 AU = 150)? | 780 | million km | 0 :: 5.2 × 150 = 780
+! Rocky planets formed close in because | it was too hot for ices to stay solid | gas is heavy | the sun pulled rock only | of chance :: Only rock and metal condensed.
+! Why is Pluto a dwarf planet? | It has not cleared its orbit | It is cold | It has no moon | It is square :: 2006 rule.
+#
+^ I can explain galaxies and the universe.
+. Stars orbit a galaxy's center as planets orbit a star. | {}
+- **Milky Way**: a **spiral** of 100–400 billion stars, 100,000 **light-years** wide. Other types: **elliptical, irregular**.
+- **Light-year**: distance light goes in a year: 9.5 trillion km.
+- **Big Bang**: 13.8 billion years ago. Evidence: **red shift** (galaxies moving away), **background radiation**.
+- Star life: nebula → main sequence → giant → white dwarf, or supernova → neutron star/black hole.
+> Light from a galaxy 2.5 million light-years off => left **2.5 million years ago**
+~ light-year = how far light travels in one year
+~ red shift = light stretched as its source moves away
+? A light-year measures | distance | time | speed | brightness :: How far.
+? The Milky Way is a | spiral galaxy | star | planet | nebula :: Arms.
+! Red shift tells us galaxies are | moving away | getting closer | cooling | red-colored :: Space expands.
+! The sun will end as a | white dwarf | black hole | supernova | planet :: Not massive enough.
+! Light takes 500 s from the sun. We see the sun | as it was 500 s ago | now | tomorrow | never :: Travel time.
+@g8 Human impact on Earth | What people change, and what helps.
+#
+^ I can explain effects of population growth.
+- **8 billion** people (2022), up from 1 billion in about 1804. More people × more use each = more **resource** use.
+- Land for farms and cities → **habitat loss**; water, energy, minerals.
+- **Carrying capacity**; **ecological footprint**.
+- Growth is now **slowing**.
+> 2 towns, same people; one uses 3 times the energy => **Use per person** matters too
+~ ecological footprint = the land and water needed to support a way of life
+~ carrying capacity = how many an environment can support
+? World population passed 8 billion in | 2022 | 1950 | 1804 | 2000 :: November.
+? The biggest cause of species loss on land is | habitat loss | noise | light | tourism :: Farming, building.
+!n Each person uses 150 L of water a day. How many liters do 2,000 people use? | 300000 | L | 0 :: 150 × 2000 = 300000
+! Impact depends on | number of people and use per person | number only | age only | language :: Both.
+! Better tech can | lower the impact per person | never help | add land | stop births :: Efficiency.
+#
+^ I can identify pollution.
+- **Air**: smog, **ozone**, particles, **acid rain** (SO_2, NO_x). **Water**: sewage, oil, plastics, **fertilizer runoff** → algae bloom → low oxygen **dead zone**. **Land**: waste. Also noise, light.
+- **Point source** (one pipe) vs. **nonpoint** (many: runoff).
+- **Bioaccumulation**: toxins grow up the food chain (mercury in tuna, DDT and eagles).
+> Fish die after algae bloom. Why? => Rotting algae **use up oxygen**
+~ runoff = water flowing over land, carrying things
+~ bioaccumulation = toxins building up in living things
+? Fertilizer washing off many farms is | nonpoint pollution | point source | acid rain | smog :: Spread out.
+? Acid rain comes from | SO_2 and NO_x | ozone | plastic | salt :: Burning fuel.
+! Which animal likely has the most mercury? | A top predator such as tuna | Algae | Shrimp | A small minnow :: Builds up.
+! A pipe from a factory is a | point source | nonpoint source | filter | dead zone :: One place.
+! Which reduces dead zones? | Less fertilizer near streams | More fertilizer | Warmer water | More pipes :: Cut the cause.
+#
+^ I can explain the evidence for climate change.
+- **CO_2**: about 280 ppm before 1800, over **420** now. Global temperature up about **1.2–1.5°C**.
+- Evidence: thermometers, **ice cores**, tree rings, shrinking glaciers, sea level (+20 cm since 1900), earlier springs.
+- **Greenhouse effect**: natural and needed; extra gas adds heat. Fossil carbon's **isotope** signature points to us; the sun has not brightened.
+- **Weather** ≠ **climate**.
+> *It snowed, so no warming?* => One day is **weather**; climate is decades
+~ greenhouse gas = a gas that traps heat, such as CO_2 or methane
+~ ice core = a tube of old ice with trapped air
+? The main cause of recent warming is | burning fossil fuels | volcanoes | sunspots | ozone hole :: CO_2.
+? Ice cores tell us | past air and temperature | future weather | ocean depth | earthquakes :: Trapped bubbles.
+!n CO_2 rose from 280 to 420 ppm. By what percent? | 50 | % | 0 :: (420 − 280) ÷ 280 × 100 = 50
+! Sea level rises because of | melting land ice and warming, expanding water | melting sea ice mostly | rain | sinking ships :: Floating ice adds little.
+! Which is climate, not weather? | Average rainfall over 30 years | Today's storm | Tomorrow's high | A cold week :: Long-term.
+#
+^ I can judge solutions.
+- **Mitigate** (cut causes): clean power, efficiency, less food waste, forests, transport. **Adapt**: sea walls, heat plans, new crops.
+- Success: **ozone hole** healing after the 1987 **Montreal Protocol**; cleaner air after the Clean Air Act.
+- Use **criteria and constraints**: cost, time, side effects, who benefits.
+- Monitor results.
+> LED: 10 W replaces 60 W => saves **83%**
+~ mitigate = reduce the cause or harm
+~ sustainable = able to continue without using things up
+? Planting trees to absorb CO_2 is | mitigation | adaptation | pollution | weather :: Cuts the cause.
+? Building a sea wall is | adaptation | mitigation | recycling | runoff :: Live with change.
+!n A 60 W bulb is replaced by 10 W for 1,000 hours. How many kWh are saved? | 50 | kWh | 0 :: (60 − 10) × 1000 ÷ 1000 = 50
+! The Montreal Protocol cut | CFCs that harm ozone | CO_2 | plastic | whaling :: 1987.
+! To test whether a stream clean-up worked, | measure water before and after | ask one person | wait only | paint signs :: Data.

@@ -1,0 +1,591 @@
+@g6 Principles of design | How artists arrange the elements on purpose.
+#
+^ I can use balance.
+- **Principles** are how you arrange the elements (line, color, shape and so on).
+- **Symmetrical** balance: both halves match; calm and formal. **Asymmetrical**: different things with equal visual weight; lively. **Radial**: spreads from a center.
+- **Visual weight**: big, dark, bright, detailed or lonely things feel heavier.
+> A big pale circle on the left. How can you balance it? => A **small dark** shape on the right.
+~ symmetry = when both sides match
+~ visual weight = how strongly something pulls the eye
+? A flower seen from above shows | radial balance | no balance | asymmetrical balance | crystal balance :: It spreads from the center.
+? Which feels heaviest? | A small black square | A small pale gray square | A small white square | An empty space :: Dark pulls the eye.
+! The front of a courthouse with matching columns is | symmetrical | asymmetrical | radial | unbalanced :: Formal and steady.
+! A large tree on one side and three small birds on the other shows | asymmetrical balance | symmetry | radial balance | no plan :: Different but equal in weight.
+! Which mood fits perfect symmetry? | Formal and calm | Wild | Funny | Rushed :: Order and stability.
+#
+^ I can use contrast.
+- **Contrast**: strong differences: light/dark, large/small, rough/smooth, warm/cool, thick/thin.
+- It makes things **stand out** and easy to **read**.
+- **Complementary** colors (red and green) contrast the most.
+- Too much makes noise. Too little is dull.
+> Yellow text on white is hard to read. Fix it. => Use **dark** text on white.
+~ contrast = a clear difference between parts
+? Which pair has the strongest contrast? | Black and white | Gray and silver | Pink and red | Navy and black :: Opposite ends of value.
+? Which text is easiest to read? | Dark blue on cream | Yellow on white | Red on green | Gray on gray :: Light and dark differ.
+! A smooth vase on rough stone shows contrast of | texture | color only | size | sound :: Feel of surfaces.
+! Blue beside orange stands out because they are | complementary | the same | neutral | primary :: Opposite on the wheel.
+! What happens with too little contrast? | Things blend together | It glows | It is too loud | It moves :: Nothing stands out.
+#
+^ I can create emphasis.
+- **Emphasis** makes a **focal point**: what you see first.
+- Ways: contrast, size, **isolation** (alone in space), placement, **leading lines**, detail, bright color.
+- **Rule of thirds**: divide into a 3 × 3 grid; put the subject on a line or crossing.
+- Have one main point and a few smaller ones.
+> A field of gray umbrellas and one red. What is the focal point? => The **red** one, by contrast.
+~ focal point = the spot the eye goes to first
+~ rule of thirds = placing the subject on lines that split a picture into thirds
+? A road that points to a house is a | leading line | texture | pattern | frame :: It guides the eye.
+? In the rule of thirds, the subject goes | on a grid line or crossing | in the exact center always | in a corner off the page | nowhere :: A little off center.
+! One chair alone in a huge empty room is emphasized by | isolation | color | pattern | rhythm :: Nothing competes.
+! If everything is big and bright, | nothing stands out | all is clear | it is calm | it is balanced :: There is no focal point.
+! What is the focal point of a poster? | What you notice first | The smallest text | The back | The frame :: The main message belongs there.
+#
+^ I can create unity.
+- **Unity**: all parts belong together. **Variety** keeps it interesting.
+- Ways: **repeat** a color or shape, keep things **close**, **align** them, use one style.
+- **Rhythm**: repeating elements that lead the eye. **Pattern**, **proportion** (size of parts) and **movement** are principles too.
+- In design: use two fonts and a small set of colors.
+> A poster has 6 fonts and 9 colors. Fix? => **Two fonts, three colors**, repeated.
+~ unity = when all parts seem to belong together
+~ proportion = the size of parts compared with each other
+~ rhythm = a feeling of movement made by repeating
+? Which builds unity? | Repeating one color | A new font each line | Random shapes | Ten styles :: It ties things together.
+? What keeps unity from being boring? | Variety | More of the same | Less space | A frame :: Balance the two.
+! Waves repeated across a picture make | rhythm | isolation | contrast only | a focal point :: The eye flows along.
+! A cartoon with a huge head and tiny body plays with | proportion | balance | value | unity :: Size of parts.
+! Lining up all text on the left is | alignment | variety | contrast | texture :: Neat and unified.
+@g6 Music theory basics | How keys, distances and shapes make music work.
+#
+^ I can build a major scale.
+- A **scale** is notes in step order. **Half step (H)**: the very next key. **Whole step (W)**: two half steps.
+- **Major** scale: **W W H W W W H**. C major has only white keys.
+- **G major** has F♯. **F major** has B♭. The **key signature** shows this.
+- **Minor** sounds darker. Natural minor: W H W W H W W. A minor shares C's notes (**relative minor**).
+- The first note is the **tonic**.
+> Build D major. => D E **F♯** G A B **C♯** D
+~ tonic = the home note of a key
+~ key signature = sharps or flats at the start of the staff
+? Major scale pattern? | W W H W W W H | W H W W H W W | H W W W H W W | W W W H W W H :: Say it until you know it.
+? Which key has one sharp, F♯? | G major | C major | F major | D major :: D has two.
+! Which major key has no sharps or flats? | C | G | F | D :: All white keys.
+! The relative minor of C major is | A minor | C minor | E minor | G minor :: Same notes, new home.
+!n How many half steps are in a major scale from tonic to tonic? | 12 | half steps | 0 :: 5 × 2 + 2 = 12
+#
+^ I can name intervals.
+- An **interval** is the distance between two notes. **Count both** letters: C to E = **3rd**.
+- **Unison** same, **octave** 8.
+- **Major 3rd** = 4 half steps (bright), **minor 3rd** = 3 (dark), **perfect 5th** = 7, **perfect 4th** = 5.
+- A **chord** is 3 or more notes together. A **triad** = root, 3rd, 5th: C–E–G.
+- **Consonant** (restful) vs. **dissonant** (tense).
+> F to C? => F G A B C: a **5th**.
+~ interval = the distance between two pitches
+~ triad = a chord of a root, third and fifth
+? C to G is a | 5th | 4th | 3rd | 6th :: C D E F G.
+? The notes of a C major triad are | C E G | C D E | C F A | C E♭ G :: Skip one each time.
+! D to F is a | 3rd | 2nd | 4th | 5th :: D E F.
+!n How many half steps is a perfect fifth? | 7 | half steps | 0 :: 5 + 2 = 7
+! What makes a triad minor? | Its third is lower by a half step | Its root is higher | It has 4 notes | It is loud :: E becomes E♭.
+#
+^ I can read time signatures.
+- **Simple** meter: beats split in 2 (2/4, 3/4, 4/4). **Compound**: beats split in 3 (**6/8, 9/8, 12/8**).
+- 6/8 has 6 eighths, felt as **2** big beats: **1**-2-3-**4**-5-6.
+- 3/4 and 6/8 both hold 6 eighths, but the **accents** differ.
+- **Common time (C)** = 4/4. **Cut time** = 2/2.
+> Fill a 6/8 bar with dotted quarters. How many? => Each is 3 eighths, so **2**.
+~ compound meter = a meter whose beats split into three
+? How many big beats are felt in 6/8? | 2 | 6 | 3 | 4 :: Two groups of three.
+? A waltz is in | 3/4 | 6/8 | 4/4 | 2/4 :: ONE-two-three.
+!n How many eighth notes fill a bar of 3/4? | 6 | notes | 0 :: 3 × 2 = 6
+! Which is compound? | 9/8 | 4/4 | 2/4 | 3/4 :: Three beats, each split in three.
+! What tells 3/4 from 6/8? | Where the accents fall | Number of eighths | Key | Speed only :: 3 twos or 2 threes.
+#
+^ I can hear musical form.
+- **Form** = the plan of the sections, named by letters. **AB** binary, **ABA** ternary, **ABACA** rondo, **theme and variations** (A A1 A2 …).
+- **Pop song**: intro, **verse** (new words), **chorus** (same words), **bridge** (contrast), outro.
+- **12-bar blues** uses three chords: I, IV, V.
+- **Cadence**: the end of a phrase, like a comma or period.
+> Verse, chorus, verse, chorus, bridge, chorus. In letters? => **A B A B C B**
+~ form = how a piece is put together
+~ cadence = the chords that end a phrase
+? Which is ternary form? | ABA | AB | ABACA | AAA :: Statement, contrast, return.
+? In a rondo, which section keeps coming back? | A | B | C | None :: ABACA.
+! In a pop song the part with the same words each time is the | chorus | verse | bridge | intro :: The hook.
+! What does a bridge do? | Gives contrast | Repeats the verse | Starts the song | Ends every line :: New music before the last chorus.
+! Which chords make a 12-bar blues? | I, IV, V | I, II, III | II, VI, VII | Only I :: Three main chords.
+@g6 Drama and theater | Become someone else and tell a story on stage.
+#
+^ I can build a character.
+- Ask: **Who** am I? **What do I want** (objective)? **What is in the way** (obstacle)? **How** do I get it (tactics)?
+- Use the **script**: what I say, do, and what others say about me. Invent the **backstory**.
+- **Motivation** is why. Every line should have one.
+- **Subtext**: what is meant but not said.
+> Line: *"Fine. Go."* What is the subtext? => Maybe ***please stay***. Voice and body show it.
+~ objective = what a character wants
+~ subtext = the meaning beneath the words
+~ motivation = why a character does something
+? What a character wants is the | objective | obstacle | backdrop | cue :: It drives the scene.
+? A locked door in your way is an | obstacle | objective | audience | exit line :: Something to overcome.
+! *"Nice hat,"* said with a sneer. The subtext is | I do not like it | I want one | It is raining | It is a hat :: Tone changes meaning.
+! Backstory is | the character's past | the back of the stage | the ending | the poster :: It helps explain choices.
+! Threatening, begging and joking to get what you want are | tactics | props | cues | sets :: Ways to win the objective.
+#
+^ I can use voice and movement.
+- **Voice**: **projection** (from the diaphragm, not shouting), **articulation** (clear), **pitch, pace, tone, pause**.
+- **Body**: posture, gesture, face, **levels**, use of space. **Lead** with a body part: chest = proud, head = curious.
+- Warm up: stretch, breathe, tongue twisters.
+- Face **out** toward the audience ("cheat out").
+> Show an old, tired king. => **Slow** steps, low back, a deep, slow **voice**, long pauses.
+~ projection = making the voice reach the whole room
+~ articulation = saying each sound clearly
+? Projection comes from | breath support | a sore throat | shouting | a high pitch :: The diaphragm.
+? To *cheat out* means to | turn a bit toward the audience | break rules | leave the stage | skip lines :: So they see your face.
+! A nervous character might | speak fast and fidget | stand still and tall | speak slowly and low | smile calmly :: Body shows feeling.
+! *Red leather, yellow leather* helps with | articulation | costume | lighting | memory only :: Clear consonants.
+! What does a well-placed pause do? | Builds tension | Shows a mistake | Ends the play | Nothing :: We wait for what comes.
+#
+^ I can use stage terms and staging.
+- Stage directions are from the **actor's** view facing the audience: **stage right** is the actor's right. **Downstage** = near the audience, **upstage** = away.
+- **Proscenium** (picture frame), **thrust** (three sides), **arena** (all around).
+- **Blocking**: planned moves. **Props, set, costumes, lights, sound**.
+- Jobs: director, stage manager, designers, crew.
+> You face the audience and go to your left. Where are you going? => **Stage left**, which is on the audience's right.
+~ downstage = toward the audience
+~ blocking = planned movement on stage
+~ prop = an object used by an actor
+? Upstage is | away from the audience | near the audience | to the left | under the stage :: Old stages were tilted.
+? The planned movement of actors is | blocking | casting | lighting | subtext :: Set in rehearsal.
+! A stage with the audience on all sides is | arena | proscenium | thrust | a pit :: Theater in the round.
+! Who calls the cues during a show? | Stage manager | Author | Critic | Usher :: Lights, sound, curtain.
+! Actor's right, facing the crowd, is | stage right | stage left | upstage | house right :: Always from the actor's view.
+#
+^ I can improvise.
+- **Improvising** = making it up on the spot. **"Yes, and …"**: accept the idea and add to it. Do not **block** (*No, it isn't*).
+- Set up fast: **who, where, what**.
+- **Listen**. Make your partner look good. Show, do not ask too many questions.
+- It trains quick thinking and teamwork.
+> Partner: *"Captain, the ship is sinking!"* You: => *"**Yes, and** the sharks have brought forks!"*
+~ improvise = make up as you go
+~ block (in improv) = refuse a partner's idea
+? The main rule of improv is | Yes, and | No, but | Wait | Louder :: Accept and add.
+? Partner says "Look, a dragon!" Which blocks? | "That's just a dog." | "He looks hungry!" | "He has my hat!" | "Quick, the shield!" :: It kills the idea.
+! What should be clear first? | Who, where, what | The ending | The price | The lights :: So the scene can grow.
+! Good improvisers mostly | listen | plan every line | talk over others | face the wall :: Then they respond.
+! *"Yes, and"* works because it | builds the scene together | ends it | makes one star | avoids ideas :: Each adds a piece.
+@g6 Mental and emotional health | Handle stress, keep good people close and know when to get help.
+#
+^ I can explain stress.
+- **Stress** is the body's response to a demand. **Good** stress (*eustress*) helps you perform. **Too much** for too long harms.
+- **Fight, flight or freeze**: adrenaline, fast heart, quick breath, tight muscles.
+- Signs: headaches, poor sleep, anger, trouble focusing.
+- **Stressor**: what causes it (tests, conflict, change).
+> Butterflies before a game. Good or bad? => Usually **good**: it readies you. It passes after.
+~ stressor = something that causes stress
+~ adrenaline = a hormone that readies the body for action
+? What happens in fight-or-flight? | The heart speeds up | The heart stops | You grow | You get sleepy :: Ready to act.
+? A stressor is | the cause of stress | the cure | a muscle | a pill :: Such as a move.
+! Which is a sign of too much stress? | Trouble sleeping for weeks | A good laugh | Feeling rested | Being hungry at noon :: It wears you down.
+! Is all stress bad? | No, some helps you perform | Yes | Only at school | Only for adults :: Short and manageable stress helps.
+! Which hormone readies you for action? | Adrenaline | Insulin | Bile | Saliva :: From the adrenal glands.
+#
+^ I can use healthy ways to cope.
+- **Body**: breathe (in 4, hold 4, out 4), move, sleep 9–12 hours (8–10 for teens), eat well.
+- **Mind**: name it, change **negative self-talk** (*I always fail* → *I can improve this*), do one step at a time.
+- **Do**: make a plan, music, art, nature, a pet, talk.
+- **Unhealthy**: drugs, hurting yourself or others, isolating, endless scrolling. They hide the problem and add more.
+> *I'll never pass math.* Change it. => ***I haven't got this yet. I'll ask for help with fractions.***
+~ coping skill = a healthy way to handle stress
+~ self-talk = what you say to yourself in your head
+? Which is a healthy coping skill? | A walk with a friend | Skipping sleep | Punching a wall | Vaping :: It calms the body.
+? Which is better self-talk? | This is hard, but I can try a step. | I'm stupid. | Everyone hates me. | Why bother? :: Honest and hopeful.
+! A big project is due and you feel frozen. First | break it into small steps | wait till the last night | quit | copy one :: Do step one now.
+! Slow breathing helps because it | slows the heart and calms the body | adds sugar | stops the clock | is loud :: It turns off fight-or-flight.
+! Why is avoiding all problems unhealthy? | They tend to grow | It solves them | It is slow | It is tiring only :: They wait for you.
+#
+^ I can tell healthy relationships from unhealthy ones.
+- **Healthy**: respect, trust, honesty, listening, **boundaries**, both can say no, space for others.
+- **Unhealthy**: control, jealousy, insults, fear, pressure, checking your phone, cutting you off from friends.
+- Use **I-messages** and compromise. **Set a limit**: *I don't want to share my password.*
+- You may leave a friendship that hurts you.
+> A friend is angry whenever you see others. What is this? => **Controlling.** Talk about it, and get help if it goes on.
+~ boundary = a limit you set for how others may treat you
+? Which is a sign of a healthy friendship? | You can disagree and still be friends | They choose your friends | You are scared of them | They share your secrets :: Respect.
+? *"Prove you're my friend. Give me your password."* This is | pressure | trust | a joke always | respect :: Say no.
+! What is a boundary? | A limit on what is OK for you | A wall | A rule for others only | A map :: You decide it.
+! Which is an unhealthy sign? | Checking your messages without asking | Saying sorry | Cheering for you | Listening :: It is control.
+! Best way to set a limit? | Calm, clear words | Silence for a month | Shouting | A rumor :: *I'm not OK with that.*
+#
+^ I can ask for help.
+- Mental health is **health**. About **1 in 5** young people has a mental health condition. It is no one's fault, and treatment works.
+- Get help if feelings last **two weeks**, stop you doing daily things, or you think of hurting yourself.
+- **Say it**: *I've been feeling ___ for ___. I need help.* Tell a parent, counselor, nurse, doctor.
+- **Crisis** (U.S.): call or text **988**, any hour. Danger now: **911**.
+- A friend talks about dying? **Do not keep it secret.** Tell an adult at once.
+> A friend says, "Don't tell anyone, but I don't want to be alive." => **Tell a trusted adult right away**, and stay with them. A mad friend is better than a lost one.
+~ depression = an illness of deep sadness or loss of interest that lasts
+~ anxiety = strong worry that is hard to control
+? What number reaches the U.S. crisis line? | 988 | 411 | 119 | 100 :: Call or text.
+? Asking for help shows | strength | weakness | failure | rudeness :: It takes courage.
+! A friend asks you to keep a plan to hurt themselves secret. You | tell an adult now | promise | wait a week | ignore it :: Safety comes first.
+! How long should sadness last before you get help? | Two weeks or more, or sooner if you feel unsafe | One year | An hour | Never :: Do not wait if in danger.
+! Mental illness is | a treatable health condition | a choice | rare | a sign of being bad :: Like any other illness.
+@g6 Avoiding drugs, alcohol and vaping | Know what they do and be ready to say no.
+#
+^ I can explain what drugs do to the body.
+- A **drug** changes how the body or mind works. **Medicine** used right helps; **misuse** harms.
+- **Alcohol**: a **depressant**; slows the brain, poor judgment, liver harm, alcohol poisoning can kill. **Nicotine**: a **stimulant**; addictive, raises heart rate. **Marijuana (THC)**: memory, focus, reaction time. **Opioids** (fentanyl, pain pills): can **stop breathing**.
+- **Fake pills** can hold deadly **fentanyl**. One can kill.
+- The brain grows until about **25**, so it gets hooked more easily when young.
+> Why is one pill from a friend dangerous? => It may be **fake**, and a tiny amount of fentanyl is deadly.
+~ depressant = a drug that slows the brain and body
+~ stimulant = a drug that speeds up the body
+~ addiction = a disease in which a person cannot stop using despite harm
+? Alcohol is a | depressant | stimulant | vitamin | food :: It slows the brain.
+? How do opioids most often kill? | They stop breathing | They break bones | They cause fever | They cause a rash :: Overdose.
+! Why is a young brain at more risk? | It is still developing | It is bigger | It has no memory | It is asleep :: Until about age 25.
+! Vapes usually contain | nicotine | only water | vitamins | oxygen :: Even some labeled zero.
+! Taking someone else's prescription is | misuse | fine | a cure | a vaccine :: It was not made for you.
+#
+^ I can recognize pressure.
+- **Direct**: *Try it! Don't be a baby.* **Indirect**: you see others do it. **Media**: ads, shows, influencers. **Internal**: wanting to fit in.
+- **Fact**: most kids your age do **not** drink, vape or use drugs. People **overestimate** it.
+- Companies use **flavors and bright colors** to hook young people.
+- **Protective factors**: close family, clubs, sports, goals, friends who do not use.
+> *Everyone's doing it.* What is true? => **Most are not.** It is a pressure line.
+~ peer pressure = when people your age push you to do something
+? An ad with candy flavors and cool teens is | media pressure | a health tip | direct pressure | a law :: It sells an image.
+? *"Come on, just one puff."* is | direct pressure | internal pressure | media | support :: Spoken to you.
+! Most middle school students | do not vape or drink | do both | vape daily | drink weekly :: The large majority do not.
+! Which is a protective factor? | A team you enjoy | Being alone a lot | Friends who use | No goals :: It gives you reasons to say no.
+! Wanting to fit in is | internal pressure | media pressure | a crime | a drug :: It comes from inside.
+#
+^ I can refuse.
+- **Say no**: clear voice, eye contact, stand tall. **Give a reason** or a joke. **Change** the subject. **Offer** something else. **Leave.** **Repeat** it.
+- Have a plan: a **code word** to text a parent for a ride.
+- **Never** ride with a driver who has been drinking.
+- True friends accept no.
+> *"Want a hit?"* => *"**No thanks**, I've got practice tomorrow. Want to shoot hoops?"*
+~ refusal skill = a way of saying no and meaning it
+? Which refusal is strongest? | "No, I don't vape." with eye contact | "Um, maybe..." | A shrug | "Ask me later." :: Clear and firm.
+? Your ride home has been drinking. You | call someone else | get in and buckle up | drive | sit in back :: Never ride.
+! They keep asking. You should | walk away | give in | argue all night | try a little :: Leave.
+! What is a code word for? | Telling a parent you need out | A game | A password | A joke :: No questions asked.
+! *"Let's go get pizza instead"* is | offering something else | giving in | blaming | bragging :: It moves on.
+#
+^ I can get help.
+- **Overdose signs**: cannot wake, slow or no breathing, blue lips. **Call 911**, stay, roll them on their **side**. **Naloxone** (Narcan) can reverse opioids.
+- **Good Samaritan** laws in most states protect people who call for help.
+- Addiction is a **disease**, treatable; not a weakness. **Recovery** is possible.
+- Family member uses? It is **not your fault**. Tell a counselor; **Alateen** helps teens.
+- U.S. helpline: **1-800-662-4357** (SAMHSA), free, all day.
+> A friend drank and will not wake up. => **Call 911**, turn them on their side, stay. Do not let them "sleep it off".
+~ overdose = taking so much of a drug that the body shuts down
+~ naloxone = a medicine that reverses opioid overdose
+? Someone has blue lips and is hardly breathing. First | call 911 | let them sleep | give coffee | leave :: Every minute counts.
+? Naloxone reverses | an opioid overdose | alcohol | a cold | caffeine :: It is safe to give.
+! Why lay a passed-out person on their side? | So they do not choke on vomit | To wake them | To look neat | For photos :: The recovery position.
+! A parent drinks too much. Whose fault is it? | Not the child's | The child's | The teacher's | The dog's :: Addiction is a disease.
+! Which is true of addiction? | It can be treated | It is a choice each day | Only bad people have it | Nothing helps :: People recover.
+@g6 Programming with blocks and text | From dragging blocks to typing real code.
+#
+^ I can use sequence, selection and loops in text.
+- All programs use **sequence** (in order), **selection** (*if*), **iteration** (loops).
+- In **Python**: `print("Hi")`, `x = 5`, `if x > 3:`, `for i in range(4):`, `while x > 0:`. **Indenting** shows what is inside.
+- `=` stores. `==` compares.
+- **Types**: string "7", integer 7, float 7.0, boolean True. `input()` gives a **string**: use `int()`.
+> `for i in range(3): print(i)` prints => **0, 1, 2**. Counting starts at 0.
+~ iteration = repeating with a loop
+~ string = text in quotes
+~ boolean = True or False
+? What does == do? | Compares | Stores | Adds | Prints :: One = stores.
+?n `total = 0; for i in range(1, 5): total = total + i.` What is total at the end? | 10 |  | 0 :: 1 + 2 + 3 + 4 = 10
+!n How many times does `for i in range(7)` run? | 7 | times | 0 :: 6 + 1 = 7
+! `print("3" + "4")` shows | 34 | 7 | 3+4 | an error :: Strings join.
+!n `x = 10; while x > 3: x = x − 2.` What is x at the end? | 2 |  | 0 :: 10 − 2 − 2 − 2 − 2 = 2
+#
+^ I can use lists.
+- A **list** holds many values: `pets = ["cat", "dog", "fish"]`. **Index** starts at **0**: `pets[0]` is "cat".
+- `pets.append("bird")`, `len(pets)`, `pets[1] = "fox"`.
+- Loop: `for p in pets: print(p)`.
+- Index too big → **IndexError**. Last item: `pets[len(pets) − 1]` or `pets[-1]`.
+> nums = [4, 9, 2]. What is nums[1] + nums[2]? => 9 + 2 = **11**
+~ list = an ordered group of values with one name
+~ index = the position of an item, starting from 0
+? `a = [5, 6, 7].` What is a[0]? | 5 | 6 | 7 | 0 :: The first.
+?n `a = [2, 4, 6]; a.append(8).` What is len(a)? | 4 |  | 0 :: 3 + 1 = 4
+!n `n = [3, 8, 1, 6].` What is n[1] + n[3]? | 14 |  | 0 :: 8 + 6 = 14
+! `a = [1, 2, 3]; print(a[3])` gives | an error | 3 | 1 | 0 :: The last index is 2.
+! How do you do something to every item? | Use a for loop | Use one if | Use a print | Use a new name for each :: for item in list.
+#
+^ I can write functions with parameters and returns.
+- `def area(w, h): return w * h`. **Call**: `area(3, 4)` → 12.
+- **Return** sends a value back; **print** only shows it.
+- **Scope**: a variable made inside a function lives only there (**local**).
+- Good functions do **one** thing and have clear names.
+> `def double(n): return n * 2`. What is double(double(3))? => double(6) = **12**
+~ return = send a value back from a function
+~ local variable = one that exists only inside its function
+?n `def f(x): return x * 3 + 1.` What is f(5)? | 16 |  | 0 :: 5 × 3 + 1 = 16
+? What does return do? | Gives a value back | Prints to the screen | Repeats | Deletes :: You can store it.
+!n `def add(a, b): return a + b.` What is add(add(1, 2), 4)? | 7 |  | 0 :: 1 + 2 + 4 = 7
+! In `area(3, 4)`, 3 and 4 are | arguments | loops | returns | strings :: Values passed in.
+! A variable made inside a function | cannot be used outside | is global | is a list | never changes :: It is local.
+#
+^ I can debug text code.
+- **Syntax error**: broken grammar (missing colon); will not run. **Runtime error**: crashes while running (divide by 0). **Logic error**: runs, wrong answer.
+- **Read** the message: it gives the **line** and kind.
+- **Trace** by hand in a table. **Print** values. Test **edge cases** (0, empty, negative).
+- Fix **one** thing, test again. Explain it to a rubber duck.
+> `avg = a + b / 2` with a = 4, b = 6 gives 7. Why? => Division goes first. Use **(a + b) / 2** = 5.
+~ syntax error = a mistake in the grammar of code
+~ runtime error = one that happens while the program runs
+~ logic error = code that runs but gives the wrong answer
+? `if x > 5` with no colon is a | syntax error | logic error | runtime error | feature :: Python cannot read it.
+? Dividing by zero causes a | runtime error | syntax error | logic error | loop :: It crashes.
+! The program runs but says 2 + 2 is 22. | Logic error | Syntax error | No error | Runtime error :: It joined strings.
+! What does tracing mean? | Following values line by line | Drawing over it | Deleting | Guessing :: Make a table.
+! Which is a good edge case for a function that averages a list? | An empty list | A list of 5 | A list of 3 | A normal list :: Dividing by 0.
+@g6 Data and binary | Everything in a computer is 0s and 1s.
+#
+^ I can convert binary numbers.
+- A **bit** is 0 or 1 (off or on). **8 bits = 1 byte**.
+- **Binary** place values double: **128 64 32 16 8 4 2 1**.
+- 1011 = 8 + 2 + 1 = **11**. To binary: subtract the largest value that fits.
+- With n bits you can make **2^{n}** values: 8 bits → 256 (0–255).
+> 13 in binary? => 8 + 4 + 1 → **1101**
+~ bit = a single 0 or 1
+~ byte = 8 bits
+~ binary = the base-2 number system
+?n What is 1010 in decimal? | 10 |  | 0 :: 8 + 2 = 10
+? What is 6 in binary? | 110 | 101 | 11 | 111 :: 4 + 2.
+!n What is 11001 in decimal? | 25 |  | 0 :: 16 + 8 + 1 = 25
+!n How many different values can 5 bits show? | 32 |  | 0 :: 2 × 2 × 2 × 2 × 2 = 32
+! What is 20 in binary? | 10100 | 10010 | 11000 | 10101 :: 16 + 4.
+#
+^ I can explain how text and pictures become numbers.
+- **Text**: each character has a code. **ASCII**: A = 65, a = 97. **Unicode** covers all languages and emoji.
+- **Images**: a grid of **pixels**, each a color number. **RGB**: red, green, blue, 0–255 each. (255, 0, 0) is red; (255, 255, 255) white.
+- More pixels = higher **resolution**. More bits per pixel = more colors.
+- **Sound**: measured many thousands of times a second (**sampling**).
+> A 100 × 50 image has how many pixels? => 100 × 50 = **5,000**
+~ pixel = one dot of a digital image
+~ resolution = how many pixels an image has
+~ RGB = color made of red, green and blue light
+?n In ASCII, A is 65. What is E? | 69 |  | 0 :: 65 + 4 = 69
+? What color is (0, 0, 255)? | Blue | Red | Green | Black :: Only blue is on.
+!n How many pixels are in a 640 × 480 image? | 307200 | pixels | 0 :: 640 × 480 = 307200
+! What color is (0, 0, 0)? | Black | White | Gray | Red :: No light.
+! What does Unicode add to ASCII? | Characters from all languages | Sound | Color | Speed :: And emoji.
+#
+^ I can compare storage sizes.
+- **Byte → KB → MB → GB → TB**, each about **1,000** times the last (or 1,024).
+- A page of text ≈ 2 KB, a photo ≈ 3 MB, an HD movie ≈ 4 GB.
+- **RAM**: fast, forgets when off. **Storage** (SSD, hard drive): keeps.
+- **Cloud**: storage on someone else's computers. **Back up** important files.
+> How many 4 MB photos fit in 1 GB (1,000 MB)? => 1,000 ÷ 4 = **250**
+~ gigabyte = about a billion bytes
+~ RAM = short-term memory that clears when power is off
+? Order from small to large. | KB, MB, GB, TB | MB, KB, TB, GB | GB, MB, KB, TB | TB, GB, MB, KB :: Kilo, mega, giga, tera.
+?n A song is 5 MB. How many fit in 2,000 MB? | 400 | songs | 0 :: 2000 ÷ 5 = 400
+!n How many bits are in 6 bytes? | 48 | bits | 0 :: 6 × 8 = 48
+! What is lost when the power goes out? | What is in RAM | The hard drive | The cloud | The keyboard :: RAM is short-term.
+! Why back up files? | A device can break or be lost | To use space | To slow it down | For fun :: Keep a second copy.
+#
+^ I can explain compression.
+- **Compression** makes files smaller, so they send faster.
+- **Lossless**: get back every bit (ZIP, PNG). **Lossy**: throws away details you hardly notice (JPEG, MP3).
+- **Run-length encoding**: WWWWWBB → 5W2B.
+- Text and programs need **lossless**: one wrong letter matters.
+- Works best on data with **patterns**.
+> Encode AAAABBBCC. => **4A3B2C**: 6 characters, not 9.
+~ compression = making a file smaller
+~ lossless = nothing is lost
+~ lossy = some detail is thrown away
+? Which is lossy? | JPEG | ZIP | PNG | A text file :: It drops fine detail.
+? What is 3X2Y in full? | XXXYY | XYXYX | XXYYY | 3 + 2 :: Three X, two Y.
+! Which should use lossless? | A computer program | A phone photo | A pop song on a bus | A video call :: Every bit counts.
+!n A 900 KB file is cut to 300 KB. What percent smaller is it, to the nearest whole number? | 67 | % | 0.5 :: (900 − 300) ÷ 900 × 100 = 66.7
+! Run-length encoding helps least with | ABCDEFG | AAAAAA | WWWWBBBB | 000000 :: No repeats.
+@g6 Digital citizenship | Safe, honest and kind online.
+#
+^ I can protect my privacy.
+- **PII** (personally identifiable information): full name, address, birthday, phone, school, ID numbers.
+- Apps collect **data**: location, clicks, contacts. **Cookies** remember you. Free apps are often paid with **your data**.
+- Check **permissions**; say no to what an app does not need. Use privacy settings.
+- U.S. law **COPPA** limits collecting data on children **under 13**.
+> A flashlight app asks for your contacts. => **Deny.** It does not need them.
+~ PII = information that can identify you
+~ cookie = a small file a site saves to remember you
+? Which is PII? | Home address | Favorite song | A made-up name | The weather :: It points to you.
+? What do cookies do? | Remember you on a site | Feed you | Break screens | Make viruses :: Such as your login or cart.
+! Why are many apps free? | They earn from ads and data | They cost nothing to make | By law | They are old :: You pay with information.
+! COPPA protects | children under 13 | drivers | teachers | companies :: Their data online.
+! A quiz asks for your pet's name, first school and birthday. It may be | collecting answers to security questions | a kind gift | homework | harmless always :: Thieves use them.
+#
+^ I can spot false information.
+- **Misinformation**: false, shared by mistake. **Disinformation**: false on purpose.
+- **Lateral reading**: open new tabs and see what **others** say about the source.
+- **SIFT**: **S**top, **I**nvestigate the source, **F**ind better coverage, **T**race to the original.
+- **Reverse image search** shows if a photo is old. **Deepfakes** are AI-made videos or voices.
+- Strong anger or shock is a **signal to stop**.
+> A photo of a shark on a flooded street. First step? => **Stop**, then search the image. This one is a famous fake.
+~ disinformation = false information spread on purpose
+~ lateral reading = checking a source by looking at other sites
+~ deepfake = a fake video, picture or voice made by AI
+? The *S* in SIFT is | Stop | Share | Smile | Search only :: Before you share.
+? Lateral reading means | checking other sites about this one | reading sideways | reading slowly | reading the About page only :: Leave the page.
+! False news shared by your uncle, who believes it, is | misinformation | disinformation | a deepfake | satire always :: He did not mean to lie.
+! A post makes you furious. That is a reason to | check before you share | share fast | add insults | believe it :: Emotion spreads lies.
+! A reverse image search can tell you | where a photo first appeared | who will like it | its weight | the future :: Old photos get reused.
+#
+^ I can respect copyright.
+- **Copyright** protects creative work as soon as it is made: songs, pictures, code, writing.
+- **Creative Commons**: the maker lets you use it with rules (CC BY = give **credit**). **Public domain**: free to all (old works, NASA photos).
+- **Fair use**: small parts for teaching, comment, news, parody.
+- **Plagiarism**: passing off work as yours. **Piracy**: illegal copying.
+- AI text counts too: follow your school's rules and say when you used it.
+> A photo is marked CC BY. Can you use it? => **Yes, with credit** to the maker.
+~ copyright = the legal right of a creator over their work
+~ public domain = free for anyone to use
+~ fair use = limited use of protected work without permission
+? When does copyright begin? | When the work is made | When it is famous | After 50 years | When you pay :: It is automatic.
+? A CC BY license requires | credit | money | nothing | a password :: Name the creator.
+! Which is most likely fair use? | Quoting two lines in a review | Posting a whole movie | Selling copies of a song | Copying a whole book :: Small part, for comment.
+! Copying a friend's essay is | plagiarism | fair use | public domain | citing :: It is not your work.
+! Which is safe to use freely? | A public domain painting | A new movie clip | A friend's photo | A band's song :: No one owns the rights.
+#
+^ I can deal with cyberbullying.
+- Forms: mean messages, **exclusion**, rumors, **impersonation**, posting private pictures.
+- It can go on **all day** and reach many, and people feel hidden.
+- Target: **do not reply, save, block, report, tell**. Bystander: **do not share**, support, report.
+- Threats and private photos of minors can be **crimes**. Tell an adult and police.
+- Be careful yourself: jokes, piling on.
+> Someone makes a fake account with your name. => **Screenshot, report** it to the site, and **tell an adult**.
+~ impersonation = pretending to be someone else
+~ bystander = a person who sees something happen
+? What makes cyberbullying different? | It can happen at any hour and spread fast | It is not real | It hurts less | Teachers always see it :: There is no safe place from the phone.
+? What is the best first thing a target can do? | Save proof and do not reply | Reply angrily | Delete all | Quit school :: Evidence helps.
+! Leaving one person out of every group chat to hurt them is | exclusion, a form of bullying | normal | privacy | fair use :: Silence can wound.
+! A classmate's private photo is going around. You should | not share it and tell an adult | send it once | save it | laugh :: Sharing may be a crime.
+! How can you support a target? | Send a kind message | Ask what they did | Stay out of it | Share the post to show others :: Let them know they are not alone.
+@g6 Spanish basics | First words, first verbs, first conversation.
+#
+^ I can greet people and introduce myself.
+- *Hola* (hi), *Buenos días* (good morning), *Buenas tardes* (afternoon), *Buenas noches* (evening), *Adiós, Hasta luego*.
+- *¿Cómo te llamas? Me llamo Ana.* *¿Cómo estás? Bien, gracias. ¿Y tú?* *Mucho gusto.*
+- **tú** for friends, **usted** for adults and strangers: *¿Cómo está usted?*
+- Questions open with **¿** and exclamations with **¡**. **ñ** sounds like *ny*, **h** is silent, **j** like a strong *h*, **ll** like *y*.
+> Someone says *Mucho gusto.* => They are **pleased to meet you**. Reply *Igualmente.*
+~ hola = hello
+~ gracias = thank you
+~ usted = you (formal)
+? *¿Cómo te llamas?* asks for your | name | age | home | job :: Answer *Me llamo …*
+? You meet your teacher at 9 a.m. Say | Buenos días | Buenas noches | Adiós | Hasta luego :: Good morning.
+! Which is formal? | ¿Cómo está usted? | ¿Cómo estás? | ¿Qué tal? | ¿Y tú? :: Usted shows respect.
+! Which letter is silent in *hola*? | h | o | l | a :: Always silent.
+! Reply to *¿Cómo estás?* | Bien, gracias. | Me llamo Leo. | Adiós. | Buenas noches. :: It asks how you are.
+#
+^ I can use numbers, days and dates.
+- 1–10: *uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez*. 11–15: *once, doce, trece, catorce, quince*. 16 *dieciséis*, 20 *veinte*, 21 *veintiuno*, 30 *treinta*, 31 *treinta y uno*, 100 *cien*.
+- Days: *lunes, martes, miércoles, jueves, viernes, sábado, domingo*. No capitals. The week starts Monday.
+- *Hoy es martes. Es el cinco de mayo.* (day before month)
+- *Tengo doce años* = I am 12 (literally *I have*). *Es la una. Son las tres.*
+> 47 in Spanish? => ***cuarenta y siete***
+~ lunes = Monday
+~ hoy = today
+~ tengo = I have
+? What is *quince*? | 15 | 5 | 50 | 14 :: Once, doce, trece, catorce, quince.
+? Which day comes after *miércoles*? | jueves | martes | viernes | lunes :: Wednesday, then Thursday.
+! *Tengo trece años* means | I am 13 | I have 13 hats | It is 1:30 | There are 30 :: Spanish uses *have* for age.
+! May 5 in Spanish is | el cinco de mayo | mayo cinco | el mayo de cinco | cinco mayo de :: Day, then month.
+!n *Veinte más doce* is what number? | 32 |  | 0 :: 20 + 12 = 32
+#
+^ I can use ser and estar.
+- Both mean **to be**.
+- **ser**: *soy, eres, es, somos, son*. For **DOCTOR**: **D**escription, **O**ccupation, **C**haracteristic, **T**ime, **O**rigin, **R**elationship.
+- **estar**: *estoy, estás, está, estamos, están*. For **PLACE**: **P**osition, **L**ocation, **A**ction, **C**ondition, **E**motion.
+- *Soy de México. Estoy cansada.* *La sopa es buena* (in general) / *está fría* (now).
+> *Mi hermano ___ alto y ___ en casa.* => **es** (description), **está** (location)
+~ soy = I am (who or what)
+~ estoy = I am (how or where)
+? *Yo ___ de Perú.* | soy | estoy | eres | está :: Origin → ser.
+? *Los libros ___ en la mesa.* | están | son | es | está :: Location, plural.
+! *Nosotros ___ contentos hoy.* | estamos | somos | están | soy :: Emotion → estar.
+! *Mi madre ___ doctora.* | es | está | soy | son :: Occupation → ser.
+! *¿Qué hora ___? ___ las dos.* | es, Son | está, Están | son, Es | es, Está :: Time → ser.
+#
+^ I can describe my family and people.
+- *la madre, el padre, los padres, la hermana, el hermano, la abuela, el abuelo, la tía, el tío, la prima, el primo, la hija, el hijo*.
+- Nouns are **masculine** (*el, un*) or **feminine** (*la, una*). Plural: *los, las*.
+- **Adjectives agree** and usually go **after**: *la casa blanca, los gatos negros*.
+- *mi/mis, tu/tus, su/sus*. *Tengo dos hermanas.* *-ar* verbs: *hablo, hablas, habla, hablamos, hablan*.
+> *My sister is tall and funny.* => ***Mi hermana es alta y cómica.***
+~ hermano = brother
+~ abuela = grandmother
+~ alto = tall
+? *The white houses* is | las casas blancas | los casas blancos | las blancas casas | la casa blanca :: Feminine plural, adjective after.
+? *Mi tío* is my | uncle | aunt | cousin | grandpa :: tía is aunt.
+! *Tengo dos ___.* (brothers) | hermanos | hermano | hermanas | hermana :: Plural.
+! *El hijo de mi tía* is my | cousin | brother | uncle | nephew :: primo.
+! *Ella ___ español.* | habla | hablo | hablas | hablan :: She speaks.
+@g6 French basics | First words, first verbs, first conversation.
+#
+^ I can greet people and introduce myself.
+- *Bonjour* (hello, day), *Bonsoir* (evening), *Salut* (hi/bye to friends), *Au revoir*, *À bientôt*.
+- *Comment tu t'appelles ? Je m'appelle Léa.* *Ça va ? Ça va bien, merci. Et toi ?* *Enchanté(e).*
+- **tu** for friends and family, **vous** for adults, strangers or a group: *Comment allez-vous ?*
+- Most **final consonants** are silent: *Paris, petit*. **é** as in *café*; **ç** is *s*; **r** from the throat.
+> A shopkeeper says *Bonjour, madame.* => Reply ***Bonjour***. It is rude not to.
+~ bonjour = hello, good day
+~ merci = thank you
+~ vous = you (formal or plural)
+? *Comment tu t'appelles ?* asks for your | name | age | town | mood :: *Je m'appelle …*
+? You greet a friend. Say | Salut ! | Comment allez-vous ? | Au revoir | Enchanté, monsieur :: Informal.
+! Which is formal? | Comment allez-vous ? | Ça va ? | Salut ! | Et toi ? :: vous.
+! In *petit*, the last *t* is | silent | loud | like *d* | like *s* :: Most final consonants are.
+! Reply to *Ça va ?* | Ça va bien, merci. | Je m'appelle Max. | Bonsoir. | Au revoir. :: It asks how you are.
+#
+^ I can use numbers, days and dates.
+- 1–10: *un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix*. 11–16: *onze, douze, treize, quatorze, quinze, seize*. 17 *dix-sept*, 20 *vingt*, 21 *vingt et un*, 30 *trente*, 40, 50, 60 *soixante*.
+- **70** *soixante-dix* (60 + 10), **80** *quatre-vingts* (4 × 20), **90** *quatre-vingt-dix*.
+- Days: *lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche*. No capitals.
+- *Nous sommes mardi. C'est le cinq mai.* *J'ai douze ans* = I am 12. *Il est trois heures.*
+> 75 in French? => 60 + 15: ***soixante-quinze***
+~ lundi = Monday
+~ aujourd'hui = today
+~ ans = years
+?n What number is *quatre-vingt-dix-sept*? | 97 |  | 0 :: 4 × 20 + 17 = 97
+? Which day comes after *mercredi*? | jeudi | mardi | vendredi | lundi :: Wednesday, then Thursday.
+! *J'ai treize ans* means | I am 13 | I have 30 aunts | It is 3 o'clock | I have 13 coins :: French uses *have* for age.
+!n What number is *soixante-douze*? | 72 |  | 0 :: 60 + 12 = 72
+! May 5 in French is | le cinq mai | mai cinq | le mai cinq | cinq de mai :: Day, then month.
+#
+^ I can use être and avoir.
+- **être** (to be): *je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont*.
+- **avoir** (to have): *j'ai, tu as, il/elle/on a, nous avons, vous avez, ils/elles ont*.
+- **avoir** for age, hunger, thirst: *J'ai faim* (I'm hungry), *J'ai soif, J'ai froid*.
+- **Negative**: *ne … pas*: *Je ne suis pas fatigué. Je n'ai pas de chien.*
+> *We are French and we have a cat.* => ***Nous sommes français et nous avons un chat.***
+~ je suis = I am
+~ j'ai = I have
+~ ne … pas = not
+? *Tu ___ mon ami.* | es | as | est | ai :: You are.
+? *Ils ___ deux chiens.* | ont | sont | a | êtes :: They have.
+! *I'm hungry* is | J'ai faim | Je suis faim | Je faim | J'ai soif :: Avoir, not être.
+! Make negative: *Je suis grand.* | Je ne suis pas grand. | Je suis pas ne grand. | Ne je suis grand pas. | Je non suis grand. :: Around the verb.
+! *Vous ___ en France.* | êtes | avez | sommes | sont :: You are.
+#
+^ I can describe my family and people.
+- *la mère, le père, les parents, la sœur, le frère, la grand-mère, le grand-père, la tante, l'oncle, la cousine, le cousin, la fille, le fils*.
+- **le/un** masculine, **la/une** feminine, **l'** before a vowel, **les/des** plural.
+- **mon, ma, mes; ton, ta, tes; son, sa, ses**: match the **thing owned**: *ma sœur, mon frère, mes parents*.
+- Adjectives agree (often **+e**, **+s**) and mostly go after; **BAGS** (beauty, age, goodness, size) go before: *un petit chat noir*.
+- *-er* verbs: *je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent*.
+> *My sister is small and funny.* => ***Ma sœur est petite et amusante.***
+~ frère = brother
+~ grand-mère = grandmother
+~ petit = small
+? *my parents* is | mes parents | mon parents | ma parents | ses parents :: Plural.
+? *une voiture ___* (green) | verte | vert | verts | vertes :: Feminine: add e.
+! *Ma tante* is my | aunt | uncle | sister | cousin :: oncle is uncle.
+! *a small black dog* is | un petit chien noir | un noir chien petit | un chien petit noir | une petite chien noir :: Size before, color after.
+! *Nous ___ français.* (speak) | parlons | parlez | parlent | parle :: nous → -ons.

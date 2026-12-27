@@ -1,0 +1,1127 @@
+@g2 Solids, liquids and gases | See how the tiny bits in things behave.
+#
+^ I can tell what a solid is like.
+. The tiny balls stand for bits far too small to see. When it is cold they are packed and only shake in place. That is a solid. | {}
+- **Matter** is what everything is made of. It takes up space.
+- A **solid** keeps its own **shape**: a rock, a spoon, a toy.
+- You can cut, bend or break some solids, but each piece still has a shape.
+- Sand is made of tiny solid grains. It pours, but each grain keeps its shape.
+> Is a sponge a solid? It is soft. => **Yes.** It goes back to its own shape. Solids can be soft.
+~ matter = what all things are made of
+~ solid = something that keeps its shape
+? Which one is a solid? | A key | Milk | Steam | Air :: It keeps its shape.
+? What does a solid keep? | Its shape | Its heat | Its smell | Its sound :: Put it in a cup and it does not change.
+! You move a block from a box to a bowl. What happens to its shape? | It stays the same | It fills the bowl | It gets round | It floats away :: Solids keep their shape.
+! Sand pours like water. Why is it still a solid? | Each grain keeps its own shape | It is yellow | It is wet | It is heavy :: Look at one grain.
+! Which list has only solids? | Rock, book, ice | Milk, rock, juice | Air, book, cup | Water, ice, steam :: Ice is solid water.
+#
+^ I can tell what a liquid is like.
+. Warm it up until the balls slide past each other. That is a liquid. | {}
+- A **liquid** flows. It takes the **shape of its container**.
+- The **amount** stays the same when you pour it from a tall glass to a wide one.
+- Water, milk, oil and honey are liquids. Some flow fast and some flow slowly.
+- The top of a still liquid is flat.
+> You pour a cup of juice from a tall glass into a wide bowl. Is there less juice? => **No.** It looks lower but the amount is the same.
+~ liquid = something that flows and takes the shape of its container
+~ container = something that holds things, like a cup
+? Which one is a liquid? | Oil | A nail | Wood | Air :: It pours.
+? What shape is water in a round jar? | Round, like the jar | Square | It has no shape in a jar | Flat like paper :: It takes the shape of the jar.
+! Which flows most slowly? | Honey | Water | Milk | Juice :: It is thick.
+! You pour all the milk from a mug into a glass. What changes? | Its shape | How much there is | Its color | Its taste :: The amount stays the same.
+! How are a liquid and a solid different? | A solid keeps its shape and a liquid does not | A liquid is always hot | A solid is always hard | A liquid is always blue :: Liquids take the shape of the container.
+#
+^ I can tell what a gas is like.
+. Heat it more. The balls fly apart and fill the whole box. That is a gas. | {}
+- A **gas** spreads out to fill **all** the space it is in.
+- Most gases cannot be seen. **Air** is a mix of gases.
+- Air is real matter. It fills a balloon and pushes your kite.
+- **Bubbles** in soda are gas.
+> How do you know air is real if you cannot see it? => **Blow up a balloon.** The air takes up space and pushes the sides out.
+~ gas = something that spreads out to fill its space
+~ air = the gases all around us
+? What is inside a blown-up balloon? | Gas | Solid | Liquid | Nothing :: Air is a gas.
+? What does a gas do in a closed box? | Fills all of it | Sits at the bottom | Makes a ball | Turns to water :: It spreads out.
+! You push an empty cup upside down into water. The water does not fill it. Why? | Air is in the cup | The cup is magic | Water is too heavy | The cup is dirty :: Air takes up space.
+! What shows us that air moves? | Leaves blowing | A rock sitting still | A wall | A dark room :: Wind is moving air.
+! Which is a gas at room temperature? | Air | Milk | Butter | Glass :: You breathe it.
+#
+^ I can tell how heating and cooling change things.
+. Warm it, then cool it down again. The change goes both ways. | {}
+- **Melting**: a solid gets warm and becomes a liquid. Ice → water.
+- **Freezing**: a liquid gets cold and becomes a solid. Water → ice.
+- Water freezes and ice melts at **32°F**, or **0°C**.
+- When water gets hot, some becomes a gas called water vapor. This is **evaporating**. **Boiling** is when it bubbles.
+- Water is still water as a solid, liquid or gas.
+> A puddle is gone after a sunny day. Where did it go? => The water **evaporated** into the air.
+~ melt = change from solid to liquid
+~ freeze = change from liquid to solid
+~ evaporate = change from liquid to gas
+? What happens to ice in a warm room? | It melts | It freezes | It burns | It grows :: Heat turns it to water.
+? How do you turn juice into a frozen treat? | Make it very cold | Heat it | Shake it | Leave it in the sun :: Freezing makes it solid.
+! At what temperature does water freeze? | 32°F | 100°F | 212°F | 70°F :: That is the same as 0°C.
+! A chocolate bar melts and then cools. What happens? | It gets hard again | It stays liquid | It turns to gas | It turns to ice :: The change goes both ways, though its shape may be new.
+! Wet socks dry on a line. What happened to the water? | It evaporated | It froze | It melted | It turned to cloth :: It went into the air.
+@g2 Materials and their uses | Test materials and choose the best one for the job.
+#
+^ I can describe materials.
+- A **material** is what something is made of: wood, metal, plastic, glass, cloth, rubber, paper.
+- A **property** is something you can tell about it: hard, soft, bendy, smooth, rough, shiny, heavy.
+- The same object can be made of different materials. A spoon can be metal, wood or plastic.
+- Use your senses and simple tests to find out.
+> Describe a rubber band. => It is **soft, bendy and stretchy**.
+~ material = what something is made of
+~ property = something you can tell about a material
+? Which one is bendy? | Rubber | Glass | Brick | Stone :: You can bend it and it does not break.
+? What is a property of glass? | You can see through it | It is stretchy | It is soft | It is furry :: Clear is a property.
+! What is a window mostly made of? | Glass | Wool | Paper | Rubber :: It lets in light.
+! Which word tells a property? | Rough | Chair | Kitchen | Monday :: It tells how something feels.
+! Which two things are made of the same material? | A nail and a key | A sock and a brick | A cup and a cloud | A book and a rock :: Both are metal.
+#
+^ I can test if something is waterproof.
+- **Waterproof** materials keep water out: plastic, rubber, metal, glass.
+- **Absorbent** materials soak water up: paper towels, sponges, cotton.
+- To be **fair**, use the same amount of water on each and wait the same time.
+- Change only one thing: the material.
+> You drip water on foil, a napkin and a plastic bag. Which gets wet through? => The **napkin**. It is absorbent.
+~ waterproof = does not let water in
+~ absorbent = soaks up water
+? Which is best for a raincoat? | Plastic | Paper | Cotton | Sponge :: Water runs off.
+? Which is best for wiping a spill? | A sponge | Foil | A plastic bag | A plate :: It soaks up water.
+! You use 5 drops on cloth and 50 drops on foil. What is wrong? | It is not fair, the amounts differ | Foil is shiny | You need more cloth | Nothing :: Use the same number of drops.
+! Why are boots made of rubber? | To keep feet dry | To soak up water | To be see-through | To be heavy :: Rubber is waterproof.
+! Which is not waterproof? | A paper bag | A metal pot | A glass jar | A plastic cup :: Paper soaks up water.
+#
+^ I can choose the best material for a job.
+- Think about what the thing must **do**. Then pick a material with the right properties.
+- A bridge must be **strong**. A pillow must be **soft**. A pan must not **melt**.
+- A pan is metal because heat goes through it. Its handle is often plastic or wood to protect your hand.
+- **Engineers** test materials before they build.
+> Pick a material for a boat: paper, plastic or a sponge. => **Plastic.** It is light and waterproof.
+~ engineer = a person who designs and builds things to solve problems
+~ strong = hard to break
+? Why not make a hammer out of glass? | It would break | It would be too soft | It is waterproof | It is clear :: Hammers must be strong.
+? Which is best for a warm blanket? | Wool | Metal | Glass | Paper :: It is soft and holds in heat.
+! Which is the best reason to make a slide out of smooth metal or plastic? | You can slip down easily | It soaks up water | It is soft | It is furry :: Rough things slow you down.
+! A pan has a wooden handle. Why? | It does not get as hot | It is prettier | It melts | It is heavy :: Heat does not pass through wood well.
+! You build a house for a toy pig in the wind. What should you test? | Which wall is hardest to blow down | Which wall is reddest | Which wall smells good | Which wall is oldest :: Test the property you need.
+#
+^ I can tell which changes can be undone.
+- Some changes can be **undone**: ice melts and can freeze again. Paper folds and unfolds.
+- Some cannot: a cooked egg cannot be raw again. Burned paper is ash forever.
+- **Heating** often causes a change you cannot undo, such as baking a cake.
+- You can take blocks apart and build something new from the same pieces.
+> Can you undo mixing sand and pebbles? => **Yes.** You can pick them out or use a sieve.
+~ undo = change back
+? Which change can be undone? | Freezing water | Burning wood | Baking bread | Frying an egg :: Ice melts back to water.
+? Which change cannot be undone? | Burning a match | Folding a shirt | Melting ice | Tying a knot :: You cannot get the match back.
+! You build a tower and then use the same blocks to make a wall. What stayed the same? | The pieces | The shape | The height | The name :: The parts were just put together in a new way.
+! Cake batter is baked. Can you get the eggs back? | No | Yes, if it cools | Yes, with cold water | Yes, with a sieve :: Baking made something new.
+! Butter melts in a pan. What will make it solid again? | Cooling it | Heating it more | Stirring | Adding salt :: This change goes both ways.
+@g2 Plants and pollination | Find out what plants need and who helps them.
+#
+^ I can test what plants need.
+- Plants need **water, light, air** and **room** to grow. Most also take **minerals** from soil.
+- To test if plants need light: put one in the sun and one in the dark. Keep **everything else the same**.
+- Too much water can harm roots, too.
+- Different plants need different amounts. A cactus needs little water.
+> Two bean plants get the same water. One is in a dark box. After 2 weeks it is pale and weak. What do you learn? => Plants need **light** to grow well.
+~ minerals = things in soil that help plants grow
+~ fair test = a test where you change only one thing
+? In a test about water, what should be different? | How much water each plant gets | The kind of plant | The light | The pot size :: Change only the thing you test.
+? Which plant needs little water? | A cactus | A water lily | Rice | A fern :: It lives in dry places.
+! You want to know if plants need light. What must be the same? | Water, soil and kind of plant | The amount of light | Nothing | Only the color of the pot :: Then only light can make the difference.
+! What might happen to a plant that gets too much water? | Its roots may rot | It will fly | It turns to ice | It makes more light :: Roots need air too.
+! One plant has light and water. One has light but no water. Which dies first? | The one with no water | The one with water | Both on the same day | Neither :: Plants need water.
+#
+^ I can tell what pollen does.
+- **Pollen** is a fine powder, often yellow, made by flowers.
+- To make seeds, pollen must get to a special part of a flower of the same kind. This is **pollination**.
+- After pollination, the flower can make **seeds** and often **fruit**.
+- No pollination means no apples, no pumpkins and no berries.
+> A bee visits an apple flower with pollen from another apple tree. What can happen next? => The flower is pollinated. It can grow into an **apple** with seeds.
+~ pollen = powder made by flowers that helps make seeds
+~ pollination = pollen getting to the right part of a flower
+? What is pollen? | A powder from flowers | A kind of bee | A leaf | A drink :: It rubs off on bees.
+? What can a flower make after it is pollinated? | Seeds | Rain | Roots only | Honey :: Seeds grow into new plants.
+! A farmer has apple trees but no bees. What may happen? | There will be few apples | There will be more apples | The trees will turn blue | Nothing at all :: Most apple flowers need pollinating.
+! Can pollen from a rose help a bean plant make beans? | No, it must be the same kind | Yes, any pollen works | Only at night | Only in winter :: The plants must match.
+! What is the right order? | Flower, pollination, fruit | Fruit, pollination, flower | Pollination, flower, fruit | Fruit, flower, pollination :: The fruit comes after.
+#
+^ I can name helpers that carry pollen.
+- Animals that carry pollen are **pollinators**: bees, butterflies, moths, some birds, bats and beetles.
+- They come for sweet **nectar**. Pollen sticks to their bodies. They carry it to the next flower.
+- The flower and the animal **help each other**.
+- **Wind** carries pollen for grasses, corn and many trees. Those flowers are not bright, as they do not need to bring animals.
+> You make a model bee from a pipe cleaner. Why is fuzzy better than smooth? => Pollen **sticks** to the fuzz.
+~ pollinator = an animal that carries pollen
+~ nectar = sweet juice in flowers
+? Why do bees visit flowers? | To get food | To sleep | To paint them | To plant them :: They drink nectar and collect pollen.
+? What part of a bee does pollen stick to? | Its fuzzy body | Its eyes only | Its stinger only | Nothing :: Hairs hold the powder.
+! Which plant is pollinated mostly by wind? | Grass | A bright red flower | A sweet-smelling rose | A sunflower :: Its flowers are small and plain.
+! How do the bee and the flower help each other? | The bee gets food and the flower gets pollinated | The flower gets food and the bee gets seeds | The bee gives water | They do not :: Both get something.
+! A bat drinks nectar at night. Which flower is it likely to visit? | A pale one that opens at night | One that closes at sunset | A plastic one | A leaf :: Bats fly at night, and pale colors show up in the dark.
+#
+^ I can tell how seeds travel.
+- Seeds need to get **away** from the parent plant to have light, water and room.
+- **Wind**: dandelions have fluff, and maple seeds spin.
+- **Water**: coconuts float.
+- **Animals**: burrs stick to fur. Birds eat berries and drop the seeds. Squirrels bury nuts and forget some.
+- Some pods **pop** open and shoot out seeds.
+> A seed has tiny hooks. How does it travel? => It **sticks to fur** or socks.
+~ scatter = spread out over a place
+~ burr = a seed case with hooks
+? How does a dandelion seed travel? | By wind | By water | By popping | By digging :: Its fluff works like a parachute.
+? How does a coconut travel to a new beach? | It floats | It flies | It sticks to fur | It walks :: It is light enough to float.
+! Why is it bad if all seeds fall right under the parent plant? | They would be crowded and shaded | They would be too warm | They would see the parent | It is not bad :: They would fight for light and water.
+! A bird eats a cherry and drops the seed far away. The bird | moved the seed | pollinated a flower | made a seed | ate a leaf :: Moving seeds and moving pollen are two different jobs.
+! Which seed is made for wind? | A light one with wings | A heavy, round one | One inside a juicy berry | One with hooks :: Wings help it glide.
+@g2 Life cycles | Follow living things from start to grown-up and around again.
+#
+^ I can tell the life cycle of a butterfly.
+- A **life cycle** is the changes a living thing goes through, again and again.
+- **Egg → caterpillar (larva) → chrysalis (pupa) → butterfly (adult).**
+- The caterpillar eats and eats. It sheds its skin as it grows.
+- Inside the chrysalis its body changes. The butterfly comes out, dries its wings and flies.
+- A big change like this is called **metamorphosis**.
+> What comes right after the caterpillar? => The **chrysalis**.
+~ life cycle = how a living thing starts, grows and makes new ones
+~ chrysalis = the hard case where a caterpillar changes
+? What comes out of a butterfly egg? | A caterpillar | A small butterfly | A chrysalis | A leaf :: The larva hatches first.
+? What does a caterpillar do most? | Eats | Flies | Lays eggs | Sleeps in a case :: It stores food to change.
+! Which order is right? | Egg, caterpillar, chrysalis, butterfly | Egg, chrysalis, caterpillar, butterfly | Caterpillar, egg, butterfly, chrysalis | Butterfly, chrysalis, egg, caterpillar :: It hatches, eats, changes, then flies.
+! At which stage are eggs laid? | Butterfly | Caterpillar | Chrysalis | Egg :: Only the adult lays eggs.
+! What is happening in the chrysalis? | The body is changing | It is eating leaves | It is laying eggs | Nothing :: It becomes a butterfly.
+#
+^ I can tell the life cycle of a frog.
+- **Eggs in water → tadpole → tadpole with legs → froglet → adult frog.**
+- A **tadpole** has a tail and breathes under water with **gills**.
+- It grows back legs, then front legs. Its tail shrinks.
+- An adult frog breathes air with **lungs**. It lives on land and in water.
+- Frogs are **amphibians**.
+> A small animal in a pond has a tail and two back legs. What is it? => A **tadpole** turning into a frog.
+~ tadpole = a baby frog that lives in water
+~ gills = body parts for breathing under water
+? Where do most frogs lay eggs? | In water | In a nest in a tree | In the sand | In a cave :: The eggs are soft like jelly.
+? What does a tadpole lose as it grows up? | Its tail | Its legs | Its eyes | Its mouth :: The tail shrinks away.
+! Which grows first on a tadpole? | Back legs | Front legs | Lungs and wings | Ears :: Then the front legs come.
+! How does a tadpole breathe? | With gills | With its tail | With lungs like yours from the first day | It does not :: Like a fish.
+! How are a frog and a butterfly alike? | The young look very different from the adult | Both have wings | Both hatch in water | Both have a chrysalis :: Both go through a big change.
+#
+^ I can tell the life cycle of a chicken.
+- **Egg → chick → young chicken → adult** (hen or rooster).
+- A hen sits on eggs to keep them **warm** for about **21 days**.
+- The chick taps the shell open with a bump on its beak.
+- A chick looks a lot **like** its parents. It grows feathers and gets bigger.
+- The eggs people buy at a store will usually not grow into chicks.
+> How is a chick different from a caterpillar? => A chick **looks like its parent**, just small and fluffy. A caterpillar looks nothing like a butterfly.
+~ hatch = come out of an egg
+~ hen = a female chicken
+? Why does a hen sit on her eggs? | To keep them warm | To break them | To hide from rain | To sleep :: Chicks need warmth to grow.
+? About how many weeks does a chick take to hatch? | 3 | 1 | 10 | 52 :: 21 days is 3 weeks.
+! What is a baby chicken called? | A chick | A calf | A kit | A cub :: Calves are cows. Cubs are bears.
+! What comes after the chick? | A young chicken | An egg right away | A chrysalis | A tadpole :: It must grow up first.
+! Which baby animal looks most like its parent? | A chick | A caterpillar | A tadpole | A grub :: The others change shape.
+#
+^ I can tell the life cycle of a plant.
+- **Seed → sprout → young plant → adult plant with flowers → fruit with seeds.**
+- Then the seeds fall and it begins **again**. That is why we draw a life cycle as a circle.
+- Some plants, like beans, live for just one season. Trees can live hundreds of years.
+- All living things are born, grow, make new ones and die.
+> Why draw it as a circle and not a line? => The last step makes **new seeds**, and those start the first step again.
+~ sprout = a very young plant
+~ adult = grown up
+? What comes after the seed? | A sprout | A flower | A fruit | A tree :: It is the first small shoot.
+? Which part starts the cycle again? | The seed | The stem | The leaf | The root :: Seeds make new plants.
+! What do all living things do? | Grow and make more of their kind | Lay eggs | Have flowers | Change into butterflies :: It is part of every life cycle.
+! Which lives longest? | An oak tree | A bean plant | A butterfly | A sunflower :: Oaks can live for hundreds of years.
+! A plant never makes seeds. What will happen after it dies? | It will not have new plants from seeds | It will come back | It will turn into an animal | Two will grow :: Seeds carry on the kind.
+@g2 Land and water on Earth | Explore the shapes of land and where water is found.
+#
+^ I can tell about oceans, rivers and lakes.
+. Turn the globe. How many big oceans can you find? Do they join up? | {}
+- **Oceans** are huge and **salty**. They cover most of the Earth.
+- **Lakes** and **ponds** have land all around. Most have **fresh** water.
+- A **river** is fresh water that flows downhill, often to the sea. A **stream** is a small river.
+- We drink fresh water. Salty water makes you ill.
+> Water with land all around it, and not salty. What is it? => A **lake** (or a pond if it is small).
+~ ocean = a huge body of salty water
+~ fresh water = water that is not salty
+? Which has salty water? | An ocean | Most lakes | A stream | Rain :: Sea water is full of salt.
+? Which way do rivers flow? | Downhill | Uphill | In circles | They do not move :: Water goes from high to low.
+! Which is the biggest? | An ocean | A lake | A pond | A river :: Oceans cover most of Earth.
+! Can you drink ocean water when you are thirsty? | No, it is too salty | Yes | Only when it is cold | Only at night :: It makes you more thirsty.
+! Where do many rivers end? | In the sea | On a mountain top | In the clouds | Under a house :: They carry water down to the ocean.
+#
+^ I can name shapes of land.
+- A **mountain** is very high land. A **hill** is lower and rounder.
+- A **valley** is low land between hills or mountains.
+- A **plain** is wide, flat land. A **plateau** is high and flat.
+- An **island** has water all around it. A **peninsula** has water on three sides.
+- These are called **landforms**.
+> You stand on low land with a river. There are hills on both sides. Where are you? => In a **valley**.
+~ landform = a shape of land
+~ valley = low land between hills
+~ island = land with water all around
+? What is an island? | Land with water all around | Water with land all around | A tall hill | Flat land :: A lake is the opposite.
+? Which is best for a big wheat field? | A plain | A mountain | A cliff | A canyon :: Flat land is easy to farm.
+! Which is the highest landform? | A mountain | A valley | A plain | A hill :: Some have snow all year.
+! What is between two mountains? | A valley | An ocean | A plateau | A beach :: The low part.
+! Florida has water on three sides. It is a | peninsula | lake | island | valley :: An island would have water on all sides.
+#
+^ I can tell where ice is found on Earth.
+. Look at the top and bottom of the globe. These are the coldest places. | {}
+- Water on Earth can be **solid**: ice and snow.
+- The coldest places are the **North Pole** and the **South Pole**.
+- **Antarctica**, at the South Pole, is land covered by thick ice. At the North Pole there is ice floating on the sea.
+- A **glacier** is a huge, slow river of ice. An **iceberg** is a big piece of ice floating in the sea.
+- High mountains have ice too, even in warm lands.
+> There is snow on a mountain near the equator. How? => It is very **high**, and high places are cold.
+~ glacier = a huge mass of ice that moves slowly
+~ iceberg = a big piece of ice floating in the sea
+? What is an iceberg? | Ice floating in the sea | A frozen tree | A cold cloud | A snowy hill :: Most of it is under water.
+? Where is Antarctica? | At the South Pole | At the equator | At the North Pole | In Africa :: It is a cold continent.
+! Which is water as a solid? | A glacier | A river | A cloud of steam | Rain :: It is made of ice.
+! What is under the ice at the North Pole? | Ocean | A big country | A mountain | Sand :: The ice floats.
+! If a glacier melts, what does it become? | Liquid water | Sand | Air at once | Rock :: Melting turns solid to liquid.
+#
+^ I can read a map of land and water.
+. Find a blue area and a green or brown area on the globe. | {}
+- Maps use **colors**: blue for water, often green for low land and brown for high land.
+- The **key** tells what each color means.
+- Blue lines are rivers. Look for where they start and end.
+- You can make a **model** of a place from clay or sand to show its shape.
+> On a map a blue line starts in a brown area and ends at a big blue area. What does it show? => A **river** that starts in the mountains and flows to the sea.
+~ model = a small copy that shows how something is
+~ key = the box that tells what colors and signs mean
+? What does a thin blue line on a map show? | A river | A road | A fence | A city :: Blue is water.
+? The key says brown is high land. A brown spot is | a mountain | a lake | a beach | a pond :: Brown means high.
+! What can a clay model show that a flat map cannot show as well? | How high and low the land is | The names | The colors | The page number :: You can feel the hills.
+! A small green spot is in the middle of a big blue area. What is it? | An island | A lake | A mountain range | A road :: Land with water all around.
+! Where would you look to learn what a color means? | The key | The title | The edge | The back :: Keys explain the map.
+@g2 How land changes | See how fast and slow events shape the Earth.
+#
+^ I can name fast changes to land.
+- Some changes happen in **seconds, hours or days**.
+- An **earthquake** shakes the ground. A **volcano** can pour out hot melted rock called lava.
+- A **landslide** is rock and soil sliding down a hill.
+- A **flood** or a big storm can wash away a beach in one night.
+> After days of rain, a hillside slides onto a road. What is it? Fast or slow? => A **landslide**. It is **fast**.
+~ earthquake = a sudden shaking of the ground
+~ volcano = an opening in the Earth where hot rock comes out
+? Which is a fast change? | A volcano erupting | A river cutting a canyon | A mountain wearing down | A rock getting smooth :: It can happen in minutes or days.
+? What does an earthquake do? | Shakes the ground | Makes snow | Grows trees | Cools lava :: It can crack roads.
+! What is lava? | Hot, melted rock | Cold mud | Wet sand | Ice :: It cools and makes new rock.
+! What can cause a landslide? | Heavy rain | A rainbow | A full moon | A warm day in spring :: Wet soil gets heavy and slips.
+! A beach is much smaller after one stormy night. This change was | fast | slow | not real | good :: It took only a night.
+#
+^ I can name slow changes to land.
+- Some changes take **hundreds, thousands or millions of years**.
+- **Weathering** breaks rock into small bits. Water, ice, wind and roots do it.
+- **Erosion** carries the bits away.
+- The **Grand Canyon** was cut by a river over millions of years.
+- We cannot watch it happen, but we can see clues.
+> Water gets in a crack in a rock and freezes. Ice takes more room. What happens over many winters? => The crack grows until the rock **breaks**.
+~ weathering = breaking rock into small bits
+~ erosion = carrying bits of rock and soil away
+? Which is a slow change? | A river cutting a canyon | An earthquake | A landslide | A flood :: It takes millions of years.
+? What made the Grand Canyon? | A river | A digger | One storm | A volcano :: The Colorado River cut down through the rock.
+! What is the difference between weathering and erosion? | One breaks rock, the other moves it | They are the same | One is hot, the other cold | One makes water :: Break, then take away.
+! How can a tree root break a rock? | It grows in a crack and pushes | It eats the rock | It heats the rock | It cannot :: Roots get thicker each year.
+! Why can we not watch a mountain wear down? | It is too slow | It is too dark | It happens at night | It is too small :: It takes far longer than a life.
+#
+^ I can tell how wind and water shape land.
+- Moving **water** picks up sand and stones. They rub rocks smooth.
+- Fast water carries more than slow water. When it slows, it **drops** the sand and mud.
+- **Waves** wear away cliffs and make beaches.
+- **Wind** moves dry sand and builds hills called **dunes**.
+> Why are stones in a river smooth and round? => They **roll and rub** together for years.
+~ dune = a hill of sand made by wind
+~ deposit = drop something in a new place
+? What makes sand dunes? | Wind | Trees | Lava | Snow :: It blows sand into hills.
+? Stones in a river are smooth because | they rub together | they are new | they are wet | they melted :: Rubbing takes off sharp edges.
+! You pour water on a pile of sand. What happens? | It washes some sand away | The sand turns to rock | Nothing | The sand floats up :: It is like erosion on a small scale.
+! Where does a river drop the mud it carries? | Where it slows down | Where it is fastest | At the top of the hill | In the air :: Slow water cannot hold it.
+! What do waves do to a cliff? | Wear it away | Make it taller | Paint it | Dry it out :: Each wave takes a tiny bit.
+#
+^ I can tell ways to slow erosion.
+- **Plants** hold soil with their roots. Planting grass and trees helps.
+- **Walls** and rocks can stop waves from taking a beach.
+- **Windbreaks** are rows of trees or fences that slow the wind.
+- Farmers plow **across** a hill, not down it, so water does not rush.
+- People **compare** ideas to see which works best.
+> Rain washes soil off a bare hill. Name one way to stop it. => **Plant grass.** Its roots hold the soil.
+~ windbreak = trees or a fence that block wind
+~ solution = a way to fix a problem
+? How do plants help? | Roots hold the soil | Leaves eat sand | They make rain stop | They push water faster :: Bare soil washes away easily.
+? What does a windbreak do? | Slows the wind | Makes wind | Stops rain | Cools lava :: Less wind moves less soil.
+! Two hills: one with grass, one bare. After rain, which lost more soil? | The bare one | The grassy one | They are the same | Neither :: Nothing held the soil.
+! A town wants to save its beach from waves. Which could help? | A wall of rocks | Cutting down plants | Digging holes | Adding more water :: Rocks break the waves.
+! You test 3 ways to stop sand washing away. What must be the same? | How much water you pour | The way you stop it | Nothing | The name :: Then the test is fair.
+@g2 Pushes and pulls | Make things start, stop, speed up and turn.
+#
+^ I can tell a push from a pull.
+- A **push** moves something **away** from you. A **pull** moves it **toward** you.
+- A push or a pull is called a **force**.
+- You need a force to make a still thing start to move.
+- Kicking is a push. Opening a drawer is a pull.
+> You zip up your coat. Is it a push or a pull? => You **pull** the zipper up.
+~ force = a push or a pull
+~ motion = movement
+? Which is a pull? | Tugging a rope | Kicking a ball | Closing a drawer | Throwing :: The rope comes toward you.
+? Which is a push? | Kicking a ball | Opening a drawer | Dragging a sled behind you | Picking up a bag :: The ball goes away from you.
+! What does a still toy car need to start moving? | A force | A color | A name | A shadow :: A push or a pull.
+! Two kids push a box from two sides with the same force. What happens? | It does not move | It goes left | It goes up | It breaks :: The pushes cancel out.
+! Riding a wagon, your friend walks in front holding the handle. Your friend | pulls | pushes | does nothing | lifts :: You move toward your friend.
+#
+^ I can make things go faster, slower or turn.
+- A **bigger** push makes a thing go faster or farther.
+- A push **against** the way it is going slows or stops it.
+- A push from the **side** makes it turn.
+- Heavy things need a bigger push than light things.
+- When things **bump**, they push each other and can change direction.
+> A ball rolls to you. You kick it to the left. What did your kick do? => It changed the ball's **direction** and speed.
+~ speed = how fast something goes
+~ direction = the way something is going
+? How do you make a swing go higher? | Push harder | Push softer | Stop pushing | Sit still :: A bigger force makes more motion.
+? You catch a ball. Your hands | stop it | speed it up | make it heavier | make it turn red :: They push against its motion.
+! Which needs the biggest push? | A full shopping cart | An empty cart | A toy car | A ball :: It is the heaviest.
+! Two marbles roll and hit. What can happen? | They change direction | They always stop forever | They join | They go up :: Each pushes the other.
+! A ball rolls straight. How do you make it curve left? | Push it from the right side | Push it from behind | Pull it back | Do nothing :: A push from the right sends it left.
+#
+^ I can tell what magnets do.
+- A **magnet** pulls things made of **iron** or **steel**, like paper clips.
+- It does not pull wood, plastic, glass, or metals like copper and aluminum.
+- Magnets have two ends called **poles**, north and south.
+- **Opposite** poles pull together. The **same** poles push apart.
+- A magnet can work without touching.
+> You bring two magnets close and they push apart. Why? => The **same poles** face each other.
+~ magnet = something that pulls iron and steel
+~ pole = an end of a magnet
+? Which will a magnet pull? | A steel paper clip | A wooden stick | A plastic cup | A glass bead :: Steel has iron in it.
+? North and south poles of two magnets | pull together | push apart | do nothing | melt :: Opposites attract.
+! Do magnets pull all metals? | No, not copper or aluminum | Yes, all of them | Only gold | Only shiny ones :: Most often iron and steel.
+! A magnet moves a paper clip through paper. What does this show? | It can pull without touching | Paper is a magnet | The clip is alive | The paper is metal :: The force works across a small space.
+! Two south poles face each other. They | push apart | pull together | stick | turn north :: Same poles push.
+#
+^ I can tell what friction does.
+- **Friction** is a force that happens when things **rub**. It slows things down.
+- **Rough** surfaces like carpet make more friction. **Smooth** ones like ice make less.
+- Friction makes **heat**. Rub your hands together!
+- We want friction in shoes and brakes. We want less on a slide.
+> A toy car goes far on tile but not on grass. Why? => Grass is rougher, so it has **more friction**.
+~ friction = a force that slows things that rub
+~ surface = the outside or top of something
+? Where will a ball roll farthest? | On a smooth floor | On thick carpet | On sand | On long grass :: Less friction.
+? Why do sneakers have bumpy soles? | To grip the ground | To look cute | To slide more | To be lighter :: More friction stops slipping.
+! Rub your hands fast. What do you feel? | Heat | Cold | Water | Nothing :: Friction makes heat.
+! Why is it easy to slip on ice? | There is little friction | There is a lot of friction | Ice pulls you | Ice is a magnet :: Your shoes cannot grip.
+! You test cars on 3 ramps: carpet, wood and sandpaper. What should you keep the same? | The car and the height of the ramp | The surface | Nothing | The distance it rolls :: Change only the surface.
+@g2 Continents and oceans | Learn the big pieces of land and water on Earth.
+#
+^ I can name the seven continents.
+. Turn the globe slowly. Count each big piece of land. | {}
+- A **continent** is one of Earth's largest areas of land.
+- The seven are **Africa, Antarctica, Asia, Australia, Europe, North America** and **South America**.
+- **Asia** is the largest. **Australia** is the smallest.
+- **Antarctica** is the coldest. No one lives there all their life, but scientists visit.
+- Some countries teach a different number, because Europe and Asia are joined.
+> Which continent has penguins, ice and no countries? => **Antarctica**.
+~ continent = one of the largest areas of land on Earth
+? Which is the biggest continent? | Asia | Africa | Europe | Australia :: It also has the most people.
+? Which of these is a continent? | Africa | Canada | Paris | Pacific :: Canada is a country, Paris a city, the Pacific an ocean.
+! Which continent is the smallest? | Australia | Europe | Antarctica | South America :: It is also a country.
+! Which two continents have America in the name? | North and South | East and West | Big and Small | Upper and Lower :: They are joined by a thin strip of land.
+!n There are 7 continents. You have been to 2. How many are left to visit? | 5 | continents | 0 :: 7 − 2 = 5
+#
+^ I can name the five oceans.
+. Find the widest blue area. That is the Pacific. | {}
+- The five are the **Pacific, Atlantic, Indian, Southern** and **Arctic**.
+- The **Pacific** is the biggest and deepest.
+- The **Arctic** is the smallest and is very cold.
+- They all **join**, so it is really one big ocean with five names.
+- The **Atlantic** is between the Americas and Europe and Africa.
+> You sail from New York to England. Which ocean do you cross? => The **Atlantic**.
+~ ocean = one of the five huge areas of salty water
+? Which ocean is the biggest? | Pacific | Arctic | Indian | Atlantic :: It is bigger than all the land put together.
+? Which ocean is around the North Pole? | Arctic | Southern | Indian | Pacific :: It is icy.
+! Which ocean is around Antarctica? | Southern | Arctic | Atlantic only | Indian only :: It is in the far south.
+! Which one is not an ocean? | Asia | Indian | Pacific | Arctic :: Asia is a continent.
+! Which is between Africa and Australia? | Indian Ocean | Arctic Ocean | Atlantic Ocean | North Sea :: India sits at the top of it.
+#
+^ I can use a compass.
+- A **compass** has a needle that points **north**.
+- The four main directions are **north, east, south, west**. Go clockwise and say **N**ever **E**at **S**oggy **W**affles.
+- A **compass rose** on a map shows the directions.
+- North and south are opposites. East and west are opposites.
+- The Sun rises in the east and sets in the west.
+> You face east and turn all the way around to face behind you. Where do you face? => **West**, the opposite of east.
+~ compass = a tool that points north
+~ compass rose = a star on a map that shows directions
+? What does a compass needle point to? | North | The Sun | Home | The sea :: It is a tiny magnet.
+? What is the opposite of south? | North | East | West | Up :: They point away from each other.
+! You face north. What is on your right? | East | West | South | Down :: N, E, S, W go clockwise.
+! You want to walk toward the sunset. Which way do you go? | West | East | North | South :: The Sun sets in the west.
+! What on a map shows which way is north? | The compass rose | The title | The border | The page number :: Look for the N.
+#
+^ I can find my place on the globe.
+. Find your continent. Which ocean is closest to it? | {}
+- The **equator** is a pretend line around the middle of the Earth. It is hot near there.
+- The **poles** are at the top and bottom. It is cold there.
+- Say where you are, from small to big: town, state, **country, continent**, Earth.
+- Places near the equator are warm all year.
+> Brazil is on the equator. Greenland is near the North Pole. Which is warmer? => **Brazil.**
+~ equator = a pretend line around the middle of the Earth
+~ pole = the far north or far south point of Earth
+? Where is it hottest? | Near the equator | At the South Pole | At the North Pole | On a glacier :: The Sun is high in the sky there.
+? Which continent is the United States on? | North America | Europe | Asia | South America :: With Canada and Mexico.
+! Can you see the equator when you cross it? | No, it is a pretend line | Yes, it is painted | Yes, it is a wall | Only at night :: People drew it on maps.
+! Which goes from smallest to biggest? | City, country, continent | Continent, country, city | Country, city, continent | City, continent, country :: Each one is inside the next.
+! China is on which continent? | Asia | Africa | Europe | Australia :: The largest continent.
+@g2 Communities then and now | Compare how people lived long ago and today.
+#
+^ I can tell how people lived long ago.
+- About 150 years ago, many homes had no electric lights and no water taps.
+- People got water from a **well** or stream. They cooked over a fire or on a wood stove.
+- Many families grew their own food and made clothes.
+- Children had **chores** like feeding animals and carrying wood.
+- People still played games, sang and told stories.
+> How did people keep food from going bad with no fridge? => They used **salt, smoke, ice** or a cool cellar.
+~ chore = a job to do at home
+~ well = a deep hole to get water
+? How did many people get water long ago? | From a well | From a tap in the kitchen | From a bottle shop | From a hose :: Pipes came later.
+? What gave light at night before electric lamps? | Candles and oil lamps | Flashlights | Screens | Street lights with plugs :: They burned with a flame.
+! Which chore would a farm child do in 1870? | Carry wood | Charge a phone | Load a dishwasher | Vacuum :: Wood was for the stove.
+! What is the same then and now? | Families eat together | Everyone rides horses | No one has a fridge | Homes have no lights :: Some things do not change.
+! Why did washing clothes take all day? | People did it by hand | They had too many machines | Water was too hot | Clothes were bigger :: They carried, heated, scrubbed and hung everything.
+#
+^ I can compare travel then and now.
+- Long ago people **walked**, rode **horses** or used **wagons** and boats.
+- **Trains** came in the 1800s and made long trips much faster.
+- **Cars** became common in the early 1900s. The Wright brothers flew the first powered airplane in **1903**.
+- Better travel helped people move, trade and visit.
+> A wagon trip across the United States took about 5 months. A plane takes about 5 hours. What changed? => New **inventions** made travel faster.
+~ transportation = ways to go from place to place
+~ wagon = a cart pulled by animals
+? Which came first? | Wagon | Car | Airplane | Train :: Animals pulled wagons for thousands of years.
+? Who flew the first powered airplane? | The Wright brothers | George Washington | Neil Armstrong | Henry Ford :: In 1903, in North Carolina.
+! Put in order: car, train, horse. | Horse, train, car | Car, train, horse | Train, car, horse | Horse, car, train :: Trains came in the 1800s, cars later.
+! How did trains change life? | People and goods could go farther, faster | People stopped trading | Horses got faster | Towns closed :: Food could reach far cities.
+! Which kind of travel is still used the same way? | Walking | Wagon trails | Horse mail | Steam trains to work :: Feet still work!
+#
+^ I can compare schools then and now.
+- Long ago many schools had **one room**. All ages sat together with one teacher.
+- Children wrote on small **slates** with chalk, not in notebooks or on tablets.
+- Many walked a long way. Some stayed home to help on the farm.
+- Not all children could go. In many places girls, poor children, enslaved children and children of color were kept out or sent to worse schools. People worked hard to change that.
+> What would be the hardest thing about a one-room school? => One teacher had to teach **many ages** at the same time.
+~ slate = a small board to write on with chalk
+~ equal = the same rights for everyone
+? What did children write on long ago? | A slate | A tablet with a screen | A whiteboard | A phone :: Paper cost a lot.
+? How many rooms did many old schools have? | One | Ten | Twenty | None :: Everyone learned together.
+! Why did some children miss school at harvest time? | They helped on the farm | It was too hot | They were on a plane | School was closed for games :: Families needed every hand.
+! What is the same about schools then and now? | Children learn to read and write | They use slates | One teacher for all ages | They have no books :: The main job is the same.
+! Could every child go to school long ago? | No, many were kept out | Yes, always | Only on Sundays | Yes, by bus :: It was not fair, and people worked to change it.
+#
+^ I can find out about the past.
+- We learn from **sources**: photos, letters, diaries, objects, maps, buildings and people's stories.
+- A **primary source** was made by someone who was there.
+- A book written much later is a **secondary source**.
+- A **museum** keeps old things so we can learn from them.
+- Check more than one source.
+> You find a diary a girl wrote in 1900. What kind of source is it? => A **primary source**. She was there.
+~ source = something that gives us facts
+~ museum = a place that keeps old or special things to see
+? Which is a primary source about a farm in 1920? | A photo taken on the farm in 1920 | A book written last year | A new movie | A guess :: It was made at that time.
+? Where can you see old tools and clothes? | A museum | A gas station | A pool | A bakery :: They keep things from the past.
+! Two people tell about the same day in different ways. What should you do? | Look for more sources | Pick the louder one | Forget it | Say both lie :: More sources help you find out.
+! What can an old toy tell you? | How children played | Tomorrow's weather | What people thought about the future | Nothing :: Objects are clues.
+! Which question can Grandma answer best? | What games did you play as a child? | How did people live 1,000 years ago? | What will happen next year? | How do you build a rocket? :: She can tell what she remembers.
+@g2 Government and citizens | Learn how people lead, make laws and take part.
+#
+^ I can tell what leaders do.
+- A **government** is a group of people who lead a place and make its rules.
+- A town may have a **mayor**. A US state has a **governor**. The United States has a **president**.
+- Other countries may have a **prime minister** or a king or queen.
+- Leaders help build roads, run schools and keep people safe.
+- In a **democracy**, people **vote** for leaders.
+> Who leads a town: a mayor, a governor or a president? => A **mayor**.
+~ government = the people who lead a place
+~ mayor = the leader of a town or city
+? Who leads a US state? | A governor | A mayor | A principal | A king :: Each of the 50 states has one.
+? How do people choose leaders in a democracy? | They vote | They race | They draw straws | The oldest wins :: Each person has a say.
+! Which is a job of a town government? | Fix the streets | Cook your dinner | Choose your friends | Do your homework :: It does things for everyone.
+! Who leads the whole United States? | The president | A mayor | A teacher | A governor :: Elected every four years.
+! Why do we have a government? | To make laws and help people live together | To give out candy | To win games | To tell stories :: Some jobs are too big for one person.
+#
+^ I can tell how laws are made.
+- A law begins as an **idea**. Then leaders **talk** about it and **vote**.
+- In the United States, **Congress** makes laws for the country. The president can sign them.
+- **Judges** in **courts** decide what a law means and if someone broke it.
+- These are three jobs: **make** laws, **carry out** laws, and **judge**.
+- Splitting the jobs stops one person from having all the power.
+> People want a crosswalk near school. What can they do? => **Tell the town council**. The council can talk about it and vote.
+~ Congress = the group that makes laws for the United States
+~ court = a place where a judge decides about laws
+? Who makes laws for the United States? | Congress | A mail carrier | The library | The police :: Its members are elected.
+? What does a judge do? | Decides about laws in court | Makes the roads | Teaches math | Writes all the laws :: Judges must be fair.
+! What comes first when a law is made? | An idea | A vote | A signature | A trial :: Then people talk and vote.
+! Why are there three parts to the government? | So no one has all the power | So it costs more | To be slow | To have three kings :: Each can check the others.
+! How can children help change a rule in town? | Write to the town leaders | Break it | Nothing at all | Vote for mayor at age 7 :: Anyone can share an idea.
+#
+^ I can tell about rights and duties.
+- A **citizen** is a member of a country.
+- A **right** is something you are free to do or have: to speak your ideas, to follow your religion, to be treated fairly.
+- A **duty** or **responsibility** is something you should do: follow laws, help others, tell the truth.
+- Rights and duties go **together**. You have a right to speak, so you should let others speak too.
+> You have a right to learn at school. What duty goes with it? => To **let others learn** too, by not disturbing them.
+~ citizen = a member of a country
+~ right = something you are free to do
+~ responsibility = something you should do
+? Which is a responsibility? | Follow the law | Free speech | Being safe | Choosing a religion :: It is something you should do.
+? Which is a right? | To say what you think | To take things from a shop | To hit | To break a window :: Free speech is a right.
+! What makes a good citizen? | Helping and following laws | Being tall | Winning every game | Having money :: Anyone can do it.
+! You see trash at the park. A good citizen would | pick it up | add more | run away | blame the birds :: It helps everyone.
+! Your right to swing your arm stops | where it could hurt someone | at noon | never | when you get tired :: Rights do not let you harm others.
+#
+^ I can name symbols of a country.
+- A **symbol** stands for an idea.
+- The US **flag** has 50 stars for the 50 states and 13 stripes for the first 13 colonies.
+- The **bald eagle**, the **Statue of Liberty** and the **Liberty Bell** stand for freedom.
+- An **anthem** is a country's special song.
+- Every country has its own flag. National holidays, like July 4 in the United States, help people remember.
+> Why does the US flag have 50 stars? => One star for **each state**.
+~ symbol = something that stands for an idea
+~ anthem = a country's song
+? How many stripes are on the US flag? | 13 | 50 | 7 | 10 :: For the first 13 colonies.
+? What does the Statue of Liberty stand for? | Freedom | Food | Snow | Money :: Liberty means freedom.
+! What is an anthem? | A song for a country | A kind of flag | A law | A bird :: People often stand when it plays.
+! What does July 4 celebrate in the United States? | Its birthday as a country | The first snow | The end of school | The first president's birthday :: Independence was declared in 1776.
+! Which bird is a US symbol? | Bald eagle | Robin | Penguin | Duck :: It stands for strength and freedom.
+@g2 Producers and consumers | Follow goods from who makes them to who buys them.
+#
+^ I can tell what producers do.
+- A **producer** makes goods or gives services.
+- Producers use **resources**: natural ones (water, soil, trees), people's work, and tools.
+- A baker uses flour, an oven and skill to make bread.
+- One person can be a producer at work and a consumer at the shop.
+> What does a chair maker need? => **Wood** (natural), **tools**, and a person's **work**.
+~ producer = someone who makes goods or gives services
+~ resource = something you use to make things
+? Who is a producer? | A baker making bread | A boy eating bread | A girl buying shoes | A man on a bus :: The baker makes a good.
+? Which is a natural resource? | Water | A hammer | A truck | A teacher :: It comes from nature.
+! What does a dairy farmer produce? | Milk | Cars | Haircuts | Books :: From cows.
+! A nurse is a producer of | a service | a good | a tool | a natural resource :: Caring for people is a service.
+! Which three things does a baker use? | Flour, an oven and work | Paint, a brush and paper | Wood, nails and a saw | Fish, a boat and a net :: These make bread.
+#
+^ I can tell what consumers do.
+- A **consumer** buys or uses goods and services.
+- Everyone is a consumer. You use food, clothes and buses.
+- Consumers choose by looking at **price**, quality, and what they need.
+- When many people want something, shops try to have more of it.
+> You buy an apple from a farm stand. Who is the consumer? => **You.** The farmer is the producer.
+~ consumer = someone who buys or uses things
+~ price = how much something costs
+? Which person is acting as a consumer? | A woman getting a haircut | A man baking pies to sell | A farmer planting corn | A bus driver at work :: She uses a service.
+? Two same balls cost $3 and $5. A smart shopper picks | the $3 ball | the $5 ball | neither, ever | both :: They are the same, so pay less.
+! Can one person be both a producer and a consumer? | Yes | No | Only on Mondays | Only farmers :: A baker buys shoes.
+! Which question helps a consumer choose? | Do I need it? | Who is the tallest? | What day is it? | Is it raining? :: Think before you buy.
+! Many people want scooters this year. What will shops likely do? | Get more scooters | Hide scooters | Stop selling them | Sell only bikes :: Shops sell what people want.
+#
+^ I can follow food from farm to shop.
+- Many people help get food to you: **farm → factory → truck → shop → home**.
+- Wheat grows on a farm. A **mill** grinds it to flour. A bakery makes bread. A truck brings it to the shop.
+- Some food comes from other countries by ship or plane.
+- If one step stops, the others are affected. If trucks cannot drive, the shop runs out.
+> Put in order: orange juice in a shop, oranges picked, juice squeezed. => **Picked, squeezed, shop.**
+~ factory = a place where things are made
+~ mill = a place where grain is ground to flour
+? What does a mill make from wheat? | Flour | Milk | Sugar | Rice :: It is ground up.
+? What comes first? | Wheat grows | Bread is baked | A truck brings bread | You eat toast :: It starts on the farm.
+! Snow closes the roads for a week. What may happen? | The shop may run out of bread | Wheat grows faster | More trucks come | Bread gets bigger :: One step stopped.
+! Why does some fruit come from far away? | It does not grow here now | It likes to travel | It is always better | Shops are silly :: Each place has its own weather.
+! Which worker takes goods from the factory to the shop? | A truck driver | A miller | A baker | A farmer :: They move goods.
+#
+^ I can tell why we must choose.
+- **Scarcity** means there is not enough for everyone to have all they want.
+- So people must make **choices**. What you give up is the **cost** of your choice.
+- When something is scarce, its price often goes **up**.
+- Communities choose too. A town may have money for a pool or a library, but not both.
+> A storm ruins many strawberries. What will likely happen to the price? => Strawberries are scarce, so the price goes **up**.
+~ scarcity = not having enough for all that people want
+~ choice = picking one thing over another
+? There are 5 cookies and 8 kids who want one. This is | scarcity | plenty | a service | a law :: Not enough for all.
+? You choose soccer instead of art class. What did you give up? | Art class | Soccer | Both | Nothing :: You could do only one.
+! Why can people not have everything they want? | There is not enough money, time or things | Wants are bad | Shops hide things | They can :: That is scarcity.
+! There is lots of corn this year. The price will likely | go down | go up | be zero | double :: Plenty often means cheaper.
+! A town can build one: a pool or a park. How could it decide fairly? | Ask people and vote | Flip a table | Let one child pick | Build nothing :: Many voices help make a good choice.
+@g2 People who made a difference | Meet people who changed the world.
+#
+^ I can tell about people who stood up for others.
+- **Harriet Tubman** escaped slavery, then went back again and again to lead about 70 people to freedom.
+- **Rosa Parks** would not give up her bus seat in 1955. It helped start a big protest against unfair laws.
+- **Martin Luther King Jr.** led peaceful marches so that Black Americans would have equal rights.
+- **Ruby Bridges** was 6 when she became the first Black child at her all-white school in New Orleans, in 1960.
+> What did all of these people do? => They saw something **unfair** and were **brave** enough to act.
+~ equal rights = the same rights for everyone
+~ protest = a way to show that you think something is wrong
+? Who led people out of slavery to freedom? | Harriet Tubman | Rosa Parks | Ruby Bridges | Neil Armstrong :: She used secret routes called the Underground Railroad.
+? How did Martin Luther King Jr. want to change things? | Peacefully | By fighting | By hiding | By moving away :: He used speeches and marches.
+! Why did Rosa Parks stay in her seat? | The rule was unfair | She was asleep | She was lost | The bus was empty :: Black riders were made to give up seats to white riders.
+! How old was Ruby Bridges when she went to her new school? | 6 | 16 | 30 | 2 :: She was in first grade.
+! You see someone being left out. How can you be like these people? | Speak up and include them | Look away | Laugh | Join in :: Small acts matter.
+#
+^ I can tell about inventors.
+- An **inventor** makes something new to solve a problem.
+- **Thomas Edison** and his team made a light bulb that lasted long enough to use at home.
+- **George Washington Carver** found hundreds of ways to use peanuts, sweet potatoes and other crops, and taught farmers to care for soil.
+- **Alexander Graham Bell** is known for the telephone. **Garrett Morgan** made an early traffic signal with three positions.
+- Inventors try again and again. Mistakes teach them.
+> What problem did the light bulb solve? => People needed light at night that was **safer than a flame**.
+~ inventor = a person who makes something new
+~ solve = find an answer to a problem
+? What does an inventor do? | Makes something new | Drives a bus | Sells shoes | Copies others :: To solve a problem.
+? Who is known for the telephone? | Alexander Graham Bell | Rosa Parks | Garrett Morgan | A king :: In 1876.
+! What did George Washington Carver help farmers do? | Care for soil and use new crops | Fly planes | Build trains | Dig wells :: He taught them to plant peanuts to make soil richer.
+! An invention does not work the first time. What would a good inventor do? | Learn from it and try again | Give up | Hide it | Blame a friend :: Most inventions take many tries.
+! What problem does a traffic signal solve? | Cars bumping at crossings | Dark homes | Cold food | Long letters :: It tells who can go.
+#
+^ I can tell about explorers.
+- An **explorer** goes to places to learn about them.
+- **Sacagawea**, a Shoshone woman, helped Lewis and Clark travel across North America in 1805. She knew the land and could speak with people they met.
+- **Amelia Earhart** was the first woman to fly alone across the Atlantic, in 1932.
+- **Neil Armstrong** was the first person to walk on the Moon, in 1969. **Katherine Johnson** did math that helped astronauts travel safely.
+- Many places that explorers "found" already had people living there.
+> Why was Sacagawea so helpful? => She knew the **land** and could **talk** with other Native people.
+~ explorer = someone who travels to learn about new places
+~ astronaut = someone who goes to space
+? Who first walked on the Moon? | Neil Armstrong | Amelia Earhart | Sacagawea | Lewis :: In 1969.
+? What did Amelia Earhart do? | Flew alone across the Atlantic | Walked on the Moon | Invented the phone | Led a march :: She was a brave pilot.
+! What did Katherine Johnson use to help astronauts? | Math | A boat | A horse | Paint :: She worked out their paths.
+! Why is it wrong to say an explorer "found" a land where people lived? | The people were already there | It was too small | No one could see it | Explorers do not travel :: They knew their home long before.
+! Which would an explorer most need? | A map | A TV | A trophy | A pillow :: To know where they are and record where they go.
+#
+^ I can tell about leaders for peace.
+- **Mahatma Gandhi** helped India become free from British rule without using violence.
+- **Nelson Mandela** was in prison for 27 years for fighting unfair laws in South Africa. Later he became president and asked people to forgive.
+- **Malala Yousafzai** spoke up for girls to go to school in Pakistan. At 17 she became the youngest person to win the Nobel Peace Prize.
+- **Peace** means solving problems without hurting people.
+> What did Malala speak up for? => The right of **girls to go to school**.
+~ peace = no fighting
+~ forgive = stop being angry at someone who did wrong
+? How did Gandhi work for change? | Without violence | With an army | With a rocket | By leaving :: Peaceful protest.
+? Who became president of South Africa after years in prison? | Nelson Mandela | Gandhi | Edison | Malala :: In 1994.
+! Two friends fight over a game. What would a peace leader do? | Talk and find a fair answer | Take a side and shout | Break the game | Walk off :: Peace takes listening.
+! What prize did Malala win? | The Nobel Peace Prize | A gold medal in running | A spelling prize | A music prize :: In 2014, when she was 17.
+! What do Gandhi, Mandela and King share? | They worked for fair laws | They were astronauts | They were inventors | They lived in the same town :: All wanted people to be treated equally.
+@g2 Cultures around the world | Learn about food, language, stories and respect.
+#
+^ I can tell about foods and festivals.
+- **Culture** is the way a group of people live: their food, language, music, clothes and beliefs.
+- **Lunar New Year** is celebrated in China, Vietnam, Korea and other places. In China there are red envelopes, lanterns and dragon dances.
+- **Diwali** is a festival of lights for Hindus and others. **Eid al-Fitr** ends the month of Ramadan for Muslims. **Hanukkah** is a Jewish festival of lights. **Christmas** is a Christian holiday.
+- **Day of the Dead** in Mexico remembers family members who have died.
+- Food tells about a place: rice grows in warm, wet fields; corn has been grown in Mexico for thousands of years.
+> Many festivals use lights. Why? => Light often stands for **hope** or good winning over bad.
+~ culture = the way a group of people live
+~ festival = a special time to celebrate
+? What is culture? | The way a group lives | A kind of cheese | A map | A law :: Food, language, music and more.
+? Which festival is known for lights? | Diwali | Fishing day | Leap day | Election day :: People light small lamps.
+! What do families remember on Day of the Dead? | People who have died | The first snow | A big battle | School days :: They put up photos and flowers.
+! Eid al-Fitr comes at the end of | Ramadan | summer vacation | December | the harvest :: Many Muslims fast in the day during Ramadan.
+! Why do people in different places eat different foods? | Different things grow there, and traditions differ | They have different teeth | It is a law | They do not like food :: Land and history shape food.
+#
+^ I can tell about languages.
+- People speak about **7,000** languages in the world.
+- **Mandarin Chinese, English, Spanish** and **Hindi** have hundreds of millions of speakers.
+- *Hello* is **hola** in Spanish, **bonjour** in French, **nǐ hǎo** in Mandarin and **jambo** in Swahili.
+- Some people speak two or more languages. That is a great skill.
+- Some people use **sign language**, with hands, face and body.
+> A new classmate speaks only Spanish. What could you say on day one? => **¡Hola!** and smile.
+~ language = the words people use to talk to each other
+~ bilingual = able to use two languages
+? What does *hola* mean? | Hello | Goodbye | Please | Dog :: It is Spanish.
+? What does bilingual mean? | Uses two languages | Has two bikes | Is two years old | Speaks loudly :: Bi means two.
+! How do people talk in sign language? | With hands, face and body | With drums | With flags only | With letters on paper :: It is a full language.
+! Which greeting is French? | Bonjour | Hola | Jambo | Nǐ hǎo :: It means good day.
+! Your friend speaks another language at home. What is a kind thing to do? | Ask to learn a word | Tell them to stop | Laugh | Copy them in a silly voice :: It shows you care.
+#
+^ I can enjoy stories and music from many places.
+- Each culture has its own **stories, songs, dances** and **art**.
+- **Mariachi** bands play in Mexico. **Bagpipes** are played in Scotland. The **djembe** is a drum from West Africa.
+- **Origami** is paper folding from Japan.
+- People share these things and mix them. Music from many places made **jazz** in the United States.
+> Where does the djembe come from? => **West Africa**. You play it with your hands.
+~ tradition = something passed down for many years
+~ origami = the art of folding paper
+? What is origami? | Folding paper | A drum | A soup | A dance :: From Japan.
+? Where would you hear mariachi music? | Mexico | Scotland | Japan | Kenya :: With trumpets, violins and guitars.
+! Which is a drum from West Africa? | Djembe | Bagpipes | Violin | Flute :: You play it with your hands.
+! How do traditions stay alive? | Older people teach younger ones | They are locked away | They are forgotten | Laws make them :: They are passed on.
+! Jazz began when | musical traditions mixed | someone stopped playing | a king made it | drums were lost :: African and European traditions met in New Orleans.
+#
+^ I can show respect for differences.
+- People are alike: we all need food, love and friends. People are different: in looks, language, beliefs and abilities.
+- **Respect** means treating others the way they should be treated.
+- A **stereotype** is an unfair idea that everyone in a group is the same. It is wrong.
+- Ask kindly. Try new things. Never make fun of a name, food or clothes.
+> Someone says, "All kids from there are bad at sports." What is wrong with that? => It is a **stereotype**. You cannot know a person from the group they are in.
+~ respect = being kind and polite to others
+~ stereotype = an unfair idea that everyone in a group is the same
+? Which shows respect? | Learning to say a friend's name right | Giving them a new name | Laughing at their lunch | Not talking to them :: Names matter to people.
+? What do all people need? | Food and friends | The same clothes | The same language | The same holidays :: We are alike in many ways.
+! A classmate wears something you have not seen before. What do you do? | Ask kindly, or just say hello | Touch it | Point and laugh | Tell them to take it off :: Be kind and curious.
+! "All girls like pink" is | a stereotype | a fact | a law | a festival :: It is not true for everyone.
+! Why is it good to have friends from different cultures? | You learn new things and see new ideas | They are all the same | You win more | You do not have to talk :: Differences make life richer.
+@g2 Shape, texture and collage | Cut, touch, glue and talk about art.
+#
+^ I can use shapes to make art.
+- **Geometric** shapes have clear edges and names: circles, squares, triangles.
+- **Organic** shapes are free, like a leaf, a cloud or a puddle.
+- You can draw nearly anything by starting with simple shapes. A cat is an oval, a circle and two triangles.
+- The artist **Henri Matisse** cut big bright shapes from painted paper.
+> What shapes could make an owl? => A big **oval** body, two **circles** for eyes and a small **triangle** beak.
+~ geometric = with clear edges, like a square
+~ organic = free and uneven, like a leaf
+? Which is an organic shape? | A cloud | A square | A triangle | A circle :: It has no set name or straight edges.
+? Which is a geometric shape? | A triangle | A splash | A leaf | A flame :: It has 3 straight sides.
+! What did Henri Matisse make with paper? | Bright cut-out shapes | Planes | Books of facts | Paper money :: He called it painting with scissors.
+! You want to draw a house. Which shapes do you start with? | A square and a triangle | Two circles | An oval | A star :: A triangle makes the roof.
+! Shapes that overlap in a picture make some things look | closer | wet | louder | older :: The one in front covers the one behind.
+#
+^ I can show texture.
+- **Texture** is how something feels, or how it looks like it would feel.
+- **Real** texture you can touch: bumpy, smooth, fuzzy.
+- **Drawn** texture you only see: short lines look like fur.
+- Make a **rubbing**: put paper on a leaf or coin and rub with the side of a crayon.
+> How could you draw a hedgehog's back? => With lots of short, sharp **lines**.
+~ texture = how something feels
+~ rubbing = a picture made by rubbing over something bumpy
+? Which word is a texture? | Bumpy | Red | Tall | Round :: You feel it.
+? What do you need for a leaf rubbing? | A leaf, paper and a crayon | Glue and salt | A drum | A mirror :: Rub with the side of the crayon.
+! You draw wavy lines close together. It could look like | hair | glass | a flat wall | a plate :: The lines show texture.
+! Which has a smooth texture? | A glass | Sandpaper | A pine cone | A brick :: No bumps.
+! In a painting, a cat looks soft but the paper is flat. The texture is | only seen, not felt | real | missing | loud :: The artist made it look soft.
+#
+^ I can make a collage.
+- A **collage** is art made by gluing paper, cloth and other things on a flat surface.
+- First **arrange** the pieces. Move them around. **Then** glue.
+- Start with the **background**. Put small things on top last.
+- Use different colors, shapes and textures.
+> You glued the sun first and then covered it with blue sky. What went wrong? => The **background** should go down first.
+~ collage = art made by gluing pieces together
+~ background = the part that looks far away, behind the rest
+? What do you glue first? | The background | The smallest piece | The top layer | Your name :: Things in front go on last.
+? What should you do before you glue? | Move the pieces around to see what works | Throw away the paper | Paint your hands | Fold it up :: You cannot move them after.
+! Which could be in a collage? | Cloth, paper and leaves | Only pencil lines | Only water | Only words you say :: Many materials are fine.
+! Why use old magazines and boxes? | It reuses things | They taste good | They are new | They are heavy :: Good for the Earth too.
+! You want the grass to feel rough. What could you glue on? | Torn paper or string | Smooth foil | Clear tape | Nothing :: Pick a material by its texture.
+#
+^ I can talk about art.
+- Say what you **see**: colors, lines, shapes, people.
+- Say what you think is **happening** and how it makes you **feel**. Point to why.
+- Two people can like different things. Both can give reasons.
+- Be kind when you talk about a friend's art: say one thing you like and ask one question.
+> Someone says, "It is ugly." What would be better? => "The **dark colors** make me feel sad. Why did you choose them?"
+~ artist = a person who makes art
+~ gallery = a place that shows art
+? Which is a good thing to say about a friend's picture? | "I like how you used blue for the shadows." | "Mine is better." | "That is wrong." | "What is that?" with a laugh :: It is kind and tells what you noticed.
+? What should you do first when you look at art? | Look closely | Touch it | Leave | Color on it :: See before you speak.
+! Two kids feel different things about one painting. Who is right? | Both can be | The older one | Neither | The one who is louder :: Art can mean different things.
+! *It makes me feel calm because* ___. Which finishes it best? | the blue lines are soft and slow | it is on a wall | it is Tuesday | I am seven :: It points to the art.
+! Where can you see lots of art? | A museum or gallery | A gas station | A garage | A bank vault :: Many are free for children.
+@g2 Notes and instruments | Meet the instrument families and read simple rhythms.
+#
+^ I can name the families of instruments.
+- **Strings**: violin, guitar, cello. You bow or pluck them.
+- **Woodwinds**: flute, clarinet, recorder. You blow.
+- **Brass**: trumpet, trombone, tuba. You buzz your lips.
+- **Percussion**: drums, triangle, maracas. You hit, shake or scrape.
+- A piano has strings inside that are hit by little hammers.
+> A trumpet is made of shiny metal and you buzz into it. Which family? => **Brass**.
+~ percussion = instruments you hit, shake or scrape
+~ woodwind = instruments you blow, like a flute
+? Which is a string instrument? | Violin | Drum | Flute | Trumpet :: It has four strings.
+? How do you play maracas? | Shake them | Blow in them | Bow them | Pluck them :: They are percussion.
+! Which family does a drum belong to? | Percussion | Brass | Strings | Woodwind :: You hit it.
+! Which is a woodwind? | Clarinet | Tuba | Guitar | Bell :: You blow through a reed.
+! Which would play the lowest notes? | Tuba | Flute | Violin | Triangle :: Big instruments often sound low.
+#
+^ I can read long and short notes.
+- A **quarter note** lasts **1** beat. We can say *ta*.
+- Two **eighth notes** share 1 beat: *ti-ti*.
+- A **half note** lasts **2** beats: *ta-a*.
+- A **rest** is a beat of silence. It counts too!
+> Clap: ta, ti-ti, ta, ta. How many beats? => 1 + 1 + 1 + 1 = **4**.
+~ quarter note = a note that lasts 1 beat
+~ rest = a silent beat
+?n How many beats is a half note and two quarter notes? | 4 | beats | 0 :: 2 + 1 + 1 = 4
+? What do you do on a rest? | Stay silent and keep counting | Clap loudly | Stop the song | Sing :: Silence is part of music.
+!n Ta, ta, ti-ti, rest. How many beats in all? | 4 | beats | 0 :: 1 + 1 + 1 + 1 = 4
+! Which note is the longest? | Half note | Quarter note | Eighth note | They are all the same :: It lasts 2 beats.
+! How many eighth notes fit in one beat? | 2 | 1 | 4 | 8 :: ti-ti.
+#
+^ I can hear and make patterns in music.
+- Music has parts that **repeat**. We name them with letters.
+- **AB**: two different parts. **ABA**: the first part comes back at the end.
+- The part of a song that comes back with the same words is the **chorus**. The parts in between are **verses**.
+- An **ostinato** is a short pattern played again and again.
+> A song goes: loud part, soft part, loud part. What is its form? => **ABA**.
+~ verse = a part of a song with new words each time
+~ chorus = the part that comes back the same
+? Which part of a song has the same words each time? | The chorus | The verse | The title | The rest :: Everyone can join in.
+? What does ABA mean? | The first part comes back | All parts are the same | There are three new parts | The song is about bears :: A, then B, then A again.
+! Clap, clap, stamp, clap, clap, … What is next? | Stamp | Clap | Snap | Rest :: The pattern is clap, clap, stamp.
+! What is an ostinato? | A short pattern that repeats | A very loud note | A kind of drum | A slow song :: It keeps going under the tune.
+! A song has verse, chorus, verse, chorus. How many different kinds of parts? | 2 | 4 | 1 | 3 :: Verse and chorus.
+#
+^ I can play with a group.
+- Watch the **conductor**. The hands show the beat, when to start and when to stop.
+- **Listen** to the others. No one should be louder than the tune.
+- Hold your instrument still when it is not your turn.
+- If you get lost, stop, listen and join in again.
+> The class plays, but one drum is so loud you cannot hear the song. What should change? => The drummer should play **softer** and listen.
+~ conductor = the person who leads the group
+~ ensemble = a group that plays together
+? Who shows the group when to start? | The conductor | The loudest player | The audience | The drum :: Watch their hands.
+? You lose your place. What do you do? | Listen and join back in | Play anything loudly | Cry out | Run off :: Find the beat again.
+! What is an ensemble? | A group that plays together | One player | A song with no words | A stick :: Like a band.
+! The conductor closes a hand in the air. It most likely means | stop | go faster | sit | sing higher :: Everyone ends together.
+! Why listen to the other players? | To stay together | To copy their clothes | To win | To play louder than them :: Music works when parts fit.
+@g2 Food and exercise | Give your body fuel and move it every day.
+#
+^ I can name the food groups.
+- The five groups are **fruits, vegetables, grains, protein foods** and **dairy**.
+- Grains: bread, rice, oats. Protein: beans, eggs, fish, meat, nuts. Dairy: milk, cheese, yogurt.
+- Fill **half** your plate with fruits and vegetables.
+- Each group does a different job, so eat some from **each**.
+> A lunch has rice, chicken and an orange. Which groups are missing? => **Vegetables** and **dairy**.
+~ food group = foods that help your body in the same way
+~ grains = foods from plants like wheat, rice and oats
+? Which group is yogurt in? | Dairy | Grains | Fruits | Protein only :: It is made from milk.
+? Which one is a grain food? | Rice | Egg | Apple | Cheese :: It is the seed of a grass.
+! Which snack is from the fruit group? | A banana | A cracker | A carrot | Yogurt :: Carrots are vegetables.
+! How much of your plate should be fruits and vegetables? | Half | None | All of it | One bite :: The rest is grains and protein.
+! Why not eat only one kind of food? | No one food has all you need | It is against the law | It is too cheap | It is fine to do so :: Each group does its own job.
+#
+^ I can tell why water matters.
+- More than **half** of your body is water.
+- Water helps carry food around, cools you down and keeps your joints moving.
+- You lose water when you sweat, breathe and use the toilet.
+- Drink more when it is **hot** or when you play hard.
+- Being thirsty, tired or having a headache can mean you need water.
+> You played soccer in the sun and your head hurts. What should you do? => **Rest in the shade and drink water.**
+~ sweat = water that comes out of your skin to cool you
+~ thirsty = needing a drink
+? What does sweat do? | Cools you | Warms you | Feeds you | Makes you taller :: It takes heat away.
+? Which is the best everyday drink? | Water | Soda | Energy drink | Sports drink :: It has no sugar.
+! When do you need more water? | When you play in the heat | When you sleep | When you read | When it is cold and you sit :: You sweat more.
+! About how much of your body is water? | More than half | None | A tiny bit | All of it :: It is in every part of you.
+! Which may be a sign that you need water? | A dry mouth | A full tummy | Long hair | Cold toes :: So may a headache.
+#
+^ I can move my body every day.
+- Children need about **60 minutes** of moving each day. It can be in small bits.
+- Running, dancing, biking, swimming and playing tag all count.
+- Some make your heart strong. Some, like climbing, make **muscles and bones** strong. Stretching keeps you bendy.
+- Start slowly to **warm up**. Slow down at the end to **cool down**.
+> You ran for 20 minutes at recess and danced for 15. How much more to reach 60? => 60 − 20 − 15 = **25 minutes**.
+~ exercise = moving your body to keep it healthy
+~ warm up = start slowly to get your body ready
+?n You biked for 30 minutes and swam for 20. How many minutes in all? | 50 | minutes | 0 :: 30 + 20 = 50
+? How long should children move each day? | About 60 minutes | About 5 minutes | All day with no rest | Once a week :: An hour in all.
+! Which makes your arms strong? | Climbing monkey bars | Watching TV | Sitting | Reading :: You pull yourself up.
+! Why warm up first? | To get your body ready and avoid getting hurt | To get tired | To get cold | To finish faster :: Muscles work better when warm.
+! Which counts as exercise? | Dancing in your room | Lying on the sofa | Eating lunch | Playing a video game while sitting :: You do not need a gym.
+#
+^ I can feel what my heart does when I move.
+. Speed the heart up and watch it squeeze faster. That is what happens when you run. | {}
+- Your **heart** is a muscle about as big as your **fist**. It pumps blood all around your body.
+- Blood carries **oxygen** from the air and energy from food.
+- When you run, your muscles need more, so your heart beats **faster** and you breathe faster.
+- Feel your **pulse** on your wrist or neck.
+- Exercise makes your heart **stronger**.
+> Your heart beats fast after a race. Five minutes later it is slow again. Why? => Your muscles are resting and need **less oxygen**.
+~ pulse = the beat you can feel on your wrist or neck
+~ heart = the muscle that pumps blood
+? What does your heart do? | Pumps blood | Helps you think | Chews food | Holds air :: It never stops.
+? What happens to your heart when you run? | It beats faster | It stops | It beats slower | It gets smaller :: Your muscles need more oxygen.
+! About how big is your heart? | As big as your fist | As big as your head | As big as a pea | As big as your foot :: Make a fist and look.
+! Where can you feel your pulse? | Your wrist | Your hair | Your elbow tip | Your fingernail :: Press softly with two fingers.
+! Which helps your heart get stronger? | Riding a bike | Sitting still | Eating candy | Staying up late :: Moving gives it a workout.
+@g2 Feelings and friends | Know your feelings, calm down and be a good friend.
+#
+^ I can name my feelings.
+- Feelings have names: **happy, sad, angry, scared, excited, worried, proud, lonely, jealous**.
+- All feelings are **OK**. What you *do* with them matters.
+- Your body gives clues: a tight tummy, hot cheeks, a big smile.
+- You can feel two things at once: excited **and** nervous.
+- Say it: "I feel ___ because ___."
+> Your friend got the toy you wanted. Your tummy feels tight. What might you feel? => **Jealous.** You could say, "I feel jealous because I wanted that too."
+~ feeling = what is going on inside you, like joy or anger
+~ jealous = wanting what someone else has
+? It is the first day of school. Your tummy flutters. You may feel | nervous | bored | sleepy | angry :: Fluttering is a clue.
+? Is it OK to feel angry? | Yes, but it is not OK to hurt someone | No, never | Only on Fridays | Only for grown-ups :: Feelings are fine. Hurting is not.
+! You worked hard and built a tall tower. You feel | proud | lonely | scared | jealous :: You did something well.
+! Which sentence tells a feeling well? | I feel sad because my friend moved away. | You are mean. | Go away. | I do not know. :: It names the feeling and says why.
+! Can you feel happy and sad at the same time? | Yes | No | Only when asleep | Only in stories :: Like on the last day of camp.
+#
+^ I can calm down.
+- When you are upset, first **stop**.
+- Take **slow, deep breaths**. Breathe in for 4 and out for 4.
+- Count to ten, draw, squeeze a pillow, or go to a quiet spot.
+- When you are calm, **talk** about it.
+- If you feel sad or worried for many days, tell an adult you trust.
+> You are so mad you want to throw something. What do you do first? => **Stop** and take three slow breaths.
+~ calm = quiet and relaxed inside
+~ breathe = take air in and let it out
+? What helps you calm down? | Slow breaths | Yelling | Kicking a wall | Running away from home :: Your body slows down.
+? When is the best time to talk about a problem? | When you are calm | When you are shouting | Never | While hitting :: You can think better.
+! What do you do first when you get angry? | Stop | Hit | Throw | Blame :: Give yourself time.
+! Which is a healthy way to let out sad feelings? | Draw or talk to someone | Break a toy | Hide them forever | Be mean :: Sharing helps.
+! You have felt worried every day for two weeks. What should you do? | Tell an adult you trust | Keep it secret | Stop eating | Pretend :: You do not have to handle it alone.
+#
+^ I can be a good friend.
+- Good friends **listen, share, take turns, include others** and **keep promises**.
+- Say **sorry** when you hurt someone, and mean it. Then do better.
+- Use an **I-message**: "I feel sad when you leave me out."
+- Friends do not always agree. That is fine.
+- To make a friend: smile, say your name, and ask to play.
+> Your friend wants to be first every time. What could you say? => "**I feel** left out when I never go first. Can we **take turns**?"
+~ include = let someone join in
+~ apologize = say sorry
+? A new girl sits alone. What does a good friend do? | Ask her to play | Look away | Whisper about her | Take her seat :: Including others is kind.
+? Which is an I-message? | I feel hurt when you call me names. | You are bad. | Stop it, silly. | I am seven. :: It tells how you feel and why.
+! What makes a good apology? | "I am sorry I broke it. I will help fix it." | "Sorry, but it was your fault." | "Whatever." | Nothing :: Say what you did and make it right.
+! Your friend likes art and you like soccer. Can you be friends? | Yes, friends can like different things | No | Only if one changes | Only at school :: Differences are fine.
+! Your friend tells you a happy secret about a surprise party. What do you do? | Keep it | Tell everyone | Laugh | Forget to go :: It is a safe secret. Unsafe secrets should be told.
+#
+^ I can tell what to do about bullying.
+- **Bullying** is being mean **on purpose, again and again**, to someone who finds it hard to stop it.
+- It can be hitting, name-calling, leaving out, or mean messages.
+- If it happens to you: say "**Stop**" in a strong voice, **walk away**, and **tell** an adult.
+- If you see it: do not laugh. **Stand with** the person and get help.
+- Telling to keep someone safe is **not** tattling.
+> A boy trips Leo every day and laughs. Is it bullying? What can you do? => **Yes**: on purpose, again and again. Walk with Leo and **tell a teacher**.
+~ bullying = being mean on purpose again and again
+~ bystander = someone who sees it happen
+? What should you do if someone bullies you? | Tell an adult you trust | Keep it secret | Bully someone else | Think it is your fault :: Adults can help stop it.
+? Which is bullying? | Calling someone mean names every day | Bumping someone by accident | Forgetting a friend's name | Losing a game :: It is on purpose and happens again and again.
+! You see kids laughing at a boy's shoes. What helps him most? | Stand by him and get help | Laugh too | Film it | Walk off and say nothing :: Bystanders can make a big difference.
+! Is telling a teacher about bullying tattling? | No, it keeps someone safe | Yes | Only if you see it twice | Only in class :: Tattling is just to get someone in trouble.
+! Can bullying happen in messages online? | Yes, and you should show an adult | No | Only to grown-ups | Only in games, and it does not count :: It hurts just the same.
+@g2 Algorithms and simple programs | Give clear steps, use loops and hunt for bugs.
+#
+^ I can give clear instructions.
+- An **algorithm** is a list of steps to do a job.
+- Steps must be **clear** and **complete**. "Put it there" is not clear. "Put the red block in the box" is.
+- A computer cannot guess. It does **exactly** what you say.
+- Use words like *forward 3, turn right, stop*.
+> You tell a robot, "Put jam on the bread." It puts the whole jar on the loaf! What was missing? => Steps such as **open the jar, take one slice, use a knife to spread**.
+~ algorithm = steps to do a job
+~ instruction = something that tells you what to do
+? Which instruction is clearest? | Walk 4 steps forward | Go a bit | Move over there | Hurry :: It says how far and which way.
+? What does a computer do with instructions? | Follows them exactly | Guesses what you mean | Skips the boring ones | Asks a friend :: It cannot guess.
+! Which is an algorithm? | Steps to fold a paper boat | A paper boat | A pond | The word boat :: It is a list of steps.
+! "Draw a face" gave every kid a different face. Why? | The steps were not exact | They had no paper | They were too exact | Faces are hard :: Each kid filled in the gaps in their own way.
+! Which is missing? *Open the door. Walk in.* Someone bumps their hand on a locked door. | Unlock the door | Close the door | Paint the door | Sit down :: It must come first.
+#
+^ I can put commands in the right sequence.
+- A **sequence** is steps in order. A computer starts at the top and goes down.
+- Change the order and the result can change.
+- **Forward 2, turn right, forward 1** ends in a different place from **turn right, forward 2, forward 1**.
+- Follow a program with your finger, one step at a time.
+> Start at a square, facing up. *Forward 2, turn right, forward 3.* Where are you? => **2 up and 3 to the right.**
+~ sequence = steps in order
+~ command = one instruction for a computer
+? What is a sequence? | Steps in order | A mistake | A picture | A mouse :: First, next, last.
+?n A robot on a number line starts at 4. Forward 5, back 2, forward 1. Where does it end? | 8 | | 0 :: 4 + 5 − 2 + 1 = 8
+! A robot faces up and turns right. It now faces | right | left | down | up :: A quarter turn.
+! Which order makes sense? | Pick up cup, fill cup, drink | Drink, fill cup, pick up cup | Fill cup, drink, pick up cup | Drink, pick up cup, fill cup :: You need the cup first.
+! A robot turns right four times. It faces | the same way it started | the other way | left | down :: Four quarter turns make a full turn.
+#
+^ I can use a loop.
+- A **loop** repeats steps. *Repeat 4: forward 2, turn right* draws a square.
+- Look for steps that happen again and again. Put them in a loop.
+- Check **what** repeats and **how many** times.
+- A loop is shorter and easier to fix.
+> Make it shorter: *hop, clap, hop, clap, hop, clap.* => **Repeat 3: hop, clap.**
+~ loop = steps that repeat
+?n Repeat 3: forward 4. How many steps in all? | 12 | steps | 0 :: 4 + 4 + 4 = 12
+? *Repeat 2: red, blue, blue.* What does it make? | red, blue, blue, red, blue, blue | red, red, blue, blue | red, blue, red, blue | red, blue, blue :: Do the whole part two times.
+! How many times does *forward, turn right* repeat to draw a square? | 4 | 3 | 2 | 8 :: A square has 4 sides.
+! Which part repeats? *Sing, jump, spin, jump, spin, jump, spin, bow.* | jump, spin | sing, jump | spin, bow | sing :: Sing and bow happen once.
+!n Repeat 5: put 2 beads on a string. How many beads? | 10 | beads | 0 :: 2 + 2 + 2 + 2 + 2 = 10
+#
+^ I can find and fix bugs.
+- A **bug** is a mistake in a program. **Debugging** is finding and fixing it.
+- 1 Say what **should** happen. 2 See what **does** happen. 3 Find the first step that goes wrong. 4 Fix it and test again.
+- Change one thing at a time.
+- Ask a friend to read your steps out loud.
+> The robot should end at 7. Program: start at 2, forward 3, forward 3. It ends at 8. => It goes 1 too far. Change one **forward 3** to **forward 2**.
+~ bug = a mistake in a program
+~ test = try it to see if it works
+? What do you do after you fix a bug? | Test again | Stop looking | Delete the program | Add three more steps :: Make sure it works.
+? A robot turns left when it should turn right. How do you fix it? | Change left to right | Add another left | Make it faster | Take out all the steps :: One step is wrong.
+! *Repeat 3: clap* should make 4 claps. What is the fix? | Repeat 4 | Repeat 2 | Clap clap | Stop :: The number is one too small.
+! What do you look for first? | The first step that goes wrong | The last step | The longest step | The nicest step :: Later steps may be wrong only because of it.
+! Why change only one thing at a time? | So you know what fixed it | To be slow | To make new bugs | Computers get tired :: If you change five things you cannot tell.
+@g2 Being safe online | Protect yourself and be kind on screens.
+#
+^ I can keep private information private.
+- **Private information** tells who and where you are: full name, address, phone number, school, passwords, photos of you.
+- Do not share it online without asking a trusted adult.
+- It is OK to share things like your favorite animal.
+- A strong **password** is long and hard to guess. Not your name or 1234!
+- Use a made-up name in games.
+> A game asks for your address to win a prize. What do you do? => **Do not type it.** Ask an adult. It may be a trick.
+~ private = just for you and people you trust
+~ password = a secret word that keeps an account safe
+? Which is private? | Your address | Your favorite color | A joke | The name of a movie :: It tells where you live.
+? Which is safe to share in a class game? | I like frogs | My phone number | My password | My street :: It does not show who or where you are.
+! Which is the strongest password? | purple7Turtle!drum | 1234 | sam | password :: Long and hard to guess.
+! Who may know your password? | Your parent or guardian | Your best friend | A player online | Everyone :: Even best friends should not.
+! Someone in a game asks what school you go to. You should | not tell and get an adult | tell them | ask theirs first | send a photo of it :: They may not be who they say.
+#
+^ I can be kind in messages.
+- There is a **real person** on the other side of the screen.
+- Before you send, ask: Is it **true**? Is it **kind**? Would I say it to their face?
+- Messages can be **misread**, as people cannot hear your voice.
+- Once sent, it can be copied. You may not be able to take it back.
+- If someone is mean: do not answer, **save it**, and tell an adult.
+> You are angry and typed a mean message. What should you do before you press send? => **Stop.** Delete it and wait until you are calm.
+~ cyberbullying = being mean to someone online again and again
+~ online = on the internet
+? What should you ask before you send a message? | Is it kind? | Is it long? | Is it blue? | Is it late? :: Think first.
+? Someone sends you a mean message. You should | tell an adult | send a meaner one | send it to everyone | hide it :: Do not fight back.
+! Why can a joke in a message hurt someone? | They cannot hear that you are joking | Jokes are not allowed | Screens are cold | It cannot :: There is no voice or face to help.
+! Can you always take back what you post? | No, others may have copied it | Yes, always | Only photos | Only at night :: Think before you post.
+! Your friend looks silly in a photo you took. Before you share it, you | ask your friend | post it at once | add a mean word | send it to the class :: It is their picture too.
+#
+^ I can ask an adult when I need help.
+- Ask **before** you download, buy, click on an ad or join a new site.
+- **Ads** try to sell you things. They can look like games.
+- Tell an adult if something makes you feel **scared, sad or confused**. You are not in trouble.
+- Never agree to **meet** someone you only know online.
+- Not everything online is **true**. Check with a book or a grown-up.
+> A flashing box says, "You won! Click here!" What is it? => Most likely an **ad or a trick**. Do not click.
+~ ad = a message that tries to sell you something
+~ download = copy something from the internet to your device
+? When should you ask an adult? | Before you download a game | Before you blink | After you share your address | Never :: Some downloads can harm the computer.
+? A friend you met in a game wants to meet at the park. You should | say no and tell an adult | go alone | bring a snack | send your address :: You do not know who they really are.
+! You see a scary video by mistake. What do you do? | Close it and tell an adult | Keep watching | Show a little brother | Feel bad and say nothing :: It is not your fault.
+! Is everything on the internet true? | No | Yes | Only videos | Only things with pictures :: Anyone can post.
+! What is an ad trying to do? | Sell you something | Help with homework | Keep you safe | Teach spelling :: Look for words like "buy now".
+#
+^ I can balance screen time.
+- Screens are fun and useful. Your body also needs **play, sleep, food, family** and **outdoors**.
+- Take a **break** every 20 to 30 minutes. Look at something far away.
+- Sit up and hold the screen away from your face.
+- Turn off screens about an **hour before bed**.
+- Make a family plan: no screens at meals, for example.
+> Your eyes feel sore after a long game. What should you do? => **Stop**, look far away, and go move around.
+~ balance = the right amount of each thing
+~ screen time = how long you use screens
+? What is good to do on a screen break? | Run around outside | Use another screen | Hold it closer | Turn it up :: Rest your eyes and move.
+? When should you turn off screens at night? | About an hour before bed | In the middle of the night | Never | After you fall asleep :: Bright light keeps you awake.
+! Which day is balanced? | School, play outside, dinner, a short show, sleep | Games all day and night | No sleep, only videos | A show at every meal :: It has some of each.
+! Your eyes hurt from the screen. What helps? | Look at something far away | Move closer | Stare harder | Make it brighter :: It lets your eyes relax.
+! Why have no screens at dinner? | So you can talk with your family | So the food is hot | Because screens eat | To save plates :: Time together matters.

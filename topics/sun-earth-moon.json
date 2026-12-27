@@ -1,0 +1,631 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "sun-earth-moon",
+ "title": "Sun, Earth and Moon",
+ "subject": "Science",
+ "grade": "elementary",
+ "level": "grade-5",
+ "scene": "sky",
+ "summary": "See why we have day and night, seasons and a changing Moon.",
+ "standards": [
+  "NGSS 5-ESS1-1",
+  "5-ESS1-2"
+ ],
+ "chapters": [
+  {
+   "id": "day-and-night",
+   "title": "Day and night",
+   "goal": "I can explain what causes day and night.",
+   "activity": {
+    "text": "The pink dot is you. Move the time slider and watch Earth spin. When is the dot in the light?",
+    "camera": "earth",
+    "set": {
+     "params": {
+      "hour": 12
+     },
+     "layers": {
+      "moon": false
+     },
+     "time": 172,
+     "playing": false
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Turn Earth until it is night at the pink dot.",
+     "goal": {
+      "measure": "light",
+      "op": "==",
+      "value": 0.0
+     },
+     "watch": "light",
+     "hold": 0.6,
+     "hints": [
+      "Move the time slider.",
+      "Try midnight."
+     ],
+     "success": "The Sun did not move. You did!"
+    }
+   },
+   "notes": [
+    "Earth **spins** like a top. One full spin takes about **24 hours**, which is one day. Spinning is also called **rotation**.",
+    "The Sun lights only half of Earth at a time. The side facing the Sun has **day**. The other side has **night**.",
+    "Earth spins toward the **east**, so the Sun seems to rise in the east and set in the west.",
+    "The Sun is not really moving across our sky. We are turning."
+   ],
+   "example": {
+    "q": "It is noon where you live. What time is it, roughly, for someone on the other side of Earth?",
+    "a": "They face away from the Sun, so it is the middle of the night: about **midnight**."
+   },
+   "words": [
+    [
+     "rotation",
+     "the spinning of Earth on its axis, once a day"
+    ],
+    [
+     "axis",
+     "the pretend line through Earth's poles that it spins around"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What causes day and night?",
+     "options": [
+      "Earth spinning",
+      "The Sun going around Earth",
+      "Clouds blocking the Sun",
+      "The Moon covering the Sun"
+     ],
+     "why": "Each spin carries you into light and then into dark."
+    },
+    {
+     "q": "About how long does one spin of Earth take?",
+     "options": [
+      "24 hours",
+      "12 hours",
+      "30 days",
+      "1 year"
+     ],
+     "why": "One spin is one day."
+    }
+   ],
+   "test": [
+    {
+     "q": "Where does the Sun seem to rise?",
+     "options": [
+      "In the east",
+      "In the west",
+      "In the north",
+      "Straight up"
+     ],
+     "why": "Earth turns toward the east."
+    },
+    {
+     "q": "How much of Earth is lit by the Sun at one time?",
+     "options": [
+      "About half",
+      "All of it",
+      "A quarter",
+      "None"
+     ],
+     "why": "A ball lit from one side is half bright."
+    },
+    {
+     "q": "Why does the Sun seem to cross the sky?",
+     "options": [
+      "Earth is turning",
+      "The Sun circles Earth daily",
+      "The Moon pulls it",
+      "Wind pushes it"
+     ],
+     "why": "We are riding on a spinning Earth."
+    }
+   ]
+  },
+  {
+   "id": "shadows-and-sunlight",
+   "title": "Shadows and sunlight",
+   "goal": "I can explain how shadows change during the day.",
+   "activity": {
+    "text": "Move the time from morning to evening. Think about where the Sun would be in the sky at the pink dot.",
+    "camera": "summer",
+    "set": {
+     "params": {
+      "hour": 9
+     },
+     "layers": {
+      "moon": false
+     },
+     "time": 172,
+     "playing": false
+    }
+   },
+   "notes": [
+    "A **shadow** forms when something blocks light. It always points **away** from the light.",
+    "In the morning and evening the Sun is **low**, so shadows are **long**.",
+    "Around **noon** the Sun is highest, so shadows are **shortest**.",
+    "A **sundial** tells time by the way its shadow moves."
+   ],
+   "example": {
+    "q": "In the morning the Sun is in the east. Which way does your shadow point?",
+    "a": "Away from the Sun: toward the **west**."
+   },
+   "words": [
+    [
+     "shadow",
+     "a dark shape made when something blocks light"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "When are shadows shortest?",
+     "options": [
+      "Around noon",
+      "At sunrise",
+      "At sunset",
+      "Early morning"
+     ],
+     "why": "The Sun is highest around noon."
+    },
+    {
+     "q": "Which way does a shadow point?",
+     "options": [
+      "Away from the light",
+      "Toward the light",
+      "Always north",
+      "Straight up"
+     ],
+     "why": "Light is blocked on the far side."
+    }
+   ],
+   "test": [
+    {
+     "q": "Your shadow is very long. When could it be?",
+     "options": [
+      "Just after sunrise",
+      "Noon",
+      "Midnight",
+      "One hour after noon"
+     ],
+     "why": "A low Sun makes long shadows."
+    },
+    {
+     "q": "The Sun is in the west. Your shadow points…",
+     "options": [
+      "east",
+      "west",
+      "up",
+      "toward the Sun"
+     ],
+     "why": "Shadows point away from the Sun."
+    },
+    {
+     "q": "A stick's shadow gets shorter all morning. Why?",
+     "options": [
+      "The Sun gets higher in the sky",
+      "The stick shrinks",
+      "The Sun gets closer",
+      "The day gets colder"
+     ],
+     "why": "A higher Sun makes a shorter shadow."
+    }
+   ]
+  },
+  {
+   "id": "a-trip-around-the-sun",
+   "title": "A trip around the Sun",
+   "goal": "I can describe Earth's orbit and how long it takes.",
+   "activity": {
+    "text": "Press play and watch Earth travel. The day slider shows the date.",
+    "camera": "all",
+    "set": {
+     "params": {
+      "hour": 12
+     },
+     "layers": {
+      "moon": false
+     },
+     "time": 0,
+     "playing": true
+    }
+   },
+   "notes": [
+    "Earth travels around the Sun on a path called an **orbit**. One trip is called a **revolution**.",
+    "One trip takes about **365¼ days**, which is one year.",
+    "We save up the quarter days and add a **leap day**, February 29, about every four years.",
+    "**Gravity** from the Sun keeps Earth in its orbit.",
+    "The Sun is a **star**. It looks bigger and brighter than other stars because it is much closer to us."
+   ],
+   "example": {
+    "q": "How many times does Earth spin while it goes around the Sun once?",
+    "a": "It spins once each day, and a year has about 365 days, so about **365 times**."
+   },
+   "words": [
+    [
+     "orbit",
+     "the path one object takes around another"
+    ],
+    [
+     "revolution",
+     "one full trip around another object"
+    ],
+    [
+     "star",
+     "a huge ball of hot, glowing gas"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "How long does Earth take to go around the Sun?",
+     "options": [
+      "One year",
+      "One day",
+      "One month",
+      "One week"
+     ],
+     "why": "About 365¼ days."
+    },
+    {
+     "q": "What keeps Earth in orbit around the Sun?",
+     "options": [
+      "Gravity",
+      "Wind",
+      "Light",
+      "The Moon"
+     ],
+     "why": "The Sun's gravity pulls on Earth."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the difference between rotation and revolution?",
+     "options": [
+      "Rotation is spinning; revolution is going around",
+      "Rotation is going around; revolution is spinning",
+      "They mean the same thing",
+      "Only the Moon does both"
+     ],
+     "why": "Spin gives a day. A trip gives a year."
+    },
+    {
+     "q": "Why does the Sun look brighter than other stars?",
+     "options": [
+      "It is much closer",
+      "It is the only star",
+      "It is the biggest star",
+      "Other stars are cold"
+     ],
+     "why": "Many stars are bigger, but they are very far away."
+    },
+    {
+     "q": "Why do we have leap years?",
+     "options": [
+      "A year is a bit longer than 365 days",
+      "The Moon slows down",
+      "Winter is too short",
+      "Earth sometimes stops"
+     ],
+     "why": "The extra quarter days add up to one day in four years."
+    }
+   ]
+  },
+  {
+   "id": "seasons",
+   "title": "Seasons",
+   "goal": "I can explain why we have seasons.",
+   "activity": {
+    "text": "Earth's axis is tilted. Slide the date from June to December and watch the hours of daylight at the pink dot.",
+    "camera": "summer",
+    "set": {
+     "params": {
+      "hour": 12
+     },
+     "layers": {
+      "moon": false
+     },
+     "time": 172,
+     "playing": false
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find a date when the pink dot gets less than 9.5 hours of daylight.",
+     "goal": {
+      "measure": "daylight",
+      "op": "<",
+      "value": 9.5
+     },
+     "watch": "daylight",
+     "hold": 0.6,
+     "hints": [
+      "Try the other side of the orbit.",
+      "Look in December."
+     ],
+     "success": "In winter your half of Earth leans away from the Sun."
+    }
+   },
+   "notes": [
+    "Earth's axis is **tilted** about 23½°. It keeps pointing the same way all year.",
+    "In June the **northern half** leans **toward** the Sun. It gets more direct light and longer days. That is **summer** in the north.",
+    "In December the north leans **away**. The light is spread out and the days are short. That is **winter**.",
+    "The southern half has the **opposite** season. December is summer in Australia.",
+    "Seasons are **not** caused by being closer to the Sun. Earth is actually closest in early January!"
+   ],
+   "example": {
+    "q": "It is July and you call a friend in Argentina, in the southern half of Earth. What season is it there?",
+    "a": "The south leans away from the Sun in July, so it is **winter**."
+   },
+   "words": [
+    [
+     "tilt",
+     "the lean of Earth's axis"
+    ],
+    [
+     "season",
+     "one of the four parts of the year with its own weather and day length"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What causes the seasons?",
+     "options": [
+      "Earth's tilted axis",
+      "Earth's distance from the Sun",
+      "The Moon's phases",
+      "Clouds"
+     ],
+     "why": "The tilt changes how direct the light is and how long the days are."
+    },
+    {
+     "q": "It is summer in the north. What season is it in the south?",
+     "options": [
+      "Winter",
+      "Summer",
+      "Spring",
+      "Autumn"
+     ],
+     "why": "The two halves have opposite seasons."
+    }
+   ],
+   "test": [
+    {
+     "q": "In summer, days are…",
+     "options": [
+      "longer and light is more direct",
+      "shorter and light is more direct",
+      "longer and light is weaker",
+      "the same as in winter"
+     ],
+     "why": "Both help warm the ground."
+    },
+    {
+     "q": "In December the northern half of Earth leans…",
+     "options": [
+      "away from the Sun",
+      "toward the Sun",
+      "toward the Moon",
+      "in no direction"
+     ],
+     "why": "So it is winter in the north."
+    },
+    {
+     "q": "Earth is closest to the Sun in January. What does this show?",
+     "options": [
+      "Distance does not cause our seasons",
+      "January is always hot",
+      "The Sun moves in winter",
+      "Earth has no tilt"
+     ],
+     "why": "If distance caused seasons, January would be summer everywhere."
+    }
+   ]
+  },
+  {
+   "id": "the-changing-moon",
+   "title": "The changing Moon",
+   "goal": "I can name the Moon's phases and explain them.",
+   "activity": {
+    "text": "Slide a few days at a time. The small picture shows how the Moon looks from Earth.",
+    "camera": "moon",
+    "set": {
+     "params": {
+      "hour": 12
+     },
+     "time": 186,
+     "playing": false
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Slide the date until the Moon is full.",
+     "goal": {
+      "measure": "lit",
+      "op": ">=",
+      "value": 97.0
+     },
+     "watch": "phase",
+     "hold": 0.6,
+     "hints": [
+      "The Moon must be on the far side of Earth from the Sun.",
+      "Move a few days at a time."
+     ],
+     "success": "We see the whole bright side when Earth is between the Sun and the Moon."
+    }
+   },
+   "notes": [
+    "The Moon **orbits Earth** about once a month.",
+    "The Moon makes **no light**. We see it because it **reflects** sunlight.",
+    "Half of the Moon is always lit. As it moves, we see more or less of that lit half. These shapes are called **phases**.",
+    "The order is: **new moon, crescent, first quarter, gibbous, full moon**, then back: gibbous, last quarter, crescent.",
+    "The whole cycle takes about **29½ days**."
+   ],
+   "example": {
+    "q": "Tonight there is a full moon. About when is the next one?",
+    "a": "One cycle later: about **29 or 30 days**."
+   },
+   "words": [
+    [
+     "phase",
+     "the shape of the lit part of the Moon that we see"
+    ],
+    [
+     "reflect",
+     "to bounce light off a surface"
+    ],
+    [
+     "new moon",
+     "the phase when the side facing us is dark"
+    ],
+    [
+     "full moon",
+     "the phase when we see the whole lit side"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Why can we see the Moon?",
+     "options": [
+      "It reflects sunlight",
+      "It makes its own light",
+      "Earth lights it with lamps",
+      "It is on fire"
+     ],
+     "why": "The Moon is rock. It bounces the Sun's light to us."
+    },
+    {
+     "q": "About how long is a full cycle of phases?",
+     "options": [
+      "One month",
+      "One day",
+      "One week",
+      "One year"
+     ],
+     "why": "About 29½ days."
+    }
+   ],
+   "test": [
+    {
+     "q": "What causes the phases of the Moon?",
+     "options": [
+      "We see different amounts of its lit half",
+      "Earth's shadow covers it",
+      "Clouds cover it",
+      "It changes shape"
+     ],
+     "why": "Earth's shadow only causes a lunar eclipse."
+    },
+    {
+     "q": "At new moon, the side facing us is…",
+     "options": [
+      "dark",
+      "fully lit",
+      "half lit",
+      "red"
+     ],
+     "why": "The lit half is facing away from us."
+    },
+    {
+     "q": "What comes one week after a new moon?",
+     "options": [
+      "First quarter",
+      "Full moon",
+      "Last quarter",
+      "New moon"
+     ],
+     "why": "A quarter of the cycle is about a week."
+    }
+   ]
+  },
+  {
+   "id": "patterns-in-the-night-sky",
+   "title": "Patterns in the night sky",
+   "goal": "I can explain why stars seem to move and change with the seasons.",
+   "activity": {
+    "text": "Watch from above. At midnight the pink dot faces away from the Sun. As Earth goes around, it faces a new part of space.",
+    "camera": "top",
+    "set": {
+     "params": {
+      "hour": 0
+     },
+     "layers": {
+      "moon": false
+     },
+     "time": 0,
+     "playing": true
+    }
+   },
+   "notes": [
+    "Stars shine all day too, but the bright daytime sky hides them.",
+    "During the night, stars seem to move from east to west because **Earth spins**.",
+    "We see different **constellations** in different seasons because Earth has moved to a new place in its orbit, so night faces a new direction.",
+    "Our **solar system** has eight planets. From the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
+   ],
+   "example": {
+    "q": "You see Orion on winter nights but not on summer nights. Why?",
+    "a": "In summer, Orion is on the same side as the Sun, so it is up during the **day**, when the sky is too bright to see it."
+   },
+   "words": [
+    [
+     "constellation",
+     "a pattern of stars that people have named"
+    ],
+    [
+     "solar system",
+     "the Sun and everything that orbits it"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Why can't we see stars in the day?",
+     "options": [
+      "The sky is too bright",
+      "They turn off",
+      "They go behind the Moon",
+      "They only shine at night"
+     ],
+     "why": "They are still there."
+    },
+    {
+     "q": "How many planets orbit the Sun?",
+     "options": [
+      "Eight",
+      "Nine",
+      "Seven",
+      "Ten"
+     ],
+     "why": "Pluto is called a dwarf planet."
+    }
+   ],
+   "test": [
+    {
+     "q": "Why do stars seem to move across the sky at night?",
+     "options": [
+      "Earth is spinning",
+      "Stars circle Earth nightly",
+      "Wind moves them",
+      "The Moon pulls them"
+     ],
+     "why": "The same reason the Sun seems to move."
+    },
+    {
+     "q": "Why do we see different constellations in winter and summer?",
+     "options": [
+      "Earth is in a different part of its orbit",
+      "Stars go out in summer",
+      "The Moon hides them",
+      "Stars change places"
+     ],
+     "why": "Night faces a different part of space."
+    },
+    {
+     "q": "Which planet is third from the Sun?",
+     "options": [
+      "Earth",
+      "Venus",
+      "Mars",
+      "Mercury"
+     ],
+     "why": "Mercury, Venus, Earth."
+    }
+   ]
+  }
+ ]
+}

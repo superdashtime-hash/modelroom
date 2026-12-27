@@ -1,0 +1,667 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "dna-to-protein",
+ "title": "DNA, genes and proteins",
+ "subject": "Biology",
+ "grade": "high",
+ "level": "grade-9",
+ "scene": "dna",
+ "summary": "Unzip a gene, read it into a protein, then break it and see what happens.",
+ "standards": [
+  "NGSS HS-LS1-1",
+  "HS-LS3-1",
+  "HS-LS3-2",
+  "HS-LS3-3"
+ ],
+ "chapters": [
+  {
+   "id": "the-structure-of-dna",
+   "title": "The structure of DNA",
+   "goal": "I can describe the structure of DNA and use base-pairing rules.",
+   "activity": {
+    "text": "Untwist the helix with the slider. Under the twist it is a ladder. Check which colors always sit together on a rung.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "twist": 100,
+      "open": 0,
+      "mutation": 0
+     },
+     "layers": {
+      "rna": false,
+      "protein": false
+     }
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click a part that carries the genetic code.",
+     "accept": [
+      "bases"
+     ],
+     "wrong": {
+      "backbone": "The sugar–phosphate backbone is identical all along, so it can't store a message."
+     },
+     "hints": [
+      "The code is in the order of something that varies.",
+      "The outer strands are the same all the way down."
+     ],
+     "success": "The order of the bases is the information."
+    }
+   },
+   "notes": [
+    "A **nucleotide** is a phosphate, a **deoxyribose** sugar and one nitrogenous base.",
+    "Bases pair by hydrogen bonds: **A–T** (two bonds) and **G–C** (three bonds). A and G are **purines** (two rings); C and T are **pyrimidines** (one ring).",
+    "The strands are **antiparallel**: one runs 5′→3′, the other 3′→5′.",
+    "**Chargaff's rule**: in double-stranded DNA, %A = %T and %G = %C.",
+    "Franklin's X-ray images, with Wilkins's work, supported Watson and Crick's double-helix model in 1953.",
+    "DNA wraps around **histone** proteins to form chromatin and **chromosomes**. A **gene** is a segment that codes for a functional product."
+   ],
+   "example": {
+    "q": "A DNA sample is 22% adenine. What percentage is guanine?",
+    "a": "T is also 22%, so A + T = 44%. The remaining 56% is split equally between G and C: **28%**."
+   },
+   "words": [
+    [
+     "nucleotide",
+     "the monomer of DNA: phosphate, sugar and base"
+    ],
+    [
+     "antiparallel",
+     "running in opposite 5′→3′ directions"
+    ],
+    [
+     "gene",
+     "a DNA segment that codes for a functional product"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What holds the two DNA strands together?",
+     "options": [
+      "Hydrogen bonds between bases",
+      "Covalent bonds between sugars",
+      "Ionic bonds between phosphates",
+      "Peptide bonds"
+     ],
+     "why": "Each is weak, so the strands can separate for copying."
+    },
+    {
+     "q": "What is complementary to 5′-ATGC-3′?",
+     "options": [
+      "3′-TACG-5′",
+      "3′-ATGC-5′",
+      "5′-TACG-3′",
+      "3′-UACG-5′"
+     ],
+     "why": "Pair the bases and reverse the direction."
+    }
+   ],
+   "test": [
+    {
+     "q": "A DNA sample contains 30% thymine. What percentage is cytosine?",
+     "number": 20.0,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "A = T = 30%, leaving 40% for G and C together."
+    },
+    {
+     "q": "Which DNA segment takes the most energy to separate?",
+     "options": [
+      "GCGCGC",
+      "ATATAT",
+      "GATATC",
+      "AATTAA"
+     ],
+     "why": "G–C pairs have three hydrogen bonds."
+    },
+    {
+     "q": "Which component differs from one DNA nucleotide to another?",
+     "options": [
+      "The nitrogenous base",
+      "The phosphate",
+      "The deoxyribose",
+      "The hydrogen bond"
+     ],
+     "why": "Sugar and phosphate are always the same."
+    }
+   ]
+  },
+  {
+   "id": "replication",
+   "title": "Replication",
+   "goal": "I can explain semiconservative replication and the enzymes involved.",
+   "activity": {
+    "text": "Slide \"Unzip\". Each open strand is a template. If you had only one side, could you rebuild the other?",
+    "camera": "front",
+    "set": {
+     "params": {
+      "twist": 40,
+      "open": 70,
+      "mutation": 0
+     },
+     "layers": {
+      "rna": false,
+      "protein": false
+     }
+    }
+   },
+   "notes": [
+    "DNA replicates in **S phase**, before cell division.",
+    "It is **semiconservative**: each new molecule has one old strand and one new one, as Meselson and Stahl showed with ¹⁵N.",
+    "**Helicase** unwinds the helix. **Primase** adds an RNA primer. **DNA polymerase** adds nucleotides only to a **3′ end**, so it builds 5′→3′.",
+    "The **leading strand** is made continuously. The **lagging strand** is made in **Okazaki fragments**, joined by **ligase**.",
+    "DNA polymerase **proofreads**, leaving about one error per billion bases after repair."
+   ],
+   "example": {
+    "q": "One DNA molecule made of ¹⁵N replicates twice in ¹⁴N. What fraction of the molecules contain ¹⁵N?",
+    "a": "Four molecules form. The two original strands end up in two of them, so **2/4 = 50%**."
+   },
+   "words": [
+    [
+     "semiconservative",
+     "each copy keeps one original strand"
+    ],
+    [
+     "helicase",
+     "the enzyme that unwinds DNA"
+    ],
+    [
+     "DNA polymerase",
+     "the enzyme that builds a DNA strand 5′→3′"
+    ],
+    [
+     "Okazaki fragment",
+     "a short piece of the lagging strand"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which enzyme joins Okazaki fragments?",
+     "options": [
+      "Ligase",
+      "Helicase",
+      "Primase",
+      "RNA polymerase"
+     ],
+     "why": "Ligase seals the gaps in the backbone."
+    },
+    {
+     "q": "Why is one strand made in fragments?",
+     "options": [
+      "Polymerase only builds 5′→3′",
+      "Helicase stops often",
+      "One strand has no template",
+      "Primers are missing"
+     ],
+     "why": "The lagging template faces the other way."
+    }
+   ],
+   "test": [
+    {
+     "q": "One DNA molecule replicates 4 times. How many molecules are there?",
+     "number": 16.0,
+     "unit": "molecules",
+     "tolerance": 0.0,
+     "why": "2⁴."
+    },
+    {
+     "q": "In S phase, a cell with 46 chromosomes copies its DNA. At the end it has…",
+     "options": [
+      "46 chromosomes, each with two sister chromatids",
+      "92 chromosomes",
+      "23 chromosomes",
+      "46 chromosomes, each with one chromatid"
+     ],
+     "why": "Sister chromatids stay joined at the centromere."
+    },
+    {
+     "q": "A drug blocks helicase. What fails first?",
+     "options": [
+      "Separation of the strands",
+      "Joining of fragments",
+      "Proofreading",
+      "Translation"
+     ],
+     "why": "Nothing can be copied until the helix opens."
+    }
+   ]
+  },
+  {
+   "id": "transcription",
+   "title": "Transcription",
+   "goal": "I can transcribe DNA and explain RNA processing.",
+   "activity": {
+    "text": "A purple strand has appeared beside the open DNA. Compare its bases with the readouts of the gene. What is different?",
+    "camera": "wide",
+    "set": {
+     "params": {
+      "twist": 15,
+      "open": 80,
+      "mutation": 0
+     },
+     "layers": {
+      "rna": true,
+      "protein": false
+     }
+    }
+   },
+   "notes": [
+    "**Transcription** makes RNA from DNA in the **nucleus**. **RNA polymerase** binds a **promoter** and reads the **template strand** 3′→5′.",
+    "RNA has **ribose**, is usually **single-stranded**, and uses **uracil** in place of thymine.",
+    "mRNA matches the **coding strand**, with U for T.",
+    "Types: **mRNA** (message), **tRNA** (brings amino acids), **rRNA** (builds ribosomes).",
+    "In eukaryotes pre-mRNA is processed: a **5′ cap** and **poly-A tail** are added, **introns** are removed and **exons** are spliced.",
+    "**Alternative splicing** lets one gene make several proteins."
+   ],
+   "example": {
+    "q": "The template strand reads 3′-TACGGA-5′. Write the mRNA.",
+    "a": "Pair each base, using U for A: **5′-AUGCCU-3′**."
+   },
+   "words": [
+    [
+     "transcription",
+     "making RNA from a DNA template"
+    ],
+    [
+     "promoter",
+     "the DNA sequence where RNA polymerase binds"
+    ],
+    [
+     "intron",
+     "a non-coding section removed from pre-mRNA"
+    ],
+    [
+     "exon",
+     "a section kept in mature mRNA"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which base is found in RNA but not DNA?",
+     "options": [
+      "Uracil",
+      "Thymine",
+      "Adenine",
+      "Guanine"
+     ],
+     "why": "U pairs with A."
+    },
+    {
+     "q": "Where does transcription happen in a eukaryote?",
+     "options": [
+      "Nucleus",
+      "Ribosome",
+      "Golgi",
+      "Cell membrane"
+     ],
+     "why": "The DNA stays there."
+    }
+   ],
+   "test": [
+    {
+     "q": "Template DNA is 3′-CGTAAT-5′. The mRNA is…",
+     "options": [
+      "5′-GCAUUA-3′",
+      "5′-GCATTA-3′",
+      "5′-CGUAAU-3′",
+      "3′-GCAUUA-5′"
+     ],
+     "why": "Complementary, antiparallel, with U."
+    },
+    {
+     "q": "What are removed during RNA splicing?",
+     "options": [
+      "Introns",
+      "Exons",
+      "Codons",
+      "Promoters"
+     ],
+     "why": "Introns stay in the nucleus; exons are expressed."
+    },
+    {
+     "q": "How can about 20,000 human genes make far more than 20,000 proteins?",
+     "options": [
+      "Alternative splicing",
+      "Extra chromosomes",
+      "Replication errors",
+      "Reading DNA backward"
+     ],
+     "why": "Exons are joined in different combinations."
+    }
+   ]
+  },
+  {
+   "id": "translation",
+   "title": "Translation",
+   "goal": "I can use the genetic code and describe translation.",
+   "activity": {
+    "text": "Seven codons, but only six beads. Read the protein line. What does the last codon do?",
+    "camera": "wide",
+    "set": {
+     "params": {
+      "twist": 15,
+      "open": 80,
+      "mutation": 0
+     },
+     "layers": {
+      "rna": true,
+      "protein": true
+     }
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the molecule that is read three bases at a time by a ribosome.",
+     "accept": [
+      "rna"
+     ],
+     "wrong": {
+      "bases": "DNA stays in the nucleus. Its copy goes to the ribosome.",
+      "protein": "This is what gets made, not what is read.",
+      "backbone": "That is the DNA backbone."
+     },
+     "hints": [
+      "It is a single strand.",
+      "It is a working copy of the gene."
+     ],
+     "success": "A ribosome reads mRNA codon by codon."
+    }
+   },
+   "notes": [
+    "**Translation** happens at a **ribosome** in the cytoplasm or on rough ER.",
+    "A **codon** is three mRNA bases. There are 64 codons for 20 amino acids, so the code is **redundant** but not ambiguous.",
+    "**AUG** is the start codon (methionine). **UAA, UAG, UGA** are stop codons.",
+    "Each **tRNA** has an **anticodon** that pairs with a codon and carries the matching amino acid.",
+    "Stages: **initiation, elongation** (peptide bonds form) and **termination**.",
+    "The amino acid sequence determines folding: primary, secondary, tertiary and quaternary structure. Shape determines function."
+   ],
+   "example": {
+    "q": "A mature mRNA has a coding region of 303 bases, including the stop codon. How many amino acids?",
+    "a": "303 ÷ 3 = 101 codons. The stop codon adds none, so **100 amino acids**."
+   },
+   "words": [
+    [
+     "codon",
+     "three mRNA bases that code for an amino acid or stop"
+    ],
+    [
+     "anticodon",
+     "three tRNA bases that pair with a codon"
+    ],
+    [
+     "peptide bond",
+     "the covalent bond between amino acids"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does a tRNA carry?",
+     "options": [
+      "An amino acid",
+      "A codon",
+      "A gene",
+      "A lipid"
+     ],
+     "why": "Its anticodon matches the codon."
+    },
+    {
+     "q": "Which is the start codon?",
+     "options": [
+      "AUG",
+      "UAA",
+      "UGA",
+      "GGG"
+     ],
+     "why": "It also codes for methionine."
+    }
+   ],
+   "test": [
+    {
+     "q": "How many mRNA bases code for a protein of 150 amino acids, including a stop codon?",
+     "number": 453.0,
+     "unit": "bases",
+     "tolerance": 0.0,
+     "why": "(150 + 1) × 3."
+    },
+    {
+     "q": "An mRNA codon is 5′-GCU-3′. The anticodon, written 3′→5′, is…",
+     "options": [
+      "CGA",
+      "GCU",
+      "CGT",
+      "UCG"
+     ],
+     "why": "Complementary RNA bases."
+    },
+    {
+     "q": "\"Redundant\" means…",
+     "options": [
+      "several codons can code for one amino acid",
+      "one codon codes for several amino acids",
+      "every codon is used twice",
+      "the code differs in each cell"
+     ],
+     "why": "Many third-position changes have no effect."
+    }
+   ]
+  },
+  {
+   "id": "mutations",
+   "title": "Mutations",
+   "goal": "I can classify mutations and predict their effects.",
+   "activity": {
+    "text": "Slide \"Mutation\" through all four. Compare the protein each time.",
+    "camera": "near",
+    "set": {
+     "params": {
+      "twist": 15,
+      "open": 80,
+      "mutation": 0
+     },
+     "layers": {
+      "rna": true,
+      "protein": true
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find the mutation that cuts the protein short by creating an early stop codon.",
+     "goal": {
+      "measure": "mutation",
+      "op": "==",
+      "value": 3.0
+     },
+     "watch": "protein",
+     "hold": 0.6,
+     "hints": [
+      "Look for STOP appearing early.",
+      "Check that the rest of the sequence has not shifted."
+     ],
+     "success": "UGG became UGA: one changed base turned tryptophan into STOP."
+    }
+   },
+   "notes": [
+    "**Point (substitution) mutations**: **silent** (same amino acid), **missense** (different amino acid), **nonsense** (early stop).",
+    "**Frameshift**: inserting or deleting bases that are not a multiple of three shifts every codon after it. It is usually severe.",
+    "**Sickle cell disease** is a missense mutation: GAG → GTG, glutamic acid → valine in β-globin.",
+    "**Chromosomal** mutations: deletion, duplication, inversion, translocation. **Nondisjunction** gives an extra or missing chromosome, as in Down syndrome (trisomy 21).",
+    "Only mutations in **germ cells** are inherited. **Somatic** mutations can lead to cancer.",
+    "Mutations may be harmful, neutral or helpful. They are the source of new variation."
+   ],
+   "example": {
+    "q": "In the model, UUC (Phe) becomes UUU. What type of mutation is it if UUU also codes for Phe?",
+    "a": "The amino acid is unchanged: a **silent** mutation."
+   },
+   "words": [
+    [
+     "missense mutation",
+     "a substitution that changes one amino acid"
+    ],
+    [
+     "nonsense mutation",
+     "a substitution that creates a stop codon"
+    ],
+    [
+     "frameshift mutation",
+     "an insertion or deletion that shifts the reading frame"
+    ],
+    [
+     "nondisjunction",
+     "failure of chromosomes to separate in meiosis"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which mutation is likely to change the most amino acids?",
+     "options": [
+      "Deleting one base near the start",
+      "Deleting three bases",
+      "A silent mutation",
+      "Swapping one base near the end"
+     ],
+     "why": "Every codon after it is misread."
+    },
+    {
+     "q": "Sickle cell disease is caused by which kind of mutation?",
+     "options": [
+      "Missense",
+      "Nonsense",
+      "Frameshift",
+      "Silent"
+     ],
+     "why": "One amino acid is replaced."
+    }
+   ],
+   "test": [
+    {
+     "q": "Codon UAC (Tyr) becomes UAA. This is…",
+     "options": [
+      "nonsense",
+      "missense",
+      "silent",
+      "frameshift"
+     ],
+     "why": "UAA is a stop codon."
+    },
+    {
+     "q": "Which mutation can be passed to children?",
+     "options": [
+      "One in an egg cell",
+      "One in a skin cell",
+      "One in a liver cell",
+      "One in a neuron"
+     ],
+     "why": "Only gametes contribute DNA to offspring."
+    },
+    {
+     "q": "Three bases in a row are deleted from the middle of an exon. The most likely result is…",
+     "options": [
+      "one amino acid lost with the frame kept",
+      "a frameshift",
+      "no protein at all",
+      "a silent change"
+     ],
+     "why": "Three bases is one whole codon."
+    }
+   ]
+  },
+  {
+   "id": "regulation-inheritance-and-biotechnology",
+   "title": "Regulation, inheritance and biotechnology",
+   "goal": "I can explain gene regulation, solve genetics problems and describe key biotechnologies.",
+   "activity": {
+    "text": "Every cell in your body has this same kind of helix with nearly the same sequence. So why is a nerve cell not a skin cell?",
+    "camera": "front",
+    "set": {
+     "params": {
+      "twist": 100,
+      "open": 0,
+      "mutation": 0
+     },
+     "layers": {
+      "rna": false,
+      "protein": false
+     }
+    }
+   },
+   "notes": [
+    "**Gene expression** is controlled. **Transcription factors** turn genes on or off, so cells with the same DNA become different.",
+    "In the bacterial **lac operon**, lactose removes the repressor and the genes are transcribed. **Epigenetic** marks such as DNA methylation also change expression without changing sequence.",
+    "**Mendel**: alleles **segregate** into gametes, and genes on different chromosomes **assort independently**. Aa × Aa gives a **3:1** phenotype ratio; AaBb × AaBb gives **9:3:3:1**.",
+    "**Incomplete dominance** blends; **codominance** shows both (type AB blood). **X-linked recessive** traits, like color blindness, are more common in males.",
+    "**Meiosis** makes four different haploid cells. **Crossing over**, independent assortment and fertilization create variation.",
+    "Tools: **PCR** copies DNA; **gel electrophoresis** separates fragments by size (small ones travel farther); **restriction enzymes** and plasmids make recombinant DNA; **CRISPR-Cas9** edits a chosen sequence."
+   ],
+   "example": {
+    "q": "A color-blind man and a woman with no color-blind allele have children. What are the chances for a son?",
+    "a": "A son gets Y from his father and X from his mother. Her X alleles are normal, so **0%** of sons are affected. All daughters are carriers."
+   },
+   "words": [
+    [
+     "allele",
+     "one version of a gene"
+    ],
+    [
+     "transcription factor",
+     "a protein that controls transcription of a gene"
+    ],
+    [
+     "PCR",
+     "a method that makes many copies of a DNA segment"
+    ],
+    [
+     "CRISPR-Cas9",
+     "a guided tool for cutting and editing DNA"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Why do nerve cells and skin cells differ?",
+     "options": [
+      "They express different genes",
+      "They have different DNA",
+      "One has more chromosomes",
+      "One lost its genes"
+     ],
+     "why": "Expression, not sequence, makes the difference."
+    },
+    {
+     "q": "In gel electrophoresis, which fragments travel farthest?",
+     "options": [
+      "The smallest",
+      "The largest",
+      "The positive ones",
+      "The ones with most guanine"
+     ],
+     "why": "Small pieces move through the gel more easily."
+    }
+   ],
+   "test": [
+    {
+     "q": "Aa × Aa: what percentage of offspring are expected to be aa?",
+     "number": 25.0,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "AA, Aa, Aa, aa."
+    },
+    {
+     "q": "A carrier mother (XᴮXᵇ) and an unaffected father have a son. What is the chance he has the X-linked recessive trait?",
+     "options": [
+      "50%",
+      "25%",
+      "0%",
+      "100%"
+     ],
+     "why": "Half of her eggs carry Xᵇ, and he gets Y from his father."
+    },
+    {
+     "q": "AaBb × AaBb with independent assortment: out of 160 offspring, how many are expected to be aabb?",
+     "number": 10.0,
+     "unit": "offspring",
+     "tolerance": 0.0,
+     "why": "1/16 of 160."
+    }
+   ]
+  }
+ ]
+}

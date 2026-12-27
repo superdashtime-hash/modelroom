@@ -1,0 +1,149 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "fraction",
+ "model": {
+  "type": "fraction",
+  "alt": "Two rows of round pies cut into equal slices. Shaded orange slices show the first fraction and shaded blue slices show the second. Below them a number line from 0 to 2 has one orange dot and one blue dot at the matching places."
+ },
+ "look": {
+  "backdrop": "#efd9a7",
+  "tone": "light",
+  "accent": "#a83c12",
+  "exposure": 0.95,
+  "environment": 0.75,
+  "keyLight": 1.8
+ },
+ "params": [
+  {
+   "id": "a",
+   "label": "Orange top",
+   "min": 0,
+   "max": 12,
+   "step": 1,
+   "default": 1,
+   "discrete": true
+  },
+  {
+   "id": "b",
+   "label": "Orange bottom",
+   "min": 1,
+   "max": 12,
+   "step": 1,
+   "default": 2,
+   "discrete": true
+  },
+  {
+   "id": "c",
+   "label": "Blue top",
+   "min": 0,
+   "max": 12,
+   "step": 1,
+   "default": 2,
+   "discrete": true
+  },
+  {
+   "id": "d",
+   "label": "Blue bottom",
+   "min": 1,
+   "max": 12,
+   "step": 1,
+   "default": 4,
+   "discrete": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "second",
+   "label": "Blue fraction",
+   "default": true
+  },
+  {
+   "id": "line",
+   "label": "Number line",
+   "default": true
+  }
+ ],
+ "stage": {
+  "explode": {
+   "label": "Pull apart"
+  }
+ },
+ "timeline": null,
+ "cameras": {
+  "front": {
+   "azimuth": 0,
+   "elevation": 2,
+   "distance": 7,
+   "target": [
+    0,
+    -0.15,
+    0
+   ]
+  },
+  "tilt": {
+   "azimuth": 18,
+   "elevation": 14,
+   "distance": 7,
+   "target": [
+    0,
+    -0.15,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "first",
+  "second",
+  "compare",
+  "simple",
+  "sum",
+  "diff"
+ ],
+ "hotspots": [
+  {
+   "id": "top",
+   "part": "first",
+   "label": "Numerator",
+   "alt": "Shaded slices of the orange pie.",
+   "text": {
+    "simple": "The top number counts the slices you have.",
+    "formal": "The top number counts the slices you have."
+   }
+  },
+  {
+   "id": "bottom",
+   "part": "first",
+   "label": "Denominator",
+   "alt": "The whole orange pie.",
+   "text": {
+    "simple": "The bottom number tells how many equal slices make one whole.",
+    "formal": "The bottom number tells how many equal slices make one whole."
+   }
+  },
+  {
+   "id": "one",
+   "part": "line",
+   "label": "One whole",
+   "alt": "Tall mark in the middle of the number line.",
+   "text": {
+    "simple": "When top and bottom are the same, you have exactly 1.",
+    "formal": "When top and bottom are the same, you have exactly 1."
+   },
+   "layer": "line"
+  }
+ ],
+ "tutor": {
+  "focus": "A fraction is one number: a place on the line and an amount of a whole.",
+  "misconceptions": [
+   "A bigger bottom number means a bigger fraction.",
+   "Add fractions by adding tops and adding bottoms.",
+   "Fractions are always less than 1."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

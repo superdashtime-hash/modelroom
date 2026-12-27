@@ -1,0 +1,1002 @@
+@y2 Research methods | Design studies that deserve belief.
+#
+^ I can choose research designs.
+- **Experimental** (manipulate, randomize), **quasi**, **correlational**, longitudinal/cross-sectional/sequential, case, survey, qualitative, **mixed**, meta-analysis. **Between/within** (carryover → **counterbalance**); **factorial**: main effects, interaction.
+- IV, DV, control, placebo, **confound**. Demand traits; double-blind.
+- Hypothesis: testable.
+- Preregister.
+> 2 × 3 between design, 20 per cell => **120** people
+~ counterbalancing = varying the order of conditions across people
+~ quasi-experiment = comparing groups that were not randomly formed
+? Only which design supports a clear causal claim? | Randomized experiment | Survey | Case study | Correlation :: Control.
+?n How many conditions has a 2 × 2 × 3 design? | 12 |  | 0 :: 2 × 2 × 3 = 12
+! Practice effects threaten | within-subjects designs | between designs | surveys | archives :: Order.
+! Comparing two existing classrooms is | quasi-experimental | a true experiment | qualitative | a case study :: Not random.
+! Caffeine helps introverts but hurts extraverts: | interaction | main effect | confound | placebo :: Depends.
+#
+^ I can judge validity.
+- **Construct, internal, external, statistical conclusion**. **Threats**: history, maturation, testing, instrumentation, **regression to the mean**, selection, **attrition**, diffusion. External: WEIRD, artificial.
+- **Trade-off** internal/external; replication, field studies. Manipulation check. Ecological validity.
+- Spurious links.
+- Control group handles many.
+> Worst scorers improve without help => **regression to the mean**
+~ internal validity = confidence that the IV caused the change
+~ attrition = people dropping out of a study
+? The most anxious people leave the therapy group: threat of | attrition | history | testing | diffusion :: Unequal.
+? Students at one US college as sample limits | external validity | reliability | internal validity | ethics :: WEIRD.
+! A news event between pre-test and post-test is | history | maturation | instrumentation | selection :: Outside.
+! A tight lab task unlike real life lowers | ecological validity | reliability | power | control :: Generalize.
+! A no-treatment control group helps rule out | maturation | poor scales | small n | fraud :: Both change.
+#
+^ I can measure well.
+- **Operational definition**. **Scales**: nominal, ordinal, interval, ratio. **Reliability**: test–retest, inter-rater (κ), internal (**α ≥ .7**). **Validity**: face, content, **criterion** (concurrent, predictive), **convergent/discriminant**.
+- X = T + E. Self-report bias: social desirability, acquiescence; Likert. Behavioral, physiological. Item writing.
+- Reliable needed for valid.
+- Factor analysis.
+> Bathroom scale always +3 kg => **reliable, not valid**
+~ operational definition = saying exactly how something is measured
+~ Cronbach's alpha = a number for how well items hang together
+? Reaction time in ms is on a ___ scale. | ratio | nominal | ordinal | interval :: True zero.
+? A new depression test correlates highly with an old one: | convergent validity | discriminant | face | attrition :: Same thing.
+! *Do you agree that parks are clean and safe?* is | double-barreled | leading only | fine | open :: Two.
+! Two coders agree 95% of the time: | inter-rater reliability | test–retest | content validity | α :: κ better.
+! An IQ test that predicts grades has | predictive validity | face validity | internal consistency | no use :: Criterion.
+#
+^ I can apply research ethics.
+- **Belmont**: respect, beneficence, justice. **IRB**, **informed consent**, assent, right to withdraw, **deception + debrief**, confidentiality vs. anonymity, minimal risk. Vulnerable groups.
+- **Cases**: Tuskegee, Milgram, Stanford prison, little Albert. Animals: 3 Rs (replace, reduce, refine).
+- **Integrity**: fabrication, falsification, plagiarism; authorship; conflicts; **open science**; p-hacking.
+- Data protection.
+> Tuskegee: withheld treatment from 399 Black men => **Belmont Report**, 1979
+~ informed consent = agreeing after knowing what will happen
+~ debriefing = explaining the study's truth afterwards
+? Deception may be allowed if | justified, low risk and followed by debriefing | it is fun | always | never told :: IRB.
+? Names never collected at all means | anonymity | confidentiality | consent | blinding :: Not linkable.
+! Testing 20 outcomes and reporting only the significant one is | p-hacking | replication | triangulation | debriefing :: Hidden.
+! Fair sharing of burdens and benefits is | justice | respect | autonomy | beneficence :: Belmont.
+! Children in research give | assent, with parents' consent | full consent | nothing | signatures only :: Both.
+#
+^ I can analyze and report data.
+- **Pick the test**: 2 means t; 3+ ANOVA; relation r/regression; categories χ². **Effect size** d (.2, .5, .8), η², r. CI. Clean data, outliers, missing.
+- **Power**; Type I/II. **Qualitative**: thematic, grounded, coding, saturation, trustworthiness.
+- **APA**: abstract, method, results, discussion; *t(38) = 2.10, p = .04, d = 0.66*. Limitations.
+- Report all.
+> Means 105, 100, SD 10 => d **0.5**
+~ effect size = how big a difference is, in standard units
+~ saturation = when new interviews add no new themes
+?n Means are 54 and 46, pooled SD 10. What is d? | 0.8 |  | 0 :: (54 − 46) ÷ 10 = 0.8
+? Compare memory scores of three age groups: | one-way ANOVA | χ² | paired t | correlation :: 3 means.
+! t(28) in an independent t-test means total n = | 30 | 28 | 29 | 56 :: n − 2.
+! Interpretation of findings goes in the | discussion | method | results | abstract only :: APA.
+! *p = .20* shows | insufficient evidence of an effect | no effect exists | a large effect | an error :: Not proof.
+@y2 Developmental psychology | How we change from first breath to last.
+#
+^ I can describe infancy.
+- **Methods**: habituation, preferential looking. **Reflexes**; motor milestones; **Piaget** sensorimotor; vs. **core knowledge** (Baillargeon: violation of expectation, Spelke). Face, sound tuning by 10–12 months.
+- **Attachment**: Bowlby, **Ainsworth** (secure ~60%, avoidant, ambivalent, disorganized). Harlow. **Temperament** (Thomas–Chess). Sensitive care; Romanian orphans.
+- Visual cliff. Infantile amnesia.
+- Teratogens before birth.
+> Baby looks longer at an impossible event => **expects** objects to persist
+~ habituation = responding less to something repeated
+~ secure attachment = using a caregiver as a safe base
+? In the Strange Situation a child who ignores the returning parent is | avoidant | secure | ambivalent | disorganized :: Hides stress.
+? Japanese infants of 6 months can tell r from l, but by 12 months | less well | better | equally | not hear :: Narrowing.
+! Baillargeon challenged Piaget by showing object knowledge at about | 3½–5 months | 2 years | 7 years | birth only :: Earlier.
+! Harlow's monkeys clung to | the cloth mother | the wire mother with milk | neither | food :: Comfort.
+! *Goodness of fit* means match between | temperament and environment | genes | parents | reflexes :: Thomas–Chess.
+#
+^ I can describe childhood.
+- **Piaget**: preoperational (egocentrism, no conservation), concrete. **Vygotsky**: ZPD, private speech. **Theory of mind** ~4 (false belief, Sally–Anne). **Executive function**. Memory strategies; suggestible.
+- **Language**: vocabulary burst; overregularization. **Parenting** (Baumrind). **Erikson** autonomy, initiative, industry. Peers: popular, rejected; play; gender. **Kohlberg**; prosocial. ACEs, resilience. Autism, ADHD.
+- Information processing.
+- Culture (Rogoff).
+> *I goed* => learned the **rule** -ed
+~ theory of mind = knowing that others can hold different beliefs
+~ private speech = talking to oneself to guide action
+? Sally–Anne: a 3-year-old says Sally will look | where the marble really is | where she left it | nowhere | at Anne :: No false belief.
+? High warmth with firm reasons is ___ parenting. | authoritative | authoritarian | permissive | neglectful :: Best outcomes in US.
+! Private speech was, for Vygotsky, | a tool for thinking | useless | egocentrism only | a disorder :: Internalizes.
+! Industry vs. inferiority belongs to ages about | 6–12 | 0–1 | 12–18 | 65+ :: School.
+! What protects many children under stress? | One stable, caring adult | More testing | Strictness | Money only :: Resilience.
+#
+^ I can describe adolescence.
+- **Puberty**: timing effects; **brain**: limbic early, prefrontal ~25: **risk with peers** (Steinberg). **Formal operations**; imaginary audience, personal fable (Elkind).
+- **Identity**: Erikson, **Marcia** (achieved, moratorium, foreclosed, diffused). Ethnic identity. Parents matter on values; peers daily. Sleep phase shifts later.
+- **Emerging adulthood** (Arnett). Risks: depression, eating disorders.
+- *Storm and stress* overstated.
+> Teen follows parents' career plan without exploring => **foreclosure**
+~ moratorium = exploring without yet deciding
+~ imaginary audience = feeling everyone is watching you
+? Steinberg's driving game: teens took more risks when | friends watched | alone | adults watched | tired :: Reward.
+? Exploration + commitment = | identity achievement | diffusion | foreclosure | moratorium :: Marcia.
+! *It can't happen to me* shows the | personal fable | imaginary audience | ZPD | diffusion :: Unique.
+! Teens' late sleep is partly due to | later melatonin release | laziness only | diet | growth plates :: Biology.
+! For most families adolescence is | not a constant crisis | war | silent | the easiest time :: Research.
+#
+^ I can describe adulthood and aging.
+- **Erikson**: intimacy, generativity, integrity. **Intelligence**: fluid falls, **crystallized** holds (Seattle study, cohort effect). **Socioemotional selectivity** (Carstensen): positivity. Work, marriage, parenthood.
+- **Aging**: senses, speed; dementia (Alzheimer's) ≠ normal; **SOC** model (Baltes); reserve: education, activity, social. Theories: telomere, damage.
+- **Death**: Kübler-Ross stages not fixed; grief varied; hospice.
+- Ageism.
+> Rubinstein plays fewer pieces, practices more => **SOC**
+~ crystallized intelligence = knowledge and skills gathered over time
+~ socioemotional selectivity = focusing on meaningful ties as time feels short
+? Which usually declines first? | Processing speed | Vocabulary | General knowledge | Wisdom :: Fluid.
+? Cross-sectional studies overstated decline because of | cohort differences | practice | attrition only | memory :: Schooling.
+! Older adults on average report emotional well-being that is | as good or better than the young | far worse | absent | random :: Positivity.
+! Mentoring younger people reflects | generativity | intimacy | industry | trust :: Midlife.
+! Grief for most people | varies and does not follow fixed stages | takes five steps | lasts a week | needs drugs :: Evidence.
+@y2 Social psychology | The power of situations and of other people.
+#
+^ I can explain attribution.
+- **Heider, Kelley** (consensus, distinctiveness, consistency). **Fundamental attribution error** (Jones–Harris), **actor–observer, self-serving**, culture (Miller, Morris–Peng). **Schemas**, priming, **heuristics**; confirmation, **self-fulfilling prophecy**; halo.
+- **Self**: self-perception, comparison, self-esteem, self-handicapping; better-than-average.
+- Belief in a just world.
+- Thin slices.
+> Everyone laughs, only at this comic, always => cause: the **comic**
+~ consensus = whether others act the same way
+~ self-handicapping = making an excuse in advance for failure
+? High consistency, low consensus, low distinctiveness → | internal cause | external | chance | circumstance :: The person.
+? *I won by skill, lost by luck*: | self-serving bias | actor–observer | halo | just world :: Protect.
+! In Jones and Harris, readers judged assigned pro-Castro essays as | showing true views | meaningless | forced | funny :: FAE.
+! Partying before an exam to have an excuse: | self-handicapping | self-perception | priming | schema :: Protect esteem.
+! *Victims must deserve it* follows from belief in | a just world | equality | luck | consensus :: Defense.
+#
+^ I can explain conformity and obedience.
+- **Sherif** (informational), **Asch** (normative; ~1/3 of trials, 75% once; one ally ↓). **Minority influence** (consistent; Moscovici). **Compliance** (Cialdini): foot-in-door, door-in-face, low-ball; reciprocity, scarcity, social proof, authority, liking, consistency.
+- **Milgram**: 65% to 450 V; closeness lowers; **ethics**; Burger 2009. Zimbardo: criticized. Culture.
+- Norms: descriptive/injunctive.
+- Resist: allies, reflection.
+> Asks for $100, then $10 => **door-in-the-face**
+~ normative influence = conforming to be accepted
+~ descriptive norm = what people actually do
+? Obedience fell in Milgram's studies when | the learner was near | the lab was at Yale | the voice was firm | shocks were labeled :: Proximity.
+? With one dissenting ally in Asch's task conformity | dropped sharply | rose | was equal | ended the study :: Support.
+! *Only 2 left!* uses | scarcity | reciprocity | authority | liking :: Loss.
+! Hotel cards *most guests reuse towels* use a | descriptive norm | threat | foot-in-door | law :: Goldstein.
+! A minority changes minds best if it is | consistent and confident | loud and shifting | silent | rich :: Moscovici.
+#
+^ I can explain attitudes.
+- **ABC**. Attitude–behavior: LaPiere; **theory of planned behavior**. **Cognitive dissonance** (Festinger–Carlsmith $1/$20): effort justification, post-decision; vs. self-perception (Bem).
+- **Persuasion**: **ELM** central/peripheral; source, message (fear + solution), audience; sleeper effect; **inoculation**. **Implicit** (IAT: debated).
+- Mere exposure.
+- Specific attitudes predict specific acts.
+> Paid $1 to lie => says task was **fun**
+~ cognitive dissonance = discomfort from clashing thoughts and actions
+~ inoculation = resisting persuasion after seeing weak arguments
+? The $20 group changed less since they had | enough external justification | less fun | bad memory | no lie :: Reason.
+? Celebrity in a perfume ad: ___ route. | peripheral | central | logical | dissonant :: Cue.
+! Fear appeals work best if they include | a clear way to act | gore only | no advice | numbers :: Efficacy.
+! Painful initiation makes members like the group | more | less | same | never :: Effort.
+! Best predictor of voting is | intention to vote | liking politics | age only | IAT :: TPB.
+#
+^ I can explain groups.
+- **Facilitation** (Zajonc: dominant response), **loafing**, **deindividuation**. **Decisions**: polarization, groupthink (Janis), hidden profile. **Social dilemmas**: commons, prisoner's. Leadership.
+- **Conflict**: Robbers Cave: competition → hostility; **superordinate goals**. **Helping**: bystander (Darley–Latané), 5 steps; empathy–altruism; kin. **Aggression**: frustration, cues, heat, models.
+- Attraction: proximity, similarity.
+- Online disinhibition.
+> Experts pool better, novices worse with audience => **facilitation**
+~ superordinate goal = a goal reached only by working together
+~ hidden profile = key facts held by only one member and left unsaid
+? Cautious people discussing together become | more cautious | riskier always | neutral | silent :: Polarize.
+? Bystanders help more when | the emergency is clear and they feel responsible | crowds are large | unsure | hurried :: Steps.
+! Robbers Cave hostility was reduced by | shared urgent tasks | movies together | sermons | separation :: Contact alone failed.
+! Overfishing shared waters is a | social dilemma | facilitation | polarization | norm :: Commons.
+! Anonymity in crowds can produce | deindividuation | groupthink | dissonance | kin selection :: Lost self-watch.
+#
+^ I can explain prejudice.
+- **Stereotype, prejudice, discrimination**. **Sources**: realistic conflict, **social identity** (Tajfel: minimal groups), categorization, authoritarianism, learning. **Modern/implicit** racism; sexism (ambivalent); institutional.
+- **Effects**: **stereotype threat** (Steele–Aronson; size debated), self-fulfilling. 
+- **Reduce**: **contact** (Allport: equal status, common goals, cooperation, support); jigsaw; perspective.
+- Out-group homogeneity.
+> Groups made by coin flip still favor own => **minimal group** effect
+~ in-group bias = favoring one's own group
+~ stereotype threat = fear of confirming a negative stereotype
+? *They're all alike* is | out-group homogeneity | contact | identity | halo :: Blur.
+? Which condition is in Allport's list? | Equal status | Same age | Same faith | Silence :: Contact.
+! The jigsaw classroom works through | interdependence | competition | grading | quiet :: Aronson.
+! A landlord refusing tenants by ethnicity commits | discrimination | a stereotype only | contact | attribution :: Act.
+! Identical résumés with different names getting different callbacks shows | hiring discrimination | contact | threat | nothing :: Field test.
+@y2 Cognitive psychology | How the mind takes in, keeps and uses information.
+#
+^ I can explain attention.
+- **Selective**: dichotic listening; **early** (Broadbent), attenuation (Treisman), late; load theory (Lavie). **Spotlight**, Posner cueing. **Feature integration**: pop-out vs. conjunction search. **Stroop**, automaticity.
+- **Divided**: capacity (Kahneman), dual-task, switching costs. **Inattentional/change blindness**. **Neglect** (right parietal).
+- Vigilance falls.
+- Top-down/bottom-up.
+> Conjunction: 20 ms × items; 30 items => **slope** shows serial search
+~ inattentional blindness = missing the visible because attention is elsewhere
+~ automaticity = doing something with little attention
+? Hearing your name in an ignored channel troubles | strict early filter theory | late selection | attenuation | load :: Leaks.
+?n Search adds 25 ms per item, base 400 ms. How long for 8 items? | 600 | ms | 0 :: 400 + 25 × 8 = 600
+! A red dot among green pops out since search is | by a single feature | conjunction | serial | slow :: Parallel.
+! Naming the ink of the word RED in blue is slow because reading is | automatic | hard | rare | visual only :: Stroop.
+! Neglect patients ignore usually the | left side | right | top | center :: Right brain.
+#
+^ I can explain memory.
+- **Working memory** (Baddeley): **phonological loop** (word length), visuospatial, executive, buffer; ~4 chunks (Cowan). **Long-term**: episodic, semantic, procedural; H.M.
+- **Encoding**: levels, **encoding specificity**, spacing, **testing effect** (Roediger). **Forgetting**: interference, retrieval; **Bartlett** schemas; **misinformation** (Loftus), DRM, source errors, flashbulb.
+- **Consolidation**, reconsolidation, sleep.
+- Serial position: primacy/recency.
+> bed, rest, dream, … → recall *sleep* => **DRM** false memory
+~ encoding specificity = best recall when cues match learning
+~ testing effect = learning more by recalling than rereading
+? Best exam preparation: | spaced self-testing | rereading | highlighting | cramming :: Evidence.
+? H.M. improved at mirror tracing without recalling practice: spared | procedural memory | episodic | semantic new | working loss :: Implicit.
+! A delay with counting removes | recency | primacy | both | chunking :: STM.
+! *How fast when they smashed?* raised | speed estimates | accuracy | recency | attention :: Loftus.
+! Longer words lower span because of | the phonological loop's time limit | meaning | vision | the buffer :: ~2 s.
+#
+^ I can explain language and thought.
+- **Levels**: phoneme … pragmatics. **Speech**: categorical, McGurk, segmentation. **Words**: frequency, priming; dual route. **Parsing**: **garden path**; incremental. **Production**: slips; Levelt. **Discourse**, situation models; Grice.
+- **Brain**: Broca, Wernicke; N400. **Relativity**: color, time: weak effects. Bilingual control. Acquisition debate; dyslexia.
+- Reading eye movements ~250 ms.
+- Concepts: prototype, exemplar.
+> *The horse raced past the barn fell* => **garden path**
+~ garden path sentence = one that misleads you at first reading
+~ prototype = the most typical member of a category
+? Hearing *ga* lips with *ba* sound and perceiving *da*: | McGurk effect | priming | Stroop | N400 :: Senses merge.
+? *He spread the bread with socks* causes a brain wave called | N400 | P50 | alpha | delta :: Meaning clash.
+! *Robin* is judged a bird faster than *penguin* by | typicality | length | rules | color :: Prototype.
+! *A blushing crow* for *a crushing blow* shows | sounds are planned ahead | random errors | aphasia | reading :: Slip.
+! Russian speakers' faster telling of two blues supports | mild linguistic relativity | strong determinism | universal grammar | dyslexia :: Categories.
+#
+^ I can explain decisions and problem solving.
+- **Problems**: means–ends, analogy (radiation), insight; set, **fixedness**; experts (chess chunks). **Reasoning**: Wason (confirm; social version easier), belief bias.
+- **Heuristics**: availability, representativeness (**base rate**, conjunction: Linda), anchoring. **Prospect theory**: loss aversion ~2×, certainty, **framing** (Asian disease). **Dual process**. **Nudges**, defaults. Bounded rationality; Gigerenzer.
+- Sunk cost; overconfidence.
+- Natural frequencies help.
+> *90% survive* vs. *10% die* => different choices: **framing**
+~ loss aversion = losses hurting more than equal gains please
+~ base rate = how common something is overall
+? Linda as *bank teller and feminist* judged likelier than *bank teller* breaks | the conjunction rule | Bayes only | framing | anchoring :: Subset.
+?n Of 1,000 people 10 are ill; 9 of them and 99 healthy people test positive. What percent of positives are ill (1 decimal)? | 8.3 | % | 0.05 :: 9 ÷ (9 + 99) × 100 = 8.333
+! Wason: *if vowel then even number*. Shown A, K, 4, 7, turn | A and 7 | A and 4 | all | A only :: Could falsify.
+! Organ donation is high where it is the | default | law to die | paid act | secret :: Nudge.
+! Chess masters recall real positions better thanks to | chunks | IQ alone | eyesight | luck :: Random: little edge.
+@y2 Sociological theory | Big ideas about how societies hold together and change.
+#
+^ I can explain Marx.
+- **Historical materialism**: base (forces, relations) → superstructure. **Class struggle**; bourgeoisie/proletariat. **Surplus value**, exploitation. **Alienation**: product, process, species-being, others. **Commodity fetishism**; ideology, false consciousness; crisis.
+- Texts: 1844 *Manuscripts*, *Manifesto* 1848, *Capital* 1867.
+- **Later**: Gramsci hegemony; Frankfurt; world-systems.
+- Critiques: class reductionism, predictions.
+> Worker makes $200 value, paid $80 => surplus **$120**
+~ alienation = being cut off from one's work, others and self
+~ superstructure = law, politics and culture resting on the economy
+? For Marx, history moves by | conflict between classes | ideas alone | great men | chance :: Material.
+? Gramsci's *hegemony* explains why people | accept rule without constant force | always revolt | earn wages | join churches :: Consent.
+!n A 10-hour day pays wages worth 4 hours. How many hours are unpaid surplus? | 6 | h | 0 :: 10 − 4 = 6
+! Treating a sneaker's price as natural and hiding its makers is | commodity fetishism | hegemony | anomie | charisma :: Relations as things.
+! A worker feels like a stranger to the thing they make. This is alienation from the | product | species | base | state :: First of four.
+! In the base Marx puts | tools and property relations | law | religion | art :: Economy.
+#
+^ I can explain Weber.
+- **Verstehen**; **ideal types**; value-neutrality. **Action**: goal-rational, value-rational, affective, traditional. **Rationalization**, disenchantment, **iron cage**. ***Protestant Ethic***: calling, anxiety, reinvest: elective affinity.
+- **Authority**: traditional, **charismatic** (routinization), legal–rational; **bureaucracy**. **Class, status, party**. State: monopoly of legitimate force.
+- Multi-causal vs. Marx.
+- Critiques.
+> President's power rests on office => **legal–rational**
+~ ideal type = a pure model used to compare real cases
+~ rationalization = the spread of calculation and efficiency
+? *Verstehen* means | understanding meanings actors give | statistics | control | prediction :: Interpret.
+? For Weber, Calvinism | helped a spirit suited to capitalism | alone caused it | blocked it | was irrelevant :: Affinity.
+! After a prophet dies, followers create offices: | routinization of charisma | alienation | anomie | praxis :: Stable.
+! A poor aristocrat with high honor shows ___ differs from class. | status | party | power | income :: Prestige.
+! McDonald's as a theme of Ritzer extends Weber's | rationalization | status | charisma | calling :: McDonaldization.
+#
+^ I can explain Durkheim.
+- **Social facts**: external, coercive; treat as things. **Solidarity**: mechanical → organic (division of labor). **Anomie**. ***Suicide***: egoistic, altruistic, anomic, fatalistic (integration, regulation). **Religion**: sacred/profane, collective effervescence, totem = society.
+- **Functions of crime**: boundary, unity. Collective conscience.
+- **Later**: Parsons AGIL, Merton (manifest/latent; strain).
+- Critiques: official statistics; conservative.
+> Rates stable by country over years => a **social** cause
+~ social fact = a way of acting outside the individual that constrains them
+~ organic solidarity = unity from needing one another's different work
+? More suicide after sudden economic boom is | anomic | altruistic | egoistic | fatalistic :: Norms fail.
+? Punishing a thief publicly, for Durkheim, | reaffirms shared rules | only deters | is irrational | ends crime :: Solidarity.
+! Shared excitement in a stadium is | collective effervescence | anomie | organic solidarity | rationalization :: Ritual.
+! In mechanical solidarity people are united by | likeness | contracts | specialization | the state :: Small.
+! An unintended function is | latent | manifest | anomic | sacred :: Merton.
+#
+^ I can compare contemporary theories.
+- **Symbolic interactionism**: Mead (I/me), Blumer, **Goffman**. **Bourdieu**: habitus, capital, field. **Foucault**: power/knowledge, discipline, panopticon. **Habermas**: communicative action, public sphere. **Giddens**: structuration. **Feminist**: Smith standpoint, Collins **intersectionality**; Butler. **Race**: Du Bois double consciousness; critical race. **Postmodern**: Baudrillard. Rational choice; ANT.
+- **Structure–agency, micro–macro**.
+- Globalization; risk society (Beck).
+- Whose canon?
+> Knowing how to act at a gala => **cultural capital**
+~ habitus = lasting dispositions formed by one's position
+~ double consciousness = seeing oneself also through a hostile society's eyes
+? Watchtower prisoners who police themselves illustrate Foucault's | disciplinary power | sovereign power | capital | public sphere :: Internal.
+? Waiters acting differently in kitchen and dining room: | Goffman's front/back stage | habitus | AGIL | anomie :: Dramaturgy.
+! Structures both limit and are remade by action: | structuration | functionalism | alienation | verstehen :: Giddens.
+! Black women's experience is not race plus gender but their meeting: | intersectionality | hegemony | discipline | standpoint of men :: Crenshaw, Collins.
+! Du Bois wrote | The Souls of Black Folk | Suicide | Distinction | Asylums :: 1903.
+@y2 Comparative politics | Why do states and regimes differ?
+#
+^ I can compare states.
+- **State** (Weber), nation, regime, government. **Capacity**: tax, order, reach; **autonomy**; failed states. **Formation**: Tilly *war made the state*; colonial borders (Herbst). **Nationalism** (Anderson imagined; Gellner). Federal/unitary.
+- **Method**: **most similar / most different**; small N; selection on the dependent variable; process tracing.
+- Legitimacy.
+- Rentier states.
+> Tax/GDP 8% vs. 40% => **capacity** gap
+~ state capacity = ability to carry out decisions across a territory
+~ rentier state = one living on resource income, not taxes
+? Comparing Norway and Sweden to explain one difference is | most similar design | most different | experiment | random :: Control much.
+? Studying only revolutions to explain revolution risks | selection on the dependent variable | large N | low cost | bias of memory :: No variation.
+! Tilly linked state building in Europe to | war | religion | trade only | climate :: Tax, army.
+! Nation as *imagined community* is from | Anderson | Tilly | Marx | Dahl :: Print.
+! Oil-rich states may be less democratic since they | need few taxes | are poor | are small | hold elections :: No representation.
+#
+^ I can compare regimes.
+- **Democracy**: minimal (Schumpeter), **polyarchy** (Dahl); consolidated. **Authoritarian**: personal, military, single-party, monarchy; **hybrid** competitive authoritarian (Levitsky–Way). Totalitarian.
+- **Transitions**: modernization (Lipset, Przeworski: survives if rich), elites' pacts, class (Moore: no bourgeoisie, no democracy), waves (Huntington). **Backsliding**.
+- **Presidential vs. parliamentary** (Linz).
+- Coups, succession; repression/co-opt.
+> Regular elections, but media and courts captured => **competitive authoritarian**
+~ consolidation = democracy becoming the only game in town
+~ polyarchy = rule with real contestation and wide participation
+? Przeworski found wealth mainly helps democracies | survive | begin | fight | tax :: Stable.
+? Linz warned presidential systems risk | deadlock with two legitimate powers | weak leaders | no elections | small cabinets :: Dual.
+! Which regime type tends to last longest? | Single-party | Military | Personal after death | Interim :: Geddes.
+! Modern democracies most often die through | elected leaders weakening checks | foreign invasion | plague | referendums alone :: Slowly.
+! Barrington Moore stressed the role of | social classes | climate | language | sport :: Bourgeoisie.
+#
+^ I can compare parties and institutions.
+- **Duverger**; **cleavages** (Lipset–Rokkan: center/periphery, church/state, land/industry, class). **Party types**: mass, catch-all, cartel; populist. **Electoral**: FPTP, PR, **MMP**, two-round; threshold; proportionality. **Lijphart**: majoritarian vs. **consensus**. Coalitions: minimal winning.
+- **Veto players** (Tsebelis). Interests: pluralist/corporatist. Clientelism.
+- Turnout, quotas.
+- Effective number N = 1/Σs².
+> Seats 50, 50% => N = 1/(0.25 + 0.25) = **2**
+~ cleavage = a lasting social divide that shapes parties
+~ clientelism = favors in return for votes
+?n Four parties have 25% each. What is the effective number of parties? | 4 |  | 0 :: 1 ÷ (4 × 0.0625) = 4
+? More veto players make big policy change | harder | easier | faster | illegal :: Agree.
+! Ethnically divided societies, for Lijphart, do better with | power sharing | winner-take-all | one party | no parties :: Consensus.
+! Handing out jobs for votes is | clientelism | corporatism | pluralism | MMP :: Exchange.
+! A 5% threshold serves to | limit tiny parties | raise turnout | ban coalitions | elect presidents :: Germany.
+#
+^ I can explain politics and development.
+- **Growth gaps**: institutions (**Acemoglu–Robinson** inclusive/extractive; North), geography (Diamond, Sachs), culture, colonialism, dependency. **Developmental state** (Johnson, Evans: embedded autonomy).
+- **Resource curse**; corruption; aid debate (Sachs/Easterly); **Sen** freedom: no famine in democracies. Washington Consensus. **Inequality & redistribution**; welfare regimes (Esping-Andersen). Ethnic conflict; gender.
+- Democracy and growth: mixed, slightly positive.
+- Natural experiments: Koreas.
+> North/South Korea: same culture, geography => **institutions**
+~ extractive institutions = rules that let a few take from the many
+~ developmental state = one that guides industry effectively
+? South Korea and Taiwan's rise is often credited to | a capable developmental state with exports | oil | no state | aid only :: Evans.
+? Sen argued famines do not occur in | functioning democracies | empires | deserts | islands :: Press, votes.
+! Esping-Andersen's universal, generous type is the | social democratic (Nordic) | liberal | conservative | residual :: Three worlds.
+! A flood of oil money may hurt other exports by | raising the currency | lowering wages | cutting roads | ending trade :: Dutch disease.
+! Easterly criticizes aid for | top-down plans without accountability | being too small | being local | helping markets :: Searchers.
+@y2 Ancient philosophy | Greek and Roman answers to what is real and how to live.
+#
+^ I can explain the Presocratics.
+- **Milesians**: Thales water, Anaximander *apeiron*, Anaximenes air. **Pythagoras** number, soul. **Heraclitus** flux, *logos*, unity of opposites. **Parmenides** being is, change impossible; **Zeno** paradoxes. **Pluralists**: Empedocles (4 roots, Love/Strife), Anaxagoras (Nous), **Democritus** atoms and void. **Sophists**: Protagoras.
+- Shift from myth to argument; known by fragments.
+- *Arche* = first principle.
+- Problem of change drives all.
+> Achilles never catches the tortoise => **Zeno**: infinite steps
+~ arche = the basic source or stuff of everything
+~ apeiron = the boundless or indefinite
+? *You cannot step twice into the same river*: | Heraclitus | Parmenides | Thales | Zeno :: Flux.
+? Atomists answered Parmenides by allowing | void between unchanging atoms | no change | one being | gods :: Rearrange.
+! *Man is the measure of all things* is | Protagoras | Socrates | Plato | Democritus :: Relativism.
+! Anaximander's origin of things was | the boundless | water | fire | number :: Apeiron.
+! Zeno's paradoxes defend | Parmenides' denial of change | atoms | flux | Love :: Reductio.
+#
+^ I can explain Plato.
+- **Socrates**: elenchus, *What is X?*, virtue is knowledge, no one errs willingly. **Euthyphro** dilemma. **Forms**; recollection (*Meno*); **line, sun, cave**. **Soul**: reason, spirit, appetite; **justice** = each part its own work; city: philosopher-rulers. *Symposium* love; *Phaedo* immortality; *Theaetetus* knowledge.
+- **Critique of democracy, poets**. Third Man (*Parmenides*).
+- Ring of Gyges.
+- Early/middle/late dialogues.
+> Slave boy finds the double square => **recollection**
+~ Form = a perfect, unchanging pattern that things share in
+~ elenchus = Socrates' method of testing beliefs by questions
+? In the *Republic*, justice in the soul is | harmony under reason | strength | equality | obedience to law :: Parts.
+? *Is the pious loved because pious, or pious because loved?* is from | Euthyphro | Meno | Phaedo | Apology :: Dilemma.
+! The sun in Plato's analogy stands for | the Form of the Good | reason | Socrates | opinion :: Source.
+! The ring of Gyges asks whether people are just | only from fear of being caught | by nature | for beauty | by law :: Glaucon.
+! In the cave shadows represent | mere appearances | Forms | numbers | gods :: Lowest.
+#
+^ I can explain Aristotle.
+- **Categories, substance**: form + matter (**hylomorphism**); potential/actual; **four causes**; unmoved mover. **Logic**: syllogism; demonstration. **Soul**: vegetative, sensitive, rational.
+- **Ethics**: *eudaimonia* = activity of soul with virtue; **mean**; habit; *phronesis*; voluntary; *akrasia*; friendship (3 kinds); contemplation. **Politics**: political animal; polity; defended slavery (criticized).
+- Rejects separate Forms.
+- *Poetics*: catharsis.
+> Statue: bronze, shape, sculptor, honor => **four causes**
+~ hylomorphism = things are matter organized by form
+~ phronesis = practical wisdom
+? The final cause of a knife is | cutting | steel | the smith | its shape :: Purpose.
+? The highest friendship is based on | virtue | pleasure | use | family :: For their sake.
+! An acorn is an oak | potentially | actually | formally only | never :: Dunamis.
+! Human function (*ergon*), for Aristotle, is | rational activity | growth | perception | strength :: Distinct.
+! Knowing the good yet doing otherwise is | akrasia | phronesis | hubris | catharsis :: Weakness.
+#
+^ I can compare Hellenistic schools.
+- **Epicurus**: atoms + swerve; pleasure = absence of pain, *ataraxia*; death is nothing; friends. **Stoics** (Zeno, Epictetus, Seneca, Marcus Aurelius): virtue only good; live by nature/*logos*; control; *apatheia*; cosmopolis. **Skeptics**: Pyrrho, Academy; *epoché*; modes. **Cynics**: Diogenes.
+- **Neoplatonism**: Plotinus, the One. Influence on Christianity, CBT.
+- Philosophy as therapy.
+- Goal: tranquility.
+> *It's not things that upset us but our judgments* => **Epictetus**
+~ ataraxia = freedom from disturbance
+~ epoché = suspending judgment
+? *Where death is, I am not* comes from | Epicurus | Seneca | Diogenes | Plotinus :: No harm.
+? For Stoics, health and wealth are | preferred indifferents | goods | evils | illusions :: Not needed.
+! Epicurus recommended | simple pleasures and friends | luxury | politics | fame :: Lasting calm.
+! Pyrrhonists suspend judgment because opposing arguments are | equally strong | boring | illegal | divine :: Equipollence.
+! A Stoic emperor who wrote *Meditations*: | Marcus Aurelius | Nero | Epictetus | Augustus :: 2nd century.
+@y2 Ethics | What makes actions right, and lives good?
+#
+^ I can discuss utilitarianism.
+- **Consequentialism + welfarism + sum-ranking**. **Bentham** (calculus), **Mill** (higher pleasures; harm principle), Sidgwick, **Singer**. **Act vs. rule**; preference; total vs. average (repugnant conclusion).
+- **Objections**: rights (transplant, sheriff), **integrity** (Williams), separateness of persons (Rawls), demandingness, experience machine, measurement.
+- **Replies**: rules, bite bullets, long run.
+- Animals count: *Can they suffer?*
+> Options: 5 people × 4 = 20 vs. 1 × 15 => choose **20**
+~ harm principle = liberty may be limited only to prevent harm to others
+~ experience machine = Nozick's test of whether pleasure is all we want
+? Singer's drowning child argues that we ought to | give much more to help the poor | learn to swim | obey rules | help family only :: No moral distance.
+? Framing an innocent to calm a mob is a problem for | act utilitarianism | Kant | virtue ethics | contract theory :: Best total.
+! *Better Socrates dissatisfied than a fool satisfied* is | Mill | Bentham | Kant | Singer :: Quality.
+! Preferring a huge population with barely good lives is the | repugnant conclusion | trolley case | harm principle | integrity objection :: Parfit.
+! Rule utilitarians judge acts by | rules with best general results | each act's result | motives | virtue :: Two-step.
+#
+^ I can discuss Kant.
+- **Good will**; duty vs. inclination (shopkeeper). **Hypothetical vs. categorical**. **Universal law** (contradiction in conception/will), **humanity**, **autonomy/kingdom of ends**. Perfect/imperfect duties. Dignity vs. price.
+- **Four examples**: false promise, suicide, talents, beneficence.
+- **Objections**: murderer at door, conflicts, emotion, maxims. **Neo**: Ross prima facie, Korsgaard, Scanlon. Rights; doctrine of double effect.
+- Reason, not God or feeling.
+> Lying promise universalized => promises **impossible**
+~ maxim = the principle a person acts on
+~ autonomy = giving oneself the moral law
+? An honest shopkeeper who fears losing customers acts | in accord with duty, not from it | from duty | wrongly | freely :: No moral worth.
+? Using a friend only to meet someone famous breaks the formula of | humanity | universal law only | utility | mean :: Merely means.
+! Developing one's talents is a/an ___ duty. | imperfect | perfect | hypothetical | legal :: Latitude.
+! Ross holds that prima facie duties | can outweigh one another | never conflict | are absolute | are feelings :: Judgment.
+! *If you want health, exercise* is | hypothetical | categorical | a priori | a duty :: Goal.
+#
+^ I can discuss virtue ethics.
+- **What kind of person?** Aristotle: eudaimonia, mean, habit, wisdom. **Revival**: Anscombe 1958, **Foot, MacIntyre, Hursthouse, Nussbaum**. Right = what a virtuous person would do. **Care ethics**: Gilligan, Noddings. **Confucian**: *ren*, *li*; Buddhist compassion.
+- **Objections**: guidance, relativism, circular, **situationism** (Doris; Good Samaritan study).
+- Moral exemplars; emotions matter.
+- Virtue unity.
+> Courage with too little fear => **rashness**
+~ care ethics = ethics starting from relationships and needs
+~ situationism = the claim that situations, not traits, drive action
+? The mean between stinginess and waste is | generosity | courage | wit | pride :: Giving.
+? Gilligan criticized Kohlberg for | ignoring a care perspective | too many stages | small rewards | animals :: Voice.
+! Darley and Batson's seminary students helped less when | in a hurry | alone | praying | paid :: Situation.
+! Confucian *ren* is | humaneness | ritual | law | profit :: Benevolence.
+! Visiting a sick friend only from duty seems to miss | care | logic | law | utility :: Stocker.
+#
+^ I can discuss applied problems.
+- **Method**: facts, stakeholders, principles, cases, **reflective equilibrium**. **Bioethics** four principles; **abortion** (Marquis, Thomson), **euthanasia** (Rachels: killing/letting die). **Animals** (Singer, Regan). **Environment**; future people. **War**: just cause, discrimination, proportion. **Punishment**: retribution, deterrence. **AI**: bias, blame. Global poverty.
+- Present views at their strongest.
+- Slippery slope: need evidence.
+- Autonomy vs. paternalism.
+> Thomson's violinist => a right to life may not include use of another's **body**
+~ paternalism = limiting someone's choice for their own good
+~ reflective equilibrium = adjusting principles and judgments until they fit
+? Regan's case for animals rests on | rights as subjects of a life | total pleasure | contracts | beauty :: Deontological.
+? Rachels argues that letting die is | not always better than killing | always fine | illegal | never done :: Smith and Jones.
+! Bombing a city to scare civilians breaks | discrimination | proportion only | just cause | last resort :: Noncombatants.
+! Punishing because it is deserved is | retributivism | deterrence | rehabilitation | restoration :: Backward.
+! Requiring seat belts is an example of | paternalism | retribution | utilitarian error | care :: Own good.
+@y2 Modern European history | Revolution, nation, war and union.
+#
+^ I can explain the French Revolution.
+- **Causes**: debt, estates, Enlightenment, bread. **1789** Assembly, Bastille, August 4, Declaration; 1791 constitution; **1792** war, Republic; Louis executed 1793; **Terror** (Robespierre, CPS; ~17,000 sentenced); Thermidor 1794; Directory; **1799 Napoleon**.
+- **Napoleon**: Code, empire, Spain, Russia, Waterloo 1815. Haiti 1804. Women: de Gouges.
+- **Historians**: Marxist (Lefebvre), revisionist (Furet), cultural (Hunt).
+- Legacy: rights, nation, left/right.
+> Third Estate swears not to part => **Tennis Court Oath**
+~ Terror = the period of mass executions in 1793–94
+~ sans-culottes = working people of Paris who pushed the revolution
+? The *cahiers de doléances* were | lists of grievances | songs | laws | taxes :: 1789.
+? The Napoleonic Code | confirmed equality for men, reduced women's rights | freed slaves | ended property | set up elections :: Mixed.
+! Furet stressed ___ rather than class. | political ideas and language | bread | armies | climate :: Revisionist.
+! Haiti's revolution ended | slavery and French rule | sugar forever | the Terror | Napoleon :: 1804.
+! What came last? | Directory | Tennis Court Oath | Republic | Terror :: 1795–99.
+#
+^ I can explain nationalism and the 1800s.
+- **Vienna** 1815; liberalism, socialism, romanticism; 1830; **1848** (failed, seeds). **Industrial** class; **Italy** (Cavour, Garibaldi) 1861/70; **Germany** Bismarck, 1866, 1870–71. Austria-Hungary 1867. Russia 1861.
+- **New imperialism**, Berlin 1884–85; mass politics, suffrage, antisemitism (Dreyfus), Zionism.
+- **Theory**: Anderson, Hobsbawm (invented traditions), Gellner.
+- Nationalism liberal → conservative.
+> Bismarck: *iron and blood* => wars with Denmark, Austria, **France**
+~ Realpolitik = politics by power rather than ideals
+~ invented tradition = a new custom presented as ancient
+? 1848's revolutions mostly failed because | liberals, workers and nationalists split | no one joined | Russia won all | kings left :: Divided.
+? The Dreyfus Affair revealed | antisemitism in France | unity | Prussian spies only | reform :: 1894–1906.
+! Germany was proclaimed an empire in 1871 at | Versailles | Berlin | Vienna | Frankfurt :: Hall of Mirrors.
+! Kilts and royal rituals were used by Hobsbawm to show | invented traditions | class war | realpolitik | industry :: 19th century.
+! Who led the Red Shirts? | Garibaldi | Cavour | Mazzini | Bismarck :: South.
+#
+^ I can explain the world wars era.
+- **1914**: causes debate (Fischer: Germany; Clark: sleepwalkers). Total war. **1917** Russia; Versailles; new states. **Interwar**: fascism (Mussolini 1922), Weimar, Stalin (famine, terror), Spain 1936–39; **Hitler** 1933. Appeasement.
+- **1939–45**; **Holocaust**: 6 million; intentionalist vs. functionalist; Browning *Ordinary Men*. Eastern front decisive. ~40 million+ Europeans dead.
+- Collaboration, resistance.
+- Memory politics.
+> Hyperinflation 1923, Depression 1929 => Nazi vote 2.6% → **37%** (1932)
+~ total war = war using a whole society's resources
+~ appeasement = giving in to demands to avoid war
+? Clark's *Sleepwalkers* argues blame for 1914 was | shared | Germany's alone | Russia's alone | nobody's :: Leaders stumbled.
+? Browning's *Ordinary Men* explains killing mainly by | peer pressure and obedience | madness | orders on pain of death | ignorance :: Police battalion.
+! Most German soldiers were killed on the | Eastern front | Western front | Italian front | seas :: USSR.
+! The Munich Agreement gave Hitler | the Sudetenland | Poland | Austria | Alsace :: 1938.
+! Holodomor (1932–33) was a famine in | Ukraine | Spain | Greece | Ireland :: Stalin.
+#
+^ I can explain division and integration.
+- **Cold War**: Iron Curtain, Marshall Plan, NATO/Warsaw, Berlin 1948, wall 1961; Hungary 1956, Prague 1968. **Decolonization**: Algeria 1962, Suez. Welfare states, *trente glorieuses*; 1968; women.
+- **Integration**: ECSC 1951, **Rome 1957**, single market, **Maastricht 1992**, euro 1999, enlargement 2004. **1989**: Solidarity, Gorbachev; German unity 1990; **Yugoslav wars**, Srebrenica 1995.
+- **Since**: euro crisis, migration, **Brexit**, Ukraine 2022.
+- Deepening vs. widening.
+> Coal and steel under one authority => war *materially impossible* (**Schuman**)
+~ supranational = above the level of nation states
+~ perestroika = Gorbachev's economic restructuring
+? The Prague Spring was crushed in 1968 by | Warsaw Pact troops | NATO | Germany | the Czech army alone :: Brezhnev Doctrine.
+? Solidarity was a trade union in | Poland | Hungary | East Germany | Romania :: 1980.
+! The Maastricht Treaty created | the European Union | NATO | the ECSC | the UN :: 1992.
+! The massacre at Srebrenica happened in | Bosnia | Croatia | Kosovo | Serbia proper :: 1995.
+! The Berlin Wall was built to stop | East Germans leaving | trade | spies only | NATO tanks :: 1961.
+@y2 United States history | A nation argued into being.
+#
+^ I can explain the colonial era and founding.
+- **Native** societies; 1607, 1619, 1620; regions; **slavery** law hardened after Bacon's Rebellion 1676 (Morgan). Great Awakening; 1763 → **1776** ideas (Bailyn) and interests; war; **Constitution** 1787: slavery compromises; Bill of Rights.
+- **Early republic**: Hamilton/Jefferson; 1800; Louisiana; 1812; Jackson, **removal**; market revolution.
+- **Historiography**: Beard economic; Bailyn ideology; Nash from below.
+- Contingency.
+> Three-fifths Compromise => more **southern** power in House
+~ historiography = the study of how history has been written
+~ indentured servant = someone working years to pay for passage
+? Bacon's Rebellion pushed planters toward | enslaved African labor | free labor | independence | towns :: Morgan.
+? Beard argued the framers were moved by | economic interests | religion | poetry | fear of France :: 1913.
+! The Trail of Tears followed the | Indian Removal Act | Homestead Act | Stamp Act | Dawes Act :: 1830.
+! Jefferson's embargo and Hamilton's bank reflect disputes over | federal power and economy | slavery only | religion | language :: Parties.
+! The first enslaved Africans reached Virginia in | 1619 | 1776 | 1492 | 1700 :: Point Comfort.
+#
+^ I can explain the Civil War and Reconstruction.
+- **Causes**: slavery's expansion: 1820, 1850, 1854, *Dred Scott*, Lincoln 1860; secession texts cite slavery; Lost Cause myth. **War**: Union resources, 180,000 Black soldiers; **Emancipation**; Gettysburg; ~700,000 dead.
+- **Reconstruction**: 13–15th; Freedmen's Bureau; Black officeholders; KKK; **1877**. Du Bois 1935, Foner *unfinished revolution*. Sharecropping, Jim Crow, Plessy.
+- Agency of the enslaved.
+- Women: Douglass, Tubman.
+> Mississippi 1861: *thoroughly identified with … slavery* => **cause**
+~ Lost Cause = a myth that denied slavery's role in the war
+~ contraband = escaped people sheltered by Union armies
+? Older Dunning-school histories of Reconstruction were | racist and since rejected | current | by Foner | neutral :: Corrected.
+? The Emancipation Proclamation freed people in | areas in rebellion | all states | border states | the North :: 1863.
+! The Compromise of 1877 led to | federal troops leaving the South | war | the 13th Amendment | secession :: Hayes.
+! Black Codes aimed to | control freed people's labor | give land | teach | allow voting :: 1865–66.
+! The 1854 Kansas–Nebraska Act led to | *Bleeding Kansas* | peace | the Louisiana Purchase | the 15th :: Popular sovereignty.
+#
+^ I can explain the industrial age.
+- **Railroads, steel, oil**; trusts; **immigration** 1880–1920 ~23 million; cities, tenements. **Labor**: 1877, Haymarket, Homestead, Pullman. **West**: Plains wars, Dawes 1887, Wounded Knee 1890; Turner frontier. **Populists**. **Empire** 1898.
+- **Progressives**: muckrakers, TR, Wilson; 16–19th amendments; limits: segregation, eugenics. Wells, Washington/Du Bois.
+- Gilded Age politics; Chinese Exclusion 1882.
+- WWI, Red Scare, Great Migration.
+> Dawes Act: Native land 138 M → 48 M acres => **loss** 90 M
+~ trust = a combine that controls an industry
+~ Great Migration = Black Americans moving north and west from about 1910
+?n Native land fell from 138 to 48 million acres after the Dawes Act. How many million acres were lost? | 90 | million | 0 :: 138 − 48 = 90
+? Du Bois opposed Washington by demanding | full civil rights and higher education now | only trades | emigration | silence :: Atlanta.
+! Turner said American character was formed by | the frontier | cities | slavery | Europe :: 1893.
+! The 1882 Exclusion Act targeted | Chinese laborers | Irish | Italians | Germans :: Race-based.
+! *Muckrakers* were | investigating journalists | farmers | miners | bankers :: Sinclair, Tarbell.
+#
+^ I can explain the twentieth century.
+- **1920s** boom, nativism 1924, Harlem Renaissance; **Depression, New Deal**; **WWII**: home front, internment, atomic bomb debate. **Cold War**: containment, McCarthy, Korea, **Vietnam**. Suburbs, GI Bill (unequal).
+- **Civil rights**: long movement; Montgomery → 1964–65; Black Power; feminism, Chicano, AIM, gay rights. Great Society; 1968; **Watergate**; **conservative turn** Reagan; end of Cold War; 9/11; 2008.
+- Continuity vs. change.
+- Oral history, statistics.
+> FHA redlining => lasting **wealth gap**
+~ redlining = denying loans to neighborhoods by race
+~ containment = stopping the spread of communism
+? *Long civil rights movement* means it began | before 1954, in the 1930s–40s | in 1965 | in 1960 | in 1776 :: Hall.
+? The GI Bill helped white veterans more because | local banks and colleges discriminated | the law said so | Black veterans declined | of age :: Practice.
+! The 1924 Immigration Act set | national quotas | open borders | a wall | citizenship for all :: Origins.
+! *Silent Majority* was a phrase of | Nixon | LBJ | FDR | Carter :: 1969.
+! Japanese American internment was | later formally apologized for | never admitted | voluntary | in 1917 :: 1988.
+@y2 Literary theory | Different lenses for reading any text.
+#
+^ I can use formalism.
+- **New Criticism**: **close reading**, organic unity, irony, paradox, ambiguity (Empson); **intentional & affective fallacies** (Wimsatt–Beardsley); Brooks. **Russian formalism**: **defamiliarization** (Shklovsky), literariness; fabula/syuzhet.
+- **Strength**: attention to text; **limit**: history, author, reader.
+- How to: diction, image, form, tension.
+- Heresy of paraphrase.
+> Tolstoy narrates ownership through a horse => **defamiliarization**
+~ defamiliarization = making the ordinary seem strange again
+~ intentional fallacy = judging a work by what the author meant
+? New Critics reject as proof | the author's letters | imagery | meter | irony :: Intentional fallacy.
+? *Fabula* is | events in time order | how they are told | the theme | the fable's moral :: Story.
+! A close reading should begin with | words on the page | the author's life | reviews | sales :: Text.
+! *Heresy of paraphrase* warns that | a poem's meaning is not its summary | poems lie | translation is a sin | form is empty :: Brooks.
+! A critique of formalism is that it ignores | historical context | words | structure | sound :: Isolates.
+#
+^ I can use structuralism and after.
+- **Saussure**: signifier/signified, arbitrary, **difference**; langue/parole. **Lévi-Strauss** myth, **binary oppositions**; Propp; **Barthes** *Mythologies*, *Death of the Author*; Genette narratology.
+- **Post-structuralism**: **Derrida** deconstruction, *différance*; Foucault author function, discourse; Kristeva intertextuality. Reader-response (Iser, Fish). Psychoanalytic (Freud, Lacan); Marxist (Jameson, Eagleton).
+- Deconstruct = show how a binary undoes itself.
+- Semiotics of ads.
+> civilized/savage: second term needed by first => **deconstruct**
+~ binary opposition = a pair of terms defined against each other
+~ intertextuality = every text made of other texts
+? For Saussure, *cat* gets meaning by | differing from other signs | its sound | nature | God :: Relational.
+? *The birth of the reader must be at the cost of the death of the Author*: | Barthes | Derrida | Fish | Freud :: 1967.
+! Fish's *interpretive communities* explain | why readers agree | spelling | authors' plans | sales :: Shared habits.
+! Who listed 31 functions of folktales? | Propp | Lacan | Genette | Eagleton :: Morphology.
+! A Marxist critic asks first about | class and economic conditions | dreams | rhyme | signs only :: Base.
+#
+^ I can use postcolonial theory.
+- **Said** *Orientalism* 1978: West constructs East. **Spivak** *Can the Subaltern Speak?*; **Bhabha** hybridity, mimicry; **Fanon**; Ngũgĩ language; Achebe on Conrad. **Writing back**: *Wide Sargasso Sea*, *Things Fall Apart*. Diaspora, nation. **Decolonial**, critical race; Morrison *Playing in the Dark*.
+- **Questions**: who speaks? who is silent? which language?
+- Critiques: too textual, elite.
+- Contrapuntal reading.
+> *Mansfield Park*: Antigua estate barely mentioned => **contrapuntal**
+~ Orientalism = Western images of the East that serve power
+~ hybridity = new mixed culture from colonial contact
+? *Wide Sargasso Sea* gives a voice to | Bertha from *Jane Eyre* | Friday | Kurtz | Heathcliff :: Rhys.
+? Ngũgĩ chose to write in Gikuyu because language | carries culture and power | sells | is easy | is neutral :: Decolonize the mind.
+! *Subaltern* means those | shut out of power and record | in the army only | who rule | who write :: Gramsci, Spivak.
+! Achebe criticized *Heart of Darkness* for | dehumanizing Africans | its length | its hero's name | its style only :: 1975.
+! Mimicry, for Bhabha, is | almost the same but not quite, and unsettling | perfect copying | parody only | translation :: Ambivalent.
+#
+^ I can use feminist and gender theory.
+- **Woolf** *A Room of One's Own*; **de Beauvoir** the Other; Millett; **Gilbert & Gubar** *Madwoman*; Showalter **gynocriticism**; French: Cixous *écriture féminine*, Irigaray. **Black feminist**: hooks, Lorde, Walker *womanist*; intersectional.
+- **Butler** performativity; **queer**: Sedgwick; masculinity. **Male gaze** (Mulvey).
+- **Ask**: whose desire? who acts? canon?
+- Ecocriticism, disability too.
+> Heroine described only by looks => **male gaze**
+~ gender performativity = gender made by repeated acts
+~ gynocriticism = studying women as writers
+? *Shakespeare's sister* is a thought experiment by | Woolf | Butler | Showalter | Austen :: Denied chances.
+? *One is not born, but rather becomes, a woman*: | de Beauvoir | Cixous | hooks | Millett :: 1949.
+! In *The Yellow Wallpaper*, the trapped figure suggests | women's confinement | a ghost only | wealth | class war :: Domestic.
+! Queer theory questions | fixed categories of sexuality | all reading | grammar | history :: Norms.
+! *The Madwoman in the Attic* studies | 19th-century women writers | Greek tragedy | film | hospitals :: 1979.
+@y2 Phonetics and phonology | The sounds of language and the system behind them.
+#
+^ I can describe articulation.
+- **Airstream, voicing, place, manner**, oral/nasal. **Places**: bilabial, labiodental, dental, alveolar, postalveolar, palatal, velar, uvular, glottal. **Manners**: stop, fricative, affricate, nasal, approximant, lateral, trill, tap.
+- **Vowels**: height, backness, rounding, tense; diphthong. **Acoustics**: F0 pitch, **F1 (high = low F1), F2 (front = high)**; VOT, aspiration; spectrogram.
+- Source–filter.
+- Larynx.
+> Describe [d], then say what [n] changes => [d] is a voiced **alveolar stop**; [n] keeps the place but lets air out through the **nose**
+~ manner of articulation = how the airflow is shaped
+~ voice onset time = delay between release and voicing
+? [f] and [v] are | labiodental fricatives | bilabial stops | dental | nasals :: Voicing differs.
+? A high front unrounded vowel is | [i] | [u] | [a] | [o] :: *see*.
+! Which is an affricate? | [tʃ] | [ʃ] | [t] | [l] :: *church*.
+! A low vowel such as [a] has F1 that is | high | low | absent | equal to F0 :: Open jaw.
+! English *p* in *pin* has | long-lag VOT (aspirated) | prevoicing | no closure | nasality :: Puff.
+#
+^ I can use the IPA.
+- One symbol, one sound. English consonants: θ ð ʃ ʒ tʃ dʒ ŋ ɹ j ʔ ɾ; vowels: i ɪ e ɛ æ ʌ ə ɑ ɔ o ʊ u; aɪ aʊ ɔɪ. **Diacritics**: ʰ, ̃, ː, ˈ stress. **[phonetic] broad/narrow** vs. **/phonemic/**.
+- Letters ≠ sounds: *though* /ðoʊ/, *thought* /θɔt/.
+- Accent varies.
+- Non-pulmonic: clicks, ejectives, implosives.
+> *phone* => /**foʊn**/
+~ transcription = writing speech sounds in symbols
+~ diacritic = a small mark that refines a symbol
+? *judge* is | /dʒʌdʒ/ | /jʌdj/ | /gʌg/ | /ʒuʒ/ :: Affricates.
+? *thin* begins with | [θ] | [ð] | [t] | [f] :: Voiceless.
+! *sing* ends with | [ŋ] | [ng] always | [n] | [g] :: One sound.
+!n How many sounds are in *box*? | 4 |  | 0 :: 3 + 1 = 4
+! American *water* has in the middle | [ɾ] | [ʔ] only | [θ] | [d͡ʒ] :: Tap.
+#
+^ I can find phonemes.
+- **Phoneme** contrasts; **minimal pair**. **Allophones**: **complementary distribution** + phonetic similarity; free variation. **Steps**: list environments, find pattern, choose basic (elsewhere) form, write rule.
+- **Phonotactics**; **syllable** onset–rhyme; sonority; borrowed words repaired. Hindi: aspiration contrasts.
+- [h], [ŋ] not one phoneme.
+- Neutralization: German final devoicing.
+> [l] before vowels, [ɫ] elsewhere => **allophones**
+~ allophone = a variant that never changes meaning
+~ minimal pair = two words differing in one sound
+? Which pair proves /s/ and /z/ contrast? | sip – zip | sip – ship | rise – rice in spelling | see – sea :: One sound.
+? [pʰ] only word-initially, [p] after s: | complementary distribution | contrast | free variation | neutralization :: Predictable.
+! *blick* vs. *bnick*: the second breaks English | phonotactics | syntax | spelling | stress :: Onset.
+! Japanese speakers say *sutoraiku* for *strike* because of | syllable structure | meaning | F1 | tone :: CV.
+! In choosing the underlying form, take the one with | the widest environments | the shortest | the rarest | first in list :: Elsewhere.
+#
+^ I can write phonological rules.
+- **A → B / C __ D**; # word edge. **Features** [±voice, ±nasal …], natural classes. **Types**: **assimilation**, dissimilation, deletion, insertion, metathesis, lenition. **Order**: feeding, bleeding. English **plural** /z/: [ɪz] after sibilants, [s] after voiceless, [z].
+- **Tone, stress, harmony** (Turkish). **Optimality Theory**: ranked constraints.
+- Alternations reveal underlying form.
+- Autosegmental.
+> *in-* + possible → *impossible* => **place assimilation**
+~ natural class = sounds sharing features that act alike
+~ epenthesis = adding a sound
+? *cats, dogs, buses* endings are | [s], [z], [ɪz] | all [s] | all [z] | [z], [s], [ɪs] :: Voicing.
+? The rule *V → [+nasal] / __ N* says | vowels are nasal before nasals | nasals drop | vowels delete | N becomes V :: *can*.
+! *ask* → *aks* is | metathesis | deletion | insertion | lenition :: Swap.
+! Turkish suffix vowels match the stem's: | vowel harmony | tone | stress | epenthesis :: ev-ler, at-lar.
+! In Optimality Theory languages differ in | constraint ranking | the constraints' existence | sounds only | rules' order :: Rank.
+@y2 Logic | What follows from what, proved exactly.
+#
+^ I can use propositional logic.
+- **Syntax**: ¬ ∧ ∨ → ↔; wff. **Semantics**: valuations, truth tables: 2ⁿ. **Tautology, contradiction, contingent; ⊨**; equivalences; DNF/CNF. **Trees (tableaux)**: close all branches.
+- **Translate**: *only if*, *unless*, neither. Expressive completeness {¬, ∧}, NAND. **Paradoxes of material conditional**.
+- SAT.
+- Validity vs. soundness.
+> *P unless Q* => **¬Q → P**
+~ valuation = an assignment of true or false to each letter
+~ entails = makes true whenever the premises are true
+? *A only if B* is | A → B | B → A | A ∧ B | ¬A → B :: Necessary.
+?n A table with 4 letters has how many rows? | 16 |  | 0 :: 2 × 2 × 2 × 2 = 16
+! P → Q is false exactly when | P true, Q false | both false | P false | Q true :: Definition.
+! ¬(P → Q) is equivalent to | P ∧ ¬Q | ¬P → ¬Q | ¬P ∨ Q | Q → P :: Negate.
+! An argument is invalid if some row has | true premises, false conclusion | all false | false premises | true conclusion :: Counterexample.
+#
+^ I can use predicate logic.
+- **Terms, predicates, ∀ ∃, =**. *All A are B*: ∀x(Ax → Bx); *Some*: ∃x(Ax ∧ Bx). **Scope, free/bound**. **Order**: ∀x∃y vs. ∃y∀x. **Numbers**: exactly one: ∃x(Fx ∧ ∀y(Fy → y = x)). Definite descriptions (Russell).
+- **Models**: domain + interpretation; countermodels. Negation swaps quantifiers.
+- Relations' properties.
+- Undecidable.
+> *Everyone loves someone* => **∀x∃y Lxy**
+~ interpretation = a domain with meanings for the symbols
+~ bound variable = one governed by a quantifier
+? *No cats bark*: | ∀x(Cx → ¬Bx) | ¬∀x(Cx → Bx) | ∃x(Cx ∧ ¬Bx) | ∀x(¬Cx → Bx) :: None.
+? ¬∃xFx is equivalent to | ∀x¬Fx | ∃x¬Fx | ¬∀xFx | ∀xFx :: Swap.
+! ∃y∀x Lxy entails | ∀x∃y Lxy | its converse always | ∀x∀y Lxy | nothing :: One-way.
+! *The king of France is bald* is, for Russell, | false | true | meaningless | unknown :: Existence claim.
+! A countermodel shows an argument is | invalid | valid | sound | circular :: Case.
+#
+^ I can use natural deduction.
+- **Intro/elim rules**: ∧I, ∧E, ∨I, ∨E (cases), **→I (assume, discharge)**, →E, ¬I, ¬E, RAA; ↔. **Quantifiers**: ∀E, ∀I (arbitrary), ∃I, ∃E (new name). Identity.
+- **Strategy**: work back from the goal's main connective; subproofs' lines stay inside.
+- Derived rules: MT, DS, DeM.
+- Fitch, Gentzen styles.
+> To prove P → Q => **assume P**, derive Q
+~ discharge = to close an assumption
+~ reductio ad absurdum = deriving a contradiction from the opposite
+? To use A ∨ B you | prove the goal from each | pick A | negate both | drop B :: ∨E.
+? ∀I requires the name to be | arbitrary, in no open assumption | specific | the first | new to English :: General.
+! From ⊥ (contradiction) you may infer | anything | nothing | only ¬P | only P :: Explosion.
+! From ∃xFx one may infer Fa only if a is | new | known | all | true :: ∃E.
+! Best first move for goal ¬P: | assume P, seek a contradiction | assume ¬P | use ∨I | quit :: ¬I.
+#
+^ I can explain metatheory.
+- **Soundness**: ⊢ ⇒ ⊨ (induction on proofs). **Completeness**: ⊨ ⇒ ⊢ (**Gödel** 1930, Henkin). **Compactness**; **Löwenheim–Skolem** (Skolem's paradox). **Decidable**: propositional; FOL not (**Church–Turing**).
+- **Gödel's incompleteness** 1931: consistent, effective, enough arithmetic → true unprovable; second: cannot prove own consistency.
+- Second-order: no completeness.
+- **Modal** □ ◇; intuitionist: no excluded middle; many-valued.
+> G says *G is not provable* => true but **unprovable**
+~ soundness = the system proves only valid things
+~ completeness = the system proves every valid thing
+? Completeness for first-order logic was proved by | Gödel | Frege | Russell | Tarski :: 1930.
+? Gödel's incompleteness applies to systems that | contain enough arithmetic | are propositional | are inconsistent | are finite tables :: Condition.
+! There is no program that decides validity in | first-order logic | propositional logic | truth tables | finite cases :: Church.
+! Compactness: if every finite subset has a model, | the whole set has | none has | it is finite | it is decidable :: Theorem.
+! Intuitionists reject as a general law | P ∨ ¬P | P → P | ∧E | →E :: Construct.
+@y2 Creative writing | Practice the craft, page by page.
+#
+^ I can write fiction.
+- **Desire + obstacle**; character through choice, dialogue, detail. **Scene vs. summary**; **show & tell** in balance; POV, psychic distance; setting active. **Plot**: causality (*the king died and then the queen died of grief*, Forster); tension, turn; endings: surprising yet inevitable.
+- Dialogue: subtext, few tags. First line promises. Specific nouns, strong verbs.
+- Revise: cut.
+- Flash, story, novel.
+> *She was sad* => *She set **two plates**, then put one back*
+~ subtext = what is meant but not said
+~ psychic distance = how close the narration is to a mind
+? Forster's difference between story and plot is | causality | length | rhyme | speed :: Why.
+? Summary is best for | passing over less important time | the climax | first meeting | the key fight :: Pace.
+! A good line of dialogue | reveals and pushes at once | explains the plot fully | greets everyone | repeats :: Work double.
+! *He walked slowly* is best sharpened to | He shuffled | He very slowly walked | He walked | Slowly he moved on foot :: Verb.
+! A coincidence should not | solve the main problem | start trouble | occur | be funny :: Cheat.
+#
+^ I can write poetry.
+- **Image** first (*no ideas but in things*, Williams); **line** as unit: end-stopped, enjambed; sound; **compression**. **Forms**: sonnet, villanelle, sestina, ghazal, haiku, prose poem; free verse still shaped. **Turn**. Metaphor fresh; avoid abstractions, cliché.
+- Read aloud; title does work.
+- Constraint breeds invention.
+- Imitate to learn.
+> *love is pain* => *my mother peels the orange in **one piece***
+~ image = words that call up the senses
+~ enjambment = running on past the line's end
+? Breaking *I will always love / nothing* uses | enjambment for surprise | rhyme | meter | cliché :: Double sense.
+?n A sestina has 6 stanzas of 6 lines and a 3-line ending. How many lines? | 39 |  | 0 :: 6 × 6 + 3 = 39
+! *Cold as ice* should be | replaced by something seen freshly | kept | doubled | rhymed :: Cliché.
+! The best test of rhythm is | reading aloud | counting words | spell-check | silence :: Ear.
+! A villanelle's repeated lines suit | obsession or grief | long plots | jokes only | lists :: Return.
+#
+^ I can write nonfiction.
+- **Memoir** (situation vs. story, Gornick), personal **essay** (*essai* = attempt; Montaigne, Baldwin, Didion), literary journalism, lyric/braided, nature, profile. **Truth contract**: no invention; memory's limits owned. **Reflection**: narrator now looks back on then.
+- **Research**, interview, notes. **Structure**: braid, mosaic, frame. Ethics of writing others.
+- So what? Particular → universal.
+- Voice.
+> *I don't recall her words, but I think…* => **honest** signal
+~ literary journalism = true reporting using scenes and voice
+~ braided essay = strands that weave and speak to one another
+? In Gornick's terms the *story* is | the insight the writer comes to say | the events | the setting | the plot :: Vs. situation.
+? Making up a dead uncle in memoir | breaks trust with readers | is craft | is required | is journalism :: Contract.
+! *Essay* comes from a word meaning | to try | to prove | to argue | to end :: Montaigne.
+! Before publishing about a friend's illness, | consider consent and harm | change nothing | hide it from them | use full names :: Ethics.
+! A memoir needs reflection to show | meaning now | dates | dialogue | weather :: Two selves.
+#
+^ I can take part in a workshop.
+- **Reader's report**: describe what the piece does, what works, where lost, **questions**; specific, to the work, kind. **Liz Lerman**: statements of meaning, artist's questions, neutral questions, permissioned opinions. Writer listens.
+- **Revision**: re-see: structure before sentences; read aloud; cut 10%; rest. **Read as a writer**. Habits: daily pages. **Submit**: guidelines, cover letter, rejections normal; rights. AI use: be open.
+- Portfolio, artist statement.
+- Keep versions.
+> *I was confused who was speaking on p. 3* => **useful**
+~ neutral question = one without a hidden opinion
+~ line edit = work on sentences and words
+? Which comment helps most? | *The turn on page 4 felt sudden; what changed for her?* | *Good* | *I hate it* | *Fix grammar* :: Specific.
+? First fix in revision: | structure | commas | title font | spelling :: Big to small.
+!n A 4,000-word draft is cut by 10%. How many words are left? | 3600 | words | 0 :: 4000 × 0.9 = 3600
+! With contradictory advice the writer should | look for the underlying problem and decide | obey all | obey none | quit :: Diagnose.
+! Being rejected by a magazine is | normal; revise or send elsewhere | the end | a legal case | rare :: Odds.
+@y2 Fundamentals of nursing | Safe, thoughtful care for every patient. For study only; follow your program and local rules.
+#
+^ I can carry out an assessment.
+- **Nursing process ADPIE**: assess, diagnose, plan, implement, evaluate. **Subjective/objective**. **Health history** (OLDCARTS); **IPPA** (abdomen: inspect, **auscultate**, percuss, palpate). Head to toe. **LOC**, Glasgow 3–15; pain 0–10; Braden, Morse.
+- **Priority**: ABC, Maslow, acute before chronic. **Clinical judgment**. SMART goals.
+- Culture, interpreter, privacy.
+- Therapeutic communication.
+> Eyes 4, verbal 5, motor 6 => GCS **15**
+~ nursing process = assess, diagnose, plan, implement, evaluate
+~ objective data = what can be measured or seen
+? Which patient first? | One newly short of breath | One needing discharge papers | One asking for pain pills due in an hour | One waiting for a bath :: ABC.
+? *I feel dizzy* is | subjective | objective | a diagnosis | a plan :: Report.
+!n Eyes open to voice (3), confused (4), obeys (6). What is the GCS? | 13 |  | 0 :: 3 + 4 + 6 = 13
+! In the abdomen you listen before touching because palpation | changes bowel sounds | hurts always | is last by law | warms :: Order.
+! *Tell me more about that* is | therapeutic, open | closed | advice | false reassurance :: Invite.
+#
+^ I can take vital signs.
+- **Adult ranges**: T 36.1–37.2°C oral; **P 60–100**; **R 12–20**; **BP < 120/80**; **SpO₂ 95–100%**; pain. Children faster.
+- **Technique**: cuff size (small → falsely **high**), arm at heart level, rest 5 min; count R unnoticed; apical 1 min if irregular. **Orthostatic**: drop ≥ 20 systolic or 10 diastolic. Pulse pressure.
+- **Trends**; report change; recheck odd readings. Terms: tachy-, brady-, apnea, febrile.
+- Early warning scores.
+> 130/85 lying, 105/75 standing => **orthostatic** drop 25
+~ tachycardia = a heart rate above 100 in an adult
+~ orthostatic hypotension = a fall in blood pressure on standing
+?n You count 18 beats in 15 seconds. What is the rate per minute? | 72 | /min | 0 :: 18 × 4 = 72
+? A cuff too small reads | falsely high | falsely low | right | zero :: Squeeze.
+!n BP is 128/82. What is the pulse pressure? | 46 | mmHg | 0 :: 128 − 82 = 46
+! An adult breathing 28 times a minute is | tachypneic: assess now | normal | bradypneic | apneic :: > 20.
+! The monitor shows SpO₂ 70% but the patient is pink and chatting. First | check the patient and the probe | call a code | write 70% | turn it off :: Verify.
+#
+^ I can control infection.
+- **Hand hygiene**: WHO 5 moments; soap for ***C. difficile***. **Standard precautions** for all. **Transmission-based**: **contact** (MRSA, C. diff: gown, gloves), **droplet** (flu: mask), **airborne** (TB, measles, chickenpox: N95, negative pressure). **PPE** on: gown, mask, goggles, gloves; off: **gloves, goggles, gown, mask**.
+- **Asepsis**: medical/surgical: sterile field: 1-inch border, above waist, facing. HAIs: CAUTI, CLABSI. Sharps.
+- Chain of infection.
+- Vaccinate staff.
+> TB suspected => **N95**, negative-pressure room
+~ standard precautions = protections used with every patient
+~ surgical asepsis = keeping an area free of all microbes
+? For *C. difficile* use | soap and water plus contact precautions | alcohol gel only | an N95 | nothing extra :: Spores.
+? The first piece of PPE to take off is usually | gloves | mask | gown | goggles :: Dirtiest.
+! If you turn your back on a sterile field it is | contaminated | fine | safer | half sterile :: Out of sight.
+! Measles needs | airborne precautions | contact only | droplet only | no precautions :: Air.
+! To prevent CAUTI best is | removing catheters as soon as possible | antibiotics daily | larger tubes | irrigation :: Duration.
+#
+^ I can document and communicate.
+- *If it wasn't charted, it wasn't done*. **Factual, timely, complete**, objective; quote the patient; no blame; correct errors by rule (never erase). **SBAR** handoff. SOAP, focus notes; EHR. **Telephone orders**: write, **read back**.
+- **HIPAA**; need to know; social media. **Incident report** separate from the chart. Consent, refusal. Avoid unsafe abbreviations (U, QD).
+- Military time.
+- Teaching: **teach-back**.
+> *Patient seems drunk* => *Speech slurred, **smells of alcohol**, unsteady*
+~ SBAR = situation, background, assessment, recommendation
+~ teach-back = asking patients to explain in their own words
+? A nurse finds a wrong dose was given. First | assess the patient | fill in the form | tell coworkers | chart blame :: Safety, then report.
+? 1530 is | 3:30 p.m. | 1:30 p.m. | 5:30 p.m. | 3:30 a.m. :: −12.
+! *Mr. Lee in 204 has a heart rate of 140* is the ___ of SBAR. | situation | background | assessment | recommendation :: Now.
+! Looking up a neighbor's chart from curiosity is | a privacy violation | fine | needed | teaching :: Need to know.
+! Which note is best? | *Wound 2 × 3 cm, pink, no drainage* | *Wound looks good* | *Patient is difficult* | *Did care* :: Measurable.
+@y2 Pharmacology basics | How drugs move, act and can harm. For study only; never use for dosing real patients.
+#
+^ I can explain pharmacokinetics.
+- **ADME**. **Absorption**: route, **bioavailability F**, **first pass**. **Distribution**: Vd = dose/C; protein binding; BBB. **Metabolism**: liver **CYP450**: inducers (rifampin), inhibitors (grapefruit); prodrugs. **Excretion**: kidney.
+- **t½ = 0.693Vd/CL**; **steady state ~4–5 t½**; first vs. zero order (alcohol, phenytoin). Loading dose C × Vd/F; maintenance CL × C/F.
+- Peak, trough.
+- Age, pregnancy, disease.
+> Vd 40 L, target 2 mg/L => load **80 mg**
+~ bioavailability = the share of a dose that reaches the blood
+~ steady state = when intake equals elimination
+?n A drug has t½ = 6 h. After 24 h, what percent of one dose is left? | 6.25 | % | 0 :: 100 ÷ 16 = 6.25
+?n 100 mg by mouth gives 30 mg in blood. What is F in percent? | 30 | % | 0 :: 30 ÷ 100 × 100 = 30
+! A CYP inhibitor makes levels of another drug | rise | fall | stay | vanish :: Slower breakdown.
+!n With t½ of 8 h, about how many hours to steady state (5 half-lives)? | 40 | h | 0 :: 5 × 8 = 40
+! Nitroglycerin is put under the tongue to avoid | first-pass metabolism | taste | kidneys | binding :: Direct.
+#
+^ I can explain pharmacodynamics.
+- **Receptors**: GPCR, ion channel, enzyme, nuclear. **Agonist, partial, antagonist** (competitive: shifts right; noncompetitive: lowers max), inverse. **Potency (EC₅₀) vs. efficacy (E_max)**. **TI = TD₅₀/ED₅₀**; narrow: warfarin, digoxin, lithium.
+- **Tolerance**, dependence, withdrawal; synergy, additive, antagonism. Side effects, allergy (type I), idiosyncratic, teratogen.
+- Dose–response is S-shaped on a log scale.
+- Naloxone.
+> ED₅₀ 10, TD₅₀ 200 => TI **20**
+~ potency = how little drug is needed for an effect
+~ therapeutic index = the margin between helpful and harmful doses
+?n TD₅₀ is 90 mg and ED₅₀ 30 mg. What is the therapeutic index? | 3 |  | 0 :: 90 ÷ 30 = 3
+? Drug A works at 1 mg, B at 10 mg, with equal maximum effect. A is | more potent, equally effective | more effective | weaker | safer :: Dose.
+! Naloxone reverses opioids as a | competitive antagonist | partial agonist | enzyme | prodrug :: Displaces.
+! Which has a narrow therapeutic index? | Digoxin | Penicillin | Antacids | Saline :: Monitor.
+! Needing higher doses for the same effect is | tolerance | allergy | synergy | addiction itself :: Adapt.
+#
+^ I can describe drug classes.
+- **CV**: **-pril** (cough), **-sartan**, **-olol**, **-dipine**, diuretics (K⁺), **statins**, anticoagulants (heparin–protamine; warfarin–vitamin K, INR), antiplatelet. **CNS**: SSRIs, benzodiazepines (flumazenil), opioids, antiepileptics, levodopa. **Resp**: albuterol, inhaled steroid.
+- **Endocrine**: insulins, metformin, levothyroxine, steroids (taper). **Antimicrobials**. **GI**: PPIs -prazole. **Pain**: acetaminophen (liver), NSAIDs (GI, kidney).
+- Learn by stem, mechanism, key risk.
+- Black box warnings.
+> *metoprolol* => **beta blocker**: slows heart
+~ stem = a word ending shared by drugs of one class
+~ antidote = a drug that reverses another's effect
+? Dry cough is typical of | lisinopril | losartan | amlodipine | metoprolol :: ACE.
+? Too much acetaminophen harms the | liver | heart | lungs | skin :: NAPQI.
+! Warfarin's effect is followed by | INR | blood sugar | aPTT only | sodium :: PT.
+! Long-term steroids must be | tapered, not stopped suddenly | doubled | stopped at once | taken monthly :: Adrenal.
+! For a sudden asthma attack use | albuterol | salmeterol only | an inhaled steroid only | propranolol :: Fast.
+#
+^ I can give drugs safely.
+- **Rights**: patient (2 IDs), drug, dose, route, time, documentation, reason, response, refuse. **3 checks**. **High-alert**: insulin, opioids, heparin, KCl: double check. Look-alike; tall-man letters.
+- **Math**: **(ordered/on hand) × quantity**; mL/h; drops/min = mL × factor/min; mg/kg. Leading zero (0.5) yes, trailing (5.0) no.
+- **Teach**; interactions; allergies; renal dose. Report errors: systems, not blame.
+- Reconciliation.
+> 500 mg ordered, 250 mg/5 mL => **10 mL**
+~ medication reconciliation = comparing all drug lists at each move of care
+~ high-alert drug = one likely to cause serious harm if misused
+?n Order 75 mg; tablets are 25 mg. How many tablets? | 3 | tablets | 0 :: 75 ÷ 25 = 3
+?n 1,000 mL runs over 8 h. What is the pump rate? | 125 | mL/h | 0 :: 1000 ÷ 8 = 125
+!n 100 mL over 50 min with a set of 15 drops/mL. How many drops per minute? | 30 | drops/min | 0 :: 100 × 15 ÷ 50 = 30
+!n A 20 kg child is ordered 15 mg/kg. How many mg? | 300 | mg | 0 :: 20 × 15 = 300
+! Which is written safely? | 0.5 mg | .5 mg | 5.0 mg | 5 U :: Leading zero.
+@y2 Pathophysiology | How illness disturbs the body's normal work.
+#
+^ I can explain cell injury.
+. Muscle cells here need steady oxygen; without it they die within an hour or so. | {"layers":{"muscle":true,"vessels":true}}
+- **Adaptation**: atrophy, hypertrophy, **hyperplasia**, metaplasia, dysplasia. **Injury**: hypoxia/ischemia: ATP ↓ → swelling, Ca²⁺ in; ROS; toxins. Reversible → irreversible.
+- **Necrosis** (messy, inflames: coagulative, liquefactive, caseous) vs. **apoptosis** (tidy). Reperfusion injury. **Neoplasia**: benign/malignant; grade, stage TNM.
+- Labs: troponin, enzymes leak.
+- Aging.
+> Smoker's airway: columnar → squamous => **metaplasia**
+~ ischemia = too little blood flow
+~ apoptosis = orderly programmed cell death
+? The heart in long hypertension shows | hypertrophy | atrophy | metaplasia | apoptosis only :: Bigger cells.
+? First event in hypoxic injury: | ATP falls | DNA breaks | membrane bursts | pus forms :: Pump fails.
+! TB granulomas have ___ necrosis. | caseous | liquefactive | fat | gangrenous :: Cheesy.
+! Brain infarcts become | liquefied | caseous | hard | bone :: Liquefactive.
+! Spread to distant organs makes a tumor | malignant, high stage | benign | low grade by rule | hyperplastic :: M1.
+#
+^ I can explain inflammation.
+. Blood brings the defenders: vessels widen and leak at the injury. | {"layers":{"vessels":true,"blood":true}}
+- **Signs**: redness, heat, swelling, pain, loss of function. **Vascular**: histamine: dilate, leak; **cellular**: neutrophils (margination, rolling, adhesion, diapedesis) then macrophages. Mediators: PGs, LTs, cytokines, complement. **Systemic**: fever, CRP, WBC shift. **Sepsis**.
+- **Chronic**: macrophage, lymphocyte, granuloma, fibrosis. **Healing**: primary/secondary; factors; keloid.
+- **Immune**: hypersensitivity **I–IV** (allergy, cytotoxic, complex, delayed); autoimmune; immunodeficiency.
+- NSAIDs block COX.
+> Swelling with protein-rich fluid => **exudate**
+~ exudate = protein-rich fluid that leaks in inflammation
+~ sepsis = life-threatening organ trouble from a body's response to infection
+? First white cells at an acute site: | neutrophils | lymphocytes | macrophages | plasma cells :: Hours.
+? Peanut anaphylaxis is type | I | II | III | IV :: IgE.
+! A positive TB skin test at 48 h is type | IV | I | II | III :: T cells.
+! Which slows wound healing? | Diabetes | Protein | Vitamin C | Good blood flow :: Perfusion.
+! Aspirin reduces inflammation by blocking | prostaglandin synthesis | histamine | antibodies | complement :: COX.
+#
+^ I can explain cardiovascular disease.
+. Lower the stroke volume to mimic a failing heart and see how the rate makes up. | {"params":{"heartRate":110,"strokeVolume":45},"layers":{"blood":true,"valves":true}}
+- **Atherosclerosis**: endothelial damage, LDL, foam cells, plaque, rupture → clot. **Angina** stable/unstable; **MI** STEMI/NSTEMI, troponin. **Heart failure**: **left** → lungs (dyspnea), **right** → edema, JVD; EF reduced/preserved; RAAS worsens. **HTN**.
+- **Shock**: hypovolemic, cardiogenic, distributive, obstructive. Arrhythmia: AF → stroke. Valves: stenosis/regurgitation. **DVT**: Virchow's triad → PE.
+- Stroke 87% ischemic.
+- Risks.
+> Ankles swollen, neck veins full => **right-sided** failure
+~ atherosclerosis = fatty plaques building up in artery walls
+~ shock = too little blood flow to tissues
+? Left heart failure first backs up into the | lungs | legs | liver | brain :: Pulmonary.
+? Virchow's triad: stasis, vessel injury and | hypercoagulability | hypertension | fever | anemia :: Clots.
+! Warm, flushed skin with low BP and infection: | septic (distributive) shock | hypovolemic | cardiogenic | obstructive :: Dilated.
+!n Stroke volume is 40 mL and heart rate 110. What is the output in L/min? | 4.4 | L/min | 0 :: 40 × 110 ÷ 1000 = 4.4
+! Atrial fibrillation raises stroke risk as clots form in the | left atrium | right ventricle | aorta | lungs :: Still blood.
+#
+^ I can explain respiratory disease.
+. The right side of the heart strains when lungs are diseased. | {"params":{"heartRate":100},"layers":{"blood":true,"vessels":true}}
+- **Obstructive**: **asthma** (reversible, IgE), **COPD**: emphysema (alveoli lost), chronic bronchitis (cough 3 months × 2 y); FEV₁/FVC < 0.7. **Restrictive**: fibrosis; both volumes ↓, ratio normal.
+- **Pneumonia** (consolidation), TB, **PE**, pneumothorax, **ARDS**, CF. **Gas failure**: hypoxemic (V/Q, shunt), hypercapnic. Cor pulmonale.
+- **ABG**: pH, PaCO₂ (35–45), HCO₃⁻ (22–26).
+- Smoking.
+> pH 7.30, PaCO₂ 55 => **respiratory acidosis**
+~ hypoxemia = low oxygen in the blood
+~ consolidation = air spaces filled with fluid or pus
+? FEV₁ 2.0 L and FVC 2.4 L (83%), both low, suggests | restrictive disease | asthma | COPD | normal lungs :: Ratio kept.
+? A panicking patient breathing fast develops | respiratory alkalosis | acidosis | metabolic acidosis | nothing :: CO₂ out.
+! Sudden chest pain and breathlessness after a long flight: think | pulmonary embolism | asthma | flu | CF :: DVT.
+! Emphysema destroys | alveolar walls | the trachea | the diaphragm | cilia only :: Surface.
+! In a tension pneumothorax trapped air | pushes the heart and vessels aside | helps breathing | dissolves | enters blood :: Emergency.

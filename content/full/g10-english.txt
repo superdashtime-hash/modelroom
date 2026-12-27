@@ -1,0 +1,447 @@
+@g10 World literature | Read across borders without losing the place.
+#
+^ I can use context.
+- Consider **history, religion, class, colonialism, form**. A book may answer another: *Things Fall Apart* (**Achebe**, 1958) answers Conrad's *Heart of Darkness*.
+- Movements: **magical realism** (García Márquez), **négritude**, **existentialism** (Camus), **postcolonial**.
+- Avoid the **single story** (Adichie): one book is not a nation.
+- Use notes, but return to the **text**.
+> Okonkwo's fear of weakness => read with **Igbo** values and with colonial change
+~ postcolonial = dealing with the effects of colonial rule
+~ magical realism = realistic writing in which magic is ordinary
+? *Things Fall Apart* is set among the | Igbo of Nigeria | Zulu | French | Maya :: 1890s.
+? In magical realism a flying woman is | treated as normal | explained by science | a dream always | a joke :: Matter-of-fact.
+! Danger of a single story: | it makes one view seem the whole truth | it is short | it is old | it has no plot :: Stereotype.
+! Camus is linked with | the absurd and existentialism | magical realism | epic | satire of Rome :: *The Stranger*.
+! Achebe wrote in English partly to | reach and answer the colonizer's readers | hide | please Conrad | avoid proverbs :: Response.
+#
+^ I can compare themes across cultures.
+- Shared: family duty, exile, power, coming-of-age, fate. **Differences** in what counts as right.
+- **Individual vs. community**: *Antigone* (law of gods vs. state).
+- Look at **form**: haiku, ghazal, oral epic (*Sundiata*), *Gilgamesh* (grief, mortality).
+- Do not rank cultures; explain.
+> Antigone buries her brother against the king's order => **conscience vs. law**
+~ universal theme = an idea found in many cultures
+~ exile = being kept from one's home
+? *Gilgamesh* explores | the search for immortality after a friend's death | a voyage to Rome | a wedding | tax law :: Enkidu.
+? *Sundiata* comes from | Mali | Japan | Greece | Peru :: Griots.
+! Creon and Antigone clash over | state law and family duty | money | love | sea trade :: Both extreme.
+! Best comparison: | Both heroes face death, yet one seeks fame and the other accepts duty. | Both are old books. | One is better. | They have heroes. :: Like + unlike.
+! A ghazal is a | poem of couplets with a refrain | novel | play | drum :: Persian, Urdu, Arabic.
+#
+^ I can think about translation.
+- A translation is a **choice**: literal vs. **free**; rhyme, idiom, tone, wordplay may be lost.
+- Compare two versions of one line. Name the **translator**.
+- **Untranslatable** words: *saudade* (Portuguese), *ubuntu* (Bantu languages).
+- **Domesticating** vs. **foreignizing**.
+> Camus's first line: *Mother died today* vs. *Maman died today* => *Maman* is **warmer**, childlike
+~ literal translation = word-for-word translation
+~ idiom = a phrase whose meaning is not in its words
+? What is hardest to translate? | Puns | Numbers | Names of cities | Dates :: Sound + meaning.
+? Keeping foreign words in the English is | foreignizing | domesticating | plagiarism | satire :: Lets us feel distance.
+! Two translations use *anger* and *rage*. This changes | intensity | plot | setting | author :: Connotation.
+! When quoting a translation, credit | author and translator | author only | the printer | yourself :: Both made it.
+! A free translation aims to keep | effect and sense | every word in order | line count only | spelling :: Spirit.
+#
+^ I can write a comparative essay.
+- **Thesis**: shared question + different answers + why. **Point-by-point** beats block.
+- Plan grid: point | text A | text B.
+- Balance both; use transitions; short quotes; culture as evidence, not stereotype.
+- End: what does the comparison reveal?
+> Write a thesis comparing *Things Fall Apart* and *Antigone*. => ***While both Okonkwo and Creon destroy what they defend, Achebe blames history as well as pride.***
+~ block structure = all about A, then all about B
+? The best thesis names | a similarity, a difference and its meaning | two titles | your favorite | page counts :: Insight.
+? If one text gets three paragraphs and the other one, the essay is | unbalanced | focused | concise | block :: Even.
+! Good transition: | Achebe, by contrast, … | Next | Also | In conclusion :: Shows relation.
+! A planning grid helps you | compare the same point in both | cite | spell | summarize the plot :: Rows.
+! *All Africans believe …* is | a stereotype | evidence | a theme | context :: One text, one people.
+@g10 Shakespeare: Macbeth and Julius Caesar | Power, and what it does to those who grab it.
+#
+^ I can explain Shakespearean tragedy.
+- **Tragic hero**: high rank, **tragic flaw** (hamartia), wrong choice, **reversal** (peripeteia), recognition (**anagnorisis**), death; audience feels **pity and fear** → **catharsis** (Aristotle).
+- **Macbeth**: ambition. **Brutus**: idealism, misjudgment. Is he the hero of *Julius Caesar*? Many say yes.
+- 5 acts: Act 3 often holds the **turning point**: Caesar killed (3.1); Banquo's ghost (3.4).
+- *Macbeth* (~1606) for **James I**: witches, Scottish kings, Gunpowder Plot.
+> *Life's but a walking shadow* => **Recognition**, too late
+~ hamartia = a hero's fatal error or flaw
+~ catharsis = release of feeling through tragedy
+? Macbeth's main flaw is | unchecked ambition | laziness | love of money | cowardice only :: Vaulting ambition.
+? Why does Brutus join the plot? | For the good of Rome, he believes | For gold | Jealousy | Fear of Antony :: Idealism.
+! Letting Antony speak at the funeral is Brutus's | fatal misjudgment | triumph | joke | soliloquy :: Turns the crowd.
+! *Macbeth* suited King James because of | witches and his ancestor Banquo | Roman history | comedy | a love of France :: 1606.
+! Moment when fortune turns: | reversal | exposition | aside | couplet :: Peripeteia.
+#
+^ I can analyze ambition and power.
+- Macbeth: prophecy → murder of **Duncan** → Banquo → Macduff's family → tyranny. **Lady Macbeth**: *unsex me here* → sleepwalking guilt. They **swap**: she breaks, he hardens.
+- Fate or choice? The witches never tell him to kill.
+- Caesar: fear of tyranny → violence → worse tyranny.
+- **Order** broken in nature: storms, horses eat each other.
+> *Out, damned spot!* => **Guilt** that will not wash off
+~ tyranny = cruel rule without limit
+~ prophecy = a prediction of the future
+? Who says *Out, damned spot*? | Lady Macbeth | Macbeth | A witch | Calpurnia :: Sleepwalking.
+? The witches' words work as | temptation | orders | law | comfort :: He chooses.
+! Killing Macduff's family shows Macbeth is | now a tyrant without purpose | wise | afraid of ghosts only | dying :: No gain.
+! In *Julius Caesar*, the plotters' act leads to | civil war | peace | elections | Caesar's return :: Irony.
+! Wild storms on the night of a murder show | nature mirrors broken order | bad planning | comedy | setting in winter :: Chain of being.
+#
+^ I can analyze language.
+- **Imagery patterns**: blood, sleep, clothes that do not fit, darkness (*Macbeth*); fire, animals (*Caesar*).
+- **Equivocation**: *none of woman born*; *fair is foul*. **Paradox**. Witches: **trochaic** tetrameter.
+- **Antony**: *Brutus is an **honorable** man* repeated → **verbal irony**; props: will, cloak, body. Brutus: **prose**, logic.
+- **Soliloquies**: *Is this a dagger …*; *Tomorrow, and tomorrow, and tomorrow*.
+> Why repeat *honorable*? => Each time it sounds **less** true
+~ equivocation = using words with double meaning to mislead
+~ paradox = a statement that seems to contradict itself
+? *Fair is foul* is | a paradox | a simile | an allusion | a pun only :: Opposites.
+? Antony wins the crowd mainly by | emotion and irony | statistics | threats | silence :: Pathos.
+! *Now does he feel his title hang loose about him, like a giant's robe* means | he is too small to be king | he is rich | he is cold | he is tall :: Clothes image.
+! *Double, double, toil and trouble* sounds strange since it is | trochaic, short lines | prose | a sonnet | blank verse :: Spell-like.
+! Brutus's speech in prose suggests | plain reason | madness | low birth | love :: Appeal to logic.
+#
+^ I can judge staging.
+- Directors choose: ghost **seen or not**? Witches as nurses (Goold)? **Setting**: Fascist Italy, Africa, modern office.
+- **Set, light, costume, casting, cuts, blocking** shape meaning. *Throne of Blood* (Kurosawa).
+- Judge: does the choice **reveal** something in the text?
+- Quote both play and performance.
+> An empty chair instead of Banquo => the ghost is in **Macbeth's mind**
+~ interpretation = a director's or reader's reading of a work
+~ blocking = where actors move
+? Showing no ghost suggests | guilt and imagination | a mistake | comedy | Banquo lives :: Inside his head.
+? *Julius Caesar* in modern suits stresses | politics today | Roman food | weather | poetry :: Relevance.
+! Best evaluation: | Red light on the throne ties power to blood. | I liked the coat. | It was long. | The actor is famous. :: Choice → meaning.
+! Cutting the witches' scenes would make Macbeth seem | more to blame | less to blame | kinder | older :: No tempters.
+! Kurosawa's film moves *Macbeth* to | feudal Japan | Rome | space | New York :: Samurai.
+@g10 Dystopian and political fiction | Dark futures that are really about now.
+#
+^ I can read allegory.
+- *Animal Farm* (1945): **Napoleon** = Stalin; **Snowball** = Trotsky; **Squealer** = propaganda; **Boxer** = workers; **Jones** = Tsar; dogs = secret police.
+- **Allegory** works on two levels; judge both. **Fable** form makes it sharp.
+- Theme: revolutions can copy the tyrants; **language** is a weapon.
+- *Lord of the Flies*: Ralph order, Jack power, Piggy reason, Simon goodness.
+> *All animals are equal, but some animals are more equal than others.* => **Twisted** rule shows full corruption
+~ allegory = a story with a second, hidden set of meanings
+? Boxer's fate shows | loyal workers used and thrown away | that horses fly | victory | wise rulers :: Sold to the knacker.
+? Squealer represents | propaganda | the army | the church | farmers :: Turns black into white.
+! Pigs walking on two legs shows they | have become like the humans | are hurt | are happy | are leaving :: Full circle.
+! The changing commandments show | rewriting truth | better laws | poor paint | equal rule :: Memory.
+! An allegory differs from a symbol in that | the whole story stands for something | it is short | it rhymes | it has animals always :: System.
+#
+^ I can analyze satire.
+- **Tools**: irony, exaggeration, **understatement**, parody, reversal, caricature. **Horatian** (gentle) vs. **Juvenalian** (harsh).
+- **Swift**, *A Modest Proposal*: eat babies → attacks English cruelty to the Irish.
+- Find **target**, **method**, **purpose**; do not read it literally.
+- *The Onion*; *Harrison Bergeron*.
+> A calm voice suggests something horrible => **Ironic** gap shocks us into thinking
+~ satire = ridicule used to expose and correct
+~ parody = a mocking imitation of a style
+? Swift's real target is | English and Irish landlords' indifference | babies | cooks | farmers' food :: 1729.
+? Gentle, playful satire is | Horatian | Juvenalian | tragic | allegorical :: Horace.
+! Clue that a text is satire: | it proposes something absurd in a serious tone | it is long | it has a title | it uses facts :: Mismatch.
+! *Harrison Bergeron* mocks | forced sameness | sports | rich people | robots :: Handicaps.
+! Satire without a purpose is just | mockery | allegory | logos | elegy :: Aim to fix.
+#
+^ I can explain Orwell.
+- **1984** (1949): **Big Brother**, telescreens, **Thought Police**, **doublethink** (*War is peace*), **Newspeak** (fewer words, less thought), memory hole, **Two Minutes Hate**. Winston: *2 + 2 = 4* is freedom.
+- **"Politics and the English Language"**: vague words hide truth (*pacification*). Rules: short words, active voice, no dead metaphors.
+- Terms today: *Orwellian*.
+- Orwell: democratic socialist, fought in Spain.
+> *Collateral damage* => **Euphemism** for killed civilians
+~ euphemism = a mild phrase for something harsh
+~ doublethink = holding two opposite beliefs at once
+? Newspeak's aim is to | make rebellious thought impossible | teach poetry | speed typing | help tourists :: Shrink words.
+? *War is peace* is | doublethink | a simile | an appeal to logic | satire of sleep :: Contradiction accepted.
+! Winston's job is to | rewrite old news | guard prisoners | print maps | teach :: Control the past.
+! Orwell would revise *The utilization of force was undertaken* to | Soldiers shot people | Force utilization happened | It was undertaken | A forceful utilization :: Plain and active.
+! *Orwellian* best describes | a government that spies and lies about it | a rainy day | a long novel | a kind king :: Control.
+#
+^ I can connect fiction and power.
+- **Dystopia** = utopia for some, at others' cost. Methods: fear, **surveillance**, **distraction** (*Brave New World*: soma), burning books (*Fahrenheit 451*), division (*The Handmaid's Tale*).
+- **Orwell** feared what we **hate** will ruin us; **Huxley** feared what we **love**.
+- Hero: wakes up → resists → wins, fails or escapes.
+- Ask: *What present trend is stretched?*
+> Citizens beg for screens and pills => **Huxley**, not Orwell
+~ dystopia = an imagined society that is oppressive
+~ surveillance = watching people closely
+? In *Fahrenheit 451* firemen | burn books | put out fires | write laws | sell screens :: Paper's burning point.
+? Control by pleasure is the fear in | Brave New World | 1984 | Animal Farm | Macbeth :: Soma.
+! *The Handmaid's Tale* shows power over | women's bodies | the sea | weather | trade :: Atwood.
+! A dystopia usually warns about | trends in its author's own time | ancient history only | aliens | nothing :: Mirror.
+! Why do dystopias attack language and books? | Words let people think and remember | Paper is costly | They like silence | To save trees :: Control minds.
+@g10 Persuasive speeches | Words made for the ear.
+#
+^ I can structure a speech.
+- **Monroe's sequence**: attention → need → satisfaction → visualization → **action**.
+- Listeners cannot reread: **signpost** (*first … here's why it matters*), repeat the key line, one idea at a time.
+- Open: story, question, fact, silence. Close: return to the opening.
+- ~130–150 words a minute.
+> 4-minute speech => about **560 words**
+~ signpost = a phrase that tells listeners where they are
+~ call to action = what you ask the audience to do
+?n At 140 words a minute, how many words fill 3 minutes? | 420 | words | 0 :: 140 × 3 = 420
+? The last step in Monroe's sequence is | action | need | attention | visualization :: Do this.
+! Helping people picture life after the change is | visualization | attention | need | satisfaction :: See it.
+! Why repeat the main point in a speech? | Listeners cannot turn back a page | To fill time | It rhymes | Grammar :: Ear.
+! Best close: | return to the girl from the opening story and ask for signatures | Thanks, that's all | One more statistic | Sorry it was long :: Circle + action.
+#
+^ I can use repetition and rhythm.
+- **Anaphora** (start), **epistrophe** (end: *of the people, by the people …*), **tricolon**, **antithesis**, **chiasmus** (*Ask not …*), **alliteration**, **parallelism**.
+- Short sentence after long. **Pause**. Climax order.
+- Overuse dulls it.
+- Read aloud and mark the stress.
+> *When the going gets tough, the tough get going.* => **Chiasmus**
+~ epistrophe = repeating words at the ends of clauses
+~ chiasmus = repeating ideas in reverse order
+? *I have a dream that … I have a dream that …* is | anaphora | epistrophe | chiasmus | irony :: Start.
+? *Yes we can* closing each line is | epistrophe | anaphora | chiasmus | simile :: End.
+! *Life, liberty and the pursuit of happiness* is a | tricolon | antithesis | epistrophe | pun :: Three.
+! The best place for the strongest item in a list of three is | last | first | middle | anywhere :: Climax.
+! A long build followed by *We will not.* gives | emphasis | confusion | logos | length :: Punch.
+#
+^ I can analyze historic speeches.
+- **Lincoln, Gettysburg** (1863; 272 words): birth–death–rebirth; *new birth of freedom*. **Sojourner Truth**. **FDR** 1933: *the only thing we have to fear is fear itself*. **Churchill** 1940. **King** 1963: Lincoln, Bible, *promissory note* metaphor. **Malala** 2013: *One child, one teacher, one book, one pen.*
+- For each: **context, audience, purpose, craft**.
+- *Dream* section was partly unplanned.
+> *Insufficient funds* => King's **bad check** metaphor: promise unpaid
+~ allusion = reference to another text or event
+~ promissory note = a written promise to pay
+? *Four score and seven years ago* points to | 1776 | 1787 | 1863 | 1812 :: 87 years.
+? King stood at the Lincoln Memorial and said *Five score years ago* to | echo Lincoln | count money | joke | quote the Bible :: Allusion.
+! Churchill's *we shall fight on the beaches* aims to | strengthen will | surrender | sell bonds only | end the war :: June 1940.
+! FDR's line names the enemy as | fear | banks | farmers | Congress :: Panic.
+! Malala's short nouns make her point | simple and memorable | vague | angry | long :: One pen.
+#
+^ I can write and deliver a speech.
+- Plan: **audience, purpose, one-sentence message**. Write as you **talk**: short words, contractions.
+- Mix ethos, pathos, logos; one story, one number they will remember.
+- Notes: keywords. **Eye contact**, pause, posture, slow down. Rehearse 5+ times aloud, record.
+- Nerves: breathe, know your first line.
+> *12 million* → => ***That's every person in this state.*** (makes a number real)
+~ delivery = how a speech is spoken
+~ message = the one idea you want remembered
+? Best notes are | keywords on cards | the full text | none ever | a slide of paragraphs :: Look up.
+? To make a big number stick, | compare it to something familiar | repeat five more | round to zero | whisper :: Picture.
+! Most speakers under stress | go too fast | go too slow | speak too loudly | pause too much :: Slow down.
+! Which sounds spoken? | We can't wait. | It is not possible for a delay to be tolerated. | Delay is non-viable. | Waiting shall not occur. :: Short.
+! Test your message by | saying it in one sentence | counting slides | reading silently | timing only :: Clear.
+@g10 Literary analysis essays | Argue about meaning, with the text as proof.
+#
+^ I can write a defensible thesis.
+- **Defensible**: someone could disagree; proved from the text. **What + how + why**: meaning, method, importance.
+- Move past the obvious: *not only … but*.
+- Answer the prompt's **real question**.
+- Test: *So what? Says who?*
+> *Gatsby is about the American Dream.* => ***By showing Gatsby's parties as empty noise, Fitzgerald suggests the Dream sells belonging it cannot give.***
+~ defensible = able to be argued and supported
+? Which is defensible? | The storm scenes reveal Lear's first real sight of the poor. | Lear is a king. | Lear is a good play. | There is a storm. :: Arguable.
+? The *how* in a thesis names | the writer's methods | the date | your feelings | the page :: Craft.
+! *So what?* pushes a thesis toward | significance | length | plot | citation :: Why care.
+! Best revision of *The author uses symbols* is | The cracked watch marks how grief stops time for Ada. | The author uses many symbols. | Symbols are in the book. | The watch is a symbol. :: Which, what.
+! If no one could disagree, it is | a fact, not a thesis | strong | precise | complex :: Argue.
+#
+^ I can read closely.
+- Zoom levels: **word → phrase → sentence → passage → whole**. Look at **diction, syntax, imagery, sound, punctuation, what is missing**.
+- Method: observe → pattern → question → claim.
+- **Connotation**: *slim, thin, skinny*.
+- Annotate twice.
+> *He did not say no.* (not *He said yes*) => **Reluctant** consent
+~ close reading = careful reading of small details
+~ syntax = the arrangement of words in sentences
+? First step: | notice details | state a theme | read a summary | write the end :: Observe.
+? A paragraph made of one long unbroken sentence may suggest | rush or overwhelm | calm | an error | a list :: Syntax = feeling.
+! *The clock limped on.* *Limped* suggests | slow, painful time | speed | a broken leg | noise :: Verb.
+! Close reading asks most about | why this word | who sells it | how long | what grade :: Choice.
+! A character never named by others may be | invisible to them | famous | the author | dead :: Silence matters.
+#
+^ I can integrate quotes.
+- **Lead in, quote, cite, explain**. Embed **short** pieces. Keep grammar smooth; change with [ ].
+- Verbs: *implies, insists, laments, mocks*.
+- Verse: / for line breaks (4+ lines: block). Plays: (3.1.56–58).
+- Two sentences of analysis for one of quote.
+> *Macbeth says he is "in blood / Stepp'd in so far" (3.4.136–37).* => **Slash** = line break; act.scene.line
+~ embed = work a quote into your own sentence
+? (2.2.60) after a play quote means | act 2, scene 2, line 60 | page 2 | year | chapter 60 :: Order.
+? Which is smooth? | Pip feels "coarse" and "common" (62). | Pip: "coarse." | "Coarse" is what Pip. | Pip feels "I am coarse." :: Grammar fits.
+! To change *I* to *she* in a quote, write | [she] | (she) | /she/ | she :: Brackets.
+! Which verb shows an author making fun? | mocks | states | notes | writes :: Tone.
+! A paragraph that ends on a quote lacks | your last word | evidence | a citation | a title :: Explain.
+#
+^ I can revise deeply.
+- **Revision ≠ editing**. Pass 1: thesis and order (**reverse outline**). 2: evidence and analysis. 3: sentences. 4: mechanics.
+- Cut **plot summary**, *very, really, I think*. Vary openings. Strong verbs.
+- Read aloud; wait a day; swap with a peer.
+- Title: idea + text.
+> Reverse outline shows two paragraphs with the same point => **merge**
+~ reverse outline = listing each paragraph's point after drafting
+? A reverse outline helps you check | order and repeated ideas | spelling | font | quotes' length :: Structure.
+? Which is revision, not editing? | Moving a paragraph | Fixing a comma | Correcting *teh* | Changing font :: Big.
+! Best title: | Borrowed Robes: False Kingship in *Macbeth* | Essay 3 | Macbeth | My Paper :: Idea + text.
+! Peer comment most useful: | I lost your point in paragraph 3 | Nice | Too long? | A+ :: Specific.
+! The sentence *This shows that he is sad* could become | His one-word replies shut out every offer of comfort. | This really shows he's very sad. | He is sad. | Sadness is shown. :: Concrete.
+@g10 Informational and argumentative reading | Follow an argument and judge if it holds.
+#
+^ I can evaluate reasoning.
+- Map: **claim, reasons, evidence, assumptions, counterclaims**. **Deductive** (certain if premises true: **valid** + true = **sound**) vs. **inductive** (probable).
+- **Assumption**: unstated belief it needs.
+- Judge evidence: relevant, enough, fair, current.
+- **Toulmin**: claim, data, warrant, backing, qualifier, rebuttal.
+> *She's a teen, so she must be on social media.* => Assumes **all** teens are
+~ assumption = an unstated belief an argument depends on
+~ sound argument = valid with true premises
+? *All cats fly. Tom is a cat. Tom flies.* This is | valid but not sound | sound | inductive | invalid :: False premise.
+? A conclusion from a survey is | inductive | deductive | certain | circular :: Probable.
+! *Ban homework; students are tired.* The hidden assumption is that | homework causes the tiredness | students like school | teachers agree | sleep is bad :: Link.
+! A word such as *most* or *likely* is a | qualifier | warrant | rebuttal | fallacy :: Limits.
+! Best question to test a claim: | What evidence would change this? | Who wrote it well? | Is it long? | Do I agree? :: Falsify.
+#
+^ I can read seminal documents.
+- **Magna Carta, Declaration (1776), Constitution, Federalist 10, Declaration of Sentiments (1848), Douglass's *What to the Slave Is the Fourth of July?* (1852), Letter from Birmingham Jail (1963), Universal Declaration of Human Rights (1948)**.
+- See how they **borrow**: Stanton copies 1776; King cites Aquinas: *an unjust law is no law at all*.
+- Ask purpose, audience, premises, contradictions.
+> Douglass: *This Fourth of July is **yours**, not **mine**.* => Pronouns expose **exclusion**
+~ seminal = highly influential
+~ premise = a statement an argument starts from
+? *Declaration of Sentiments* imitates the 1776 Declaration to | claim the same rights for women | mock it | break copyright | praise the king :: Structure as argument.
+? King separates just and unjust laws to defend | civil disobedience | violence | silence | delay :: Break openly, lovingly.
+! Madison in *Federalist 10* worries about | factions | taxes on tea | the king | speech :: Groups with one interest.
+! Douglass's audience in 1852 was mostly | white abolitionists | enslaved people | Congress | children :: Rochester.
+! The Universal Declaration of Human Rights followed | World War II | the Civil War | 1776 | World War I :: 1948.
+#
+^ I can detect fallacies.
+- **Relevance**: ad hominem, red herring, **tu quoque** (*you too*), appeal to popularity, false authority, **appeal to nature**. **Weak evidence**: hasty generalization, **post hoc**, anecdote. **Structure**: circular, false dilemma, slippery slope, straw man, **equivocation**, **moving the goalposts**.
+- Say **why** it fails.
+- The **fallacy fallacy**: bad argument ≠ false claim.
+> *You drive a car, so your climate views are worthless.* => **Tu quoque**
+~ post hoc = assuming that what came first was the cause
+~ tu quoque = answering criticism with *you do it too*
+? *It's natural, so it's safe.* | Appeal to nature | Straw man | Circular | Equivocation :: Poison ivy.
+? *After the new mayor came, it rained more. Blame the mayor.* | Post hoc | False dilemma | Ad hominem | Tu quoque :: Order.
+! A: *We need fewer tests.* B: *So you want kids to learn nothing!* | Straw man | Red herring | Post hoc | Anecdote :: Twisted.
+! *This book is true because it says so.* | Circular | Slippery slope | Appeal to nature | Hasty :: Loop.
+! Asking for new proof each time proof is given: | moving the goalposts | tu quoque | equivocation | bandwagon :: Never enough.
+#
+^ I can synthesize sources.
+- **Synthesis**: use several sources to support **your** claim, not one-by-one summary. Conversation: agree, extend, complicate.
+- Group by **idea**; cite each. Weigh credibility; note gaps.
+- Include **charts**: read axis, source, trend, limits.
+- Frames: *Both A and B …, but C complicates this by …*
+> Paragraph starts *Source A says …; Source B says …* => reorganize around a **claim**
+~ synthesize = combine ideas from sources into a new point
+~ complicate = add a detail that makes a simple view less simple
+? In a synthesis essay each paragraph is built on | your idea | one source | a quote | a chart :: You lead.
+? *Extends* means a source | takes an idea further | denies it | copies | ends :: Builds.
+! Sources disagree on facts. You should | weigh which is more credible and say why | drop both | average | pick the longer :: Judge.
+! A chart shows sales up but no source is given. You should | be cautious | trust it | copy it | invert it :: Origin.
+! Which sentence synthesizes? | Though Ruiz cites cost, both she and Lee find that access matters most. | Ruiz says cost. | Lee says access. | There are two sources. :: Links.
+@g10 Grammar for writers | Rules as tools for effect.
+#
+^ I can vary sentences.
+- **Simple, compound, complex, compound-complex**. **Loose** (main idea first) vs. **periodic** (last: suspense). **Inversion**, **fragments** on purpose.
+- Vary **length** and **openings** (participle, prepositional, adverb clause).
+- Match form to meaning: short = tension; long = flow.
+- **Subordinate** the less important idea.
+> *Through smoke, over fences, past the last streetlight, **she ran**.* => **Periodic**
+~ periodic sentence = one that saves its main clause for the end
+~ subordination = placing a less important idea in a dependent clause
+? Which stresses the rescue? | Although the storm raged, they saved her. | The storm raged although they saved her. | They saved her and it stormed. | Storm, rescue. :: Main clause.
+? Five sentences start with *He*. Best fix: | vary openings | add more | use *she* | shorten :: Monotony.
+! A periodic sentence creates | suspense | clarity at once | an error | a list :: Wait.
+! Which is complex? | When it rained, we left. | It rained. | It rained, and we left. | Rain! :: Dependent + independent.
+! A deliberate fragment is used for | emphasis | length | rules | citation :: Never again.
+#
+^ I can use parallelism for effect.
+- Match forms in lists, pairs, comparisons, outlines, headings.
+- **Correlatives**: place *both/not only/either* right before the parallel part: *She wants **either** tea **or** coffee.*
+- Repeat small words for clarity: *that … that*.
+- Balance + contrast = **antithesis**.
+> *He either is lying or mistaken.* => *He is **either lying or mistaken**.*
+~ correlative conjunctions = pairs such as either … or
+? Which is parallel? | To err is human; to forgive, divine. | To err is human; forgiving is divine. | Erring is human; to forgive divine. | Err human, forgive divine. :: Pope.
+? *She is not only kind but also ___.* | brave | has courage | acts bravely | being brave :: Adjective.
+! Correct: | He both sings and dances. | He both sings and is dancing. | He sings both and dances. | Both he sings and dances. :: Verb, verb.
+! *My salary is lower than a teacher* should be | than a teacher's | than teachers | then a teacher | than a teacher is :: Compare like things.
+! Why repeat *that* in *She said that he lied and that he knew it*? | To keep the pairs clear | Error | Rhythm only | Tense :: Clarity.
+#
+^ I can punctuate for style.
+- **Dash** emphasis; **parentheses** whisper; **commas** neutral. **Colon** announces. **Semicolon** balances.
+- **Restrictive** (*that*, no commas: needed) vs. **nonrestrictive** (*which*, commas): *My brother who lives in Ohio* (I have several) / *My brother, who lives in Ohio,* (only one).
+- **Coordinate adjectives**: *cold, dark night* but *old brick house*.
+- **Apostrophes**: *it's/its*; *the Joneses' car*.
+> *Students, who cheat, fail.* => Says **all** students cheat. Remove the commas
+~ restrictive clause = one needed to identify the noun
+~ nonrestrictive clause = extra information, set off by commas
+? Which means only some dogs bite? | Dogs that bite are kept away. | Dogs, which bite, are kept away. | Dogs, that bite, are kept. | Dogs which, bite are kept. :: Restrictive.
+? *the ___ house* (family named Ross) | Rosses' | Ross's' | Rosses | Ross'es :: Plural possessive.
+! Which needs a comma between adjectives? | a long, boring speech | a red brick wall | three old men | a small wooden box :: *and* test.
+! The loudest punctuation for an aside: | dashes | parentheses | commas | brackets :: Emphasis.
+! *Its/It's*: ___ lost ___ tail. | It's … its | Its … it's | It's … it's | Its … its :: It has; belonging.
+#
+^ I can choose words well.
+- **Denotation/connotation**, **register** (formal, neutral, informal), **precision**, **concrete** over abstract.
+- Confusables: *affect/effect, fewer/less, imply/infer, who/whom, lie/lay, principal/principle, comprise/compose*.
+- Avoid **jargon**, clichés, sexist terms (*mankind → humanity*). Singular *they* is accepted.
+- **Whom** = him.
+> *The new law will ___ everyone; its ___ is clear.* => **affect; effect**
+~ register = the level of formality of language
+~ denotation = dictionary meaning
+? *___ did you call?* | Whom | Who | Whose | Who's :: You called him.
+? *From your tone I ___ that you are upset.* | infer | imply | affect | elicit :: Listener infers.
+! *There were ___ people and ___ noise.* | fewer … less | less … fewer | fewer … fewer | less … less :: Count.
+! *Yesterday I ___ down for an hour.* | lay | laid | lied | lain :: Past of lie.
+! For a scholarship letter, choose | I would welcome the chance | I'd be stoked | Gimme a shot | Whatever works :: Register.
+@g10 Creative writing | Make strangers care.
+#
+^ I can create character.
+- Give a **want**, **need**, **fear**, **contradiction**, **secret**. Show through choice under pressure.
+- **Specific** detail beats summary: not *messy* but *three mugs growing fur*.
+- **Voice**: rhythm, slang, what they notice.
+- **Interview** your character; you use 10%.
+> A thief who alphabetizes stolen books => **Contradiction** = life
+~ contradiction = traits that seem not to fit
+~ backstory = what happened before the story
+? The best way to reveal character is | a hard choice | a list of traits | a mirror scene | a date of birth :: Pressure.
+? Which is more specific? | He kept her last voicemail for nine years. | He missed her. | He was sad. | She was gone. :: Detail.
+! Backstory works best when | dripped in as needed | told in page one | never known | in footnotes :: Iceberg.
+! A villain is stronger if | they believe they are right | they laugh | they wear black | they have no goal :: Motive.
+! What a character notices in a room shows | who they are | the budget | the theme only | nothing :: Chef sees the knives.
+#
+^ I can build a scene.
+- Scene = **time + place + goal + conflict + change**. **Enter late, leave early.**
+- **Show** key moments, **summarize** the rest. Dialogue + action + inner thought.
+- **Subtext**: they argue about dishes, mean the marriage.
+- End with a turn or question.
+> *How are you? Fine. You? Good.* => Cut; start at **"You kept the ring."**
+~ scene = a unit of action in one time and place
+~ subtext = what is meant but not said
+? *Enter late* means | start near the conflict | arrive tardy | open with weather | write slowly :: Skip hello.
+? If nothing changes in a scene, | cut or fix it | lengthen it | add adjectives | end the book :: Turn.
+! Which should be summary? | Three uneventful weeks | The first kiss | The trial verdict | The betrayal :: Skip.
+! Best subtext line for *I still love you*: | You still take two sugars. | I love you. | I hate you. | Goodbye. :: Indirect.
+! Too many dialogue tags like *he exclaimed breathlessly* should become | said, or an action | more adverbs | none ever | capitals :: Invisible.
+#
+^ I can write poetry.
+- Start from an **image**, not an idea. **Compress**. **Line breaks** on strong words. **Sound**: assonance, slant rhyme.
+- Try forms as games: sonnet, **villanelle**, **pantoum**, **golden shovel**, erasure.
+- Avoid **abstract** words (*love, soul*) and clichés.
+- Revise: cut the first and last lines; are they needed?
+> *My grandfather's hands / smelled of oranges / and engine oil.* => Love **without** the word
+~ slant rhyme = a near rhyme, such as worm/swarm
+~ compression = saying much in few words
+? Which starts from an image? | The sink full of her hair | Sadness is eternal | Love is blind | My soul aches :: See it.
+? Strong place for a key word: | the end of a line | the middle | anywhere | footnote :: Pause.
+! *Shape / keep* is | slant rhyme | perfect rhyme | alliteration | meter :: Near.
+! A poem made by blacking out a newspaper page is | an erasure | a sonnet | an ode | a ballad :: Found words.
+! Replace *time flies*, a cliché, with | an image from your own life | time soars | time runs | nothing :: Fresh.
+#
+^ I can workshop writing.
+- Author **listens**, takes notes. Readers: describe what they saw, what **worked**, **questions**, then suggestions.
+- Critique the **piece**, not the person: *the narrator*, not *you*.
+- Specific + kind. Do not rewrite it for them.
+- Author decides; look for **patterns** in comments.
+> Three readers got lost on page 2 => **Fix page 2** (perhaps not as they suggest)
+~ workshop = a group that reads and responds to drafts
+~ constructive = meant to help improve
+? Best comment: | I wanted to see her answer; the scene cut away too soon. | Boring. | Great job! | Change it all. :: Specific.
+? While being discussed, the author mostly | listens | argues | explains each line | leaves :: Notes.
+! If one reader dislikes a line and five love it, | probably keep it | cut it | ask no one | rewrite all :: Pattern.
+! *The narrator seems afraid here* is better than *You seem afraid* because | it separates writer from speaker | it is longer | it is polite only | it is passive :: Not always autobiography.
+! After workshop, first | wait, then sort comments | delete the draft | change everything | defend yourself :: Decide.

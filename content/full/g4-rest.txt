@@ -1,0 +1,1101 @@
+@g4 Energy and collisions | Where energy goes when things move and crash.
+#
+^ I can link speed and energy.
+- **Energy** is what makes things happen: move, heat up, light up, make sound.
+- A moving thing has **motion energy** (kinetic energy). **Faster** means **more** energy. **Heavier** at the same speed also means more.
+- Energy that is **stored** and ready is **potential energy**: a stretched rubber band, a ball at the top of a hill, food, a battery.
+> The same ball is rolled slowly, then fast. Which knocks over more pins? => The **fast** one has more energy, so it can do more.
+~ kinetic energy = energy of motion
+~ potential energy = stored energy
+? Which has the most motion energy? | A car at 60 mph | The same car at 20 mph | The same car parked | The same car at 5 mph :: It is the fastest.
+? A stretched bow has | stored energy | no energy | only heat | only light :: Let go and the arrow flies.
+! Where does a sled have the most stored energy? | At the top of the hill | Halfway | At the bottom | On flat ground :: It is highest there.
+! A truck and a bike both go 10 mph. Which has more motion energy? | The truck | The bike | They are equal | Neither has any :: It is much heavier.
+! What happens to its motion energy when a ball slows down? | It gets smaller | It gets bigger | It stays the same | It becomes a ball :: Slower means less.
+#
+^ I can trace energy from place to place.
+- Energy can move by **motion**, **sound**, **light**, **heat** and **electric current**.
+- The **Sun's light** carries energy across space to Earth.
+- Sound carries energy too: a loud drum can shake a window.
+- Energy is not made or used up. It **moves** or **changes form**.
+> You feel warm by a campfire. How does the energy get to you? => By **light and heat** that travel through the air.
+~ transfer = move from one place to another
+? How does energy get from the Sun to Earth? | Light | Sound | Wires | Wind :: Light crosses empty space.
+? A loud truck makes the window shake. What carried the energy? | Sound | Light | Heat | A wire :: Sound makes things vibrate.
+! What carries energy from a wall socket to a lamp? | Electric current | Sound | Wind | Water :: It moves in the wire.
+! Your hot cup warms your hands. Energy moves from | the cup to your hands | your hands to the cup | the table to the air | nowhere :: From hot to cooler.
+! Is energy ever used up? | No, it moves or changes | Yes, at night | Yes, always | Only in cars :: It goes somewhere else.
+#
+^ I can predict what happens in a collision.
+- A **collision** is when things hit each other.
+- Energy **moves** from one to the other. The first may slow or stop, and the second may start.
+- Some energy becomes **sound** and **heat**. That is why you hear a crash.
+- Faster hits move more energy and do more damage. **Helmets, seat belts** and **airbags** spread out the hit.
+> A rolling marble hits a still one of the same size. What happens? => The first **slows or stops**, and the second **rolls away**. You hear a click.
+~ collision = when objects hit each other
+? In a collision, energy | moves between objects | disappears | is made | turns to water :: It passes from one to the other.
+? Why do you hear a bang when things crash? | Some energy becomes sound | Air is scared | The parts talk | Light is loud :: Energy changes form.
+! Marble A is let go from a higher ramp than B. Which pushes a block farther? | A | B | Both the same | Neither moves it :: It rolls faster.
+! How does a helmet help? | It spreads and softens the hit | It adds speed | It makes you lighter | It makes sound :: Your head gets less at once.
+! After rolling balls hit, both move more slowly and are a tiny bit warm. The missing motion energy became | heat and sound | mass | nothing | color :: It changed form.
+#
+^ I can name ways energy changes form.
+- **Lamp**: electric → light + heat. **Fan**: electric → motion. **Guitar**: motion → sound. **Battery**: stored chemical → electric. **You**: food → motion + heat.
+- A **solar cell** changes light → electric.
+- Some always becomes **heat**, even when we do not want it.
+- Engineers build devices that change energy into a useful form.
+> A toy car runs on batteries. Name the changes. => **Chemical → electric → motion** (and some sound and heat).
+~ convert = change into another form
+? What does a toaster change electricity into? | Heat | Motion | Sound only | Food :: It glows and warms the bread.
+? A wind turbine changes motion into | electricity | food | cold | water :: The blades turn a generator.
+! What energy change happens in a drum? | Motion to sound | Light to heat | Sound to food | Heat to light :: The hit makes it vibrate.
+! Which device changes light into electricity? | Solar cell | Candle | Radio | Bike :: Look for it on roofs.
+! A phone gets warm when used. Why? | Some electric energy becomes heat | It is sick | It is in love | Batteries are fires :: No device is perfect.
+@g4 Electricity and circuits | Build a loop and light a bulb.
+#
+^ I can build a complete circuit.
+- **Electric current** is a flow of charge. It needs a **complete loop**, called a **circuit**.
+- A simple circuit: **battery** (pushes) → **wire** → **bulb** (uses) → wire → back to the battery.
+- **Closed** circuit = no gaps = works. **Open** circuit = a gap = does not.
+- The wires must touch **both ends** of the battery.
+> A bulb is joined to only one end of a battery. Does it light? => **No.** The loop is not complete.
+~ circuit = a loop that current flows through
+~ current = the flow of electric charge
+? What must a circuit have to work? | No gaps | A red wire | Two bulbs | A plug :: It must be a closed loop.
+? What does the battery do? | Pushes the current | Makes light | Stops the flow | Holds the bulb up :: It is the source of energy.
+! A wire comes loose. The circuit is now | open | closed | brighter | longer and works :: Current stops at the gap.
+! A bulb does not light. What should you check first? | That the loop is complete | The color of the wire | The weather | The shape of the bulb :: Look for gaps.
+! Which list makes a circuit? | Battery, wires, bulb | Bulb, tape, string | Wire, wood, paper | Battery only :: Source, path and something to use it.
+#
+^ I can sort conductors and insulators.
+- A **conductor** lets current through: **copper, aluminum, gold, iron**, and water with salts in it.
+- An **insulator** blocks it: **rubber, plastic, glass, dry wood, cloth**.
+- Wires are **metal inside** (to carry) and **plastic outside** (to protect you).
+- Your **body** conducts, so shocks are dangerous.
+> Test: put an object in the gap of a circuit. The bulb lights with a coin and not with an eraser. => The coin is a **conductor**. The eraser is an **insulator**.
+~ conductor = a material that lets current flow
+~ insulator = a material that blocks current
+? Which is a conductor? | Copper | Rubber | Glass | Plastic :: Most wires are copper.
+? Why are wires covered in plastic? | It keeps current in and you safe | It looks nice | It makes current | It is heavy :: Plastic is an insulator.
+! Which would light the bulb if it filled the gap? | A steel spoon | A wooden stick | A plastic straw | A rubber band :: Metal conducts.
+! Why should you never touch a plug with wet hands? | Water helps current reach you | Water is cold | It is rude | Plugs rust at once :: Tap water conducts.
+! Power line workers wear thick gloves of | rubber | copper | iron | silver :: It is an insulator.
+#
+^ I can use switches and more than one path.
+- A **switch** opens and closes a circuit.
+- **Series**: one path. If one bulb goes out, all go out. Adding bulbs makes each **dimmer**.
+- **Parallel**: each bulb has its **own path**. If one goes out, the others stay on. Homes are wired this way.
+> In your home, one lamp burns out and the others stay on. Series or parallel? => **Parallel.**
+~ switch = a part that opens or closes a circuit
+~ series circuit = a circuit with one path
+~ parallel circuit = a circuit with more than one path
+? A switch that is off makes the circuit | open | closed | parallel | hot :: It makes a gap.
+? One bulb goes out and the whole string goes dark. The string is | in series | in parallel | not a circuit | a switch :: There was only one path.
+! What happens to bulbs in series when you add another? | They get dimmer | They get brighter | They stay the same | They change color :: They share the push.
+! Why are homes wired in parallel? | Each thing works on its own | It is prettier | It uses no wire | It is one path :: You can turn off one lamp.
+! How many paths does a series circuit have? | One | Two | Three | None :: That is what makes it series.
+#
+^ I can use electricity safely.
+- Never put anything but a **plug** in an outlet.
+- Keep electric things away from **water**.
+- Stay far from **fallen wires** and power lines. Call **911**.
+- Do not use cords that are cracked. Pull the **plug**, not the cord. Do not overload outlets.
+- If someone is being shocked, **do not touch** them. Turn off the power and get help.
+- Batteries used in class are safe. Wall outlets are not for experiments.
+> A power line falls on the street after a storm. What should you do? => **Stay far away** and call 911.
+~ shock = when current passes through the body
+? Where should you never use a hair dryer? | Near a full bathtub | In a bedroom | By a mirror | On a chair :: Water and electricity are deadly.
+? A cord is cracked and you can see wire. You should | stop using it and tell an adult | tape it with paper | touch the wire | use it more :: The insulation is broken.
+! How should you unplug a lamp? | Pull the plug | Yank the cord | Cut the wire | Kick it :: Yanking can break the cord.
+! A person is stuck to a live wire. First, | turn off the power | grab them | pour water | take a photo :: The current could reach you.
+! Which is safe for a science project? | A small battery | A wall outlet | A power line | A TV's insides :: It gives a small push.
+@g4 Waves and information | Patterns that carry energy and messages.
+#
+^ I can name the parts of a wave.
+. Make the wave taller, then make it longer. See which number changes. | {"params":{"amp":0.3,"length":1.2,"freq":0.8},"layers":{"rope":true,"marks":true}}
+- A **wave** is a pattern of motion that carries **energy**, not stuff. A duck on a pond bobs up and down but does not ride along.
+- Waves move through water, ropes, the ground and air.
+- **Crest**: the top. **Trough**: the bottom. **Amplitude**: how tall it is from the middle. **Wavelength**: from one crest to the next.
+> A wave goes by a cork on the water. How does the cork move? => **Up and down**, almost in the same place.
+~ crest = the top of a wave
+~ trough = the bottom of a wave
+~ amplitude = the height of a wave from its middle
+~ wavelength = the distance from crest to crest
+? What does a wave carry from place to place? | Energy | Water | Corks | Air :: The stuff mostly stays.
+? The distance from crest to crest is the | wavelength | amplitude | trough | beach :: It tells how long the wave is.
+! A taller wave has a bigger | amplitude | wavelength | name | trough only :: It carries more energy.
+! What is the lowest part of a wave? | Trough | Crest | Amplitude | Peak :: The top is the crest.
+!n Crests are 3 m apart. How many meters from the 1st crest to the 5th? | 12 | m | 0 :: 4 × 3 = 12
+#
+^ I can link waves to loudness and pitch.
+. Turn on the air layer. Raise the amplitude for loud, then raise the frequency for high. | {"params":{"amp":0.4,"length":1.2,"freq":1},"layers":{"air":true,"rope":true}}
+- **Sound** is a wave made by something that **vibrates**.
+- **Bigger amplitude = louder.** Smaller = softer.
+- **More waves each second = higher pitch.** Fewer = lower.
+- Sound needs **stuff** to travel through: air, water, solids. There is no sound in empty space.
+> A string is plucked harder. What changes? => It is **louder**: bigger amplitude. The pitch stays about the same.
+~ vibrate = move back and forth fast
+~ pitch = how high or low a sound is
+? A loud sound has a wave with a large | amplitude | trough only | color | wavelength always :: Taller waves are louder.
+? What makes a sound high? | Fast vibrations | Slow vibrations | Big speakers | A long string :: More waves each second.
+! Why is there no sound on the Moon? | There is no air | It is too cold | It is too bright | It is asleep :: Waves need something to travel in.
+! A tuba's sound has waves that are | slow and low | fast and high | made of light | silent :: Big instruments make low sounds.
+! You turn down the volume. The wave's | amplitude shrinks | pitch rises | speed doubles | crest vanishes :: Softer means smaller.
+#
+^ I can explain how light lets us see.
+. Light is a wave too, but it can cross empty space. Make a short wave, like blue light, then a long one, like red. | {"params":{"amp":0.25,"length":0.6,"freq":1},"layers":{"rope":true,"marks":true}}
+- You see something when light **bounces off** it and enters your **eye**.
+- Light **source** → object → eye. With no light, you cannot see at all.
+- Light travels in **straight lines**.
+- The **pupil** lets light in. The **retina** at the back senses it. The **brain** makes the picture.
+- Objects look a color because they **reflect** that color.
+> Draw how you see a book by a lamp. => Arrow from **lamp to book**, then arrow from **book to eye**.
+~ reflect = bounce back
+~ pupil = the dark opening in the eye
+? In a cave with no light at all, you would see | nothing | your hand after a while | only gray | only big things :: No light can enter your eyes.
+? How does light get from a tree to your eye? | It reflects off the tree | It comes out of your eye | The tree glows | Wind carries it :: Sunlight bounces off it.
+! Which path is right? | Sun, flower, eye | Eye, flower, Sun | Flower, Sun, eye | Eye, Sun, flower :: Source, object, eye.
+! A green leaf reflects mostly | green light | red light | no light | all light :: That is what reaches your eye.
+! What happens to your pupils in a dark room? | They get bigger | They get smaller | They close | They turn blue :: They let more light in.
+#
+^ I can send a message in code.
+. A wave can carry a code. Tall can mean 1 and flat can mean 0. | {"params":{"amp":0.45,"length":1.2,"freq":1},"layers":{"rope":true}}
+- A **code** turns information into a pattern: drum beats, smoke, flags, **Morse code** (dots and dashes).
+- Computers use two signals, **1** and **0**. This is **digital**.
+- Phones turn your voice into digital signals, send them on waves, and turn them back into sound.
+- Digital signals travel far with **fewer mistakes**, because each part is only on or off.
+> Morse: S = dot dot dot, O = dash dash dash. Send SOS. => **· · · — — — · · ·**
+~ code = a set of signals that stand for something
+~ digital = made of 1s and 0s
+? What two numbers do computers use? | 0 and 1 | 1 and 2 | 5 and 10 | 0 and 9 :: On and off.
+? Both people using a code must | know what the signals mean | speak the same language aloud | be close | have a phone :: Or the message is just noise.
+! Grid: 1 is black, 0 is white. A row is 1 0 1. What does it look like? | black, white, black | white, black, white | all black | all white :: Pictures are codes too.
+! Why use digital signals over long distances? | They are easier to copy without mistakes | They are louder | They are slower | They have colors :: Each part is only on or off.
+!n With two flashes, each long or short, how many different messages can you send? | 4 |  | 0 :: 2 × 2 = 4
+@g4 Plant and animal structures | Parts inside and out that do a job.
+#
+^ I can explain what is inside a plant.
+- **Root hairs** take in water. **Xylem** tubes carry water **up**. **Phloem** tubes carry sugar from the leaves to the rest.
+- **Stomata** are tiny holes, mostly under a leaf, that let gases in and out.
+- **Chlorophyll** makes leaves green and catches light.
+- **Bark** and **thorns** protect. **Petals** and scent attract bees. **Tendrils** climb.
+> A white flower in blue water turns blue. Why? => Water moves **up the xylem** to the petals.
+~ xylem = tubes that carry water up a plant
+~ phloem = tubes that carry sugar
+~ stomata = tiny openings in a leaf
+? Which part carries water up the stem? | Xylem | Petals | Bark | Thorns :: Think: up, up, xylem.
+? Why are most leaves green? | Chlorophyll | Water | Bark | Soil :: It catches light.
+! What are stomata for? | Letting gases in and out | Holding seeds | Catching flies | Making roots :: They open and close.
+! How do thorns help a plant? | They keep animals from eating it | They drink water | They make seeds | They catch light :: They are for protection.
+! Why do flowers have bright petals? | To attract pollinators | To make food | To hold up the stem | To store water :: Bees help make seeds.
+#
+^ I can describe animal organs.
+- **Heart** pumps blood. **Lungs** or **gills** take in oxygen. **Stomach** breaks down food. **Skin, fur, scales, shell** protect.
+- Some animals have special ones: a **bird's gizzard** grinds seeds with small stones, and a **cow's stomach** has four parts.
+- Insects breathe through small holes in their sides.
+- Inside and outside parts work together to help an animal **survive, grow** and have young.
+> Fish live in water. How do they get oxygen? => Water flows over their **gills**, which take oxygen out.
+~ organ = a body part with a job
+~ gills = organs that take oxygen from water
+? Which organ pumps blood? | Heart | Lung | Stomach | Skin :: It beats all day and night.
+? What does a bird's gizzard do? | Grinds food | Pumps blood | Sings | Sees :: Birds have no teeth.
+! How are lungs and gills alike? | Both take in oxygen | Both digest food | Both pump blood | Both are in birds :: One works in air, the other in water.
+! A turtle's shell is for | protection | breathing | seeing | eating :: It is part of its skeleton.
+! Why does a cow need a four-part stomach? | Grass is hard to digest | It is always hungry | It has four legs | It eats meat :: It takes several steps.
+#
+^ I can compare senses.
+- Animals use **senses** to find food, mates and danger.
+- **Bats** and **dolphins** send out sound and listen for the echo: **echolocation**. **Snakes** smell with their tongues, and some sense heat. **Dogs** smell thousands of times better than we do. **Eagles** see far. **Moths** smell with feathery **antennae**. **Cats** feel with whiskers.
+- An animal's best sense fits the way it lives.
+> A mole lives underground in the dark. Which senses does it need most? => **Touch and smell**, not sight.
+~ echolocation = finding things by listening to echoes
+~ antennae = feelers on an insect's head
+? How does a bat find insects in the dark? | Echoes | Its nose only | A light | Luck :: It squeaks and listens.
+? What does a snake do with its tongue? | Picks up smells | Hears | Sees heat | Breathes :: It carries smells into its mouth.
+! Which animal depends most on sight? | Eagle | Mole | Bat | Worm :: It spots a rabbit from very high.
+! Whiskers help a cat | feel in the dark | smell fish | hear birds | climb :: They sense touch.
+! Why do prey animals such as rabbits have eyes on the sides? | To see danger all around | To look nice | To see one thing well | To sleep :: They get a wide view.
+#
+^ I can explain how the brain uses signals.
+- **Sense receptors** (in eyes, ears, skin, nose, tongue) pick up information.
+- They send **signals** along **nerves** to the **brain**.
+- The brain **makes sense** of it, **stores** some as memories, and sends signals back to **muscles**.
+- Some signals take a shortcut through the spinal cord. This is a **reflex**: you pull back from heat before you think.
+> A ball flies at you. Trace the path. => **Eyes → nerve → brain → nerve → muscles** → you catch it.
+~ nerve = a path that carries signals in the body
+~ reflex = a fast action you do without thinking
+? What carries signals to the brain? | Nerves | Bones | Hair | Blood cells :: They work like wires.
+? You smell cookies and remember Grandma's house. Your brain used | a memory | a muscle | a bone | a reflex :: Smell and memory are close.
+! Which is a reflex? | Blinking when dust hits your eye | Reading | Doing math | Choosing a shirt :: You do not decide to do it.
+! What comes right after the ear picks up a sound? | A signal goes to the brain | You dance | You forget | The ear thinks :: Then the brain makes sense of it.
+! Why are reflexes fast? | They skip the thinking step | They use blood | They are in the feet | They are not :: They go through the spinal cord.
+@g4 Rocks and erosion | How land is built up and worn down.
+#
+^ I can name three kinds of rock.
+- **Igneous**: melted rock that cooled. **Granite** (slowly, big crystals), **basalt, obsidian, pumice** (fast).
+- **Sedimentary**: bits of rock, sand or shells pressed in layers. **Sandstone, limestone, shale**.
+- **Metamorphic**: rock changed by heat and pressure. **Marble** (from limestone), **slate** (from shale).
+- Rocks change from one kind to another in the **rock cycle**.
+- A rock is made of one or more **minerals**.
+> A rock has sand grains in layers and a shell in it. What kind? => **Sedimentary.**
+~ igneous = made from melted rock
+~ sedimentary = made from pressed layers
+~ metamorphic = changed by heat and pressure
+? Lava cools into | igneous rock | sedimentary rock | wood | soil at once :: Igneous comes from the word for fire.
+? Limestone is squeezed and heated deep underground. It becomes | marble | sand | granite | lava only :: It is now metamorphic.
+! Which kind of rock often has fossils? | Sedimentary | Igneous | Metamorphic | None :: Layers bury living things.
+! Pumice has many holes. Why? | Gas bubbles were in the lava | Worms made them | Rain did | It is old wood :: It cooled quickly.
+! What two things make metamorphic rock? | Heat and pressure | Sand and water | Wind and ice | Lava and air :: Deep in the ground.
+#
+^ I can read layers of rock.
+- Sediment settles in flat **layers**. The **oldest** is at the **bottom**, unless the layers have been flipped.
+- **Fossils** in a layer show what lived there then.
+- Shell layers above plant layers mean land became **sea**.
+- If a river cuts through layers, the river is **younger** than the rock.
+> Bottom to top: leaf fossils, then fish fossils. What happened? => It was **land**, and later it was covered by **water**.
+~ layer = one sheet of rock on another
+~ sediment = bits of rock, sand and mud
+? Which layer is the youngest? | The top | The bottom | The middle | They are the same age :: It was laid down last.
+? Fish fossils in a dry hill mean that place was once | under water | on fire | a city | in space :: Fish need water.
+! A canyon cuts through ten layers. Which is youngest? | The canyon | The bottom layer | The top layer | The fifth layer :: The rock had to be there first.
+! Two cliffs far apart have the same layers and fossils. They probably | formed at the same time | are fake | fell from space | are different ages :: The pattern matches.
+! What are layers of sedimentary rock made from? | Bits that settled and pressed together | Lava | Ice | Metal :: Sand, mud and shells.
+#
+^ I can explain weathering.
+- **Weathering** breaks rock into smaller pieces, right where it is.
+- **Water**, **ice** (freezes in cracks and grows), **plant roots**, **wind** with sand, **living things**, and weak **acid** in rain.
+- It is slow. It makes **sediment** and helps form **soil**.
+> Water gets into a crack and freezes each night. What happens? => Ice takes up more room, so the crack **grows** until the rock splits.
+~ weathering = breaking rock into smaller pieces
+? Which is weathering? | Roots split a sidewalk | A river carries sand | Sand piles on a beach | A truck moves rocks :: It breaks rock in place.
+? Why does ice break rock? | Water gets bigger when it freezes | Ice is sharp | Ice is heavy | Rocks fear cold :: It pushes the crack open.
+! Old stone statues lose their faces because of | weathering | erosion of light | fossils | magnets :: Rain and wind wear them.
+! Weathered rock plus dead plants and animals makes | soil | lava | marble | glass :: It feeds new plants.
+! River stones are smooth because | they rub and bump in water | they are new | fish polish them | they are soft :: Edges wear away.
+#
+^ I can explain erosion and deposition.
+- **Erosion** carries the pieces **away**. **Deposition** drops them in a **new place**.
+- Movers: **water, wind, ice (glaciers), gravity**.
+- **Faster** water carries more and bigger pieces. When it slows, it drops them: **deltas, beaches, sand dunes**.
+- **Plants** hold soil in place. Walls, plants and terraces slow erosion.
+- Break it, take it, drop it: **weathering, erosion, deposition**.
+> You pour water on a bare hill and on a grassy hill. Which loses more soil? => The **bare** one. Roots hold the other.
+~ erosion = the moving away of rock and soil
+~ deposition = the dropping of rock and soil in a new place
+~ glacier = a huge, slow river of ice
+? Wind carries sand across a desert. This is | erosion | weathering | melting | a fossil :: The sand is moved.
+? A river slows at the sea and drops its mud. This is | deposition | erosion | weathering | evaporation :: It builds a delta.
+! Which order is right? | Weathering, erosion, deposition | Deposition, erosion, weathering | Erosion, weathering, deposition | Deposition, weathering, erosion :: Break it, take it, drop it.
+! Which would slow erosion on a hill? | Planting grass | Cutting trees | Adding water | Digging it bare :: Roots hold soil.
+! What carved many wide, U-shaped valleys? | Glaciers | Wind | Ants | Rain in one day :: The ice scraped as it moved.
+@g4 Earthquakes, volcanoes and maps | Read the patterns of a moving Earth.
+#
+^ I can tell where earthquakes and volcanoes happen.
+. Turn on the plates layer. Follow the edges around the Pacific Ocean. | {"layers":{"plates":true}}
+- They are **not** spread out evenly. Most are in **bands**.
+- About three quarters of the world's active volcanoes on land are around the Pacific, in the **Ring of Fire**. Most big earthquakes are there too.
+- An **earthquake** is a sudden shake when rock slips. A **volcano** is an opening where melted rock comes out.
+- **Magma** is melted rock underground. **Lava** is melted rock on the surface.
+> Why does Japan have many earthquakes and volcanoes? => It sits on the **Ring of Fire**.
+~ magma = melted rock underground
+~ lava = melted rock on the surface
+~ Ring of Fire = the band of volcanoes and earthquakes around the Pacific
+? Which ocean does the Ring of Fire circle? | Pacific | Atlantic | Indian | Arctic :: It goes past Japan, Alaska and Chile.
+? Melted rock that reaches the surface is | lava | magma | granite | sand :: Below ground it is magma.
+! What causes an earthquake? | Rock suddenly slipping | Heavy rain | The Moon | Loud noise :: The energy spreads out as waves.
+! Earthquakes and volcanoes are mostly found | in bands | everywhere evenly | only on islands | only in deserts :: Look at a map of them.
+! Which state is on the Ring of Fire? | Alaska | Kansas | Florida | Ohio :: It touches the north Pacific.
+#
+^ I can explain that plates move.
+. Drag the rate slider. Real plates move only a few centimeters a year. | {"params":{"rate":5},"layers":{"plates":true}}
+- Earth's outer shell is broken into huge pieces called **plates**.
+- They move **slowly**, about as fast as your fingernails grow.
+- They **push together** (mountains, volcanoes), **pull apart** (new sea floor), or **slide past** (earthquakes).
+- Africa and South America look like puzzle pieces because they were **once joined**.
+> India pushes into Asia. What does it make? => The **Himalaya** mountains, which are still rising.
+~ plate = a giant piece of Earth's outer shell
+? How fast do plates move? | A few centimeters a year | A mile a day | They do not | As fast as a car :: Like fingernails.
+? Two plates of land push together. They can form | mountains | a lake at once | a desert | the Moon :: The rock folds up.
+!n A plate moves 4 cm each year. How many centimeters in 10 years? | 40 | cm | 0 :: 4 × 10 = 40
+! The San Andreas Fault in California is where plates | slide past each other | pull apart | melt | float up :: That is why quakes happen there.
+! Matching fossils in Africa and South America show that | the lands were once joined | animals swam across | maps are wrong | birds carried them :: The plates moved apart.
+#
+^ I can use maps to find patterns.
+. Compare the plate edges with the coastlines and mountains. | {"layers":{"plates":true}}
+- A **relief** or **topographic** map shows how high land is. A **key** explains colors and symbols.
+- **Contour lines** join places of the same height. Lines **close together** mean **steep**.
+- Deep **trenches** and long **ridges** are under the sea.
+- Mountains often run along the edges of continents, near plate edges.
+> On a map, the lines on the east side of a hill are close together. What does it mean? => The east side is **steep**.
+~ topographic map = a map that shows height
+~ contour line = a line joining places of the same height
+? Contour lines far apart mean the land is | nearly flat | steep | under water | a cliff :: The height changes slowly.
+? Where are the deepest places on Earth? | Ocean trenches | Lakes | Canyons | Caves :: The Mariana Trench is the deepest.
+! A map shows dots for earthquakes. The dots make lines. The lines most likely show | plate edges | roads | rivers | borders :: That is where the rock slips.
+!n Each contour line is 20 m. You cross 6 lines going up. How many meters did you climb? | 120 | m | 0 :: 6 × 20 = 120
+! What tells you what a map's colors mean? | The key | The title | The compass rose | The edge :: It is also called a legend.
+#
+^ I can explain how to stay safe.
+. Find a coast near a plate edge. A tsunami can reach places like that. | {"layers":{"plates":true}}
+- In an earthquake: **Drop, Cover, Hold On**. Get under a strong table. Stay away from windows.
+- A **tsunami** is a set of giant waves from an undersea quake. If you feel a strong quake at the beach, go to **high ground**.
+- Scientists watch volcanoes, and people can **leave early**.
+- Engineers design buildings that **bend** or sit on pads that soak up shaking.
+- We cannot stop these events, but we can **reduce the harm**.
+> Your team builds two towers to test on a shaking table. What makes the test fair? => Use the **same shaking** for both, and change only the design.
+~ tsunami = huge waves caused by an undersea earthquake
+? What should you do in an earthquake at school? | Drop, cover, hold on | Run outside at once | Stand by a window | Use the elevator :: Falling things hurt people.
+? After a strong quake at the beach you should | go to high ground | swim | wait to see waves | build a wall :: A tsunami may come.
+! Why do some buildings sit on rubber pads? | To soak up shaking | To stay dry | To look taller | To keep out bugs :: The building moves less.
+! Can people stop an earthquake? | No, but they can prepare | Yes, with walls | Yes, with water | Only at night :: Plan, build well and practice.
+! Two bridge designs are tested. Design A falls at level 6 and B at level 8. Which is stronger? | B | A | Both | Neither :: It lasted through more shaking.
+@g4 Renewable and nonrenewable resources | Where our energy comes from and what it costs nature.
+#
+^ I can explain fossil fuels.
+- **Coal, oil** and **natural gas** are **fossil fuels**. They formed from living things buried for **millions** of years.
+- We burn them for electricity, cars and heat.
+- They are **nonrenewable**: we use them much faster than they form.
+- Oil also becomes plastic and gasoline.
+> Why are they called *fossil* fuels? => They come from **plants and tiny sea life that died long ago**.
+~ fossil fuel = fuel made from ancient living things
+~ nonrenewable = cannot be replaced in a human lifetime
+? Which is a fossil fuel? | Coal | Wind | Sunlight | Wood :: Also oil and natural gas.
+? How long does oil take to form? | Millions of years | A week | A year | A day :: So we cannot wait for more.
+! What did coal come from? | Ancient swamp plants | Melted sand | Snow | Dinosaurs only :: They were buried and pressed.
+! Gasoline is made from | oil | coal dust | water | corn only :: It is refined from crude oil.
+! Why call coal nonrenewable? | We use it faster than it forms | It is black | It cannot burn | It is heavy :: It will run out.
+#
+^ I can explain energy from wind, water and Sun.
+- **Solar** panels turn sunlight into electricity. **Wind turbines** use moving air. **Hydroelectric** dams use falling water. **Geothermal** uses heat from inside Earth. **Biomass** burns plants or waste.
+- They are **renewable** and most make little or no smoke.
+- **Limits**: no Sun at night, some days have no wind, dams need rivers, and building costs money.
+> A town is in a sunny desert with little wind. Which would you choose? => **Solar.**
+~ hydroelectric = making electricity from moving water
+~ geothermal = using heat from inside Earth
+? What does a hydroelectric dam use? | Falling water | Wind | Coal | Sunlight directly :: Water turns the machines.
+? What is a problem with solar power? | It does not work at night | It makes smoke | It uses coal | It runs out :: Batteries can store some.
+! Iceland uses a lot of heat from hot rock underground. This is | geothermal | solar | biomass | wind :: geo is earth, thermal is heat.
+! Which place is best for wind turbines? | A windy plain | A still valley | A cave | A thick forest floor :: They need steady wind.
+! Which is renewable? | Wind | Oil | Coal | Natural gas :: It keeps blowing.
+#
+^ I can describe effects on nature.
+- Burning fossil fuels makes **air pollution** and **carbon dioxide**, which warms Earth.
+- **Mining** and **drilling** can damage land. **Oil spills** harm sea life.
+- Renewable sources have effects too: **dams** block fish and flood land; **turbines** can hurt birds and bats; panels need land and metals.
+- Compare **good** and **bad** sides before you choose.
+> Name one good and one bad thing about a dam. => Good: **clean electricity**. Bad: **it blocks fish and floods land**.
+~ pollution = harmful things in air, water or land
+? What gas from burning fuel warms Earth? | Carbon dioxide | Oxygen | Helium | Steam only :: It traps heat.
+? How can a dam hurt salmon? | It blocks their way upstream | It makes smoke | It is loud | It warms the Moon :: Fish ladders can help.
+! Which has the least air pollution while it runs? | A solar panel | A coal plant | A gas car | A diesel truck :: Nothing burns.
+! An oil spill harms seabirds because oil | coats their feathers | feeds them | is loud | turns to ice :: They cannot stay warm or fly.
+! Does every energy source affect nature in some way? | Yes | No | Only coal | Only wind :: We compare and choose.
+#
+^ I can save energy.
+- **Turn off** lights and screens. Use **LED** bulbs. Unplug chargers.
+- Walk, bike, ride the bus, or share rides.
+- Close doors and seal gaps. Wear a sweater. Take shorter showers.
+- **Reduce, reuse, recycle**: making new things takes energy.
+- Using less energy means less fuel burned and less pollution.
+> An old bulb uses 60 watts and an LED uses 9. How much less? => 60 − 9 = **51 watts** less for about the same light.
+~ conserve = use less and save
+? Which saves the most fuel? | Riding a bike to school | Driving alone | Leaving the car running | Driving slowly in circles :: It burns none.
+? Why does recycling a can save energy? | Making new metal takes much more | Cans are light | It is fun | Metal grows :: About 95% less for aluminum.
+!n A family used 30 units of power a day. Now it uses 24. How many units do they save in 7 days? | 42 | units | 0 :: (30 − 24) × 7 = 42
+! Which wastes energy? | Leaving the fridge open | Using LEDs | Drying clothes on a line | Turning off a TV :: Cold air gets out.
+! What does *conserve* mean? | Use less | Use more | Buy new | Burn :: Save for later.
+@g4 Regions of the country | Five parts of the United States and how they differ.
+#
+^ I can describe climate and land by region.
+- **Northeast**: cold winters, coast, Appalachian Mountains. **Southeast**: warm and wet, coastal plain, swamps. **Midwest**: flat plains, Great Lakes, cold winters and hot summers. **Southwest**: hot, dry, deserts and canyons. **West**: mountains, coast, forests, and the most variety.
+- Places near the sea have milder weather. Places far from it have hotter summers and colder winters.
+- Rivers: the **Mississippi** runs through the middle. The **Rockies** are in the West.
+> Which region has the Grand Canyon? => The **Southwest** (Arizona).
+~ region = an area that shares features
+~ climate = the usual weather over many years
+? Which region is hot and dry? | Southwest | Northeast | Midwest | Southeast :: Arizona and New Mexico.
+? Which region has the Great Lakes on its edge? | Midwest | Southwest | Southeast | West :: Michigan and Illinois touch them.
+! Which mountains are in the West? | The Rockies | The Appalachians | The Alps | The Andes :: They run from Canada to New Mexico.
+! Florida is in which region? | Southeast | Northeast | West | Midwest :: It is warm and wet.
+! Which big river flows down the middle of the country? | Mississippi | Colorado | Hudson | Columbia :: It ends in the Gulf.
+#
+^ I can link jobs to resources.
+- People often work with what the land gives.
+- **Northeast**: finance, fishing, shipping, colleges. **Southeast**: cotton, oranges, peanuts, tourism, space launches. **Midwest**: **corn, soybeans, wheat**, dairy, cars. **Southwest**: oil, ranching, copper, solar. **West**: computers, movies, timber, fruit, fishing.
+- The **growing season** is how long it is warm enough for crops.
+> Why does the Midwest grow so much corn? => It has **flat land, rich soil, rain** and warm summers.
+~ growing season = the part of the year when crops can grow
+~ industry = all the businesses that make one kind of thing
+? Which region is called the nation's breadbasket? | Midwest | Northeast | Southwest | Southeast :: It grows much of our grain.
+? Why do oranges grow in Florida? | It has a long, warm growing season | It is cold | It has mountains | It is dry desert :: Frost kills them.
+! Which job fits the coast of Maine? | Lobster fishing | Corn farming | Oil drilling | Copper mining :: The cold sea has many.
+! Silicon Valley, in the West, is known for | computers | cotton | wheat | coal :: It is in California.
+! Which resource brought ranchers to Texas? | Grassland | Ice | Rain forest | Gold only :: Cattle need grass.
+#
+^ I can compare cities and rural areas.
+- **Urban** = city. **Suburban** = near a city. **Rural** = country.
+- About **8 in 10** Americans live in urban areas.
+- Cities grew near **water, railroads** and **jobs**: New York (harbor), Chicago (lake and trains), Pittsburgh (rivers and coal).
+- **Population density** is how many people live in each square mile.
+> Town A has 1,000 people in 10 square miles. What is its density? => 1,000 ÷ 10 = **100 people per square mile**.
+~ rural = in the country
+~ population density = how crowded a place is
+? Where would you find the highest density? | A city center | A ranch | A forest | A farm :: Many people, little land.
+? Why did many cities start next to rivers? | Trade and travel | Fun | Shade | It was a law :: Boats moved goods.
+!n 6000 people live in 3 square miles. How many people is that in each square mile? | 2000 | people | 0 :: 6000 ÷ 3 = 2000
+! Which is most likely in a rural area? | A grain silo | A subway | A skyscraper | A stadium :: It stores crops.
+! A place with houses and yards just outside a city is a | suburb | farm | desert | harbor :: Many people travel to the city to work.
+#
+^ I can compare regions and see how they need each other.
+- Use a **chart**: land, climate, jobs, food, history.
+- Regions **depend on** each other: Midwest corn goes everywhere, and cars, movies and oranges travel too. This is **interdependence**.
+- Each region has its own food and music: clam chowder, gumbo, barbecue, tacos; jazz began in New Orleans.
+- Native nations live in every region, and people have moved in from all over the world.
+> Ohio sells tires to California, and California sells lettuce to Ohio. What is this called? => **Interdependence**, through trade.
+~ interdependence = when places need each other
+? What is the best tool for comparing two regions? | A Venn diagram or chart | A clock | A scale | A poem :: You see likes and differences.
+? Where did jazz begin? | New Orleans | Denver | Boston | Seattle :: In the Southeast.
+! How are the Southwest and Southeast alike? | Both are warm | Both are deserts | Both are wet | Both have the Rockies :: But one is dry and one is wet.
+! Interdependence means places | need each other | hate each other | look the same | have one leader :: They trade.
+! A drought in the Midwest can raise food prices in New York because | they depend on Midwest crops | New York is dry | corn grows there | prices never change :: Less corn, higher cost.
+@g4 Exploration and first contact | Why ships crossed the ocean and what it did to the world.
+#
+^ I can explain why explorers sailed.
+. Turn on the routes layer. European kings wanted their own way to Asia's spices. | {"layers":{"routes":true}}
+- Reasons: **gold, glory** and **God** (spreading their religion). They also wanted **spices** and silk from Asia.
+- Land routes were long and costly, so they looked for a **sea route**.
+- New tools helped: the **compass**, the **astrolabe** (finds how far north or south you are), better maps, and the **caravel**, a fast ship.
+> Why were spices worth so much? => They made food taste better, were used in medicine, and came from **far away**.
+~ explorer = a person who travels to learn about places
+~ astrolabe = a tool for finding your place by the Sun or stars
+? What did Europeans want from Asia? | Spices | Snow | Corn | Potatoes :: Pepper was very costly.
+? What does a compass do? | Shows direction | Tells time | Measures depth | Predicts storms :: It points north.
+! Which was a reason to explore? | To get rich | To rest | To find penguins | To avoid the sea :: Gold and trade.
+! What was a caravel? | A fast ship | A camel train | A map | A coin :: It could sail into the wind.
+! Why look for a sea route? | Land routes were slow and costly | Ships were new toys | Roads were wet | They hated walking :: They paid many traders along the way.
+#
+^ I can follow the routes.
+. Find the ship route around Africa to Calicut, in India. | {"layers":{"routes":true}}
+- **Vasco da Gama** (Portugal, 1498): around **Africa** to India.
+- **Christopher Columbus** (sailing for Spain, **1492**): west across the Atlantic to the **Caribbean**. He thought he had reached Asia. People already lived there.
+- **Ferdinand Magellan's** crew (1519–1522): first **around the world**. He died on the way.
+- **John Cabot** and **Jacques Cartier**: North America for England and France.
+- **Vikings** came to Canada about 500 years before Columbus.
+> Why is "Columbus discovered America" not right? => **Millions of people** already lived there, and Vikings had come too.
+~ route = the path someone travels
+~ expedition = a journey with a goal
+? Who sailed around Africa to India? | Vasco da Gama | Columbus | Cartier | Cabot :: He was Portuguese.
+? Where did Columbus land in 1492? | The Caribbean | India | New York | Brazil :: In the islands now called the Bahamas.
+! Whose crew first sailed all around the world? | Magellan's | Cabot's | Columbus's | Da Gama's :: Only one ship made it back.
+! For which country did Columbus sail? | Spain | England | France | Portugal :: The queen and king paid.
+!n Magellan's crew left in 1519 and returned in 1522. How many years? | 3 | years | 0 :: 1522 − 1519 = 3
+#
+^ I can describe the effects on Native peoples.
+. Turn on the empire layer and think about how fast news, goods and germs can travel. | {"layers":{"routes":true}}
+- Europeans brought **diseases** such as **smallpox**. Native peoples had never met them, so their bodies had no defense. In many places, most people died.
+- Spanish **conquistadors** defeated the **Aztec** (Cortés, 1521) and **Inca** (Pizarro, 1530s) empires.
+- Many Native people were forced to work, lost land, and were told to give up their beliefs.
+- They also **resisted**, traded, taught newcomers, and kept their cultures.
+> Why did so many die, even where there was no war? => **Disease** spread from person to person, often ahead of the Europeans.
+~ conquistador = a Spanish soldier who took over lands
+~ immunity = the body's defense against a disease
+? What killed the most Native people? | Disease | Cold | Swords | Hunger :: Smallpox was the worst.
+? Who defeated the Aztec Empire? | Cortés | Columbus | Cabot | Da Gama :: With many Native allies who were enemies of the Aztec.
+! Why were Native peoples hit so hard by smallpox? | They had no immunity | They had no homes | It was winter | They ate it :: They had never met it.
+! Who led the conquest of the Inca? | Pizarro | Magellan | Cartier | Cortés :: In what is now Peru.
+! Which shows that Native peoples resisted? | They fought back and kept their traditions | They all left | They forgot everything | They sailed to Spain to rule :: Many cultures live on today.
+#
+^ I can explain the exchange of goods.
+. Follow the lines between lands. After 1492, plants, animals and people crossed the Atlantic. | {"layers":{"routes":true}}
+- The **Columbian Exchange** moved plants, animals, people, ideas and germs both ways.
+- **From the Americas**: corn, potatoes, tomatoes, chocolate, beans, peanuts, turkeys.
+- **To the Americas**: horses, cows, pigs, wheat, rice, sugar, coffee, and disease.
+- **Enslaved Africans** were forced across the ocean, in great numbers.
+- Potatoes and corn helped feed Europe, Africa and Asia. **Horses** changed life on the Plains.
+> Could an Italian cook in 1400 make tomato sauce? => **No.** Tomatoes came from the **Americas**.
+~ Columbian Exchange = the movement of plants, animals, people and germs after 1492
+? Which came from the Americas? | Potatoes | Wheat | Horses | Rice :: They were first grown in the Andes.
+? Which came to the Americas from Europe? | Horses | Corn | Tomatoes | Turkeys :: The Spanish brought them.
+! How did horses change Plains life? | People could hunt buffalo and travel faster | They ate all the corn | They were kept as food only | They did not :: It changed everything.
+! What was the cruelest part of the exchange? | Enslaving people | Trading beans | Eating potatoes | Growing coffee :: Millions of Africans were taken.
+! Which new foods helped Europe's population grow? | Potatoes and corn | Coffee and tea | Sugar and salt | Wheat and rye :: They give a lot of food from little land.
+@g4 Ancient Egypt | Life along the river that made a kingdom.
+#
+^ I can explain why the Nile mattered.
+- Egypt is mostly **desert**. The **Nile**, about 4,130 miles long, made life possible.
+- It **flooded** each summer and left rich, dark **soil** called **silt**.
+- People grew wheat, barley and flax (for linen), and dug **canals** to water fields. This is **irrigation**.
+- The river was a road for boats too. It flows **north** to the Mediterranean Sea.
+> Why were Egyptians glad when the Nile flooded? => The flood left **silt**, which made crops grow well.
+~ silt = fine, rich soil left by a river
+~ irrigation = bringing water to crops
+? What did the flood leave behind? | Rich soil | Gold | Ice | Sand only :: It fed the crops.
+? Which way does the Nile flow? | North | South | East | It does not :: To the Mediterranean.
+! Without the Nile, Egypt would have been | mostly empty desert | a forest | an island | a snowy land :: There is almost no rain.
+! What is irrigation? | Bringing water to fields | Building tombs | Sailing | Trading cloth :: They used canals.
+! Which was made from flax? | Linen cloth | Bread | Bricks | Boats :: They wore it.
+#
+^ I can describe pharaohs and pyramids.
+- A **pharaoh** was a king or queen, seen as a god on Earth.
+- **Pyramids** were tombs. The **Great Pyramid** of Khufu, at Giza, was built about 2560 BCE from more than 2 million blocks.
+- Most builders were paid Egyptian **workers**, not enslaved people.
+- Famous rulers: **Hatshepsut** (a woman who grew trade), **Tutankhamun** (his tomb was found in 1922), **Ramses II, Cleopatra**.
+- **Mummies** were bodies dried and wrapped for the life after death.
+> Why put food and gold in a tomb? => Egyptians believed people would **need them in the next life**.
+~ pharaoh = a ruler of ancient Egypt
+~ tomb = a place where a dead person is laid
+~ mummy = a body kept from rotting
+? What were pyramids for? | Tombs | Schools | Markets | Farms :: Pharaohs were buried there.
+? Who was Hatshepsut? | A woman pharaoh | A god of the river | A builder of ships only | A Roman :: She ruled for about 20 years.
+! Why did they make mummies? | For life after death | To scare people | For museums | To save cloth :: The body had to last.
+! Whose tomb was found almost whole in 1922? | Tutankhamun's | Khufu's | Caesar's | Cleopatra's :: It was full of treasure.
+! What is the Great Pyramid made of? | Stone blocks | Wood | Glass | Mud and grass only :: More than two million.
+#
+^ I can explain their writing and gods.
+- **Hieroglyphics** were picture signs for sounds and ideas. Trained **scribes** wrote them on stone and on **papyrus**, a paper made from reeds.
+- The **Rosetta Stone** had the same text in three kinds of writing. It helped people read hieroglyphics again in the 1820s.
+- Gods: **Ra** (Sun), **Osiris** (the dead), **Isis** (his wife, magic), **Anubis** (jackal head, mummies), **Horus** (falcon).
+- They made a calendar of **365 days**.
+> Why was the Rosetta Stone so useful? => One of its scripts was **Greek**, which scholars could already read.
+~ hieroglyphics = Egyptian picture writing
+~ scribe = a person whose job is to write
+~ papyrus = paper made from reeds
+? What did Egyptians write on? | Papyrus | Plastic | Silk | Clay phones :: It gives us the word paper.
+? Who was the Sun god? | Ra | Anubis | Zeus | Isis :: They believed he crossed the sky by boat.
+! Who could read and write in Egypt? | Mostly scribes | Everyone | No one | Only children :: It took years to learn.
+! Which object unlocked hieroglyphics? | The Rosetta Stone | The Sphinx | A mummy | A pyramid :: Same words, three scripts.
+! Which god had the head of a jackal? | Anubis | Ra | Osiris | Horus :: He watched over mummies.
+#
+^ I can describe daily life.
+- Society was like a **pyramid**: pharaoh, then priests and nobles, then scribes and soldiers, then craftspeople, then farmers, with enslaved people at the bottom.
+- Homes were **mud brick**. People ate **bread, onions, fish** and drank beer.
+- Women could **own land** and run a business, which was rare in the ancient world.
+- Children had toys and pets. **Cats** were honored.
+- They made perfume, makeup, board games and medicine.
+> Where would a farmer be in the social pyramid? => Near the **bottom**, with most of the people.
+~ society = people who live together with shared ways
+~ noble = a person of high rank
+? What were most homes made of? | Mud brick | Marble | Ice | Steel :: It was easy to find and cool.
+? Which animal was honored? | Cat | Penguin | Bear | Turkey :: Cats killed mice and snakes.
+! Who was at the top of society? | The pharaoh | Scribes | Farmers | Soldiers :: Seen as a god.
+! What right did Egyptian women have? | To own land | None at all | To vote for president | To fly :: It was unusual then.
+! What did most Egyptians do for work? | Farm | Rule | Write | Trade gold :: They fed everyone.
+@g4 Colonies and settlement | How newcomers built colonies, and who paid the price.
+#
+^ I can explain why people settled.
+- A **colony** is land ruled by a faraway country.
+- **Spain** came for gold and to spread its religion: **St. Augustine**, Florida, 1565. **France** came for **furs**: Quebec, 1608. **England**: **Jamestown**, Virginia, 1607, for riches; **Plymouth**, 1620, for **religious freedom**.
+- Others came for land, for work, or because they had no choice.
+- The **Pilgrims** signed the **Mayflower Compact**, a promise to make fair laws together.
+> Why did the Pilgrims leave England? => They wanted to **worship in their own way**.
+~ colony = land ruled by a country far away
+~ settler = a person who moves to a new place to live
+? What was the first lasting English settlement? | Jamestown | Plymouth | Quebec | Boston :: In 1607.
+? What did the French trade for? | Furs | Tea | Silk | Coal :: Beaver hats were in style.
+! What was the Mayflower Compact? | An agreement to make laws together | A ship's map | A menu | A peace treaty with Spain :: It was an early step toward self-rule.
+! Which is the oldest European-built city still lived in, in the mainland U.S.? | St. Augustine | Jamestown | New York | Plymouth :: Founded by Spain in 1565.
+!n Jamestown began in 1607 and Plymouth in 1620. How many years apart? | 13 | years | 0 :: 1620 − 1607 = 13
+#
+^ I can describe life in a colony.
+- **New England**: rocky soil, small farms, fishing, ships, town meetings. **Middle**: wheat, many religions and peoples. **Southern**: warm; **tobacco, rice** and indigo on big **plantations**.
+- By 1733 there were **13** English colonies.
+- Families made their own cloth, candles and soap. Children worked. Many learned a trade as an **apprentice**.
+- In the first winters, many died. At Jamestown the winter of 1609–10 was called the **Starving Time**.
+> Why did New England have more ships than big farms? => The soil was **rocky**, but there were **forests and harbors**.
+~ plantation = a large farm that grows one main crop to sell
+~ apprentice = a person who learns a job by working for an expert
+? Which crop made Virginia rich? | Tobacco | Bananas | Rice only | Corn :: It was sold to England.
+? Why were the Middle Colonies called the bread colonies? | They grew a lot of wheat | They had ovens | They ate only bread | They sold jam :: Pennsylvania and New York.
+! How many English colonies were there by 1733? | 13 | 50 | 7 | 20 :: Georgia was the last.
+! An apprentice | learned a trade | ruled a colony | sailed alone | owned a plantation :: Like a printer or a blacksmith.
+! Which region had town meetings? | New England | Southern | The Southwest | The West :: Men met to vote on local matters.
+#
+^ I can tell the truth about slavery.
+- In **1619**, about 20 captured Africans were brought to Virginia. Over time laws made slavery **last for life** and pass to children.
+- On the **Middle Passage**, people were chained in crowded ships. Many died.
+- Enslaved people grew the crops that made others rich. They were not paid, could be **sold**, and families were split up.
+- They **resisted**: by running away, working slowly, learning to read in secret, keeping their music, faith and stories, and rebelling.
+- Slavery existed in **all 13** colonies, with most in the South.
+> How is an enslaved person different from a servant who signed up to work for 7 years? => The servant would be **free one day**. The enslaved person was **held for life**.
+~ enslaved = forced to work and treated as property
+~ Middle Passage = the terrible trip across the Atlantic from Africa
+? What was the Middle Passage? | The voyage of captured Africans | A mountain road | A river | A law :: It took weeks or months.
+? Where did slavery exist in the colonies? | In all of them | Only in Georgia | Nowhere | Only on ships :: Most were in the South.
+! Which is a way enslaved people resisted? | Keeping their own songs and faith | Buying plantations | Voting | Moving to England :: It kept hope and culture alive.
+! Why did planters want enslaved workers? | To make money without paying them | To learn farming songs | It was a kindness | To give them land :: It was cruel and done for profit.
+! In what year were the first Africans brought to Virginia? | 1619 | 1492 | 1776 | 1865 :: To the Jamestown colony.
+#
+^ I can explain trade and life with Native peoples.
+- Colonies sold **raw materials** (tobacco, fish, furs, wood) to England and bought **finished goods** (tools, cloth, tea).
+- The **triangular trade** linked Europe, Africa and the Americas.
+- Native peoples helped at first: **Tisquantum (Squanto)** showed the Pilgrims how to plant corn. The Wampanoag shared a harvest feast in 1621.
+- But settlers took more and more land, and **wars** followed. By 1700 many coastal nations had lost most of their people and land.
+> Why did England want colonies? => For **raw materials**, and as a place to **sell its goods**.
+~ raw material = something natural that is used to make goods
+~ triangular trade = trade between Europe, Africa and the Americas
+? Which is a raw material? | Wood | A chair | A shirt | A nail :: It is used to make things.
+? Who taught the Pilgrims to plant corn? | Tisquantum | Columbus | A French trader | King James :: He spoke English.
+! What did colonists buy from England? | Tools and cloth | Tobacco | Furs | Corn :: Finished goods.
+! What was the main cause of wars between settlers and Native nations? | Land | Weather | Music | Ships :: Settlers kept moving in.
+! Which three places did the triangular trade connect? | Europe, Africa, the Americas | Asia, Africa, Australia | Spain, France, England | Boston, New York, Virginia :: Goods and enslaved people crossed.
+@g4 How government works | Who makes the rules and how they share power.
+#
+^ I can name the three branches.
+- The **Constitution**, written in **1787**, is the plan for the U.S. government.
+- **Legislative** (Congress: Senate + House): **makes** laws. **Executive** (president): **carries out** laws. **Judicial** (Supreme Court): **decides** what laws mean.
+- Each can stop the others. These are **checks and balances**: the president can **veto** a bill, and courts can throw out a law that breaks the Constitution.
+> Why split power in three? => So **no one person or group gets too much**.
+~ branch = one of the three parts of government
+~ veto = say no to a bill
+? Which branch makes laws? | Legislative | Executive | Judicial | The army :: Congress.
+? Who leads the executive branch? | The president | A judge | A senator | The mayor :: The president carries out laws.
+! What does the Supreme Court do? | Decides if laws follow the Constitution | Writes laws | Leads the army | Collects taxes :: It has nine judges.
+! When the president vetoes a bill, this is | a check on Congress | a new law | a tax | an election :: Congress can vote again.
+! What are the two parts of Congress? | Senate and House of Representatives | President and court | State and city | Army and navy :: Both must pass a bill.
+#
+^ I can sort federal, state and local.
+- **Federal** (whole nation): money, army, mail, treaties. Leader: **president**.
+- **State**: schools, driver's licenses, state roads. Leader: **governor**.
+- **Local**: parks, police, trash, libraries. Leader: **mayor**.
+- Some powers are **shared**: taxes, courts, roads.
+> Who gives out driver's licenses? => The **state**.
+~ federal = of the whole nation
+~ governor = the leader of a state
+? Which level prints money? | Federal | State | Local | School :: Money is the same in every state.
+? Who leads a state? | Governor | Mayor | President | King :: Each state elects one.
+! Who picks up the trash? | Local government | The Supreme Court | The army | Congress :: It is a town service.
+! Which power do all levels share? | Collecting taxes | Making treaties | Printing money | Declaring war :: Each needs money to work.
+! Two states cannot agree on a river. Which court level can decide? | Federal | A traffic court | City council | A school board :: It is between states.
+#
+^ I can explain our rights.
+- The first ten **amendments** (changes) to the Constitution are the **Bill of Rights** (1791).
+- The **First** protects **religion, speech, press, assembly** (meeting) and **petition** (asking for change).
+- Others give a fair **trial**, a lawyer, and safety from unfair searches.
+- Later amendments ended slavery (**13th**) and gave women the vote (**19th**, 1920).
+- Rights have **limits**: you may not hurt others or tell harmful lies about them.
+> A group marches in peace to ask for a new law. Which rights? => **Assembly, speech and petition.**
+~ amendment = a change to the Constitution
+~ Bill of Rights = the first ten amendments
+? What is the Bill of Rights? | The first ten amendments | A list of prices | The whole Constitution | A song :: It protects people.
+? Freedom of the press means | newspapers can report the news | you may push people | free papers for all | no homework :: The government may not stop them.
+! Which amendment ended slavery? | 13th | 1st | 19th | 5th :: In 1865.
+! Which is protected by the First Amendment? | Choosing your religion | Driving fast | Taking a bike | Hitting someone :: Religion, speech, press, assembly, petition.
+! What did the 19th Amendment do? | Gave women the vote | Ended slavery | Set the voting age at 18 | Made parks :: In 1920.
+#
+^ I can explain how a bill becomes a law.
+- 1 Someone has an **idea**. 2 A member of Congress writes a **bill**. 3 A small **committee** studies it. 4 The **House votes**. 5 The **Senate votes**. 6 The **president signs** it. Now it is a **law**.
+- If the president **vetoes** it, Congress can still pass it with **two thirds** of both houses.
+- Most bills never become laws.
+- You can write to your representative with an idea!
+> The House and Senate pass a bill. What next? => It goes to the **president** to sign or veto.
+~ bill = an idea for a law
+~ committee = a small group that studies something
+? What is a bill? | An idea for a law | A law | A veto | A vote :: It becomes a law only if it passes.
+? Who must vote for a bill first? | Congress | The Supreme Court | The mayor | The army :: Both houses.
+! Put in order: 1 president signs, 2 Senate votes, 3 bill is written. | 3, 2, 1 | 1, 2, 3 | 2, 3, 1 | 3, 1, 2 :: Write, vote, sign.
+! How can a bill become law after a veto? | Two thirds of both houses vote yes | The mayor signs | It cannot | The judge says so :: This is called an override.
+! What does a committee do? | Studies the bill and may change it | Signs it | Breaks it | Sings it :: Then sends it on or stops it.
+@g4 Latitude, longitude and scale | Find any place on Earth with two numbers.
+#
+^ I can name the lines on a globe.
+. Turn on the lines. Find the ones that go around like belts and the ones that go pole to pole. | {"layers":{"lines":true}}
+- **Latitude** lines run **east–west** and tell how far **north or south** you are. The **equator** is 0°. The poles are 90°.
+- **Longitude** lines run **from pole to pole** and tell how far **east or west**. The **prime meridian** (through Greenwich, England) is 0°. They go up to 180°.
+- Trick: **lat**itude is flat like a **lad**der's rungs. **Long**itude lines are all **long**.
+> What are the two zero lines? => The **equator** (latitude) and the **prime meridian** (longitude).
+~ latitude = how far north or south of the equator
+~ longitude = how far east or west of the prime meridian
+~ equator = the line at 0° latitude
+? What is the latitude of the equator? | 0° | 90° | 180° | 45° :: It is the starting line.
+? Which lines go from pole to pole? | Longitude | Latitude | The equator | Borders :: They are also called meridians.
+! What is the latitude of the North Pole? | 90° N | 0° | 180° N | 45° N :: As far north as you can go.
+! The prime meridian splits Earth into | east and west | north and south | land and sea | day and night always :: The equator splits north and south.
+! What is the biggest number for longitude? | 180° | 90° | 360° | 100° :: East and west meet there.
+#
+^ I can find a place by its coordinates.
+. Find where the equator meets the Atlantic, near Africa. That is close to 0°, 0°. | {"layers":{"lines":true}}
+- **Coordinates** give latitude first, then longitude: **40° N, 74° W** is close to New York City.
+- **N** or **S** of the equator. **E** or **W** of the prime meridian.
+- To find a place: go up or down to the latitude, then left or right to the longitude. Where they cross is your place.
+- **GPS** uses satellites to tell you these numbers.
+> 30° N, 31° E: which half of the world? => **North** of the equator and **east** of Greenwich. It is near Cairo, Egypt.
+~ coordinates = a pair of numbers that gives a place
+~ GPS = a system that finds your place with satellites
+? In 35° S, 149° E, which number is the latitude? | 35° S | 149° E | Both | Neither :: Latitude comes first and is N or S.
+? Which is near Denver, Colorado? | 40° N, 105° W | 40° S, 105° W | 40° N, 105° E | 105° N, 40° W :: The U.S. is north and west.
+! A ship is at 0°, 30° W. It is on | the equator | the North Pole | the prime meridian | land in China :: Latitude 0°.
+! Australia is | south and east | north and west | north and east | south and west :: Its coordinates have S and E.
+!n A plane flies from 10° N to 35° N. How many degrees north did it go? | 25 | ° | 0 :: 35 − 10 = 25
+#
+^ I can use a map scale.
+. Look at how wide the Pacific is on this globe. A scale turns that into miles. | {"layers":{"lines":true}}
+- A **scale** shows what a distance on the map means in real life: *1 inch = 50 miles*.
+- Measure with a ruler or a strip of paper, then **multiply**.
+- **Large-scale** maps show a small place with lots of detail (a town). **Small-scale** maps show a big area with less (a country).
+- For curved roads, use a piece of string.
+> 1 cm = 20 km. Two towns are 4 cm apart. How far is it? => 4 × 20 = **80 km**.
+~ scale = the link between map distance and real distance
+?n 1 inch = 50 miles. How many miles is 3 inches? | 150 | mi | 0 :: 3 × 50 = 150
+? Which map shows the most detail of your street? | A town map | A map of the U.S. | A world map | A globe :: It covers a small area.
+!n 1 cm = 5 km. A road is 35 km long. How many centimeters is it on the map? | 7 | cm | 0 :: 35 ÷ 5 = 7
+!n 1 inch = 100 miles. Cities are 2.5 inches apart. How many miles? | 250 | mi | 0 :: 2.5 × 100 = 250
+! How do you measure a winding river on a map? | Lay a string along it | Use one straight line | Guess | Count the letters :: Then measure the string.
+#
+^ I can choose the right kind of map.
+. A globe has the right shapes and sizes. Flat maps must stretch something. | {"layers":{"lines":true}}
+- **Political**: borders, cities. **Physical**: mountains, rivers. **Climate**: weather zones. **Population**: where people live. **Resource**: coal, crops. **Historical**: the past. **Road**: how to get there.
+- Every map has a **title, key, scale** and **compass rose**.
+- A flat map stretches some places. On many wall maps, **Greenland** looks as big as Africa, but Africa is about **14 times** larger.
+> Which map would show if a place gets much rain? => A **climate** map.
+~ political map = a map of borders and cities
+~ physical map = a map of land and water
+? Which map shows borders of countries? | Political | Physical | Climate | Resource :: It also shows capitals.
+? Which map helps you find the Rocky Mountains? | Physical | Population | Road | Political :: It shows landforms.
+! Which map would a store owner use to find where many people live? | Population | Physical | Climate | Historical :: More people, more buyers.
+! Why does Greenland look huge on some maps? | Flat maps stretch places near the poles | It is bigger than Africa | It is a mistake in the name | Ice grows :: A globe shows the real size.
+! What tells you what a map is about? | Its title | Its scale | Its paper | Its edge :: Read it first.
+@g4 Color theory | Pick colors on purpose.
+#
+^ I can use warm and cool colors.
+- **Primary**: red, yellow, blue. **Secondary**: orange, green, purple. **Tertiary** (one primary + the secondary next to it): blue-green, red-orange.
+- The **color wheel** puts them in a circle.
+- **Warm** (red, orange, yellow) seem to come **forward**. **Cool** (blue, green, purple) seem to move **back**.
+> You want hills to look far away. Which colors? => **Cool, pale** ones, such as light blue.
+~ color wheel = a circle that shows how colors are related
+~ tertiary color = a mix of a primary and the secondary next to it
+? Which is a warm color? | Orange | Blue | Green | Purple :: Think of fire.
+? Yellow + green makes | yellow-green | red | purple | brown :: It is a tertiary color.
+! Which colors seem to come toward you? | Warm | Cool | Gray | None :: They look closer.
+! Which is a secondary color? | Purple | Blue | Yellow | Red-orange :: Red and blue.
+! A painting of a cold night would mostly use | cool colors | warm colors | only red | neon yellow :: Blues and purples feel cold.
+#
+^ I can use complementary colors.
+- **Complementary** colors sit **across** from each other on the wheel: red–green, blue–orange, yellow–purple.
+- Side by side they look **brighter** and stand out.
+- **Mixed** together they make **brown** or gray.
+- **Analogous** colors sit **next to** each other: blue, blue-green, green. They look calm together.
+> What is the complement of blue? => Across the wheel: **orange**.
+~ complementary = opposite on the color wheel
+~ analogous = next to each other on the color wheel
+? What is the complement of red? | Green | Pink | Orange | Purple :: Across the wheel.
+? Which set is analogous? | Yellow, yellow-orange, orange | Red, green | Blue, orange | Purple, yellow :: Neighbors.
+! You want a poster title to pop on a purple page. Use | yellow | blue | dark purple | black :: It is the complement.
+! Mixing two complements gives | brown | white | a brighter color | pink :: They dull each other.
+! A calm lake painting might use colors that are | analogous | complementary | all neon | random :: Neighbors blend gently.
+#
+^ I can mix tints and shades.
+- **Tint** = color + **white**. **Shade** = color + **black**. **Tone** = color + **gray**.
+- **Value** is how light or dark a color is.
+- For a tint, start with **white** and add a little color. For a shade, add black a **tiny** drop at a time.
+- A **monochromatic** picture uses one color in many tints and shades.
+> How do you make a scale of five blues? => Blue in the middle, **more white** on one side, **more black** on the other.
+~ tint = a color with white added
+~ shade = a color with black added
+~ monochromatic = using one color only
+? Red + white = | a tint, pink | a shade | a tone | orange :: White makes a tint.
+? What does *value* mean in color? | How light or dark it is | Its price | Its name | Its size :: From white to black.
+! Navy is a | shade of blue | tint of blue | tint of red | primary color :: It is dark blue.
+! A picture in only light and dark greens is | monochromatic | complementary | warm | analogous with red :: mono means one.
+! Why add black a tiny bit at a time? | It is very strong | It is costly | It dries fast | It is a tint :: A drop goes a long way.
+#
+^ I can set a mood with color.
+- Color gives **feeling**. Yellow can be cheerful, blue calm or sad, red strong or angry, green fresh.
+- **Bright** colors feel lively. **Dull** ones feel quiet.
+- Meanings change with **culture**: in the U.S. white is often for weddings, while in parts of Asia it is for funerals; red is lucky in China.
+- **Picasso** painted sad scenes in blue in his *Blue Period*.
+> Your poster is for a scary story. Which colors? => **Dark shades**, with one sharp color such as red or sickly green.
+~ mood = the feeling a picture gives
+? Which colors feel lively? | Bright ones | Gray ones | Dark ones | Faded ones :: They catch the eye.
+? What does red often mean in China? | Good luck | Sadness | Stop only | Cold :: It is used at New Year.
+! What feeling did Picasso's Blue Period show? | Sadness | Joy | Anger | Hunger only :: The people look cold and lonely.
+! Do colors mean the same thing everywhere? | No, it depends on culture | Yes | Only blue | Only in art :: White is one example.
+! Which would suit a birthday card for a small child? | Bright yellow and red | Dark gray | Brown and black | Pale gray :: Cheerful and lively.
+@g4 Melody and harmony | How tunes move and how notes fit together.
+#
+^ I can build a scale.
+- A **scale** is a set of notes going up or down in steps. **C major**: C D E F G A B C.
+- Sing it as **do re mi fa sol la ti do**.
+- Steps of a major scale: **whole, whole, half, whole, whole, whole, half**. On a piano, a half step is to the very next key.
+- **Major** often sounds bright. **Minor** often sounds sad or serious.
+- A **pentatonic** scale has 5 notes. It is used all over the world.
+> Which notes in C major are only a half step apart? => **E–F** and **B–C**. There is no black key between them.
+~ scale = notes in order going up or down
+~ half step = the distance to the very next key
+? How many different letter names are in a major scale? | 7 | 5 | 8 | 12 :: The eighth note is do again.
+? A pentatonic scale has how many notes? | 5 | 7 | 8 | 12 :: penta means five.
+! Which scale often sounds sad? | Minor | Major | Loud | Fast :: Major often sounds happy.
+! What comes after *fa*? | sol | mi | ti | do :: do re mi fa sol.
+! Where is there no black key on a piano? | Between E and F | Between C and D | Between F and G | Between A and B :: They are a half step apart.
+#
+^ I can describe a melody.
+- A **melody** is the tune, the part you hum.
+- It moves by **step** (next note), **skip** or **leap** (jumps), or **repeats**.
+- Its shape is called its **contour**: it rises, falls or curves.
+- Melodies come in **phrases**, like sentences. You breathe between them.
+- *Do* (the **home note**) feels like the end.
+> *Twinkle, Twinkle* starts C C G G. How does it move? => It **repeats**, then makes a **leap** up.
+~ melody = the main tune
+~ phrase = a musical sentence
+? Moving from C to D is a | step | leap | rest | chord :: It is the next note.
+? Which part of a song do you hum? | The melody | The beat | The rest | The clef :: It is the tune.
+! A melody that ends on the home note feels | finished | scary | loud | broken :: It has come home.
+! C to high C is a | leap | step | repeat | rest :: It is a big jump, an octave.
+! A musical phrase is like a | sentence | letter | book | page number :: It is one complete thought.
+#
+^ I can hear chords.
+- A **chord** is three or more notes at once. A **triad** has 3: 1, 3 and 5 of the scale. C major = **C E G**.
+- **Major** chord: bright. **Minor** chord: darker (lower the middle note by a half step).
+- Many songs use only **I, IV** and **V**. In C: C, F, G.
+- **Harmony** is notes that go with the melody.
+> Build a triad on F using white keys. => Skip one each time: **F A C**.
+~ chord = three or more notes played together
+~ triad = a chord of three notes
+? Which notes make a C major chord? | C E G | C D E | C F B | A B C :: Skip a note each time.
+? How many notes are in a triad? | 3 | 2 | 4 | 5 :: tri means three.
+! Which triad starts on G, using white keys? | G B D | G A B | G C E | G B F :: G, skip A, B, skip C, D.
+! What makes a chord minor? | A lower middle note | A louder sound | A longer note | A drum :: By just a half step.
+! In the key of C, which three chords are used the most? | C, F, G | A, B, C | D, E, F | B, D, F :: They are I, IV and V.
+#
+^ I can enjoy music from many cultures.
+- **India**: *sitar* and *tabla* drums; tunes built on *ragas*. **West Africa**: layered drum rhythms, *call and response*, the *kora* harp. **Mexico**: *mariachi* with trumpets and violins. **China**: the *erhu*, pentatonic tunes. **Ireland**: fiddle and tin whistle. **Indonesia**: *gamelan* gongs. **United States**: blues, jazz, bluegrass, hip-hop.
+- Many styles **mix**. Blues and jazz grew from African American music.
+- Listen for **instruments, rhythm, scale** and **what it is for** (dance, work, worship).
+> A leader sings a line and the group answers. What is this called? => **Call and response**, common in West African and African American music.
+~ call and response = one sings and others answer
+? Which instrument comes from India? | Sitar | Banjo | Bagpipe | Trumpet :: It has long strings.
+? What is a gamelan? | A group of gongs and drums | A flute | A dance shoe | A song about games :: From Indonesia.
+! Mariachi music comes from | Mexico | China | Ireland | Ghana :: Trumpets, violins and guitars.
+! Which music began in African American communities? | Jazz | Mariachi | Gamelan | Irish jigs :: So did the blues and hip-hop.
+! What is a good thing to listen for in new music? | Instruments and rhythm | The price | The singer's hat | How many people like it :: They show the style.
+@g4 Digestive system | A trip through your body with a sandwich.
+#
+^ I can follow food from mouth to stomach.
+- **Digestion** breaks food into pieces small enough for your blood to carry.
+- **Mouth**: teeth crush, and **saliva** starts to break down starch. **Esophagus**: a tube that squeezes food down. **Stomach**: a bag of muscle that mixes food with **acid** for 2 to 4 hours or more.
+- **Mechanical** digestion is crushing. **Chemical** digestion uses juices.
+> Chew a cracker for a minute. It tastes sweet. Why? => **Saliva** changes starch into sugar.
+~ saliva = spit; it starts digestion
+~ esophagus = the tube from mouth to stomach
+? Where does digestion begin? | Mouth | Stomach | Intestine | Esophagus :: Teeth and saliva.
+? What does the stomach use to break down food? | Acid | Air | Teeth | Bones :: And strong muscles.
+! Chewing is an example of | mechanical digestion | chemical digestion | breathing | absorbing :: It crushes food.
+! Can you swallow upside down? | Yes, muscles push the food | No, it needs gravity | Only water | Only at night :: The esophagus squeezes.
+! Which order is right? | Mouth, esophagus, stomach | Stomach, mouth, esophagus | Esophagus, mouth, stomach | Mouth, stomach, esophagus :: Top to bottom.
+#
+^ I can explain what the intestines do.
+- **Small intestine**: about **20 feet** long, but narrow. Food is finished off here, and nutrients pass into the **blood** through tiny bumps called **villi**.
+- **Liver** makes **bile** to break up fat. The **gallbladder** stores it. The **pancreas** adds more juices.
+- **Large intestine**: wider and shorter, about 5 feet. It takes back **water**. What is left is waste, or **feces**.
+- The whole trip takes **1 to 3 days**.
+> Why does the small intestine have villi? => They give it **more surface**, so it can take in more food.
+~ villi = tiny bumps that take in nutrients
+~ bile = a juice that breaks up fat
+? Where do most nutrients enter the blood? | Small intestine | Mouth | Stomach | Large intestine :: Through the villi.
+? What does the large intestine take back? | Water | Bone | Air | Acid :: Without it you get diarrhea.
+! Which is longer? | Small intestine | Large intestine | Esophagus | Stomach :: Small means narrow, not short.
+! What organ makes bile? | Liver | Heart | Lung | Kidney :: It helps with fat.
+! What leaves the body at the end? | Waste | Vitamins | Blood | Bile only :: What could not be used.
+#
+^ I can tell what the body does with nutrients.
+- Blood carries nutrients to **every cell**.
+- **Carbohydrates** become **sugar (glucose)** for energy. **Protein** becomes building blocks for growth and repair. **Fat** is stored energy.
+- **Vitamins, minerals** and **water** keep it all working.
+- **Fiber** is not digested. It helps move things along.
+> After lunch you run a race. Where did the energy come from? => **Glucose** from your food, brought by your blood.
+~ glucose = a sugar that cells use for energy
+~ cell = the tiny building block of living things
+? What carries nutrients around? | Blood | Air | Nerves | Bones :: Pumped by the heart.
+? Protein is used mostly to | build and repair | cool you | see | make sounds :: Muscles are full of it.
+! Which nutrient is not digested but still helps? | Fiber | Sugar | Fat | Protein :: It keeps things moving.
+! What do cells use glucose for? | Energy | Color | Bones | Hearing :: It is their fuel.
+! Extra energy from food is stored as | fat | bone | water | hair :: The body saves it for later.
+#
+^ I can take care of my digestion.
+- Eat **fiber**: fruit, vegetables, beans, whole grains. Drink **water**.
+- **Chew** well and eat slowly. **Move** every day.
+- **Wash hands** and food. Cook meat fully. Germs cause food poisoning.
+- **Constipation**: hard to go. Try water and fiber. **Diarrhea**: too watery. Drink plenty.
+- Tell an adult if you have strong pain, or if it lasts.
+- Some people have **allergies** or cannot digest **lactose**, the sugar in milk.
+> Why should you not swim hard right after a big meal? => It is mostly about **comfort**: your body is busy digesting, and you may get a cramp.
+~ lactose = the sugar in milk
+? Which food has the most fiber? | Beans | Cheese | Candy | Ice cream :: Plants have fiber and dairy does not.
+? What helps with constipation? | Water and fiber | More candy | Lying down | Less water :: And moving around.
+! Why cook chicken all the way? | To kill germs | To make it blue | To add fiber | To cool it :: Raw chicken can carry bacteria.
+! Who should avoid regular milk? | Someone who cannot digest lactose | All children | Runners | No one ever :: It can cause pain and gas.
+! What is the best drink when you have diarrhea? | Water | Soda | Coffee | Nothing :: You lose a lot of water.
+@g4 Safety and first aid | Know what to do until help comes.
+#
+^ I can treat small cuts and burns.
+- **First aid** is the first help you give. Stay **calm** and get an adult.
+- **Cut**: wash your hands, **press** with a clean cloth until it stops, rinse, cover with a bandage.
+- **Small burn**: hold under **cool running water** for 10 to 20 minutes. **No ice, butter** or toothpaste.
+- **Nosebleed**: lean **forward** and pinch the soft part of the nose for 10 minutes.
+- **Never** touch another person's blood with bare hands.
+> Your friend has a nosebleed and tips their head back. What do you say? => **Lean forward.** Leaning back lets blood run down the throat.
+~ first aid = the first help given to a hurt person
+? What should you put on a small burn? | Cool water | Ice | Butter | Salt :: Ice can hurt the skin more.
+? What stops a cut from bleeding? | Pressing on it | Shaking it | Blowing on it | Running :: Use a clean cloth.
+! In a nosebleed you should lean | forward | back | on your side only | upside down :: And pinch.
+! Why wear gloves near blood? | Blood can carry germs | It is cold | It stains | It smells :: It protects both people.
+! What is the first thing to do when someone is hurt? | Stay calm and get help | Take a photo | Move them | Laugh :: Make sure you are safe too.
+#
+^ I can tell when to call for help.
+- Call **911** (or your local emergency number) when someone **cannot breathe, will not wake up, is bleeding a lot, has chest pain, or is in a fire or crash**.
+- Say: **what happened, where you are, who is hurt**. **Stay on the line.**
+- Do not move someone who may have hurt their **neck or back**.
+- **Choking**: if they can cough, let them cough. If they cannot breathe or talk, call and give **back blows and belly thrusts** if you have been trained.
+- Never call as a joke.
+> You call 911. What is the most important thing to say first? => **Where you are**, so help can find you.
+~ emergency = when someone needs help right now
+? Which is an emergency? | Someone will not wake up | A lost toy | A scraped knee | A bad grade :: Call at once.
+? When should you hang up on the 911 operator? | When they tell you to | Right away | After your name | When you feel shy :: They may need more facts.
+! A person fell from a tree and says their neck hurts. You should | keep them still | sit them up | help them walk | shake them :: Moving can cause more harm.
+! A friend is choking but coughing hard. You should | let them cough and watch | hit their head | give them bread | lay them down :: Coughing is the best way to clear it.
+! What do you tell the operator? | What, where and who | Your favorite color | A story | Nothing :: Speak slowly.
+#
+^ I can be safe with medicine.
+- **Medicine** helps when used the **right way**. Too much is a **poison**.
+- Only take it from a **trusted adult** or nurse. Never share it.
+- **Prescription** medicine is for one person only.
+- Some pills look like candy. **If you are not sure, do not eat it.**
+- **Poison Control** in the U.S.: **1-800-222-1222**.
+- Labels tell the **dose** (how much), **when** and **warnings**.
+> A friend offers you their pill for a headache. What do you do? => Say **no** and tell an adult. It was not meant for you.
+~ dose = the amount of medicine to take
+~ prescription = a doctor's order for medicine
+? Who should give you medicine? | A trusted adult | A friend | Anyone | You can choose :: They read the label.
+? Taking twice as much medicine will | be dangerous | work twice as well | taste better | do nothing :: More is not better.
+! What does the dose tell you? | How much to take | The price | The color | Who made it :: Follow it exactly.
+! Your little brother drank from a bottle under the sink. You should | tell an adult and call Poison Control | wait | give him candy | hide it :: Act fast.
+! Where should medicine be kept? | High up and locked | On the floor | In a toy box | In a lunch bag :: Away from small children.
+#
+^ I can be safe on bikes and in water.
+- **Bike**: helmet **flat on your head**, two fingers above the eyebrows, strap snug. Ride **with** traffic, on the right. Use **hand signals**. Stop at driveways. Wear bright clothes.
+- **Water**: swim with an **adult** and a buddy. Learn to swim. Feet first in new water. Wear a **life jacket** in boats.
+- **Rip current**: do not fight it. Swim **along** the shore, or float and wave.
+- If someone is drowning: **reach or throw, don't go**. Drowning is often **silent**.
+> A friend is in trouble in a pool. What do you do? => **Yell for help**, and **reach** with a pole or **throw** something that floats. Do not jump in.
+~ rip current = a strong flow of water away from the beach
+? Which side of the road do you ride on in the U.S.? | The right, with traffic | The left | The middle | Any side :: Bikes follow the same rules as cars.
+? What does a drowning person often look like? | Quiet, with head low | Shouting loudly | Waving happily | Laughing :: They cannot call out.
+! You are caught in a rip current. You should | swim along the shore | swim straight at the beach | dive down | panic :: Get out of the narrow flow first.
+! How should a helmet sit? | Flat and snug | Tipped back | Loose | Over your eyes :: It must cover your forehead.
+! *Reach or throw, don't go* means | do not jump in yourself | never help | throw the person | go for a walk :: A scared person can pull you under.
+@g4 Variables and conditions | Teach a program to remember and decide.
+#
+^ I can store a value in a variable.
+- A **variable** is a named box that holds a value: *score = 0*.
+- The value can **change**. The name stays the same.
+- **Set** gives a new value. **Change by** adds to it.
+- Use clear names: *lives*, not *x7*.
+- Variables can hold **numbers** or **text** (a **string**).
+> *set score to 5; change score by 3; change score by −1.* What is the score? => 5 + 3 − 1 = **7**.
+~ variable = a named place that stores a value
+~ string = text in a program
+?n *lives = 3. Change lives by −1. Change lives by 2.* What is *lives*? | 4 |  | 0 :: 3 − 1 + 2 = 4
+? Which is the best name for a variable that counts coins? | coins | thing | q | abc123 :: Anyone can understand it.
+!n *x = 4. x = x × 2. x = x + 1.* What is x? | 9 |  | 0 :: 4 × 2 + 1 = 9
+! *set score to 0* at the start of a game | resets the score | ends the game | adds 10 | saves it :: Each game starts fresh.
+! *name = "Ali"*. The value is | a string | a number | a loop | an event :: It is text.
+#
+^ I can use if and else.
+- **if** checks a **condition** that is **true** or **false**. **else** says what to do when it is false.
+- *if score > 10: say "You win!" else: say "Try again"*
+- Compare with **=, >, <**. Join with **and, or, not**.
+- **and**: both must be true. **or**: at least one.
+> Score is 10. *if score > 10 say "win" else say "keep going"*. => 10 is not more than 10: **"keep going"**.
+~ condition = something that is true or false
+~ else = what to do when the condition is false
+? *if raining, take umbrella, else wear hat.* It is sunny. You | wear a hat | take an umbrella | do both | do nothing :: The condition is false.
+? *age = 9.* Is *age > 8* true? | True | False | Maybe | It is an error :: 9 is more than 8.
+! When is *has key AND door is near* true? | Only when both are true | When one is true | Never | Always :: And needs both.
+! *temp = 50. if temp < 32: "ice" else: "water".* What shows? | water | ice | both | nothing :: 50 is not less than 32.
+! You can ride if you are 48 inches tall OR with an adult. Sam is 45 inches and with Dad. Can Sam ride? | Yes | No | Only alone | Only on rainy days :: One is enough with or.
+#
+^ I can make a quiz game.
+- Plan: **ask** → **wait** for the answer → **check** → **tell** right or wrong → **add** to the score → next.
+- *ask "What is 6 × 7?"; if answer = 42: change score by 1; say "Yes!" else say "Not yet"*
+- Set the score to 0 **before** the questions, not inside them.
+- At the end: *say score*.
+> A player gets 3 of 5 right, each worth 2 points. What is the score? => 3 × 2 = **6**.
+~ input = what the player types or clicks
+~ output = what the program shows or says
+? What should happen first in a quiz program? | Set the score to 0 | Show the final score | Say goodbye | Add a point :: Start clean.
+? The answer is checked with | an if block | a color | a sound | a backdrop :: Is it equal to the right answer?
+!n Each right answer is 5 points. Kim gets 4 right and 2 wrong. What is the score? | 20 | points | 0 :: 4 × 5 = 20
+! The score goes back to 0 after each question. What is the bug? | *Set score to 0* is inside the loop | The score is too small | The sound is off | The question is hard :: Move it to the start.
+! What is the *input* in a quiz game? | The player's answer | The score shown | The music | The title :: It comes from the player.
+#
+^ I can test my program.
+- Test **more than one** case: a right answer, a wrong answer, an **empty** answer, a strange one.
+- Test the **edges**: if the rule is *more than 10*, try 9, 10 and 11.
+- Write what you **expect**, then compare.
+- Ask a **friend** to play. They will do things you never thought of.
+> The rule: *if age >= 13, let in*. Which three ages should you test? => **12, 13, 14**.
+~ test case = one thing you try, with the result you expect
+? Which set tests *score > 5* best? | 4, 5, 6 | 1, 2, 3 | 100, 200, 300 | 5 only :: Try both sides and the edge.
+? Why let a friend test? | They try things you did not think of | To show off | They write the code | It is a rule :: New eyes find bugs.
+! You type *Paris* and it is right, but *paris* is wrong. What should you fix? | Let it accept small and capital letters | Change the city | Delete the question | Nothing :: A player might type either.
+! What do you do before you run a test? | Say what you expect | Turn off the screen | Change the code | Add sound :: Then you can tell if it passed.
+! A game works with right answers. Is it fully tested? | No, try wrong ones too | Yes | Yes, if it is short | It cannot be tested :: Both paths must work.
+@g4 Searching the web | Find good answers and give credit.
+#
+^ I can choose good search words.
+- Use **keywords**, the most important words: *why do cats purr* → **cats purr reason**.
+- Be **specific**: *volcano Hawaii 2018*, not *volcano*.
+- Put **"quotation marks"** around words that must stay together.
+- Use **−** to leave something out: *jaguar −car*.
+- Too many results? Add a word. Too few? Take one away or use another word.
+> You want the height of the Eiffel Tower. What do you type? => **Eiffel Tower height**
+~ keyword = an important word to search for
+~ search engine = a tool that finds web pages
+? Which search is best for how penguins stay warm? | penguins stay warm how | birds | please tell me about the nice penguins I saw | cold :: Short and exact.
+? What do quotation marks do in a search? | Keep the words together | Make it louder | Remove ads | Translate :: It looks for that exact phrase.
+! You search *mercury* and get cars, but want the planet. Add | planet | car | hot | the :: One more keyword.
+! *python −snake* gives | pages without the word snake | only snakes | nothing | math :: The minus sign leaves it out.
+! You get no results. What should you try? | Fewer or different words | More words | The same words again | Turning it off :: Your search was too narrow.
+#
+^ I can check a source.
+- Ask **Who** wrote it? **What** proof do they give? **When** was it made? **Why** was it made?
+- **Compare** with another source.
+- Watch for bad spelling, shocking titles and no author.
+- **AI chatbots** can sound sure and still be **wrong**. Check their facts too.
+- A **photo** can be changed or made by a computer.
+> A page says *Eating chocolate makes you a genius!* with no author. What do you do? => **Do not trust it.** Look for a reliable source.
+~ source = where information comes from
+? Which clue makes a page less reliable? | No author or date | Links to studies | A museum runs it | It was updated this year :: You cannot tell who said it.
+? What should you do with a surprising fact? | Check another source | Share it | Believe it | Delete it from the web :: Surprise is a sign to check.
+! An AI chatbot gives you a date for a battle. You should | check it in another source | copy it | trust it because it is a computer | argue with it :: It can make mistakes.
+! Why look at the date of a page? | Facts can go out of date | Old pages are pretty | To know the weather | You need not :: Science and news change.
+! Can a photo online be fake? | Yes | No | Only drawings | Only old ones :: They are easy to change.
+#
+^ I can tell ads from results.
+- The first results are often **ads**. Look for the small words **Sponsored** or **Ad**. Companies pay to be there.
+- **First** does not mean **best**.
+- Read the **title, address** and short text before you click.
+- Never type your **name, address** or **password** on a page you do not know.
+- Do not click *You won a prize!*
+> The top result says *Sponsored*. What does it mean? => Someone **paid** to put it there.
+~ sponsored = paid for by a company
+~ URL = the address of a web page
+? What does *Ad* next to a result mean? | A company paid for it | It is the best | It is for adults | It was added today :: It wants to sell you something.
+? Before you click, you should | read the address and text | click the biggest | close your eyes | click them all :: Know where you are going.
+! A box says *You are the 1,000,000th visitor! Click!* You should | close it | click it | type your address | tell friends to click :: It is a trick.
+! Is the first result always the best? | No | Yes | On Mondays | If it is long :: It may be an ad.
+! Which should you never type on a site you do not know? | Your password | A keyword | A topic | A question :: Keep it private.
+#
+^ I can give credit.
+- **Copyright** means the maker owns the work. You may need to ask before you use it.
+- Write down the **author, title, site** and **date**.
+- **Creative Commons** and **public domain** works can be shared. Check the rules.
+- Copying and saying it is yours is **plagiarism**. It is fine to use facts if you use your own words and say where you got them.
+- If AI helped you, say so and follow your school's rules.
+> You use a photo by Kim Park. What do you write under it? => ***Photo: Kim Park***, and where you found it.
+~ copyright = the right of a maker to own their work
+~ credit = saying who made something
+? Who owns a song someone writes? | The writer | Everyone | The first listener | No one :: That is copyright.
+? You copy a paragraph and put your name on it. This is | plagiarism | research | a summary | credit :: It is not honest.
+! What should you write down about each web page you use? | Author, title, site, date | Its colors | How long it took to load | Nothing :: So others can find it.
+! A picture in the *public domain* | can be used by anyone | costs a lot | is a secret | is always a photo :: No one owns the copyright.
+! Your school allows AI for ideas only. You should | write it yourself and say how AI helped | hand in the AI's words | hide it | ask a friend to lie :: Follow the rules and be open.

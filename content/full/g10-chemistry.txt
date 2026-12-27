@@ -1,0 +1,630 @@
+@g10 Atomic structure | The tiny parts that decide what everything is.
+#
+^ I can describe subatomic particles.
+. Add a proton and watch the element change; add a neutron and only the mass changes. | {"params":{"protons":6,"neutrons":6,"electrons":6},"layers":{"nucleus":true,"electrons":true}}
+- **Proton** +1, ~1 u; **neutron** 0, ~1 u; **electron** −1, ~1/1836 u. **Atomic number Z** = protons. **Mass number A** = p + n. Charge = p − e.
+- **Dalton → Thomson** (electron, plum pudding) **→ Rutherford** (gold foil: small, dense, + nucleus) **→ Bohr → quantum cloud**.
+- Atom is mostly empty: nucleus ~1/100,000 of its width.
+> ³⁵Cl⁻ => 17 p, 18 n, **18 e**
+~ atomic number = the number of protons
+~ mass number = protons plus neutrons
+?n How many neutrons has an atom with mass number 56 and atomic number 26? | 30 |  | 0 :: 56 − 26 = 30
+? A few alpha particles bounced back from gold foil, showing | a small dense nucleus | electrons | neutrons | empty gold :: Rutherford.
+!n An ion has 20 protons and 18 electrons. What is its charge? | 2 |  | 0 :: 20 − 18 = 2
+! What decides which element an atom is? | Protons | Neutrons | Electrons | Mass :: Z.
+! Who discovered the electron? | Thomson | Bohr | Dalton | Chadwick :: Cathode rays, 1897.
+#
+^ I can use isotopes.
+. Keep protons at 6 and move neutrons from 6 to 8: carbon-12 to carbon-14. | {"params":{"protons":6,"neutrons":8,"electrons":6},"layers":{"nucleus":true}}
+- **Isotopes**: same protons, different neutrons; same chemistry.
+- **Average atomic mass** = Σ(fraction × mass), weighted by abundance.
+- Notation: ¹⁴C, carbon-14. **Mass spectrometer** measures.
+- The average is nearest the most common isotope.
+> Cl: 75% 35, 25% 37 => 26.25 + 9.25 = **35.5 u**
+~ isotope = atoms of one element with different numbers of neutrons
+~ average atomic mass = the weighted mean of an element's isotopes
+?n An element is 80% mass 11 and 20% mass 10. What is the average atomic mass? | 10.8 | u | 0 :: 0.8 × 11 + 0.2 × 10 = 10.8
+? Isotopes of an element differ in | mass | proton number | electrons | place in the table :: Neutrons.
+! Cu has isotopes 63 and 65 and average 63.55. Which is more common? | Cu-63 | Cu-65 | Equal | Neither :: Closer.
+!n X is 60% mass 24 and 40% mass 26. What is its average mass? | 24.8 | u | 0 :: 0.6 × 24 + 0.4 × 26 = 24.8
+!n How many neutrons does uranium-238 (Z = 92) have? | 146 |  | 0 :: 238 − 92 = 146
+#
+^ I can write electron configurations.
+. Fill the shells: 2 in the first, 8 in the second. | {"params":{"protons":11,"neutrons":12,"electrons":11},"layers":{"electrons":true}}
+- Sublevels: **s 2, p 6, d 10, f 14**. Order: **1s 2s 2p 3s 3p 4s 3d 4p 5s …**
+- **Aufbau** (lowest first), **Pauli** (2 per orbital, opposite spin), **Hund** (one each before pairing).
+- **Noble gas** shorthand: [Ne]3s².
+- **Valence electrons** = outer s + p. Ions: remove **4s before 3d**. Exceptions: Cr, Cu.
+> Fe (26) => **[Ar]4s²3d⁶**; Fe³⁺ [Ar]3d⁵
+~ orbital = a region that can hold two electrons
+~ valence electrons = electrons in the outermost shell
+? 1s²2s²2p⁴ is | oxygen | carbon | fluorine | sulfur :: 8 electrons.
+? The p sublevel holds at most | 6 | 2 | 10 | 14 :: Three orbitals.
+!n How many valence electrons has phosphorus, [Ne]3s²3p³? | 5 |  | 0 :: 2 + 3 = 5
+! Nitrogen's three 2p electrons are in separate orbitals by | Hund's rule | Pauli | Aufbau | Bohr :: Spread out.
+! After 3p fills, electrons go to | 4s | 3d | 4p | 3f :: Lower energy.
+#
+^ I can explain light and spectra.
+. Picture an electron jumping to an outer ring, then falling back and giving off light. | {"params":{"protons":1,"neutrons":0,"electrons":1},"layers":{"electrons":true}}
+- **c = λν** = 3.0 × 10^{8} m/s. **E = hν**, h = 6.63 × 10^{−34} J·s. Short λ = high energy.
+- Electrons absorb → **excited**; fall → emit a **photon** of exact energy: **line spectrum**: fingerprint.
+- **Flame tests**: Na yellow, Cu green, K violet, Li red.
+- **Photoelectric effect**: light as particles.
+> Why lines, not a rainbow? => Energy levels are **quantized**
+~ photon = a packet of light energy
+~ quantized = allowed only at certain values
+? Which has the most energy? | UV | Red | Infrared | Radio :: Highest frequency.
+? An electron falling to a lower level | emits light | absorbs light | leaves | gains mass :: Photon out.
+! A yellow flame suggests | sodium | copper | potassium | lithium :: Street lamps.
+! If wavelength doubles, frequency | halves | doubles | stays | is four times :: c is fixed.
+!n Light has frequency 6 × 10^{14} Hz. What is its wavelength in nm? | 500 | nm | 0 :: 300000000 ÷ 600000 = 500
+@g10 Periodic table and trends | One chart that predicts how elements behave.
+#
+^ I can use groups and periods.
+. Set protons to 3, then 11, then 19: one electron in each outer shell. | {"params":{"protons":3,"neutrons":4,"electrons":3},"layers":{"electrons":true}}
+- **Mendeleev** by mass; **Moseley** by atomic number. **Period** = shells; **group** = valence electrons.
+- **1 alkali** (very reactive), **2 alkaline earth**, **3–12 transition** (colored ions), **17 halogens**, **18 noble gases**. Lanthanides, actinides.
+- **Metals** left: shiny, conduct, lose e⁻; **nonmetals** right; **metalloids** staircase: Si, Ge.
+- Ions: +1, +2, +3, … −3, −2, −1.
+> Element in period 3, group 16 => **sulfur**, 6 valence, forms **S²⁻**
+~ group = a column of elements with similar chemistry
+~ period = a row of the table
+? The most reactive nonmetals are | halogens | noble gases | alkali metals | metalloids :: Need one electron.
+? Elements in a group share | valence electron number | mass | period | neutrons :: Similar chemistry.
+! Which conducts electricity somewhat? | Silicon | Sulfur | Neon | Chlorine :: Metalloid.
+! Strontium most likely forms | Sr²⁺ | Sr⁺ | Sr²⁻ | Sr³⁺ :: Group 2.
+! Mendeleev left gaps because he | predicted undiscovered elements | made errors | had no ink | used Z :: Gallium.
+#
+^ I can predict atomic radius.
+. Compare lithium with sodium: one more ring makes the atom bigger. | {"params":{"protons":11,"neutrons":12,"electrons":11},"layers":{"electrons":true}}
+- **Down**: larger (more shells). **Across**: **smaller** (more protons pull: **effective nuclear charge** Z_eff).
+- **Shielding**: inner electrons block.
+- **Cations** smaller than their atoms; **anions** larger. **Isoelectronic**: more protons → smaller: O²⁻ > F⁻ > Na⁺ > Mg²⁺.
+> Largest of Li, F, K, Br => **K**
+~ shielding = inner electrons blocking the nucleus's pull
+~ effective nuclear charge = the pull felt by outer electrons
+? Across a period the radius | falls | rises | stays | doubles :: Stronger pull.
+? Which is larger? | Cl⁻ | Cl | Cl⁺ | Ar :: Extra electron.
+! Largest atom: | Cs | Li | F | Na :: Down and left.
+! Same electrons: which ion is smallest? | Mg²⁺ | Na⁺ | F⁻ | O²⁻ :: 12 protons.
+! Why is Na⁺ smaller than Na? | It lost its outer shell | It gained protons | It gained mass | It is a gas :: 3s gone.
+#
+^ I can explain ionization energy.
+. How hard would it be to pull off the one outer electron? | {"params":{"protons":3,"neutrons":4,"electrons":3},"layers":{"electrons":true}}
+- **Ionization energy**: to remove an electron from a gas atom. **Up and right**: higher. Opposite to radius.
+- Small dips: Be → B (p higher), N → O (pairing).
+- **Successive IEs**: a **big jump** after valence electrons are gone.
+- **Electron affinity**: energy when gaining; halogens release most.
+> IE: 578, 1817, 2745, **11577** => 3 valence: **Al**
+~ ionization energy = energy needed to remove an electron
+? Highest first ionization energy: | He | Na | Cs | O :: Small, full.
+? Down a group ionization energy | falls | rises | stays | jumps :: Farther out.
+! IEs are 738, 1451, 7733 kJ/mol. The element is in group | 2 | 1 | 3 | 17 :: Jump after 2.
+! Oxygen's first IE is slightly below nitrogen's because of | paired electrons repelling | more shells | fewer protons | a full shell :: 2p⁴.
+! Metals tend to have | low ionization energy | high | none | infinite :: Lose easily.
+#
+^ I can use electronegativity.
+. When two atoms share electrons, the stronger puller gets the larger share. | {"params":{"protons":9,"neutrons":10,"electrons":9},"layers":{"electrons":true}}
+- **Electronegativity**: pull on **shared** electrons; Pauling: **F 4.0** highest; Cs/Fr lowest. **Up and right**. Noble gases usually none.
+- Difference: **< 0.4** nonpolar covalent; **0.4–1.7** polar covalent; **> 1.7** ionic (rough).
+- δ⁻ on the more electronegative atom.
+> H 2.2, Cl 3.2 => 1.0: **polar**, Cl δ⁻
+~ electronegativity = how strongly an atom pulls shared electrons
+? The most electronegative element is | F | O | Cl | Fr :: 4.0.
+? A bond with difference 0 is | nonpolar covalent | ionic | polar | metallic :: Cl₂.
+!n Na 0.9 and F 4.0. What is the difference? | 3.1 |  | 0 :: 4.0 − 0.9 = 3.1
+! In H–O the partial negative end is | O | H | both | neither :: 3.4 vs. 2.2.
+! Which bond is most polar? | H–F | H–C | H–S | H–H :: Largest gap.
+@g10 Bonding | Why atoms hold together, and what that makes of stuff.
+#
+^ I can explain ionic bonding.
+. Rock salt: each ion touches six of the opposite kind. | {"params":{"type":3,"cells":2}}
+- Metal → nonmetal **transfer**; opposite charges attract in a **crystal lattice**; formula unit.
+- **High melting point**, hard, **brittle** (layers shift, like repels), conducts **molten or dissolved**, not solid.
+- **Lattice energy**: larger with **higher charge**, **smaller ions**: MgO > NaCl.
+> Which melts higher, NaCl or MgO? => **MgO** (2+, 2−)
+~ lattice energy = the energy that holds an ionic crystal together
+~ formula unit = the simplest ratio of ions
+? Solid salt does not conduct because | ions are locked in place | it has no ions | it is cold | it is covalent :: Must move.
+? Which is ionic? | CaCl₂ | CO₂ | Cl₂ | NH₃ :: Metal + nonmetal.
+! Ionic crystals shatter because | like charges line up when layers shift | bonds are weak | they are soft | they hold water :: Repel.
+! Greatest lattice energy: | Al₂O₃ | NaCl | KBr | LiF :: 3+ and 2−.
+! The charge on the ions in calcium oxide is | 2+ and 2− | 1+ and 1− | 3+ and 2− | 2+ and 1− :: Transfer 2.
+#
+^ I can explain covalent bonding.
+. Compare this packed crystal with a small molecule: covalent bonds join only certain atoms. | {"params":{"type":0}}
+- **Shared pairs**. **Lewis structures**: count valence e⁻ → connect → fill octets → leftovers center → multiple bonds. H: 2; B: 6; P, S can exceed 8.
+- **Single > double > triple** in length; strength opposite. **Resonance**: O₃, NO₃⁻.
+- **Formal charge** = V − (lone e⁻ + bonds). 
+- Molecular: low melting; **network** (diamond, SiO₂): very high.
+> CO₂: 16 e⁻ => **O=C=O**
+~ Lewis structure = a drawing of bonds and lone pairs
+~ resonance = more than one valid Lewis structure
+?n How many valence electrons are in NH₃? | 8 |  | 0 :: 5 + 3 × 1 = 8
+? N₂ has | a triple bond | a single bond | a double bond | an ionic bond :: 10 e⁻.
+! Shortest carbon–carbon bond: | triple | double | single | all equal :: More shared.
+!n How many valence electrons are in SO₄²⁻? | 32 |  | 0 :: 6 + 4 × 6 + 2 = 32
+! Diamond melts very high since it is a | covalent network | ionic solid | molecular solid | metal :: Bonds throughout.
+#
+^ I can explain metallic bonding.
+. Look at the neighbors around one atom; electrons roam between them all. | {"params":{"type":2,"cells":2},"layers":{"neighbors":true}}
+- **Sea of delocalized electrons** around cations. Explains **conductivity**, **malleability**, **luster**, heat flow.
+- More valence e⁻, smaller → stronger: Na < Mg < Al.
+- **Alloys**: **substitutional** (brass Cu–Zn), **interstitial** (steel Fe–C): harder.
+> Hammer copper: layers slide, sea follows => **does not shatter**
+~ delocalized = not tied to one atom
+~ alloy = a mixture of metals or of a metal with another element
+? Metals conduct because | electrons move freely | ions flow | atoms are light | they are shiny :: Sea.
+? Steel is iron with a little | carbon | zinc | tin | gold :: Interstitial.
+! Why is steel harder than iron? | Carbon blocks layers from sliding | It is lighter | It has ions | It is wet :: Gaps filled.
+! Highest melting point: | Al | Na | Mg | K :: 3 electrons shared.
+! Brass is an alloy that is | substitutional | interstitial | ionic | molecular :: Similar sizes.
+#
+^ I can explain polarity and forces.
+. Here strong bonds hold the whole solid. In ice, only weak forces hold molecule to molecule. | {"params":{"type":3}}
+- **Molecule polar** if polar bonds **do not cancel**: H₂O, NH₃ polar; CO₂, CCl₄ nonpolar (symmetry).
+- **Intermolecular**: **London dispersion** (all; grows with size) < **dipole–dipole** < **hydrogen bond** (H on **N, O, F**). Ion–dipole.
+- Stronger → higher **boiling point**, surface tension, viscosity.
+- **Like dissolves like**.
+> Why does H₂O boil at 100°C and H₂S at −60? => **Hydrogen bonds**
+~ intermolecular force = an attraction between molecules
+~ dipole = a molecule with a positive and a negative end
+? Which can hydrogen-bond with itself? | CH₃OH | CH₄ | CH₂O | HCl :: O–H.
+? CO₂ is nonpolar because | its dipoles cancel | its bonds are nonpolar | it is a gas | it has no electrons :: Linear.
+! Highest boiling point: | I₂ | Br₂ | Cl₂ | F₂ :: Largest dispersion.
+! Best solvent for oil: | hexane | water | salt water | vinegar :: Nonpolar.
+! In boiling water, what breaks? | Forces between molecules | O–H bonds | Atoms | Ions :: Still H₂O.
+@g10 Naming and formulas | The spelling rules of chemistry.
+#
+^ I can name ionic compounds.
+- **Cation + anion-ide**: NaCl sodium chloride. No prefixes.
+- **Transition metals**: Roman numeral = charge: FeCl₃ **iron(III)** chloride. Fixed: Ag⁺, Zn²⁺, Al³⁺.
+- **Formula**: charges sum to 0; **criss-cross**, reduce: Al³⁺, O²⁻ → Al₂O₃; Mg²⁺, O²⁻ → MgO.
+- **Hydrates**: CuSO₄·5H₂O copper(II) sulfate **pentahydrate**.
+> PbO₂ => O is 2 × −2 = −4: **lead(IV) oxide**
+~ cation = a positive ion
+~ anion = a negative ion
+? CuO is | copper(II) oxide | copper oxide(I) | copper(I) oxide | monocopper oxide :: O is 2−.
+? Calcium nitride is | Ca₃N₂ | CaN | Ca₂N₃ | CaN₃ :: 2+ and 3−.
+! MnO₂ is manganese( ___ ) oxide. | IV | II | II, III | I :: 2 × 2.
+! Iron(III) sulfide: | Fe₂S₃ | Fe₃S₂ | FeS₃ | FeS :: 3+ and 2−.
+!n What is the charge on chromium in CrCl₃? | 3 |  | 0 :: 3 × 1 = 3
+#
+^ I can name covalent compounds.
+- Two nonmetals: **prefixes**: mono, di, tri, tetra, penta, hexa, hepta, octa, nona, deca. No *mono* on the first. End **-ide**.
+- N₂O₅ **dinitrogen pentoxide**; CO carbon **mon**oxide. Drop *a/o* before *oxide*.
+- Do **not** reduce: N₂O₄, H₂O₂.
+- Common: water, ammonia NH₃, methane CH₄. **Diatomic**: H₂ N₂ O₂ F₂ Cl₂ Br₂ I₂.
+> SF₆ => **sulfur hexafluoride**
+~ prefix = a word part showing the number of atoms
+~ diatomic = made of two atoms
+? PCl₃ is | phosphorus trichloride | phosphorus(III) chlorine | monophosphorus chloride | potassium chloride :: tri.
+? Carbon tetrachloride is | CCl₄ | C₄Cl | CCl₃ | CaCl₄ :: tetra.
+! P₂O₅ is | diphosphorus pentoxide | phosphorus oxide | diphosphate oxide | phosphorus(V) dioxide :: 2 and 5.
+! Which should have no prefixes? | MgBr₂ | N₂O₃ | SO₃ | ClF₅ :: Ionic.
+! Which element is diatomic? | Bromine | Neon | Sodium | Helium :: Br₂.
+#
+^ I can name acids.
+- **Binary**: **hydro…ic acid**: HCl hydrochloric. **Oxyacids**: **-ate → -ic**, **-ite → -ous**: HNO₃ nitric; HNO₂ nitrous. (*I **ate** something **ic**ky.*)
+- H₂SO₄ sulfuric, H₂SO₃ sulfurous, H₃PO₄ phosphoric, H₂CO₃ carbonic, **HC₂H₃O₂** acetic.
+- **Per…ic**: HClO₄ perchloric; **hypo…ous**: HClO.
+- **Bases**: metal hydroxide.
+> H₂S(aq) => **hydrosulfuric acid**
+~ oxyacid = an acid with hydrogen, oxygen and another element
+? HBr(aq) is | hydrobromic acid | bromic acid | bromous acid | hydrogen bromate :: Binary.
+? HClO₃ is | chloric acid | hydrochloric acid | chlorous acid | perchloric acid :: Chlorate.
+! Nitrous acid is | HNO₂ | HNO₃ | HN | H₃N :: Nitrite.
+! Sulfuric acid contains the ion | SO₄²⁻ | SO₃²⁻ | S²⁻ | HS⁻ :: Sulfate.
+! Ca(OH)₂ is | calcium hydroxide | calcium oxide | calcic acid | calcium hydride :: Base.
+#
+^ I can use polyatomic ions.
+- **NH₄⁺** ammonium; **OH⁻** hydroxide; **NO₃⁻** nitrate; **CO₃²⁻** carbonate; **SO₄²⁻** sulfate; **PO₄³⁻** phosphate; **C₂H₃O₂⁻** acetate; **ClO₃⁻** chlorate; **MnO₄⁻** permanganate; **CN⁻** cyanide; **HCO₃⁻** bicarbonate.
+- **-ite**: one fewer O, same charge.
+- **Parentheses** if more than one: Ca(NO₃)₂.
+- Both ionic and covalent bonds inside.
+> Ammonium phosphate => **(NH₄)₃PO₄**
+~ polyatomic ion = a charged group of bonded atoms
+? Magnesium hydroxide: | Mg(OH)₂ | MgOH₂ | MgOH | Mg₂OH :: 2+ and 1−.
+? K₂CO₃ is | potassium carbonate | potassium carbon oxide | dipotassium carbonate | potassium carbide :: No prefixes.
+!n How many oxygen atoms are in one Al₂(SO₄)₃? | 12 |  | 0 :: 4 × 3 = 12
+! Sulfite is | SO₃²⁻ | SO₄²⁻ | S²⁻ | SO₂ :: One fewer O.
+! Iron(II) nitrate: | Fe(NO₃)₂ | FeNO₃ | Fe₂NO₃ | Fe(NO₂)₂ :: 2+.
+@g10 Reactions and equations | Describe chemical change exactly.
+#
+^ I can balance equations.
+- Atoms conserved. **Order**: metals → nonmetals → polyatomic as units → H → O. Fractions then double.
+- States: (s), (l), (g), (aq). Δ heat over arrow.
+- Combustion: C → H → O last.
+- Check with a tally.
+> C₃H₈ + O₂ → CO₂ + H₂O => **1, 5, 3, 4**
+~ coefficient = the number in front of a formula
+? Al + O₂ → Al₂O₃ balances as | 4, 3, 2 | 2, 3, 1 | 2, 1, 1 | 4, 2, 3 :: 6 O.
+?n In balanced C₂H₆ + O₂ → CO₂ + H₂O with whole numbers, what is the coefficient of O₂? | 7 |  | 0 :: (4 × 2 + 6) ÷ 2 = 7
+! N₂O₅ → NO₂ + O₂ balances as | 2, 4, 1 | 1, 2, 1 | 2, 2, 1 | 1, 1, 1 :: 10 O.
+! (aq) means | dissolved in water | gas | solid | heated :: Aqueous.
+!n Fe₂O₃ + CO → Fe + CO₂. What is the coefficient of CO? | 3 |  | 0 :: 3 × 1 = 3
+#
+^ I can classify and predict reactions.
+- **Synthesis** A + B → AB; **decomposition**; **single replacement** (**activity series**: Li K Ca Na Mg Al Zn Fe Pb H Cu Ag Au); **double replacement**; **combustion** → CO₂ + H₂O.
+- Metal replaces only those **below** it. Halogens: F > Cl > Br > I.
+- Acid + metal → H₂; acid + carbonate → CO₂ + H₂O.
+> Cu + ZnSO₄ => **No reaction** (Cu below Zn)
+~ activity series = metals ranked by how easily they react
+? Zn + CuSO₄ → ZnSO₄ + Cu is | single replacement | synthesis | double replacement | decomposition :: Swap one.
+? CaCO₃ → CaO + CO₂ is | decomposition | combustion | synthesis | replacement :: One into two.
+! Which metal does not react with HCl? | Ag | Mg | Zn | Fe :: Below H.
+! NaOH + HCl → NaCl + H₂O is | double replacement (neutralization) | single | synthesis | combustion :: Swap partners.
+! Products of 2Na + Cl₂: | 2NaCl | NaCl₂ | Na₂Cl | NaCl + Cl :: Synthesis.
+#
+^ I can predict precipitates.
+- **Solubility**: always soluble: **Na⁺, K⁺, NH₄⁺, NO₃⁻, acetate**. Halides soluble except **Ag⁺, Pb²⁺, Hg₂²⁺**. Sulfates except **Ba, Sr, Ca, Pb**. **Carbonates, phosphates, hydroxides, sulfides** mostly insoluble.
+- **Net ionic equation**: drop **spectators**.
+- AgNO₃ + NaCl → AgCl(s): Ag⁺ + Cl⁻ → AgCl(s).
+> Na₂CO₃ + CaCl₂ => **CaCO₃(s)**
+~ precipitate = a solid formed when solutions mix
+~ spectator ion = an ion that does not take part
+? Which is insoluble? | BaSO₄ | NaNO₃ | KCl | NH₄Br :: Sulfate exception.
+? Spectators in AgNO₃ + KCl: | K⁺ and NO₃⁻ | Ag⁺ and Cl⁻ | K⁺ and Cl⁻ | none :: Stay dissolved.
+! Pb(NO₃)₂ + 2KI gives a yellow solid: | PbI₂ | KNO₃ | PbK | KI₂ :: Lead halide.
+! Net ionic for HCl + NaOH: | H⁺ + OH⁻ → H₂O | Na⁺ + Cl⁻ → NaCl | HCl → H + Cl | none :: Neutralize.
+! Mixing NaCl and KNO₃ solutions gives | no reaction | NaNO₃(s) | KCl(s) | a gas :: All soluble.
+#
+^ I can explain redox basics.
+- **OIL RIG**: oxidation is **loss** of e⁻; reduction is **gain**. Both together. **Oxidizing agent** is reduced.
+- **Oxidation numbers**: element 0; ion = charge; O −2 (peroxide −1); H +1; sum = charge.
+- **Cells**: **anode** oxidation, **cathode** reduction; e⁻ flow anode → cathode. Rust, batteries, photosynthesis.
+> KMnO₄: +1 + x − 8 = 0 => Mn **+7**
+~ oxidation = loss of electrons
+~ reduction = gain of electrons
+?n What is the oxidation number of S in H₂SO₄? | 6 |  | 0 :: 4 × 2 − 2 × 1 = 6
+? In Zn + Cu²⁺ → Zn²⁺ + Cu, what is oxidized? | Zn | Cu²⁺ | Cu | Zn²⁺ :: Loses 2 e⁻.
+!n What is the oxidation number of Cr in Cr₂O₇²⁻? | 6 |  | 0 :: (7 × 2 − 2) ÷ 2 = 6
+! Reduction happens at the | cathode | anode | salt bridge | wire :: Red cat.
+! Which is not redox? | HCl + NaOH → NaCl + H₂O | 2Mg + O₂ → 2MgO | Fe rusting | A battery :: No number changes.
+@g10 Gases | Simple laws for fast, tiny particles.
+#
+^ I can use Boyle's and Avogadro's laws.
+. Squeeze the space and count how much more often particles hit the lid. | {"params":{"temp":25,"space":60},"layers":{"lid":true}}
+- **KMT**: tiny, far apart, constant random motion, elastic hits, no forces, KE ∝ **T in kelvins**.
+- **Pressure**: force of hits. 1 atm = 101.3 kPa = 760 mmHg.
+- **Boyle**: P₁V₁ = P₂V₂ (inverse, T constant). **Avogadro**: V ∝ n; **22.4 L/mol** at STP (0°C, 1 atm).
+> 2 atm, 6 L → 3 L => **4 atm**
+~ pressure = force per area
+~ STP = 0°C and 1 atmosphere
+?n A gas at 1.5 atm fills 8 L. What is its pressure at 3 L? | 4 | atm | 0 :: 1.5 × 8 ÷ 3 = 4
+?n What volume does 0.5 mol of gas fill at STP? | 11.2 | L | 0 :: 0.5 × 22.4 = 11.2
+!n A balloon of 2 L at 1 atm rises to where it is 0.4 atm (same T). What is its volume? | 5 | L | 0 :: 1 × 2 ÷ 0.4 = 5
+! A graph of P against V at fixed T is | a falling curve | a rising line | flat | a circle :: Inverse.
+! Pressure comes from | particles hitting the walls | particles sticking | weight only | color :: Collisions.
+#
+^ I can use Charles's and Gay-Lussac's laws.
+. Raise the temperature: faster particles, harder hits. | {"params":{"temp":120,"space":80},"layers":{"lid":true}}
+- **Kelvin = °C + 273**. **Charles**: V₁/T₁ = V₂/T₂. **Gay-Lussac**: P₁/T₁ = P₂/T₂. **Combined**: P₁V₁/T₁ = P₂V₂/T₂.
+- **Absolute zero** 0 K = −273°C.
+- Never use °C in ratios.
+- Hot tires, crushed cans.
+> 3 L at 300 K → 400 K => **4 L**
+~ absolute zero = the lowest possible temperature, 0 K
+?n What is 27°C in kelvins? | 300 | K | 0 :: 27 + 273 = 300
+?n A gas is 2 L at 300 K. What is its volume at 450 K? | 3 | L | 0 :: 2 × 450 ÷ 300 = 3
+!n A can at 3 atm and 300 K is heated to 500 K. What is the pressure? | 5 | atm | 0 :: 3 × 500 ÷ 300 = 5
+!n 4 L at 2 atm and 200 K goes to 1 atm and 300 K. What is the volume? | 12 | L | 0 :: 2 × 4 × 300 ÷ (200 × 1) = 12
+! Heating a gas from 20°C to 40°C at constant pressure makes the volume | grow by about 7% | double | halve | stay :: 293 → 313 K.
+#
+^ I can use the ideal gas law.
+. Pressure, volume, amount and temperature all meet in this one box. | {"params":{"temp":25,"space":75}}
+- **PV = nRT**; R = **0.0821 L·atm/mol·K** = 8.314 J/mol·K.
+- **Density** d = PM/RT; molar mass M = dRT/P. Gas **stoichiometry**.
+- **Real gases** differ at **high P, low T** (volume, attractions).
+- Match units to R.
+> 2 mol, 300 K, 10 L => 2 × 0.0821 × 300 ÷ 10 = **4.93 atm**
+~ ideal gas = a model gas that follows PV = nRT
+?n What volume in liters does 1 mol fill at 1 atm and 298 K? (R = 0.0821) | 24.5 | L | 0.1 :: 0.0821 × 298 = 24.4658
+?n How many moles are in 41.05 L at 1 atm and 500 K? | 1 | mol | 0.01 :: 41.05 ÷ (0.0821 × 500) = 1
+!n What is the pressure of 3 mol at 400 K in 20 L? | 4.93 | atm | 0.02 :: 3 × 0.0821 × 400 ÷ 20 = 4.926
+!n A gas has density 1.25 g/L at STP. What is its molar mass? | 28 | g/mol | 0.1 :: 1.25 × 22.4 = 28
+! Gases act least ideal at | high pressure, low temperature | low pressure, high temperature | STP | any time :: Near condensing.
+#
+^ I can use partial pressures.
+. Imagine two colors of particles here. Each kind pushes on its own. | {"params":{"temp":25,"space":70}}
+- **Dalton**: P_total = ΣP. P_A = **mole fraction** × P_total.
+- Over water: P_dry = P_total − P_{water}.
+- **Graham**: rate ∝ 1/√M: light gases faster.
+- Speed: v_rms = √(3RT/M).
+> Air 1 atm, 21% O₂ => **0.21 atm**
+~ partial pressure = the pressure one gas in a mixture adds
+~ mole fraction = moles of one ÷ total moles
+?n Gases at 0.5, 1.2 and 0.8 atm share a tank. What is the total pressure? | 2.5 | atm | 0 :: 0.5 + 1.2 + 0.8 = 2.5
+?n 3 mol He and 1 mol Ne are at 8 atm total. What is the partial pressure of He? | 6 | atm | 0 :: 3 ÷ 4 × 8 = 6
+!n Gas over water: total 760 mmHg, water 24. What is the dry gas pressure? | 736 | mmHg | 0 :: 760 − 24 = 736
+!n How many times faster does H₂ (2 g/mol) effuse than O₂ (32 g/mol)? | 4 | times | 0 :: 32 ÷ 2 ÷ 4 = 4
+! At the same temperature all gases have the same average | kinetic energy | speed | mass | density :: T.
+@g10 Solutions | Mixing, measuring and what dissolving changes.
+#
+^ I can calculate molarity.
+. Picture some particles as sugar, spread evenly through the water. | {"params":{"temp":25,"space":55}}
+- **M = mol solute ÷ L solution**. Grams → mol → M. mol = M × L.
+- **Making it**: weigh, dissolve, fill to the mark.
+- Ions: 0.1 M CaCl₂ → 0.2 M Cl⁻.
+- Also **molality** (mol/kg solvent), % mass, ppm.
+> 58.5 g NaCl in 2 L => 1 mol ÷ 2 = **0.5 M**
+~ molarity = moles of solute per liter of solution
+~ solute = the substance dissolved
+?n What is the molarity of 3 mol in 1.5 L? | 2 | M | 0 :: 3 ÷ 1.5 = 2
+?n How many moles are in 250 mL of 0.8 M? | 0.2 | mol | 0 :: 0.8 × 0.25 = 0.2
+!n How many grams of NaOH (40 g/mol) make 500 mL of 0.5 M? | 10 | g | 0 :: 0.5 × 0.5 × 40 = 10
+!n What is the nitrate molarity in 0.3 M Al(NO₃)₃? | 0.9 | M | 0 :: 0.3 × 3 = 0.9
+!n 20 g of salt is in 180 g of water. What is the percent by mass? | 10 | % | 0 :: 20 ÷ (20 + 180) × 100 = 10
+#
+^ I can dilute solutions.
+. More space, same number of particles: that is dilution. | {"params":{"temp":25,"space":100}}
+- **M₁V₁ = M₂V₂** (moles stay). V₂ is **total** volume.
+- Water to add = V₂ − V₁.
+- **Add acid to water**, not the reverse.
+- **Serial dilution**.
+> 50 mL of 6 M → 0.5 M => 600 mL total; add **550 mL**
+~ dilution = lowering concentration by adding solvent
+~ stock solution = a concentrated solution kept for diluting
+?n 100 mL of 3 M is diluted to 600 mL. What is the new molarity? | 0.5 | M | 0 :: 3 × 100 ÷ 600 = 0.5
+?n How many mL of 12 M acid make 300 mL of 2 M? | 50 | mL | 0 :: 2 × 300 ÷ 12 = 50
+!n How many mL of water must be added to 40 mL of 5 M to reach 2 M? | 60 | mL | 0 :: 5 × 40 ÷ 2 − 40 = 60
+! In diluting, what stays the same? | Moles of solute | Volume | Molarity | Density :: Same amount.
+! Why add acid to water? | Heat is spread through the water | It is quicker | Acid floats | It looks better :: Splash risk.
+#
+^ I can explain solubility.
+. Warmer particles move faster and pull solids apart more quickly. | {"params":{"temp":80,"space":55}}
+- **Unsaturated, saturated, supersaturated**. **Solubility curve**: g per 100 g water at each T. Most **solids** rise with T; **gases** fall.
+- **Henry**: gas solubility ∝ pressure (soda).
+- **Rate** (not amount): stir, crush, heat.
+- **Like dissolves like**; **electrolytes** conduct.
+> 100 g water holds 60 g at 50°C, 30 g at 20°C; cool => **30 g** crystals
+~ saturated = holding all the solute it can
+~ electrolyte = a substance whose solution conducts electricity
+? Warm soda goes flat faster because gases are | less soluble when warm | more soluble | heavier | polar :: Escape.
+? Which is a strong electrolyte? | NaCl | Sugar | Ethanol | Oil :: Ions.
+!n At 60°C, 100 g of water dissolves 110 g of KNO₃. How many grams dissolve in 250 g? | 275 | g | 0 :: 110 × 250 ÷ 100 = 275
+! A crystal dropped in makes much solid appear. The solution was | supersaturated | unsaturated | dilute | pure :: Too full.
+! Divers get the bends when | pressure drops too fast and N₂ bubbles out | water is cold | they breathe O₂ | salt rises :: Henry's law.
+#
+^ I can use colligative properties.
+. Solute particles get in the way, so fewer solvent particles escape. | {"params":{"temp":60,"space":70},"layers":{"lid":true}}
+- Depend on **number** of particles, not kind. **Boiling point up** ΔT_b = iK_b m; **freezing point down** ΔT_f = iK_f m; lower vapor pressure; **osmotic pressure**.
+- Water: K_b 0.512, K_f 1.86. **i**: sugar 1, NaCl 2, CaCl₂ 3.
+- Salt on roads, antifreeze.
+> 1 m NaCl => 2 × 1.86 = **−3.72°C**
+~ colligative property = one that depends on the number of dissolved particles
+~ van 't Hoff factor = particles made per formula unit
+? Which lowers freezing most (same molality)? | CaCl₂ | NaCl | Sugar | Ethanol :: i = 3.
+?n How many °C does 2 m sugar lower water's freezing point? (K_f = 1.86) | 3.72 | °C | 0 :: 1.86 × 2 = 3.72
+!n By how many °C does 1 m NaCl raise the boiling point? (K_b = 0.512) | 1.024 | °C | 0.01 :: 2 × 0.512 = 1.024
+! Pasta water with salt boils at | slightly above 100°C | well below 100°C | exactly 100°C | 200°C :: Small rise.
+! Colligative properties depend on | how many particles | their color | their size | their charge sign :: Count.
+@g10 Acids and bases | Protons on the move.
+#
+^ I can calculate pH.
+- **pH = −log[H⁺]**; **pOH = −log[OH⁻]**; **pH + pOH = 14** (25°C). [H⁺][OH⁻] = 1 × 10^{−14}.
+- One unit = **10 times**. [H⁺] = 10^{−pH}.
+- Neutral 7. Lemon 2, blood 7.4, bleach 12–13.
+- **Indicators**: litmus, phenolphthalein (pink in base).
+> 0.001 M HCl => pH **3**
+~ pH = the negative log of hydrogen ion concentration
+~ indicator = a dye that changes color with pH
+?n What is the pH of 0.01 M HNO₃? | 2 |  | 0 :: 1 + 1 = 2
+?n pH is 9. What is the pOH? | 5 |  | 0 :: 14 − 9 = 5
+!n How many times more H⁺ has pH 4 than pH 7? | 1000 | times | 0 :: 10 × 10 × 10 = 1000
+!n What is the pH of 0.1 M NaOH? | 13 |  | 0 :: 14 − 1 = 13
+! [H⁺] = 1 × 10⁻⁹ M is | basic | acidic | neutral | impossible :: pH 9.
+#
+^ I can explain strong and weak acids.
+- **Arrhenius** (H⁺/OH⁻), **Brønsted–Lowry**: acid **gives** H⁺, base **takes**. **Conjugate pairs** differ by one H⁺. **Amphoteric**: water.
+- **Strong**: ionize fully: **HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄**; group 1 hydroxides, Ca, Sr, Ba(OH)₂. **Weak**: partly: acetic; **K_a** small.
+- **Strong ≠ concentrated**.
+- Strong acid → very weak conjugate base.
+> NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ => Conjugate acid of NH₃: **NH₄⁺**
+~ conjugate base = what is left after an acid gives H⁺
+~ Kₐ = the acid ionization constant; larger = stronger
+? The conjugate base of HF is | F⁻ | H₂F⁺ | HF₂ | OH⁻ :: Minus H⁺.
+? Which is a weak acid? | CH₃COOH | HCl | HNO₃ | HBr :: Vinegar.
+! 0.1 M HCl and 0.1 M acetic acid: which has lower pH? | HCl | Acetic | Same | Neither is acid :: Fully ionized.
+! 0.0001 M HCl is | strong but dilute | weak and dilute | strong and concentrated | neutral :: Two ideas.
+! In HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻, water is | an acid | a base | a salt | an indicator :: Gives H⁺.
+#
+^ I can do titrations.
+- **Neutralization**: acid + base → salt + water. **Equivalence point**: moles match. **Endpoint**: color changes.
+- **aM_{a}V_{a} = bM_{b}V_{b}** (a, b = H⁺, OH⁻ per formula).
+- Strong/strong pH 7; weak acid/strong base > 7. **Half-equivalence**: pH = pK_a.
+- Rinse buret; add drop by drop.
+> 25 mL HCl uses 20 mL of 0.5 M NaOH => 0.5 × 20 ÷ 25 = **0.4 M**
+~ titration = finding a concentration by reacting with a known solution
+~ equivalence point = when acid and base have exactly reacted
+?n 30 mL of HCl needs 45 mL of 0.2 M NaOH. What is the acid's molarity? | 0.3 | M | 0 :: 0.2 × 45 ÷ 30 = 0.3
+?n How many mL of 0.1 M NaOH neutralize 10 mL of 0.1 M H₂SO₄? | 20 | mL | 0 :: 2 × 0.1 × 10 ÷ 0.1 = 20
+!n 20 mL of Ca(OH)₂ uses 40 mL of 0.1 M HCl. What is the base's molarity? | 0.1 | M | 0 :: 0.1 × 40 ÷ (2 × 20) = 0.1
+! A weak acid titrated with strong base has an equivalence pH that is | above 7 | 7 | below 7 | 0 :: Basic conjugate.
+! Overshooting the endpoint makes the calculated acid molarity | too high | too low | exact | zero :: Extra base.
+#
+^ I can explain buffers.
+- **Buffer**: weak acid + its conjugate base (or weak base + conjugate acid). Resists pH change.
+- Added H⁺ is taken by A⁻; added OH⁻ by HA.
+- **Henderson–Hasselbalch**: pH = pK_a + log([A⁻]/[HA]). Best near **pK_a ± 1**.
+- Blood: H₂CO₃/HCO₃⁻ at **7.4**.
+> Equal acid and base, pK_a 4.76 => pH **4.76**
+~ buffer = a mixture that resists changes in pH
+~ buffer capacity = how much acid or base it can absorb
+? Which pair is a buffer? | HF and NaF | HCl and NaCl | NaOH and NaCl | HNO₃ and KNO₃ :: Weak + conjugate.
+?n pKₐ = 4.76 and [A⁻] is 10 times [HA]. What is the pH? | 5.76 |  | 0 :: 4.76 + 1 = 5.76
+! Adding a little HCl to an acetate buffer uses up | acetate ions | acetic acid | water | sodium :: A⁻ + H⁺.
+! Holding your breath makes blood slightly | more acidic | more basic | neutral | salty :: CO₂ up.
+! For a buffer at pH 9.2, choose an acid with pKₐ near | 9.2 | 4.8 | 7.0 | 2.1 :: Match.
+@g10 Thermochemistry | Follow the heat in every change.
+#
+^ I can separate heat and temperature.
+- **Temperature**: average KE; **heat q**: energy transferred, J or cal (4.184 J).
+- **q = mcΔT**. Water c = **4.184 J/g·°C**; metals ~0.1–0.9.
+- **Phase change**: T constant: q = mΔH: water fusion **334 J/g**, vaporization **2,260 J/g**. **Heating curve**.
+- **System/surroundings**.
+> 50 g water, 20 → 30°C => 50 × 4.184 × 10 = **2,092 J**
+~ specific heat = energy to raise 1 g by 1°C
+~ heat of fusion = energy to melt a gram
+?n How many joules heat 100 g of aluminum (0.90 J/g·°C) by 50°C? | 4500 | J | 0 :: 100 × 0.9 × 50 = 4500
+?n How many joules melt 20 g of ice at 0°C? | 6680 | J | 0 :: 20 × 334 = 6680
+!n 837 J warms 20 g of a liquid by 10°C. What is its specific heat? | 4.185 | J/g·°C | 0.01 :: 837 ÷ (20 × 10) = 4.185
+! On a heating curve, flat parts show | a phase change | no heat added | cooling | mistakes :: Energy breaks forces.
+! Steam burns are worse than boiling water since steam | gives off heat of vaporization too | is hotter than 200°C | is lighter | is acid :: 2,260 J/g.
+#
+^ I can use calorimetry.
+- **q_lost = −q_gained**. Coffee-cup (constant P) → ΔH; **bomb** (constant V).
+- m_h c_h(T_h − T_f) = m_w c_w(T_f − T_w).
+- **ΔH = −q_water/mol**: temperature up → ΔH negative.
+- Heat leaks → value too small.
+> 50 g hot metal loses 1,254 J → c = 1254 ÷ (50 × 75) => **0.33 J/g·°C**
+~ calorimeter = a device that measures heat flow
+~ enthalpy = heat content at constant pressure
+?n 200 g of water rises 5°C. How many joules did it gain? (4.184) | 4184 | J | 0 :: 200 × 4.184 × 5 = 4184
+?n A reaction of 0.10 mol warms water by 5,000 J. What is ΔH in kJ/mol? | -50 | kJ/mol | 0 :: (0 − 5) ÷ 0.1 = -50
+!n 100 g of water at 80°C is mixed with 300 g at 20°C. What is the final temperature? | 35 | °C | 0 :: (100 × 80 + 300 × 20) ÷ 400 = 35
+! Heat escapes the cup. The measured size of ΔH is | too small | too large | exact | zero :: Missing heat.
+! Burning food in a bomb calorimeter finds its | energy content | taste | mass | color :: Calories.
+#
+^ I can use enthalpy.
+- **Exothermic** ΔH < 0; **endothermic** ΔH > 0. **Energy diagram**: E_a, ΔH = products − reactants.
+- **Bond energies**: ΔH ≈ Σ(broken) − Σ(formed).
+- Stoichiometry: 2H₂ + O₂ → 2H₂O, ΔH = −572 kJ.
+- **Reverse** sign when reversed.
+> 1 mol H₂ burned => **−286 kJ**
+~ activation energy = energy needed to start a reaction
+~ bond energy = energy needed to break a mole of bonds
+? Products lie lower than reactants on the diagram: | exothermic | endothermic | no change | catalyst :: Energy out.
+?n Bonds broken take 1,370 kJ; bonds formed release 1,852 kJ. What is ΔH in kJ? | -482 | kJ | 0 :: 1370 − 1852 = -482
+!n CH₄ + 2O₂ → CO₂ + 2H₂O, ΔH = −890 kJ. How many kJ are released by 0.5 mol of CH₄? | 445 | kJ | 0 :: 890 × 0.5 = 445
+! A catalyst changes | activation energy only | ΔH | both | products :: Path.
+! A + B → C has ΔH = −80. Then C → A + B has | +80 | −80 | −160 | 0 :: Flip.
+#
+^ I can use Hess's law.
+- ΔH is a **state function**: path does not matter. Add steps; reverse → change sign; multiply → multiply.
+- **ΔH° = ΣnΔH_f°(products) − ΣnΔH_f°(reactants)**. Elements: **0**.
+- Cancel species that appear on both sides.
+- Plan from the target.
+> C + O₂ → CO₂ −394; CO + ½O₂ → CO₂ −283. C + ½O₂ → CO? => −394 + 283 = **−111 kJ**
+~ state function = a quantity that depends only on start and end
+~ heat of formation = ΔH for making 1 mole from elements
+? ΔH_f° of O₂(g) is | 0 | −286 | 498 | 16 :: Element.
+?n Steps have ΔH of −100, +40 and −75 kJ. What is the total? | -135 | kJ | 0 :: 40 − 100 − 75 = -135
+!n CH₄ + 2O₂ → CO₂ + 2H₂O(l). ΔH_f: CH₄ −75, CO₂ −394, H₂O −286. What is ΔH in kJ? | -891 | kJ | 0 :: 75 − 394 − 2 × 286 = -891
+! To use 2A → B (ΔH = 60) as B → 2A, use | −60 | 60 | 30 | −120 :: Reverse.
+! Hess's law works because enthalpy | is a state function | is always negative | is heat only | depends on path :: Ends only.
+@g10 Rates and equilibrium | How fast, how far, and what shifts the balance.
+#
+^ I can use collision theory.
+- Particles must **collide**, with **energy ≥ E_a** and right **orientation**.
+- **Rate** = Δconcentration/Δtime. Measured by gas, mass, color.
+- Slope of the concentration curve: steepest at start.
+- **Mechanism**: slowest step sets the rate.
+> 0.80 → 0.50 M in 10 s => **0.030 M/s**
+~ activation energy = the least energy needed to react
+~ rate-determining step = the slowest step
+?n 30 mL of gas forms in 15 s. What is the average rate in mL/s? | 2 | mL/s | 0 :: 30 ÷ 15 = 2
+? Most collisions do not lead to a reaction because of | too little energy or wrong direction | too many | gravity | color :: Both needed.
+!n A concentration falls from 1.2 M to 0.4 M in 20 s. What is the average rate in M/s? | 0.04 | M/s | 0 :: (1.2 − 0.4) ÷ 20 = 0.04
+! Reactions slow with time because | reactants are used up | it gets darker | E_a grows | atoms tire :: Fewer hits.
+! In a two-step mechanism, speeding up the fast step | barely changes the rate | doubles it | stops it | reverses it :: Slow step rules.
+#
+^ I can explain rate factors.
+- **Concentration/pressure** ↑, **temperature** ↑ (about double per 10°C), **surface area** ↑, **catalyst** (lowers E_a), nature of reactants.
+- **Rate law**: rate = k[A]^{m}[B]^{n}, orders from **experiment**. [A] doubles, rate ×4 → order **2**.
+- **Maxwell–Boltzmann**: more particles pass E_a.
+> [A] doubles, rate doubles; [B] doubles, no change => rate = **k[A]**
+~ catalyst = lowers activation energy without being used up
+~ rate law = an equation linking rate to concentrations
+? [X] triples and rate is 9 times. The order is | 2 | 1 | 3 | 0 :: 3².
+? A catalytic converter speeds reactions by | lowering activation energy | raising temperature | adding fuel | raising pressure :: Pt, Pd.
+!n A rate doubles with each 10°C. By what factor does it grow from 20 to 50°C? | 8 | times | 0 :: 2 × 2 × 2 = 8
+!n rate = k[A][B]², k = 3, [A] = 2, [B] = 0.5. What is the rate? | 1.5 |  | 0 :: 3 × 2 × 0.5 × 0.5 = 1.5
+! Dust in a grain silo can explode due to | huge surface area | low oxygen | cold | a catalyst :: Fast burn.
+#
+^ I can use the equilibrium constant.
+- **Dynamic**: forward rate = reverse rate; amounts constant, **not equal**.
+- **K = [products]^{coef}/[reactants]^{coef}**; leave out **solids and pure liquids**. K ≫ 1: mostly products.
+- **Q < K** → right; **Q > K** → left.
+- **ICE** table. Reverse: 1/K. Only **temperature** changes K.
+> N₂ + 3H₂ ⇌ 2NH₃ => K = [NH₃]²/([N₂][H₂]³)
+~ equilibrium = when forward and reverse rates are equal
+~ reaction quotient Q = the K expression with present amounts
+? At equilibrium | both reactions go on at equal rates | reactions stop | amounts are equal | K = 1 :: Dynamic.
+?n A ⇌ 2B. [A] = 0.5 and [B] = 3. What is K? | 18 |  | 0 :: 3 × 3 ÷ 0.5 = 18
+!n H₂ + I₂ ⇌ 2HI, [H₂] = [I₂] = 0.1, [HI] = 0.7. What is K? | 49 |  | 0 :: 0.7 × 0.7 ÷ (0.1 × 0.1) = 49
+! CaCO₃(s) ⇌ CaO(s) + CO₂(g). K = | [CO₂] | [CaO][CO₂]/[CaCO₃] | 1/[CO₂] | [CaCO₃] :: Leave out solids.
+! Q = 5 and K = 2. The reaction goes | left | right | nowhere | faster :: Too much product.
+#
+^ I can use Le Châtelier's principle.
+- A stressed equilibrium shifts to **relieve** the stress. **Add** → away; **remove** → toward.
+- **Pressure up** (smaller volume) → side with **fewer gas moles**. **Heat** as reactant/product: warm **exothermic** → left.
+- **Catalyst**, inert gas (constant V): **no shift**.
+- **Haber**: N₂ + 3H₂ ⇌ 2NH₃ + heat: high P, ~450°C, iron, remove NH₃.
+> Raise P on Haber: 4 mol → 2 => **right**
+~ Le Châtelier's principle = a system at equilibrium shifts to reduce a stress
+? Removing product shifts | right | left | nowhere | both :: Make more.
+? N₂O₄(g) ⇌ 2NO₂(g), endothermic. Heating gives | more NO₂ | more N₂O₄ | no change | solid :: Right; browner.
+! 2SO₂ + O₂ ⇌ 2SO₃. Raising pressure favors | SO₃ | SO₂ | O₂ | neither :: 3 → 2.
+! H₂ + I₂ ⇌ 2HI(g). Halving the volume | causes no shift | shifts right | shifts left | stops it :: 2 and 2.
+! Why not use low temperature in the Haber process? | The rate is too slow | Yield is lower | It explodes | Iron melts :: Compromise.
+@g10 Nuclear chemistry | When the nucleus itself changes.
+#
+^ I can explain decay.
+. Remove two protons and two neutrons: that is what alpha decay does. | {"params":{"protons":8,"neutrons":8,"electrons":8},"layers":{"nucleus":true}}
+- **Alpha** ⁴₂He: A −4, Z −2; stopped by paper. **Beta** ⁰₋₁e: n → p; Z +1; stopped by aluminum. **Gamma**: energy; lead. **Positron**: Z −1. 
+- Balance **A and Z**.
+- Unstable if n/p is off, or Z > 83.
+- Ionizing radiation damages DNA; uses: tracers, therapy, smoke alarms (Am-241).
+> ²³⁸U → α + ? => **²³⁴Th**
+~ alpha particle = a helium nucleus
+~ beta particle = a fast electron from the nucleus
+? ¹⁴C undergoes beta decay to | ¹⁴N | ¹⁴B | ¹⁰Be | ¹³C :: Z + 1.
+? Which goes through paper but is stopped by aluminum? | Beta | Alpha | Gamma | Neutron :: Middle.
+!n Radium-226 emits an alpha particle. What is the new mass number? | 222 |  | 0 :: 226 − 4 = 222
+!n Z = 90 undergoes beta decay. What is the new Z? | 91 |  | 0 :: 90 + 1 = 91
+! Gamma emission changes | energy only | mass number | atomic number | both :: No particle.
+#
+^ I can use half-life.
+. Imagine a thousand of these nuclei; after one half-life about 500 are left. | {"params":{"protons":6,"neutrons":8,"electrons":6},"layers":{"nucleus":true}}
+- **N = N₀(½)^{t/T}**. Not changed by heat or pressure.
+- C-14: **5,730 y** (once-living, to ~50,000 y). U-238: 4.5 billion (rocks). I-131: 8 days.
+- Steps: how many half-lives? Halve that many times.
+- **First-order** decay: random for each atom.
+> 80 g, T = 5 d, 15 d => 3 halves: **10 g**
+~ half-life = the time for half the nuclei to decay
+?n 200 g has a half-life of 6 h. How many grams remain after 24 h? | 12.5 | g | 0 :: 200 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 12.5
+?n A sample falls from 64 to 8 in 30 days. What is the half-life in days? | 10 | days | 0 :: 30 ÷ 3 = 10
+!n A bone has 1/8 of its C-14. How many years old is it? | 17190 | years | 0 :: 5730 × 3 = 17190
+! Which would date a dinosaur-era rock? | Uranium–lead | Carbon-14 | Iodine-131 | Tree rings :: Long half-life.
+!n What percent remains after 5 half-lives? | 3.125 | % | 0.01 :: 100 ÷ 32 = 3.125
+#
+^ I can explain fission.
+. This model stops at 20 protons; uranium has 92 and can split in two. | {"params":{"protons":20,"neutrons":22,"electrons":20},"layers":{"nucleus":true}}
+- **Fission**: neutron + ²³⁵U → two smaller nuclei + 2–3 neutrons + energy. **Chain reaction**; **critical mass**.
+- **Reactor**: fuel rods, **moderator** (slows n: water), **control rods** (absorb: boron, cadmium), coolant.
+- **E = mc²**: **mass defect**. 1 kg U-235 ≈ 2,700 t coal.
+- Issues: waste, Chernobyl 1986, Fukushima 2011, weapons; low CO₂.
+> Push control rods in => reaction **slows**
+~ chain reaction = each fission causes more
+~ critical mass = the least fuel that keeps a chain going
+? Control rods work by | absorbing neutrons | cooling | slowing neutrons only | adding fuel :: Boron.
+? Fission splits | heavy nuclei | light nuclei | electrons | molecules :: Uranium.
+!n Each fission sets off 2 more. How many fissions are there in the 6th generation, starting from 1? | 32 |  | 0 :: 2 × 2 × 2 × 2 × 2 = 32
+! The moderator's job is to | slow neutrons | stop them | make steam | shield people :: Slow ones split U-235.
+! Where does the energy come from? | A small loss of mass | Burning | Electrons | Sunlight :: E = mc².
+#
+^ I can explain fusion.
+. Two hydrogen nuclei can join to make helium. Set protons to 2. | {"params":{"protons":2,"neutrons":2,"electrons":2},"layers":{"nucleus":true}}
+- **Fusion**: light nuclei join: ²H + ³H → ⁴He + n + 17.6 MeV. Powers **stars**; needs ~**100 million °C** on Earth (nuclei repel).
+- **Tokamak** magnets; lasers (NIF: 2022 more out than laser in). ITER.
+- Plus: fuel from water, little long-lived waste, no meltdown.
+- **Binding energy** per nucleon peaks near **iron-56**.
+> Why heat so high? => To overcome **repulsion** of positive nuclei
+~ nuclear fusion = joining light nuclei
+~ plasma = a gas of ions and electrons
+? The sun's energy comes from | hydrogen fusion | fission | burning gas | friction :: H → He.
+? Hot plasma in a tokamak is held by | magnetic fields | steel walls touching it | water | glass :: Too hot to touch.
+! Fusion releases energy for nuclei lighter than | iron | helium | uranium | gold :: Peak of binding.
+! Balance: ²H + ³H → ⁴He + ? | ¹n | ¹H | ⁰e | ²H :: A 5 = 4 + 1.
+! An advantage over fission: | little long-lived waste | easier to start | cooler | already common :: Goal.

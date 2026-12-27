@@ -1,0 +1,452 @@
+@g6 Dividing fractions | Find how many parts fit and why flipping works.
+#
+^ I can show what dividing fractions means.
+. Set 3/4 and 1/8. How many eighths fit in three fourths? Count six. | {"params":{"a":3,"b":4,"c":1,"d":8},"layers":{"second":true}}
+- a ÷ b asks: **how many b's fit in a?** 3/4 ÷ 1/8 = 6.
+- With the **same denominator**, just divide the tops: 6/8 ÷ 2/8 = 3.
+- It can also ask: 2/3 of a tank is 8 gallons. How big is the whole? 8 ÷ 2/3 = 12.
+- If the second fraction is bigger than the first, the answer is less than 1.
+> 5/6 ÷ 1/3 => 1/3 = 2/6. 5 ÷ 2 = **2 1/2**
+~ dividend = the number being divided
+~ divisor = the number you divide by
+? 4/5 ÷ 1/5 asks how many fifths are in 4/5. The answer is | 4 | 4/25 | 1/4 | 5 :: Four of them.
+? 6/7 ÷ 2/7 = | 3 | 12/49 | 4/7 | 1/3 :: 6 ÷ 2.
+! 1/2 ÷ 3/4 is | less than 1 | more than 1 | exactly 1 | 0 :: 3/4 does not fit in 1/2 even once.
+! 9/10 ÷ 3/10 = | 3 | 6/10 | 27/100 | 1/3 :: Same denominators, so 9 ÷ 3.
+! 3/4 of a road is 6 miles. The whole road is | 8 miles | 4 1/2 miles | 6 3/4 miles | 24 miles :: 6 ÷ 3/4.
+#
+^ I can divide by multiplying by the reciprocal.
+. Show 2/3 and 3/2. Multiply them and you get exactly 1. | {"params":{"a":2,"b":3,"c":3,"d":2},"layers":{"second":true}}
+- The **reciprocal** flips a fraction: 2/3 ↔ 3/2. A number times its reciprocal is **1**.
+- **Keep, change, flip**: 3/5 ÷ 2/3 = 3/5 × 3/2 = 9/10.
+- Flip the **second** one only.
+- Why? Dividing by 1/4 is the same as multiplying by 4, and dividing by 3/4 is that, split by 3.
+> 4/9 ÷ 2/3 => 4/9 × 3/2 = 12/18 = **2/3**
+~ reciprocal = the number that multiplies with another to make 1
+? What is the reciprocal of 5? | 1/5 | 5/5 | −5 | 5/1 :: 5 × 1/5 = 1.
+? 1/2 ÷ 5/6 = | 3/5 | 5/12 | 5/3 | 6/7 :: 1/2 × 6/5 = 6/10.
+! 7/8 ÷ 1/4 = | 3 1/2 | 7/32 | 2/7 | 4 :: 7/8 × 4.
+! 5/12 ÷ 10/9 = | 3/8 | 50/108 | 8/3 | 15/21 :: 5/12 × 9/10 = 45/120.
+! Which is the first step for 3/7 ÷ 2/5? | 3/7 × 5/2 | 7/3 × 2/5 | 7/3 × 5/2 | 3/7 × 2/5 :: Flip only the second.
+#
+^ I can divide mixed numbers.
+. Show 5/2, which is 2 1/2. You need that form before you divide. | {"params":{"a":5,"b":2},"layers":{}}
+- Change **mixed numbers to fractions** first: 2 1/2 = 5/2.
+- Then multiply by the reciprocal. **Cancel** before multiplying if you can.
+- Write a whole number over 1: 6 = 6/1.
+- Estimate: 7 1/2 ÷ 2 1/2 should be 3.
+> 3 3/4 ÷ 1 1/2 => 15/4 × 2/3 = 30/12 = **2 1/2**
+~ cancel = divide a top and a bottom by the same number
+? 4 1/2 ÷ 3/4 = | 6 | 3 3/8 | 4 | 5 1/4 :: 9/2 × 4/3 = 36/6.
+? What is 3 2/5 as a fraction? | 17/5 | 32/5 | 6/5 | 10/5 :: 3 × 5 + 2.
+! 5 1/3 ÷ 2 2/3 = | 2 | 2 1/2 | 1/2 | 14 2/9 :: 16/3 × 3/8.
+! 6 ÷ 1 1/5 = | 5 | 7 1/5 | 4 4/5 | 6 :: 6 × 5/6.
+! 2 1/4 ÷ 3 = | 3/4 | 6 3/4 | 1 1/3 | 2/3 :: 9/4 × 1/3.
+#
+^ I can solve word problems by dividing fractions.
+. Set 3/4 as what you have and 1/4 as the size of each part. | {"params":{"a":3,"b":4,"c":1,"d":4},"layers":{"second":true}}
+- **How many groups?** total ÷ size of one. **How big is one?** total ÷ number of groups.
+- Area ÷ one side = the other side.
+- Read the leftover with care: 2 1/2 servings means 2 full ones and **half a serving**, not half a cup.
+> A 3/4-yard ribbon is cut in 1/8-yard pieces. How many? => 3/4 × 8 = **6 pieces**
+~ serving = the amount for one
+?n You have 4 1/2 cups of rice. Each serving is 3/4 cup. How many servings? | 6 | servings | 0 :: 4.5 ÷ 0.75 = 6
+? A strip of land is 1/2 square mile in area and 3/4 mile long. How wide is it? | 2/3 mile | 3/8 mile | 1 1/2 miles | 1/4 mile :: 1/2 ÷ 3/4.
+!n A 10-foot board is cut in pieces of 2 1/2 feet. How many pieces? | 4 | pieces | 0 :: 10 ÷ 2.5 = 4
+! You run 2/3 mile in 1/6 hour. What is your speed? | 4 miles per hour | 1/9 mile per hour | 6 miles per hour | 5/6 mile per hour :: 2/3 × 6.
+! 5/8 pound of cheese is shared by 5. Each gets | 1/8 pound | 3 1/8 pounds | 1/5 pound | 5/13 pound :: 5/8 × 1/5.
+@g6 Factors, multiples and decimals | Shared factors, shared multiples and smooth decimal work.
+#
+^ I can find the greatest common factor.
+- The **GCF** is the biggest number that divides both.
+- **List** the factors, or use **prime factors**: 24 = 2·2·2·3, 36 = 2·2·3·3. Shared: 2·2·3 = **12**.
+- Use it to simplify fractions and to pull out a common factor: 24 + 36 = 12(2 + 3).
+- Clue words: *greatest, largest equal groups, with none left*.
+> 18 red and 30 blue beads go into identical bags with none left. What is the most bags? => GCF = **6 bags** (3 red, 5 blue each)
+~ greatest common factor = the largest number that divides two numbers
+~ prime factorization = a number written as a product of primes
+?n What is the GCF of 20 and 32? | 4 |  | 0 :: 32 ÷ 8 = 4
+? Which is 60 as a product of primes? | 2 × 2 × 3 × 5 | 6 × 10 | 4 × 15 | 2 × 30 :: Every factor is prime.
+!n What is the GCF of 45 and 60? | 15 |  | 0 :: 45 ÷ 3 = 15
+! 28 + 42 equals | 14(2 + 3) | 7(4 + 7) | 14(2 + 42) | 2(14 + 42) :: The GCF is 14.
+!n 48 pens and 36 pads are packed in identical kits with none left. What is the most kits? | 12 | kits | 0 :: 36 ÷ 3 = 12
+#
+^ I can find the least common multiple.
+- The **LCM** is the smallest number both go into.
+- **List** multiples of the larger one and check, or use the highest power of each prime: 12 = 2²·3, 18 = 2·3², LCM = 2²·3² = 36.
+- Shortcut: LCM = a × b ÷ GCF.
+- Clue words: *again at the same time, smallest number that*.
+> One bell rings every 6 min, another every 8. When do they ring together again? => LCM = **24 min**
+~ least common multiple = the smallest number that two numbers both divide
+?n What is the LCM of 9 and 12? | 36 |  | 0 :: 9 × 12 ÷ 3 = 36
+? The LCM of 5 and 7 is | 35 | 12 | 1 | 70 :: They share no factor but 1.
+!n Plates come in 10s and cups in 15s. What is the fewest of each to have equal numbers? | 30 |  | 0 :: 10 × 3 = 30
+!n What is the LCM of 4, 6 and 10? | 60 |  | 0 :: 4 × 15 = 60
+! Two lights blink every 4 s and 10 s. They blink together now. When next? | in 20 s | in 40 s | in 14 s | in 2 s :: The LCM of 4 and 10.
+#
+^ I can add, subtract and multiply decimals.
+- **Add, subtract**: line up the **points**. Fill with zeros.
+- **Multiply**: ignore the points, multiply, then count the decimal places in **both** factors.
+- 0.3 × 0.2 = 0.06: one place + one place = two.
+- Estimate to place the point: 4.9 × 2.1 is about 10.
+> 3.25 × 1.4 => 325 × 14 = 4,550. Three places: **4.55**
+~ decimal place = a position to the right of the point
+?n What is 12.6 − 4.85? | 7.75 |  | 0 :: 12.6 − 4.85 = 7.75
+?n What is 0.6 × 0.07? | 0.042 |  | 0 :: 0.6 × 0.07 = 0.042
+!n What is 7.08 + 15.9? | 22.98 |  | 0 :: 7.08 + 15.9 = 22.98
+!n What is 2.35 × 4.2? | 9.87 |  | 0 :: 2.35 × 4.2 = 9.87
+!n Gas costs $3.40 a gallon. How many dollars for 11.5 gallons? | 39.1 | dollars | 0 :: 3.40 × 11.5 = 39.1
+#
+^ I can use long division, with decimals too.
+- Divide, multiply, subtract, bring down. Put the point in the answer **straight above** the point in the number.
+- **Decimal divisor?** Move both points the same number of places until the divisor is whole: 7.2 ÷ 0.06 = 720 ÷ 6.
+- Not finished? Add zeros and go on: 7 ÷ 8 = 0.875.
+- That is how to turn a fraction into a decimal.
+> 8.64 ÷ 2.4 => 86.4 ÷ 24 = **3.6**
+~ quotient = the answer to a division
+?n What is 936 ÷ 26? | 36 |  | 0 :: 936 ÷ 26 = 36
+?n What is 4.5 ÷ 0.15? | 30 |  | 0 :: 4.5 ÷ 0.15 = 30
+!n What is 5 ÷ 16 as a decimal? | 0.3125 |  | 0 :: 5 ÷ 16 = 0.3125
+!n What is 22.95 ÷ 8.5? | 2.7 |  | 0 :: 22.95 ÷ 8.5 = 2.7
+! 6.3 ÷ 0.09 has the same answer as | 630 ÷ 9 | 63 ÷ 9 | 6.3 ÷ 9 | 63 ÷ 0.9 × 2 :: Move both points two places.
+@g6 Negative numbers | Go below zero and into all four quadrants.
+#
+^ I can place negative numbers on a number line.
+. Slide x below 0. Values left of the origin are negative. | {"params":{"x":-3}}
+- **Negative** numbers are less than 0 and sit to its **left** (or below).
+- Real uses: temperature, below sea level, money owed, floors below ground.
+- **0** means the starting point: sea level, freezing, no debt.
+- Fractions fit too: −1.5 is halfway between −1 and −2.
+> A diver is 20 m below the surface. Write it. => **−20 m**
+~ integer = a whole number or its opposite, such as −3, 0, 5
+~ negative = less than zero
+? Which number shows a debt of $15? | −15 | 15 | 0 | 1.5 :: Owing is below zero.
+? Where is −4 from 0? | 4 to the left | 4 to the right | At 0 | 4 above :: Negatives go left.
+!n It was 3°F and fell 8 degrees. What is the temperature? | -5 | °F | 0 :: 3 − 8 = -5
+! What does 0 mean for height above sea level? | At sea level | Very deep | The top | No water :: The starting point.
+! Which number is between −2 and −3? | −2.4 | −1.9 | −3.1 | 2.5 :: A little past −2.
+#
+^ I can use opposites and absolute value.
+. Move x to 4, then −4. Both are 4 steps from the origin. | {"params":{"x":4}}
+- **Opposites** are the same distance from 0 on different sides: 6 and −6. The opposite of the opposite is the number itself: −(−6) = 6.
+- **Absolute value**, |n|, is the **distance** from 0. It is never negative: |−7| = 7.
+- A debt of $30 is **bigger** than a debt of $20: |−30| > |−20|, though −30 < −20.
+> |−9| − |4| => 9 − 4 = **5**
+~ opposite = the number the same distance from 0 on the other side
+~ absolute value = the distance of a number from 0
+? What is the opposite of −12? | 12 | −12 | 0 | 1/12 :: Same distance, other side.
+? What is |−3.5|? | 3.5 | −3.5 | 0 | 5.3 :: Distance is positive.
+! What is −(−8)? | 8 | −8 | 0 | 16 :: The opposite of −8.
+! Which has the greatest absolute value? | −11 | 9 | −4 | 10 :: 11 from zero.
+!n What is |−6| + |2|? | 8 |  | 0 :: 6 + 2 = 8
+#
+^ I can order positive and negative numbers.
+. Slide x from −5 to 5. The numbers grow as you move right. | {"params":{"x":-5}}
+- **Right is greater.** −3 > −8.
+- With negatives, the one **closer to 0** is greater.
+- Any positive number is greater than any negative.
+- Compare fractions and decimals in the same form: −1/2 = −0.5 > −0.75.
+> Order −2, 3, −5, 0. => **−5, −2, 0, 3**
+~ inequality = a statement that uses < or >
+? Which is colder? | −12°C | −7°C | 0°C | 5°C :: Farthest below zero.
+? Which is true? | −6 < −1 | −6 > −1 | −6 = 6 | −1 < −6 :: −6 is farther left.
+! Order from least: −0.3, 0.2, −0.35. | −0.35, −0.3, 0.2 | −0.3, −0.35, 0.2 | 0.2, −0.3, −0.35 | −0.35, 0.2, −0.3 :: −0.35 is farther from 0.
+! Which place is highest? | 5 m below sea level | 12 m below | 40 m below | 9 m below :: −5 is greatest.
+! Which is greater than −1 1/2? | −1 1/4 | −2 | −1 3/4 | −1.6 :: It is closer to 0.
+#
+^ I can use all four quadrants.
+. Look at the axes. Both now go below zero. | {"params":{"x":-2}}
+- The axes make four **quadrants**, counted counterclockwise: **I** (+, +), **II** (−, +), **III** (−, −), **IV** (+, −).
+- (x, y) → **−x** reflects over the y-axis: (3, 2) ↔ (−3, 2). (x, −y) reflects over the x-axis.
+- **Distance** with the same x or y: use absolute values. On opposite sides of 0, **add**; on the same side, **subtract**.
+> Distance from (−3, 4) to (5, 4)? => 3 + 5 = **8**
+~ quadrant = one of the four parts of the coordinate plane
+~ reflection = a mirror image over a line
+? In which quadrant is (−4, 7)? | II | I | III | IV :: Left and up.
+? Reflect (2, −5) over the x-axis. | (2, 5) | (−2, −5) | (−2, 5) | (5, 2) :: y changes sign.
+!n How far is (6, −2) from (6, −9)? | 7 | units | 0 :: 9 − 2 = 7
+!n A rectangle has corners (−2, 3), (4, 3), (4, −1), (−2, −1). What is its perimeter? | 20 | units | 0 :: 2 × (6 + 4) = 20
+! (−1, −6) is in quadrant | III | II | IV | I :: Both are negative.
+@g6 Expressions | Write math with letters and rewrite it in useful ways.
+#
+^ I can use exponents.
+- 5^{3} means 5 × 5 × 5 = 125. **5** is the **base**, **3** the **exponent**.
+- Not 5 × 3! *Squared* means exponent 2, *cubed* means 3.
+- Exponents come **after parentheses** and **before** multiplying: 2 × 3^{2} = 2 × 9 = 18.
+- Any number to the power 1 is itself.
+> 4 + 2 × (1 + 2)^{2} => 4 + 2 × 9 = **22**
+~ base = the number that is multiplied
+~ exponent = how many times the base is used as a factor
+?n What is 2^{5}? | 32 |  | 0 :: 2 × 2 × 2 × 2 × 2 = 32
+?n What is 3 × 4^{2}? | 48 |  | 0 :: 3 × 4 × 4 = 48
+!n What is 10 + 6^{2} ÷ 4? | 19 |  | 0 :: 10 + 6 × 6 ÷ 4 = 19
+!n What is (5 − 2)^{3}? | 27 |  | 0 :: 3 × 3 × 3 = 27
+! Which is the same as 7 × 7 × 7 × 7? | 7^{4} | 4^{7} | 7 × 4 | 28 :: Four sevens multiplied.
+#
+^ I can write and evaluate expressions with variables.
+- A **variable** is a letter for a number. 3n means 3 × n. n/4 means n ÷ 4.
+- *5 less than x* is x − 5. *Twice the sum of y and 3* is 2(y + 3).
+- Parts: in 4x + 7, **4** is the **coefficient**, 4x and 7 are **terms**, 7 is the **constant**.
+- To **evaluate**, put in the number: 4x + 7 when x = 2 is 15.
+> Tickets are $8 each plus a $3 fee. Cost of n tickets? => **8n + 3**
+~ variable = a letter that stands for a number
+~ coefficient = the number multiplied by a variable
+~ term = a part of an expression joined by + or −
+? *6 more than a number* is | n + 6 | 6n | n − 6 | n/6 :: More than means add.
+?n What is 5a − 4 when a = 3? | 11 |  | 0 :: 5 × 3 − 4 = 11
+! *10 less than half of m* is | m/2 − 10 | 10 − m/2 | 2m − 10 | (m − 10)/2 :: Start with half of m.
+!n What is x^{2} + 2y when x = 4 and y = 5? | 26 |  | 0 :: 4 × 4 + 2 × 5 = 26
+! In 9w + 2, what is the coefficient? | 9 | 2 | w | 11 :: It multiplies w.
+#
+^ I can use the distributive property.
+- a(b + c) = ab + ac. **Multiply everything** inside.
+- 5(x + 3) = 5x + 15, not 5x + 3.
+- **Factoring** goes the other way: 12x + 18 = 6(2x + 3). Pull out the GCF.
+- It is great for mental math: 7 × 98 = 7(100 − 2) = 686.
+> Expand 4(2y − 5). => **8y − 20**
+~ distributive property = multiplying a sum by multiplying each part
+~ factor = write as a product
+? 3(x + 7) = | 3x + 21 | 3x + 7 | x + 21 | 3x + 10 :: 3 times both.
+? 10a + 15 = | 5(2a + 3) | 5(2a + 15) | 10(a + 15) | 25a :: The GCF is 5.
+! 6(2m − 3) = | 12m − 18 | 12m − 3 | 8m − 18 | 12m + 18 :: 6 × 2m and 6 × 3.
+! Factor 24n + 16. | 8(3n + 2) | 4(6n + 16) | 8(3n + 16) | 2(24n + 8) :: 8 is the GCF.
+!n Use 6 × (50 − 1) to find 6 × 49. | 294 |  | 0 :: 6 × 50 − 6 = 294
+#
+^ I can tell when expressions are equivalent.
+- **Equivalent** expressions have the same value for **every** value of the variable.
+- Combine **like terms** (same letter part): 3x + 5x = 8x. But 3x + 5 stays as it is.
+- x + x + x = 3x. x means 1x.
+- Test with a number to catch mistakes. One number that fails proves they are **not** equal.
+> Simplify 4a + 7 + 2a − 3. => **6a + 4**
+~ equivalent = always equal
+~ like terms = terms with the same variable part
+? y + y + y + y = | 4y | y^{4} | 4 + y | y + 4 :: Four of them.
+? 9b + 2 + 3b = | 12b + 2 | 14b | 12b + 5 | 9b + 5b :: Only the b terms join.
+! Which is equivalent to 2(x + 4) + x? | 3x + 8 | 3x + 4 | 2x + 8 | 2x^{2} + 8 :: 2x + 8 + x.
+! 5x + 3 and 8x are | not equivalent | always equal | both numbers | equal for all x :: Try x = 0: 3 and 0.
+! 7k − k = | 6k | 7 | 7k | 6 :: k is 1k.
+@g6 Equations and inequalities | Find the number that makes it true.
+#
+^ I can check whether a value is a solution.
+. Slide x and read y. The solution is the x where y hits the number you want. | {}
+- An **equation** says two sides are equal. A **solution** makes it **true**.
+- **Substitute** and check: is x = 4 a solution of 3x + 2 = 14? 12 + 2 = 14. Yes.
+- An inequality such as x > 5 has **many** solutions.
+> Is 6 a solution of n/2 = 4? => 6/2 = 3, not 4. **No.** The solution is 8.
+~ equation = a statement that two things are equal
+~ solution = a value that makes a statement true
+~ substitute = put a number in place of a letter
+? Which value solves x + 9 = 15? | 6 | 24 | 9 | 5 :: 6 + 9 = 15.
+? Which value solves 5m = 35? | 7 | 30 | 40 | 6 :: 5 × 7.
+! Is 3 a solution of 2x + 1 = 8? | No, it gives 7 | Yes | Only if x is 4 | It cannot be checked :: 2 × 3 + 1.
+! Which value from {2, 4, 6, 8} solves 20 − x = 14? | 6 | 8 | 4 | 2 :: 20 − 6.
+! Which value makes x > 7 true? | 7.1 | 7 | 6.9 | 0 :: It must be more than 7.
+#
+^ I can solve one-step equations.
+. The graph crosses each height once if it is a straight line, so there is one solution. | {"params":{"kind":0}}
+- Undo with the **inverse** operation, and do the **same to both sides**.
+- x + 7 = 12 → subtract 7. x − 4 = 9 → add 4. 6x = 42 → divide by 6. x/3 = 5 → multiply by 3.
+- (2/3)x = 8 → multiply by 3/2: x = 12.
+- **Check** by putting it back.
+> x/4 = 2.5 => multiply by 4: **x = 10**
+~ inverse operation = the one that undoes another
+?n Solve x − 13 = 28. | 41 |  | 0 :: 28 + 13 = 41
+?n Solve 8n = 60. | 7.5 |  | 0 :: 60 ÷ 8 = 7.5
+!n Solve y + 3.6 = 10. | 6.4 |  | 0 :: 10 − 3.6 = 6.4
+!n Solve (3/4)x = 18. | 24 |  | 0 :: 18 × 4 ÷ 3 = 24
+! A shirt costs $18 after $7 off. Which equation finds the first price? | p − 7 = 18 | p + 7 = 18 | 7p = 18 | 18 − p = 7 :: Price minus 7 is 18.
+#
+^ I can write and graph inequalities.
+. On a graph, everything above a height is greater than it. | {}
+- **<** less, **>** greater, **≤** at most, **≥** at least.
+- On a number line: **open circle** for < and > (not included), **closed** for ≤ and ≥. Shade the side that works.
+- *At least 12* → x ≥ 12. *Under 5* → x < 5. *No more than 20* → x ≤ 20.
+- There are endless solutions, not only whole numbers.
+> You must be at least 48 inches tall. => **h ≥ 48**, closed circle at 48, shade right.
+~ at least = that much or more
+~ at most = that much or less
+? *Fewer than 10* is | x < 10 | x > 10 | x ≥ 10 | x = 10 :: 10 is not included.
+? x ≥ 3 has a circle at 3 that is | closed | open | missing | red :: 3 counts.
+! *The bag can hold at most 50 pounds* is | w ≤ 50 | w ≥ 50 | w > 50 | w = 50 :: 50 or less.
+! Which is not a solution of x < 4? | 4 | 3.9 | 0 | −2 :: 4 is not less than 4.
+! An open circle at 7, shaded right, shows | x > 7 | x ≥ 7 | x < 7 | x = 7 :: More than 7.
+#
+^ I can link two variables with an equation.
+. Move x. The y value depends on it. | {"params":{"kind":0}}
+- The **independent** variable is the one you choose (time). The **dependent** one responds (distance).
+- d = 60t: put in t to get d. It fits a **table**, a **graph** and an **equation**.
+- To find the rule, look at how y changes when x goes up by 1.
+> x: 1, 2, 3. y: 4, 8, 12. Write the equation. => **y = 4x**
+~ independent variable = the one you choose or that changes first
+~ dependent variable = the one that depends on the other
+? You earn $12 an hour. Which equation fits? | p = 12h | h = 12p | p = h + 12 | p = 12 :: Pay is 12 for each hour.
+?n y = 3x + 2. What is y when x = 5? | 17 |  | 0 :: 3 × 5 + 2 = 17
+! In p = 12h, the dependent variable is | p | h | 12 | = :: Pay depends on hours.
+! x: 0, 1, 2. y: 5, 6, 7. What is the rule? | y = x + 5 | y = 5x | y = x − 5 | y = 6x :: Always 5 more.
+!n A car uses d = 55t. How many hours to go 220 miles? | 4 | h | 0 :: 220 ÷ 55 = 4
+@g6 Area of polygons | Turn any shape into rectangles and triangles.
+#
+^ I can find the area of a parallelogram.
+- Cut a triangle off one end and slide it to the other. You get a **rectangle**.
+- **A = b × h**. The **height** is **perpendicular** (straight up) to the base, not the slanted side.
+- Any side can be the base if you use the height that goes with it.
+> Base 9 cm, height 4 cm, slanted side 5 cm. => 9 × 4 = **36 cm²**. The 5 is a distractor.
+~ base = the side you measure from
+~ height = the straight-up distance from the base
+?n A parallelogram has base 12 m and height 7 m. What is its area? | 84 | m² | 0 :: 12 × 7 = 84
+? Which length do you not need for the area? | The slanted side | The base | The height | Both the base and height :: Only base and height.
+!n The area is 54 in² and the base is 9 in. What is the height? | 6 | in | 0 :: 54 ÷ 9 = 6
+!n Base 6.5 cm, height 4 cm, slanted side 4.8 cm. What is the area? | 26 | cm² | 0 :: 6.5 × 4 = 26
+! You lean a rectangle over into a parallelogram with the same side lengths. The area | gets smaller | gets bigger | stays the same | doubles :: The height drops.
+#
+^ I can find the area of a triangle.
+- A triangle is **half** a parallelogram: **A = ½ × b × h**.
+- The height may fall **outside** an obtuse triangle.
+- In a **right** triangle, the two legs are the base and height.
+- Know the area? h = 2A ÷ b.
+> Legs 6 ft and 8 ft in a right triangle. => ½ × 6 × 8 = **24 ft²**
+~ leg = one of the two sides that make the right angle
+?n A triangle has base 10 cm and height 7 cm. What is its area? | 35 | cm² | 0 :: 10 × 7 ÷ 2 = 35
+?n A right triangle has sides 5, 12 and 13. What is its area? | 30 | square units | 0 :: 5 × 12 ÷ 2 = 30
+!n A triangle has area 40 m² and base 16 m. What is its height? | 5 | m | 0 :: 2 × 40 ÷ 16 = 5
+! Two triangles have the same base and height but look different. Their areas are | equal | different | zero | doubled :: Only base and height count.
+!n A sail is a triangle 9 ft wide and 14 ft tall. What is its area? | 63 | ft² | 0 :: 9 × 14 ÷ 2 = 63
+#
+^ I can find the area of a trapezoid.
+- **A = ½ × (b_1 + b_2) × h**. The bases are the **parallel** sides.
+- Think: the average of the bases times the height.
+- Why? Two copies make a parallelogram with base b_1 + b_2.
+- Or split it into a rectangle and triangles.
+> Bases 5 and 9, height 4. => ½ × 14 × 4 = **28**
+~ trapezoid = a quadrilateral with parallel bases
+?n Bases 6 cm and 10 cm, height 5 cm. What is the area? | 40 | cm² | 0 :: (6 + 10) × 5 ÷ 2 = 40
+? In a trapezoid, the bases are the sides that are | parallel | longest | slanted | equal :: Top and bottom, usually.
+!n Bases 3.5 m and 8.5 m, height 6 m. What is the area? | 36 | m² | 0 :: (3.5 + 8.5) × 6 ÷ 2 = 36
+!n The area is 45 ft². The bases are 7 ft and 11 ft. What is the height? | 5 | ft | 0 :: 2 × 45 ÷ (7 + 11) = 5
+! Half the sum of the bases is the bases' | average | product | height | difference :: Then times the height.
+#
+^ I can find the area of combined shapes.
+- **Compose**: add simple shapes. **Decompose**: split it. Or **subtract** a missing part.
+- On the coordinate plane, use the points to find side lengths.
+- Write the area of each part and its units before you add.
+> A house front: a 10 × 8 rectangle with a triangle roof, base 10 and height 3. => 80 + 15 = **95 square units**
+~ decompose = break into simpler shapes
+?n A 12 × 5 rectangle joins a triangle with base 5 and height 4. What is the total area? | 70 | square units | 0 :: 12 × 5 + 5 × 4 ÷ 2 = 70
+?n A 10 × 10 square has a triangle cut out with base 10 and height 6. What area is left? | 70 | square units | 0 :: 10 × 10 − 10 × 6 ÷ 2 = 70
+!n A triangle has corners (0, 0), (8, 0), (3, 5). What is its area? | 20 | square units | 0 :: 8 × 5 ÷ 2 = 20
+!n A regular hexagon is split into 6 triangles, each with base 4 and height 3.5. What is its area? | 42 | square units | 0 :: 6 × 4 × 3.5 ÷ 2 = 42
+!n A 20 ft by 15 ft patio has a 6 ft by 4 ft planter in it. What area needs tile? | 276 | ft² | 0 :: 20 × 15 − 6 × 4 = 276
+@g6 Surface area and volume | Unfold solids and fill them, even with fractions.
+#
+^ I can match a solid to its net.
+. Change the shape and count its faces. | {"params":{"shape":0,"width":4,"depth":3,"height":2},"layers":{"ghost":true}}
+- A **net** is a solid unfolded flat.
+- **Box**: 6 rectangles, in 3 equal pairs. **Cube**: 6 squares. **Triangular prism**: 2 triangles + 3 rectangles. **Square pyramid**: 1 square + 4 triangles.
+- Not every set of 6 squares folds into a cube.
+> A net has 2 triangles and 3 rectangles. What is it? => A **triangular prism**.
+~ net = a flat pattern that folds into a solid
+~ face = a flat side of a solid
+? How many faces does a cube's net show? | 6 | 4 | 8 | 12 :: Six squares.
+? A net with one square and four triangles makes | a square pyramid | a cube | a cylinder | a triangular prism :: The triangles meet at the top.
+! In a box's net, how many different sizes of rectangle can there be at most? | 3 | 6 | 1 | 2 :: Opposite faces match.
+! Which solid has a net with two circles and a rectangle? | Cylinder | Cone | Sphere | Prism :: The rectangle wraps around.
+! Six squares in one straight row fold into | not a cube | a cube | a pyramid | a sphere :: Some would overlap.
+#
+^ I can find surface area.
+. Set a 5 by 3 by 2 box. Add the areas of all six faces. | {"params":{"shape":0,"width":5,"depth":3,"height":2}}
+- **Surface area** = total area of **all** faces, in square units.
+- Box: **SA = 2lw + 2lh + 2wh**. Cube: 6s².
+- For others, find each face from the net and add.
+- Wrapping, painting, covering → surface area.
+> Box 4 × 3 × 2 => 2(12) + 2(8) + 2(6) = **52 square units**
+~ surface area = the total area of the outside of a solid
+?n A cube has edges of 5 cm. What is its surface area? | 150 | cm² | 0 :: 6 × 5 × 5 = 150
+?n A box is 6 in by 4 in by 3 in. What is its surface area? | 108 | in² | 0 :: 2 × (6 × 4 + 6 × 3 + 4 × 3) = 108
+!n A square pyramid has a base side of 6 and triangles with height 5. What is its surface area? | 96 | square units | 0 :: 6 × 6 + 4 × 6 × 5 ÷ 2 = 96
+!n A triangular prism has two triangles of area 6 and rectangles of area 30, 40 and 50. What is its surface area? | 132 | square units | 0 :: 2 × 6 + 30 + 40 + 50 = 132
+!n An open box with no lid is 8 by 5 by 4. What area of card does it use? | 144 | square units | 0 :: 8 × 5 + 2 × 8 × 4 + 2 × 5 × 4 = 144
+#
+^ I can find volume with fractional edges.
+. Picture each unit cube cut in half along every edge. It takes 8 of them to fill 1 cube. | {"params":{"shape":0,"width":3,"depth":2,"height":2},"layers":{"cubes":true}}
+- V = l × w × h works with **fractions** too: 2 1/2 × 2 × 1/2 = 2 1/2.
+- Cubes with edges of 1/2 have volume **1/8**. So 8 of them fill 1 cubic unit.
+- To count small cubes: find how many fit along each edge, then multiply.
+> Box 1 1/2 × 1 × 2 in half-unit cubes: 3 × 2 × 4 = 24 cubes. => 24 × 1/8 = **3 cubic units**
+~ cubic unit = a cube 1 unit on each side
+? How many cubes with edges of 1/2 inch fill 1 cubic inch? | 8 | 2 | 4 | 6 :: 2 × 2 × 2.
+?n A box is 3.5 ft by 2 ft by 4 ft. What is its volume? | 28 | ft³ | 0 :: 3.5 × 2 × 4 = 28
+!n A cube has edges of 1.5 cm. What is its volume? | 3.375 | cm³ | 0 :: 1.5 × 1.5 × 1.5 = 3.375
+! A cube has edges of 1/3 yard. What is its volume? | 1/27 cubic yard | 1/9 cubic yard | 1 cubic yard | 1/3 cubic yard :: 1/3 × 1/3 × 1/3.
+!n How many cubes with edges of 1/2 fill a box 3 by 2 by 1? | 48 | cubes | 0 :: 6 × 4 × 2 = 48
+#
+^ I can choose between area, surface area and volume.
+. Look at the outside, then turn on the cubes to see the inside. | {"params":{"shape":0,"width":6,"depth":4,"height":3},"layers":{"cubes":true}}
+- **Fill** → volume. **Cover** → surface area. **One flat face** → area.
+- Match units first.
+- Work backward: V = 60, base area 12 → height 5.
+> Paint the 4 walls of a room 12 × 10 × 8 ft. => 2(96) + 2(80) = **352 ft²** (no floor or ceiling)
+~ dimension = a length, width or height
+?n A fish tank is 24 in by 12 in and is filled 10 in deep. How many cubic inches of water? | 2880 | in³ | 0 :: 24 × 12 × 10 = 2880
+? How much wrapping paper covers a gift is about | surface area | volume | length | weight :: The outside.
+!n A box has volume 90 cm³ and a base of 6 cm by 5 cm. What is its height? | 3 | cm | 0 :: 90 ÷ (6 × 5) = 3
+!n Soil fills a planter 1.5 m by 0.5 m by 0.4 m. How many cubic meters? | 0.3 | m³ | 0 :: 1.5 × 0.5 × 0.4 = 0.3
+!n Paint covers 50 ft² a can. How many cans for a cube with edges of 5 ft? | 3 | cans | 0 :: 6 × 5 × 5 ÷ 50 = 3
+@g6 Statistics | Ask, collect, center and spread.
+#
+^ I can spot a statistical question.
+- A **statistical question** expects **different answers** (variability): *How tall are the students in my class?*
+- *How tall is Sam?* has one answer, so it is not statistical.
+- A **distribution** shows all the values: its **center, spread** and **shape**.
+- Before you trust data, ask **how many** were asked, **how** it was measured, and in what **units**.
+> Make *How old is my teacher?* statistical. => ***How old are the teachers at my school?***
+~ statistical question = one whose answers vary
+~ variability = how much the values differ
+? Which is statistical? | How long do students sleep? | How long is this desk? | What is 5 × 3? | Who won in 2020? :: Answers vary.
+? Data on 3 students is weak because | it is a small group | it is too exact | it is a number | it is new :: Three may not be like the rest.
+! Which is not statistical? | How many days are in May? | How many pets do families have? | How far do people run? | How much do dogs weigh? :: One answer: 31.
+! What three things describe a distribution? | Center, spread, shape | Length, width, height | Title, key, scale | Who, what, when :: They sum it up.
+! *How many minutes did it take?* The word *minutes* gives the | unit | center | shape | sample :: Always say it.
+#
+^ I can find the mean and median.
+- **Mean**: add all, divide by how many. It is the fair-share value.
+- **Median**: the **middle** when in order. With two middles, average them.
+- **Mode**: the most common.
+- An **outlier** pulls the **mean** but hardly moves the median.
+> 4, 8, 6, 2, 30 => Mean: 50 ÷ 5 = **10**. In order 2, 4, 6, 8, 30: median **6**.
+~ mean = the sum divided by how many
+~ median = the middle value
+~ outlier = a value far from the rest
+?n What is the mean of 7, 9, 12, 12? | 10 |  | 0 :: (7 + 9 + 12 + 12) ÷ 4 = 10
+?n What is the median of 3, 11, 5, 8, 20? | 8 |  | 0 :: 3 + 5 = 8
+!n What is the median of 2, 4, 9, 10? | 6.5 |  | 0 :: (4 + 9) ÷ 2 = 6.5
+!n Four tests average 85. What is the total of the four scores? | 340 | points | 0 :: 85 × 4 = 340
+! Home prices on a street: four near $200,000 and one of $3 million. Which best shows a typical home? | Median | Mean | Range | The highest :: The outlier drags the mean up.
+#
+^ I can measure spread.
+- **Range** = max − min.
+- **Quartiles** split ordered data in four. **Q1** is the median of the lower half, **Q3** of the upper half. **IQR** = Q3 − Q1: the middle half.
+- **MAD** (mean absolute deviation): the average **distance from the mean**.
+- Small spread = values are close together, more consistent.
+> 2, 4, 6, 8. Mean 5. Distances 3, 1, 1, 3. MAD => 8 ÷ 4 = **2**
+~ range = the largest minus the smallest
+~ interquartile range = Q3 minus Q1
+~ mean absolute deviation = the average distance from the mean
+?n What is the range of 14, 9, 21, 17? | 12 |  | 0 :: 21 − 9 = 12
+?n Q1 is 12 and Q3 is 20. What is the IQR? | 8 |  | 0 :: 20 − 12 = 8
+!n Data: 1, 3, 5, 7, 9, 11, 13. What is Q3? | 11 |  | 0 :: 9 + 2 = 11
+!n Data: 6, 8, 10. What is the MAD, to 2 decimals? | 1.33 |  | 0.01 :: (2 + 0 + 2) ÷ 3 = 1.33
+! Two players average 10 points. Ana's MAD is 1 and Bo's is 6. Ana is | more consistent | better on average | taller | less steady :: Her scores stay close to 10.
+#
+^ I can read dot plots, histograms and box plots.
+- **Dot plot**: a dot for each value. **Histogram**: bars for equal **intervals**, touching. **Box plot**: min, Q1, median, Q3, max.
+- Each part of a box plot holds about **25%** of the data. A long part means spread out, not more data.
+- **Shape**: symmetric, skewed, peaks, gaps.
+- Symmetric → mean and MAD. Skewed or with outliers → median and IQR.
+> A box plot: 10, 15, 22, 30, 50. What part is above 30? => About **25%**.
+~ histogram = a bar graph of values grouped in equal intervals
+~ box plot = a graph of the five-number summary
+? What does the line inside the box show? | The median | The mean | The range | The mode :: The middle.
+? In a histogram, the bars | touch | have gaps always | are dots | show names :: The intervals run on.
+! What part of the data is inside the box of a box plot? | About 50% | 25% | 100% | 75% :: From Q1 to Q3.
+! Can you find the exact mean from a histogram? | No, values are grouped | Yes | Only if it is blue | If there are 5 bars :: The single values are hidden.
+! Data has a long tail to the right. Best center to report? | Median | Mean | Max | Range :: The tail pulls the mean.

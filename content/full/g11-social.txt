@@ -1,0 +1,555 @@
+@g11 Colonies to Constitution | From scattered settlements to a new kind of government.
+#
+^ I can describe colonial society.
+- **Regions**: **New England** (Puritans, towns, trade), **Middle** (mixed, grain, Quakers), **Chesapeake/South** (tobacco, rice, slavery). **Jamestown 1607**, Plymouth 1620.
+- **Indentured servants → slavery** after **Bacon's Rebellion 1676**. **Mercantilism**, Navigation Acts, **salutary neglect**. **House of Burgesses, Mayflower Compact**.
+- **Great Awakening, Enlightenment**. Native peoples: trade, disease, wars (King Philip's).
+- **Stono Rebellion** 1739.
+> After Bacon's Rebellion, planters feared poor whites => turned to **enslaved Africans**
+~ mercantilism = an economy run so the mother country gains wealth
+~ salutary neglect = Britain's loose enforcement of colonial laws
+? Self-government began with the | House of Burgesses | Stamp Act | Bill of Rights | Alamo :: Virginia, 1619.
+? Under mercantilism, colonies existed to | supply raw materials and buy goods | be free | rule Britain | train armies :: Wealth.
+! The Great Awakening encouraged people to | question old authority | obey priests | leave farms | learn Latin :: 1730s–40s.
+! Which colony was founded by Quakers? | Pennsylvania | Virginia | Georgia | Massachusetts :: William Penn.
+! Rice grew in South Carolina partly thanks to | West African knowledge | English farmers | cold weather | machines :: Enslaved skill.
+#
+^ I can explain the Revolution.
+- **1754–63** war → debt → end of neglect: **Proclamation 1763**, Sugar, **Stamp**, Townshend, Tea, **Intolerable Acts**. Response: boycotts, Sons of Liberty, **Continental Congress**.
+- **1776**: *Common Sense*, Declaration. **Saratoga 1777** → France. **Yorktown 1781**; **Paris 1783**.
+- Loyalists ~20%. Black soldiers both sides; women: **republican motherhood**; Native nations lost most.
+> Why did France join? => **Saratoga** showed Americans could win
+~ boycott = refusing to buy as protest
+~ republican motherhood = the idea that women should raise good citizens
+? Colonists hated the Stamp Act mainly because | they had no vote in Parliament | paper was rare | it was huge | the king died :: Representation.
+? Which came last? | Treaty of Paris | Saratoga | Lexington | Yorktown :: 1783.
+! The Proclamation of 1763 | banned settlement west of the Appalachians | taxed tea | freed slaves | began war :: Line.
+! Most Native nations sided with Britain because | it seemed better able to limit settlers | they loved the king | they were paid tea | France asked :: Land.
+! Lord Dunmore promised freedom to | enslaved people who joined the British | all colonists | Loyalist women | Hessians :: 1775.
+#
+^ I can explain the Constitution.
+- **Articles**: no tax, no courts, one vote each; **Shays's Rebellion** 1786–87. Success: **Northwest Ordinance**.
+- **1787**: Virginia vs. New Jersey plan → **Great Compromise**; **Three-Fifths**; slave trade until 1808; **Electoral College**.
+- **Federalists** (Hamilton, Madison, Jay: *Federalist 10, 51, 78*) vs. **Antifederalists** (Mason, Henry) → **Bill of Rights** 1791.
+- Principles: popular sovereignty, federalism, separation, checks, limited, judicial review (*Marbury* 1803).
+> *Ambition must be made to counteract ambition* => **Federalist 51**: checks
+~ federalism = power shared between nation and states
+~ ratify = to approve formally
+? Shays's Rebellion showed the Articles were | too weak | too strong | fair | popular :: No army.
+? The Bill of Rights was added to win over | Antifederalists | Loyalists | France | slaveholders :: Fear.
+! The Great Compromise set up | a House by population and a Senate with equal seats | one house | a king | three presidents :: Bicameral.
+! *Federalist 10* argues a large republic | controls factions | is impossible | needs a king | bans parties :: Many interests.
+! The Three-Fifths Compromise increased the power of | slaveholding states | free states | enslaved people | small states only :: More seats.
+#
+^ I can explain early parties.
+- **Washington**: precedents, cabinet, **Whiskey Rebellion**, neutrality, **Farewell** (no parties, no permanent alliances).
+- **Hamilton** (**Federalists**): bank, industry, loose construction, Britain. **Jefferson** (**Democratic-Republicans**): farms, states, strict, France.
+- **Adams**: XYZ, **Alien and Sedition Acts**; Virginia and Kentucky Resolutions. **Election of 1800**: peaceful transfer. **Marbury**. **Louisiana 1803**. **War of 1812**.
+- **Era of Good Feelings**, **Monroe Doctrine**.
+> Jefferson, strict reader, buys Louisiana => **contradiction** for the nation's gain
+~ strict construction = government may do only what the Constitution says
+~ nullification = the claim that states may cancel federal laws
+? Hamilton favored | a national bank | farms only | France | weak government :: Loose.
+? The election of 1800 mattered as | power passed peacefully between parties | Washington won | women voted | it began the war :: First.
+! The Sedition Act made it a crime to | criticize the government | drink | trade | vote :: 1798.
+! *Marbury v. Madison* gave the Court | judicial review | an army | new states | a bank :: Marshall.
+! Washington's Farewell Address warned against | parties and permanent alliances | trade | farming | the West :: 1796.
+@g11 Expansion, slavery and Civil War | A nation grows, then breaks over slavery.
+#
+^ I can explain Manifest Destiny.
+- **Market Revolution**: canals (**Erie 1825**), rail, cotton gin, Lowell. **Jackson**: common man, spoils, bank war, **Indian Removal Act 1830** → **Trail of Tears** (~4,000 Cherokee died) despite *Worcester v. Georgia*.
+- **Manifest Destiny** (O'Sullivan 1845): **Texas**, **Oregon**, **Mexican War 1846–48** → **Guadalupe Hidalgo**; **Gold Rush** 1849.
+- **Reform**: **Second Great Awakening**, abolition (**Garrison, Douglass, Tubman**), **Seneca Falls 1848**, temperance, Mann.
+> New land → *slave or free?* => **Wilmot Proviso** splits parties
+~ Manifest Destiny = the belief that the US was meant to spread to the Pacific
+~ temperance = the movement against alcohol
+? The Supreme Court in *Worcester* sided with | the Cherokee | Georgia | Jackson | settlers :: Ignored.
+? *All men **and women** are created equal* comes from | Seneca Falls | 1776 | Garrison | Lincoln :: 1848.
+! The Mexican War added | California and the Southwest | Florida | Louisiana | Alaska :: 1848.
+! The Erie Canal made ___ the leading port. | New York | Boston | Charleston | New Orleans :: 1825.
+! Critics such as Lincoln and Thoreau opposed the Mexican War as | a grab for slave land | too short | too far | a naval war :: Spot resolutions.
+#
+^ I can explain the sectional crisis.
+- **Missouri Compromise 1820** (36°30′); nullification 1832; **1850** (California free; **Fugitive Slave Act**); *Uncle Tom's Cabin*; **Kansas–Nebraska 1854** (popular sovereignty) → Bleeding Kansas → **Republicans**; ***Dred Scott* 1857**; **John Brown 1859**; **Lincoln 1860** → secession.
+- Cause: **slavery** — see the states' own declarations; Stephens's *Cornerstone Speech*.
+- Enslaved resistance: Nat Turner 1831, running away, culture.
+> *Our new government … its corner-stone rests upon the great truth that the negro is not equal …* => Confederate VP states the **cause**
+~ popular sovereignty = letting settlers vote on slavery
+~ secession = leaving the Union
+? *Dred Scott* held that | Black people were not citizens and Congress could not ban slavery in territories | slavery was over | states could tax | Kansas was free :: Taney.
+? The Republican Party formed to | stop slavery's spread | spread it | end tariffs | annex Mexico :: 1854.
+! The Kansas–Nebraska Act overturned the | Missouri Compromise | Constitution | Bill of Rights | Monroe Doctrine :: Line gone.
+! Northerners who had ignored slavery were angered by the | Fugitive Slave Act | gin | gold rush | Erie Canal :: Forced to help.
+! Best evidence for the cause of secession: | Southern states' own secession documents | a modern film | flags | songs :: Primary.
+#
+^ I can explain the war.
+- **Union**: 22 million, industry, rail, navy; **Confederacy**: 9 million (3.5 enslaved), defense, generals. **Anaconda Plan**.
+- **Antietam** → **Emancipation Proclamation** (Jan 1, 1863): war aim, blocks Britain; ~180,000 Black soldiers (54th). **Gettysburg, Vicksburg** July 1863. **Sherman**: total war. **Appomattox** April 9, 1865.
+- ~620,000–750,000 dead. **13th Amendment**.
+- Draft riots, habeas corpus, greenbacks, **Homestead Act**, Morrill.
+> Proclamation freed no one in Kentucky => It covered only **rebel areas**
+~ emancipation = freeing from slavery
+~ total war = attacking the enemy's economy as well as army
+? The two victories of July 1863: | Gettysburg and Vicksburg | Bull Run and Shiloh | Antietam and Atlanta | Richmond and Mobile :: Turning point.
+? The Emancipation Proclamation kept Britain | from backing the South | in the war | from cotton | in debt :: Antislavery.
+! The Union's greatest edge was | industry and people | generals | cotton | horses :: Resources.
+! Vicksburg gave the Union control of the | Mississippi | Potomac | Ohio | Atlantic :: Split.
+! Slavery was ended everywhere by the | 13th Amendment | Gettysburg Address | 14th | Homestead Act :: 1865.
+#
+^ I can explain Reconstruction.
+- **Lincoln 10%**, **Johnson** lenient → **Black Codes** → **Radical Republicans**: Freedmen's Bureau, military districts, **14th** (citizenship, equal protection), **15th** (vote). Johnson impeached 1868.
+- ~2,000 Black officeholders; schools; **sharecropping**. **KKK**, White League.
+- **Compromise of 1877**: troops leave → **Jim Crow**; poll tax, literacy, grandfather; ***Plessy* 1896**.
+- *Unfinished revolution* (Foner).
+> Was it a failure? => Amendments lasted, enforcement did not: **both**
+~ sharecropping = farming another's land for a share of the crop
+~ Black Codes = Southern laws limiting freedpeople
+? The 14th Amendment | gave citizenship and equal protection | ended slavery | gave women votes | banned alcohol :: 1868.
+? Reconstruction ended when | federal troops left in 1877 | Lincoln died | Grant lost | Plessy won :: Deal.
+! Sharecropping kept many families | in debt | in factories | rich | in school :: Cycle.
+! Grandfather clauses let ___ vote. | poor whites | Black men | women | veterans only :: Exemption.
+! Hiram Revels was | the first Black US senator | a general | a Klan leader | a judge :: 1870.
+@g11 Gilded Age and Progressives | Great wealth, great problems, and people who pushed back.
+#
+^ I can explain industry.
+- *Gilded* (Twain): shiny outside. **Railroads** 1869; **Bessemer** steel; Edison, Bell. **Carnegie** (**vertical**), **Rockefeller** (**horizontal**, trust), Morgan, Vanderbilt. *Captains* or *robber barons*?
+- **Social Darwinism**, **Gospel of Wealth**, laissez-faire. **Sherman Antitrust Act 1890** (weak, used on unions).
+- **Political machines**: Tammany, Tweed; **Pendleton Act** 1883.
+- West: **Dawes Act 1887**, buffalo, **Wounded Knee 1890**. New South.
+> Own mines, ships, mills => **Vertical** integration
+~ trust = companies joined under one control
+~ political machine = a group that trades favors for votes
+? Rockefeller buying up rival refineries is | horizontal integration | vertical | laissez-faire | a pool of labor :: Same stage.
+? The Gospel of Wealth said the rich should | give their fortunes for public good | pay no wages | pray | rule :: Carnegie.
+! The Dawes Act broke up | tribal lands | trusts | unions | railroads :: 90 million acres lost.
+! The Pendleton Act required | exams for federal jobs | votes for women | gold | short hours :: Civil service.
+! Machines won immigrant votes by | giving jobs and help | speeches in Latin | closing banks | raising rents :: Favors.
+#
+^ I can explain the labor movement.
+- 10–12 h, 6 days, danger, child labor. **Knights of Labor** (all) → **Haymarket 1886**; **AFL** (Gompers: skilled; wages, hours). **IWW**.
+- **Strikes**: Great Railroad 1877, **Homestead 1892**, **Pullman 1894** (Debs; federal injunction). Government sided with owners. **Triangle Fire 1911**: 146 died.
+- **Populists** 1892: farmers: **free silver**, income tax, direct Senate election; Bryan's *Cross of Gold*.
+- Tools: strike, boycott vs. lockout, blacklist, scabs, yellow-dog.
+> Populist ideas failed in 1896 => but many became **law** later
+~ injunction = a court order to stop an action
+~ collective bargaining = workers negotiating as a group
+? After Haymarket the public linked unions with | violence | safety | wealth | farms :: Knights fade.
+? The AFL focused on | skilled workers' pay and hours | revolution | all workers | farming :: Bread and butter.
+! Populists wanted free silver to | raise prices and ease debts | buy jewels | please banks | end farms :: Inflation.
+! The Pullman Strike was ended by | federal troops and an injunction | higher pay | a vote | fire :: 1894.
+! The Triangle Fire led to | safety laws | fewer unions | cheaper shirts | war :: Locked doors.
+#
+^ I can explain immigration and cities.
+- **New immigrants** 1880–1920: ~20+ million; South/East Europe; Ellis Island; Asia: **Angel Island**. **Push/pull**. **Nativism**: **Chinese Exclusion 1882**, literacy test 1917, **quotas 1924**.
+- **Cities**: tenements (**Riis**, *How the Other Half Lives*), sweatshops, sewers. **Settlement houses**: **Jane Addams**, Hull House.
+- **Assimilation** vs. enclaves. **Great Migration** from 1910.
+- Leisure, department stores.
+> Riis uses flash photos => shock leads to **housing law**
+~ nativism = favoring native-born people over immigrants
+~ settlement house = a center offering help in poor neighborhoods
+? The first law to ban a group by nationality: | Chinese Exclusion Act | Dawes Act | Quota Act | Sherman Act :: 1882.
+? Hull House offered | classes, child care, advice | gold | votes | land :: Chicago.
+! The 1924 quotas favored immigrants from | northern and western Europe | Asia | Italy | Russia :: Old mix.
+! Ethnic neighborhoods helped newcomers with | language, jobs, faith | gold | voting laws | farming :: Support.
+! Jacob Riis was a | photographer and reporter | mayor | banker | union boss :: Muckraker.
+#
+^ I can explain Progressive reform.
+- **1890–1920**: government can fix. **Muckrakers**: **Sinclair** *The Jungle* → **Meat Inspection, Pure Food and Drug 1906**; **Tarbell**; Steffens; **Ida B. Wells** (lynching).
+- **State**: La Follette; **initiative, referendum, recall**, direct primary. **T. Roosevelt**: Square Deal, trusts, **conservation**; Taft; **Wilson**: Clayton, FTC, **Federal Reserve 1913**.
+- **Amendments**: **16** income tax, **17** senators, **18** Prohibition, **19** women's vote. *Muller*.
+- **Limits**: race. **Du Bois** (NAACP 1909) vs. **Washington**. Empire: 1898, Philippines, Panama Canal.
+> *I aimed at the public's heart, and by accident I hit it in the stomach.* => **Sinclair**
+~ muckraker = a journalist who exposed wrongs
+~ referendum = a public vote on a law
+? The 17th Amendment lets voters elect | senators | presidents directly | judges | governors :: 1913.
+? A recall lets voters | remove an official early | propose a law | count again | change parties :: Direct democracy.
+! W. E. B. Du Bois demanded | full civil rights at once | patience and trade skills first | moving to Africa | no schools :: Niagara, NAACP.
+! After 1898 the US gained | Puerto Rico, Guam and the Philippines | Hawaii from Spain | Cuba as a state | Alaska :: War with Spain.
+! A failure of Progressivism was its | neglect of racial justice | food laws | conservation | primaries :: Wilson segregated offices.
+@g11 World War I and the 1920s | A war to end wars, then a roaring decade.
+#
+^ I can explain the path from neutrality to war.
+- **1914** neutral; trade and loans to Allies; propaganda; ***Lusitania* 1915**; *He kept us out of war* 1916. **Unrestricted submarine warfare**, **Zimmermann note** → April **1917**: *safe for democracy*.
+- **AEF**, Pershing; **Meuse–Argonne**; 116,000 US dead. **Harlem Hellfighters**.
+- **14 Points; League**; Senate (**Lodge**, Article X) **rejects** Treaty 1919–20.
+> Why no League for US? => Fear that **Article X** would drag it into wars
+~ reservations = changes senators demanded in the treaty
+~ isolationism = staying out of other nations' affairs
+? Immediate cause of US entry: | unrestricted submarine warfare | Pearl Harbor | the *Maine* | Sarajevo :: 1917.
+? US banks' loans went mostly to | the Allies | Germany | Russia after 1917 | Mexico :: Ties.
+! Leader of Senate opposition to the treaty: | Henry Cabot Lodge | Pershing | Debs | Hoover :: Republican.
+! Wilson hurt his own cause by | refusing to compromise | leaving office | joining Germany | skipping Paris :: Stroke, stubborn.
+! The Harlem Hellfighters fought mostly beside | French troops | Russians | British | Germans :: Segregated US army.
+#
+^ I can explain the home front.
+- **Selective Service**; War Industries Board; Food Administration (Hoover: *Meatless Mondays*); **Liberty Bonds**; **CPI** (Creel).
+- **Espionage 1917, Sedition 1918**; **Debs** jailed; ***Schenck*** (*clear and present danger*). Anti-German feeling.
+- Women's jobs → **19th** 1920; **Great Migration**. **Influenza** (675,000 US dead).
+- **Red Scare** 1919–20: **Palmer Raids**; **Red Summer**; **Sacco and Vanzetti**.
+> *Free speech would not protect a man falsely shouting fire in a theatre* => **Schenck**
+~ Red Scare = a wave of fear of communists
+~ propaganda = biased messages made to shape opinion
+? *Schenck* said speech may be limited if it creates | a clear and present danger | dislike | debate | taxes :: 1919.
+? The Palmer Raids targeted | suspected radicals and immigrants | banks | brewers | Klan members :: 1919–20.
+! Black Southerners moved north for | jobs and less terror | land | cotton | cool weather only :: Migration.
+! The CPI's work was | selling the war to the public | building ships | feeding troops | drafting men :: Creel.
+! Red Summer of 1919 refers to | racial violence in many cities | strikes in Russia | hot weather | fires :: White mobs.
+#
+^ I can describe 1920s culture.
+- **Jazz**, radio, movies, **flappers**, **Harlem Renaissance** (Hughes, Hurston, Armstrong, Ellington), Lindbergh, sports. **Marcus Garvey**: pride, UNIA.
+- **Clash**: city vs. country, modern vs. traditional: **Scopes Trial 1925** (evolution), **Prohibition** (speakeasies, Capone) repealed by 21st 1933; **new KKK** (4 million+); **1924 quotas**.
+- Lost Generation.
+> Darrow vs. Bryan => **Scopes**: science and fundamentalism
+~ flapper = a young woman of the 1920s who broke old rules
+~ fundamentalism = belief in the literal truth of the Bible
+? The Scopes Trial was about | teaching evolution | drinking | jazz | voting :: Tennessee.
+? Prohibition helped | organized crime grow | end all drinking | farmers | the army :: Capone.
+! Garvey taught | Black pride and economic independence | integration by courts | farming only | silence :: Back to Africa.
+! The 1920s Klan differed from the first by also targeting | immigrants, Catholics and Jews | farmers | bankers only | flappers only :: National.
+! A cause of new mass culture was | radio and movies | TV | telegraph | canals :: Shared.
+#
+^ I can explain the boom.
+- **Normalcy** (Harding; **Teapot Dome**), **Coolidge**: *business of America is business*; Mellon tax cuts; high tariffs.
+- **Ford**: assembly line, $5 day, Model T $290; **installment buying**, ads, electricity. Suburbs.
+- **Weak spots**: farmers, unequal income, **overproduction**, **buying on margin**, bank risk.
+- **Welfare capitalism**; unions fall.
+> Pay 10%, borrow 90% to buy stock => **Margin**: a small drop ruins you
+~ installment plan = paying over time
+~ buying on margin = buying stock with borrowed money
+? Which group did NOT share the boom? | Farmers | Car makers | Radio firms | Advertisers :: Crop prices fell.
+?n You buy $1,000 of stock with 10% down. How many dollars are borrowed? | 900 | $ | 0 :: 1000 × 0.9 = 900
+! The assembly line made cars | cheaper | slower | rarer | handmade :: Model T.
+! Coolidge believed government should | stay out of business | run factories | tax the rich more | build dams :: Laissez-faire.
+! Teapot Dome was a scandal over | oil leases | tea | stocks | elections :: Harding.
+@g11 Depression and New Deal | The worst crash, and a new role for government.
+#
+^ I can explain the causes.
+- **Oct 29, 1929**: Black Tuesday = **trigger**. Causes: overproduction/**underconsumption**, inequality, **bank failures** (~9,000), margin, farm crisis, **Smoot–Hawley 1930**, tight **Fed**, gold, war debts.
+- 1933: **25%** jobless; output −30%.
+- **Hoover**: rugged individualism, volunteer; **RFC**; Bonus Army 1932.
+- Vicious circle.
+> Fear → withdraw money → banks close → less spending => **spiral**
+~ Smoot–Hawley Tariff = a 1930 tax on imports that cut world trade
+~ deflation = falling prices
+? The crash was a trigger, not the only cause, since | the economy was already weak | it was small | it came in 1933 | stocks rose :: Deep causes.
+? Smoot–Hawley led other countries to | tax US goods | buy more | lend | join the war :: Trade fell.
+! A *bank run* happens when | many people withdraw at once | robbers flee | banks merge | rates fall :: Panic.
+! Hoover resisted direct aid because he believed in | self-reliance | socialism | big government | war :: Individualism.
+! The Bonus Army wanted | early payment promised to veterans | jobs in Europe | land | Hoover's re-election :: 1932.
+#
+^ I can describe daily life.
+- **Hoovervilles**, breadlines, hoboes; families delayed; **Dust Bowl** → **Okies** → California. Black unemployment ~50%; **Mexican repatriation** (up to ~1 million+, many citizens). Women's *pink-collar* jobs.
+- **Culture**: movies, radio, *Grapes of Wrath*; **Dorothea Lange** *Migrant Mother*.
+- Mental strain, thrift for life.
+> Lange's photo => pushes government **aid** to camps
+~ Hooverville = a shantytown of homeless people
+~ repatriation = sending people to a country of origin
+? The Dust Bowl was made worse by | plowing grass and drought | floods | dams | snow :: Great Plains.
+? Black workers were often | last hired, first fired | paid more | exempt | farmers in the North :: Rate double.
+! *The Grapes of Wrath* follows | Oklahoma migrants to California | bankers | soldiers | miners in Alaska :: Joads.
+! Many people deported to Mexico in the 1930s were | US citizens | criminals | rich | soldiers :: Injustice.
+! Cheap entertainment that boomed: | movies | yachts | opera | TV :: Escape.
+#
+^ I can explain the New Deal.
+- **FDR 1933**: **Relief, Recovery, Reform**; *First 100 Days*; **bank holiday**, **fireside chats**.
+- **CCC, WPA, PWA** (jobs); **AAA** (pay to grow less), **NRA** (struck down); **TVA**; **FDIC, SEC**; **Social Security 1935**; **Wagner Act** (unions); FLSA 1938.
+- **Critics**: right (too much); left: **Huey Long**, Townsend, Coughlin. **Court packing** 1937 fails.
+- **Keynes**: spend in a slump.
+> Insure deposits => **FDIC** stops bank runs
+~ relief, recovery, reform = help now, restart, prevent
+~ deficit spending = spending more than taxes bring in
+? The Civilian Conservation Corps | hired young men for parks and forests | insured banks | set prices | sold stock :: CCC.
+? The Wagner Act protected | the right to form unions | banks | farmers | stockholders :: 1935.
+! FDR tried to add Supreme Court justices since the Court | struck down his programs | was empty | asked | was too young :: 1937.
+! Social Security gave | pensions and jobless pay | free cars | land | tuition :: 1935.
+! The SEC watches | the stock market | rivers | schools | unions :: Reform.
+#
+^ I can judge the legacy.
+- **Did it end the Depression?** Eased: 25% → 14% (1937), but **WWII** ended it. 1937 recession after cuts.
+- **Lasting**: safety net, federal role, unions, infrastructure, Democratic **coalition** (labor, cities, Black voters, South).
+- **Limits**: farm and domestic workers left out of Social Security; **redlining** (HOLC, FHA); segregated camps. **Eleanor**, Black Cabinet, **Frances Perkins**. Indian Reorganization Act.
+- Debate goes on.
+> Farm and house workers excluded => ~65% of **Black workers** left out
+~ redlining = refusing loans in certain, often Black, areas
+~ coalition = groups joined for a shared goal
+? What finally ended high unemployment? | War production | The NRA | Tariffs | Hoover :: 1940s.
+? Frances Perkins was | the first woman in the cabinet | a judge | a singer | first lady :: Labor.
+! Redlining's long effect is | a wealth gap in home ownership | better loans | more farms | none :: Inheritance.
+! A lasting change was that people expect the government to | help in economic crises | stay out | own farms | end banks :: Role.
+! Black voters moved in the 1930s toward the | Democrats | Republicans | Populists | Whigs :: Realignment.
+@g11 World War II and home front | Total war remakes America.
+#
+^ I can explain US entry.
+- **Neutrality Acts**, America First → **Cash and Carry** 1939 → destroyers for bases → **Lend-Lease 1941** (*arsenal of democracy*) → **Atlantic Charter**. **Four Freedoms**.
+- Japan: oil embargo → **Dec 7, 1941**: 2,403 killed. Germany declares war Dec 11.
+- **Europe first**. Refugees refused (*St. Louis*).
+> Lend a hose when a neighbor's house burns => FDR explaining **Lend-Lease**
+~ arsenal of democracy = FDR's phrase for the US supplying the Allies
+~ embargo = a ban on trade
+? Order of steps: | Neutrality, Cash and Carry, Lend-Lease, war | War, Lend-Lease, Neutrality, Cash | Lend-Lease, Cash, Neutrality, war | Cash, war, Neutrality, Lend-Lease :: 1935–41.
+? The Four Freedoms include freedom from | want and fear | tax | work | Britain :: Speech, worship.
+! *Europe first* meant | defeating Germany had priority | ignoring Japan | trading with Europe | leaving Asia for good :: Strategy.
+! America First wanted to | stay out of the war | invade | help Britain | join the League :: Lindbergh.
+! The Atlantic Charter was made by | FDR and Churchill | Stalin and Hitler | Truman and Attlee | Wilson and Lodge :: Aug 1941.
+#
+^ I can explain mobilization.
+- **16 million** served. **War Production Board**: 300,000 planes. **Rationing**, bonds, scrap, victory gardens; unemployment ~1%.
+- **Women**: **Rosie**, WACs, WASPs. **Double V**: win abroad and against racism; **A. Philip Randolph** → **Executive Order 8802**; **Tuskegee Airmen**; Detroit riot 1943. **Bracero**; **Zoot Suit Riots**; **Navajo Code Talkers**.
+- 442nd: most decorated.
+> Threat of a march on Washington => **8802**: no bias in defense jobs
+~ Double V = victory over fascism abroad and racism at home
+~ Bracero Program = bringing Mexican farm workers in wartime
+? Rosie the Riveter stood for | women in war factories | nurses only | spies | farm wives :: *We can do it*.
+? Executive Order 8802 banned | racial discrimination in defense industries | strikes | rationing | Japanese food :: 1941.
+! Who worked farms under the Bracero Program? | Mexican laborers | POWs only | students | soldiers :: 1942–64.
+! The Zoot Suit Riots were attacks on | young Mexican Americans | tailors | sailors by Japan | farmers :: Los Angeles 1943.
+! Rationing let the government | send scarce goods to troops | raise prices | end jobs | tax food :: Shares.
+#
+^ I can discuss Japanese American incarceration.
+- **Executive Order 9066**, Feb 1942: ~**120,000**, two-thirds **citizens**, from the West Coast to 10 camps (**Manzanar**). Lost homes, farms.
+- No proven case of spying. Causes: racism, fear, farm rivals. Hawaii: mostly not held. Few Germans, Italians.
+- ***Korematsu* 1944** upheld; 442nd RCT; *no-no boys*. **1988 Civil Liberties Act**: apology, $20,000. Repudiated 2018.
+- Words: *internment* vs. **incarceration**.
+> Justice Murphy: it falls into *the ugly abyss of racism* => **dissent**
+~ incarceration = being locked up
+~ due process = fair legal treatment before losing freedom
+? About what share were US citizens? | Two-thirds | None | A tenth | All :: Born here.
+? *Korematsu* ruled that removal was | constitutional | illegal | a tax | finished :: 6–3.
+! In 1988 Congress | apologized and paid survivors | reopened camps | denied it | gave land :: Redress.
+! The best evidence that military need was not the real reason: | far more people of Japanese descent in Hawaii stayed free | it was warm | camps were far | the war was short :: Compare.
+! The 442nd Regiment was | Japanese American soldiers | camp guards | pilots from Alabama | code talkers :: Italy, France.
+#
+^ I can explain the outcome.
+- **D-Day**, Bulge, V-E; Midway → Okinawa; atomic bombs; V-J. **400,000+** US dead.
+- **Yalta, Potsdam**; **UN**; Nuremberg; Marshall. US: half of world output; **superpower**.
+- **GI Bill 1944**: college, homes (mostly whites benefited). **Baby boom**. Truman desegregates army **1948**.
+- Women pushed out of jobs, but change began.
+> GI Bill → millions to college => **middle class** grows
+~ GI Bill = benefits for veterans: school, loans
+~ baby boom = the jump in births 1946–64
+? The GI Bill paid for | college and home loans | cars | uniforms | farms in France :: 1944.
+? In 1948 Truman ordered | an end to segregation in the military | internment | the bomb | Vietnam :: 9981.
+! After 1945 US power was unusual because | its land was undamaged and industry strong | it had no debts | it owned Europe | it was neutral :: Half of output.
+! Many Black veterans could not use the GI Bill because | local banks and colleges shut them out | they did not apply | it ended | it paid gold :: Discrimination.
+! The Fair Deal was the program of | Truman | FDR | Eisenhower | Hoover :: Health care failed.
+@g11 Cold War America | Fear abroad and at home.
+#
+^ I can explain containment.
+- **Kennan's Long Telegram**; **Truman Doctrine** (Greece, Turkey), **Marshall Plan**, Airlift, **NATO**, **NSC-68**. **Korea** 1950–53; MacArthur fired.
+- **Eisenhower**: **massive retaliation**, brinkmanship, CIA (Iran, Guatemala), **domino**; **military–industrial complex** warning.
+- **Sputnik** → NASA, NDEA. **Kennedy**: Bay of Pigs, Missile Crisis, Peace Corps.
+> *We must guard against … the military-industrial complex.* => **Eisenhower**, 1961
+~ brinkmanship = going to the edge of war to win
+~ military–industrial complex = close ties of army and arms makers
+? Truman fired MacArthur for | publicly defying him on China | losing | spying | age :: Civilian control.
+? NDEA funds after Sputnik went to | science and language education | farms | highways | films :: 1958.
+! NSC-68 called for | a large military build-up | disarming | leaving NATO | trade with Stalin :: 1950.
+! The Truman Doctrine first aided | Greece and Turkey | Cuba | Vietnam | Japan :: 1947.
+! The Peace Corps sends | volunteers abroad | troops | spies | food only :: Kennedy.
+#
+^ I can explain McCarthyism.
+- **Second Red Scare**: Soviet bomb, China, spies (**Rosenbergs**, Hiss). **HUAC**, Hollywood Ten, **blacklist**; **loyalty oaths** (Truman); **Lavender Scare**.
+- **Joseph McCarthy** 1950–54: lists, no proof; **Army–McCarthy hearings**: *Have you no sense of decency?*; censured.
+- **Murrow**; *The Crucible*.
+- Legacy: fear vs. civil liberties.
+> *I have here in my hand a list …* the number kept changing => **no evidence**
+~ McCarthyism = accusing people of disloyalty without proof
+~ blacklist = a list of people denied work
+? McCarthy fell after | televised hearings showed his bullying | he found spies | Stalin died | he won election :: 1954.
+? HUAC investigated | alleged communists | tax cheats | the Klan mostly | banks :: House.
+! Real spies existed, yet McCarthyism harmed | many innocent people | only spies | only the army | no one :: Nuance.
+! A TV journalist who challenged McCarthy: | Edward R. Murrow | Walter Lippmann | Hearst | Riis :: *See It Now*.
+! The Lavender Scare removed from government | gay employees | farmers | veterans | women voters :: Thousands.
+#
+^ I can explain Vietnam at home and abroad.
+- **Gulf of Tonkin 1964** → LBJ: 543,000 troops by 1969. Guerrilla war, **search and destroy**, napalm, **My Lai**. **Credibility gap**; **Tet 1968**.
+- **Antiwar**: teach-ins, draft resistance, **Kent State 1970**, Pentagon Papers. **Nixon**: Vietnamization, Cambodia bombing; Paris 1973; Saigon 1975.
+- **War Powers Act 1973**, end of draft, **26th Amendment** (vote at 18). Wary of war.
+- **Great Society**: Medicare, Medicaid, Head Start.
+> TV says *progress*, Tet shows battles everywhere => **credibility gap**
+~ credibility gap = difference between what leaders say and the truth
+~ Vietnamization = shifting fighting to South Vietnam's army
+? The Gulf of Tonkin Resolution gave the president | power to widen the war without a declaration | a peace treaty | more troops for Korea | the draft's end :: 1964.
+? The Pentagon Papers showed | leaders had misled the public | the war was won | spies | troop names :: Ellsberg.
+! Voting age fell to 18 since | young people could be drafted | schools asked | parents wished | it was 16 before :: 1971.
+! The War Powers Act tries to | limit presidents' use of troops | raise armies | end NATO | fund war :: 60 days.
+! War costs weakened LBJ's | Great Society | navy | New Frontier | Square Deal :: Guns and butter.
+#
+^ I can explain détente and the 1970s.
+- **Nixon–Kissinger**: *realpolitik*; **China 1972**; **SALT I**. EPA, Title IX.
+- **Watergate**: break-in 1972, tapes, *US v. Nixon*, resigned **Aug 1974**; Ford's pardon.
+- **Stagflation**, OPEC 1973. **Carter**: **Camp David 1978**, **Iran hostages** (444 days), Afghanistan → end of détente.
+- *Roe* 1973; ERA fails.
+> High unemployment + high inflation => **Stagflation**
+~ stagflation = slow growth with rising prices
+~ executive privilege = a president's claim to keep talks secret
+? In *US v. Nixon* the Court said the president must | hand over the tapes | resign | pay | stay :: Not above law.
+? Nixon's visit to China aimed to | gain leverage on the USSR | start war | buy land | end NATO :: Triangle.
+! Camp David brought peace between Egypt and | Israel | Iran | Syria | Iraq :: 1978.
+! Détente ended after the USSR invaded | Afghanistan | Poland | Hungary | China :: 1979.
+! Title IX banned | sex discrimination in school programs | busing | prayer | drugs :: 1972.
+@g11 Civil rights movement | Ordinary people changed the law.
+#
+^ I can explain segregation and early challenges.
+- **Jim Crow**, *Plessy*; lynching (Wells; **Emmett Till 1955**); disfranchisement. **De jure** vs. **de facto**.
+- **NAACP** legal plan: Houston, **Thurgood Marshall** → ***Brown v. Board* 1954**: *separate … inherently unequal*. *Massive resistance*; **Little Rock 1957**.
+- WWII, Great Migration, Cold War image set the stage. *Mendez v. Westminster* 1947.
+> Doll test => shows harm to children's **self-worth** in *Brown*
+~ de jure = by law
+~ de facto = by practice, not law
+? *Brown* overturned | Plessy | Dred Scott | Marbury | Schenck :: 1896.
+? At Little Rock Eisenhower | sent troops to protect nine students | closed schools | sided with the governor | did nothing :: 1957.
+! Northern neighborhoods split by custom and loans are ___ segregation. | de facto | de jure | illegal | federal :: Practice.
+! Mamie Till chose an open casket to | show the world the brutality | follow a rule | save money | please press :: 1955.
+! The NAACP's main tool was | lawsuits | sit-ins | war | strikes :: Courts.
+#
+^ I can explain key campaigns.
+- **Montgomery 1955–56**: Parks, King, Robinson: 381 days. **Sit-ins 1960** Greensboro → **SNCC** (Ella Baker). **Freedom Rides 1961**. **Birmingham 1963**: Children's Crusade, Connor. **March on Washington**. **Freedom Summer 1964**; Hamer. **Selma 1965**: Bloody Sunday.
+- **Nonviolent direct action**: create tension so law must act. TV.
+- Groups: SCLC, SNCC, CORE, NAACP.
+> Dogs and hoses on the evening news => pushes Kennedy to propose a **civil rights bill**
+~ sit-in = refusing to leave a segregated place
+~ direct action = protest that confronts injustice openly
+? The Greensboro sit-ins were started by | college students | ministers | lawyers | soldiers :: 1960.
+? Freedom Riders tested | bus station segregation | schools | voting | trains in the North :: Interstate.
+! Selma's marches led most directly to the | Voting Rights Act | Fair Housing Act | 24th Amendment | Brown :: 1965.
+! Ella Baker believed in | group-centered leadership | one great leader | courts only | silence :: SNCC.
+! Nonviolent protest works by | showing injustice and winning public support | hiding | force | bribery :: Moral pressure.
+#
+^ I can explain the laws.
+- **Civil Rights Act 1964**: public places, jobs (Title VII: race, color, religion, **sex**, origin). **24th**: no poll tax (federal). **Voting Rights Act 1965**: literacy tests out, federal examiners; Mississippi registration 7% → 60%. **Fair Housing 1968**. *Loving* 1967. **Immigration Act 1965**.
+- LBJ; filibuster broken.
+- *Shelby County* 2013 weakened VRA. **Affirmative action**: *Bakke* 1978; ended in admissions **2023**.
+> Hotel refuses a guest for race in 1965 => breaks the **1964 Act**
+~ affirmative action = steps to include groups once excluded
+~ filibuster = talking to block a Senate vote
+? Title VII covers | employment | housing | voting | schools' sports :: 1964.
+? The Voting Rights Act ended | literacy tests | parties | poll workers | primaries :: 1965.
+! The Immigration Act of 1965 | ended national-origin quotas | closed borders | banned Asians | began Ellis Island :: New waves.
+! *Loving v. Virginia* struck down bans on | interracial marriage | busing | sit-ins | unions :: 1967.
+! Which law came after King's murder? | Fair Housing Act | Civil Rights Act | Voting Rights Act | 24th Amendment :: April 1968.
+#
+^ I can explain other movements.
+- **Black Power**: Malcolm X, Carmichael, **Black Panthers** (breakfasts, patrols). Watts 1965; **Kerner Report**: *two societies*.
+- **Chicano**: **Chávez, Huerta** (UFW, grapes), walkouts. **AIM**: Alcatraz, Wounded Knee 1973. **Women**: **Friedan**, NOW, Title IX, *Roe*. **LGBTQ+**: **Stonewall 1969**. **Disability**: 504 sit-in, **ADA 1990**. Asian American; environment: **Carson**, Earth Day 1970.
+- They shared tactics and ideas.
+> Grape boycott => **UFW** contracts 1970
+~ Black Power = pride, self-defense and Black control of communities
+~ feminism = the belief in equal rights for women
+? *The Feminine Mystique* is by | Betty Friedan | Rachel Carson | Dolores Huerta | Ella Baker :: 1963.
+? Stonewall is a landmark for | LGBTQ+ rights | farm workers | disability rights | Native rights :: New York.
+! Rachel Carson's *Silent Spring* warned about | pesticides | nuclear war | cars | whaling :: DDT.
+! AIM occupied | Alcatraz and Wounded Knee, among others | Ellis Island | the Alamo | Selma :: 1969–73 (Alcatraz: Indians of All Tribes, soon joined by AIM).
+! The Kerner Commission blamed riots mainly on | white racism and poverty | outsiders | communists | weather :: 1968.
+@g11 Modern America | From Reagan to now: history still in motion.
+#
+^ I can explain the Reagan era.
+- **New Right**: Moral Majority, Sun Belt, anti-tax. **Reaganomics**: **supply-side** tax cuts, deregulation, defense up → growth, low inflation; **deficit** tripled the debt, inequality wider.
+- PATCO strike 1981; **war on drugs**, prison growth; slow on **AIDS**. **Iran–Contra**.
+- **Sandra Day O'Connor** first woman justice.
+- S&L crisis, 1987 crash.
+> Cut top rate 70% → 28% => **supply-side**
+~ supply-side economics = cutting taxes on business and the rich to spur growth
+~ deregulation = removing government rules
+? Reagan's motto: government is | the problem, not the solution | the answer | too small | for the poor :: 1981.
+? Iran–Contra involved | secret arms sales to fund rebels | oil | taxes | hostages freed by Carter :: 1986.
+! Critics of Reaganomics point to | debt and inequality | high inflation | low defense spending | new taxes on the rich :: Gap.
+! The religious New Right was led in part by | Jerry Falwell | Cesar Chavez | Betty Friedan | Stokely Carmichael :: Moral Majority.
+! Firing striking air controllers in 1981 | weakened unions | grounded planes for years | helped labor | was illegal :: PATCO.
+#
+^ I can explain the end of the Cold War and the 1990s.
+- Build-up (*evil empire*, SDI), then **Gorbachev** talks: **INF 1987**. Wall 1989, USSR 1991. Debate: Reagan, Gorbachev, people, economy.
+- **Gulf War 1991**. **Clinton**: **NAFTA**, internet boom, budget surplus, welfare reform, crime bill 1994, **impeached** 1998 (acquitted). *Contract with America*.
+- LA 1992, Oklahoma City 1995. **Bush v. Gore 2000**.
+> Coalition of 35 nations frees Kuwait => **Gulf War**
+~ NAFTA = a 1994 free trade deal of the US, Canada and Mexico
+~ surplus = taking in more than is spent
+? The Gulf War began since Iraq invaded | Kuwait | Iran | Israel | Syria :: 1990.
+? The 1990s boom was driven largely by | computers and the internet | steel | war | farming :: Dot-com.
+! *Bush v. Gore* | stopped a recount in Florida | freed Kuwait | ended NAFTA | impeached Clinton :: 5–4.
+! Which factor for the Soviet collapse lies inside the USSR? | A failing economy and reforms | SDI | NATO | the Pope only :: Internal.
+! Clinton was impeached for | perjury and obstruction | war | treason | bribery :: Senate acquitted.
+#
+^ I can explain 9/11 and its effects.
+- **Sept 11, 2001**: al-Qaeda; 2,977 killed. **Afghanistan** 2001–21 (Taliban back); **Iraq 2003**: WMD not found. **Patriot Act**, Homeland Security, TSA, **Guantánamo**, Abu Ghraib; torture debate; drones. **Bin Laden** killed 2011.
+- **Snowden** 2013: NSA surveillance.
+- Hate crimes against Muslims and Sikhs rose.
+- **Security vs. liberty**.
+> Phone records of millions collected => **4th Amendment** debate
+~ Patriot Act = a 2001 law widening surveillance powers
+~ preemptive war = attacking first to stop a feared threat
+? The Iraq War was argued mainly on the basis of | weapons of mass destruction | oil prices | 9/11 hijackers from Iraq | the UN's order :: Not found.
+? Al-Qaeda was sheltered in 2001 by | the Taliban | Iraq | Iran | Egypt :: Afghanistan.
+! Most of the 19 hijackers were citizens of | Saudi Arabia | Iraq | Afghanistan | Iran :: 15.
+! The security–liberty debate is about | how much privacy to give up for safety | taxes | ports | jobs :: Balance.
+! The US left Afghanistan in | 2021 | 2011 | 2003 | 2016 :: August.
+#
+^ I can discuss the 21st century.
+- **Katrina 2005**; **Great Recession 2008** (subprime; bailout); **Obama**: ACA 2010; ***Obergefell* 2015**; Trump 2016; **COVID-19** 2020 (1.1 million+ US dead); **George Floyd**, Black Lives Matter; **Jan 6, 2021**; Biden; ***Dobbs* 2022**; Trump re-elected 2024.
+- Trends: **polarization**, social media, immigration, climate, China, AI, inequality.
+- History method for the present: many sources, **corroborate**, wait.
+- *Citizens United* 2010.
+> Risky home loans bundled and sold; prices fall => **2008**
+~ polarization = the growing gap between political sides
+~ subprime loan = a loan to a borrower likely to struggle to repay
+? *Obergefell v. Hodges* made ___ legal nationwide. | same-sex marriage | abortion | recounts | gun bans :: 2015.
+? The Affordable Care Act aimed to | widen health insurance | end Medicare | cut schools | fund banks :: 2010.
+! *Dobbs* (2022) overturned | Roe v. Wade | Brown | Obergefell | Marbury :: Returned to states.
+! Why is recent history hard to write? | Records and long-term effects are incomplete | Nothing happened | It is illegal | No one cares :: Distance.
+! *Citizens United* allowed | unlimited independent spending by corporations and unions | free TV | votes at 16 | foreign donors :: Speech.
+@g11 Sociology | How groups shape people, and people shape groups.
+#
+^ I can explain culture.
+- **Sociological imagination** (Mills): private troubles ↔ public issues. **Theories**: **functionalism** (Durkheim: parts work together), **conflict** (Marx: power), **symbolic interactionism** (Mead: meanings).
+- **Culture**: material/nonmaterial; **norms**: folkways, mores, taboos, laws; values, symbols. **Subculture**, counterculture, **ethnocentrism**, **relativism**, cultural lag.
+- **Methods**: survey, interview, participant observation, experiment.
+> One jobless man: trouble; 25% jobless => **public issue**
+~ norm = a rule for expected behavior
+~ ethnocentrism = judging others by your own culture
+? *Schools exist to pass on shared values* is | functionalist | conflict | interactionist | psychological :: Role.
+? Cutting in line breaks a | folkway | law | taboo | value of science :: Mild norm.
+! A researcher joins a biker club to study it: | participant observation | survey | experiment | census :: Inside.
+! Laws trailing behind AI technology shows | cultural lag | relativism | taboo | subculture :: Slow.
+! Which view asks *Who benefits?* | conflict theory | functionalism | interactionism | biology :: Power.
+#
+^ I can explain socialization.
+- **Agents**: family, school, peers, media, religion, work. **Primary/secondary**; **resocialization** (**total institutions**: prison, army).
+- **Cooley**: **looking-glass self**. **Mead**: I/me, role taking. **Goffman**: **dramaturgy**: front/back stage.
+- **Status**: ascribed, achieved, master. **Role conflict/strain**. **Groups**: primary, secondary, reference, in/out.
+- **Deviance**: Merton's strain, **labeling**, differential association.
+> Boss acts strict at work, silly at home => **front/back stage**
+~ socialization = learning a society's ways
+~ looking-glass self = seeing yourself as you think others see you
+? Being a daughter is a/an | ascribed status | achieved status | role strain | norm :: Not chosen.
+? Work and your child's play at the same hour: | role conflict | master status | deviance | lag :: Two roles.
+! A teen called *delinquent* begins to act that way: | labeling theory | functionalism | relativism | ascribed :: Self-fulfilling.
+! Boot camp is an example of | resocialization | primary socialization | cultural lag | counterculture :: New identity.
+! Merton: accepting the goal of wealth but using crime is | innovation | ritualism | rebellion | conformity :: New means.
+#
+^ I can explain inequality.
+- **Stratification**: class, caste. **Weber**: wealth, prestige, power. **Social mobility**. **Gini**. Top 10% of US homes hold ~2/3 of wealth.
+- **Race** is socially constructed; prejudice (belief) vs. **discrimination** (action); **institutional**. **Gender**: pay gap; **intersectionality** (Crenshaw). **Implicit bias**. Privilege.
+- **Global** inequality; **meritocracy** debate. **Cultural capital** (Bourdieu).
+- Data + empathy.
+> Same résumé, different names → fewer calls => **discrimination** shown by experiment
+~ social stratification = ranking of groups in society
+~ intersectionality = how race, class, gender and more combine
+? Prejudice is a belief; discrimination is | an action | a feeling | a law always | a group :: Treatment.
+? Moving from poor to middle class is | upward mobility | caste | stratification | prestige :: Change.
+! School funding tied to local property tax can cause | institutional inequality | equal schools | caste | mobility :: System.
+! Knowing how to talk to professors is | cultural capital | income | caste | deviance :: Bourdieu.
+! Race is *socially constructed* means | its categories are made by society, with real effects | it is not real in effects | it is genetic rank | it is new :: Changing.
+#
+^ I can explain institutions.
+- **Institutions**: family, education, religion, economy, government, media, medicine, law. Each: functions, power, daily life.
+- **Hidden curriculum**, tracking. **Secularization**. **Bureaucracy** (Weber): rules, hierarchy; **McDonaldization**. Families: more diverse.
+- **Social change**: technology, movements (**resource mobilization, framing**), demographics, conflict.
+- **Durkheim's** *Suicide*: integration; **anomie**.
+> School teaches math and also *be on time, obey* => **Hidden curriculum**
+~ social institution = a lasting system that meets a basic need
+~ anomie = a state without clear norms
+? The hidden curriculum teaches | unwritten lessons such as punctuality | algebra | French | history :: Implicit.
+? A bureaucracy has | rules and a chain of command | no rules | friends | votes on all :: Weber.
+! Durkheim found suicide rates depend on | social ties | weather | money only | diet :: Integration.
+! *McDonaldization* means life becomes | efficient, predictable, controlled | tastier | local | slower :: Ritzer.
+! Social movements succeed more when they have | resources and a clear frame | anger only | luck | one member :: Organize.

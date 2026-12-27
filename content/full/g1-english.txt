@@ -1,0 +1,443 @@
+@g1 Letter sounds | Match letters to sounds and use them to read short words.
+#
+^ I can say the sound each consonant makes.
+- Every letter has a name and a sound. The letter **m** says "mmm", as in *map*.
+- The **vowels** are a, e, i, o, u. The other letters are **consonants**.
+- Some sounds you can stretch: mmm, sss, fff. Some are quick: b, t, p.
+- The letter **c** can say "k" as in *cat*, or "s" as in *city*. The letter **g** can be hard as in *goat*, or soft as in *giant*.
+> What sound starts the word *sun*? => Say it slowly: sss-u-n. It starts with the sound of **s**.
+~ consonant = a letter that is not a, e, i, o or u
+~ sound = what you hear when you say a letter
+? Which word starts with the same sound as *ball*? | bed | dog | pin | hat :: Ball and bed both start with b.
+? Which letter does *fish* start with? | f | s | h | p :: You hear fff at the start.
+! Which word ends with the sound of t? | cat | cap | can | cab :: Say it slowly: c-a-t.
+! Which letter is a consonant? | k | a | e | o :: The vowels are a, e, i, o, u.
+! In which word does c sound like s? | city | cup | cat | cot :: City starts with an s sound.
+#
+^ I can hear and read the short vowel sounds.
+- Short **a** as in *cat*. Short **e** as in *bed*. Short **i** as in *pig*. Short **o** as in *dog*. Short **u** as in *cup*.
+- Many three-letter words have a short vowel in the middle.
+- Changing the vowel changes the word: *pan, pen, pin*.
+- Your mouth opens wide for short a, and a little for short i.
+> Which vowel is in the middle of *sun*? => s-**u**-n. It is short **u**.
+~ vowel = a, e, i, o or u
+~ short vowel = the quick sound a vowel makes in words like cat
+? Which word has the same middle sound as *hat*? | map | hop | hut | hit :: Hat and map both have short a.
+? Which word names an animal? | hen | hot | hum | him :: h-e-n is a bird.
+! Which word has a short i? | pig | peg | pug | pop :: p-i-g.
+! Change the o in *hot* to u. What word do you get? | hut | hat | hit | hop :: h-u-t.
+! Which two words have the same vowel sound? | cup and bus | cup and cap | bed and bad | dog and dig :: Both have short u.
+#
+^ I can blend sounds to read a word.
+- **Blending** means saying the sounds one after another, then faster, until you hear the word.
+- Point under each letter as you say it: c … a … t … *cat*.
+- Try not to stop between sounds.
+- Ask: is that a real word? Does it make sense here?
+> Read h-o-p. => Say h, o, p. Now join them: hhooop. It says **hop**.
+~ blend = join sounds to make a word
+? What word do the sounds m-a-n make? | man | mat | ham | men :: Join them in order.
+? What word do the sounds r-e-d make? | red | rod | bed | rid :: The middle sound is short e.
+! What word do the sounds s-i-t make? | sit | sat | set | tis :: Short i is in the middle.
+! Ben reads b-u-g and says "bag". What should he look at again? | The middle letter | The first letter | The last letter | The picture on another page :: u says "uh", not a.
+! What word do the sounds f-r-o-g make? | frog | fog | flag | from :: Say all four sounds.
+#
+^ I can break a word into its sounds.
+- To spell a word, say it slowly and listen for **each** sound.
+- Put up one finger for each sound. *Dog* has three: d-o-g.
+- Write a letter for each sound, from first to last.
+- Some sounds use two letters. *Ship* has 3 sounds, sh-i-p, but 4 letters.
+> How many sounds are in *lamp*? => l-a-m-p. There are **4** sounds.
+~ spell = write the letters of a word in order
+~ first sound = the sound at the start
+? How many sounds are in *web*? | 3 | 2 | 4 | 1 :: w-e-b.
+? What is the last sound in *bus*? | s | b | u | t :: b-u-s ends with sss.
+! What is the middle sound in *net*? | short e | short a | n | t :: n-e-t.
+! Which word has 4 sounds? | nest | net | ten | egg :: n-e-s-t.
+! You hear t-u-b. How do you spell it? | tub | but | tab | tug :: One letter for each sound, in order.
+@g1 Long vowels and silent e | Hear long vowels and find out what silent e can do.
+#
+^ I can tell a long vowel from a short one.
+- A **long** vowel says its own name.
+- Long a as in *cake*, long e as in *me*, long i as in *kite*, long o as in *go*, long u as in *cube*.
+- A short vowel makes its quick sound: *cap, bed, pig, dog, cup*.
+- When a tiny word ends in a vowel, the vowel is often long: *he, no, hi*.
+> Is the o in *go* long or short? => You hear the letter's name, "oh". It is **long**.
+~ long vowel = a vowel that says its name
+? Which word has a long vowel? | me | met | men | mud :: The e says its name.
+? Which word has a short vowel? | hop | hope | no | bike :: The o makes its quick sound.
+! Which word has long i? | kite | kit | pig | pin :: You hear the name of the letter i.
+! Which word has the same vowel sound as *cake*? | rain | cat | car | cap :: Both have long a.
+! In *no*, the o is | long | short | silent | a consonant :: It says its name.
+#
+^ I can read words with a silent e.
+- An **e** at the end is often silent. You do not say it.
+- It makes the vowel before it say its **name**: *cap* → *cape*.
+- More pairs: *kit* → *kite*, *hop* → *hope*, *cub* → *cube*.
+- A few words do not follow the rule, such as *have* and *come*.
+> Add e to *pin*. What does it say? => The i becomes long: **pine**.
+~ silent = makes no sound
+~ silent e = an e at the end that you do not hear
+? What does *tap* become with an e at the end? | tape | taps | top | type :: The a says its name.
+? In *bike*, which letter is silent? | e | b | i | k :: You hear b, long i, k.
+! What does silent e do in *note*? | Makes the o say its name | Makes the n silent | Makes the t loud | Nothing :: not becomes note.
+! Which word means a shape like a box? | cube | cub | cup | cab :: The u says its name.
+! Which word does not follow the silent e rule? | have | cave | game | lake :: In have, the a stays short.
+#
+^ I can read two vowels that work as a team.
+- Two vowels together can make **one** sound. We call them a **vowel team**.
+- Long a: **ai** in *rain*, **ay** in *day*.
+- Long e: **ee** in *tree*, **ea** in *leaf*.
+- Long o: **oa** in *boat*.
+- **ai** comes in the middle of words. **ay** comes at the end.
+> Read *seed*. => The ee team says long e: s-ee-d, **seed**.
+~ vowel team = two letters that make one vowel sound
+? Which word has a vowel team? | boat | bat | bit | but :: oa says long o.
+? What sound does ee make in *feet*? | Long e | Short e | Long a | Short i :: It says the name of e.
+! Which word is spelled right? | play | plai | plaiy | pla :: Long a at the end is spelled ay.
+! Which word rhymes with *rain*? | train | ran | run | rim :: Both have ai.
+! Which word names something that floats? | boat | bone | bet | bait :: b-oa-t.
+#
+^ I can use what I know to read a new word.
+- Look at **all** the letters from left to right.
+- Look for a vowel team or a silent e.
+- Try the long sound. If it is not a real word, try the short sound.
+- Read the sentence again. Does the word fit?
+> Read *The snail is slow.* => sn-ai-l: the ai team says long a. **Snail**. It fits, because snails are slow.
+~ fits = makes sense in the sentence
+? *We rode a* **bike**. How do you know the i is long? | There is a silent e | It starts with b | It is a short word | It has a k :: Silent e makes the vowel say its name.
+? What could you try if *bread* does not sound right with long e? | Short e | A new book | Leave out the r | Say it louder :: ea can also say short e.
+! *I sat in the* **shade**. What does *shade* mean? | A cool place out of the sun | A loud noise | A kind of soup | A pair of shoes :: sh-ade, long a.
+! Which word has both a silent e and a long o? | rose | rot | road | rob :: r-o-s-e.
+! What should you do after you work out a new word? | Read the sentence again | Close the book | Skip the page | Spell it backward :: Check that it makes sense.
+@g1 Digraphs and blends | Read letters that work together, such as sh, ch, th, st and nd.
+#
+^ I can read words with sh, ch and th.
+- Two letters can make **one new sound**. This is a **digraph**.
+- **sh** as in *ship*. **ch** as in *chin*. **th** as in *thin* or *this*.
+- They can come at the end too: *fish, much, bath*.
+- Do not say the letters one by one. s-h-ip is not a word, but **sh**-ip is.
+> How many sounds are in *chop*? => ch-o-p. **3** sounds, though there are 4 letters.
+~ digraph = two letters that make one sound
+? Which word starts like *shoe*? | shell | sun | chair | think :: Both start with sh.
+? Which word ends with ch? | lunch | dish | bath | duck :: You hear ch at the end.
+! Which word starts with the th sound? | thumb | tent | chin | ship :: Put your tongue between your teeth.
+! What letters are missing? _ _ eese, a food made from milk | ch | sh | th | wh :: ch-eese.
+! Which two words both have sh? | fish and shop | fish and chop | bath and shop | chin and dish :: Look for s and h together.
+#
+^ I can read words with wh and ck.
+- **wh** often starts asking words: *what, when, where, why, which*.
+- **ck** says "k". It comes at the **end**, right after a short vowel: *duck, sock, kick*.
+- No English word starts with ck.
+- *Who* is a tricky one. It starts with an h sound.
+> Which is right, *bak* or *back*? => The a is short and the k sound is at the end, so we write **back**.
+~ asking word = a word that starts a question
+? Which word is an asking word? | when | wet | duck | win :: It asks about time.
+? Which word is spelled right? | sock | sok | soc | ckos :: Short o, then ck.
+! Where does ck come in a word? | After a short vowel | At the very start | Before every vowel | Only in names :: Think of duck, kick and sock.
+! ___ is my hat? Which word fits? | Where | Whale | Wheel | Back :: It asks about a place.
+! Which word names a bird? | duck | dock | deck | kick :: d-u-ck.
+#
+^ I can read blends at the start of words.
+- In a **blend** you can hear **each** letter, close together.
+- *stop, frog, clap, sled, drum, grin*.
+- Some have three letters: *strap, splash*.
+- A blend is not a digraph. In *stop* you hear s and t. In *shop* you hear just one sound, sh.
+> Read *flag*. => fl-a-g. You hear f and l quickly: **flag**.
+~ blend = letters said close together, and you hear each one
+? Which word starts with a blend? | crab | cab | chin | ship :: You hear c and r.
+? What blend starts *spoon*? | sp | sh | po | sn :: s and p.
+! Add s to the front of *top*. What word do you get? | stop | step | tops | shop :: s-t-o-p.
+! Which word names something you beat to make a sound? | drum | dream | rum | plum :: dr-um.
+! Leave out the l in *clap*. What word is left? | cap | lap | clip | cup :: c-a-p.
+#
+^ I can read blends at the end of words.
+- Blends come at the end too: *hand, tent, lamp, milk, fast*.
+- Say all the sounds. It is easy to miss the letter before the last one.
+- *wet* and *went* are not the same. Listen for the n.
+- **ng** in *ring* and **nk** in *pink* also come at the end.
+> Spell the word: j-u-m-p. => One letter for each sound: **jump**.
+~ end blend = two consonant sounds at the end of a word
+? What blend ends *nest*? | st | ts | ne | es :: s and t.
+? Which word ends like *hand*? | sand | ham | hat | sank :: Both end in nd.
+! Mia writes *lap* for something that gives light. Which letter is missing? | m | n | s | t :: l-a-m-p.
+! Which word ends with nk? | sink | sing | sin | six :: You hear ng and then k.
+! Which word means very quick? | fast | fat | fact | fist :: f-a-s-t.
+@g1 Sight words | Learn words you meet on every page.
+#
+^ I can read common words right away.
+- **Sight words** are words you see again and again: *the, and, is, to, you, it, in, was*.
+- Knowing them fast lets you think about the story.
+- Practice a few at a time. Look, say, cover, write and check.
+- Look at the whole word. *was* and *saw* use the same letters in a different order.
+> Find the sight words in *The cat is in the box.* => **The, is, in, the**. The words cat and box you can sound out.
+~ sight word = a word you know as soon as you see it
+? Which word is *and*? | and | end | any | ant :: a-n-d.
+? Which word fits? I can see ___. | you | was | the | and :: I can see you.
+! Which word is *was*? | was | saw | way | has :: w comes first.
+! Which word fits? The dog ___ big. | is | it | in | if :: is tells about now.
+! Why do we learn sight words? | We meet them all the time | They are the longest words | They are names | They all rhyme :: They are in almost every sentence.
+#
+^ I can learn words with tricky parts.
+- Some words do not sound the way they look: *said, are, one, of, they, what*.
+- Find the part that **does** follow the rules. In *said*, s and d are easy.
+- Then learn the **tricky part** by heart. In *said*, ai says short e.
+- *Of* ends with a v sound, but we write f.
+> What is tricky about *one*? => It sounds like "wun", but there is no w. Learn the letters **o-n-e**.
+~ tricky part = letters that do not make their usual sound
+~ by heart = so you remember it without looking
+? Which word is spelled right? | said | sed | sad | siad :: ai is the tricky part.
+? Which word sounds like "uv"? | of | off | on | or :: The f says v.
+! Which spelling is right? "___ are my friends." | They | Thay | Tha | Thye :: t-h-e-y.
+! How do you spell the number 1 as a word? | one | won | wun | on :: Won means you came first.
+! What is tricky about *what*? | The a does not sound like the a in cat | It starts with t | It has no vowel | It has five letters :: It sounds like "wut".
+#
+^ I can read sight words in a sentence.
+- Read words in **groups**, not one by one: *in the box*, *on my bed*.
+- If you get stuck, read on and come back.
+- Point under the words at first. Later, just use your eyes.
+- Read the sentence again to make it sound like talking.
+> Read *She said we can go to the park.* => Say it in groups: *She said* / *we can go* / **to the park**.
+~ smooth = without stops and starts
+? Which word fits? We go ___ school. | to | of | was | are :: to tells where.
+? Which word fits? ___ is my mom. | She | They | Are | Said :: One woman or girl is she.
+! Which word fits? They ___ happy. | are | is | am | was :: They goes with are.
+! Which word fits? "Come here," ___ Dad. | said | says to | sad | see :: said tells who talked.
+! How can you make your reading sound smooth? | Read words in groups | Stop after each letter | Whisper every word | Skip the short words :: Good readers sound like they are talking.
+#
+^ I can spell sight words.
+- Try **look, say, cover, write, check**.
+- Say the letters out loud as you write.
+- Words can look alike: *then* and *them*, *there* and *they*. Look at the end.
+- Spelling a word the same way each time helps your reader.
+> How can you practice *have*? => Look at it. Say h-a-v-e. Cover it. Write it. **Check** each letter.
+~ check = look again to see if it is right
+? Which is spelled right? | have | hav | haev | hvae :: It ends in e.
+? What do you do right after you cover the word? | Write it | Check it | Look at it | Forget it :: Look, say, cover, write, check.
+! Which is spelled right? | like | lik | liek | licke :: Silent e at the end.
+! Which is spelled right? | come | cum | kome | coem :: It ends in a silent e.
+! *I like* ___. *They are my cats.* Which word fits? | them | then | the | there :: them means those cats.
+@g1 Reading a story | Find out who, where and what in any story.
+#
+^ I can tell about the people or animals in a story.
+- The **characters** are the people or animals in the story.
+- The **main** character is the one the story is most about.
+- Look at what characters **do**, **say** and **feel**.
+- Pictures give clues. A smile or a tear shows a feeling.
+> *Max gave half his snack to Lily because she had none.* What is Max like? => He shares, so he is **kind**.
+~ character = a person or animal in a story
+~ main character = the one the story is most about
+? *Bear lost his hat. He asked Fox and Frog.* Who is the main character? | Bear | Fox | Frog | The hat :: The story is about Bear's problem.
+? *Nia hid under her bed when the thunder boomed.* How does Nia feel? | Scared | Hungry | Proud | Bored :: Hiding shows fear.
+! Who can be a character? | A talking mouse | A Tuesday | A forest path | A title :: Characters are people or animals that do things.
+! *Tom jumped up and down and clapped.* How does Tom feel? | Excited | Sleepy | Angry | Sick :: Jumping and clapping show joy.
+! *Ada tried again and again until the kite flew.* What is Ada like? | She does not give up | She is mean | She is lazy | She is lost :: She kept trying.
+#
+^ I can tell where and when a story happens.
+- The **setting** is where and when a story happens.
+- Where: a farm, a school, the sea. When: at night, in winter, long ago.
+- Look for clues in the words and pictures.
+- The setting can change in the middle of a story.
+> *Snow fell on the quiet farm as the sun went down.* What is the setting? => Where: a **farm**. When: a **winter evening**.
+~ setting = where and when a story happens
+? *The waves splashed Sam's feet.* Where is Sam? | At the beach | In bed | At school | In a car :: Waves and wet feet mean the sea.
+? *The stars were out and everyone slept.* When is it? | Night | Noon | Morning | Lunch time :: You see stars at night.
+! Which one is a setting? | A dark forest | A brave girl | A lost ring | A big hug :: A setting is a place or time.
+! *Long ago, before there were cars…* This tells you | when | who | why | how many :: Long ago is a time.
+! *Desks stood in rows and the bell rang.* Where are we? | At school | On a boat | In a garden | At a farm :: Desks and a bell are clues.
+#
+^ I can find the beginning, middle and end.
+- In the **beginning** we meet the characters and see a problem start.
+- In the **middle** they try to fix the problem.
+- At the **end** the problem is fixed, or something changes.
+- Words like *first, next, then* and *last* show the order.
+> A duck cannot swim. She practices all day. She swims with her friends. Which is the middle? => **She practices all day.** That is how she tries to fix it.
+~ problem = something that goes wrong
+~ order = what comes first, next and last
+? Where do we usually meet the characters? | In the beginning | At the end | On the back cover | In the middle :: We need to know who it is about.
+? What often happens at the end? | The problem is fixed | The problem starts | We meet everyone | Nothing :: The end finishes the story.
+! Put in order: 1 Cat is in the tree. 2 Cat climbs the tree. 3 Dad helps Cat down. | 2, 1, 3 | 1, 2, 3 | 3, 1, 2 | 1, 3, 2 :: She climbs, gets stuck, then is helped.
+! *Next* tells you | what happened after | where it was | who did it | what color it was :: It is an order word.
+! A boy loses his dog. He looks everywhere. He finds the dog. What is the problem? | The dog is lost | The dog is big | He looks everywhere | He finds the dog :: The problem is what goes wrong.
+#
+^ I can retell a story in my own words.
+- To **retell** is to tell the story again in your own words.
+- Say who, where, the problem, and how it ends.
+- Tell it in **order**.
+- Leave out tiny things that do not matter.
+- Some stories teach a **lesson**, such as "be kind".
+> Retell: A lion is caught in a net. A mouse chews the net. The lion is free. => *A lion got caught. A little mouse helped him get out.* Lesson: **small friends can be a big help**.
+~ retell = tell again in your own words
+~ lesson = something a story teaches you
+? What should a retelling have? | The main things in order | Every single word | Only the title | A new ending :: Tell the important parts.
+? Which is not needed when you retell? | The color of a tiny button | The main character | The problem | How it ends :: Small details can be left out.
+! A hare naps in a race and a slow tortoise wins. What is the lesson? | Keep going and do not give up | Naps are bad for you | Tortoises are fast | Never race :: Steady work beats showing off.
+! What comes first in a retelling? | Who the story is about | How it ends | The lesson | What you ate :: Start at the beginning.
+! A boy lies about a wolf. When a real wolf comes, no one believes him. What is the lesson? | Tell the truth | Wolves are pets | Shout louder | Stay awake :: People stop trusting someone who lies.
+@g1 Reading for facts | Learn true things from a book about the real world.
+#
+^ I can find what a fact book is mostly about.
+- Some books tell **made-up** stories. Some tell **facts**, which are true.
+- The **main topic** is what the page is mostly about.
+- Look at the title and see what most sentences tell about.
+- Say the topic in a few words: "frogs" or "how bread is made".
+> *Bees live in hives. Bees make honey. Bees visit flowers.* What is the main topic? => Every sentence is about **bees**.
+~ fact = something true
+~ main topic = what it is mostly about
+? *Owls hunt at night. Owls have big eyes.* What is the topic? | Owls | Night | Eyes | Hunting dogs :: Both sentences tell about owls.
+? Which book tells facts? | All About Trucks | The Dragon Who Sang | The Magic Shoe | Bear Goes to School :: Trucks are real, and the title says it is about them.
+! *Rain fills rivers. Rain helps plants. Rain can be light or heavy.* What is the topic? | Rain | Rivers | Plants | Boats :: Every sentence is about rain.
+! What can help you guess the topic before you read? | The title | The last word | The page number | The price :: Titles tell what it is about.
+! Which sentence is a fact? | Fish live in water. | Fish are the best pets. | The fish told a joke. | I love fish. :: It is true for everyone.
+#
+^ I can find key details.
+- **Key details** tell more about the main topic.
+- They answer who, what, where, when, why and how.
+- Go back and put your finger on the words that prove your answer.
+- A detail about something else does not belong.
+> *Penguins are birds. They cannot fly. They swim to catch fish.* How do penguins get food? => **They swim to catch fish.** It is in the third sentence.
+~ detail = a small piece of information
+? *Camels live in dry places. They can go a long time without water.* Where do camels live? | In dry places | In the sea | In the snow | In trees :: The first sentence tells you.
+? *Moles dig tunnels with strong front feet.* What do moles use to dig? | Their front feet | Their tails | Their ears | A spade :: It is in the sentence.
+! Topic: apples. Which detail belongs? | Apples grow on trees. | Cars need gas. | My dog is brown. | Snow is cold. :: It tells about apples.
+! *Bats sleep in the day and fly at night.* When do bats fly? | At night | At noon | In the morning | Never :: Look at the last words.
+! How do you prove your answer? | Point to the words in the book | Guess | Ask what color you like | Say it louder :: The words show it.
+#
+^ I can learn from pictures and labels.
+- Fact books use **photos**, **drawings** and **labels**.
+- A **label** is a word next to a part of a picture. It names that part.
+- A **caption** is a sentence under a picture that tells about it.
+- Pictures can tell you things the words do not.
+> A drawing of a flower has lines to the words *petal, stem, leaf*. What are those words? => They are **labels**. They name the parts.
+~ label = a word that names part of a picture
+~ caption = words under a picture
+? What does a label do? | Names a part of a picture | Ends the book | Tells a joke | Shows the page number :: It points to one part.
+? Where do you find a caption? | Near a picture | On the back of the chair | In the title only | At school only :: It tells about the picture.
+! You want to know what a truck part is called. What helps most? | A labeled drawing | The page number | The writer's name | The color of the cover :: Labels name parts.
+! A photo shows a baby seal with white fur. The words only say "seal pups are born in spring." What did the photo add? | The pup has white fur | It is born in spring | Seals can talk | The book is old :: The picture shows something the words do not say.
+! Caption: *This bird builds its nest from mud.* What do you learn? | What the nest is made of | What the bird eats | How old the bird is | Where to buy a bird :: Mud is what it uses.
+#
+^ I can ask questions about what I read.
+- Good readers ask questions **before**, **while** and **after** they read.
+- Question words: who, what, where, when, why, how.
+- Look for the answer in the words and pictures.
+- If it is not there, try another book or ask a grown-up to help you find out.
+> You read *Some fish glow in the dark.* What could you ask? => **Why** do they glow? **How** do they do it?
+~ question = something you ask to find out more
+? Which one is a question? | Where do ants live? | Ants are small. | Look at the ants! | I see an ant. :: It asks for an answer.
+? Which word asks about a reason? | Why | Who | When | Where :: Why asks for a reason.
+! *Turtles lay eggs on the beach.* Which question does this answer? | Where do turtles lay eggs? | What do turtles eat? | How old can turtles get? | Who found the turtle? :: On the beach tells where.
+! Your book does not answer your question. What is a good thing to do? | Look in another book with a grown-up | Make up a fact | Stop asking questions | Tear the page :: Keep looking.
+! When can you ask questions? | Before, while and after reading | Only before | Only at the end | Never :: Questions help all the way through.
+@g1 Writing about me | Write a true story from your own life.
+#
+^ I can choose something to write about.
+- Write about something that really happened to **you**.
+- Think of one small time, not your whole life: *the day I lost a tooth*.
+- Draw it first. Tell it to a friend. Then write.
+- Pick a time you can still see in your mind.
+> Which is easier to write well: *my summer* or *when a wave knocked me over*? => **The wave.** It is one small moment you can tell all about.
+~ idea = something you think of
+~ moment = a short time
+? Which is a true story about you? | How I learned to ride my bike | The dragon on the moon | How a king lost his crown | A talking tree :: It could really have happened to you.
+? What can you do before you write? | Draw a picture of it | Write The End | Throw away the paper | Check the spelling :: Drawing helps you remember.
+! Which is one small moment? | When my balloon flew away | Everything I did this year | All my friends | My whole family :: It takes only a short time.
+! You do not know what to write. What helps? | Think of a time you felt happy or sad | Copy a friend's story | Write any letters | Wait until tomorrow :: Strong feelings are easy to remember.
+! In a story about yourself, which word do you use most? | I | He | They | It :: You are telling about you.
+#
+^ I can tell what happened in order.
+- Tell what happened **first**, **next**, **then** and **last**.
+- Say it on your fingers before you write.
+- Each part gets its own sentence.
+- If a reader gets mixed up, check the order.
+> Order these: *We ate it. We mixed the cake. We baked it.* => First we **mixed** it. Then we **baked** it. Last we **ate** it.
+~ first = before the others
+~ last = after all the others
+? Which word can start your story? | First | Last | Finally | After that :: First begins.
+? *First I put on my boots. ___ I jumped in the puddle.* Which word fits? | Then | First | Before | Last night :: It happened after.
+! Which should come last? | I fell asleep. | I got into bed. | I put on pajamas. | I brushed my teeth. :: You fall asleep after the rest.
+! Why do we use words like *next* and *then*? | To show the order | To make it rhyme | To ask a question | To fill the page :: They help the reader follow along.
+! *Last, I blew out the candles. First, we lit them.* How can you fix it? | Put lighting them before blowing them out | Take out the candles | Add more cake | Use smaller words :: Things should be told in order.
+#
+^ I can add details.
+- **Details** help the reader see it.
+- Tell what you saw, heard, felt, smelled or tasted.
+- Tell what someone **said**.
+- Change plain words: *big* could be *as tall as my dad*.
+- Tell how you **felt**.
+> Make this better: *I saw a dog.* => *I saw a **muddy brown dog with one floppy ear**.*
+~ detail = a small thing that helps the reader see it
+? Which sentence has the most detail? | The tiny kitten licked my nose. | I saw a cat. | It was fun. | There was a pet. :: You can picture it.
+? *The soup was hot.* Which detail tells how it felt? | It burned my tongue | It was Tuesday | My spoon is blue | We have a table :: You feel a burn.
+! Which detail fits a story about a loud storm? | The thunder shook the windows | My shoes are new | I like rice | The cat is four :: It tells about the storm.
+! *I was happy.* Which shows it best? | I danced around the kitchen | I sat | It was a day | I have feet :: Dancing shows joy.
+! What can you add to let the reader hear a person? | What they said | Their age | The page number | A blank line :: "Watch out!" yelled Dad.
+#
+^ I can check my writing.
+- Read it out loud. Does it make sense?
+- Start each sentence with a **capital letter**.
+- End each one with a **.** or **?** or **!**
+- Leave a finger space between words.
+- Use a capital for **I** and for names: *Sam*.
+> Fix this: *i went to the park* => ***I** went to the park.* Capital I, and a period at the end.
+~ capital letter = a big letter, such as A or T
+~ period = the dot at the end of a sentence
+? Which is written the right way? | My cat is black. | my cat is black. | My cat is black | mycat is black. :: Capital first, period last, spaces between.
+? Which mark ends a question? | ? | . | ! | , :: Questions end with a question mark.
+! Which sentence is right? | Ben and I ran. | ben and I ran. | Ben and i ran. | Ben and I ran :: Capitals for Ben and I, and a period.
+! Why should you read your writing out loud? | To hear if something is missing | To make it longer | To make it neat | To wake your friend :: Your ears find mistakes your eyes miss.
+! *Thedog ran.* What is missing? | A space | A period | A capital T | A question mark :: The dog is two words.
+@g1 Rhymes and poems | Listen for rhymes, beats and patterns, and share a poem.
+#
+^ I can find words that rhyme.
+- Words **rhyme** when they end with the same sound: *cat, hat*.
+- The start is different. The end sounds the same.
+- Rhyming words can be spelled in different ways: *blue, shoe, two*.
+- Many poems have rhymes at the ends of lines.
+> Finish the rhyme: *I saw a mouse / inside my ___.* => **house**. Mouse and house rhyme.
+~ rhyme = end with the same sound
+? Which word rhymes with *bee*? | tree | bed | boy | ball :: Both end with long e.
+? Which two words rhyme? | log and frog | log and leg | frog and fog bank | dog and dig :: They end the same way.
+! Which word rhymes with *night*? | kite | nut | not | net :: They sound the same at the end, though the spelling is different.
+! Which word does not rhyme with the others? | cup | cake | snake | lake :: Cake, snake and lake rhyme.
+! *A little goat / sailed in a ___.* Which word rhymes? | boat | ship | goal | bus :: Goat and boat.
+#
+^ I can clap the beats in a word.
+- Words have beats called **syllables**. Clap once for each.
+- *dog* has 1. *tiger* has 2. *elephant* has 3.
+- Each beat has a vowel sound.
+- Put your hand under your chin. It drops once for each syllable.
+> How many syllables are in *banana*? => ba-na-na. **3** claps.
+~ syllable = one beat in a word
+? How many syllables are in *apple*? | 2 | 1 | 3 | 5 :: ap-ple.
+? Which word has 1 syllable? | fish | rabbit | monkey | spider :: You clap once.
+! How many syllables are in *butterfly*? | 3 | 2 | 4 | 9 :: but-ter-fly.
+! Which word has the most syllables? | caterpillar | ant | beetle | ladybug :: cat-er-pil-lar has 4.
+! Which name has 2 syllables? | Emma | Sam | Olivia | Jo :: Em-ma.
+#
+^ I can hear a pattern that repeats.
+- Poems and songs often say the same line again. That is a **repeating** pattern.
+- A repeated part helps you join in and remember.
+- The beat can repeat too, like marching feet.
+- Sounds can repeat at the start of words: *big blue balloon*.
+> *Rain, rain, go away.* Which word repeats? => **Rain.**
+~ repeat = say or do again
+~ pattern = something that happens again in the same way
+? *Row, row, row your boat.* How many times do you say row? | 3 | 1 | 2 | 4 :: row, row, row.
+? Which has the same sound at the start of each word? | silly sad seal | big red hat | my old cup | one tall man :: Each word starts with s.
+! Why do songs repeat a part? | So it is easy to remember and join in | Because the writer forgot | To make it end | To use more paper :: Repeating helps everyone sing.
+! *Clap, stamp, clap, stamp, clap, …* What comes next? | stamp | clap | jump | stop :: The pattern is clap, stamp.
+! Which line fits the pattern? *Hop like a frog. Swim like a fish.* | Fly like a bird. | I am tired. | Where is my hat? | The bird is blue. :: Each line says do it like an animal.
+#
+^ I can say a poem to other people.
+- Practice until you know it well.
+- Speak **loud and clear** so people at the back can hear.
+- Do not rush. Stop for a moment at the end of a line.
+- Use your voice and face. Be quiet for a quiet part and bouncy for a funny part.
+> The poem says *Shhh, the baby is asleep.* How should you say it? => **Softly**, like a whisper everyone can hear.
+~ aloud = so people can hear
+~ clear = easy to understand
+? Where should you look when you say a poem? | At the people | At the floor | At the wall behind you | At your shoes :: They can hear and see you better.
+? What helps you remember the words? | Saying it many times | Saying it once | Not looking at it | Talking fast :: Practice helps.
+! *Boom! went the drum.* How could you say *Boom*? | In a big, loud voice | In a tiny whisper | In a sad voice | Without any sound :: The voice should match the words.
+! You talk so fast that no one understands. What should you do? | Slow down | Go faster | Turn around | Stop smiling :: Give each word time.
+! What makes a good listener? | Being quiet and looking at the speaker | Talking to a friend | Standing up | Reading a book :: Listening shows respect.

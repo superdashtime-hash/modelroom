@@ -1,0 +1,1024 @@
+@g3 Forces and motion | Why things start, stop, speed up and turn.
+#
+^ I can explain balanced and unbalanced forces.
+- A **force** is a push or a pull. It has a **strength** and a **direction**.
+- **Balanced** forces are equal and opposite. The motion does not change.
+- **Unbalanced** forces are not equal. The object starts, stops, speeds up, slows down or turns.
+- A book on a table: gravity pulls down and the table pushes up. The forces are balanced, so it stays still.
+> Two teams pull a rope with the same force. What happens? => The forces are balanced, so **the rope does not move**.
+~ force = a push or a pull
+~ balanced = equal in strength and opposite in direction
+? A cup sits still on a desk. The forces on it are | balanced | unbalanced | missing | only down :: Gravity down and the desk up are equal.
+? What can an unbalanced force do? | Start an object moving | Nothing | Keep it still | Make it lighter :: It changes motion.
+! One team pulls harder than the other. The rope | moves toward the stronger team | stays still | moves to the weaker team | goes up :: The forces are unbalanced.
+! Which is a pull? | Opening a drawer | Kicking a ball | Typing | Throwing :: You bring it toward you.
+! What two things does every force have? | Strength and direction | Color and size | Heat and light | Name and age :: How hard and which way.
+#
+^ I can explain what friction does.
+- **Friction** is a force between things that rub. It works **against** motion.
+- **Rough** surfaces make more friction. **Smooth** ones make less.
+- It lets you walk without slipping. It also makes heat: rub your hands.
+- Without friction, a sliding thing would keep going.
+> A toy car rolls on tile and on carpet. Where does it stop first? => On **carpet**. It has more friction.
+~ friction = a force that slows things that rub
+? Which has the least friction? | Ice | Carpet | Sand | Grass :: It is very smooth.
+? Why do sneakers have bumpy soles? | To grip the ground | To be light | To look nice | To slide :: More friction means less slipping.
+! How does oil help a bike chain? | It lowers friction | It raises friction | It adds weight | It cools the air :: The parts slide easily.
+! Brakes stop a bike by using | friction | gravity | magnets | light :: The pads rub the wheel.
+! You rub your hands and they get warm. Why? | Friction makes heat | Hands are magnets | The air is hot | Gravity makes heat :: Rubbing turns motion into heat.
+#
+^ I can use a pattern to predict motion.
+- Many motions **repeat**: a swing, a yo-yo, a seesaw.
+- If you **observe** and **measure** the pattern, you can predict what comes next.
+- A swing let go from higher up goes higher on the other side, but never higher than it started.
+- Change **one thing** at a time so the test is fair.
+> A swing goes back and forth once every 3 seconds. How long do 5 swings take? => 5 × 3 = **15 seconds**.
+~ predict = say what you think will happen, using what you know
+~ pattern = something that repeats
+? Which motion repeats in a pattern? | A swing | A falling leaf | A thrown rock | A spilled drink :: Back and forth.
+?n A ball rolls 2 meters each second. How many meters in 4 seconds? | 8 | m | 0 :: 4 × 2 = 8
+! You test how ramp height changes a car's distance. What must stay the same? | The car | The height | The distance | Nothing :: Only change the height.
+!n A pendulum swings once every 2 seconds. How many seconds for 10 swings? | 20 | s | 0 :: 10 × 2 = 20
+! A ramp of 10 cm sends a car 50 cm; 20 cm sends it 100 cm. What do you predict for 30 cm? | About 150 cm | About 30 cm | About 100 cm | 0 cm :: It goes up by 50 each time.
+#
+^ I can explain gravity.
+- **Gravity** is a force that pulls things toward the center of Earth. That is why things fall **down**.
+- It pulls even when nothing is touching.
+- Without air, heavy and light things fall at the **same speed**. A feather is slow because **air** pushes on it.
+- **Weight** is how hard gravity pulls on you. On the Moon you would weigh about one sixth as much.
+> Drop a pencil and a heavy book from the same height. Which lands first? => **About the same time.** Gravity speeds them up equally, and air hardly slows either.
+~ gravity = the force that pulls things toward Earth
+~ weight = how hard gravity pulls on something
+? You throw a ball up. Why does it come back? | Gravity pulls it down | It gets tired | Air pulls it | It is a magnet :: Gravity never stops.
+? Which way does gravity pull a person in Australia? | Toward Earth's center | Up into space | To the north | It does not pull :: Down means toward the center.
+! Why does a feather fall slowly? | Air pushes on it | It has no gravity | It is soft | It is white :: Air resistance slows it.
+! On the Moon, you would | weigh less | weigh more | weigh the same | float away :: The Moon's gravity is weaker.
+! Does gravity need to touch an object to pull it? | No | Yes | Only at night | Only if it is heavy :: It works at a distance.
+@g3 Magnets and static electricity | Forces that work without touching.
+#
+^ I can use the two poles of a magnet.
+- Every magnet has a **north** pole and a **south** pole. The pull is strongest at the poles.
+- **Opposite** poles **attract** (pull together). **Same** poles **repel** (push apart).
+- Cut a magnet in half and each piece has both poles.
+- Earth acts like a giant magnet. A **compass** needle is a small magnet that points north.
+> You bring N near N. What do you feel? => They **push apart**.
+~ attract = pull together
+~ repel = push away
+~ pole = the end of a magnet, where it is strongest
+? Which pair attracts? | N and S | N and N | S and S | None :: Opposites attract.
+? Where is a bar magnet strongest? | At its ends | In the middle | On one side only | Nowhere :: The poles are at the ends.
+! You break a bar magnet in two. Each piece has | a north and a south pole | only north | only south | no poles :: Poles always come in pairs.
+! Why does a compass point north? | Earth is like a big magnet | The Sun pulls it | Wind turns it | It is heavy :: The needle lines up with Earth's magnetism.
+! Two magnets push apart. The poles facing each other are | the same | opposite | missing | broken :: Like poles repel.
+#
+^ I can tell what magnets attract.
+- Magnets attract **iron**, **steel** (it has iron), **nickel** and **cobalt**.
+- They do **not** attract wood, plastic, glass, paper, or metals such as **aluminum, copper** and **gold**.
+- Not every metal is magnetic!
+- Rub a nail with a magnet and it becomes a weak magnet for a while.
+> Sort: paper clip, soda can, penny, nail. => Attracted: **steel paper clip, iron nail**. Not: aluminum can, penny.
+~ magnetic = pulled by a magnet
+? What does a magnet attract? | An iron nail | A gold ring | A plastic cup | A wooden spoon :: Iron is magnetic.
+? Are all metals magnetic? | No | Yes | Only shiny ones | Only heavy ones :: Copper and aluminum are not.
+! How could you get steel pins out of a pile of sand? | Use a magnet | Use a fan | Add water | Shake it :: Steel sticks to it and sand does not.
+! Which is not attracted to a magnet? | An aluminum can | A steel key | An iron pan | A nickel bar :: Aluminum is not magnetic.
+! How can you make a nail into a weak magnet? | Rub it with a magnet | Paint it | Bend it | Freeze it :: The tiny parts inside line up.
+#
+^ I can show that magnets work at a distance.
+- A magnet can pull **without touching**. The area where it works is its **magnetic field**.
+- The force gets **weaker** as you move away.
+- It can go through paper, cloth and thin plastic.
+- To test a magnet's strength, count how many clips it holds.
+- Magnets are used in fridge doors, motors, speakers and cranes.
+> A magnet holds 12 clips through 1 card, 8 through 2 and 4 through 3. Predict for 4 cards. => It drops by 4 each time: **0 clips**.
+~ magnetic field = the space around a magnet where it can pull or push
+? What happens as a magnet moves away from a clip? | The pull gets weaker | The pull gets stronger | Nothing | The clip melts :: Distance matters.
+? Can a magnet pull through paper? | Yes | No | Only wet paper | Only red paper :: That is how it holds a picture on a fridge.
+! Which magnet is strongest? | Holds 15 clips | Holds 9 clips | Holds 3 clips | Holds 12 clips :: More clips, more strength.
+! Why does a fridge door stay shut? | Magnets in the seal | Glue | Wind | Gravity :: A magnetic strip pulls the door closed.
+! To compare two magnets fairly, use | the same kind of clips | big and small clips | different tables and clips | only one test ever :: Change only the magnet.
+#
+^ I can explain static electricity.
+- Everything is made of tiny bits with **charges**, plus (+) and minus (−).
+- **Rubbing** can move minus charges from one thing to another. The charge that builds up is **static electricity**.
+- **Opposite** charges attract. **Same** charges repel.
+- A shock is charge that jumps. **Lightning** is a huge one.
+- It works best in **dry** air.
+> You rub a balloon on your hair, and your hair rises. Why? => Charges moved to the balloon. Your hair and the balloon have **opposite charges**, so they attract.
+~ static electricity = charge that builds up on something
+~ charge = plus or minus electricity
+? How do you make static electricity? | Rub two things together | Freeze them | Wet them | Paint them :: Rubbing moves charges.
+? Two balloons are both rubbed on wool. Near each other, they | push apart | stick together | pop | grow :: They have the same charge.
+! What is lightning? | A giant spark of static | Fire from the Sun | Loud wind | Hot rain :: Charge jumps between cloud and ground.
+! When do you get the most shocks? | On dry winter days | On rainy days | In the pool | In fog :: Water in the air lets charge leak away.
+! Socks stick together from the dryer because they have | opposite charges | magnets | glue | the same color :: They rubbed and swapped charges.
+@g3 Life cycles and inherited traits | How living things grow and why they look like their parents.
+#
+^ I can describe the stages of life.
+- All living things have a **life cycle**: **birth, growth, reproduction** and **death**.
+- **Butterfly**: egg → larva (caterpillar) → pupa → adult. **Frog**: egg → tadpole → froglet → adult. A big change of form is **metamorphosis**.
+- **Mammals** are born looking like small adults.
+- **Plants**: seed → seedling → adult plant → flower → fruit with seeds.
+- **Reproduction** means making young. Without it, a kind of living thing would die out.
+> How are the life cycles of a frog and a dog different? => Both are born, grow, reproduce and die. The **frog changes form**, the dog does not.
+~ life cycle = the stages of a living thing's life
+~ reproduce = make young of the same kind
+~ metamorphosis = a big change in form
+? What comes after the larva in a butterfly's life? | Pupa | Egg | Adult | Tadpole :: Then the adult comes out.
+? What do all life cycles have? | Birth, growth, reproduction, death | Eggs | Wings | Seeds :: These four are in every one.
+! What would happen if a kind of animal stopped reproducing? | It would die out | It would live forever | It would grow | Nothing :: No young means no future adults.
+! Where do a plant's seeds form? | In the flower, which becomes fruit | In the root | In the leaf | In the soil :: Flowers make seeds.
+! Which animal goes through metamorphosis? | Frog | Horse | Whale | Cat :: The tadpole becomes a frog.
+#
+^ I can name traits that come from parents.
+- A **trait** is a feature, such as eye color or leaf shape.
+- **Inherited** traits are passed from parents to young: fur color, number of petals, shape of beak.
+- Young get information from **both** parents, so they are a mix.
+- Some behaviors are inherited too, called **instincts**: spiders spin webs without lessons.
+> A brown dog and a white dog have a brown and white puppy. Why? => It got traits from **both parents**.
+~ trait = a feature of a living thing
+~ inherited = passed from parents to young
+~ instinct = something an animal knows how to do without learning
+? Which is an inherited trait? | Eye color | A scar | Knowing French | A haircut :: You are born with it.
+? A kitten looks a bit like its mother and a bit like its father because | traits come from both | it copied them | it chose to | of its food :: Each parent gives some.
+! Which is an instinct? | A baby turtle crawls to the sea | A dog sits for a treat | A child reads | A parrot says hello :: No one taught it.
+! A rose has red petals because of | its parent plants | the gardener's shirt | the day it opened | its pot :: Petal color is inherited.
+! Two tall pea plants make seeds. The new plants will most likely be | tall | blue | animals | without leaves :: Height can be inherited.
+#
+^ I can name traits that come from surroundings.
+- Some traits come from the **environment**: food, water, light, weather, accidents.
+- **Scars, muscles from exercise, dyed hair** are not inherited.
+- **Learned** behaviors come from practice or teaching: riding a bike, a dog doing tricks.
+- These are **not** passed on to young.
+- Some traits come from **both**: you may inherit being tall, but need good food to reach your full height.
+> Two plants grow from the same parent's seeds. One in the dark is pale. Why? => The **environment**: it lacks light.
+~ environment = everything around a living thing
+~ learned behavior = something an animal is taught or practices
+? Which comes from the environment? | A scar on a knee | Freckles from parents | Blood type | Eye color :: It came from an injury.
+? A dog learns to shake hands. Will her puppies know how? | No, it is learned | Yes, always | Only the boys | Only the brown ones :: Learned things are not passed on.
+! Flamingos are pink because of the food they eat. This trait comes from | the environment | instinct | a parent's haircut | magic :: Without that food they turn pale.
+! Which is learned? | Playing the drums | Blinking | Having five toes | Being born with red hair :: It takes practice.
+! A tree near the sea is bent. Why? | The wind pushes it | It was born old | Fish bend it | It is happy :: Its surroundings shaped it.
+#
+^ I can explain why variation matters.
+- **Variation** means differences among living things of the same kind. Puppies in one litter are not all alike.
+- Some differences help an animal **survive**, find a mate and have young.
+- A brown moth on brown bark is harder for birds to see than a white one.
+- Helpful traits get **passed on** more often.
+> In a dark forest, which beetles are more likely to be eaten: dark or bright yellow? => **Bright yellow**. Dark ones hide and have more young.
+~ variation = differences within a kind of living thing
+~ survive = stay alive
+? Which shows variation? | Kittens of different colors | A cat and a dog | A rock and a tree | Two copies of a book :: Same kind, different looks.
+? A plant with longer thorns is eaten less. The trait helps it | survive | move | sing | sleep :: Animals leave it alone.
+! White rabbits live in a snowy place. If the snow melts for good, which do better? | Brown rabbits | White rabbits | Both the same | Neither can live :: Brown is harder to see on bare ground.
+! Why do helpful traits spread? | Animals with them have more young | Animals choose them | They are prettier | They cost less :: The young inherit them.
+! All the plants in a field are exactly alike and one disease kills them. What was missing? | Variation | Water | Soil | Sun :: Differences might have saved some.
+@g3 Fossils and past environments | Clues in the rocks about life long ago.
+#
+^ I can explain how fossils form.
+- A **fossil** is what is left of a living thing from long ago, or its trace.
+- 1 An animal dies. 2 Mud or sand covers it **quickly**. 3 Soft parts rot. 4 Layers press into rock. 5 Minerals slowly replace the hard parts.
+- **Hard** parts (bone, shell, teeth) are the most likely to become fossils.
+- **Trace fossils** are footprints, nests and dung.
+- Some insects were trapped in tree sap, which became **amber**.
+> Why are jellyfish fossils rare? => They have **no hard parts**, so they rot first.
+~ fossil = remains or traces of life from long ago
+~ mineral = a natural material that makes up rock
+? Which is most likely to become a fossil? | A shell | A tongue | A leaf in the wind | A worm's skin :: It is hard.
+? What is a dinosaur footprint? | A trace fossil | A bone fossil | Amber | Not a fossil :: It shows what the animal did.
+! What must happen soon after an animal dies for it to become a fossil? | It gets buried | It gets eaten | It dries in the sun for years | It is burned :: Burying keeps it from rotting or being eaten.
+! What is amber? | Hard, old tree sap | A blue stone | A kind of bone | Frozen water :: It can hold insects.
+! In which kind of rock are most fossils found? | Rock made from layers of mud and sand | Rock from lava | Metal | Ice :: Layers bury and protect.
+#
+^ I can use fossils as clues.
+- Fossils show an animal's **size, shape** and **food**. Sharp teeth ate meat, and flat teeth ground up plants.
+- They show **where** it lived. Fish fossils in a desert mean water was once there.
+- **Lower** layers of rock are usually **older**.
+- We compare fossils with animals alive today.
+- A scientist who studies fossils is a **paleontologist**.
+> Seashell fossils are found on top of a mountain. What does that tell us? => That rock was once **under the sea**.
+~ paleontologist = a scientist who studies fossils
+? A skull has long, sharp teeth. The animal most likely ate | meat | grass | leaves | seeds :: Sharp teeth tear.
+? Which layer is oldest? | The bottom one | The top one | The middle one | All the same :: New layers pile on top.
+! Fern fossils from warm swamps are found in icy Antarctica. This shows Antarctica was once | warmer | colder | on the Moon | a desert island :: Those ferns need warmth.
+! What can footprints far apart tell you? | The animal had a long stride | Its color | Its name | Its sound :: Distance shows step size.
+! Can a fossil show the exact sound of a dinosaur? | No | Yes | Only big ones | Only in amber :: We can only make careful guesses.
+#
+^ I can name animals that are extinct.
+- **Extinct** means none are left alive anywhere.
+- **Dinosaurs** (except birds) died out about **66 million years** ago, after a giant space rock hit Earth.
+- **Woolly mammoths** and **saber-toothed cats** died out thousands of years ago.
+- The **dodo** died out in the 1600s because of people and the animals they brought.
+- **Endangered** means there are very few left.
+- Birds are living relatives of dinosaurs.
+> What is the difference between extinct and endangered? => Extinct: **none left**. Endangered: **few left, and at risk**.
+~ extinct = no longer living anywhere
+~ endangered = at risk of dying out
+? Which animal is extinct? | Woolly mammoth | Elephant | Panda | Eagle :: Elephants are its living relatives.
+? Which animals today come from dinosaurs? | Birds | Lizards | Snakes | Bats :: Birds are their closest kin.
+! What likely ended most dinosaurs? | A space rock hitting Earth | Hunters | A flood of rain | Bigger cats :: Dust blocked the Sun and food ran out.
+! Did people live with T. rex? | No, people came much later | Yes | Only in caves | Only in Asia :: More than 60 million years apart.
+! Why did the dodo die out? | People and the animals they brought | A volcano | Ice | It flew away :: It could not fly from danger.
+#
+^ I can explain what happens when places change.
+- Environments change: **ice ages, floods, fires, volcanoes, new animals, people building**.
+- When a place changes, living things may **adapt, move** or **die**.
+- If a whole kind cannot do either, it may become extinct.
+- Some changes are fast, like a flood. Others take thousands of years, like a sea drying up.
+- Beavers change places too: a dam makes a pond.
+> A lake dries up. What happens to its frogs and fish? => Frogs may **move**. Fish may **die** if they cannot leave.
+~ adapt = change in a way that helps living things survive
+? Which change is slow? | A sea drying up | A flood | A fire | An earthquake :: It takes many years.
+? A forest is cut down. The birds will most likely | move or die | grow gills | turn to stone | not notice :: They lost their homes and food.
+! Mammoths had thick fur. When Earth warmed, this was | a problem | a help | a new color | no matter :: They were built for cold.
+! Which animal builds something that changes its environment? | Beaver | Butterfly | Goldfish | Deer :: Its dam floods the land.
+! What makes extinction most likely? | A fast change with nowhere to go | A slow change | More food | More space :: There is no time to adapt or place to move.
+@g3 Animal groups and adaptations | How animals are built and behave to stay alive.
+#
+^ I can explain why some animals live in groups.
+- Groups help animals **find food**, stay **safe**, keep **warm** and raise **young**.
+- **Wolves** hunt in a pack. **Musk oxen** circle around their babies. **Penguins** huddle.
+- Groups have names: *herd, flock, school, pack, colony, pride*.
+- **Ants** and **bees** have different jobs in a colony.
+- Groups have problems too: they must share food, and illness spreads.
+> Why do small fish swim in a school? => A hunter finds it **hard to pick one**, and many eyes watch for danger.
+~ colony = a group of animals that live and work together
+? How does a pack help wolves? | They can catch bigger animals | They sleep less | They grow wings | They need no food :: Together they are stronger.
+? Meerkats take turns standing guard. This helps with | safety | color | swimming | flying :: One watches while others eat.
+! Why do penguins huddle? | To keep warm | To find fish | To fly | To hide from snow leopards :: They share heat.
+! Which is a problem of living in a group? | Sharing food | More eyes for danger | Help with babies | Warmth :: There may not be enough.
+! What is a group of lions called? | A pride | A school | A flock | A hive :: Fish school, birds flock.
+#
+^ I can match body parts to the places animals live.
+- An **adaptation** is a feature that helps a living thing survive in its habitat.
+- **Camouflage** hides it. **Mimicry** means looking like something else, such as a harmless fly that looks like a bee.
+- **Polar bear**: thick fur and fat. **Camel**: stores fat in its hump and can shut its nose against sand. **Duck**: webbed feet.
+- **Beaks** fit food: a hawk's hook tears, a hummingbird's long beak reaches into flowers.
+- Plants have them too: a **cactus** stores water and has spines.
+> A bird has long legs and a long, thin beak. Where does it live? => Near **shallow water**. It wades and picks food from the mud.
+~ adaptation = a feature that helps a living thing survive
+~ camouflage = colors or shapes that help an animal hide
+~ mimicry = looking like another living thing
+? Which helps a polar bear stay warm? | A thick layer of fat | Webbed ears | A long tail | Thin skin :: Fat holds heat in.
+? What are cactus spines good for? | Keeping animals from eating it | Making sound | Swimming | Catching flies :: They also lose less water than leaves.
+! A harmless snake has the same stripes as a poisonous one. This is | mimicry | migration | hibernation | a mistake :: Hunters stay away.
+! A beak that is short and thick is best for | cracking seeds | sipping nectar | catching fish | tearing meat :: It is strong like a nutcracker.
+! Big ears help a desert fox | lose heat | fly | hide in snow | store water :: Heat escapes from them.
+#
+^ I can name things animals do to survive.
+- **Migration**: moving to a better place and back, like geese and monarch butterflies.
+- **Hibernation**: a deep winter sleep that saves energy, like ground squirrels.
+- **Playing dead**: opossums. **Being active at night** (**nocturnal**): owls and many desert animals.
+- Storing food, using tools and warning calls are also behaviors.
+- Some are **instincts** and some are **learned**.
+> It is winter and there are no insects. What can a bat do? => **Hibernate** or **migrate** to a warmer place.
+~ migrate = move from place to place with the seasons
+~ hibernate = sleep deeply through winter
+~ nocturnal = active at night
+? Why do geese fly south? | To find food and warmth | To see friends | To get wet | To sleep :: Food is hard to find in winter.
+? Why are many desert animals nocturnal? | It is cooler at night | They fear the Moon | They cannot see | They like stars :: Days are too hot.
+! What does hibernating save? | Energy | Water in rivers | Snow | Time :: The heart and breathing slow down.
+! Which is a behavior, not a body part? | Playing dead | Sharp claws | Thick fur | Long neck :: It is something the animal does.
+! Squirrels bury nuts in fall because | food is scarce in winter | they do not like them | nuts are heavy | they plant forests on purpose :: They store for later.
+#
+^ I can predict what happens when a habitat changes.
+- A **habitat** gives food, water, shelter and space.
+- When it changes, some animals do **well**, some do **poorly**, and some **cannot survive**.
+- Animals that eat **many** foods do better than those that eat only one. Raccoons live in cities. Pandas need bamboo.
+- People can help: **protect land**, plant trees, build bridges for wildlife, clean up.
+- A good solution solves the problem without making a bigger one.
+> A road splits a forest. What can help the deer? => A **wildlife bridge** or tunnel, so they can cross safely.
+~ habitat = the place where a living thing lives
+? Which animal will do best when a forest becomes a town? | Raccoon | Panda | Woodpecker that needs old trees | Tree frog :: It eats almost anything.
+? A habitat must have food, water, shelter and | space | snow | people | rocks :: Animals need room.
+! A pond is filled in to build a store. The fish there | cannot survive | grow legs | will like it | move to the store :: They need water.
+! Which helps wildlife most? | Protecting wetlands | Paving fields | Leaving trash | Cutting trees :: It keeps homes safe.
+! A town brings in a new animal to eat bugs, but it eats birds too. What went wrong? | The solution made a new problem | Bugs are good | Birds are pests | Nothing :: Think about side effects.
+@g3 Weather and climate | From today's rain to the world's deserts.
+#
+^ I can measure weather.
+. Turn the globe. Weather can be very different in two places at the same moment. | {"layers":{"lines":true}}
+- **Weather** is what the air is like **now**: temperature, wind, rain and clouds.
+- **Thermometer**: temperature. **Rain gauge**: how much rain. **Wind vane**: direction. **Anemometer**: wind speed.
+- Water freezes at **32°F** (0°C).
+- **Cumulus** clouds are puffy, **stratus** are flat layers, **cirrus** are thin and high.
+- **Meteorologists** use this data to make a forecast.
+> Which tool tells you how much rain fell last night? => A **rain gauge**.
+~ weather = what the air is like at one time and place
+~ forecast = a prediction of the weather
+~ meteorologist = a scientist who studies weather
+? What does an anemometer measure? | Wind speed | Rain | Heat | Snow depth :: Its cups spin faster in strong wind.
+? Tall, dark clouds usually bring | storms | clear sky | heat | nothing :: They are full of water.
+!n In the morning it was 58°F. It is 73°F now. How many degrees warmer? | 15 | °F | 0 :: 73 − 58 = 15
+! Which is a statement about weather? | It is raining now | Deserts are dry | Winters here are cold | It rains most in spring :: Now means weather.
+! It is 28°F and wet outside. What falls? | Snow | Rain | Steam | Dust :: Below 32°F, water freezes.
+#
+^ I can find weather patterns through the year.
+. Find the equator on the globe. Places there stay warm all year. | {"layers":{"lines":true}}
+- Scientists write down weather **every day** and look for patterns.
+- Tables and **bar graphs** show typical weather for each season.
+- Patterns help us predict: *It usually snows here in January.*
+- North and south of the equator, the seasons are **opposite**. July is winter in Argentina.
+> Rain: March 4 inches, April 6 inches, May 5 inches. Which month was wettest? How much in all? => **April**. 4 + 6 + 5 = **15 inches**.
+~ season = one of four parts of the year
+~ data = facts and numbers that you collect
+? It has snowed every January for 20 years. What do you predict for next January? | Snow | Heat | No weather | A hurricane :: Use the pattern.
+?n Rain fell: 3 inches, 2 inches, 5 inches. How many inches in all? | 10 | in | 0 :: 3 + 2 + 5 = 10
+! What is best for showing rain in each month? | A bar graph | A poem | A map of roads | A clock :: You can compare bars.
+! It is summer in the United States. In Australia it is | winter | summer | spring | the same :: Opposite halves of Earth.
+!n July was 85°F and January was 30°F. What is the difference? | 55 | °F | 0 :: 85 − 30 = 55
+#
+^ I can describe the climates of the world.
+. Trace from the equator to a pole. The climate goes from hot to icy. | {"layers":{"lines":true}}
+- **Climate** is the usual weather of a place over **many years**.
+- **Tropical**: hot and wet, near the equator. **Desert**: very dry. **Temperate**: four seasons. **Polar**: cold all year.
+- Climate depends on how far you are from the **equator**, how high up you are, and how close to the sea.
+- "Climate is what you expect. Weather is what you get."
+> It snows one day in a hot desert town. Has the climate changed? => **No.** That is one day of weather. Climate is many years.
+~ climate = the usual weather over many years
+~ equator = the line around the middle of Earth
+? Where is it hottest all year? | Near the equator | At the poles | On mountain tops | In Canada :: Sunlight hits most directly.
+? What makes a place a desert? | Very little rain | Sand only | Heat only | Camels :: Antarctica is a desert too!
+! Which describes climate? | Summers here are hot and dry | It is windy today | It rained at noon | A storm is coming :: It is about what is usual.
+! Why is the top of a tall mountain cold, even near the equator? | High places are colder | It is closer to the Moon | Snow is heavy | Trees cool it :: Air is thinner and colder higher up.
+! Which climate has four clear seasons? | Temperate | Tropical | Polar | Desert :: Much of the United States has it.
+#
+^ I can stay safe in bad weather.
+. Find the oceans. Hurricanes form over warm ocean water. | {"layers":{"lines":true}}
+- **Hurricane**: a giant spinning storm from warm seas. **Tornado**: a spinning column of air. **Blizzard**: heavy snow and wind. **Flood, drought, lightning** are hazards too.
+- We cannot stop them, but we can make them **less harmful**: warnings, levees, lightning rods, strong roofs.
+- **Tornado**: go to a basement or an inside room. **Lightning**: get indoors. **Flood**: go to higher ground; never walk or drive through it.
+- Keep a kit with water, food, a flashlight and a radio.
+> You hear thunder at soccer practice. What should you do? => **Go inside** a building or car right away.
+~ hazard = something that can cause harm
+~ drought = a long time with too little rain
+? Where should you go in a tornado warning? | The lowest inside room | The roof | By a window | Under a tree :: Stay away from windows.
+? What does a lightning rod do? | Carries lightning safely to the ground | Stops rain | Makes light | Scares birds :: It protects the building.
+! Which storm forms over warm ocean water? | Hurricane | Blizzard | Tornado on land | Drought :: It gets its energy from the warm sea.
+! Water is flowing over the road. You should | turn around | drive fast | swim | wait in the car on the road :: Moving water can carry off a car.
+! A levee helps with | floods | lightning | drought | snow :: It is a wall that holds back water.
+@g3 Native peoples | Many nations, long histories, still here today.
+#
+^ I can explain that there are many Native nations.
+- People have lived in the Americas for **well over 15,000 years**, long before Europeans came.
+- There were, and are, **hundreds** of nations, each with its own language, government and ways of life.
+- Examples: **Cherokee, Navajo (Diné), Lakota, Haudenosaunee (Iroquois), Hopi, Tlingit**.
+- It is best to use the name of the **nation** when you know it.
+- The Haudenosaunee joined **six nations** under one great law of peace.
+> Why is it wrong to say "Native Americans lived in teepees"? => There were **hundreds of nations** with many kinds of homes. Only some Plains peoples used tipis.
+~ nation = a people with their own government and culture
+~ culture = a people's way of life
+? Who were the first people in the Americas? | Native peoples | The English | The Spanish | The Romans :: They were here thousands of years before.
+? How many Native nations were there? | Hundreds | One | Two | Ten :: Each has its own culture.
+! What did the Haudenosaunee do? | Joined nations together for peace | Built pyramids in Egypt | Sailed to Spain | Lived in igloos :: Their league still exists.
+! What is the best way to name a Native group? | By its nation, such as Hopi | By one word for all | By a color | By a number :: Each nation is different.
+! Did all Native nations speak one language? | No, there were hundreds | Yes | They spoke Spanish | They had no languages :: Many are still spoken.
+#
+^ I can link homes to the environment.
+- People used what the land gave them.
+- **Plains** (Lakota): **tipis** of poles and buffalo hide, easy to move when following herds.
+- **Northeast** (Haudenosaunee): **longhouses** of wood and bark for many families; they grew corn, beans and squash, the **Three Sisters**.
+- **Southwest** (Hopi, Zuni): **pueblos** of stone and dried clay, cool in the heat.
+- **Northwest coast** (Tlingit, Haida): **cedar plank houses**, canoes, salmon and totem poles.
+- **Arctic** (Inuit): skin tents, sod houses, and **snow houses** on hunting trips.
+> Why were tipis a good home on the Plains? => Families followed **buffalo**, so they needed homes that **move**.
+~ longhouse = a long wooden home for many families
+~ pueblo = a village of clay or stone homes; also the peoples who built them
+? Which home fits a hot, dry place with few trees? | Pueblo | Longhouse | Cedar plank house | Snow house :: Thick clay stays cool.
+? What are the Three Sisters? | Corn, beans and squash | Three rivers | Three stars | Three nations :: They help each other grow.
+! Why did Northwest peoples use cedar? | Big cedar trees grew there | They had no fish | It was a desert | They traded with Rome :: They used what was near.
+! What food did Northwest coast peoples depend on? | Salmon | Buffalo | Corn only | Rice :: Rivers were full of it.
+! How did Plains peoples use buffalo? | For food, homes, clothes and tools | Only for pets | To pull cars | They did not :: Almost nothing was wasted.
+#
+^ I can describe traditions that pass on culture.
+- **Stories** told aloud teach history and values. This is **oral tradition**.
+- **Art** has meaning: Navajo weaving, Pueblo pottery, totem poles, beadwork.
+- **Ceremonies, dances** and **songs** mark seasons and give thanks.
+- Many nations teach care for the **land, water and animals**.
+- **Sequoyah** made a writing system for the **Cherokee** language by 1821.
+> Why were stories so important before writing? => They **kept history alive** and taught children how to live.
+~ oral tradition = history and stories passed on by speaking
+~ ceremony = a special event with a set way of doing things
+? What does a totem pole often show? | A family's story and animals | The time | A map of roads | A price :: Each figure has meaning.
+? Who made a way to write Cherokee? | Sequoyah | Columbus | Lincoln | Sacagawea :: Soon many Cherokee could read.
+! What is oral tradition? | Passing on stories by speaking | Writing books | Brushing teeth | Painting walls :: Oral means by mouth.
+! Which is a well-known Navajo art? | Weaving | Building pyramids | Glass windows | Origami :: Navajo rugs are famous.
+! How should you treat a sacred ceremony? | With respect | As a costume | As a joke | As a game :: It matters deeply to people.
+#
+^ I can talk about Native peoples today.
+- Native peoples are **still here**. Millions live in cities, towns and on **reservations**.
+- When Europeans came, many Native people died from **disease** and **war**, and many were forced off their land. On the **Trail of Tears**, thousands of Cherokee died.
+- Today more than **570** nations are recognized by the U.S. government. They have their own governments.
+- Many are bringing back their **languages**.
+- Native people are doctors, artists, teachers, astronauts and leaders. **John Herrington** of the Chickasaw Nation flew in space.
+> Fix: *The Hopi were a people who lived long ago.* => *The Hopi **are** a people who **live** in Arizona today, and they have a long history.*
+~ reservation = land that is set aside for a Native nation
+? Do Native peoples live in the United States today? | Yes, millions | No | Only in museums | Only one family :: They are neighbors and leaders.
+? What was the Trail of Tears? | A forced move that killed thousands | A trade route | A river | A holiday :: The Cherokee were made to leave their homes.
+! What killed the most Native people after Europeans came? | Disease | Bears | Floods | Hunger only :: They had never met those illnesses before.
+! What do Native nations have today? | Their own governments | No rights | Kings | No land :: They make many of their own laws.
+! Why do people teach old languages to children? | To keep the culture alive | To keep secrets | For fun only | It is a law :: Language carries culture.
+@g3 Local government | Who runs your town, and how you can help.
+#
+^ I can name the leaders of a town.
+- **Local government** runs a town, city or county.
+- A **mayor** leads a city. The **city council** makes local laws. Many towns also hire a **city manager**.
+- A **school board** makes choices for the schools. **Judges** decide cases in court.
+- People choose most leaders by **voting**.
+- Leaders meet at **city hall**.
+> A town wants a new law about dogs in the park. Who votes on it? => The **city council**.
+~ mayor = the leader of a city or town
+~ city council = a group chosen to make local laws
+? Who leads a city? | The mayor | The president | The governor | The king :: Governors lead states.
+? How do most mayors get the job? | People vote | They are the oldest | They buy it | They are born to it :: It is an election.
+! Who makes choices about schools? | The school board | The bus driver | The bank | The army :: They are chosen by voters.
+! Who decides if someone broke a law? | A judge or jury in court | The mayor | A shop owner | A teacher :: Courts settle cases.
+! Which is a local law? | No dogs off leash in the town park | Who can be president | How much a stamp costs | The nation's flag :: It is for one town.
+#
+^ I can list public services.
+- **Public services** are things everyone can use, run by the government.
+- **Police, firefighters, libraries, parks, schools, roads, trash pickup, clean water.**
+- Some are for **safety**, some for **health**, some for **learning** and **fun**.
+- A **business** sells things to make money. A public service is there for all.
+> A street light is broken. Whom do you tell? => The **city**, often through its public works office.
+~ public service = help that the government gives to everyone
+? Which is a public service? | The fire department | A toy store | A pizza shop | A movie theater :: It serves everyone.
+? Who fixes the potholes in a city street? | The city | The mail carrier | A bank | Nobody :: Roads are public.
+! Which place lends books for free? | Public library | Book store | Grocery store | Gym :: Taxes pay for it.
+! Clean tap water is mostly a service for | health | fun | art | travel :: Dirty water makes people sick.
+! What is the difference between a park and a theme park? | A town park is public and usually free | They are the same | Only theme parks have grass | Parks sell tickets :: A business runs a theme park.
+#
+^ I can explain what taxes do.
+- A **tax** is money people pay to the government.
+- **Sales tax** is added when you buy things. **Property tax** is on homes and land. **Income tax** is on what people earn.
+- Taxes pay for **schools, roads, fire trucks** and more.
+- Leaders make a **budget**, a plan for spending. They cannot buy everything.
+> A toy costs $10 and the sales tax is $1. What do you pay? => 10 + 1 = **$11**.
+~ tax = money people pay to the government
+~ budget = a plan for spending and saving
+? What do taxes pay for? | Roads and schools | A person's toys | A store's shelves | Birthday gifts :: They pay for things we share.
+?n A game costs $20. The tax is $2. How many dollars do you pay? | 22 | dollars | 0 :: 20 + 2 = 22
+! Which tax is added at the store? | Sales tax | Property tax | Income tax | Pet tax :: Look at the receipt.
+! A town has $50 and wants a slide for $40 and a fountain for $30. What must it do? | Choose or find more money | Buy both | Buy none ever | Print money :: Both cost $70.
+!n A town spends $300 on parks and $500 on roads. How many dollars in all? | 800 | dollars | 0 :: 300 + 500 = 800
+#
+^ I can take part in my town.
+- A **citizen** has **rights**, such as free speech, and **responsibilities**, such as obeying laws.
+- Adults can **vote** and serve on a **jury**.
+- Anyone can **volunteer**, keep places clean, write to leaders or speak at a meeting.
+- To solve a problem: **name it, learn about it, think of ideas, pick one, act**.
+> The park has litter. What can your class do? => Hold a **clean-up day** and **write to the council** for more trash cans.
+~ citizen = a member of a city or country
+~ volunteer = help without being paid
+? Which is a responsibility? | Obeying laws | Getting gifts | Watching TV | Winning :: It is something you should do.
+? What can an 8-year-old do to change a town rule? | Write to the council | Vote for mayor | Be a judge | Nothing :: Voting starts at 18.
+! What comes first in solving a problem? | Naming the problem | Acting | Choosing | Celebrating :: You must know what is wrong.
+! Which is volunteering? | Reading to people at a care home for free | Selling lemonade | Working for pay | Buying a ticket :: No pay is given.
+! Why should people vote? | To help choose leaders and laws | To win money | It is a game | To skip work :: It gives people a voice.
+@g3 Trade and money | Why people buy, sell and save.
+#
+^ I can explain goods, services and trade.
+- **Goods** are things. **Services** are work done for others.
+- **Producers** make goods or give services. **Consumers** use them. You can be both.
+- No place makes everything, so people **trade**.
+- Things we buy from other countries are **imports**. Things we sell to them are **exports**.
+- Making something takes **natural resources** (wood), **human resources** (workers) and **capital resources** (tools and machines).
+> Bread: name one of each resource. => Natural: **wheat**. Human: **baker**. Capital: **oven**.
+~ import = something brought in from another country
+~ export = something sent to another country
+~ producer = someone who makes goods or gives services
+? Which is a service? | A haircut | A comb | Shampoo | A mirror :: It is work done for you.
+? Bananas grown in Ecuador and sold in Ohio are, for the United States, | imports | exports | services | taxes :: They come in.
+! Which is a capital resource for a farmer? | A tractor | Soil | The farmer | Rain :: It is a machine used to produce.
+! Why do countries trade? | No one place has everything | To lose money | To make maps | They must by law :: Each sells what it makes well.
+! A singer buys a guitar. When buying it, the singer is a | consumer | producer | mayor | judge :: Buying is consuming.
+#
+^ I can explain supply and demand.
+- **Supply** is how much there is to sell. **Demand** is how much people want.
+- High demand and low supply → the price goes **up**.
+- Low demand and high supply → the price goes **down**.
+- **Scarcity** means there is not enough for everyone.
+> On a hot day, everyone wants the last few popsicles. What happens to the price? => It can go **up**: high demand, low supply.
+~ supply = how much is for sale
+~ demand = how much people want to buy
+~ scarcity = when there is not enough
+? After a holiday, stores have too many decorations. The price goes | down | up | nowhere | to the moon :: High supply, low demand.
+? A frost ruins orange trees. The price of oranges will likely | rise | fall | stay the same | vanish :: There is less supply.
+! Sunglasses sell best when it is | sunny | foggy | midnight | snowing at night :: Demand is higher.
+! What is scarcity? | Not enough of something | Too much of it | Being afraid | A kind of money :: We must choose because of it.
+! A toy goes out of style. What drops first? | Demand | The number of kids | The supply | The size :: Fewer people want it.
+#
+^ I can make a budget.
+- A **budget** is a plan for money. **Income** is money you get. **Expenses** are what you spend.
+- Pay for **needs** first, then **save**, then **wants**.
+- Income must be **more than or equal to** expenses.
+- What you give up when you choose is the **opportunity cost**.
+> Income: $10. Lunch: $4. Save: $3. How much is left for fun? => 10 − 4 − 3 = **$3**.
+~ income = money you get
+~ expense = money you spend
+~ opportunity cost = what you give up when you choose
+? Which is income? | Pay for mowing a lawn | Buying a snack | A bus fare | A gift you give :: Money comes in.
+?n You earn $15 and spend $9. How many dollars are left? | 6 | dollars | 0 :: 15 − 9 = 6
+! You can buy a book or a ball. You buy the ball. What is the opportunity cost? | The book | The ball | The money you find | Nothing :: It is what you gave up.
+!n Your expenses are $6, $5 and $4. How many dollars must you have? | 15 | dollars | 0 :: 6 + 5 + 4 = 15
+! Which should come first in a budget? | Food | A video game | Candy | A new toy :: Needs come first.
+#
+^ I can explain saving, spending and borrowing.
+- **Saving** is keeping money for later. A **bank** keeps it safe and pays you a little extra, called **interest**.
+- **Borrowing** is using money you must pay back. You usually pay back **more**, because of interest.
+- A goal needs an **amount** and a **time**.
+- You can also **give** to help others.
+> You want a $24 kit and save $3 a week. How many weeks? => 24 ÷ 3 = **8 weeks**.
+~ interest = extra money paid for using money
+~ borrow = use something and give it back later
+?n You save $5 a week for 6 weeks. How many dollars? | 30 | dollars | 0 :: 5 × 6 = 30
+? Why does a bank pay interest? | You let it use your money | It is a gift shop | It is your birthday | By mistake :: It lends the money to others.
+!n A skateboard costs $40. You have $16. How many more dollars do you need? | 24 | dollars | 0 :: 40 − 16 = 24
+! You borrow $10 and pay back $11. What is the extra $1? | Interest | Tax | A tip | Income for you :: It is the cost of borrowing.
+! Which is the clearest savings goal? | Save $20 by June | Save some money | Be rich | Buy things :: It has an amount and a time.
+@g3 Ancient Greece and Rome | Two old worlds that still shape ours.
+#
+^ I can explain city-states and democracy.
+- **Ancient Greece** had many **city-states**, such as **Athens** and **Sparta**. Each had its own laws. Mountains and sea kept them apart.
+- **Athens** began **democracy** about 2,500 years ago: citizens met and voted.
+- But only **free men** born to Athenian families could vote. Women and enslaved people could not.
+- **Sparta** was ruled by kings and elders, and trained boys as soldiers.
+> How was Athens different from today's U.S. democracy? => In Athens citizens **voted on the laws themselves**, and most people were **left out**.
+~ city-state = a city that rules itself like a small country
+~ democracy = rule by the people
+? Which city-state started democracy? | Athens | Sparta | Rome | Troy :: People met on a hill to vote.
+? What was Sparta known for? | Strong soldiers | Democracy | Paper | Pyramids :: Training began at age seven.
+! Who could vote in Athens? | Free adult men who were citizens | Everyone | Children | Only the king :: Most people could not.
+! Why did Greece have many city-states? | Mountains and sea split the land | They had no food | Rome said so | There were too many roads :: Travel was hard.
+! *Democracy* comes from Greek words that mean | people and rule | king and gold | city and wall | war and ship :: demos and kratos.
+#
+^ I can describe Roman roads and law.
+- **Rome** began as a small town in Italy. It became a **republic**, where citizens chose leaders, and later an **empire** ruled by an **emperor**.
+- **Roads** were straight and strong, so soldiers and traders moved fast.
+- **Aqueducts** carried water to cities. The **Colosseum** held about 50,000 people.
+- **Laws** were written on the **Twelve Tables** so everyone could know them.
+- **Augustus** was the first emperor.
+> Why write laws down in public? => So **everyone knows them** and leaders cannot change them in secret.
+~ republic = a government where citizens choose leaders
+~ empire = many lands ruled by one ruler
+~ aqueduct = a structure that carries water
+? What did aqueducts carry? | Water | Soldiers | Mail | Bread :: Some still stand.
+? Who ruled the Roman Empire? | An emperor | A president | A mayor | A pharaoh :: The first was Augustus.
+! Why did Romans build good roads? | To move armies and goods | To race cars | To keep out rain | For parades only :: They tied the empire together.
+! What came first in Rome? | The republic | The empire | They came together | Neither :: Augustus ended the republic.
+! What were the Twelve Tables? | Written laws | Dinner tables | Roads | Gods :: Laws for all to see.
+#
+^ I can retell Greek and Roman myths.
+- Greeks told **myths** about gods who lived on **Mount Olympus**.
+- **Zeus**, king of gods; **Poseidon**, sea; **Athena**, wisdom; **Apollo**, Sun and music; **Hades**, the underworld.
+- Romans had the same gods with new names: Zeus was **Jupiter**, Poseidon was **Neptune**, Ares was **Mars**.
+- **Hercules** did twelve hard labors. **Icarus** flew too near the Sun, and his wax wings melted.
+- Myths explained nature and taught lessons.
+> What does the story of Icarus teach? => **Listen to warnings**, and do not be too proud.
+~ myth = an old story about gods, heroes or nature
+? Who was king of the Greek gods? | Zeus | Hades | Hercules | Icarus :: He threw lightning.
+? What was the Roman name for Poseidon? | Neptune | Mars | Jupiter | Mercury :: The planet has his name.
+! Which planets are named for Roman gods? | Mars and Jupiter | Earth only | None | The Sun and Moon :: Mercury, Venus, Saturn and Neptune too.
+! Athena was the goddess of | wisdom | the sea | sleep | fire :: Athens is named for her.
+! Why did Icarus fall? | His wax wings melted | He was pushed | It rained | He fell asleep :: He flew too close to the Sun.
+#
+^ I can find what we still use today.
+- From **Greece**: democracy, the **Olympic Games** (first in 776 BCE), theater, columns, and ideas in math and medicine.
+- From **Rome**: republics, written law, arches and domes, **Roman numerals**, our **alphabet** and month names. July is for Julius Caesar.
+- **Latin**, the Roman language, grew into Spanish, French and Italian, and is in many English words.
+- Look at the **U.S. Capitol**: a Roman dome and Greek columns.
+> Read the Roman numeral **XII**. => X = 10, I = 1. 10 + 1 + 1 = **12**.
+~ Roman numerals = letters used as numbers: I 1, V 5, X 10
+~ column = a tall post that holds up a building
+? Where did the Olympics begin? | Greece | Rome | France | Egypt :: At a place called Olympia.
+?n What number is VII? | 7 |  | 0 :: 5 + 1 + 1 = 7
+! Which language grew from Latin? | Spanish | Chinese | Navajo | Arabic :: So did French and Italian.
+!n What number is XV? | 15 |  | 0 :: 10 + 5 = 15
+! Which word comes from Rome? | July | Monday | Pizza oven | Teepee :: It is named for Julius Caesar.
+@g3 Landforms and regions | The shape of the land and how we use it.
+#
+^ I can describe mountains, plains and deserts.
+. Turn the globe and look for the large landmasses. | {"layers":{"lines":true}}
+- A **landform** is a natural shape of the land.
+- **Mountain**: very high. **Hill**: lower. **Plain**: flat and wide. **Plateau**: high and flat on top. **Valley**: low land between hills. **Canyon**: a deep valley with steep sides.
+- **Peninsula**: water on three sides (Florida). **Island**: water all around (Hawaii).
+- A **region** is an area with something in common.
+> What landform is Florida? => A **peninsula**. It has water on three sides.
+~ landform = a natural shape of the land
+~ plateau = high, flat land
+~ region = an area with features in common
+? Which landform is flat and good for farming? | Plain | Mountain | Canyon | Volcano :: The Great Plains grow wheat.
+? Land with water all around is | an island | a valley | a plateau | a plain :: Hawaii is made of islands.
+! What is a canyon? | A deep valley with steep sides | A flat hill | A small lake | A forest :: The Grand Canyon is one.
+! Which is high and flat on top? | Plateau | Valley | Beach | Island :: Like a table.
+! What makes a region? | Something the places share | A fence | Its size | A king :: Land, weather, or ways of life.
+#
+^ I can explain how rivers shape land.
+. Rivers run from high land to the sea. Find a coast on the globe. | {"layers":{"lines":true}}
+- A river starts at a **source**, often in mountains, and ends at a **mouth**, at a sea or lake.
+- Rivers always flow **downhill**, in any compass direction.
+- They cut **valleys** and **canyons**. The Colorado River carved the Grand Canyon.
+- At the mouth, dropped soil can build a **delta**.
+- Many cities grew by rivers: water, food, travel, power.
+> The Nile flows north. How can that be? => Rivers flow **downhill**, and its source in the south is higher.
+~ source = where a river begins
+~ delta = land built by soil at a river's mouth
+? Which way do rivers flow? | Downhill | Always south | Uphill | In circles :: Gravity pulls the water.
+? What did the Colorado River carve? | The Grand Canyon | Florida | Hawaii | The Great Plains :: It took millions of years.
+! Why did many cities grow next to rivers? | Water, travel and food | They like fish smells | It was a law | No reason :: Rivers were the first highways.
+! Where is a delta? | At a river's mouth | At its source | On a mountain top | In a desert with no water :: Soil settles where the river slows.
+! The end of a river is called its | mouth | foot | head | tail :: It empties there.
+#
+^ I can tell how people change land.
+. Look at how much of Earth is water. The land we share is less than a third. | {"layers":{"lines":true}}
+- People **adapt to** the land: warm clothes in the cold, homes on stilts where it floods.
+- People **change** the land: roads, tunnels, farms, dams, bridges, cities.
+- Changes can **help** (a dam gives power and water) and **harm** (it can flood homes and block fish).
+- Cutting too many trees lets soil wash away.
+> Farmers on steep hills cut flat steps into them. Why? => **Terraces** hold soil and water so crops can grow.
+~ dam = a wall that holds back a river
+~ terrace = a flat step cut into a hill for farming
+? Which is adapting, not changing the land? | Wearing a warm coat | Building a tunnel | Digging a canal | Making a dam :: You change yourself, not the land.
+? What is one good thing about a dam? | It can make electricity | It blocks fish | It floods homes | It dries a river :: Water turns the machines.
+! Why are some homes built on stilts? | To stay above floods | To see birds | To be warm | For fun :: They adapt to water.
+! What can happen when all the trees on a hill are cut? | Soil washes away | More rain falls | The hill grows | Birds move in :: Roots hold the soil.
+! A new road through a forest | helps travel but can harm animals | only helps | only harms | does nothing :: Most changes have two sides.
+#
+^ I can sort natural resources.
+. Every place on Earth has different resources. That is why we trade. | {"layers":{"lines":true}}
+- **Natural resources** come from nature: water, soil, trees, coal, oil, wind.
+- **Renewable** ones can come back or never run out: Sun, wind, trees, water.
+- **Nonrenewable** ones run out: **coal, oil, natural gas, metals**.
+- Even renewable ones need care. Trees take many years to grow.
+- **Reduce, reuse, recycle.**
+> Sort: wind, oil, sunlight, coal. => Renewable: **wind, sunlight**. Nonrenewable: **oil, coal**.
+~ renewable = able to be replaced by nature in a fairly short time
+~ nonrenewable = not replaced once used, or only over millions of years
+? Which is renewable? | Wind | Coal | Oil | Gold :: It never runs out.
+? Which is a natural resource? | Water | A plastic cup | A phone | A road :: It comes from nature.
+! Why is oil nonrenewable? | It takes millions of years to form | It is black | It is a liquid | It is expensive :: We use it far faster than it forms.
+! What does *reuse* mean? | Use again | Throw away | Buy new | Burn :: A jar can hold pencils.
+! Why should we plant trees when we cut them? | They take years to grow back | They are cheap | Trees are nonrenewable metal | To make shade today :: It keeps the resource going.
+@g3 Drawing and perspective | Make a flat page look deep and real.
+#
+^ I can show near and far.
+- **Near** things look bigger, lower on the page and more detailed.
+- **Far** things look smaller, higher and paler.
+- **Overlap**: a near thing covers part of a far thing.
+- **Foreground** is the front, **middle ground** the middle, **background** the back.
+- The **horizon line** is where land meets sky. Roads seem to meet at a **vanishing point** on it.
+> Draw a road that goes far away. How? => Make its two edges come **closer and closer** until they meet at the horizon.
+~ horizon line = where the land or sea meets the sky
+~ vanishing point = the spot where lines seem to meet
+~ foreground = the part that looks closest
+? How do you make a tree look far away? | Draw it small and high | Draw it huge | Draw it at the bottom | Make it bright red :: Far things look small.
+? A hill covers part of a house. Which is nearer? | The hill | The house | Both the same | Neither :: The nearer thing covers the other.
+! Where does the horizon line go? | Where land meets sky | Down the middle | Around the frame | On a face :: It is level with your eyes.
+! Which part of a picture has the most detail? | Foreground | Background | Sky | Frame :: You see close things best.
+! Two train tracks seem to meet far away. That point is | the vanishing point | the corner | the frame | the focus group :: They do not really meet.
+#
+^ I can use light and shade.
+- Decide where the **light** comes from.
+- The side facing the light is **lightest**. The other side is **darkest**.
+- A **cast shadow** falls on the ground **away** from the light.
+- Shade with **hatching** (lines), **cross-hatching** (crossed lines) or smooth pencil.
+- Shading turns a circle into a **ball**.
+> The light is at the top left. Where is the shadow of a ball? => On the ground at the **bottom right**.
+~ shading = making parts darker to show form
+~ highlight = the brightest spot
+~ hatching = shading with lines
+? Shading turns a flat circle into | a sphere | a square | a line | a star :: It shows form.
+? The Sun is on the right. The shadow falls on the | left | right | top | Sun :: Away from the light.
+! What is a highlight? | The lightest spot | The darkest spot | The border | The title :: Light hits it straight on.
+! Crossed lines used to shade are called | cross-hatching | knitting | collage | tracing :: The closer the lines, the darker.
+! To make a part look darker, you | put lines closer together | leave it white | erase it | draw a smile :: More pencil, less paper.
+#
+^ I can sketch from life.
+- A **sketch** is a quick drawing. It does not have to be perfect.
+- **Look** more than you draw. Draw what you see, not what you think it looks like.
+- Start with big, light **shapes**. Add detail later.
+- Check **proportion**: how big is one part next to another? The eyes are about **halfway** down the head.
+- **Contour lines** follow the edges.
+> You draw a cup from the side, but its top looks wrong. What shape is it? => From an angle, a circle looks like an **oval**.
+~ sketch = a quick, light drawing
+~ proportion = the size of parts compared with each other
+~ contour line = a line that follows an edge
+? What should you do first? | Draw light, big shapes | Draw eyelashes | Press hard | Color it in :: Details come last.
+? Where are the eyes on a face? | About halfway down | At the very top | Near the chin | On the ears :: Many people draw them too high.
+! Drawing from life means | looking at the real thing | copying a cartoon | making it up | tracing :: You use your eyes.
+! The head is as big as the body in your drawing of a man. What is off? | Proportion | Color | Horizon | Rhythm :: The sizes do not match.
+! Why draw lightly at first? | It is easy to erase | It saves time to press | It looks finished | Pencils are soft :: You will change lines.
+#
+^ I can look closely at a painting.
+- Four steps: **describe** what you see, **analyze** how it is made, **interpret** what it means, **judge** what you think and why.
+- A **portrait** shows a person, a **landscape** shows land, a **still life** shows objects.
+- **Leonardo da Vinci** painted the *Mona Lisa*. **Vincent van Gogh** painted *The Starry Night*. **Frida Kahlo** painted herself. **Georgia O'Keeffe** painted giant flowers.
+- There can be more than one good answer, but point to **what you see**.
+> What feeling do van Gogh's swirls give? => Many feel **movement and energy**, because the lines curl like wind.
+~ portrait = a picture of a person
+~ landscape = a picture of land
+~ still life = a picture of objects
+? A painting of a bowl of fruit is a | still life | portrait | landscape | map :: The objects do not move.
+? Who painted *The Starry Night*? | Vincent van Gogh | Leonardo da Vinci | Frida Kahlo | Georgia O'Keeffe :: Swirling sky, 1889.
+! What comes first when you study a painting? | Describe what you see | Say if you like it | Give it a price | Guess the end :: Look before you judge.
+! A picture the artist makes of themselves is a | self-portrait | landscape | still life | sketchbook :: Frida Kahlo made many.
+! Which is the best reason? | It feels sad because the colors are dark and blue | It is just sad | My friend said so | I like dogs :: It points to the painting.
+@g3 Reading simple music | From dots on lines to a tune.
+#
+^ I can read notes on the staff.
+- The **staff** has **5 lines** and **4 spaces**. Higher on the staff means a higher sound.
+- The **treble clef** sits at the start.
+- **Spaces**, bottom to top: **F A C E**. **Lines**: **E G B D F** (*Every Good Bird Does Fly*).
+- Notes use letters **A to G**, then start again.
+- **Middle C** sits on its own small line below the staff.
+> Which note is in the third space from the bottom? => F, A, **C**.
+~ staff = the five lines that music is written on
+~ treble clef = the curly sign at the start of the staff
+? What do the spaces spell? | FACE | CAFE | BEAD | EGG :: From bottom to top.
+? How many lines does the staff have? | 5 | 4 | 6 | 3 :: And four spaces.
+! Which letter comes after G in music? | A | H | F | C :: The letters start again.
+! What note is on the bottom line? | E | F | G | D :: Every Good Bird Does Fly.
+! A note higher on the staff sounds | higher | louder | slower | longer :: Place shows pitch.
+#
+^ I can count note lengths.
+- **Whole note**: 4 beats. **Half note**: 2. **Quarter note**: 1. **Eighth note**: ½.
+- **Rests** are silent beats of the same lengths.
+- Two **eighth notes** are joined by a beam: *ti-ti*. A quarter is *ta*.
+- A **dot** adds half of the note's length: a dotted half note is 3 beats.
+> Count: half, quarter, quarter. => 2 + 1 + 1 = **4 beats**.
+~ rest = silence for a set number of beats
+~ beam = the bar that joins eighth notes
+?n How many beats are two half notes? | 4 | beats | 0 :: 2 + 2 = 4
+? Two eighth notes last as long as | one quarter note | one half note | one whole note | four quarters :: ½ + ½ = 1.
+!n How many beats: whole note, quarter note? | 5 | beats | 0 :: 4 + 1 = 5
+!n How many beats is a dotted half note? | 3 | beats | 0 :: 2 + 1 = 3
+! What do you do at a rest? | Stay silent and keep counting | Stop the song | Play louder | Clap twice :: The beat goes on.
+#
+^ I can use time signatures.
+- **Bar lines** split music into **measures**.
+- The **time signature** has two numbers. The **top** tells how many beats are in each measure. A bottom **4** means a quarter note gets one beat.
+- **4/4**: count 1-2-3-4, like a march. **3/4**: count 1-2-3, like a waltz.
+- The **first** beat is the strongest.
+> In 3/4, a measure has a half note. How many more beats are needed? => 3 − 2 = **1 beat**.
+~ measure = a small box of beats in music
+~ time signature = the two numbers that tell how to count
+? In 3/4, how many beats are in each measure? | 3 | 4 | 7 | 1 :: Look at the top number.
+? Which beat is strongest? | The first | The last | The second | None :: ONE-two-three.
+!n A 4/4 measure has a half note and a quarter note. How many beats are missing? | 1 | beats | 0 :: 4 − 2 − 1 = 1
+! Which fills a 3/4 measure? | Three quarter notes | One whole note | Two half notes | One quarter note :: 1 + 1 + 1.
+!n How many beats are in 5 measures of 4/4? | 20 | beats | 0 :: 5 × 4 = 20
+#
+^ I can sing in a round.
+- A **round** is one song sung by groups that start at **different times**, like *Row, Row, Row Your Boat*.
+- When different tunes sound good together, that is **harmony**.
+- Keep the **beat**, listen to others and stay on **your** part.
+- An **ostinato** is a short pattern that repeats under a song.
+> In a round, group 2 starts 4 beats after group 1. Who finishes last? => **Group 2**, 4 beats later.
+~ round = a song where groups start one after another
+~ ostinato = a short pattern that repeats
+? In a round, the groups sing | the same tune at different times | different songs | nothing | only the end :: They start one after another.
+? What must everyone keep together? | The beat | The words | The clothes | The seats :: Or the round falls apart.
+! Which song is a well-known round? | Row, Row, Row Your Boat | Happy Birthday | The Star-Spangled Banner | Jingle Bells :: Each line fits on top of the others.
+! What is an ostinato? | A repeating pattern | A loud end | A singer | A drum :: It goes over and over.
+! Notes that sound good at the same time make | harmony | a rest | a measure | a clef :: Two or more pitches.
+@g3 Bones and muscles | The frame that holds you up and the parts that move you.
+#
+^ I can tell what the skeleton does.
+- An adult has **206** bones. A baby has more, about 300, and some join as it grows.
+- The skeleton **holds you up**, **protects** soft parts, **helps you move**, and **makes blood** in the marrow.
+- The **skull** guards the brain, the **ribs** guard the heart and lungs, the **spine** guards the nerves in your back.
+- The longest bone is the **femur**, in the thigh. The smallest are in the **ear**.
+- Bones are alive. A broken one can heal.
+> Why does a baby have more bones than an adult? => Some bones **grow together** into one.
+~ skeleton = all the bones of the body
+~ marrow = the soft inside of some bones, where blood is made
+? What does the skull protect? | The brain | The heart | The lungs | The knees :: It is like a helmet.
+? What is the longest bone? | The femur | The rib | The jaw | The toe :: It is in your thigh.
+! Which bones protect the heart and lungs? | Ribs | Femurs | Skull | Finger bones :: They make a cage.
+! How many bones does an adult have? | 206 | 26 | 1,000 | 52 :: More than half are in the hands and feet.
+! Where is blood made? | In bone marrow | In the skin | In hair | In the stomach :: Inside some bones.
+#
+^ I can describe joints.
+- A **joint** is where two bones meet.
+- **Hinge** joints bend one way, like a door: knee, elbow.
+- **Ball-and-socket** joints turn all around: hip, shoulder.
+- **Pivot** joints let you turn your head.
+- **Cartilage** cushions the ends. **Ligaments** tie bone to bone.
+> Can your knee swing in a full circle? => **No.** It is a hinge. Your hip can.
+~ joint = a place where bones meet
+~ ligament = a strong band that ties bones together
+~ cartilage = smooth, bendy material that cushions joints
+? Which is a hinge joint? | Knee | Hip | Shoulder | Neck :: It bends one way.
+? Which joint lets your arm make circles? | Shoulder | Elbow | Knuckle | Knee :: Ball and socket.
+! What holds bone to bone? | Ligaments | Hair | Blood | Skin :: They are strong bands.
+! What keeps the ends of bones from rubbing? | Cartilage | Marrow | Teeth | Nerves :: Your nose has it too.
+! Without joints you | could not bend | would be faster | could fly | would have no skin :: You would be stiff.
+#
+^ I can explain how muscles work.
+- Muscles **pull**. They never push.
+- They work in **pairs**. When the **biceps** gets shorter, the arm bends. When the **triceps** gets shorter, it straightens.
+- **Tendons** tie muscle to bone.
+- You control **skeletal** muscles. The **heart** and stomach muscles work on their own.
+- You have over **600** muscles.
+> You lift a cup to your mouth. Which muscle gets shorter? => The **biceps**, on the front of the upper arm.
+~ biceps = the muscle on the front of the upper arm
+~ tendon = a strong band that ties muscle to bone
+? Muscles can only | pull | push | bend bones like clay | make blood :: That is why they need pairs.
+? Which muscle works without you thinking? | The heart | The biceps | The leg muscle | The hand muscle :: It never rests for long.
+! What joins muscle to bone? | A tendon | A ligament | A nerve | A vein :: You can feel one above your heel.
+! When the triceps shortens, your arm | straightens | bends | falls off | shakes :: It is on the back of the arm.
+! Why do muscles work in pairs? | One bends and one straightens | They get lonely | To make heat only | They do not :: Each pulls in a different way.
+#
+^ I can keep bones and muscles strong.
+- **Calcium** (milk, yogurt, tofu, leafy greens) and **vitamin D** (sunlight, some foods) build bone.
+- **Move** at least **60 minutes** a day. Running and jumping make bones strong.
+- **Protein** builds muscle. Sleep helps you grow.
+- **Stretch** and warm up. Drink water.
+- Wear a **helmet** and pads. Sit and lift with a straight back.
+> How should you lift a heavy box? => **Bend your knees**, keep your back straight, and hold it close.
+~ calcium = a mineral that makes bones and teeth hard
+? Which food has a lot of calcium? | Yogurt | Candy | Soda | Chips :: So do leafy greens.
+? How much should kids move each day? | At least 60 minutes | 5 minutes | Never | 10 hours :: It can be in short bits.
+! Which helps bones the most? | Jumping rope | Watching TV | Sitting | Texting :: Bones grow strong when they carry weight.
+! Why warm up before sports? | To help prevent injuries | To get tired | To lose | To be late :: Warm muscles stretch better.
+! What does vitamin D help your body do? | Use calcium | See at night | Hear | Grow hair :: They work together.
+@g3 Nutrition | What food does for you and how to choose it.
+#
+^ I can say what nutrients do.
+- **Nutrients** are what your body uses from food.
+- **Carbohydrates** (bread, rice, fruit): quick energy. **Fats** (nuts, oil, fish): stored energy, and they help your brain. **Protein** (beans, meat, eggs): builds and repairs.
+- **Vitamins** and **minerals** keep parts working. **Fiber** helps your gut. **Water** is in every part of you.
+- No one food has them all, so eat many kinds.
+> You have a long hike. Which nutrient gives quick energy? => **Carbohydrates**, such as a banana or bread.
+~ nutrient = something in food that your body needs
+~ carbohydrate = a nutrient that gives quick energy
+~ fiber = the part of plants that helps your gut
+? Which nutrient builds muscle? | Protein | Water | Fiber | Sugar :: Beans, eggs and meat have it.
+? Which food has lots of fiber? | Apple with skin | Butter | Cheese | Candy :: Fiber comes from plants.
+! Which is best for quick energy? | Rice | Water | Salt | Lettuce :: It is full of carbohydrates.
+! Why eat many kinds of food? | Each has different nutrients | To be full | To spend money | It looks nice :: No one food has everything.
+! Orange, carrot and spinach are rich in | vitamins | fat | protein | salt :: Colorful plants have many.
+#
+^ I can read a food label.
+- **Serving size** comes first. All the numbers are for **one** serving.
+- **Servings per container** tells how many are inside.
+- **Calories** measure energy. **% Daily Value**: 5% or less is low, 20% or more is high.
+- **Ingredients** are listed from **most** to **least**.
+- Labels also warn about **allergens** such as peanuts and milk.
+> One serving has 100 calories. You eat 3 servings. How many calories? => 3 × 100 = **300**.
+~ serving size = the amount the label is about
+~ calorie = a measure of the energy in food
+?n A serving has 8 grams of sugar. How many grams in 2 servings? | 16 | g | 0 :: 2 × 8 = 16
+? Sugar is first in the list of ingredients. This means | there is more sugar than anything else | there is no sugar | it is healthy | it is new :: The list goes from most to least.
+! A label says 25% of daily fiber. That is | high | low | none | too much to eat :: 20% or more is high.
+!n A bag has 4 servings of 110 calories. How many calories in the bag? | 440 | cal | 0 :: 4 × 110 = 440
+! Sam cannot eat peanuts. Where should Sam look? | The allergen warning | The price | The logo | The bar code :: It is near the ingredients.
+#
+^ I can plan a balanced meal.
+- Fill **half** your plate with **fruits and vegetables**, about a **quarter** with **grains** and a quarter with **protein**. Add some **dairy** or a soy drink.
+- Pick **whole** grains: brown rice, oatmeal, whole-wheat bread.
+- Eat different **colors**.
+- **Breakfast** gives you energy to learn.
+- Eat when you are hungry and stop when you are full.
+> Lunch: chicken, white rice, soda. What would you change? => Add **vegetables and fruit**, use **brown rice**, and drink **water** or milk.
+~ balanced = with the right mix of foods
+~ whole grain = grain with all its parts, more fiber
+? How much of the plate should be fruits and vegetables? | Half | None | A tiny bit | All :: Then grains and protein.
+? Which is a whole grain? | Oatmeal | White bread | Cake | Candy :: It keeps all parts of the grain.
+! What is missing? *Eggs, toast, milk.* | Fruit or vegetables | Protein | Grain | Dairy :: Add berries!
+! Which is a balanced snack? | Apple slices with peanut butter | Chips and soda | Two cookies | Gum :: Fruit plus protein.
+! When should you stop eating? | When you feel full | When it is all gone | When others do | Never :: Listen to your body.
+#
+^ I can cut down on sugar and salt.
+- **Natural** sugar is in fruit and milk. **Added** sugar is in soda, candy and many cereals.
+- Too much added sugar harms teeth and health. Kids should have less than about **25 grams** a day.
+- Too much **salt** (**sodium**) is hard on the heart. Chips, canned soup and fast food have a lot.
+- Swap: water for soda, fruit for candy, unsalted nuts for chips.
+- It is fine to have treats **sometimes**.
+> A can of soda has 39 grams of sugar. One teaspoon is about 4 grams. About how many teaspoons? => 39 ÷ 4 is **almost 10**.
+~ added sugar = sugar put in when food is made
+~ sodium = the part of salt that labels list
+? Which has added sugar? | Soda | An apple | Plain milk | A carrot :: It is put in at the factory.
+? Which is the best drink most of the time? | Water | Soda | Sports drink | Energy drink :: It has no sugar.
+!n A juice drink has 24 grams of sugar. At 4 grams in a teaspoon, how many teaspoons? | 6 | tsp | 0 :: 24 ÷ 4 = 6
+! Too much salt is hard on the | heart | hair | nose | nails :: It can raise blood pressure.
+! Which swap is healthier? | Popcorn with little salt for chips | Candy for fruit | Soda for water | Cake for oatmeal :: Less salt and fat, and more fiber.
+@g3 Loops and events | Make programs repeat and respond.
+#
+^ I can use a loop to repeat.
+- A **loop** runs the same steps again and again.
+- **Repeat 4** runs a set number of times. **Forever** never stops by itself. **Repeat until** stops when something is true.
+- Loops make programs **shorter** and easier to change.
+- A **nested loop** is a loop inside a loop.
+> Draw a square: *repeat 4 [move 10, turn 90]*. How many moves in all? => **4** moves, one for each side.
+~ loop = steps that repeat
+~ nested loop = a loop inside another loop
+?n *Repeat 6 [clap 2 times].* How many claps? | 12 | claps | 0 :: 6 × 2 = 12
+? Which loop would keep a clock ticking all day? | Forever | Repeat 1 | Repeat 2 | None :: It does not stop.
+!n *Repeat 3 [repeat 4 [jump]].* How many jumps? | 12 | jumps | 0 :: 3 × 4 = 12
+! Why use a loop? | To avoid writing the same steps | To slow it down | To add bugs | To change colors :: Write once, run many times.
+! What loop draws a triangle? | Repeat 3 | Repeat 4 | Repeat 1 | Repeat 10 :: One for each side.
+#
+^ I can use events to start actions.
+- An **event** is something that happens and **starts** code: a click, a key, a sound, a message.
+- *When green flag clicked, play music.*
+- One event can start **many** things at the same time.
+- In real life: *when the bell rings, line up.*
+- A game waits for events from the player, called **input**.
+> A cat should jump when you press space. What is the event? => **Pressing the space key.** The jump is the action.
+~ event = something that starts code
+~ input = what a user gives to a program
+? Which is an event? | A mouse click | A color | A name | A number :: It can start code.
+? *When this sprite is clicked, say hi.* What is the action? | Saying hi | Clicking | The sprite | Nothing :: It follows the event.
+! What happens before any event in a game? | It waits | It ends | It wins | It prints :: Events wake it up.
+! One key press makes music play and lights flash. How many events? | One | Two | None | Three :: One event, two actions.
+! Which real event starts an action? | A doorbell rings and you open the door | You think | A wall | A chair :: Ring, then open.
+#
+^ I can use sprites and scenes.
+- A **sprite** is a character or object. Each one has its **own** code.
+- A sprite has a **costume** (its look), a **size**, a **position** and a **direction**.
+- **x** is left and right. **y** is up and down. The center is **x 0, y 0**.
+- A **backdrop** is the scene behind.
+- Switching costumes fast makes **animation**.
+> A sprite is at x 0, y 0. It goes x +50. Where is it? => **50 to the right** of the center.
+~ sprite = a character or object in a program
+~ backdrop = the picture behind the sprites
+? Which number moves a sprite up? | y | x | size | costume :: x is side to side.
+? How do you make a bird look like it is flapping? | Switch costumes | Change the backdrop | Turn off sound | Delete it :: Wing up, wing down.
+!n A sprite is at x 20. It moves x +30. What is x now? | 50 |  | 0 :: 20 + 30 = 50
+! Where is x 0, y 0? | The center | The top corner | The bottom | Off the screen :: It is the middle of the stage.
+! Two sprites should act differently. You should | give each its own code | use one code for both | delete one | change the backdrop :: Each sprite has its own scripts.
+#
+^ I can debug a program.
+- A **bug** is a mistake. **Debugging** is finding and fixing it.
+- 1 **Run** it. 2 Say what **should** happen and what **does**. 3 Go **step by step**. 4 Change **one thing**. 5 **Test** again.
+- Common bugs: wrong order, wrong number, a missing step, the wrong event.
+- Explain your code aloud to a friend or a toy. You may hear the mistake.
+> *Repeat 3 [move 10, turn 90]* should draw a square, but one side is missing. Fix it. => Change 3 to **4**.
+~ debug = find and fix mistakes in a program
+? What should you do after each change? | Test again | Change five more things | Give up | Restart the computer :: See if it helped.
+? The cat should say hi, then walk. It walks first. What kind of bug is it? | Wrong order | Wrong color | Missing sprite | Wrong name :: Swap the two steps.
+! A dance should repeat 8 times but stops after 5. What do you check? | The loop number | The backdrop | The sound | The screen :: It may say 5.
+! Why change one thing at a time? | To know what fixed it | It is slower | To add bugs | Computers get tired :: Clear cause and effect.
+! Nothing happens when you click the button. What should you check first? | The event | The color | The title | The weather :: Is there a "when clicked" block?
+@g3 Typing and documents | Write, format, save and share your work.
+#
+^ I can type with all my fingers.
+- Rest on the **home row**: **A S D F** and **J K L ;**. Feel the bumps on **F** and **J**.
+- Each finger has its own keys. **Thumbs** press space.
+- Hold **Shift** for a capital or the top symbol on a key.
+- **Backspace** deletes to the left. **Enter** starts a new line.
+- **Accuracy** first, then speed. Sit up straight with your feet flat.
+> How do you type **?** => Hold **Shift** and press the key with **/** and **?**.
+~ home row = the middle row where your fingers rest
+? Which keys have bumps? | F and J | A and L | Q and P | Z and M :: You can find them without looking.
+? Which finger presses space? | Thumb | Little finger | Pointer | Ring finger :: It rests on the space bar.
+! What matters most when you learn to type? | Hitting the right keys | Being fastest | Hitting hard | Using one finger :: Speed comes later.
+! Which key makes a capital with a letter? | Shift | Enter | Space | Tab :: Hold it down.
+!n Mia types 15 words a minute. How many words in 3 minutes? | 45 | words | 0 :: 15 × 3 = 45
+#
+^ I can format text.
+- Change the **font** (style of letters), **size** and **color**.
+- **Bold** makes it dark, *italic* makes it lean, underline puts a line under it.
+- **Align** left, center or right. **Bullets** make a list.
+- **Select** the text first. Drag over it, or use Ctrl+A for all. (Command on a Mac.)
+- Keep it easy to read: one or two fonts, dark letters on a light page.
+> Make your title stand out. => **Center** it, make it **bigger** and **bold**.
+~ font = the style of letters
+~ format = change how text looks
+? What must you do before you make a word bold? | Select it | Print it | Save it | Delete it :: Tell the computer which word.
+? Which is easiest to read? | Black on white | Yellow on white | Red on green | Gray on black in tiny letters :: Strong contrast helps.
+! What is best for a list of things to bring? | Bullets | One long line | All capitals | Center everything :: Each item gets its own line.
+! Which shortcut undoes a mistake? | Ctrl+Z | Ctrl+P | Ctrl+B | Ctrl+C :: Z for undo.
+! Six fonts on one page is | hard to read | a good idea | a rule | impossible :: Keep it simple.
+#
+^ I can add pictures.
+- Use **Insert** to add a picture, shape or table.
+- Drag a **corner** to change its size and keep its shape.
+- Choose pictures that **help** the reader. Add a **caption**.
+- Not all pictures online are free to use. Use your own, or ones marked free, and **give credit**.
+- **Copy** (Ctrl+C), **cut** (Ctrl+X) and **paste** (Ctrl+V).
+> Your photo looks stretched. Why? => You pulled a **side**, not a **corner**. Undo and use a corner.
+~ insert = put something in
+~ caption = words that tell about a picture
+? Which part should you drag to keep the shape? | A corner | A side | The middle | The caption :: Sides stretch it.
+? What does Ctrl+V do? | Paste | Copy | Print | Save :: Copy first, then paste.
+! You use a photo that someone else took. You should | give credit | say you took it | hide the name | sell it :: It is their work.
+! Which picture fits a report on bees? | A bee on a flower | A race car | A birthday cake | Your cat :: It should help the reader.
+! What is the difference between cut and copy? | Cut takes it away; copy leaves it | They are the same | Copy deletes | Cut makes two :: Both can be pasted.
+#
+^ I can save and share my work.
+- **Save** often. Give it a clear **file name**: *Bees Report Ana*, not *asdf*.
+- Put files in **folders**. Online documents often save by themselves in the **cloud**.
+- **Share** with **View, Comment** or **Edit** permission.
+- On a shared document, be kind: do not delete other people's work.
+- **Proofread** before you print or send.
+> You want your friend to read your story but not change it. What do you choose? => **View** only (or Comment).
+~ file = a saved piece of work
+~ folder = a place to keep files together
+~ cloud = storage you reach over the internet
+? Which is the best file name? | Volcano report | stuff | x | new new new :: You can find it later.
+? Who can change a document shared as *View*? | Only the owner and editors | Everyone | No one ever | Strangers :: Viewers can only read.
+! Why should you save often? | So you do not lose work | To make it longer | To use power | To print it :: Computers can shut off.
+! You want a partner to write with you. Share it as | Edit | View | Nothing | Print :: They need to type.
+! What do you do before you send it? | Proofread | Delete it | Change the font six times | Close your eyes :: Fix the last mistakes.

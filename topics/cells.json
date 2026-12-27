@@ -1,0 +1,620 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "cells",
+ "title": "Cells",
+ "subject": "Science",
+ "grade": "middle",
+ "level": "grade-7",
+ "scene": "cell",
+ "summary": "Take apart an animal and a plant cell to see how each part keeps it alive.",
+ "standards": [
+  "NGSS MS-LS1-1",
+  "MS-LS1-2",
+  "MS-LS1-6",
+  "MS-LS1-7"
+ ],
+ "chapters": [
+  {
+   "id": "cell-theory",
+   "title": "Cell theory",
+   "goal": "I can state the cell theory and tell prokaryotes from eukaryotes.",
+   "activity": {
+    "text": "Turn the cell and slide the cut. Even one cell is a crowded three-dimensional space, not the flat circle in many books.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "kind": 0
+     },
+     "section": 0.6,
+     "explode": 0
+    }
+   },
+   "notes": [
+    "**Cell theory** has three parts: all living things are made of one or more cells; the cell is the basic unit of life; all cells come from existing cells.",
+    "**Unicellular** organisms are one cell, like bacteria and amoebas. **Multicellular** organisms have many cells that specialize.",
+    "**Prokaryotic** cells (bacteria and archaea) are small and have **no nucleus**. Their DNA floats in the cytoplasm.",
+    "**Eukaryotic** cells (animals, plants, fungi, protists) have a **nucleus** and membrane-bound **organelles**.",
+    "All cells have a membrane, cytoplasm, DNA and ribosomes."
+   ],
+   "example": {
+    "q": "A microscope has a 10× eyepiece and a 40× objective. What is the total magnification?",
+    "a": "Multiply them: 10 × 40 = **400×**."
+   },
+   "words": [
+    [
+     "organelle",
+     "a structure inside a cell with its own job"
+    ],
+    [
+     "prokaryote",
+     "a cell with no nucleus, such as a bacterium"
+    ],
+    [
+     "eukaryote",
+     "a cell with a nucleus and membrane-bound organelles"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is NOT part of cell theory?",
+     "options": [
+      "All cells have a nucleus",
+      "All living things are made of cells",
+      "Cells come from existing cells",
+      "The cell is the basic unit of life"
+     ],
+     "why": "Bacteria have no nucleus."
+    },
+    {
+     "q": "A cell has DNA and ribosomes but no nucleus. It is…",
+     "options": [
+      "a prokaryote",
+      "an animal cell",
+      "a plant cell",
+      "a virus"
+     ],
+     "why": "No nucleus means prokaryotic."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which structure is found in every kind of cell?",
+     "options": [
+      "Ribosomes",
+      "Nucleus",
+      "Chloroplasts",
+      "Mitochondria"
+     ],
+     "why": "Every cell has to make proteins."
+    },
+    {
+     "q": "An eyepiece is 10× and the objective is 25×. What is the total magnification?",
+     "number": 250.0,
+     "unit": "×",
+     "tolerance": 0.0,
+     "why": "10 × 25."
+    },
+    {
+     "q": "Why is a virus not considered a cell?",
+     "options": [
+      "It cannot reproduce without a host cell",
+      "It is too large",
+      "It has a nucleus",
+      "It has chloroplasts"
+     ],
+     "why": "A virus has no cytoplasm or ribosomes and needs a host."
+    }
+   ]
+  },
+  {
+   "id": "the-control-center-and-the-factory",
+   "title": "The control center and the factory",
+   "goal": "I can describe how the nucleus, ribosomes, ER and Golgi make and ship proteins.",
+   "activity": {
+    "text": "Tap the nucleus, the blue sheets, the dots and the yellow stack. They work like an assembly line.",
+    "camera": "near",
+    "set": {
+     "params": {
+      "kind": 0
+     },
+     "section": 0.6,
+     "explode": 0
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the organelle that sorts and packages proteins for shipping.",
+     "accept": [
+      "golgi"
+     ],
+     "wrong": {
+      "er": "The ER makes and moves proteins. Where do they go next?",
+      "nucleus": "The nucleus holds the instructions.",
+      "mitochondria": "These release energy."
+     },
+     "hints": [
+      "It looks like a stack of plates.",
+      "It is yellow."
+     ],
+     "success": "The Golgi packs proteins into vesicles and sends them to the right place."
+    }
+   },
+   "notes": [
+    "The **nucleus** stores DNA. The instructions are copied and sent out through pores in its envelope.",
+    "**Ribosomes** read the instructions and build **proteins**.",
+    "**Rough ER** has ribosomes on it and folds proteins. **Smooth ER** makes lipids and breaks down toxins.",
+    "The **Golgi apparatus** modifies, sorts and packages proteins into **vesicles**.",
+    "The path: nucleus → ribosome → rough ER → Golgi → membrane or elsewhere."
+   ],
+   "example": {
+    "q": "A pancreas cell makes lots of digestive enzymes, which are proteins. Which organelles would it have plenty of?",
+    "a": "**Ribosomes, rough ER and Golgi**, because it makes and ships a lot of protein."
+   },
+   "words": [
+    [
+     "nucleus",
+     "the organelle that stores DNA and controls the cell"
+    ],
+    [
+     "ribosome",
+     "the structure that builds proteins"
+    ],
+    [
+     "vesicle",
+     "a small membrane bubble that carries materials"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Where are proteins built?",
+     "options": [
+      "On ribosomes",
+      "In the nucleus",
+      "In vacuoles",
+      "In the cell wall"
+     ],
+     "why": "Ribosomes join amino acids."
+    },
+    {
+     "q": "What makes rough ER \"rough\"?",
+     "options": [
+      "Ribosomes on its surface",
+      "Broken membranes",
+      "Cell wall pieces",
+      "Crystals"
+     ],
+     "why": "The dots are ribosomes."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the correct path of a protein leaving the cell?",
+     "options": [
+      "Ribosome, ER, Golgi, membrane",
+      "Golgi, nucleus, ER, membrane",
+      "Membrane, Golgi, ribosome, ER",
+      "ER, mitochondria, nucleus, Golgi"
+     ],
+     "why": "Build, fold, package, ship."
+    },
+    {
+     "q": "A poison stops ribosomes from working. What happens first?",
+     "options": [
+      "The cell cannot make proteins",
+      "The cell loses its DNA",
+      "The cell wall melts",
+      "Photosynthesis speeds up"
+     ],
+     "why": "Proteins come only from ribosomes."
+    },
+    {
+     "q": "Which organelle contains the cell's genetic instructions?",
+     "options": [
+      "Nucleus",
+      "Golgi apparatus",
+      "Lysosome",
+      "Vacuole"
+     ],
+     "why": "DNA is kept in the nucleus."
+    }
+   ]
+  },
+  {
+   "id": "energy-mitochondria-and-chloroplasts",
+   "title": "Energy: mitochondria and chloroplasts",
+   "goal": "I can compare photosynthesis and cellular respiration.",
+   "activity": {
+    "text": "This is a plant cell. Find both the green ovals and the red beans. A plant needs both.",
+    "camera": "right",
+    "set": {
+     "params": {
+      "kind": 1
+     },
+     "section": 0.6,
+     "explode": 0
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click an organelle that captures sunlight.",
+     "accept": [
+      "chloroplast"
+     ],
+     "wrong": {
+      "mitochondria": "These release energy from sugar. They do not catch light.",
+      "vacuole": "This stores water."
+     },
+     "hints": [
+      "It is green.",
+      "It is found only in the plant cell."
+     ],
+     "success": "Chloroplasts store the Sun's energy in sugar."
+    }
+   },
+   "notes": [
+    "**Chloroplasts** do **photosynthesis**: carbon dioxide + water + light → glucose + oxygen. In symbols: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
+    "**Mitochondria** do **cellular respiration**: glucose + oxygen → carbon dioxide + water + energy (**ATP**).",
+    "The two are nearly opposite. The products of one are the raw materials of the other.",
+    "Plants do **both**. Animals do only respiration.",
+    "Cells that need a lot of energy, such as muscle, have many mitochondria."
+   ],
+   "example": {
+    "q": "A plant is kept in the dark for a day. Which process stops and which continues?",
+    "a": "**Photosynthesis stops** because it needs light. **Respiration continues**, using stored sugar."
+   },
+   "words": [
+    [
+     "photosynthesis",
+     "using light energy to make glucose from carbon dioxide and water"
+    ],
+    [
+     "cellular respiration",
+     "releasing energy from glucose, usually with oxygen"
+    ],
+    [
+     "ATP",
+     "the molecule cells use to carry energy"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does photosynthesis make?",
+     "options": [
+      "Glucose and oxygen",
+      "Carbon dioxide and water",
+      "ATP and nitrogen",
+      "Protein and salt"
+     ],
+     "why": "Light energy is stored in glucose."
+    },
+    {
+     "q": "Which cells carry out cellular respiration?",
+     "options": [
+      "Both plant and animal cells",
+      "Only animal cells",
+      "Only plant cells",
+      "Only bacteria"
+     ],
+     "why": "Plants have mitochondria too."
+    }
+   ],
+   "test": [
+    {
+     "q": "What are the raw materials of cellular respiration?",
+     "options": [
+      "Glucose and oxygen",
+      "Carbon dioxide and water",
+      "Light and water",
+      "Protein and fat only"
+     ],
+     "why": "They react to release energy."
+    },
+    {
+     "q": "Which cell would have the most mitochondria?",
+     "options": [
+      "A heart muscle cell",
+      "A skin surface cell",
+      "A red blood cell",
+      "An onion skin cell"
+     ],
+     "why": "The heart works nonstop. Mature red blood cells have none."
+    },
+    {
+     "q": "In which organelle is light energy turned into chemical energy?",
+     "options": [
+      "Chloroplast",
+      "Mitochondrion",
+      "Nucleus",
+      "Ribosome"
+     ],
+     "why": "The energy is stored in glucose bonds."
+    }
+   ]
+  },
+  {
+   "id": "plant-versus-animal",
+   "title": "Plant versus animal",
+   "goal": "I can compare plant and animal cells.",
+   "activity": {
+    "text": "Slide \"Cell type\" between animal and plant. What appears? What disappears?",
+    "camera": "apart",
+    "set": {
+     "params": {
+      "kind": 1
+     },
+     "section": 0.6,
+     "explode": 0.7
+    }
+   },
+   "notes": [
+    "Plant cells have a **cell wall**, **chloroplasts** and a **large central vacuole**. Animal cells do not.",
+    "The **cell wall** is stiff cellulose outside the membrane. It gives support and a boxy shape.",
+    "The **central vacuole** stores water. A full vacuole presses on the wall. This **turgor pressure** keeps plants upright.",
+    "Animal cells have small vacuoles, **lysosomes** that digest waste, and **centrioles** that help in cell division.",
+    "**Both** have a nucleus, membrane, cytoplasm, mitochondria, ribosomes, ER and Golgi."
+   ],
+   "example": {
+    "q": "A plant is wilting. What has happened in its cells?",
+    "a": "The central vacuoles **lost water**, so turgor pressure dropped and the cells no longer push firmly on their walls."
+   },
+   "words": [
+    [
+     "cell wall",
+     "a stiff layer outside the membrane of plant cells"
+    ],
+    [
+     "turgor pressure",
+     "the push of water in the vacuole against the cell wall"
+    ],
+    [
+     "lysosome",
+     "an organelle with enzymes that break down waste"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is found in plant cells but not animal cells?",
+     "options": [
+      "Cell wall",
+      "Mitochondria",
+      "Nucleus",
+      "Cell membrane"
+     ],
+     "why": "Animals have no cell walls."
+    },
+    {
+     "q": "What mostly fills the central vacuole?",
+     "options": [
+      "Water",
+      "Air",
+      "DNA",
+      "Oil"
+     ],
+     "why": "Water and dissolved materials."
+    }
+   ],
+   "test": [
+    {
+     "q": "A cell has a nucleus, a wall and no chloroplasts. It could be…",
+     "options": [
+      "a root cell of a plant",
+      "a human skin cell",
+      "a bacterium",
+      "a frog cell"
+     ],
+     "why": "Root cells are underground, so they do not need chloroplasts."
+    },
+    {
+     "q": "Which organelle breaks down worn-out cell parts?",
+     "options": [
+      "Lysosome",
+      "Ribosome",
+      "Golgi apparatus",
+      "Chloroplast"
+     ],
+     "why": "It contains digestive enzymes."
+    },
+    {
+     "q": "Which job does the cell wall do that the membrane does not?",
+     "options": [
+      "Give rigid support",
+      "Hold DNA",
+      "Release energy",
+      "Make proteins"
+     ],
+     "why": "The membrane is flexible."
+    }
+   ]
+  },
+  {
+   "id": "crossing-the-membrane",
+   "title": "Crossing the membrane",
+   "goal": "I can explain diffusion, osmosis and active transport.",
+   "activity": {
+    "text": "Look at the thin outer layer. Everything the cell needs must get through it.",
+    "camera": "right",
+    "set": {
+     "params": {
+      "kind": 0
+     },
+     "section": 0.6,
+     "explode": 0
+    }
+   },
+   "notes": [
+    "The membrane is **selectively permeable**: it lets some things through and not others.",
+    "**Diffusion** is movement from **high to low** concentration. It needs **no energy**.",
+    "**Osmosis** is the diffusion of **water** through a membrane, toward the side with more dissolved material.",
+    "**Active transport** moves materials from **low to high**. It needs energy (ATP).",
+    "In fresh water an animal cell **swells**. In very salty water it **shrinks**. A plant cell's wall stops it bursting."
+   ],
+   "example": {
+    "q": "A celery stick is put in salty water and goes limp. Why?",
+    "a": "There is more dissolved salt outside, so water leaves the cells by **osmosis** and turgor pressure falls."
+   },
+   "words": [
+    [
+     "diffusion",
+     "movement from high to low concentration"
+    ],
+    [
+     "osmosis",
+     "diffusion of water through a membrane"
+    ],
+    [
+     "active transport",
+     "moving materials from low to high concentration using energy"
+    ],
+    [
+     "selectively permeable",
+     "letting only some substances through"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which process needs energy from the cell?",
+     "options": [
+      "Active transport",
+      "Diffusion",
+      "Osmosis",
+      "All of them"
+     ],
+     "why": "It moves materials \"uphill\"."
+    },
+    {
+     "q": "In diffusion, particles move from…",
+     "options": [
+      "high to low concentration",
+      "low to high concentration",
+      "cold to hot",
+      "outside to inside only"
+     ],
+     "why": "They spread out until even."
+    }
+   ],
+   "test": [
+    {
+     "q": "A red blood cell is placed in pure water. It will…",
+     "options": [
+      "swell and may burst",
+      "shrink",
+      "stay the same",
+      "divide"
+     ],
+     "why": "Water enters by osmosis."
+    },
+    {
+     "q": "Oxygen moves from the blood, where there is more, into a cell, where there is less. This is…",
+     "options": [
+      "diffusion",
+      "osmosis",
+      "active transport",
+      "digestion"
+     ],
+     "why": "High to low, no energy."
+    },
+    {
+     "q": "Raisins put in water get plump. This shows…",
+     "options": [
+      "osmosis",
+      "active transport",
+      "respiration",
+      "photosynthesis"
+     ],
+     "why": "Water moves toward the higher sugar concentration."
+    }
+   ]
+  },
+  {
+   "id": "from-cells-to-organisms",
+   "title": "From cells to organisms",
+   "goal": "I can explain why cells are small, how they divide, and how they build a body.",
+   "activity": {
+    "text": "Imagine making this cell ten times wider. Food would have to travel much farther to reach the middle.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "kind": 0
+     },
+     "section": 0.6,
+     "explode": 0
+    }
+   },
+   "notes": [
+    "Cells stay **small** so materials can get in and out fast. As a cell grows, its **volume** grows faster than its **surface area**.",
+    "Cells divide by **mitosis**. One cell makes **two identical** cells, for growth and repair.",
+    "The stages are **prophase, metaphase, anaphase, telophase** (PMAT). DNA is copied before, in **interphase**.",
+    "Levels of organization: **cell → tissue → organ → organ system → organism**.",
+    "**Specialized** cells have shapes that fit their jobs: long nerve cells, root hairs with extra surface, disc-shaped red blood cells."
+   ],
+   "example": {
+    "q": "A cube-shaped cell has sides of 2 units. Find its surface area to volume ratio.",
+    "a": "Surface area 6 × 2² = 24. Volume 2³ = 8. Ratio 24 ÷ 8 = **3 to 1**. A cube with sides of 1 has 6 to 1."
+   },
+   "words": [
+    [
+     "mitosis",
+     "division of the nucleus that gives two identical sets of DNA"
+    ],
+    [
+     "tissue",
+     "a group of similar cells working together"
+    ],
+    [
+     "specialized cell",
+     "a cell with a shape and parts suited to one job"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the correct order?",
+     "options": [
+      "Cell, tissue, organ, organ system",
+      "Tissue, cell, organ, organ system",
+      "Organ, tissue, cell, organ system",
+      "Cell, organ, tissue, organ system"
+     ],
+     "why": "Small to large."
+    },
+    {
+     "q": "Mitosis produces…",
+     "options": [
+      "two identical cells",
+      "four different cells",
+      "one larger cell",
+      "two different cells"
+     ],
+     "why": "Each gets a full copy of the DNA."
+    }
+   ],
+   "test": [
+    {
+     "q": "Why are cells small?",
+     "options": [
+      "Materials move in and out faster",
+      "They run out of DNA",
+      "They are easier to see",
+      "Large cells are heavier than water"
+     ],
+     "why": "A small cell has more surface for its volume."
+    },
+    {
+     "q": "A cube-shaped cell has sides of 3 units. What is its surface area ÷ volume?",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.01,
+     "why": "54 ÷ 27 = 2."
+    },
+    {
+     "q": "In which stage do chromosomes line up in the middle of the cell?",
+     "options": [
+      "Metaphase",
+      "Prophase",
+      "Anaphase",
+      "Telophase"
+     ],
+     "why": "M for middle."
+    }
+   ]
+  }
+ ]
+}

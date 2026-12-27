@@ -1,0 +1,361 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "logs-exponentials",
+ "title": "Exponentials and logarithms",
+ "subject": "Math",
+ "grade": "high",
+ "level": "grade-11",
+ "scene": "graph",
+ "summary": "Model growth and decay, and use logs to solve for the exponent.",
+ "standards": [
+  "CCSS HSF-LE.A.4",
+  "CCSS HSF-BF.B.5"
+ ],
+ "chapters": [
+  {
+   "id": "exponential-functions",
+   "title": "Exponential functions",
+   "goal": "I can graph and interpret exponential functions.",
+   "activity": {
+    "text": "This is y = 2^{x}. Move the marker right one step at a time. The height doubles each time.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "kind": 4,
+      "a": 1,
+      "h": 0,
+      "k": 0,
+      "x": 1
+     },
+     "layers": {
+      "tangent": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find where 2^{x} = 8.",
+     "goal": {
+      "all": [
+       {
+        "measure": "height",
+        "op": "between",
+        "value": [
+         7.99,
+         8.01
+        ]
+       },
+       {
+        "param": "kind",
+        "op": "==",
+        "value": 4.0
+       },
+       {
+        "param": "a",
+        "op": "==",
+        "value": 1.0
+       },
+       {
+        "param": "h",
+        "op": "==",
+        "value": 0.0
+       },
+       {
+        "param": "k",
+        "op": "==",
+        "value": 0.0
+       }
+      ]
+     },
+     "watch": "height",
+     "hold": 0.6,
+     "hints": [
+      "2 × 2 × 2 = 8.",
+      "How many twos?"
+     ],
+     "success": "2^{3} = 8, so x = 3. In logs, log_2 8 = 3."
+    }
+   },
+   "notes": [
+    "y = a·b^{x}: a is the starting value. b > 1 is **growth**; 0 < b < 1 is **decay**.",
+    "Growth by rate r: b = 1 + r. Decay: b = 1 − r.",
+    "The graph has a **horizontal asymptote** (y = 0 before shifts). It never touches it.",
+    "**e ≈ 2.718** is the base for continuous change: y = ae^{kt}."
+   ],
+   "example": {
+    "q": "A $20,000 car loses 15% a year. Value after 3 years?",
+    "a": "20,000 × 0.85^{3} = **$12,282.50**."
+   },
+   "words": [
+    [
+     "asymptote",
+     "a line a graph gets ever closer to"
+    ],
+    [
+     "growth factor",
+     "the number you multiply by each step"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which shows decay?",
+     "options": [
+      "y = 5(0.8)ˣ",
+      "y = 0.8(5)ˣ",
+      "y = 5(1.08)ˣ",
+      "y = 2ˣ"
+     ],
+     "why": "The base is between 0 and 1."
+    },
+    {
+     "q": "y = 3·2ˣ. What is y when x = 4?",
+     "number": 48.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3 × 2 × 2 × 2 × 2 = 48"
+    }
+   ],
+   "test": [
+    {
+     "q": "A town of 1,000 grows 10% a year. How many people after 2 years?",
+     "number": 1210.0,
+     "unit": "people",
+     "tolerance": 0.5,
+     "why": "1000 × 1.1 × 1.1 = 1210"
+    },
+    {
+     "q": "A drug has a half-life of 6 hours. What percent is left after 18 hours?",
+     "number": 12.5,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "100 ÷ 2 ÷ 2 ÷ 2 = 12.5"
+    },
+    {
+     "q": "What is the horizontal asymptote of y = 2ˣ + 3?",
+     "options": [
+      "y = 3",
+      "y = 0",
+      "x = 3",
+      "y = 2"
+     ],
+     "why": "The graph is shifted up 3."
+    }
+   ]
+  },
+  {
+   "id": "what-a-logarithm-is",
+   "title": "What a logarithm is",
+   "goal": "I can switch between exponential and log form.",
+   "activity": {},
+   "notes": [
+    "**log_b x = y means b^{y} = x**. A log is an **exponent**.",
+    "log means base 10. **ln** means base e.",
+    "log_b 1 = 0 and log_b b = 1. You cannot take the log of 0 or a negative number.",
+    "Logs and exponentials are **inverses**: ln(e^{x}) = x.",
+    "pH, decibels and earthquake magnitude are log scales."
+   ],
+   "example": {
+    "q": "log_3 81",
+    "a": "3^{?} = 81, and 3^{4} = 81, so **4**."
+   },
+   "words": [
+    [
+     "logarithm",
+     "the exponent a base needs to give a number"
+    ],
+    [
+     "natural log",
+     "log with base e, written ln"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is log₂ 32?",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2⁵ is 32."
+    },
+    {
+     "q": "What is log 1000?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "10³ is 1000."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is log₅ (1/25)?",
+     "number": -2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "5⁻² is 1/25."
+    },
+    {
+     "q": "Which is the same as log₄ x = 3?",
+     "options": [
+      "4³ = x",
+      "3⁴ = x",
+      "x³ = 4",
+      "4x = 3"
+     ],
+     "why": "Base to the power of the log."
+    },
+    {
+     "q": "What is the domain of y = log(x − 2)?",
+     "options": [
+      "x > 2",
+      "x ≥ 2",
+      "x > 0",
+      "all real numbers"
+     ],
+     "why": "The inside must be positive."
+    }
+   ]
+  },
+  {
+   "id": "laws-of-logarithms",
+   "title": "Laws of logarithms",
+   "goal": "I can expand, condense and change base.",
+   "activity": {},
+   "notes": [
+    "log(MN) = log M + log N.",
+    "log(M/N) = log M − log N.",
+    "log(M^{p}) = p log M.",
+    "**Change of base**: log_b x = ln x / ln b.",
+    "Trap: log(M + N) is **not** log M + log N."
+   ],
+   "example": {
+    "q": "Condense 2 log x + log 5 − log y.",
+    "a": "**log(5x^{2}/y)**."
+   },
+   "words": [
+    [
+     "product law",
+     "the log of a product is the sum of the logs"
+    ],
+    [
+     "change of base",
+     "log_b x = ln x / ln b"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "log 6 + log 5 equals…",
+     "options": [
+      "log 30",
+      "log 11",
+      "log 1",
+      "(log 6)(log 5)"
+     ],
+     "why": "Adding logs multiplies the insides."
+    },
+    {
+     "q": "ln(x³) equals…",
+     "options": [
+      "3 ln x",
+      "(ln x)³",
+      "ln 3x",
+      "ln x + 3"
+     ],
+     "why": "The power comes down."
+    }
+   ],
+   "test": [
+    {
+     "q": "log₂ 24 − log₂ 3 = ?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "log₂ (24/3) is log₂ 8, and 2³ is 8."
+    },
+    {
+     "q": "Expand log(100x²).",
+     "options": [
+      "2 + 2 log x",
+      "100 + 2 log x",
+      "2 + log x",
+      "200 log x"
+     ],
+     "why": "log 100 = 2."
+    },
+    {
+     "q": "Given log 2 ≈ 0.301, find log 8 to 3 decimals.",
+     "number": 0.903,
+     "unit": "",
+     "tolerance": 0.001,
+     "why": "3 × 0.301 = 0.903"
+    }
+   ]
+  },
+  {
+   "id": "solving-exponential-and-log-equations",
+   "title": "Solving exponential and log equations",
+   "goal": "I can solve for an exponent and reject false answers.",
+   "activity": {},
+   "notes": [
+    "Same base: set the exponents equal. 2^{x+1} = 16 gives x + 1 = 4.",
+    "Different base: take logs of both sides. x = ln(target)/ln(base).",
+    "Log equation: condense, rewrite as an exponential, solve, then **check** for logs of negatives.",
+    "**Doubling time** = ln 2 / k for continuous growth at rate k."
+   ],
+   "example": {
+    "q": "5 · 3^{x} = 100",
+    "a": "3^{x} = 20, x = ln 20 / ln 3 = **2.73**."
+   },
+   "words": [
+    [
+     "extraneous solution",
+     "an answer that does not satisfy the original equation"
+    ],
+    [
+     "doubling time",
+     "the time to grow to twice the amount"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Solve 2^(x + 1) = 16.",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "4 − 1 = 3"
+    },
+    {
+     "q": "Solve log₂(x − 1) = 3.",
+     "number": 9.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × 2 × 2 + 1 = 9"
+    }
+   ],
+   "test": [
+    {
+     "q": "Solve 9ˣ = 27.",
+     "number": 1.5,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3²ˣ is 3³, so 2x is 3."
+    },
+    {
+     "q": "Money grows continuously at 5%. How many years to double? Use ln 2 = 0.693.",
+     "number": 13.9,
+     "unit": "years",
+     "tolerance": 0.1,
+     "why": "0.693 ÷ 0.05 = 13.86"
+    },
+    {
+     "q": "Solve log x + log(x − 3) = 1.",
+     "options": [
+      "5",
+      "5 and −2",
+      "−2",
+      "10"
+     ],
+     "why": "x² − 3x = 10 gives 5 and −2, but logs need x > 3."
+    }
+   ]
+  }
+ ]
+}

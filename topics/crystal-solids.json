@@ -1,0 +1,645 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "crystal-solids",
+ "title": "Crystalline solids",
+ "subject": "Chemistry",
+ "grade": "university",
+ "level": "year-2",
+ "scene": "lattice",
+ "summary": "Build unit cells and connect their geometry to density, diffraction and electronic properties.",
+ "standards": [
+  "General and inorganic chemistry (ACS Anchoring Concepts: solids)"
+ ],
+ "chapters": [
+  {
+   "id": "lattices-and-unit-cells",
+   "title": "Lattices and unit cells",
+   "goal": "I can count atoms in a unit cell and distinguish lattice from basis.",
+   "activity": {
+    "text": "Shrink the atoms so you can see through the cell. Which atoms are shared with neighboring boxes?",
+    "camera": "three",
+    "set": {
+     "params": {
+      "type": 0,
+      "cells": 1,
+      "size": 100,
+      "plane": 0
+     },
+     "explode": 0,
+     "layers": {
+      "atoms": true,
+      "cell": true,
+      "neighbors": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find a structure with exactly 2 atoms per unit cell.",
+     "goal": {
+      "measure": "type",
+      "op": "==",
+      "value": 1.0
+     },
+     "watch": "atoms",
+     "hold": 0.6,
+     "hints": [
+      "Corners add up to one atom.",
+      "You need one more, wholly inside."
+     ],
+     "success": "Eight corners give 1 and the center gives 1."
+    }
+   },
+   "notes": [
+    "A **crystal** = a **lattice** of equivalent points + a **basis** of atoms at each point. There are **14 Bravais lattices** in 7 crystal systems.",
+    "**Sharing**: corner ⅛, edge ¼, face ½, body 1.",
+    "**SC**: 1 atom. **BCC**: 2. **FCC**: 4.",
+    "**Diamond** is FCC with a two-atom basis: 8 atoms per cell. It is **not** a Bravais lattice.",
+    "**Amorphous** solids, such as glass, lack long-range order and soften over a range."
+   ],
+   "example": {
+    "q": "A cell has A at the corners, B at the face centers and C at the body center. Find the formula.",
+    "a": "A: 8 × ⅛ = 1. B: 6 × ½ = 3. C: 1. **ACB₃**, the perovskite structure, ABO₃."
+   },
+   "words": [
+    [
+     "unit cell",
+     "the repeating box that builds the crystal by translation"
+    ],
+    [
+     "basis",
+     "the group of atoms attached to each lattice point"
+    ],
+    [
+     "Bravais lattice",
+     "one of 14 distinct arrays of equivalent points in 3D"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "How many atoms are in an FCC unit cell?",
+     "number": 4.0,
+     "unit": "atoms",
+     "tolerance": 0.0,
+     "why": "8/8 + 6/2."
+    },
+    {
+     "q": "An edge atom contributes what fraction to a cell?",
+     "options": [
+      "¼",
+      "½",
+      "⅛",
+      "1"
+     ],
+     "why": "Four cells meet along an edge."
+    }
+   ],
+   "test": [
+    {
+     "q": "A compound has X at the corners and Y at the center of every edge. The formula is…",
+     "options": [
+      "XY₃",
+      "XY",
+      "X₃Y",
+      "XY₁₂"
+     ],
+     "why": "X = 1, Y = 12/4 = 3."
+    },
+    {
+     "q": "How many atoms are in the cubic unit cell of diamond?",
+     "number": 8.0,
+     "unit": "atoms",
+     "tolerance": 0.0,
+     "why": "4 lattice points × 2 atoms."
+    },
+    {
+     "q": "Why is the diamond structure not a Bravais lattice?",
+     "options": [
+      "Its atoms do not all have identical surroundings by translation",
+      "It is not cubic",
+      "It has no unit cell",
+      "It is amorphous"
+     ],
+     "why": "The two atoms in the basis see bonds in opposite orientations."
+    }
+   ]
+  },
+  {
+   "id": "packing-and-coordination",
+   "title": "Packing and coordination",
+   "goal": "I can derive packing fractions and coordination numbers.",
+   "activity": {
+    "text": "Atoms are full size and touching. In each cell, find the line along which they touch: edge, body diagonal or face diagonal.",
+    "camera": "diag",
+    "set": {
+     "params": {
+      "type": 2,
+      "cells": 1,
+      "size": 100,
+      "plane": 0
+     },
+     "explode": 0,
+     "layers": {
+      "atoms": true,
+      "cell": true,
+      "neighbors": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find the cell that fills the most space.",
+     "goal": {
+      "measure": "packing",
+      "op": "between",
+      "value": [
+       74.0,
+       74.1
+      ]
+     },
+     "watch": "packing",
+     "hold": 0.6,
+     "hints": [
+      "Compare \"Space filled\" for each unit cell.",
+      "It has 12 nearest neighbors."
+     ],
+     "success": "74%, the densest possible packing of equal spheres."
+    }
+   },
+   "notes": [
+    "**SC**: touch along the edge, a = 2r, CN 6, **52.4%** (π/6).",
+    "**BCC**: body diagonal, √3a = 4r, CN 8, **68.0%** (√3π/8).",
+    "**FCC**: face diagonal, √2a = 4r, CN 12, **74.0%** (√2π/6).",
+    "**HCP** is also 74% with CN 12. FCC stacks **ABCABC**; HCP stacks **ABAB**.",
+    "Close-packed arrays of N spheres have **N octahedral** and **2N tetrahedral** holes."
+   ],
+   "example": {
+    "q": "Derive the FCC packing fraction.",
+    "a": "a = 2√2r, V = 16√2r³. Four spheres: 16πr³/3. Ratio = π/(3√2) = **0.740**."
+   },
+   "words": [
+    [
+     "coordination number",
+     "the number of nearest neighbors"
+    ],
+    [
+     "packing fraction",
+     "the share of cell volume filled by touching spheres"
+    ],
+    [
+     "octahedral hole",
+     "a gap surrounded by six spheres"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the coordination number in BCC?",
+     "options": [
+      "8",
+      "6",
+      "12",
+      "4"
+     ],
+     "why": "The center atom touches eight corners."
+    },
+    {
+     "q": "HCP and FCC differ in…",
+     "options": [
+      "stacking sequence",
+      "coordination number",
+      "packing fraction",
+      "sphere size"
+     ],
+     "why": "ABAB against ABCABC."
+    }
+   ],
+   "test": [
+    {
+     "q": "An FCC metal has r = 128 pm. What is a in pm?",
+     "number": 362.0,
+     "unit": "pm",
+     "tolerance": 1.0,
+     "why": "2√2 × 128."
+    },
+    {
+     "q": "A BCC metal has a = 287 pm. What is r in pm?",
+     "number": 124.3,
+     "unit": "pm",
+     "tolerance": 0.5,
+     "why": "√3 × 287/4."
+    },
+    {
+     "q": "A close-packed array has 100 atoms. How many tetrahedral holes are there?",
+     "number": 200.0,
+     "unit": "holes",
+     "tolerance": 0.0,
+     "why": "2N."
+    }
+   ]
+  },
+  {
+   "id": "density-from-geometry",
+   "title": "Density from geometry",
+   "goal": "I can link density, cell edge, molar mass and structure.",
+   "activity": {
+    "text": "Two cells per side now. Density doesn't depend on how many cells you draw, so one is enough to compute it.",
+    "camera": "three",
+    "set": {
+     "params": {
+      "type": 2,
+      "cells": 2,
+      "size": 60,
+      "plane": 0
+     },
+     "explode": 0,
+     "layers": {
+      "atoms": true,
+      "cell": true,
+      "neighbors": false
+     }
+    }
+   },
+   "notes": [
+    "**ρ = ZM/(N_A a³)**, with a in **cm** (1 pm = 10⁻¹⁰ cm).",
+    "Given ρ, M and a, solve for **Z** to identify the lattice.",
+    "This once gave one of the most precise values of **N_A**, using silicon spheres.",
+    "**Defects**: vacancies, interstitials, substitutions, dislocations. **Schottky** defects lower density; **Frenkel** defects do not.",
+    "Vacancy fraction ≈ exp(−E_v/k_{B}T)."
+   ],
+   "example": {
+    "q": "Copper is FCC, a = 361.5 pm, M = 63.55. Find ρ.",
+    "a": "a³ = (3.615 × 10⁻⁸)³ = 4.724 × 10⁻²³ cm³. ρ = 4(63.55)/(6.022 × 10²³ × 4.724 × 10⁻²³) = **8.94 g/cm³**."
+   },
+   "words": [
+    [
+     "Schottky defect",
+     "paired cation and anion vacancies"
+    ],
+    [
+     "Frenkel defect",
+     "an ion moved to an interstitial site"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which defect lowers the density of an ionic crystal?",
+     "options": [
+      "Schottky",
+      "Frenkel",
+      "Neither",
+      "Both equally"
+     ],
+     "why": "Ions leave the lattice sites, but the cell size stays about the same."
+    },
+    {
+     "q": "In ρ = ZM/(N_A a³), Z is the…",
+     "options": [
+      "number of formula units per cell",
+      "atomic number",
+      "charge",
+      "coordination number"
+     ],
+     "why": "Not the atomic number."
+    }
+   ],
+   "test": [
+    {
+     "q": "A BCC metal has a = 286.6 pm and M = 55.85 g/mol. What is ρ in g/cm³?",
+     "number": 7.88,
+     "unit": "g/cm³",
+     "tolerance": 0.05,
+     "why": "2(55.85)/(6.022×10²³ × 2.354×10⁻²³). This is iron."
+    },
+    {
+     "q": "A cubic metal has ρ = 2.70 g/cm³, a = 405 pm and M = 26.98. What is Z?",
+     "number": 4.0,
+     "unit": "atoms",
+     "tolerance": 0.05,
+     "why": "2.70 × 6.022×10²³ × 6.64×10⁻²³ ÷ 26.98. Aluminum is FCC."
+    },
+    {
+     "q": "A metal changes from FCC to BCC with the same atomic radius. Its density…",
+     "options": [
+      "decreases",
+      "increases",
+      "stays the same",
+      "doubles"
+     ],
+     "why": "Packing goes from 74% to 68%."
+    }
+   ]
+  },
+  {
+   "id": "ionic-structures-and-lattice-energy",
+   "title": "Ionic structures and lattice energy",
+   "goal": "I can describe common ionic structures and estimate lattice energy.",
+   "activity": {
+    "text": "Turn on nearest neighbors. Every sodium has six chlorides, and every chloride has six sodiums.",
+    "camera": "face",
+    "set": {
+     "params": {
+      "type": 3,
+      "cells": 1,
+      "size": 100,
+      "plane": 0
+     },
+     "explode": 0,
+     "layers": {
+      "atoms": true,
+      "cell": true,
+      "neighbors": false
+     }
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the ions that sit in the octahedral holes.",
+     "accept": [
+      "sodium"
+     ],
+     "wrong": {
+      "chloride": "The chlorides make the FCC array. What fits between them?"
+     },
+     "hints": [
+      "They are the smaller ions.",
+      "Cations are usually smaller."
+     ],
+     "success": "Na⁺ fills every octahedral hole in the Cl⁻ array."
+    }
+   },
+   "notes": [
+    "**Rock salt** (NaCl): FCC anions, all octahedral holes filled, **6:6**, 4 formula units.",
+    "**CsCl**: 8:8, primitive cubic, 1 formula unit. It is **not** BCC, because center and corner differ.",
+    "**Zinc blende** (ZnS): FCC anions, half the tetrahedral holes, 4:4. **Fluorite** (CaF₂): FCC cations, all tetrahedral holes, 8:4.",
+    "**Radius ratio** r₊/r₋: 0.225–0.414 tetrahedral; 0.414–0.732 octahedral; > 0.732 cubic. It is a guide, not a law.",
+    "**Lattice energy** ∝ |z₊z₋|/r₀. **Born–Landé**: U = −(N_A A z² e²/(4πε₀r₀))(1 − 1/n), with Madelung constant A = 1.748 for NaCl.",
+    "A **Born–Haber cycle** finds it through Hess's law."
+   ],
+   "example": {
+    "q": "Rank by lattice energy: NaF, MgO, KBr.",
+    "a": "MgO has charges of 2 × 2 = 4 and small ions; NaF has smaller ions than KBr: **MgO > NaF > KBr**."
+   },
+   "words": [
+    [
+     "lattice energy",
+     "the energy change when gaseous ions form a solid (or its reverse)"
+    ],
+    [
+     "Madelung constant",
+     "the geometric sum of electrostatic interactions in a crystal"
+    ],
+    [
+     "Born–Haber cycle",
+     "a Hess's law cycle for forming an ionic solid"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the coordination in the NaCl structure?",
+     "options": [
+      "6:6",
+      "8:8",
+      "4:4",
+      "8:4"
+     ],
+     "why": "Octahedral holes."
+    },
+    {
+     "q": "How many formula units are in one rock salt unit cell?",
+     "number": 4.0,
+     "unit": "units",
+     "tolerance": 0.0,
+     "why": "4 Na⁺ and 4 Cl⁻."
+    }
+   ],
+   "test": [
+    {
+     "q": "r₊ = 74 pm and r₋ = 184 pm. The predicted cation site is…",
+     "options": [
+      "tetrahedral",
+      "octahedral",
+      "cubic",
+      "linear"
+     ],
+     "why": "Ratio 0.40, just below 0.414."
+    },
+    {
+     "q": "Which has the largest lattice energy?",
+     "options": [
+      "Al₂O₃",
+      "MgO",
+      "NaCl",
+      "CaF₂"
+     ],
+     "why": "3+ and 2− charges with small ions."
+    },
+    {
+     "q": "NaCl has a = 564 pm. What is the Na–Cl distance in pm?",
+     "number": 282.0,
+     "unit": "pm",
+     "tolerance": 0.0,
+     "why": "Half the cell edge."
+    }
+   ]
+  },
+  {
+   "id": "diffraction-and-miller-indices",
+   "title": "Diffraction and Miller indices",
+   "goal": "I can index planes and analyze a cubic diffraction pattern.",
+   "activity": {
+    "text": "Switch the red plane from (100) to (110) to (111). See which atoms each one passes through.",
+    "camera": "three",
+    "set": {
+     "params": {
+      "type": 1,
+      "cells": 1,
+      "size": 35,
+      "plane": 1
+     },
+     "explode": 0,
+     "layers": {
+      "atoms": true,
+      "cell": true,
+      "neighbors": false
+     }
+    }
+   },
+   "notes": [
+    "**Miller indices**: take intercepts, invert, clear fractions. Intercepts a, b/2, ∞ give (1 2 0). A bar means negative.",
+    "**Cubic spacing**: **d = a/√(h² + k² + l²)**.",
+    "**Bragg's law**: **nλ = 2d sin θ**.",
+    "**Structure factor** F = Σ f_j e^{2πi(hx+ky+lz)}. **Allowed**: SC all; **BCC h + k + l even**; **FCC all odd or all even**; diamond also excludes h + k + l = 4n + 2.",
+    "Ratios of sin²θ: SC 1:2:3:4:5:6:8; BCC 2:4:6:8 (as 1:2:3:4:5:6:**7**); FCC 3:4:8:11:12."
+   ],
+   "example": {
+    "q": "λ = 154 pm and the first FCC peak is at θ = 19.2°. Find a.",
+    "a": "d₁₁₁ = 154/(2 × 0.3289) = 234 pm. a = 234√3 = **405 pm**."
+   },
+   "words": [
+    [
+     "Miller indices",
+     "the integers (hkl) that name a set of lattice planes"
+    ],
+    [
+     "systematic absence",
+     "a reflection missing because waves cancel"
+    ],
+    [
+     "structure factor",
+     "the total scattering amplitude of the unit cell"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A plane cuts the axes at a, ∞, ∞. Its indices are…",
+     "options": [
+      "(100)",
+      "(011)",
+      "(111)",
+      "(001)"
+     ],
+     "why": "1/1, 1/∞, 1/∞."
+    },
+    {
+     "q": "Which reflection is absent for BCC?",
+     "options": [
+      "(100)",
+      "(110)",
+      "(200)",
+      "(211)"
+     ],
+     "why": "h + k + l is odd."
+    }
+   ],
+   "test": [
+    {
+     "q": "A cubic crystal has a = 400 pm. What is d for (200), in pm?",
+     "number": 200.0,
+     "unit": "pm",
+     "tolerance": 0.0,
+     "why": "400/2."
+    },
+    {
+     "q": "λ = 150 pm and d = 150 pm. What is θ in degrees, for n = 1?",
+     "number": 30.0,
+     "unit": "°",
+     "tolerance": 0.05,
+     "why": "sin θ = ½."
+    },
+    {
+     "q": "The first two reflections of a pattern have sin²θ in the ratio 3:4. The lattice is…",
+     "options": [
+      "FCC",
+      "BCC",
+      "SC",
+      "diamond"
+     ],
+     "why": "(111) and (200)."
+    }
+   ]
+  },
+  {
+   "id": "bands-and-properties",
+   "title": "Bands and properties",
+   "goal": "I can explain metals, semiconductors, doping and mechanical behavior.",
+   "activity": {
+    "text": "Imagine adding the orbitals of every atom in this block. The levels merge into bands.",
+    "camera": "three",
+    "set": {
+     "params": {
+      "type": 2,
+      "cells": 3,
+      "size": 60,
+      "plane": 0
+     },
+     "explode": 0,
+     "layers": {
+      "atoms": true,
+      "cell": true,
+      "neighbors": false
+     }
+    }
+   },
+   "notes": [
+    "N atomic orbitals make N levels, spaced so closely they form **bands**.",
+    "**Metal**: partly filled band or overlap, no gap. **Semiconductor**: gap up to about 3 eV (Si 1.12, GaAs 1.42). **Insulator**: larger (diamond 5.5).",
+    "Heating: conductivity of **metals falls** (phonon scattering); of **semiconductors rises** (carriers ∝ exp(−E_g/2k_{B}T)).",
+    "**Doping** Si: group 15 gives **n-type** (donor levels near the conduction band); group 13 gives **p-type**. A **p–n junction** rectifies.",
+    "**Photon**: λ(nm) = 1240/E(eV).",
+    "**Slip** occurs on close-packed planes. FCC has 12 slip systems and is ductile. Ionic crystals cleave because sliding brings like charges together.",
+    "Solid types: metallic, ionic, covalent network (diamond, SiO₂), molecular (ice)."
+   ],
+   "example": {
+    "q": "An LED has a band gap of 1.9 eV. What color is it?",
+    "a": "λ = 1240/1.9 = **653 nm: red**."
+   },
+   "words": [
+    [
+     "band gap",
+     "the energy between the valence and conduction bands"
+    ],
+    [
+     "n-type",
+     "doped to have extra electrons as majority carriers"
+    ],
+    [
+     "p-type",
+     "doped to have holes as majority carriers"
+    ],
+    [
+     "slip system",
+     "a slip plane together with a slip direction"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Doping silicon with phosphorus gives…",
+     "options": [
+      "n-type",
+      "p-type",
+      "an insulator",
+      "a metal"
+     ],
+     "why": "Phosphorus has one extra valence electron."
+    },
+    {
+     "q": "When heated, the conductivity of pure silicon…",
+     "options": [
+      "increases",
+      "decreases",
+      "is unchanged",
+      "falls to zero"
+     ],
+     "why": "More electrons cross the gap."
+    }
+   ],
+   "test": [
+    {
+     "q": "A semiconductor has a gap of 2.48 eV. What wavelength does it emit, in nm?",
+     "number": 500.0,
+     "unit": "nm",
+     "tolerance": 1.0,
+     "why": "1240/2.48."
+    },
+    {
+     "q": "Why does NaCl shatter when struck but copper bends?",
+     "options": [
+      "Slip brings like ions together",
+      "NaCl is softer",
+      "Copper has covalent bonds",
+      "NaCl is amorphous"
+     ],
+     "why": "Repulsion splits the crystal."
+    },
+    {
+     "q": "A solid melts at 3,600 °C or higher, is very hard and does not conduct. It is most likely…",
+     "options": [
+      "covalent network",
+      "molecular",
+      "metallic",
+      "ionic"
+     ],
+     "why": "Like diamond."
+    }
+   ]
+  }
+ ]
+}

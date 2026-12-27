@@ -1,0 +1,483 @@
+@g1 Counting to 120 | Count, read and write numbers all the way to 120.
+#
+^ I can start at any number and keep counting.
+- You do not have to start at 1. You can start at any number and count on.
+- After a number that ends in 9, the next ten begins: 29, **30**. 59, **60**.
+- After 99 comes **100**. Then 101, 102, 103.
+- After 109 comes 110. After 119 comes 120.
+> Start at 47. Count on four numbers. => 48, 49, 50, 51. After 49 the next ten is 50.
+~ count on = keep counting from a number
+~ next = the one that comes right after
+?n What number comes right after 39? | 40 | | 0 :: 39 + 1 = 40
+? Which numbers come next? 67, 68, 69, … | 70, 71, 72 | 60, 61, 62 | 80, 81, 82 | 610, 611, 612 :: After 69 the next ten is 70.
+!n What number comes right after 99? | 100 | | 0 :: 99 + 1 = 100
+!n What number comes right after 109? | 110 | | 0 :: 109 + 1 = 110
+! Which counts on from 78 the right way? | 79, 80, 81 | 79, 90, 91 | 77, 76, 75 | 80, 82, 84 :: 78, 79, then the next ten is 80.
+#
+^ I can read and write numbers to 120.
+- We write every number with the digits 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9.
+- In 35, the 3 comes first. It means 3 tens. The 5 means 5 ones.
+- **Teen** numbers sound backward. We say "four-teen" but write **14**.
+- 12 and 21 use the same digits, but they are not the same number.
+- One hundred seven is **107**, not 1007.
+> Write "sixty-three" with digits. => Sixty is 6 tens. Three is 3 ones. Write **63**.
+~ digit = one of the signs 0 to 9 that we write numbers with
+~ teen number = a number from 13 to 19
+? How do you write "eighteen"? | 18 | 81 | 80 | 8 :: Eighteen is one ten and 8 ones.
+? How do you say 52? | Fifty-two | Twenty-five | Five-two hundred | Fifteen-two :: 5 tens is fifty, and 2 more.
+! How do you write "one hundred four"? | 104 | 1004 | 140 | 14 :: One hundred, no tens and 4 ones.
+! Which number is "forty-six"? | 46 | 64 | 406 | 14 :: 4 tens is forty, and 6 ones.
+! How do you say 115? | One hundred fifteen | One hundred fifty | Eleven hundred five | One hundred five :: 100 and then fifteen.
+#
+^ I can count backward.
+- Counting backward goes down by one each time.
+- 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0. That is how a rocket counts down!
+- Before a number that ends in 0, go to the 9 of the ten below: 40, **39**.
+- Before 100 comes 99.
+> Count back three numbers from 62. => 61, 60, 59. Before 60 comes 59.
+~ backward = going the other way, to smaller numbers
+~ before = the one that comes just ahead
+?n What number comes right before 30? | 29 | | 0 :: 30 − 1 = 29
+? Which counts backward? | 15, 14, 13 | 13, 14, 15 | 15, 16, 17 | 5, 10, 15 :: The numbers get smaller by one.
+!n What number comes right before 100? | 99 | | 0 :: 100 − 1 = 99
+!n What number comes right before 71? | 70 | | 0 :: 71 − 1 = 70
+! What comes next? 53, 52, 51, … | 50 | 52 | 49 | 41 :: One less than 51 is 50.
+#
+^ I can find one more and one less.
+- **One more** is the next number up. Add 1.
+- **One less** is the number just before. Take away 1.
+- One more than 24 is 25. One less than 24 is 23.
+- On a number line, one more is one step right. One less is one step left.
+> What is one less than 80? => The number just before 80 is **79**.
+~ one more = add 1
+~ one less = take away 1
+?n What is one more than 56? | 57 | | 0 :: 56 + 1 = 57
+?n What is one less than 20? | 19 | | 0 :: 20 − 1 = 19
+!n What is one more than 119? | 120 | | 0 :: 119 + 1 = 120
+!n Sam has 41 cards and loses one. How many now? | 40 | cards | 0 :: 41 − 1 = 40
+! 88 is one more than which number? | 87 | 89 | 78 | 98 :: 87 and one more is 88.
+@g1 Tens and ones | See how two-digit numbers are built, compare them and add tens.
+#
+^ I can put ten ones together to make a ten.
+. Slide the number to 9, then to 10. Watch the small cubes turn into one long bar of ten. | {"params":{"n":9}}
+- Ten ones make one **ten**.
+- 20 is 2 tens. 30 is 3 tens. 90 is 9 tens.
+- Grouping in tens makes counting faster: 10, 20, 30, 40.
+- 10 tens make 100.
+> How many is 6 tens? => Count by tens: 10, 20, 30, 40, 50, 60. It is **60**.
+~ ones = single things
+~ ten = a group of ten ones
+?n How many ones are in 3 tens? | 30 | | 0 :: 3 × 10 = 30
+? How many tens are in 50? | 5 | 50 | 10 | 15 :: 10, 20, 30, 40, 50 is five tens.
+!n There are 4 bags with 10 apples in each. How many apples? | 40 | apples | 0 :: 10 + 10 + 10 + 10 = 40
+! Ten ones are the same as | 1 ten | 10 tens | 1 one | 100 :: Ten ones make one ten.
+! Which shows counting by tens? | 10, 20, 30 | 10, 11, 12 | 5, 10, 15 | 1, 10, 100 :: Each number is ten more.
+#
+^ I can tell how many tens and ones are in a number.
+. Make 34. Find 3 bars of ten and 4 single cubes. Now make 43. What changed? | {"params":{"n":34}}
+- In a two-digit number, the **left** digit is tens. The **right** digit is ones.
+- 47 is 4 tens and 7 ones. 47 = 40 + 7.
+- 60 is 6 tens and 0 ones. The 0 shows there are no ones.
+- The place of a digit changes what it is worth. The 2 in 25 is worth 20. The 2 in 52 is worth 2.
+> What number is 8 tens and 3 ones? => 8 tens is 80. 80 + 3 = **83**.
+~ two-digit number = a number with tens and ones, from 10 to 99
+~ place = where a digit sits in a number
+?n What number is 5 tens and 9 ones? | 59 | | 0 :: 50 + 9 = 59
+? In 72, how many tens are there? | 7 | 2 | 9 | 70 :: The left digit is the tens.
+!n What number is 9 tens and 0 ones? | 90 | | 0 :: 90 + 0 = 90
+! What is the 6 worth in 64? | 60 | 6 | 64 | 10 :: It is in the tens place, so it is 6 tens.
+! Which is the same as 38? | 30 + 8 | 3 + 8 | 80 + 3 | 38 + 10 :: 3 tens and 8 ones.
+#
+^ I can compare numbers with >, < and =.
+. Make 29, then 31. Count the bars of ten. Which number has more tens? | {"params":{"n":29}}
+- Look at the **tens** first. More tens means a bigger number: 52 > 49.
+- If the tens are the same, look at the ones: 36 < 38.
+- **>** means "is greater than". **<** means "is less than". **=** means "is equal to".
+- The open, wide side always faces the bigger number.
+> Put >, < or = between 71 and 17. => 71 has 7 tens. 17 has 1 ten. So 71 **>** 17.
+~ greater = bigger
+~ less = smaller
+~ equal = the same
+? Which is true? | 45 > 39 | 45 < 39 | 45 = 39 | 39 > 45 :: 4 tens is more than 3 tens.
+? Which sign goes here? 62 _ 68 | < | > | = | + :: The tens are the same. 2 ones is less than 8 ones.
+! Which number is the greatest? | 91 | 89 | 19 | 88 :: 91 has 9 tens, the most.
+! Which is true? | 50 = 50 | 50 > 50 | 50 < 50 | 50 < 5 :: Both sides are the same.
+! Which list goes from least to greatest? | 27, 42, 72 | 72, 42, 27 | 27, 72, 42 | 42, 27, 72 :: 2 tens, then 4 tens, then 7 tens.
+#
+^ I can add tens to a number.
+. Start at 25. Slide to 35, then 45. Only the bars of ten change. The single cubes stay the same. | {"params":{"n":25}}
+- Adding 10 makes the tens digit go up by one. 34 + 10 = 44.
+- The ones digit does not change.
+- Taking away 10 makes the tens digit go down by one. 34 − 10 = 24.
+- 30 + 40 is 3 tens and 4 tens. That is 7 tens, or 70.
+> What is 46 + 30? => 4 tens and 3 tens is 7 tens. The 6 ones stay. 46 + 30 = **76**.
+~ ten more = add one ten
+~ ten less = take away one ten
+?n What is 57 + 10? | 67 | | 0 :: 57 + 10 = 67
+?n What is 20 + 60? | 80 | | 0 :: 20 + 60 = 80
+!n What is 82 − 10? | 72 | | 0 :: 82 − 10 = 72
+!n What is 35 + 40? | 75 | | 0 :: 35 + 40 = 75
+!n What is 90 − 50? | 40 | | 0 :: 90 − 50 = 40
+@g1 Word problems | Turn little stories into adding and taking away.
+#
+^ I can solve a story where things join.
+. Read this: 5 ducks swim. 4 more come. Make 5 orange cubes and 4 blue ones to act it out. | {"params":{"a":5,"b":4,"view":0}}
+- Read the whole story first. What do you want to find?
+- If more things **join** or **come**, you add.
+- Draw dots or use cubes to show the story.
+- Write it: 5 + 4 = 9. Then say it: "There are 9 ducks."
+> 7 children play. 6 more join them. How many play now? => 7 + 6 = **13** children.
+~ join = come together
+~ in all = everything put together
+?n Mia has 8 shells. She finds 5 more. How many now? | 13 | shells | 0 :: 8 + 5 = 13
+?n There are 3 red cups, 4 blue cups and 2 green cups. How many cups in all? | 9 | cups | 0 :: 3 + 4 + 2 = 9
+!n 9 birds sit in a tree. 8 more land. How many birds? | 17 | birds | 0 :: 9 + 8 = 17
+!n Leo had 6 cars. He got some more. Now he has 10. How many did he get? | 4 | cars | 0 :: 10 − 6 = 4
+! 4 frogs sit. 7 more hop in. Which number sentence fits? | 4 + 7 = 11 | 7 − 4 = 3 | 4 + 4 = 8 | 11 + 7 = 18 :: More frogs come, so add 4 and 7.
+#
+^ I can solve a story where things go away.
+. Make this story: 9 cookies, then 4 are eaten. The pale cubes are the ones that are gone. | {"params":{"a":9,"b":4,"view":1}}
+- If things **leave**, are **lost**, **eaten** or **given away**, you subtract.
+- Start with how many there were at first.
+- The answer is how many are **left**.
+- Check: what is left plus what went away should make what you started with.
+> There are 12 balloons. 5 pop. How many are left? => 12 − 5 = **7**. Check: 7 + 5 = 12.
+~ left = still there after some go
+~ take away = make a group smaller
+?n 11 fish swim. 3 swim off. How many are left? | 8 | fish | 0 :: 11 − 3 = 8
+?n Ana has 15 stickers. She gives away 6. How many are left? | 9 | stickers | 0 :: 15 − 6 = 9
+!n 14 kids are on a bus. 7 get off. How many stay on? | 7 | kids | 0 :: 14 − 7 = 7
+!n There were 10 eggs. Some broke. 6 are left. How many broke? | 4 | eggs | 0 :: 10 − 6 = 4
+! 16 ants march. 8 go home. Which number sentence fits? | 16 − 8 = 8 | 16 + 8 = 24 | 8 − 8 = 0 | 8 + 1 = 9 :: Ants leave, so take 8 from 16.
+#
+^ I can find how many more or how many fewer.
+. Make 8 and 5 and look at both groups. Match them up. How many orange cubes have no partner? | {"params":{"a":8,"b":5,"view":0}}
+- "How many **more**?" asks for the difference between two groups.
+- Match the two groups one to one. Count the ones with no partner.
+- You can subtract: bigger number take away smaller number.
+- "How many **fewer**?" has the same answer.
+> Ben has 9 pens. Kim has 6. How many more does Ben have? => 9 − 6 = **3** more pens.
+~ more = a bigger amount
+~ fewer = a smaller amount
+?n There are 12 dogs and 8 cats. How many more dogs than cats? | 4 | | 0 :: 12 − 8 = 4
+?n Jo is 6. Her brother is 11. How many years older is he? | 5 | years | 0 :: 11 − 6 = 5
+!n One team has 13 points. The other has 9. How many fewer points does the second team have? | 4 | points | 0 :: 13 − 9 = 4
+!n Ali has 7 books. Rosa has 3 more than Ali. How many does Rosa have? | 10 | books | 0 :: 7 + 3 = 10
+! 10 red cups and 4 blue cups. What does 10 − 4 tell you? | How many more red cups | How many cups in all | How many blue cups | How many cups broke :: Subtracting compares the two groups.
+#
+^ I can choose whether to add or take away.
+. Try 9 and 3 with Add, then with Take away. Say a story for each one. | {"params":{"a":9,"b":3,"view":0}}
+- Tell the story in your own words. Does the group get bigger or smaller?
+- Bigger or put together: **add**. Smaller or compare: **take away**.
+- Do not just look for one word. "How many more" often means take away!
+- Ask at the end: does my answer make sense?
+> Tom has 5 marbles. He needs 12. How many more does he need? => He has some already. 12 − 5 = **7** marbles.
+~ add = put together
+~ subtract = take away or compare
+? A box has 6 pears and 7 plums. How many fruits? What do you do? | Add 6 and 7 | Take 6 from 7 | Take 7 from 6 | Count to 7 :: You put both kinds together.
+? 13 grapes. You eat 5. How many are left? What do you do? | 13 − 5 | 13 + 5 | 5 + 5 | 13 + 13 :: The group gets smaller.
+!n A game needs 11 players. 8 are here. How many more are needed? | 3 | players | 0 :: 11 − 8 = 3
+!n Eva read 7 pages today and 9 pages yesterday. How many pages in all? | 16 | pages | 0 :: 7 + 9 = 16
+! 8 cats sit. 2 leave. Someone says there are now 10 cats. What went wrong? | They added, but cats left | They took away too many | They counted dogs | Nothing is wrong :: When some leave, the number must get smaller. 8 − 2 = 6.
+@g1 Measuring length | Find out which is longer, and measure with equal units.
+#
+^ I can tell which thing is longer or shorter.
+- **Longer** means it goes further from end to end. **Shorter** means it does not go as far.
+- For people and trees we say **taller** and shorter.
+- Put two things side by side to compare them.
+- If two things match end to end, they are the **same length**.
+> A pencil goes past the end of a crayon. Which is longer? => They start at the same place, and the pencil goes further. The **pencil** is longer.
+~ length = how long something is
+~ longer = more length
+~ shorter = less length
+? Which is longest in real life? | A bus | A bike | A shoe | A spoon :: A bus goes furthest from end to end.
+? A red string goes past a blue string. The blue string is | shorter | longer | taller | the same :: It does not reach as far.
+! Which is shortest in real life? | A paper clip | A pencil | A bed | A door :: A paper clip is very small.
+! Two ribbons start and end at the same places. They lie flat and straight. They are | the same length | different lengths | both shorter | both taller :: Both ends match.
+! Which word do we use for a tree that goes higher? | Taller | Shorter | Heavier | Wider :: Tall is about going up.
+#
+^ I can measure using things that are all the same size.
+- You can measure with cubes, clips or blocks. We call each one a **unit**.
+- All the units must be the **same size**.
+- Leave **no gaps** and do not overlap them.
+- Count the units. That number is the length: "The book is 9 cubes long."
+> A pen is as long as 6 cubes in a row. How long is it? => Count the cubes. The pen is **6 cubes** long.
+~ unit = one of the same-size things you measure with
+~ gap = an empty space between
+?n A brush is as long as 5 clips and then 3 more clips. How many clips long is it? | 8 | clips | 0 :: 5 + 3 = 8
+? Kai measures with cubes but leaves gaps. What is wrong? | He will count too few cubes | He will count too many cubes | Nothing is wrong | Cubes cannot measure :: Gaps take up space that no cube counts.
+! Which is best for measuring a book? | Clips that are all the same | Some long and some short clips | Leaves of all sizes | One big and one small block :: Units must be the same size.
+!n A leaf is 7 cubes long. A stick is 12 cubes long. How many cubes longer is the stick? | 5 | cubes | 0 :: 12 − 7 = 5
+! A desk is 10 big blocks long. With small blocks, the number will be | more than 10 | less than 10 | 10 | 0 :: Small blocks fill less space each, so you need more.
+#
+^ I can put three things in order by length.
+- Compare two things first. Then see where the third one goes.
+- You can order from **shortest to longest** or from **longest to shortest**.
+- If the red string is longer than the blue, and the blue is longer than the green, then red is longer than green too.
+- Read which order the question asks for.
+> A crayon is 4 cubes, a pen is 7 cubes and a clip is 1 cube. Order them from shortest. => 1, 4, 7. So **clip, crayon, pen**.
+~ order = the way things are lined up
+~ longest = longer than all the others
+~ shortest = shorter than all the others
+? Sticks are 3, 8 and 5 cubes long. Which is longest? | The 8-cube stick | The 5-cube stick | The 3-cube stick | They are the same :: 8 is the most cubes.
+? Sticks are 6, 2 and 4 cubes long. Which order is shortest to longest? | 2, 4, 6 | 6, 4, 2 | 2, 6, 4 | 4, 2, 6 :: The numbers go up.
+! Ann is taller than Bo. Bo is taller than Cal. Who is shortest? | Cal | Bo | Ann | You cannot tell :: Cal is below Bo, and Bo is below Ann.
+! Ropes are 9, 11 and 7 steps long. Which order is longest to shortest? | 11, 9, 7 | 7, 9, 11 | 9, 11, 7 | 11, 7, 9 :: The numbers go down.
+! A fork is longer than a key. A key is longer than a coin. Which is true? | The fork is longer than the coin | The coin is longer than the fork | The key is longest | The coin is longest :: The fork beats the key, and the key beats the coin.
+#
+^ I can line up the ends to measure fairly.
+- Start both things at the **same line**. Then look at the other ends.
+- If one starts ahead, it may look longer when it is not.
+- When you measure with units, put the first unit right at the end of the thing.
+- Straighten string before you compare. A curly string looks short.
+> Two pencils look different, but one is pushed forward. How can you be sure? => Line up the bottom ends. **Then** see which goes further.
+~ line up = put ends at the same place
+~ fair = the same for both
+? What do you do first when you compare two straws? | Line up one end of each | Count to ten | Color them | Look only at the tops :: The starts must match.
+? A string is curled up. How do you find its length? | Pull it straight first | Measure the curl across | Guess | Cut it :: Curls hide some of the length.
+! Pia starts her cubes past the end of the book. Her number will be | too small | too big | just right | zero :: Part of the book has no cube.
+! Two pens match at the bottom. Pen A stops before pen B. Which is longer? | Pen B | Pen A | Both are the same | You cannot tell :: They start together and B goes further.
+! Why must both ends start together? | So it is fair | So it looks nice | So it is faster | So they are the same color :: A head start would trick your eyes.
+@g1 Telling time | Read the clock at o'clock and half past.
+#
+^ I can name the parts of a clock.
+- A clock face has the numbers **1 to 12**.
+- The **short** hand is the **hour hand**. It tells the hour.
+- The **long** hand is the **minute hand**. It tells the minutes.
+- The hands always turn the same way. We call it **clockwise**.
+- A **digital** clock shows numbers like 3:00. The hour comes first.
+> A digital clock says 7:00. What is the hour? => The number before the two dots is the hour. It is **7**.
+~ hour hand = the short hand
+~ minute hand = the long hand
+~ clockwise = the way clock hands turn
+? Which hand tells the hour? | The short hand | The long hand | Both hands | The red hand :: Short hand, hour.
+? What is the biggest number on a round clock face? | 12 | 10 | 24 | 60 :: The numbers go from 1 to 12.
+! Which hand is the minute hand? | The long one | The short one | The one on 12 | The one that never moves :: Long hand, minutes.
+! On 9:00, what does the 9 tell you? | The hour | The minutes | The day | The seconds :: The hour comes before the two dots.
+! Which takes about one minute? | Brushing part of your hair | Sleeping all night | A day at school | A summer :: A minute is short. The others take hours or more.
+#
+^ I can read o'clock times.
+- At **o'clock**, the long hand points straight up to **12**.
+- The short hand points right at the hour. If it points to 4, it is **4 o'clock**.
+- We write 4 o'clock as **4:00**.
+- One hour later, the short hand is on the next number.
+> The long hand is on 12. The short hand is on 8. What time is it? => It is **8 o'clock**, or 8:00.
+~ o'clock = exactly on the hour
+~ hour = 60 minutes
+? The short hand is on 3 and the long hand is on 12. What time is it? | 3 o'clock | 12 o'clock | Half past 3 | 3 minutes :: The short hand tells the hour.
+? How do you write 10 o'clock? | 10:00 | 1:00 | 10:30 | 12:10 :: The hour, then two zeros.
+!n It is 5 o'clock. What hour will it be in 2 hours? | 7 | o'clock | 0 :: 5 + 2 = 7
+! Where is the long hand at 6 o'clock? | On 12 | On 6 | On 3 | On 1 :: At o'clock the long hand is always on 12.
+! At 12 o'clock, the hands are | both on 12 | on 12 and 6 | on 3 and 9 | both on 6 :: The hour is 12, and the long hand is on 12 too.
+#
+^ I can read half past times.
+- **Half past** means 30 minutes after the hour.
+- The long hand points straight down to **6**. It has gone half way around.
+- The short hand is **half way** between two numbers.
+- Half past 2 is written **2:30**. The short hand is between 2 and 3.
+> The long hand is on 6. The short hand is between 9 and 10. What time is it? => The hour that has started is 9. It is **half past 9**, or 9:30.
+~ half past = 30 minutes after the hour
+~ half hour = 30 minutes
+? Where is the long hand at half past 4? | On 6 | On 12 | On 4 | On 3 :: Half way around the clock is 6.
+? How do you write half past 7? | 7:30 | 7:00 | 6:30 | 7:60 :: 30 minutes after 7.
+! The short hand is between 1 and 2. The long hand is on 6. What time is it? | 1:30 | 2:30 | 1:00 | 6:01 :: The 1 o'clock hour has started, and it is not 2 yet.
+!n A show starts at 3:00 and lasts half an hour. How many minutes past 3 does it end? | 30 | minutes | 0 :: 60 ÷ 2 = 30
+! Which time is half an hour after 8:00? | 8:30 | 9:00 | 7:30 | 8:05 :: Half an hour is 30 minutes.
+#
+^ I can tell morning, afternoon and night.
+- A day has **morning**, **afternoon**, **evening** and **night**.
+- In the morning you wake up. At **noon**, 12 in the day, it is around lunch.
+- **Midnight** is 12 at night.
+- The clock shows each hour two times a day. There is an 8 o'clock in the morning and one at night.
+> It is 8 o'clock. The sky is dark and you are in pajamas, ready for bed. Which 8 o'clock is it? => It is 8 o'clock **at night**.
+~ noon = 12 o'clock in the day
+~ midnight = 12 o'clock at night
+? Which do most children do in the morning? | Eat breakfast | Eat dinner | Go to bed | See the sunset :: Breakfast is the first meal of the day.
+? What do we call 12 o'clock in the middle of the day? | Noon | Midnight | Morning | Evening :: Noon is in the day. Midnight is at night.
+! Which order is right for one day? | Morning, afternoon, night | Night, afternoon, morning | Afternoon, morning, night | Morning, night, afternoon :: The day starts in the morning and ends at night.
+!n It is 9 o'clock in the morning. How many hours is it until noon? | 3 | hours | 0 :: 12 − 9 = 3
+! How many times a day does a clock show 7 o'clock? | Two | One | Seven | Twelve :: Once in the morning and once in the evening.
+@g1 Flat and solid shapes | Name shapes, count their sides and corners, and build new ones.
+#
+^ I can name flat shapes.
+. Turn the box around. Every side you see is a flat shape. Which flat shape is it? | {"params":{"shape":0}}
+- A **circle** is round. It has no straight sides.
+- A **triangle** has 3 straight sides.
+- A **rectangle** has 4 sides and 4 square corners.
+- A **square** is a special rectangle. All 4 of its sides are the same length.
+- Turning a shape or changing its color does not change its name.
+> A shape has 4 sides that are all the same and 4 square corners. What is it? => It is a **square**. It is also a rectangle.
+~ flat shape = a shape you can draw on paper
+~ square corner = a corner like the corner of a book page
+? Which shape has 3 sides? | Triangle | Square | Circle | Rectangle :: Tri means three.
+? A triangle is turned upside down. What is it now? | Still a triangle | A square | A circle | Not a shape :: It still has 3 straight sides.
+! Which shape has no straight sides? | Circle | Triangle | Square | Rectangle :: A circle is one round curve.
+! What makes a square different from other rectangles? | All its sides are the same length | It has 3 sides | It is always blue | It is round :: Rectangles can be long. Squares cannot.
+! A door looks most like which shape? | Rectangle | Circle | Triangle | Oval :: It has 4 sides, 4 square corners, and is longer one way.
+#
+^ I can count sides and corners.
+. Look at the front of the box. Count its sides, then count its corners. | {"params":{"shape":0}}
+- A **side** is a straight edge of a flat shape.
+- A **corner** is where two sides meet.
+- A triangle has 3 sides and 3 corners. A square has 4 and 4.
+- In shapes with straight sides, the number of sides and corners is the same.
+- A shape must be **closed**. If there is a gap, it is not a triangle or a square.
+> A shape has 6 straight sides. How many corners does it have? => Sides and corners match, so **6**. It is a hexagon.
+~ side = a straight edge
+~ corner = where two sides meet
+~ closed = with no gaps
+?n How many corners do two triangles have in all? | 6 | corners | 0 :: 3 + 3 = 6
+? How many sides does a rectangle have? | 4 | 3 | 5 | 2 :: Two long and two short, or four the same.
+!n A square and a triangle: how many sides in all? | 7 | sides | 0 :: 4 + 3 = 7
+! Three lines do not quite meet at one corner. Is it a triangle? | No, it is not closed | Yes, it has 3 lines | Yes, but a small one | No, it is a circle :: A triangle has no gaps.
+! Which shape has 0 corners? | Circle | Square | Triangle | Hexagon :: Corners need straight sides.
+#
+^ I can name solid shapes.
+. Slide the shape control. Find the cone and the sphere. Which one could roll any way you push it? | {"params":{"shape":0}}
+- **Solid** shapes are not flat. You can hold them.
+- A **cube** has 6 square faces, like a number block.
+- A **sphere** is round all over, like a ball.
+- A **cone** has one flat circle and one point. A **cylinder** is like a can.
+- Flat faces slide and stack. Round parts roll.
+> A party hat has a point at the top and a round opening. Which solid is it like? => It is like a **cone**.
+~ solid shape = a shape you can hold, not flat
+~ face = a flat part of a solid
+? Which thing is a sphere? | A ball | A box | A can | A book :: It is round all over.
+? What shape are the faces of a cube? | Squares | Circles | Triangles | Ovals :: Every face is the same square.
+! How many faces does a cube have? | 6 | 4 | 8 | 3 :: Top, bottom and four around.
+! A soup can is like which solid? | Cylinder | Cone | Cube | Sphere :: It has two flat circles and a curved side.
+! Which solid is hardest to stack? | Sphere | Cube | Box | Cylinder standing up :: A sphere has no flat face, so it rolls.
+#
+^ I can put shapes together to make new ones.
+. Look at a face of the box. Imagine a line from corner to corner. What two shapes would you see? | {"params":{"shape":0}}
+- Two triangles can make a square or a rectangle.
+- Two squares side by side make a rectangle.
+- Two **half circles** make a circle.
+- Solids join too. Stack two cubes to make a taller box.
+> How can you make a rectangle from squares? => Put two same-size squares side by side with **no gap**.
+~ put together = join shapes to make a new one
+~ half circle = a circle cut in two equal parts
+? You cut a square from corner to corner. What do you get? | Two triangles | Two circles | Two squares | Four squares :: Each piece has 3 sides.
+? What can two half circles make? | A circle | A square | A triangle | A cube :: The flat sides join.
+! Two same-size squares are joined side by side. The new shape is a | rectangle | triangle | circle | smaller square :: It has 4 sides and is longer one way.
+!n A square is made of 2 triangles. How many triangles make 3 squares? | 6 | triangles | 0 :: 2 + 2 + 2 = 6
+! You put a cone on top of a cylinder. It looks most like | a rocket | a ball | a dice | a plate :: A tall round body with a point on top.
+@g1 Halves and quarters | Share things into equal parts and name the parts.
+#
+^ I can tell if parts are equal.
+. Look at the circle. Are all of the slices the same size? Change the number of slices and check again. | {"params": {"a": 1, "b": 3, "c": 1, "d": 4}}
+- **Equal** parts are all the same size.
+- If one part is bigger, the parts are **not** equal.
+- Fair sharing means everyone gets an equal part.
+- You can cut the same shape into equal parts in different ways.
+> A sandwich is cut so one piece is big and one is small. Is that fair? => No. The parts are **not equal**.
+~ equal parts = parts that are the same size
+~ share = give each person some
+? Which is a fair way for two people to share a cookie? | Two parts the same size | One big part and one small part | One person takes it all | Three parts :: Fair means equal.
+? A pizza has 4 slices. One is much bigger. The slices are | not equal | equal | halves | circles :: Equal parts are all the same size.
+! What does equal mean here? | The same size | The same color | Very big | Very small :: Equal parts match in size.
+! Four friends share a cake fairly. How many equal parts do they need? | 4 | 2 | 1 | 5 :: One part for each friend.
+! You fold a paper so the edges match. The two parts are | equal | not equal | round | gone :: If they match when folded, they are the same size.
+#
+^ I can find one half.
+. Set the circle to 2 slices. Color one. That is one half. | {"params": {"a": 0, "b": 2, "c": 0, "d": 2}}
+- When a whole is cut into **2 equal parts**, each part is a **half**.
+- Two halves make one whole.
+- Half of a group works too: half of 6 is 3, because 3 and 3 make 6.
+- Two parts are only halves if they are equal.
+> There are 8 grapes. You eat half. How many do you eat? => 4 and 4 make 8. You eat **4**.
+~ half = one of 2 equal parts
+~ whole = all of it
+? How many halves make a whole? | 2 | 1 | 3 | 4 :: Two equal parts make it all.
+?n What is half of 10? | 5 | | 0 :: 10 ÷ 2 = 5
+!n Half of a number is 6. What is the number? | 12 | | 0 :: 6 + 6 = 12
+! A bun is cut into 2 parts, but one is much bigger. Is each part a half? | No, halves must be equal | Yes, there are 2 parts | Yes, the big one is | No, there must be 4 parts :: Two parts are halves only if they are the same size.
+! Which is cut in half? | An apple in 2 equal parts | An apple in 4 equal parts | A whole apple | An apple with one bite gone :: Half means 2 equal parts.
+#
+^ I can find one quarter.
+. Set the circle to 4 slices. Color one slice. That is one quarter. | {"params": {"a": 0, "b": 4, "c": 0, "d": 4}}
+- When a whole is cut into **4 equal parts**, each part is a **quarter**. Another name is a **fourth**.
+- Four quarters make one whole.
+- Two quarters are the same as one half.
+- Cut a half in half, and you get quarters.
+> A pie is cut into 4 equal parts. You eat one. How much is left? => 3 parts are left. That is **three quarters**.
+~ quarter = one of 4 equal parts
+~ fourth = another word for quarter
+? How many quarters make a whole? | 4 | 2 | 3 | 5 :: A quarter is one of 4 equal parts.
+? What is another name for a quarter? | A fourth | A half | A third | A whole :: One of four parts is a fourth.
+! Two quarters of a pizza is the same as | half the pizza | the whole pizza | one slice of ten | three quarters :: Two of the four equal parts is half.
+! You fold a square in half, then in half again. How many equal parts are there? | 4 | 2 | 3 | 8 :: Each half becomes two parts.
+!n You eat 1 of 4 equal parts. How many parts are left? | 3 | parts | 0 :: 4 − 1 = 3
+#
+^ I can tell which part is bigger.
+. Change from 2 slices to 4 slices. Does each slice get bigger or smaller? | {"params": {"a": 1, "b": 2, "c": 1, "d": 4}}
+- **More** parts means each part is **smaller**.
+- Half of a cookie is bigger than a quarter of the same cookie.
+- 4 is more than 2, but a quarter is less than a half!
+- Only compare parts of wholes that are the same size.
+> Would you get more cake with a half or a quarter? => With a **half**. The cake is only cut into 2 parts, so each part is bigger.
+~ bigger = more
+~ smaller = less
+? Which is more of the same pizza? | One half | One quarter | They are the same | Neither has any :: Fewer parts means bigger parts.
+? You share a cake with more people. Each piece gets | smaller | bigger | rounder | the same :: The same cake is cut into more parts.
+! Which is the smallest piece of the same pie? | A quarter | A half | Three quarters | The whole pie :: It is one of four parts.
+! Tia says a quarter is bigger than a half because 4 is bigger than 2. Is she right? | No, more parts are smaller parts | Yes, 4 is bigger | Yes, always | No, they are the same :: Cutting into 4 makes smaller parts than cutting into 2.
+! Which is the same as a whole pie? | Two halves | One half | Two quarters | One quarter :: Two halves join to make it all.
+@g1 Graphs and tallies | Sort things, count them and show what you found.
+#
+^ I can sort things into groups.
+- To **sort** means to put things that are alike together.
+- You can sort by color, size, shape or kind.
+- Each thing goes in just one group.
+- After sorting, count each group. The counts are called **data**.
+> You have a red ball, a red car and a blue ball. How could you sort them? => **By color**: 2 red, 1 blue. Or by kind: 2 balls, 1 car.
+~ sort = put alike things together
+~ data = facts you collect, like counts
+? You put all big buttons in one cup and all small buttons in another. You sorted by | size | color | smell | shape :: Big and small are sizes.
+? Which does not belong with cat, dog and fish? | Chair | Bird | Horse | Cow :: The others are animals.
+! Which is a way to sort leaves? | By color | By day | By hour | By song :: Leaves come in different colors.
+!n You sort 12 socks. 7 are white. The rest are black. How many are black? | 5 | socks | 0 :: 12 − 7 = 5
+! Shapes are sorted: squares and triangles here, circles there. What is the rule? | Straight sides or no straight sides | Red or blue | Big or small | Old or new :: Circles have no straight sides.
+#
+^ I can use tally marks.
+- A **tally mark** is one line for each thing you count.
+- The **fifth** mark goes across the other four. It makes a bundle of 5.
+- Count bundles by fives: 5, 10, 15. Then count on the extra marks.
+- Tallies help you count things that move or come one at a time.
+> There are 2 bundles and 3 extra marks. How many? => 5, 10, then 11, 12, 13. It is **13**.
+~ tally mark = a line that stands for one thing
+~ bundle = a group of five tally marks
+?n How many do 3 full bundles of tally marks show? | 15 | | 0 :: 5 + 5 + 5 = 15
+? What does the fifth tally mark look like? | It crosses the other four | It is a circle | It is very tall | It is left out :: The line across makes a bundle of 5.
+!n One bundle and 4 extra marks show how many? | 9 | | 0 :: 5 + 4 = 9
+! How would you show 6 in tallies? | One bundle and 1 more | Six bundles | One bundle | Two bundles :: 5 and 1 more is 6.
+!n Cats have 2 bundles. Dogs have 1 bundle and 2 marks. How many more cats? | 3 | | 0 :: 10 − 7 = 3
+#
+^ I can read a picture graph.
+- A **picture graph** uses pictures to show how many.
+- Each row or column is one group. The **title** says what the graph is about.
+- Here, one picture stands for one thing. Count the pictures.
+- The longest row has the most.
+> Apples has 5 pictures, pears has 2 and plums has 4. Which fruit has the fewest? => **Pears**, with 2.
+~ picture graph = a graph made of little pictures
+~ title = the name that tells what it shows
+? In a picture graph, dogs has 6 pictures, cats has 4 and fish has 3. Which has the most? | Dogs | Cats | Fish | All the same :: 6 is the most.
+?n Rain has 3 pictures. Sun has 5. How many days in all? | 8 | days | 0 :: 3 + 5 = 8
+! What does the title of a graph tell you? | What the graph is about | Who won | The biggest number | How to draw :: Read the title first.
+!n Red has 7 pictures and blue has 2. How many more red? | 5 | | 0 :: 7 − 2 = 5
+! Which row is longest? | The one with the most things | The one with the fewest | The top one | The last one :: Each thing adds one picture.
+#
+^ I can ask and answer questions about a graph.
+- "How many?" Count one group.
+- "How many in all?" **Add** the groups.
+- "How many more?" or "How many fewer?" **Subtract**.
+- Graphs only answer what was counted. They do not tell you why.
+> 6 kids like red, 3 like green, 4 like blue. How many kids were asked? => 6 + 3 + 4 = **13** kids.
+~ in all = every group together
+~ most = the biggest group
+~ fewest = the smallest group
+?n 9 kids walk and 5 ride a bus. How many more kids walk? | 4 | kids | 0 :: 9 − 5 = 4
+?n 4 like soup, 6 like rice and 5 like eggs. How many kids in all? | 15 | kids | 0 :: 4 + 6 + 5 = 15
+!n 8 kids have a dog and 3 have a bird. How many fewer have a bird? | 5 | kids | 0 :: 8 − 3 = 5
+! A graph shows favorite fruits. Which question can it answer? | Which fruit do most kids like? | How much does fruit cost? | Who picked the fruit? | Is fruit sweet? :: It only shows how many kids chose each one.
+! 5 like cats and 5 like dogs. What does the graph show? | The same number like each | More like cats | More like dogs | No one likes pets :: Both groups have 5.

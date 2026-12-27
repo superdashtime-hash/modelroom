@@ -1,0 +1,543 @@
+@ add-subtract-20 | Math | g1 | counters | Adding and taking away to 20 | Join groups, take some away, and learn quick ways to get the answer.
+@std CCSS 1.OA.A.1, CCSS 1.OA.C.6
+## Adding | front | {"params":{"a":3,"b":2,"view":0}}
+^ I can add by putting two groups together.
+. Orange cubes are the first group. Blue cubes are the second. Slide the numbers and watch the answer change.
+%reach Make 6 + 4. | p:a == 6 & p:b == 4 | equation | The first number is orange. ; Slide the second number to 4. | 6 and 4 make 10. One full row!
+- **Adding** means putting groups together to find how many in all.
+- The sign **+** means add. The sign **=** means "is the same as".
+- Start at the bigger number and count on. For 8 + 3 say 8, then 9, 10, 11.
+- You can swap the numbers. 3 + 8 is the same as 8 + 3.
+> What is 7 + 5? => Start at 7. Count on 5 more: 8, 9, 10, 11, 12. So 7 + 5 = **12**.
+~ add = put groups together
+~ equals = is the same as
+?n What is 6 + 3? | 9 | | 0 :: 6 + 3 = 9
+? Which is the same as 4 + 9? | 9 + 4 | 9 − 4 | 4 + 4 | 9 + 9 :: You can add in any order.
+!n What is 8 + 5? | 13 | | 0 :: 8 + 5 = 13
+!n There are 9 birds. 6 more come. How many birds now? | 15 | birds | 0 :: 9 + 6 = 15
+! What does the sign = mean? | Is the same as | Take away | Add more | Is bigger :: Both sides of = have the same value.
+## Making ten | front | {"params":{"a":8,"b":4,"view":0}}
+^ I can make a ten to add faster.
+. The first row holds ten cubes. See how some blue cubes fill the row, and the rest start a new row.
+%reach Fill exactly one row of ten with 7 orange cubes. | p:a == 7 & p:b == 3 | equation | How many empty places after 7? ; 7 and what make 10? | 7 + 3 = 10.
+- Pairs that make 10: 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5.
+- To add 8 + 5, take 2 from the 5 to make 10. Then add the 3 that is left. 10 + 3 = 13.
+- **Doubles** help too: 6 + 6 = 12, so 6 + 7 is one more, 13.
+> What is 9 + 6? => 9 needs 1 to make 10. Take 1 from 6 and 5 is left. 10 + 5 = **15**.
+~ double = a number added to itself
+~ make ten = fill up to 10 first, then add the rest
+?n 4 and what number make 10? | 6 | | 0 :: 10 − 4 = 6
+?n What is 9 + 4? | 13 | | 0 :: 9 + 4 = 13
+!n What is 8 + 7? | 15 | | 0 :: 8 + 7 = 15
+!n 7 + 7 = 14. What is 7 + 8? | 15 | | 0 :: 14 + 1 = 15
+! Which pair makes 10? | 2 and 8 | 3 and 6 | 5 and 4 | 7 and 2 :: 2 + 8 = 10.
+## Taking away | front | {"params":{"a":9,"b":3,"view":1}}
+^ I can subtract by taking away.
+. Now the second number takes cubes away. The pale cubes are gone.
+%reach Start with 12 and take away 5. | p:a == 12 & p:b == 5 | equation | Set the first number to 12. ; Set the second number to 5. | 12 take away 5 leaves 7.
+- **Subtracting** means taking some away, or finding the difference.
+- The sign **−** means take away.
+- Count back for small numbers. For 11 − 2 say 11, then 10, 9.
+- Go back to ten first: 13 − 5 is 13 − 3 = 10, then 10 − 2 = 8.
+> What is 14 − 6? => Take 4 to get to 10. Take 2 more. 10 − 2 = **8**.
+~ subtract = take away
+~ difference = how much bigger one number is than another
+?n What is 10 − 7? | 3 | | 0 :: 10 − 7 = 3
+?n What is 12 − 4? | 8 | | 0 :: 12 − 4 = 8
+!n What is 15 − 8? | 7 | | 0 :: 15 − 8 = 7
+!n You have 11 grapes and eat 3. How many are left? | 8 | grapes | 0 :: 11 − 3 = 8
+! Which sign means take away? | − | + | = | > :: The minus sign means take away.
+## Fact families | front | {"params":{"a":8,"b":3,"view":0}}
+^ I can use adding to check taking away.
+. Make 8 + 3. Then change the view to Take away and make 11 − 3. You are back at 8.
+- Three numbers can make a **fact family**: 3 + 8 = 11, 8 + 3 = 11, 11 − 3 = 8, 11 − 8 = 3.
+- Subtraction undoes addition.
+- To find a missing number, ask what is needed. 5 + ? = 9 is the same as 9 − 5.
+- "How many more" means subtract.
+> 6 + ? = 13. What number is missing? => Think 13 − 6 = **7**. Check: 6 + 7 = 13.
+~ fact family = adding and taking-away facts that use the same three numbers
+~ missing number = the part you need to find
+?n 8 + ? = 12. What is missing? | 4 | | 0 :: 12 − 8 = 4
+? Which fact belongs with 4, 5 and 9? | 9 − 5 = 4 | 9 + 4 = 13 | 5 − 4 = 1 | 9 + 5 = 14 :: It uses only 4, 5 and 9.
+!n ? + 6 = 14. What is missing? | 8 | | 0 :: 14 − 6 = 8
+!n Ana has 12 shells. Ben has 9. How many more does Ana have? | 3 | shells | 0 :: 12 − 9 = 3
+! How can you check 13 − 4 = 9? | Add 9 + 4 | Add 13 + 4 | Take 9 from 4 | Add 13 + 9 :: Adding back should give 13.
+@ first-sentences | English | g1 | page | Making sentences | Turn words into sentences that make sense and look right.
+@std CCSS L.1.1, CCSS L.1.2
+## What is a sentence?
+^ I can tell if words make a sentence.
+- A **sentence** tells a whole idea.
+- It has a **naming part**: who or what. It has a **telling part**: what they do or are.
+- "The dog runs." is a sentence. "The dog" is not. We do not know what the dog does.
+> Is "My big sister" a sentence? => No. It names someone but does not tell what she does. **"My big sister sings."** is a sentence.
+~ sentence = words that tell a whole idea
+~ naming part = who or what the sentence is about
+? Which one is a sentence? | The cat sleeps. | The cat | Sleeps on | A big cat :: It has who and what they do.
+? In "Birds fly.", what is the naming part? | Birds | fly | the dot | no part :: Birds are who the sentence is about.
+! Which one is NOT a sentence? | The red ball | Sam ran. | We eat lunch. | Frogs jump. :: It does not tell what the ball does.
+! In "Mom drives a bus.", what is the telling part? | drives a bus | Mom | Mom drives | bus Mom :: It tells what Mom does.
+! Which words finish this sentence? "The baby…" | is crying. | and the. | little. | on a. :: Now it tells a whole idea.
+## Starting and stopping
+^ I can use capital letters and end marks.
+- A sentence starts with a **capital letter**.
+- It ends with a mark. Use a **period** (.) for telling.
+- Use a **question mark** (?) for asking.
+- Use an **exclamation point** (!) for strong feeling.
+- Names, days, months and the word **I** always get a capital: Mia, Monday, May, I.
+> Fix this: where is ben => Start with a capital. Ben is a name. It asks something. **Where is Ben?**
+~ capital letter = a big letter, like A or B
+~ period = the dot that ends a telling sentence
+? Which mark ends a question? | ? | . | ! | , :: Questions ask, so they end with ?
+? Which sentence about Sam is written right? | I like Sam. | i like Sam. | I like sam. | i like sam :: I and Sam both need capitals.
+! Which sentence about Friday is written right? | We play on Friday. | we play on Friday. | We play on friday. | We play on Friday :: Capital W, capital F, and a period.
+! Which end mark fits? "Look out" | ! | ? | , | no mark :: It shows strong feeling.
+! Which word always has a capital letter? | I | dog | run | the :: The word I is always a capital.
+## Naming words and doing words
+^ I can find nouns and verbs.
+- A **noun** names a person, place, animal or thing: girl, park, fish, cup.
+- A **verb** is a doing word: jump, eat, read.
+- One dog **runs**. Two dogs **run**. With one, the verb often gets an **s**.
+- For more than one thing, add **s** to the noun: one cup, two cups.
+> Find the noun and the verb: "Lions roar." => **Lions** names an animal, so it is the noun. **Roar** is what they do, so it is the verb.
+~ noun = a word that names a person, place, animal or thing
+~ verb = a doing word
+? Which word is a noun? | tree | sing | run | jump :: A tree is a thing.
+? Which word is a verb? | swim | chair | girl | school :: Swim is something you do.
+! Which word is the verb in "The girl kicks the ball"? | kicks | girl | ball | the :: Kicks is what she does.
+! Which is right? | Two cats play. | Two cats plays. | Two cat play. | Two cat plays. :: More than one: cats play.
+! Which sentence about one person is right? | He reads. | He read a books. | He reading. | He reades. :: One person: he reads.
+## Longer sentences
+^ I can join ideas and add describing words.
+- **Describing words** tell more: a **red** hat, a **soft** bed.
+- **And** joins two things: I have a cat **and** a dog.
+- **But** shows a difference: I like milk **but** not tea.
+- **Because** tells why: I am wet **because** it rained.
+> Make this longer: "The dog barks." => Add a describing word and a reason: **"The little dog barks because he is hungry."**
+~ describing word = a word that tells what something is like
+~ because = a word that tells why
+? Which is a describing word? | tiny | jump | book | and :: Tiny tells what something is like.
+? Pick the best word: "I wear a coat ___ it is cold." | because | but | or | so that :: Because tells why.
+! Pick the best word: "I like apples ___ I do not like pears." | but | because | and so | if :: But shows a difference.
+! Which sentence has a describing word? | I see a tall tree. | I see a tree. | Trees grow. | We sit. :: Tall tells about the tree.
+! Pick the best word: "Pat has a bike ___ a scooter." | and | but | because | if :: And joins two things.
+@ place-value-1000 | Math | g2 | place-value | Numbers to 1,000 | Build numbers from hundreds, tens and ones, then compare them.
+@std CCSS 2.NBT.A.1, CCSS 2.NBT.A.4
+## Hundreds, tens and ones | front | {"params":{"n":124}}
+^ I can say what each digit in a number is worth.
+. A flat square is 100. A stick is 10. A small cube is 1. Slide the number and watch the pieces change.
+%reach Build the number with 3 hundreds, 5 tens and 2 ones. | p:n == 352 | words | Hundreds come first. ; Write 3, then 5, then 2. | 3 hundreds, 5 tens and 2 ones make 352.
+- We build numbers from **hundreds**, **tens** and **ones**.
+- 10 ones make 1 ten. 10 tens make 1 hundred. 10 hundreds make 1 thousand.
+- The place of a **digit** tells its value. In 462, the 4 means 400, the 6 means 60 and the 2 means 2.
+- A **0** holds an empty place. 305 has no tens.
+> What is the value of the 7 in 274? => It is in the tens place. 7 tens = **70**.
+~ digit = one of the symbols 0 to 9
+~ place value = what a digit is worth because of where it is
+?n What is the value of the 5 in 538? | 500 | | 0 :: 5 × 100 = 500
+? How many tens are in 806? | 0 | 8 | 6 | 80 :: The middle digit is 0 (in the tens place).
+!n What number is 6 hundreds, 0 tens and 9 ones? | 609 | | 0 :: 600 + 9 = 609
+!n What is the value of the 4 in 941? | 40 | | 0 :: 4 × 10 = 40
+! 10 tens are the same as… | 1 hundred | 1 ten | 1 thousand | 10 ones :: Ten sticks make one flat.
+## Reading and writing numbers | front | {"params":{"n":248}}
+^ I can write a number in three ways.
+. Read the number out loud as you slide. Say the hundreds first.
+- **Digits**: 248.
+- **Words**: two hundred forty-eight.
+- **Expanded form**: 200 + 40 + 8.
+- Careful: four hundred six is 406, not 46 or 4006.
+> Write 517 in expanded form. => 5 hundreds, 1 ten, 7 ones. **500 + 10 + 7**.
+~ expanded form = a number written as hundreds + tens + ones
+~ word form = a number written in words
+?n Write in digits: three hundred twenty. | 320 | | 0 :: 300 + 20 = 320
+? Which is 700 + 5? | 705 | 75 | 750 | 7005 :: No tens, so a zero goes in the middle.
+!n Write in digits: nine hundred fourteen. | 914 | | 0 :: 900 + 14 = 914
+!n What number is 800 + 30 + 6? | 836 | | 0 :: 800 + 30 + 6 = 836
+! Which is 260 in words? | Two hundred sixty | Twenty-six | Two hundred six | Two thousand sixty :: 2 hundreds and 6 tens.
+## Counting by 5s, 10s and 100s | front | {"params":{"n":170}}
+^ I can skip-count and find 10 or 100 more or less.
+. Start at 170. Add one stick at a time: 180, 190, then 200. Ten sticks turned into a flat.
+%reach Make the number that is 100 more than 170. | p:n == 270 | words | Only the hundreds change. ; Add one flat. | 270 is 100 more than 170.
+- **10 more** changes the tens. 10 more than 342 is 352.
+- **100 more** changes the hundreds. 100 more than 342 is 442.
+- Crossing a hundred: 10 more than 295 is 305.
+- Counting by 5s ends in 0 or 5: 85, 90, 95, 100, 105.
+> What is 10 less than 403? => 403 is 40 tens and 3 ones. Take one ten away: 39 tens and 3 ones = **393**.
+~ skip-count = count by a number bigger than 1
+~ ten more = add one ten
+?n What is 10 more than 458? | 468 | | 0 :: 458 + 10 = 468
+?n What comes next: 235, 240, 245, …? | 250 | | 0 :: 245 + 5 = 250
+!n What is 100 less than 731? | 631 | | 0 :: 731 − 100 = 631
+!n What is 10 more than 596? | 606 | | 0 :: 596 + 10 = 606
+! Which list counts by 100s? | 150, 250, 350 | 150, 160, 170 | 150, 155, 160 | 150, 151, 152 :: Only the hundreds digit changes.
+## Comparing numbers | front | {"params":{"n":365}}
+^ I can use > , < and = with three-digit numbers.
+. Build 365, then 356. Which one has more sticks?
+- Look at the **hundreds** first. The bigger hundreds digit wins.
+- If they are the same, look at the **tens**, then the **ones**.
+- **>** means greater than. **<** means less than. The open side faces the bigger number.
+> Compare 429 and 492. => Hundreds are the same, 4. Tens: 2 is less than 9. So **429 < 492**.
+~ greater than = bigger, written >
+~ less than = smaller, written <
+? Which is true? | 512 > 498 | 498 > 512 | 512 < 498 | 512 = 498 :: 5 hundreds is more than 4 hundreds.
+? Which number is the smallest? | 307 | 370 | 703 | 730 :: 3 hundreds and 0 tens is least.
+! Which sign goes here? 640 ___ 604 | > | < | = | + :: Same hundreds, but 4 tens is more than 0 tens.
+! Which list goes from smallest to biggest? | 189, 198, 819 | 198, 189, 819 | 819, 198, 189 | 189, 819, 198 :: Check hundreds, then tens.
+!n What is the biggest number you can make with 2, 9 and 5? | 952 | | 0 :: 900 + 50 + 2 = 952
+@ habitats | Science | g2 | page | Animals, plants and habitats | See how living things fit the places they live and depend on each other.
+@std NGSS 2-LS4-1, NGSS 2-LS2-2
+## What is a habitat?
+^ I can say what living things get from their habitat.
+- A **habitat** is the place where a plant or animal lives.
+- It gives **food, water, air, shelter and space**.
+- A pond is a habitat. So is a forest, a desert, or even one old log.
+- Different habitats have different living things.
+> A frog lives by a pond. How does the pond help it? => The frog gets **water**, eats **insects** there, and hides in the plants for **shelter**.
+~ habitat = the place where a living thing lives
+~ shelter = a safe place to rest or hide
+? What does a habitat give an animal? | Food, water and shelter | Toys and games | Only water | Only a name :: Living things need all of these.
+? Which is a habitat for a fish? | A pond | A tree top | A sand dune | A cave with no water :: Fish need water to breathe and move.
+! Which is NOT something animals need from a habitat? | Money | Water | Air | Food :: Animals need food, water, air, shelter and space.
+! A log on the forest floor has beetles and moss. The log is… | a small habitat | not alive, so not a habitat | an animal | a food only for people :: Even a small place can be a home.
+! Why does a bird build a nest? | For shelter for its eggs | To find water | To make air | To grow plants :: A nest keeps eggs safe and warm.
+## Hot, cold, wet and dry
+^ I can match living things to their habitats.
+- **Deserts** are dry. A cactus stores water in its thick stem.
+- **Rain forests** are warm and wet. They have more kinds of living things than anywhere else on land.
+- **Polar lands** are very cold. Polar bears have thick fur and fat.
+- **Oceans** are salty water. Fish have gills and fins.
+- **Grasslands** have grass and few trees. Fast runners like zebras live there.
+> Why would a polar bear not do well in a desert? => Its thick fur and fat keep heat in. It would get **too hot**, and there is little water.
+~ desert = a very dry place
+~ rain forest = a warm forest with lots of rain
+? What helps a cactus live in a dry place? | It stores water | It has fur | It has big thin leaves | It can swim :: Its stem holds water for a long time.
+? Which place has the most kinds of living things on land? | A rain forest | A desert | A polar land | A parking lot :: It is warm and wet all year.
+! What helps a polar bear stay warm? | Thick fur and fat | Gills | A long neck | Bright feathers :: They keep the heat in.
+! Which animal fits a grassland best? | A zebra | A shark | A polar bear | A starfish :: Zebras eat grass and run fast.
+! What do gills help a fish do? | Breathe in water | Run | See in the dark | Keep dry :: Gills take oxygen from water.
+## Plants need helpers
+^ I can explain how animals help plants.
+- Plants need **sunlight and water** to grow.
+- Bees, butterflies and bats move **pollen** from flower to flower. This is **pollination**. Then the plant can make seeds.
+- Animals also move **seeds**. Some seeds stick to fur. Some are eaten in fruit and dropped far away.
+- Wind and water move pollen and seeds too.
+> A bee visits a flower for nectar. How does the flower get help? => Pollen sticks to the bee and **rubs off on the next flower**, so that flower can make seeds.
+~ pollen = a yellow powder made by flowers
+~ pollination = moving pollen from flower to flower so seeds can form
+? What do bees carry between flowers? | Pollen | Seeds | Leaves | Water :: It sticks to their fuzzy bodies.
+? How can a dog help a plant? | Seeds stick to its fur | It makes sunlight | It waters roots | It grows leaves :: The seeds fall off in a new place.
+! What must happen before most flowers can make seeds? | Pollination | Snow | Eating | Digging :: Pollen has to move first.
+! Two plants are the same, but one is kept in the dark. What will happen? | The one in the dark will not grow well | It will grow faster | Nothing changes | It will turn into a flower :: Plants need light.
+! A bird eats a berry and flies away. How does this help the plant? | The seeds travel to a new place | The bird makes pollen | The plant gets warmer | The berry grows back :: Seeds drop far from the parent plant.
+## When habitats change
+^ I can say what happens when a habitat changes.
+- Habitats can change because of **fire, floods, dry weather or people**.
+- Some living things **move** away, some **adjust**, and some **die**.
+- Beavers build dams. This turns a stream into a pond. It is bad for some animals and good for others.
+- People can help by planting trees, picking up trash and keeping some land wild.
+> A pond dries up. What could happen to the ducks? => They may **fly to another pond** to find food and water. Fish cannot leave, so they may die.
+~ change = become different
+~ protect = keep safe
+? What might animals do if their food runs out? | Move to a new place | Stop needing food | Turn into plants | Sleep forever :: They need food to live.
+? What is one way people help habitats? | Planting trees | Dropping trash | Filling in ponds | Cutting all the grass :: Trees give food and shelter.
+! A beaver dam floods a field. Who might like the new pond? | Ducks | Field mice | Rabbits | Ants :: Ducks live on water.
+! Why is a fire hard on a forest animal? | It loses food and shelter | It gets more space to hide | It gets more water | Nothing changes :: Plants for food and hiding burn.
+! Which change is caused by people? | Building a road | A storm | An earthquake | A dry summer :: People build roads.
+@ multiplication-division | Math | g3 | counters | Multiplying and dividing | See multiplication as rows, learn the facts, and undo them with division.
+@std CCSS 3.OA.A.1, CCSS 3.OA.B.5, CCSS 3.OA.C.7
+## Equal groups | front | {"params":{"a":3,"b":4,"view":2}}
+^ I can use rows and equal groups to multiply.
+. Each row has the same number of cubes. The first number is how many rows. The second is how many in each row.
+%reach Make 5 rows of 6. | p:a == 5 & p:b == 6 | equation | Rows come first. ; Then set how many are in each row. | 5 rows of 6 is 30 cubes.
+- **Multiplying** counts equal groups. 3 × 4 means 3 groups of 4.
+- 3 × 4 = 4 + 4 + 4 = 12.
+- Rows and columns make an **array**.
+- The answer is the **product**. The numbers you multiply are **factors**.
+> There are 6 bags with 3 apples in each. How many apples? => 6 groups of 3: 6 × 3 = **18 apples**.
+~ factor = a number you multiply
+~ product = the answer when you multiply
+?n What is 4 × 5? | 20 | | 0 :: 4 × 5 = 20
+? Which is the same as 3 × 7? | 7 + 7 + 7 | 3 + 7 | 7 + 7 | 3 + 3 + 3 :: Three groups of seven.
+!n 8 spiders have 8 legs each. How many legs? | 64 | legs | 0 :: 8 × 8 = 64
+!n What is 7 × 6? | 42 | | 0 :: 7 × 6 = 42
+! In 4 × 9 = 36, what is 36? | The product | A factor | The sum | The remainder :: The answer to a multiplication is the product.
+## Rules that help | front | {"params":{"a":3,"b":8,"view":2}}
+^ I can use properties to work out facts I do not know.
+. Make 3 rows of 8. Now swap: 8 rows of 3. The shape turns, but the number of cubes stays the same.
+- **Order does not matter**: 3 × 8 = 8 × 3.
+- Anything times **1** stays the same. Anything times **0** is 0.
+- **Break a factor apart**: 7 × 8 = 5 × 8 + 2 × 8 = 40 + 16 = 56.
+- Group in any way: 2 × 3 × 5 = 2 × 5 × 3 = 30.
+> Work out 6 × 7 from 5 × 7. => 5 × 7 = 35. One more 7 makes 35 + 7 = **42**.
+~ commutative = the order can change and the answer stays the same
+~ distributive = you can break a factor into parts and add the products
+?n What is 9 × 0? | 0 | | 0 :: 9 × 0 = 0
+?n 5 × 6 = 30. What is 6 × 6? | 36 | | 0 :: 30 + 6 = 36
+!n What is 4 × 7, using 2 × 7 = 14? | 28 | | 0 :: 14 + 14 = 28
+! Which equals 8 × 6? | 5 × 6 + 3 × 6 | 5 × 6 + 3 | 8 + 6 | 4 × 6 + 2 × 6 :: 8 is 5 + 3, and each part is times 6.
+!n What is 2 × 9 × 5? | 90 | | 0 :: 2 × 5 × 9 = 90
+## Dividing | front | {"params":{"a":4,"b":6,"view":2}}
+^ I can divide by sharing or by making groups.
+. 24 cubes sit in 4 rows. So 24 shared into 4 rows gives 6 in each.
+%reach Show 35 cubes in 5 equal rows. | p:a == 5 & p:b == 7 | equation | Five rows first. ; 5 times what is 35? | 35 ÷ 5 = 7, because 5 × 7 = 35.
+- **Dividing** splits a number into equal groups. 24 ÷ 4 = 6.
+- It can ask "how many in each group?" or "how many groups?"
+- Division undoes multiplication. If 4 × 6 = 24, then 24 ÷ 4 = 6 and 24 ÷ 6 = 4.
+- You cannot divide by 0.
+> 28 children make teams of 7. How many teams? => 7 × ? = 28. 7 × 4 = 28, so there are **4 teams**.
+~ divide = split into equal groups
+~ quotient = the answer when you divide
+?n What is 18 ÷ 3? | 6 | | 0 :: 18 ÷ 3 = 6
+? Which fact helps with 45 ÷ 9? | 9 × 5 = 45 | 45 + 9 = 54 | 45 − 9 = 36 | 9 + 5 = 14 :: Think: 9 times what is 45?
+!n What is 56 ÷ 8? | 7 | | 0 :: 56 ÷ 8 = 7
+!n 36 cards are shared by 4 friends. How many does each get? | 9 | cards | 0 :: 36 ÷ 4 = 9
+!n ? × 6 = 54. What is missing? | 9 | | 0 :: 54 ÷ 6 = 9
+## Word problems
+^ I can choose to multiply or divide, and solve two-step problems.
+- Know the **groups** and the **size of each group**? Multiply to find the total.
+- Know the **total**? Divide to find the groups or the size.
+- For two steps, write one step at a time.
+- Check: does the answer make sense?
+> Pens come in packs of 8. Lea buys 3 packs and gives away 5 pens. How many are left? => 3 × 8 = 24 pens. 24 − 5 = **19 pens**.
+~ total = how many in all
+~ two-step problem = a problem that needs two calculations
+?n Tickets cost $6 each. How much do 7 tickets cost? | 42 | dollars | 0 :: 7 × 6 = 42
+? 30 chairs go in 5 equal rows. Which finds the chairs in each row? | 30 ÷ 5 | 30 × 5 | 30 − 5 | 30 + 5 :: You know the total, so divide.
+!n A box holds 9 eggs. How many boxes hold 72 eggs? | 8 | boxes | 0 :: 72 ÷ 9 = 8
+!n Sam buys 4 packs of 6 stickers and finds 3 more. How many stickers? | 27 | stickers | 0 :: 4 × 6 + 3 = 27
+!n 20 cookies: 2 are broken. The rest go on 3 plates equally. How many on each plate? | 6 | cookies | 0 :: (20 − 2) ÷ 3 = 6
+@ parts-of-speech | English | g3 | page | Parts of speech | Learn the job each kind of word does in a sentence.
+@std CCSS L.3.1
+## Nouns and pronouns
+^ I can find nouns and use the right pronoun.
+- A **noun** names a person, place, thing or idea. **Proper nouns** get capitals: Texas, Maria.
+- Ideas are nouns too: **bravery, childhood**. These are **abstract nouns**.
+- Plurals: add -s; add -es after s, x, ch, sh; change y to ies (baby, babies). Some change completely: child, children; mouse, mice.
+- A **pronoun** stands in for a noun: he, she, it, they, him, us.
+> Replace the noun: "Maya lost Maya's hat, so Maya looked for the hat." => **"Maya lost her hat, so she looked for it."**
+~ abstract noun = a noun for an idea or feeling you cannot touch
+~ pronoun = a word that takes the place of a noun
+? Which is an abstract noun? | kindness | kitchen | teacher | pencil :: You cannot touch kindness.
+? What is the plural of "berry"? | berries | berrys | berryes | berris :: Change y to i and add -es.
+! Which word is a pronoun? "They found a shell on the beach." | They | found | shell | beach :: They stands for some people.
+! What is the plural of "fox"? | foxes | foxs | foxies | foxen :: Add -es after x.
+! Which pronoun fits? "The boys lost ___ ball." | their | his | they | them :: More than one boy owns the ball.
+## Verbs and tenses
+^ I can use past, present and future verbs.
+- **Action verbs** show doing. **Linking verbs** like *is, are, was* join the subject to a describing word.
+- **Past**: walked. **Present**: walk or walks. **Future**: will walk.
+- **Irregular verbs** change: go, went; see, saw; bring, brought.
+- Keep the same tense unless the time changes.
+> Put in the past: "She runs home and eats soup." => run → ran, eat → ate. **"She ran home and ate soup."**
+~ tense = whether a verb is past, present or future
+~ irregular verb = a verb that does not just add -ed in the past
+? What is the past tense of "bring"? | brought | bringed | brang | bringing :: It is irregular.
+? Which sentence is in the future? | He will swim. | He swims. | He swam. | He is wet. :: "Will" shows the future.
+! Which verb is a linking verb? | is | jump | carry | shout :: It links the subject to a description.
+! Pick the right verb: "Yesterday we ___ a whale." | saw | see | seen | seed :: Yesterday needs the past: saw.
+! Which sentence keeps one tense? | He opened the door and smiled. | He opened the door and smiles. | He opens the door and smiled. | He will open the door and smiled. :: Both verbs are past.
+## Adjectives and adverbs
+^ I can tell which word an adjective or adverb describes.
+- An **adjective** describes a noun: a **cold** wind, **three** cats.
+- An **adverb** describes a verb. It tells how, when or where: ran **quickly**, left **early**.
+- Many adverbs end in **-ly**, but not all: fast, soon, here.
+- Comparing two: **-er** or *more*. Comparing three or more: **-est** or *most*.
+> "The tired hiker slowly climbed." Which is the adjective and which the adverb? => **Tired** describes the hiker (noun), so it is an adjective. **Slowly** tells how the hiker climbed (verb), so it is an adverb.
+~ adjective = a word that describes a noun
+~ adverb = a word that tells how, when or where something is done
+? Which word is an adverb? "The choir sang loudly." | loudly | choir | sang | The :: It tells how they sang.
+? Pick the right word: "This is the ___ of the three hills." | tallest | taller | tall | more tall :: Three things need -est.
+! In "a brave young knight", which words are adjectives? | brave and young | knight only | a and knight | brave only :: Both describe the knight.
+! Which is right? | She sings beautifully. | She sings beautiful. | She beautiful sings. | She sings beauty. :: An adverb describes the verb.
+! Pick the right word: "A cheetah is ___ than a dog." | faster | fastest | more fast | most fast :: Two things are compared.
+## Joining words
+^ I can use conjunctions and prepositions.
+- **Coordinating conjunctions** join equal parts: *for, and, nor, but, or, yet, so* (FANBOYS).
+- **Subordinating conjunctions** start a part that needs the rest: *because, when, if, although*.
+- To join two full sentences with *and, but, so*, put a **comma** before the joining word.
+- **Prepositions** show place or time: *under, between, after, during*.
+> Join: "It rained. We stayed inside." => One caused the other: **"It rained, so we stayed inside."**
+~ conjunction = a word that joins words or ideas
+~ preposition = a word that shows where or when
+? Which word is a conjunction? | because | quickly | table | under :: It joins a reason to a sentence.
+? Which word is a preposition? "The cat hid under the bed." | under | cat | hid | bed :: It shows where.
+! Which is written right? | I was tired, but I kept going. | I was tired but, I kept going. | I was tired, but, I kept going. | I was tired I kept going. :: The comma goes before "but".
+! Pick the best word: "___ it was late, we finished the game." | Although | So | Or | Under :: It shows a surprise: late, yet finished.
+! Pick the best word: "We ate lunch ___ the movie." | before | because | and | but :: It shows time.
+@ multi-digit-operations | Math | g4 | place-value | Multi-digit multiplying and dividing | Multiply and divide big numbers by breaking them into places.
+@std CCSS 4.NBT.B.5, CCSS 4.NBT.B.6, CCSS 4.OA.A.3
+## Multiplying by one digit | front | {"params":{"n":234}}
+^ I can multiply a big number by a one-digit number.
+. Build 234. If you made 3 copies, you would have 6 flats, 9 sticks and 12 cubes. Twelve cubes trade for 1 stick and 2 cubes.
+%reach Show 3 × 234. | p:n == 702 | words | Find 3 × 200, 3 × 30 and 3 × 4. ; Add 600 + 90 + 12. | 600 + 90 + 12 = 702.
+- Break the number into places: 234 = 200 + 30 + 4.
+- Multiply each part, then add the **partial products**.
+- The short way does the same, starting with the ones and carrying tens.
+- Zeros: 6 × 400 is 6 × 4 with two zeros, 2,400.
+> 47 × 6 => 40 × 6 = 240. 7 × 6 = 42. 240 + 42 = **282**.
+~ partial product = the answer for one part of a multiplication
+~ carry = move a full ten to the next place
+?n What is 53 × 4? | 212 | | 0 :: 50 × 4 + 3 × 4 = 212
+?n What is 7 × 300? | 2100 | | 0 :: 7 × 300 = 2100
+!n What is 128 × 7? | 896 | | 0 :: 128 × 7 = 896
+!n What is 1,205 × 3? | 3615 | | 0 :: 1205 × 3 = 3615
+! Which shows 68 × 5 broken into parts? | 60 × 5 + 8 × 5 | 60 × 5 + 8 | 6 × 5 + 8 × 5 | 60 + 8 × 5 :: Each part must be multiplied by 5.
+## Multiplying two digits by two digits
+^ I can multiply two two-digit numbers.
+- Use an **area model**: split both numbers. 23 × 14 = (20 + 3) × (10 + 4).
+- That gives four parts: 200 + 80 + 30 + 12 = 322.
+- In columns: multiply by the ones, then by the tens. The tens row starts with a **0**.
+- **Estimate** to check: 23 × 14 is near 20 × 15 = 300.
+> 36 × 25 => 36 × 5 = 180. 36 × 20 = 720. 180 + 720 = **900**. Estimate: 40 × 25 = 1,000, so 900 is sensible.
+~ area model = a rectangle split into parts to multiply
+~ estimate = a sensible, quick, close answer
+?n What is 21 × 13? | 273 | | 0 :: 21 × 13 = 273
+? Why does the second row in column multiplication start with 0? | You are multiplying by tens | To make it longer | The ones are always 0 | It is a mistake :: 14 is 10 + 4, and the 1 means 10.
+!n What is 45 × 32? | 1440 | | 0 :: 45 × 32 = 1440
+!n A hall has 24 rows of 18 seats. How many seats? | 432 | seats | 0 :: 24 × 18 = 432
+! Which is the best estimate for 58 × 41? | 2,400 | 240 | 24,000 | 1,000 :: 60 × 40 = 2,400.
+## Dividing with remainders
+^ I can divide and explain what is left over.
+- Long division repeats: **divide, multiply, subtract, bring down**.
+- What is left is the **remainder**. It is always smaller than the number you divide by.
+- Check: quotient × divisor + remainder = the starting number.
+- Think about what the remainder means. 25 people in cars of 4 need 7 cars, not 6.
+> 137 ÷ 5 => 13 tens ÷ 5 = 2 tens, 3 tens left. 37 ones ÷ 5 = 7, 2 left. **27 remainder 2**. Check: 27 × 5 + 2 = 137.
+~ remainder = the amount left over after dividing
+~ divisor = the number you divide by
+?n What is 96 ÷ 4? | 24 | | 0 :: 96 ÷ 4 = 24
+?n What is the remainder of 50 ÷ 7? | 1 | | 0 :: 50 − 7 × 7 = 1
+!n What is 852 ÷ 6? | 142 | | 0 :: 852 ÷ 6 = 142
+!n 75 people ride in vans of 8. How many vans are needed? | 10 | vans | 0 :: (75 + 5) ÷ 8 = 10. Nine vans hold only 72, so a tenth is needed.
+! Which remainder is impossible when you divide by 6? | 6 | 5 | 1 | 0 :: The remainder must be less than the divisor.
+## Multi-step problems
+^ I can solve problems with several steps and a letter for the unknown.
+- Read twice. What do you know? What do you need?
+- Use a **letter** for the unknown: 4 × 15 + n = 100.
+- "Times as many" means multiply. "How many more" means subtract.
+- Estimate at the end to check.
+> A school buys 12 boxes of 24 pencils and gives out 200. How many are left? => 12 × 24 = 288. 288 − 200 = **88 pencils**.
+~ unknown = the number you are trying to find
+~ equation = a number sentence with an equals sign
+?n A book costs $9. A game costs 4 times as much. How much is the game? | 36 | dollars | 0 :: 9 × 4 = 36
+?n 5 × 16 + n = 100. What is n? | 20 | | 0 :: 100 − 5 × 16 = 20
+!n 3 crates hold 48 oranges each. They are packed into bags of 6. How many bags? | 24 | bags | 0 :: 3 × 48 ÷ 6 = 24
+!n Tia runs 15 km a week for 8 weeks. Her goal is 150 km. How many km to go? | 30 | km | 0 :: 150 − 15 × 8 = 30
+! A tree is 5 times as tall as a 3 m bush. Which finds its height? | 5 × 3 | 5 + 3 | 5 − 3 | 5 ÷ 3 :: "Times as tall" means multiply.
+@ decimals | Math | g5 | place-value | Decimals | Read, compare, add, multiply and divide decimals.
+@std CCSS 5.NBT.A.3, CCSS 5.NBT.B.7
+## Decimal places
+^ I can read and write decimals to thousandths.
+- Each place to the right is worth **ten times less**: ones, tenths, hundredths, thousandths.
+- 0.1 = 1/10. 0.01 = 1/100. 0.001 = 1/1000.
+- 3.275 = 3 + 2/10 + 7/100 + 5/1000. Read it "three and two hundred seventy-five thousandths".
+- Zeros at the end do not change the value: 0.5 = 0.50.
+> What is the 6 worth in 4.062? => It is in the hundredths place: **6/100 = 0.06**.
+~ tenth = one of ten equal parts
+~ hundredth = one of a hundred equal parts
+?n Write 7 tenths and 4 hundredths as a decimal. | 0.74 | | 0 :: 7 ÷ 10 + 4 ÷ 100 = 0.74
+? Which equals 0.3? | 0.30 | 0.03 | 3.0 | 0.003 :: A zero at the end does not change the value.
+!n Write 9/1000 as a decimal. | 0.009 | | 0 :: 9 ÷ 1000 = 0.009
+! In 12.387, which digit is in the hundredths place? | 8 | 3 | 7 | 2 :: Tenths 3, hundredths 8, thousandths 7.
+! The 4 in 0.4 is worth how many times the 4 in 0.04? | 10 times | 100 times | 4 times | the same :: One place to the left is ten times more.
+## Comparing and rounding
+^ I can compare and round decimals.
+- Compare from the left, place by place. **More digits does not mean bigger**: 0.6 > 0.58.
+- Write zeros to line them up: 0.60 and 0.58.
+- To round, look at the next digit. 5 or more, round up.
+- 3.476 rounds to 3.48 (hundredths), 3.5 (tenths) and 3 (whole).
+> Order 0.45, 0.405, 0.5. => Write 0.450, 0.405, 0.500. Smallest first: **0.405, 0.45, 0.5**.
+~ round = change to a close number that is easier to use
+~ place = where a digit sits in a number
+? Which is greatest? | 0.7 | 0.65 | 0.099 | 0.619 :: 7 tenths beats 6 tenths.
+?n Round 5.283 to the nearest tenth. | 5.3 | | 0 :: 53 ÷ 10 = 5.3
+! Which is true? | 2.09 < 2.1 | 2.09 > 2.1 | 2.09 = 2.9 | 2.1 < 2.01 :: 2.09 < 2.10.
+!n Round 0.8461 to the nearest hundredth. | 0.85 | | 0 :: 85 ÷ 100 = 0.85
+! Which number is between 1.2 and 1.3? | 1.25 | 1.32 | 1.02 | 1.35 :: 1.20, 1.25, 1.30.
+## Adding and subtracting
+^ I can add and subtract decimals.
+- **Line up the decimal points**, so tenths go under tenths.
+- Fill empty places with zeros: 5 − 1.37 is 5.00 − 1.37.
+- Then add or subtract as with whole numbers.
+- Estimate first: 4.8 + 3.15 is about 8.
+> 6.4 + 2.875 => 6.400 + 2.875 = **9.275**.
+~ align = line up
+~ regroup = trade one from a place for ten of the next
+?n What is 3.6 + 1.47? | 5.07 | | 0 :: 3.6 + 1.47 = 5.07
+?n What is 8 − 2.35? | 5.65 | | 0 :: 8 − 2.35 = 5.65
+!n What is 12.05 + 0.968? | 13.018 | | 0 :: 12.05 + 0.968 = 13.018
+!n You pay $20 for a $13.45 book. How much change do you get? | 6.55 | dollars | 0 :: 20 − 13.45 = 6.55
+! Ed says 0.5 + 0.12 = 0.17. What went wrong? | He did not line up the places | He should have subtracted | He forgot to round | Nothing, it is right :: 0.50 + 0.12 = 0.62.
+## Multiplying and dividing
+^ I can multiply and divide with decimals.
+- × 10, 100, 1000 moves digits **left** 1, 2, 3 places. ÷ moves them **right**.
+- To multiply, ignore the points, then put back as many decimal places as the factors have **together**.
+- 0.3 × 0.4: 3 × 4 = 12, two places, 0.12.
+- To divide by a decimal, make the divisor whole: 4.8 ÷ 0.6 = 48 ÷ 6 = 8.
+> 2.5 × 1.2 => 25 × 12 = 300. Two decimal places: 3.00 = **3**.
+~ decimal places = digits after the decimal point
+~ power of ten = 10, 100, 1000 and so on
+?n What is 0.7 × 6? | 4.2 | | 0 :: 0.7 × 6 = 4.2
+?n What is 3.45 × 100? | 345 | | 0 :: 3.45 × 100 = 345
+!n What is 1.5 × 0.4? | 0.6 | | 0 :: 1.5 × 0.4 = 0.6
+!n What is 7.2 ÷ 0.9? | 8 | | 0 :: 72 ÷ 9 = 8
+!n A 6 m rope is cut into 0.75 m pieces. How many pieces? | 8 | pieces | 0 :: 600 ÷ 75 = 8
+@ ecosystems-food-webs | Science | g5 | page | Ecosystems and food webs | Follow energy and matter through living things and back again.
+@std NGSS 5-PS3-1, NGSS 5-LS1-1, NGSS 5-LS2-1
+## Energy from the Sun
+^ I can explain how plants get energy and materials.
+- Almost all energy in food **started in the Sun**.
+- Plants use sunlight, **water** and **carbon dioxide** to make sugar. This is **photosynthesis**. They give off oxygen.
+- Most of the material in a plant comes from **air and water**, not soil.
+- Soil gives small amounts of **minerals** and holds the roots.
+> A willow gained 75 kg in a pot, but the soil lost only about 60 g. Where did the mass come from? => From **water and carbon dioxide**. This was a real experiment by van Helmont.
+~ photosynthesis = how plants use sunlight to make sugar from water and carbon dioxide
+~ carbon dioxide = a gas in the air that plants take in
+? Where does most of a tree's material come from? | Air and water | Soil | Sunlight turned into wood | Other plants :: Sunlight gives energy, not material.
+? What gas do plants give off when they make sugar? | Oxygen | Carbon dioxide | Nitrogen | Steam :: Animals need that oxygen.
+! Which three things does a plant need for photosynthesis? | Light, water, carbon dioxide | Soil, oxygen, heat | Sugar, water, oxygen | Light, soil, sugar :: These make sugar and oxygen.
+! You eat a hamburger. Where did its energy first come from? | The Sun | The cow | The soil | The grill :: Sun → grass → cow → you.
+! A plant grows in water with minerals and no soil. Is this possible? | Yes, if it has light and air | No, plants eat soil | Only at night | Only for trees :: Soil is not the plant's food.
+## Producers, consumers, decomposers
+^ I can sort living things by how they get food.
+- **Producers** make their own food: plants, algae.
+- **Consumers** eat other living things. **Herbivores** eat plants, **carnivores** eat animals, **omnivores** eat both.
+- **Decomposers**, such as fungi and bacteria, break down dead things and waste. They return minerals to the soil.
+- Without decomposers, dead matter would pile up and minerals would run out.
+> Sort: grass, hawk, mushroom, rabbit. => Producer: **grass**. Herbivore: **rabbit**. Carnivore: **hawk**. Decomposer: **mushroom**.
+~ producer = a living thing that makes its own food
+~ decomposer = a living thing that breaks down dead matter
+? Which is a decomposer? | A fungus | A wolf | A daisy | A deer :: Fungi break down dead matter.
+? A bear eats berries and fish. It is… | an omnivore | a herbivore | a producer | a decomposer :: It eats plants and animals.
+! What do decomposers give back to plants? | Minerals | Sunlight | Oxygen only | Seeds :: Plants take minerals up through roots.
+! Which is a producer? | Algae | A shrimp | A mushroom | A gull :: Algae make sugar from light.
+! What would happen with no decomposers? | Dead matter would pile up | Plants would grow faster | The Sun would dim | Animals would make food :: Nothing would recycle the materials.
+## Food chains and webs
+^ I can read a food web and predict changes.
+- A **food chain** shows one path: grass → grasshopper → frog → snake.
+- The **arrow points to the eater**. It shows where energy goes.
+- A **food web** joins many chains.
+- If one living thing disappears, others change. Fewer frogs can mean more grasshoppers and less grass.
+- Only about **a tenth** of the energy passes to the next level. The rest is used or lost as heat.
+> In grass → mouse → owl, what happens to the mice if owls disappear? => Fewer mice are eaten, so **mice increase**, and then grass may decrease.
+~ food web = many food chains joined together
+~ predator = an animal that hunts others
+? What does the arrow in a food chain show? | Where the energy goes | Who is bigger | Who hunts | The way animals walk :: From the eaten to the eater.
+? Seeds → mouse → hawk. What eats the mouse? | The hawk | The seeds | Nothing | Another mouse :: The arrow points to the eater.
+! In algae → shrimp → fish → seal, the fish all die. What happens first to the shrimp? | They increase | They decrease | Nothing | They turn to algae :: Fewer fish eat them.
+! Why are there fewer hawks than mice? | Less energy reaches the top | Hawks are faster | Mice are smarter | Hawks eat grass :: Energy is lost at each step.
+!n Plants hold 5,000 units of energy. About a tenth passes on. How much do plant eaters get? | 500 | units | 0 :: 5000 ÷ 10 = 500
+## Balance and change
+^ I can describe a healthy ecosystem and what can harm it.
+- An **ecosystem** is all the living and nonliving things in a place, acting together.
+- A healthy ecosystem has **many kinds** of living things.
+- An **invasive species** is brought from elsewhere and spreads. It may have no predators.
+- Pollution, building and climate change also cause harm.
+- Matter **cycles** round and round. Energy flows **one way** and must keep coming from the Sun.
+> A new fish with no predators enters a lake. What may happen? => It **multiplies** and eats the food of native fish, so **native fish decline**.
+~ ecosystem = living and nonliving things acting together in a place
+~ invasive species = a living thing from elsewhere that spreads and causes harm
+? Which is a nonliving part of an ecosystem? | Water | Moss | A beetle | Bacteria :: Air, water, soil and light are not alive.
+? Why do invasive species spread fast? | They often have no predators | They are always large | They make sunlight | They do not eat :: Nothing keeps their numbers down.
+! Which ecosystem is likely to recover best from a disease that kills one plant? | One with many kinds of plants | One with a single plant | One with no animals | One with no water :: Others can take its place.
+! How is energy different from matter in an ecosystem? | Energy flows through; matter cycles | Matter flows out; energy cycles | Both cycle | Neither moves :: New energy must come from the Sun.
+! What happens to the carbon in a fallen leaf? | Decomposers return it to the air and soil | It disappears | It turns into sunlight | It stays forever :: Matter is reused.

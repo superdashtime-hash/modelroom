@@ -1,0 +1,593 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "states-of-matter",
+ "title": "Solids, liquids and gases",
+ "subject": "Science",
+ "grade": "elementary",
+ "level": "grade-5",
+ "scene": "particles",
+ "summary": "Heat and cool tiny particles to see how matter changes.",
+ "standards": [
+  "NGSS 5-PS1-1",
+  "5-PS1-2",
+  "5-PS1-3",
+  "5-PS1-4"
+ ],
+ "chapters": [
+  {
+   "id": "everything-is-made-of-particles",
+   "title": "Everything is made of particles",
+   "goal": "I can explain what matter is made of.",
+   "activity": {
+    "text": "Look at the little balls. Each one stands for a tiny piece of water. Are they ever still?",
+    "camera": "near",
+    "set": {
+     "params": {
+      "temp": -30,
+      "space": 100
+     }
+    }
+   },
+   "notes": [
+    "**Matter** is anything that has weight and takes up space: rocks, water, air and you.",
+    "Matter is made of **particles** too small to see, even with a school microscope.",
+    "Particles are **always moving**.",
+    "Even **air** is matter. It has weight, and it takes up space, which is why a balloon gets bigger."
+   ],
+   "example": {
+    "q": "How could you show that air takes up space?",
+    "a": "Push an upside-down cup straight down into water. The water does not fill the cup, because **air is already in it**."
+   },
+   "words": [
+    [
+     "matter",
+     "anything that has weight and takes up space"
+    ],
+    [
+     "particle",
+     "a piece of matter too small to see"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which of these is matter?",
+     "options": [
+      "Air",
+      "Light",
+      "A shadow",
+      "A sound"
+     ],
+     "why": "Air has weight and takes up space."
+    },
+    {
+     "q": "What is all matter made of?",
+     "options": [
+      "Tiny particles",
+      "Tiny bubbles",
+      "Light",
+      "Heat"
+     ],
+     "why": "They are too small to see."
+    }
+   ],
+   "test": [
+    {
+     "q": "Why does a balloon get bigger when you blow into it?",
+     "options": [
+      "Air particles take up space",
+      "The rubber grows new parts",
+      "Air has no weight",
+      "It fills with light"
+     ],
+     "why": "Air is matter."
+    },
+    {
+     "q": "Particles in an ice cube are…",
+     "options": [
+      "wobbling in place",
+      "completely still",
+      "flying around",
+      "gone"
+     ],
+     "why": "Particles are always moving, even in ice."
+    },
+    {
+     "q": "Sugar dissolves in water and you can't see it. How do you know it is still there?",
+     "options": [
+      "The water tastes sweet",
+      "The water turns blue",
+      "The water disappears",
+      "The cup gets lighter"
+     ],
+     "why": "The sugar particles spread out, but they are still in the cup."
+    }
+   ]
+  },
+  {
+   "id": "solids",
+   "title": "Solids",
+   "goal": "I can describe a solid and its particles.",
+   "activity": {
+    "text": "This is ice. Turn the box. The particles are packed in rows.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "temp": -40,
+      "space": 100
+     }
+    }
+   },
+   "notes": [
+    "A **solid** keeps its own **shape** and its own size.",
+    "Its particles are close together and held in place. They only **wobble**.",
+    "Wood, metal, ice and a pencil are solids.",
+    "Sand pours, but each grain is a tiny solid that keeps its shape."
+   ],
+   "example": {
+    "q": "Is a sponge a solid? You can squash it.",
+    "a": "Yes. It goes back to its **own shape** and does not pour. The air in its holes gets squeezed out."
+   },
+   "words": [
+    [
+     "solid",
+     "matter that keeps its own shape"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What do particles in a solid do?",
+     "options": [
+      "Wobble in place",
+      "Fly apart",
+      "Slide around each other",
+      "Stop"
+     ],
+     "why": "They are held in place but still move a little."
+    },
+    {
+     "q": "Which one is a solid?",
+     "options": [
+      "A coin",
+      "Milk",
+      "Steam",
+      "Juice"
+     ],
+     "why": "A coin keeps its shape."
+    }
+   ],
+   "test": [
+    {
+     "q": "You move a rock from a bag to a bowl. Its shape…",
+     "options": [
+      "stays the same",
+      "becomes round",
+      "spreads out",
+      "fills the bowl"
+     ],
+     "why": "Solids keep their shape."
+    },
+    {
+     "q": "Why is sand a solid?",
+     "options": [
+      "Each grain keeps its shape",
+      "It can be poured",
+      "It is dry",
+      "It is yellow"
+     ],
+     "why": "Look at one grain, not the pile."
+    },
+    {
+     "q": "In which state are particles held in rows, close together?",
+     "options": [
+      "Solid ice",
+      "Liquid water",
+      "Steam",
+      "Air"
+     ],
+     "why": "Ice particles are locked in a pattern."
+    }
+   ]
+  },
+  {
+   "id": "liquids",
+   "title": "Liquids",
+   "goal": "I can describe a liquid and its particles.",
+   "activity": {
+    "text": "Now it is warmer. The rows are gone. Watch the particles slide past each other.",
+    "camera": "near",
+    "set": {
+     "params": {
+      "temp": 30,
+      "space": 100
+     }
+    }
+   },
+   "notes": [
+    "A **liquid** flows. It takes the **shape of its container**, but it keeps the same amount, or **volume**.",
+    "Its particles are still close, but they can **slide past** each other.",
+    "Water, milk, oil and honey are liquids."
+   ],
+   "example": {
+    "q": "You pour 1 cup of juice from a tall glass into a wide bowl. What changes?",
+    "a": "The **shape** changes. The amount is still **1 cup**."
+   },
+   "words": [
+    [
+     "liquid",
+     "matter that flows and takes the shape of its container"
+    ],
+    [
+     "volume",
+     "how much space something takes up"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What shape does a liquid have?",
+     "options": [
+      "The shape of its container",
+      "Always round",
+      "Its own shape",
+      "Always flat"
+     ],
+     "why": "Pour it and the shape changes."
+    },
+    {
+     "q": "What do particles in a liquid do?",
+     "options": [
+      "Slide past each other",
+      "Stay in rows",
+      "Fly far apart",
+      "Stop"
+     ],
+     "why": "That is why liquids flow."
+    }
+   ],
+   "test": [
+    {
+     "q": "You pour water from a cup into a bowl. What stays the same?",
+     "options": [
+      "The amount of water",
+      "The shape of the water",
+      "The height of the water",
+      "Nothing"
+     ],
+     "why": "Volume stays the same when you pour."
+    },
+    {
+     "q": "Which is a liquid?",
+     "options": [
+      "Honey",
+      "A crayon",
+      "Helium",
+      "A brick"
+     ],
+     "why": "Honey is slow, but it flows."
+    },
+    {
+     "q": "How is a liquid different from a solid?",
+     "options": [
+      "Its particles can slide past each other",
+      "Its particles are gone",
+      "It has no weight",
+      "It has no volume"
+     ],
+     "why": "Both have weight and volume."
+    }
+   ]
+  },
+  {
+   "id": "gases",
+   "title": "Gases",
+   "goal": "I can describe a gas and explain why it can be squeezed.",
+   "activity": {
+    "text": "Very hot! The particles fly everywhere. Use the space slider to push down the lid.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "temp": 130,
+      "space": 100
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Squeeze the gas until it pushes twice as hard on the walls.",
+     "goal": {
+      "all": [
+       {
+        "measure": "push",
+        "op": ">=",
+        "value": 2.0
+       },
+       {
+        "param": "temp",
+        "op": ">=",
+        "value": 105.0
+       }
+      ]
+     },
+     "watch": "push",
+     "hold": 0.6,
+     "hints": [
+      "Keep it hot so it stays a gas.",
+      "Move the space slider down."
+     ],
+     "success": "The same particles in less space hit the walls more often."
+    }
+   },
+   "notes": [
+    "A **gas** has no shape of its own. It **spreads out** to fill any container.",
+    "Its particles are **far apart** and move fast.",
+    "You can **squeeze** a gas into a smaller space because there is so much room between the particles.",
+    "Air, helium and water vapor are gases. Most gases are invisible."
+   ],
+   "example": {
+    "q": "Why can you smell popcorn from another room?",
+    "a": "Popcorn smell is made of gas particles. They **spread out** through the air until some reach your nose."
+   },
+   "words": [
+    [
+     "gas",
+     "matter that spreads out to fill its container"
+    ],
+    [
+     "water vapor",
+     "water as an invisible gas"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What do gas particles do?",
+     "options": [
+      "Fly far apart",
+      "Stay in rows",
+      "Sit at the bottom",
+      "Stick together"
+     ],
+     "why": "They fill the whole container."
+    },
+    {
+     "q": "Which is easiest to squeeze into a smaller space?",
+     "options": [
+      "A gas",
+      "A solid",
+      "A liquid",
+      "They are all the same"
+     ],
+     "why": "Gas particles have lots of space between them."
+    }
+   ],
+   "test": [
+    {
+     "q": "A gas is put in a bigger box. The gas…",
+     "options": [
+      "fills the whole box",
+      "stays the same size",
+      "sinks to the bottom",
+      "turns into a liquid"
+     ],
+     "why": "Gases spread out."
+    },
+    {
+     "q": "Why can you smell cookies from another room?",
+     "options": [
+      "Gas particles spread through the air",
+      "Smell is a kind of light",
+      "Cookies make sound",
+      "Liquids float to you"
+     ],
+     "why": "Some particles reach your nose."
+    },
+    {
+     "q": "What is the air in a bike tire?",
+     "options": [
+      "A gas squeezed into a small space",
+      "A solid",
+      "A liquid",
+      "Nothing"
+     ],
+     "why": "Squeezed air pushes back, so the tire is firm."
+    }
+   ]
+  },
+  {
+   "id": "changing-state",
+   "title": "Changing state",
+   "goal": "I can name the changes between solids, liquids and gases.",
+   "activity": {
+    "text": "Start with ice. Warm it slowly. Watch for the two big changes.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "temp": -20,
+      "space": 100
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Melt the ice, but do not let it boil.",
+     "goal": {
+      "measure": "state",
+      "op": "==",
+      "value": 1.0
+     },
+     "watch": "state",
+     "hold": 0.6,
+     "hints": [
+      "Raise the temperature above 0 °C.",
+      "Stay below 100 °C."
+     ],
+     "success": "Heat made the particles move fast enough to slide."
+    }
+   },
+   "notes": [
+    "Adding heat makes particles move **faster**. Taking heat away makes them **slower**.",
+    "**Melting**: solid to liquid. **Freezing**: liquid to solid. For water both happen at **0 °C (32 °F)**.",
+    "**Boiling** and **evaporating**: liquid to gas. Water boils at **100 °C (212 °F)**. A puddle can evaporate without boiling.",
+    "**Condensing**: gas to liquid. This makes drops on a cold glass.",
+    "These changes can be **undone**. Ice, water and steam are all water."
+   ],
+   "example": {
+    "q": "Drops form on the outside of a cold glass. Did the glass leak?",
+    "a": "No. **Water vapor in the air** touched the cold glass, slowed down and **condensed** into drops."
+   },
+   "words": [
+    [
+     "melting",
+     "changing from solid to liquid"
+    ],
+    [
+     "freezing",
+     "changing from liquid to solid"
+    ],
+    [
+     "evaporating",
+     "changing from liquid to gas"
+    ],
+    [
+     "condensing",
+     "changing from gas to liquid"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is it called when a liquid becomes a solid?",
+     "options": [
+      "Freezing",
+      "Melting",
+      "Boiling",
+      "Condensing"
+     ],
+     "why": "Water freezes at 0 °C."
+    },
+    {
+     "q": "What does adding heat do to particles?",
+     "options": [
+      "Makes them move faster",
+      "Makes them smaller",
+      "Makes them stop",
+      "Makes them disappear"
+     ],
+     "why": "Faster particles can break out of place."
+    }
+   ],
+   "test": [
+    {
+     "q": "A puddle disappears on a sunny day. Where did the water go?",
+     "options": [
+      "It evaporated into the air",
+      "It was destroyed",
+      "It froze",
+      "It condensed"
+     ],
+     "why": "It became water vapor."
+    },
+    {
+     "q": "What makes drops on a cold window?",
+     "options": [
+      "Water vapor condensing",
+      "Glass melting",
+      "Ice evaporating",
+      "Water boiling"
+     ],
+     "why": "Gas turns to liquid when it cools."
+    },
+    {
+     "q": "At what temperature, in °C, does water freeze?",
+     "number": 0.0,
+     "unit": "°C",
+     "tolerance": 0.0,
+     "why": "0 °C, which is 32 °F."
+    }
+   ]
+  },
+  {
+   "id": "nothing-gets-lost",
+   "title": "Nothing gets lost",
+   "goal": "I can show that weight stays the same, and tell a new substance from a mixture.",
+   "activity": {
+    "text": "Heat it, cool it, squeeze it. Count on this: the box always holds the same 125 particles.",
+    "camera": "above",
+    "set": {
+     "params": {
+      "temp": 20,
+      "space": 100
+     }
+    }
+   },
+   "notes": [
+    "When matter melts, freezes, mixes or changes, its total **weight stays the same** if nothing gets out.",
+    "A **mixture** is things put together that can be separated again, like trail mix or salt water.",
+    "Sometimes mixing makes a **new substance**. Signs are bubbles, a new smell, a color change, or heat or light. Baking soda and vinegar make a new gas.",
+    "Burning wood or baking a cake makes new substances. You cannot easily undo it.",
+    "We tell materials apart by their **properties**: color, hardness, whether a magnet pulls them, whether they dissolve."
+   ],
+   "example": {
+    "q": "200 g of water and 10 g of salt are stirred together. What does the salt water weigh?",
+    "a": "200 + 10 = **210 g**. The salt is spread out but still there."
+   },
+   "words": [
+    [
+     "mixture",
+     "things put together that can be separated again"
+    ],
+    [
+     "property",
+     "something you can see or measure about a material"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "100 g of ice melts in a closed jar. How much does the water weigh?",
+     "options": [
+      "100 g",
+      "90 g",
+      "110 g",
+      "0 g"
+     ],
+     "why": "Nothing got out, so the weight is the same."
+    },
+    {
+     "q": "Which one makes a new substance?",
+     "options": [
+      "Baking a cake",
+      "Melting butter",
+      "Mixing beads",
+      "Cutting paper"
+     ],
+     "why": "You cannot turn a cake back into flour and eggs."
+    }
+   ],
+   "test": [
+    {
+     "q": "You stir 15 g of sugar into 300 g of water. How many grams does it weigh in all?",
+     "number": 315.0,
+     "unit": "g",
+     "tolerance": 0.0,
+     "why": "300 + 15 = 315."
+    },
+    {
+     "q": "How could you get salt back from salt water?",
+     "options": [
+      "Let the water evaporate",
+      "Stir faster",
+      "Use a magnet",
+      "Freeze the spoon"
+     ],
+     "why": "The water leaves as gas and the salt stays."
+    },
+    {
+     "q": "Vinegar and baking soda fizz. What do the bubbles show?",
+     "options": [
+      "A new gas is being made",
+      "The mix is frozen",
+      "Weight is destroyed",
+      "Nothing has changed"
+     ],
+     "why": "Bubbles are a sign of a new substance."
+    }
+   ]
+  }
+ ]
+}

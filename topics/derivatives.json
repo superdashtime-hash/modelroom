@@ -1,0 +1,366 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "derivatives",
+ "title": "Derivatives",
+ "subject": "Math",
+ "grade": "high",
+ "level": "grade-12",
+ "scene": "graph",
+ "summary": "Understand the slope at a point, learn the rules, and use them.",
+ "standards": [
+  "AP Calculus AB Units 2-3"
+ ],
+ "chapters": [
+  {
+   "id": "the-derivative-as-a-slope",
+   "title": "The derivative as a slope",
+   "goal": "I can explain a derivative as a limit and as a slope.",
+   "activity": {
+    "text": "The straight line touches the curve at the marker. Slide x and watch its slope. On y = x^{2} the slope is always 2x.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "kind": 1,
+      "a": 1,
+      "h": 0,
+      "k": 0,
+      "x": 1
+     },
+     "layers": {
+      "tangent": true
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find where y = x^{2} has slope 3.",
+     "goal": {
+      "all": [
+       {
+        "measure": "slope",
+        "op": "between",
+        "value": [
+         2.99,
+         3.01
+        ]
+       },
+       {
+        "param": "kind",
+        "op": "==",
+        "value": 1.0
+       },
+       {
+        "param": "a",
+        "op": "==",
+        "value": 1.0
+       },
+       {
+        "param": "h",
+        "op": "==",
+        "value": 0.0
+       }
+      ]
+     },
+     "watch": "slope",
+     "hold": 0.6,
+     "hints": [
+      "The slope is twice x.",
+      "Try halfway between 1 and 2."
+     ],
+     "success": "At x = 1.5 the slope is 3."
+    }
+   },
+   "notes": [
+    "**f′(x) = lim_{h→0} [f(x + h) − f(x)] / h**.",
+    "It is the slope of the **tangent line**, and the **instantaneous rate of change**.",
+    "Not differentiable at corners, cusps, vertical tangents and breaks. Differentiable implies continuous, but not the reverse.",
+    "Position → velocity → acceleration by taking derivatives."
+   ],
+   "example": {
+    "q": "Find f′(x) for f = x^{2} from the definition.",
+    "a": "[(x + h)^{2} − x^{2}]/h = 2x + h → **2x**."
+   },
+   "words": [
+    [
+     "derivative",
+     "the instantaneous rate of change"
+    ],
+    [
+     "tangent line",
+     "the line that matches a curve's slope at a point"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "f(x) = |x| at x = 0 is…",
+     "options": [
+      "continuous but not differentiable",
+      "differentiable",
+      "not continuous",
+      "undefined"
+     ],
+     "why": "There is a corner."
+    },
+    {
+     "q": "The slope of y = x² is 2x. What is it at x = 5?",
+     "number": 10.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × 5 = 10"
+    }
+   ],
+   "test": [
+    {
+     "q": "What does lim (h→0) [(3 + h)² − 9]/h equal?",
+     "options": [
+      "6",
+      "9",
+      "0",
+      "3"
+     ],
+     "why": "It is the derivative of x² at 3."
+    },
+    {
+     "q": "s(t) is position. What is s″(t)?",
+     "options": [
+      "Acceleration",
+      "Velocity",
+      "Speed",
+      "Distance"
+     ],
+     "why": "The second derivative of position."
+    },
+    {
+     "q": "What is the average rate of change of x² from 1 to 4?",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(16 − 1) ÷ (4 − 1) = 5"
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "title": "Rules",
+   "goal": "I can differentiate with the power, product, quotient and trig rules.",
+   "activity": {},
+   "notes": [
+    "**Power**: d/dx x^{n} = nx^{n−1}. Constants multiply through.",
+    "**Product**: (fg)′ = f′g + fg′.",
+    "**Quotient**: (f/g)′ = (f′g − fg′)/g^{2}.",
+    "(sin x)′ = cos x, (cos x)′ = −sin x, (e^{x})′ = e^{x}, (ln x)′ = 1/x."
+   ],
+   "example": {
+    "q": "y = x^{2} sin x",
+    "a": "y′ = **2x sin x + x^{2} cos x**."
+   },
+   "words": [
+    [
+     "power rule",
+     "bring the exponent down and subtract one"
+    ],
+    [
+     "product rule",
+     "first′ × second + first × second′"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Differentiate 5x³ − 4x + 7.",
+     "options": [
+      "15x² − 4",
+      "15x² − 4x",
+      "5x² − 4",
+      "15x³ − 4"
+     ],
+     "why": "Power rule on each term."
+    },
+    {
+     "q": "Differentiate x eˣ.",
+     "options": [
+      "eˣ + x eˣ",
+      "eˣ",
+      "x eˣ",
+      "1 + eˣ"
+     ],
+     "why": "Product rule."
+    }
+   ],
+   "test": [
+    {
+     "q": "f(x) = 2x³ − 5x. Find f′(2).",
+     "number": 19.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "6 × 2 × 2 − 5 = 19"
+    },
+    {
+     "q": "Differentiate (x + 1)/x.",
+     "options": [
+      "−1/x²",
+      "1/x²",
+      "1",
+      "(2x + 1)/x²"
+     ],
+     "why": "It equals 1 + 1/x."
+    },
+    {
+     "q": "Differentiate √x.",
+     "options": [
+      "1/(2√x)",
+      "√x/2",
+      "2√x",
+      "1/√x"
+     ],
+     "why": "x^(1/2) → (1/2)x^(−1/2)."
+    }
+   ]
+  },
+  {
+   "id": "chain-rule-and-implicit-differentiation",
+   "title": "Chain rule and implicit differentiation",
+   "goal": "I can differentiate composite and implicit functions.",
+   "activity": {},
+   "notes": [
+    "**Chain rule**: [f(g(x))]′ = f′(g(x)) · g′(x). Outside, then inside.",
+    "(e^{kx})′ = ke^{kx}. (sin kx)′ = k cos kx.",
+    "**Implicit**: differentiate both sides, writing dy/dx whenever you differentiate y.",
+    "Inverse trig: (arctan x)′ = 1/(1 + x^{2})."
+   ],
+   "example": {
+    "q": "x^{2} + y^{2} = 25 at (3, 4)",
+    "a": "2x + 2y y′ = 0, y′ = −x/y = **−3/4**."
+   },
+   "words": [
+    [
+     "composite function",
+     "a function inside another"
+    ],
+    [
+     "implicit",
+     "not solved for y"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Differentiate (3x + 1)⁵.",
+     "options": [
+      "15(3x + 1)⁴",
+      "5(3x + 1)⁴",
+      "3(3x + 1)⁵",
+      "15(3x + 1)⁵"
+     ],
+     "why": "5( )⁴ × 3."
+    },
+    {
+     "q": "Differentiate sin(x²).",
+     "options": [
+      "2x cos(x²)",
+      "cos(x²)",
+      "2x sin(x²)",
+      "cos(2x)"
+     ],
+     "why": "Outside cos, inside 2x."
+    }
+   ],
+   "test": [
+    {
+     "q": "Differentiate ln(x² + 1).",
+     "options": [
+      "2x/(x² + 1)",
+      "1/(x² + 1)",
+      "2x",
+      "2/(x² + 1)"
+     ],
+     "why": "Inside′ over inside."
+    },
+    {
+     "q": "f(x) = (2x − 1)³. Find f′(1).",
+     "number": 6.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3 × 1 × 2 = 6"
+    },
+    {
+     "q": "xy = 12. Find dy/dx at (3, 4) to 2 decimals.",
+     "number": -1.33,
+     "unit": "",
+     "tolerance": 0.01,
+     "why": "−4 ÷ 3 = −1.33"
+    }
+   ]
+  },
+  {
+   "id": "using-derivatives",
+   "title": "Using derivatives",
+   "goal": "I can find tangent lines, extrema and rates.",
+   "activity": {},
+   "notes": [
+    "**Tangent line**: y − f(a) = f′(a)(x − a).",
+    "**Critical points**: f′ = 0 or undefined. f′ from + to − is a maximum; − to + is a minimum.",
+    "f″ > 0 is concave up, f″ < 0 is concave down. A sign change is an **inflection point**.",
+    "**Optimization**: write one variable, differentiate, set to 0, check the endpoints.",
+    "**Related rates**: differentiate with respect to t, then put in the numbers."
+   ],
+   "example": {
+    "q": "f = x^{3} − 3x",
+    "a": "f′ = 3(x − 1)(x + 1). **Max at x = −1, min at x = 1**."
+   },
+   "words": [
+    [
+     "critical point",
+     "where the derivative is 0 or does not exist"
+    ],
+    [
+     "inflection point",
+     "where the concavity changes"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "For f = x² − 6x + 2, at which x is the minimum?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "6 ÷ 2 = 3"
+    },
+    {
+     "q": "f′ changes from negative to positive at c. At c there is a…",
+     "options": [
+      "local minimum",
+      "local maximum",
+      "inflection point",
+      "hole"
+     ],
+     "why": "Falling then rising."
+    }
+   ],
+   "test": [
+    {
+     "q": "The tangent to y = x² at x = 2 is…",
+     "options": [
+      "y = 4x − 4",
+      "y = 4x + 4",
+      "y = 2x",
+      "y = 4x − 8"
+     ],
+     "why": "Slope 4 through (2, 4)."
+    },
+    {
+     "q": "A circle's radius grows at 2 cm/s. How fast is the area growing when r = 5 cm? Give the number that multiplies π.",
+     "number": 20.0,
+     "unit": "π cm²/s",
+     "tolerance": 0.0,
+     "why": "2 × 5 × 2 = 20"
+    },
+    {
+     "q": "Two positive numbers add to 30. What is their greatest product?",
+     "number": 225.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "15 × 15 = 225"
+    }
+   ]
+  }
+ ]
+}

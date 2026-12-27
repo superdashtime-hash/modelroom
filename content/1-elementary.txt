@@ -1,0 +1,503 @@
+@ heart-body | biology | g4 | heart | Your heart and blood | Find out how your heart moves blood around your whole body.
+@std NGSS 4-LS1-1
+## What the heart does | =heart/watch
+^ I can say what the heart is and what it does.
+. Drag the heart to turn it. Watch the little blood cells move. The heart squeezes, then rests, again and again.
+- Your heart is a **muscle** about the size of your fist. It sits in the middle of your chest, a little to the left.
+- Its job is to **pump** blood. Pumping means squeezing to push blood along.
+- Your heart never stops working, even when you sleep. A child's heart beats about 70 to 110 times a minute at rest.
+- You can feel each beat as a **pulse** in your wrist or neck.
+> You count 20 beats in 15 seconds. How many beats is that in one minute? => One minute has four lots of 15 seconds. 20 × 4 = **80 beats a minute**.
+~ heart = the muscle that pumps blood around your body
+~ pulse = the push you feel in a blood vessel each time the heart beats
+? What kind of body part is the heart? | A muscle | A bone | A nerve | A lung :: It squeezes, and squeezing is what muscles do.
+? What do you feel when you find your pulse? | Blood pushed by a heartbeat | Air going into your lungs | A bone moving | Food going down :: Each squeeze sends a push of blood through your blood vessels.
+! About how big is your heart? | The size of your fist | The size of your thumb | The size of your head | The size of your foot :: Make a fist: that is close to your heart's size.
+! What is the heart's main job? | To pump blood | To make food | To help you think | To clean the air :: The heart is a pump.
+!n You count 25 beats in 15 seconds. How many beats is that in one minute? | 100 | beats | 0 :: 25 × 4 = 100.
+## Four rooms | =heart/apart
+^ I can name the four chambers and say which wall is thickest.
+. Slide "Pull apart". The heart opens into four rooms. Look at the cut walls. Are they all the same?
+- The heart has four rooms called **chambers**.
+- The two top rooms are the **atria**. One is called an **atrium**. They collect blood that comes in.
+- The two bottom rooms are the **ventricles**. They push blood out.
+- The **left ventricle** has the thickest wall because it pushes blood all the way around your body.
+- On this picture, left and right are switched, as if the person is facing you.
+> Why does the right ventricle have a thinner wall? => It only pushes blood to the lungs, which are right next door. A short trip needs less muscle.
+~ chamber = one of the four rooms inside the heart
+~ atrium = a top chamber that collects blood
+~ ventricle = a bottom chamber that pushes blood out
+? How many chambers does the heart have? | Four | Two | Three | Six :: Two atria on top and two ventricles below.
+? Which chambers are at the top? | The atria | The ventricles | The valves | The veins :: Atria on top, ventricles at the bottom.
+! What do the ventricles do? | Push blood out of the heart | Collect blood from the body | Make new blood | Clean the blood :: The strong bottom rooms do the pushing.
+! Why is the left ventricle's wall the thickest? | It pushes blood the farthest | It holds the most air | It is the oldest part | It stores food :: Blood from the left ventricle goes to your whole body.
+! Blood comes back to the heart. Which kind of chamber does it enter first? | An atrium | A ventricle | A valve | A lung :: Atria are the waiting rooms.
+## Doors that go one way | =heart/doors
+^ I can explain what valves do.
+. Move the heartbeat slider slowly. Watch the pale flaps open and shut.
+- Between the rooms are little doors called **valves**.
+- Valves open one way only, so blood cannot go backward.
+- When a ventricle squeezes, the blood itself pushes the valve shut.
+- The "lub-dub" sound of your heart is the sound of valves closing.
+> A valve does not close all the way. What could happen? => Some blood would leak backward. The heart would have to work harder to move the same amount of blood.
+~ valve = a flap that lets blood go only one way
+? What is a valve most like? | A one-way door | A pump | A water tank | A net :: It opens one way and shuts the other.
+? What pushes a valve closed? | The blood | Your bones | Air | Your brain :: Blood trying to go back pushes the flaps shut.
+! What makes the "lub-dub" sound? | Valves closing | Blood bubbling | Lungs filling | Bones tapping :: Each closing makes a sound.
+! What would happen without valves? | Blood could flow backward | Blood would turn blue | The heart would grow | You would breathe faster :: Valves keep blood going one way.
+! When a ventricle squeezes, the valve to the atrium above it should be… | closed | open | half open | gone :: It must be shut so blood goes out, not back up.
+## Blood vessels | back | {"explode":0,"section":0,"layers":{"muscle":true,"vessels":true,"blood":true,"valves":true,"nerve":false},"playing":true}
+^ I can tell arteries, veins and capillaries apart.
+. Look at the tubes joined to the heart. Tap the dots to find the biggest one.
+%pick Click the aorta, the biggest artery. It curves over the top. | aorta | It is red. ; It makes an arch, like a cane. | All the blood for your body starts its trip in the aorta. | pulmonaryArtery=This one goes to the lungs. Look for the red arch. ; venaCava=This one brings blood back. Look for the red arch.
+- Blood travels in tubes called **blood vessels**. There are three kinds.
+- **Arteries** carry blood **away** from the heart. Their walls are thick and strong.
+- **Veins** carry blood **back** to the heart. Their walls are thinner.
+- **Capillaries** are tiny vessels, thinner than a hair. Here, oxygen and food pass from the blood into your body, and waste passes back.
+> Put these in order for blood leaving the heart: vein, capillary, artery. => **Artery → capillary → vein.** Out in arteries, through tiny capillaries, back in veins.
+~ artery = a vessel that carries blood away from the heart
+~ vein = a vessel that carries blood back to the heart
+~ capillary = a tiny vessel where blood swaps oxygen, food and waste
+? Which vessels carry blood away from the heart? | Arteries | Veins | Capillaries | Valves :: A for artery, A for away.
+? Which are the smallest vessels? | Capillaries | Arteries | Veins | The aorta :: Some are so thin that blood cells go through one at a time.
+! What do veins do? | Carry blood back to the heart | Carry blood away from the heart | Make the heart beat | Carry air to the lungs :: Veins bring blood home.
+! Where does oxygen pass from the blood into your body? | Capillaries | The left ventricle | Valves | The aorta :: Their thin walls let oxygen through.
+! What is the right order? | Artery, capillary, vein | Vein, artery, capillary | Capillary, vein, artery | Vein, capillary, artery :: Out, across, back.
+## Two loops | front | {"explode":0,"section":0.56,"layers":{"muscle":true,"vessels":true,"blood":true,"valves":true,"nerve":false},"playing":true}
+^ I can trace blood to the lungs and around the body.
+. Follow a blue cell, then a red one. They never mix. One side of the heart sends blood to the lungs. The other sends it to the body.
+%pick Click the chamber that sends blood to the whole body. | lv | It is a bottom room. ; It has the thickest wall. | The left ventricle sends blood on the long trip. | rv=This one sends blood to the lungs. ; la=This room collects blood from the lungs. ; ra=This room collects blood from the body.
+- Blood makes **two loops**. The right side sends blood to the **lungs**. The left side sends blood to the **body**.
+- In the lungs, blood picks up **oxygen** from the air and drops off **carbon dioxide**, which you breathe out.
+- Around the body, blood drops off oxygen and picks up carbon dioxide.
+- We draw blood with little oxygen in blue, but real blood is always red. It is just a darker red.
+> Trace the blood, starting at the right atrium. => Right atrium → right ventricle → lungs → left atrium → left ventricle → body → back to the right atrium.
+~ oxygen = the part of air your body needs
+~ carbon dioxide = a waste gas you breathe out
+? Where does blood pick up oxygen? | In the lungs | In the heart | In the stomach | In the bones :: You breathe oxygen into your lungs, and blood collects it there.
+? What color is blood with little oxygen? | Dark red | Blue | Green | Clear :: Blue is only used in pictures.
+! Which side of the heart sends blood to the lungs? | The right side | The left side | Both sides | Neither side :: Right to the lungs, left to the body.
+! Blood leaves the lungs. Which chamber does it enter? | Left atrium | Right atrium | Right ventricle | Left ventricle :: Fresh blood comes back to the left atrium.
+! What does blood drop off at the lungs? | Carbon dioxide | Oxygen | Food | Water :: Then you breathe it out.
+## A healthy heart | left | {"section":0.56,"playing":true,"params":{"heartRate":80}}
+^ I can explain why my heart speeds up and how to keep it healthy.
+. Pretend you are running. Move the heart rate slider up. What happens to the blood each minute?
+%reach You are running! Make the heart pump more than 9 liters a minute. | m:output >= 9 | output | Make it beat faster. ; You can also raise the blood per beat. | Faster beats bring more oxygen to hard-working muscles.
+- When you exercise, your muscles need more **oxygen**, so your heart beats faster and you breathe faster.
+- When you rest, it slows down again.
+- Blood carries four main things: **red cells** carry oxygen, **white cells** fight germs, **platelets** help stop bleeding, and **plasma** is the liquid that carries it all.
+- Keep your heart healthy: move every day, eat fruit and vegetables, sleep well, and never smoke.
+> Your heart beats 80 times a minute at rest and 140 when you run. How many more beats a minute is that? => 140 − 80 = **60 more beats** every minute.
+~ red blood cell = a blood cell that carries oxygen
+~ white blood cell = a blood cell that fights germs
+~ platelet = a tiny piece in blood that helps stop bleeding
+~ plasma = the liquid part of blood
+? Why does your heart beat faster when you run? | Muscles need more oxygen | Your blood gets thinner | Your lungs stop working | Your heart gets smaller :: Faster beats deliver oxygen faster.
+? Which blood cells fight germs? | White blood cells | Red blood cells | Platelets | Plasma :: White cells defend you.
+! Which part of blood carries oxygen? | Red blood cells | White blood cells | Platelets | Capillaries :: Red cells pick it up in the lungs.
+! You get a cut. What helps stop the bleeding? | Platelets | White blood cells | Oxygen | Valves :: They stick together to plug the cut.
+! Which is best for your heart? | Playing outside every day | Sitting all day | Skipping sleep | Eating mostly sweets :: The heart is a muscle, and exercise makes it stronger.
+
+@ sun-earth-moon | physics | g5 | sky | Sun, Earth and Moon | See why we have day and night, seasons and a changing Moon.
+@std NGSS 5-ESS1-1, 5-ESS1-2
+## Day and night | earth | {"params":{"hour":12},"layers":{"moon":false},"time":172,"playing":false}
+^ I can explain what causes day and night.
+. The pink dot is you. Move the time slider and watch Earth spin. When is the dot in the light?
+%reach Turn Earth until it is night at the pink dot. | m:light == 0 | light | Move the time slider. ; Try midnight. | The Sun did not move. You did!
+- Earth **spins** like a top. One full spin takes about **24 hours**, which is one day. Spinning is also called **rotation**.
+- The Sun lights only half of Earth at a time. The side facing the Sun has **day**. The other side has **night**.
+- Earth spins toward the **east**, so the Sun seems to rise in the east and set in the west.
+- The Sun is not really moving across our sky. We are turning.
+> It is noon where you live. What time is it, roughly, for someone on the other side of Earth? => They face away from the Sun, so it is the middle of the night: about **midnight**.
+~ rotation = the spinning of Earth on its axis, once a day
+~ axis = the pretend line through Earth's poles that it spins around
+? What causes day and night? | Earth spinning | The Sun going around Earth | Clouds blocking the Sun | The Moon covering the Sun :: Each spin carries you into light and then into dark.
+? About how long does one spin of Earth take? | 24 hours | 12 hours | 30 days | 1 year :: One spin is one day.
+! Where does the Sun seem to rise? | In the east | In the west | In the north | Straight up :: Earth turns toward the east.
+! How much of Earth is lit by the Sun at one time? | About half | All of it | A quarter | None :: A ball lit from one side is half bright.
+! Why does the Sun seem to cross the sky? | Earth is turning | The Sun circles Earth daily | The Moon pulls it | Wind pushes it :: We are riding on a spinning Earth.
+## Shadows and sunlight | summer | {"params":{"hour":9},"layers":{"moon":false},"time":172,"playing":false}
+^ I can explain how shadows change during the day.
+. Move the time from morning to evening. Think about where the Sun would be in the sky at the pink dot.
+- A **shadow** forms when something blocks light. It always points **away** from the light.
+- In the morning and evening the Sun is **low**, so shadows are **long**.
+- Around **noon** the Sun is highest, so shadows are **shortest**.
+- A **sundial** tells time by the way its shadow moves.
+> In the morning the Sun is in the east. Which way does your shadow point? => Away from the Sun: toward the **west**.
+~ shadow = a dark shape made when something blocks light
+? When are shadows shortest? | Around noon | At sunrise | At sunset | Early morning :: The Sun is highest around noon.
+? Which way does a shadow point? | Away from the light | Toward the light | Always north | Straight up :: Light is blocked on the far side.
+! Your shadow is very long. When could it be? | Just after sunrise | Noon | Midnight | One hour after noon :: A low Sun makes long shadows.
+! The Sun is in the west. Your shadow points… | east | west | up | toward the Sun :: Shadows point away from the Sun.
+! A stick's shadow gets shorter all morning. Why? | The Sun gets higher in the sky | The stick shrinks | The Sun gets closer | The day gets colder :: A higher Sun makes a shorter shadow.
+## A trip around the Sun | all | {"params":{"hour":12},"layers":{"moon":false},"time":0,"playing":true}
+^ I can describe Earth's orbit and how long it takes.
+. Press play and watch Earth travel. The day slider shows the date.
+- Earth travels around the Sun on a path called an **orbit**. One trip is called a **revolution**.
+- One trip takes about **365¼ days**, which is one year.
+- We save up the quarter days and add a **leap day**, February 29, about every four years.
+- **Gravity** from the Sun keeps Earth in its orbit.
+- The Sun is a **star**. It looks bigger and brighter than other stars because it is much closer to us.
+> How many times does Earth spin while it goes around the Sun once? => It spins once each day, and a year has about 365 days, so about **365 times**.
+~ orbit = the path one object takes around another
+~ revolution = one full trip around another object
+~ star = a huge ball of hot, glowing gas
+? How long does Earth take to go around the Sun? | One year | One day | One month | One week :: About 365¼ days.
+? What keeps Earth in orbit around the Sun? | Gravity | Wind | Light | The Moon :: The Sun's gravity pulls on Earth.
+! What is the difference between rotation and revolution? | Rotation is spinning; revolution is going around | Rotation is going around; revolution is spinning | They mean the same thing | Only the Moon does both :: Spin gives a day. A trip gives a year.
+! Why does the Sun look brighter than other stars? | It is much closer | It is the only star | It is the biggest star | Other stars are cold :: Many stars are bigger, but they are very far away.
+! Why do we have leap years? | A year is a bit longer than 365 days | The Moon slows down | Winter is too short | Earth sometimes stops :: The extra quarter days add up to one day in four years.
+## Seasons | summer | {"params":{"hour":12},"layers":{"moon":false},"time":172,"playing":false}
+^ I can explain why we have seasons.
+. Earth's axis is tilted. Slide the date from June to December and watch the hours of daylight at the pink dot.
+%reach Find a date when the pink dot gets less than 9.5 hours of daylight. | m:daylight < 9.5 | daylight | Try the other side of the orbit. ; Look in December. | In winter your half of Earth leans away from the Sun.
+- Earth's axis is **tilted** about 23½°. It keeps pointing the same way all year.
+- In June the **northern half** leans **toward** the Sun. It gets more direct light and longer days. That is **summer** in the north.
+- In December the north leans **away**. The light is spread out and the days are short. That is **winter**.
+- The southern half has the **opposite** season. December is summer in Australia.
+- Seasons are **not** caused by being closer to the Sun. Earth is actually closest in early January!
+> It is July and you call a friend in Argentina, in the southern half of Earth. What season is it there? => The south leans away from the Sun in July, so it is **winter**.
+~ tilt = the lean of Earth's axis
+~ season = one of the four parts of the year with its own weather and day length
+? What causes the seasons? | Earth's tilted axis | Earth's distance from the Sun | The Moon's phases | Clouds :: The tilt changes how direct the light is and how long the days are.
+? It is summer in the north. What season is it in the south? | Winter | Summer | Spring | Autumn :: The two halves have opposite seasons.
+! In summer, days are… | longer and light is more direct | shorter and light is more direct | longer and light is weaker | the same as in winter :: Both help warm the ground.
+! In December the northern half of Earth leans… | away from the Sun | toward the Sun | toward the Moon | in no direction :: So it is winter in the north.
+! Earth is closest to the Sun in January. What does this show? | Distance does not cause our seasons | January is always hot | The Sun moves in winter | Earth has no tilt :: If distance caused seasons, January would be summer everywhere.
+## The changing Moon | moon | {"params":{"hour":12},"time":186,"playing":false}
+^ I can name the Moon's phases and explain them.
+. Slide a few days at a time. The small picture shows how the Moon looks from Earth.
+%reach Slide the date until the Moon is full. | m:lit >= 97 | phase | The Moon must be on the far side of Earth from the Sun. ; Move a few days at a time. | We see the whole bright side when Earth is between the Sun and the Moon.
+- The Moon **orbits Earth** about once a month.
+- The Moon makes **no light**. We see it because it **reflects** sunlight.
+- Half of the Moon is always lit. As it moves, we see more or less of that lit half. These shapes are called **phases**.
+- The order is: **new moon, crescent, first quarter, gibbous, full moon**, then back: gibbous, last quarter, crescent.
+- The whole cycle takes about **29½ days**.
+> Tonight there is a full moon. About when is the next one? => One cycle later: about **29 or 30 days**.
+~ phase = the shape of the lit part of the Moon that we see
+~ reflect = to bounce light off a surface
+~ new moon = the phase when the side facing us is dark
+~ full moon = the phase when we see the whole lit side
+? Why can we see the Moon? | It reflects sunlight | It makes its own light | Earth lights it with lamps | It is on fire :: The Moon is rock. It bounces the Sun's light to us.
+? About how long is a full cycle of phases? | One month | One day | One week | One year :: About 29½ days.
+! What causes the phases of the Moon? | We see different amounts of its lit half | Earth's shadow covers it | Clouds cover it | It changes shape :: Earth's shadow only causes a lunar eclipse.
+! At new moon, the side facing us is… | dark | fully lit | half lit | red :: The lit half is facing away from us.
+! What comes one week after a new moon? | First quarter | Full moon | Last quarter | New moon :: A quarter of the cycle is about a week.
+## Patterns in the night sky | top | {"params":{"hour":0},"layers":{"moon":false},"time":0,"playing":true}
+^ I can explain why stars seem to move and change with the seasons.
+. Watch from above. At midnight the pink dot faces away from the Sun. As Earth goes around, it faces a new part of space.
+- Stars shine all day too, but the bright daytime sky hides them.
+- During the night, stars seem to move from east to west because **Earth spins**.
+- We see different **constellations** in different seasons because Earth has moved to a new place in its orbit, so night faces a new direction.
+- Our **solar system** has eight planets. From the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
+> You see Orion on winter nights but not on summer nights. Why? => In summer, Orion is on the same side as the Sun, so it is up during the **day**, when the sky is too bright to see it.
+~ constellation = a pattern of stars that people have named
+~ solar system = the Sun and everything that orbits it
+? Why can't we see stars in the day? | The sky is too bright | They turn off | They go behind the Moon | They only shine at night :: They are still there.
+? How many planets orbit the Sun? | Eight | Nine | Seven | Ten :: Pluto is called a dwarf planet.
+! Why do stars seem to move across the sky at night? | Earth is spinning | Stars circle Earth nightly | Wind moves them | The Moon pulls them :: The same reason the Sun seems to move.
+! Why do we see different constellations in winter and summer? | Earth is in a different part of its orbit | Stars go out in summer | The Moon hides them | Stars change places :: Night faces a different part of space.
+! Which planet is third from the Sun? | Earth | Venus | Mars | Mercury :: Mercury, Venus, Earth.
+
+@ states-of-matter | chemistry | g5 | particles | Solids, liquids and gases | Heat and cool tiny particles to see how matter changes.
+@std NGSS 5-PS1-1, 5-PS1-2, 5-PS1-3, 5-PS1-4
+## Everything is made of particles | near | {"params":{"temp":-30,"space":100}}
+^ I can explain what matter is made of.
+. Look at the little balls. Each one stands for a tiny piece of water. Are they ever still?
+- **Matter** is anything that has weight and takes up space: rocks, water, air and you.
+- Matter is made of **particles** too small to see, even with a school microscope.
+- Particles are **always moving**.
+- Even **air** is matter. It has weight, and it takes up space, which is why a balloon gets bigger.
+> How could you show that air takes up space? => Push an upside-down cup straight down into water. The water does not fill the cup, because **air is already in it**.
+~ matter = anything that has weight and takes up space
+~ particle = a piece of matter too small to see
+? Which of these is matter? | Air | Light | A shadow | A sound :: Air has weight and takes up space.
+? What is all matter made of? | Tiny particles | Tiny bubbles | Light | Heat :: They are too small to see.
+! Why does a balloon get bigger when you blow into it? | Air particles take up space | The rubber grows new parts | Air has no weight | It fills with light :: Air is matter.
+! Particles in an ice cube are… | wobbling in place | completely still | flying around | gone :: Particles are always moving, even in ice.
+! Sugar dissolves in water and you can't see it. How do you know it is still there? | The water tastes sweet | The water turns blue | The water disappears | The cup gets lighter :: The sugar particles spread out, but they are still in the cup.
+## Solids | front | {"params":{"temp":-40,"space":100}}
+^ I can describe a solid and its particles.
+. This is ice. Turn the box. The particles are packed in rows.
+- A **solid** keeps its own **shape** and its own size.
+- Its particles are close together and held in place. They only **wobble**.
+- Wood, metal, ice and a pencil are solids.
+- Sand pours, but each grain is a tiny solid that keeps its shape.
+> Is a sponge a solid? You can squash it. => Yes. It goes back to its **own shape** and does not pour. The air in its holes gets squeezed out.
+~ solid = matter that keeps its own shape
+? What do particles in a solid do? | Wobble in place | Fly apart | Slide around each other | Stop :: They are held in place but still move a little.
+? Which one is a solid? | A coin | Milk | Steam | Juice :: A coin keeps its shape.
+! You move a rock from a bag to a bowl. Its shape… | stays the same | becomes round | spreads out | fills the bowl :: Solids keep their shape.
+! Why is sand a solid? | Each grain keeps its shape | It can be poured | It is dry | It is yellow :: Look at one grain, not the pile.
+! In which state are particles held in rows, close together? | Solid ice | Liquid water | Steam | Air :: Ice particles are locked in a pattern.
+## Liquids | near | {"params":{"temp":30,"space":100}}
+^ I can describe a liquid and its particles.
+. Now it is warmer. The rows are gone. Watch the particles slide past each other.
+- A **liquid** flows. It takes the **shape of its container**, but it keeps the same amount, or **volume**.
+- Its particles are still close, but they can **slide past** each other.
+- Water, milk, oil and honey are liquids.
+> You pour 1 cup of juice from a tall glass into a wide bowl. What changes? => The **shape** changes. The amount is still **1 cup**.
+~ liquid = matter that flows and takes the shape of its container
+~ volume = how much space something takes up
+? What shape does a liquid have? | The shape of its container | Always round | Its own shape | Always flat :: Pour it and the shape changes.
+? What do particles in a liquid do? | Slide past each other | Stay in rows | Fly far apart | Stop :: That is why liquids flow.
+! You pour water from a cup into a bowl. What stays the same? | The amount of water | The shape of the water | The height of the water | Nothing :: Volume stays the same when you pour.
+! Which is a liquid? | Honey | A crayon | Helium | A brick :: Honey is slow, but it flows.
+! How is a liquid different from a solid? | Its particles can slide past each other | Its particles are gone | It has no weight | It has no volume :: Both have weight and volume.
+## Gases | front | {"params":{"temp":130,"space":100}}
+^ I can describe a gas and explain why it can be squeezed.
+. Very hot! The particles fly everywhere. Use the space slider to push down the lid.
+%reach Squeeze the gas until it pushes twice as hard on the walls. | m:push >= 2 & p:temp >= 105 | push | Keep it hot so it stays a gas. ; Move the space slider down. | The same particles in less space hit the walls more often.
+- A **gas** has no shape of its own. It **spreads out** to fill any container.
+- Its particles are **far apart** and move fast.
+- You can **squeeze** a gas into a smaller space because there is so much room between the particles.
+- Air, helium and water vapor are gases. Most gases are invisible.
+> Why can you smell popcorn from another room? => Popcorn smell is made of gas particles. They **spread out** through the air until some reach your nose.
+~ gas = matter that spreads out to fill its container
+~ water vapor = water as an invisible gas
+? What do gas particles do? | Fly far apart | Stay in rows | Sit at the bottom | Stick together :: They fill the whole container.
+? Which is easiest to squeeze into a smaller space? | A gas | A solid | A liquid | They are all the same :: Gas particles have lots of space between them.
+! A gas is put in a bigger box. The gas… | fills the whole box | stays the same size | sinks to the bottom | turns into a liquid :: Gases spread out.
+! Why can you smell cookies from another room? | Gas particles spread through the air | Smell is a kind of light | Cookies make sound | Liquids float to you :: Some particles reach your nose.
+! What is the air in a bike tire? | A gas squeezed into a small space | A solid | A liquid | Nothing :: Squeezed air pushes back, so the tire is firm.
+## Changing state | front | {"params":{"temp":-20,"space":100}}
+^ I can name the changes between solids, liquids and gases.
+. Start with ice. Warm it slowly. Watch for the two big changes.
+%reach Melt the ice, but do not let it boil. | m:state == 1 | state | Raise the temperature above 0 °C. ; Stay below 100 °C. | Heat made the particles move fast enough to slide.
+- Adding heat makes particles move **faster**. Taking heat away makes them **slower**.
+- **Melting**: solid to liquid. **Freezing**: liquid to solid. For water both happen at **0 °C (32 °F)**.
+- **Boiling** and **evaporating**: liquid to gas. Water boils at **100 °C (212 °F)**. A puddle can evaporate without boiling.
+- **Condensing**: gas to liquid. This makes drops on a cold glass.
+- These changes can be **undone**. Ice, water and steam are all water.
+> Drops form on the outside of a cold glass. Did the glass leak? => No. **Water vapor in the air** touched the cold glass, slowed down and **condensed** into drops.
+~ melting = changing from solid to liquid
+~ freezing = changing from liquid to solid
+~ evaporating = changing from liquid to gas
+~ condensing = changing from gas to liquid
+? What is it called when a liquid becomes a solid? | Freezing | Melting | Boiling | Condensing :: Water freezes at 0 °C.
+? What does adding heat do to particles? | Makes them move faster | Makes them smaller | Makes them stop | Makes them disappear :: Faster particles can break out of place.
+! A puddle disappears on a sunny day. Where did the water go? | It evaporated into the air | It was destroyed | It froze | It condensed :: It became water vapor.
+! What makes drops on a cold window? | Water vapor condensing | Glass melting | Ice evaporating | Water boiling :: Gas turns to liquid when it cools.
+!n At what temperature, in °C, does water freeze? | 0 | °C | 0 :: 0 °C, which is 32 °F.
+## Nothing gets lost | above | {"params":{"temp":20,"space":100}}
+^ I can show that weight stays the same, and tell a new substance from a mixture.
+. Heat it, cool it, squeeze it. Count on this: the box always holds the same 125 particles.
+- When matter melts, freezes, mixes or changes, its total **weight stays the same** if nothing gets out.
+- A **mixture** is things put together that can be separated again, like trail mix or salt water.
+- Sometimes mixing makes a **new substance**. Signs are bubbles, a new smell, a color change, or heat or light. Baking soda and vinegar make a new gas.
+- Burning wood or baking a cake makes new substances. You cannot easily undo it.
+- We tell materials apart by their **properties**: color, hardness, whether a magnet pulls them, whether they dissolve.
+> 200 g of water and 10 g of salt are stirred together. What does the salt water weigh? => 200 + 10 = **210 g**. The salt is spread out but still there.
+~ mixture = things put together that can be separated again
+~ property = something you can see or measure about a material
+? 100 g of ice melts in a closed jar. How much does the water weigh? | 100 g | 90 g | 110 g | 0 g :: Nothing got out, so the weight is the same.
+? Which one makes a new substance? | Baking a cake | Melting butter | Mixing beads | Cutting paper :: You cannot turn a cake back into flour and eggs.
+!n You stir 15 g of sugar into 300 g of water. How many grams does it weigh in all? | 315 | g | 0 :: 300 + 15 = 315.
+! How could you get salt back from salt water? | Let the water evaporate | Stir faster | Use a magnet | Freeze the spoon :: The water leaves as gas and the salt stays.
+! Vinegar and baking soda fizz. What do the bubbles show? | A new gas is being made | The mix is frozen | Weight is destroyed | Nothing has changed :: Bubbles are a sign of a new substance.
+
+@ maps-and-continents | history-geography | g3 | globe-world | Continents, oceans and maps | Travel the globe and learn to find any place on Earth.
+@std C3 D2.Geo.1.3-5, C3 D2.Geo.2.3-5
+## Seven continents | africa | {}
+^ I can name and find the seven continents.
+. Spin the globe. Tap each dot on the land. Can you find all seven?
+%pick Click the dot on Africa. | africa | The equator goes through it. ; It is south of Europe. | Africa is the second-largest continent. | europe=This is Europe. Look south. ; asia=This is Asia. Look west and south. ; southAmerica=This one is across the Atlantic.
+- A **continent** is a very large area of land.
+- From largest to smallest: **Asia, Africa, North America, South America, Antarctica, Europe, Australia**.
+- **Asia** has the most people. **Antarctica** is covered in ice and has no countries.
+- A continent is not a **country**. Africa is a continent with more than 50 countries.
+> Is Brazil a continent? => No. Brazil is a **country** in the continent of **South America**.
+~ continent = one of Earth's seven very large areas of land
+~ country = a land with its own government
+? How many continents are there? | Seven | Five | Six | Eight :: Asia, Africa, North America, South America, Antarctica, Europe and Australia.
+? Which continent is the largest? | Asia | Africa | North America | Europe :: Asia has the most land and the most people.
+! Which continent is the smallest? | Australia | Europe | Antarctica | South America :: Europe is a little larger.
+! Which of these is a country, not a continent? | Mexico | Africa | Asia | Europe :: Mexico is a country in North America.
+! Which continent is covered in ice and has no countries? | Antarctica | Asia | Europe | South America :: Only scientists and visitors stay there.
+## Five oceans | atlantic | {}
+^ I can name and find the five oceans.
+. Now look at the water. Turn the globe all the way around. How much of it is blue?
+%pick Click the dot on the Pacific Ocean. | pacific | It is the largest ocean. ; Turn the globe to the other side of the Americas. | The Pacific is bigger than all the land put together. | atlanticOcean=This is the Atlantic. Keep turning. ; indian=This is the Indian Ocean. Go farther east.
+- About **71%** of Earth's surface is water. That is a little less than three quarters.
+- From largest to smallest: **Pacific, Atlantic, Indian, Southern, Arctic**.
+- Ocean water is **salt water**. Lakes and rivers are mostly **fresh water**.
+- The oceans are all joined together.
+> You sail from Europe to North America. Which ocean do you cross? => The **Atlantic Ocean**.
+~ ocean = one of the five largest areas of salt water
+~ fresh water = water without much salt, as in rivers and lakes
+? Which ocean is the largest? | Pacific | Atlantic | Indian | Arctic :: It covers about a third of Earth.
+? About how much of Earth's surface is water? | Almost three quarters | About a half | About a quarter | Almost all :: About 71%.
+! Which ocean is around the North Pole? | Arctic | Southern | Indian | Pacific :: It is also the smallest.
+! Which ocean is between Africa and Australia? | Indian | Atlantic | Arctic | Pacific :: It is south of India.
+! Which ocean goes all the way around Antarctica? | Southern | Arctic | Atlantic | Indian :: The Southern Ocean circles it.
+## Reading a map | asia | {}
+^ I can use a compass rose, a key and a scale.
+. A globe is a tiny round Earth. A map is flat. Tilt the globe until north is at the top.
+- A **globe** shows true shapes. A **map** is flat, so it stretches some places.
+- A **compass rose** shows directions: **north, east, south, west**. In between are northeast, southeast, southwest and northwest.
+- A **key**, or legend, tells what the symbols mean.
+- A **scale** tells how far real distances are. For example, 1 cm stands for 100 km.
+- **Political maps** show countries and cities. **Physical maps** show mountains, rivers and deserts.
+> The scale says 1 cm = 50 km. Two towns are 4 cm apart. How far is it really? => 4 × 50 = **200 km**.
+~ compass rose = the map symbol that shows directions
+~ map key = the box that explains a map's symbols
+~ scale = what tells you real distances on a map
+? What does a map key do? | Explains the symbols | Shows directions | Opens the map | Tells the time :: It is also called a legend.
+? If you face north, what is on your right? | East | West | South | North :: North, east, south, west goes clockwise.
+!n A scale says 1 cm = 20 km. Two cities are 6 cm apart. How many km is that? | 120 | km | 0 :: 6 × 20 = 120.
+! Which map would best show mountains and rivers? | A physical map | A political map | A bus map | A seating map :: Physical maps show the land itself.
+! What direction is opposite northeast? | Southwest | Southeast | Northwest | South :: Turn halfway around.
+## Latitude | zero | {}
+^ I can use latitude and name the special lines.
+. The yellow ring is the equator. The number shows the latitude at the middle of your view.
+%reach Tilt the globe until you are looking at 60° north or higher. | m:lat >= 60 | lat | Drag the globe down. ; Look toward the North Pole. | The bigger the number, the closer you are to a pole.
+- Lines of **latitude** run side to side, like the rungs of a ladder. They tell how far **north or south** you are.
+- The **equator** is 0°. The North Pole is 90° N. The South Pole is 90° S.
+- The equator splits Earth into the **Northern** and **Southern Hemispheres**.
+- Near the equator it is **hot** all year. Near the poles it is **cold**.
+- The **Tropic of Cancer** and **Tropic of Capricorn** mark the hot zone. The **Arctic** and **Antarctic Circles** mark the cold zones.
+> Which is colder: a place at 10° N or a place at 80° N? => **80° N**. It is much closer to the North Pole.
+~ latitude = how far north or south of the equator a place is
+~ equator = the line at 0° latitude around the middle of Earth
+~ hemisphere = half of Earth
+? What does latitude tell you? | How far north or south you are | How far east or west you are | How high you are | How hot the Sun is :: Latitude is like a ladder.
+? What is the latitude of the equator? | 0° | 90° | 45° | 180° :: Counting starts at the equator.
+! Which place is probably hottest? | 5° S | 50° N | 70° N | 85° S :: It is closest to the equator.
+!n What is the latitude, in degrees north, of the North Pole? | 90 | ° | 0 :: The poles are at 90°.
+! Which continent lies completely in the Southern Hemisphere? | Australia | Africa | Asia | Europe :: Africa and Asia cross the equator.
+## Longitude and finding places | asia | {}
+^ I can find a place using latitude and longitude.
+. The white line is the prime meridian. Put the two numbers together and you can find any place.
+%reach Find the place at about 0° latitude and 0° longitude. | m:lat between -6 6 & m:lon between -6 6 | lon | Put the white line in the middle. ; Then put the yellow line in the middle too. | You are looking at the sea just off the coast of Africa.
+- Lines of **longitude** run from pole to pole. They tell how far **east or west** you are.
+- The **prime meridian** is 0°. It passes through Greenwich in London, England.
+- Longitude goes up to 180° east or west.
+- A place's **address** is latitude first, then longitude. Cairo, Egypt, is about 30° N, 31° E.
+- Longitude also helps set **time zones**, because Earth spins from west to east.
+> A ship is at 20° S, 40° W. Which hemispheres is it in? => **S** means the Southern Hemisphere and **W** means the Western Hemisphere.
+~ longitude = how far east or west of the prime meridian a place is
+~ prime meridian = the line at 0° longitude, through London
+~ coordinates = the two numbers that give a place's address
+? What does longitude tell you? | How far east or west you are | How far north or south you are | How cold it is | How deep the sea is :: Long lines run pole to pole.
+? Where is the prime meridian? | It goes through London | It goes around the middle of Earth | It goes through New York | It goes around the Arctic :: It is 0° longitude.
+! Which comes first in coordinates? | Latitude | Longitude | Time zone | Scale :: Latitude, then longitude.
+! A place is at 40° N, 75° W. Which way is it from the point 0°, 0°? | North and west | North and east | South and west | South and east :: N means north and W means west.
+! Which two lines cross at 0°, 0°? | The equator and the prime meridian | The two tropics | The poles | The Arctic Circle and the equator :: They cross in the Atlantic, off Africa.
+## Land, water and people | americas | {}
+^ I can name landforms and explain how people live with them.
+. Look at the coasts. Many big cities are near water. Why might that be?
+- **Landforms** are natural shapes of land: **mountain, hill, valley, plain, plateau, island, peninsula, canyon**.
+- An **island** has water all around. A **peninsula** has water on three sides.
+- A river starts at its **source** and flows to its **mouth**.
+- **Weather** is what it is like today. **Climate** is what it is usually like over many years.
+- People **adapt** to places, with warm coats or stilt houses. They also **change** places, with dams, roads and farms.
+- People often settle near water for drinking, farming, food and travel.
+> Is building a dam adapting to a place or changing it? => **Changing** it. The dam changes how the river flows. Wearing a raincoat would be adapting.
+~ landform = a natural shape of the land
+~ peninsula = land with water on three sides
+~ climate = the usual weather of a place over many years
+~ adapt = to change how you live to fit a place
+? Land with water on three sides is a… | peninsula | island | plain | valley :: Florida and Italy are peninsulas.
+? What is climate? | Usual weather over many years | Today's weather | A kind of map | A tall mountain :: Weather is one day. Climate is a long pattern.
+! Why did many cities start near rivers? | For water, food and travel | Rivers are always warm | Rivers have no bugs | Land there is always high :: Rivers gave people what they needed.
+! Which is an example of people changing the land? | Digging a canal | Wearing a hat | Using an umbrella | Swimming in a lake :: A canal reshapes the land.
+! What is the mouth of a river? | Where it flows into a sea or lake | Where it starts | Its deepest part | A waterfall :: The start is called the source.
+
+@ fractions | math | g4 | fraction | Fractions | Slice, compare and add fractions you can see.
+@std CCSS 3.NF.A, 4.NF.A, 4.NF.B, 5.NF.A, 5.NF.B
+## What a fraction means | front | {"params":{"a":3,"b":4},"layers":{"second":false,"line":true},"explode":0}
+^ I can read and make a fraction.
+. Change the orange top and bottom numbers. Which one changes how many slices there are? Which one colors them in?
+%reach Make five eighths, 5/8. | p:a == 5 & p:b == 8 | first | The bottom number is how many equal slices. ; The top number is how many are orange. | Eight equal slices, and you have five of them.
+- A **fraction** names part of a whole that is cut into **equal** parts.
+- The bottom number, the **denominator**, tells how many equal parts make one whole.
+- The top number, the **numerator**, tells how many parts you have.
+- A **unit fraction** has 1 on top, like ¼. The fraction ¾ is three ¼ pieces.
+> A pizza has 8 equal slices. You eat 3. What fraction is left? => 8 − 3 = 5 slices are left, so **5/8**.
+~ numerator = the top number: how many parts you have
+~ denominator = the bottom number: how many equal parts make a whole
+~ unit fraction = a fraction with 1 on top
+? In 3/5, what does the 5 tell you? | There are 5 equal parts in the whole | You have 5 parts | There are 5 wholes | You ate 5 :: The bottom number counts equal parts in one whole.
+? A bar has 6 equal pieces and 1 is eaten. What fraction is eaten? | 1/6 | 6/1 | 5/6 | 1/5 :: One out of six equal pieces.
+! A ribbon is cut into 10 equal parts and 7 are red. What fraction is red? | 7/10 | 3/10 | 10/7 | 7/3 :: Seven out of ten.
+! How many 1/8 pieces make 5/8? | 5 | 8 | 3 | 13 :: 5/8 is five one-eighths.
+! A square is cut into 4 parts that are not equal. One part is shaded. Is it 1/4? | No, the parts must be equal | Yes, there are 4 parts | Yes, 1 part is shaded | No, it is always 1/2 :: Fractions need equal parts.
+## Fractions on a number line | front | {"params":{"a":1,"b":3},"layers":{"second":false,"line":true}}
+^ I can place fractions on a number line, even ones bigger than 1.
+. A fraction is a number. It has its own place on the line. The tall marks are 0, 1 and 2.
+%reach Make a fraction that is more than 1 but less than 2. | m:first > 1.001 & m:first < 1.999 | first | The top number must be bigger than the bottom number. ; Try 5/4. | You need more than one pie to show it.
+- To place 3/4, cut the space from 0 to 1 into 4 equal jumps and count 3.
+- When top and bottom are the same, like 4/4, the fraction equals **1**.
+- When the top is bigger, the fraction is **more than 1**. 5/4 is one whole and ¼ more.
+- 5/4 can be written as a **mixed number**: 1¼.
+- To change 1¼ to a fraction: 1 whole is 4 fourths, plus 1 fourth, so 5/4.
+> Write 11/4 as a mixed number. => 4 goes into 11 two times, which is 8, with 3 left. So **2¾**.
+~ mixed number = a whole number and a fraction together, like 1¼
+~ improper fraction = a fraction whose top is as big as or bigger than its bottom
+? Which fraction equals 1? | 6/6 | 1/6 | 6/1 | 5/6 :: Six out of six parts is the whole thing.
+? Which is more than 1? | 7/5 | 5/7 | 4/5 | 5/5 :: The top is bigger than the bottom.
+! Write 9/4 as a mixed number. | 2¼ | 1¼ | 2½ | 4½ :: 8/4 is 2, and 1/4 is left.
+! Write 3½ as a fraction. | 7/2 | 5/2 | 31/2 | 3/2 :: 3 wholes are 6 halves, plus 1 half.
+! Which is closest to 0 on a number line? | 1/8 | 1/2 | 3/4 | 7/8 :: One small jump from 0.
+## Equal fractions | front | {"params":{"a":1,"b":2,"c":1,"d":4},"layers":{"second":true,"line":true}}
+^ I can find equivalent fractions and simplify.
+. Orange shows 1/2. Change the blue fraction until both cover the same amount.
+%reach Orange is 1/2. Make a blue fraction with a different bottom number that is equal to it. | m:compare == 0 & p:a == 1 & p:b == 2 & p:d > 2 | compare | Try 4 on the bottom. ; Half of the bottom number goes on top. | Different names, same amount.
+- **Equivalent fractions** are equal: ½ = 2/4 = 3/6 = 4/8.
+- Multiply the top and bottom by the **same number**: 2/3 × 4/4 = 8/12.
+- You can also divide both by the same number. That **simplifies** the fraction: 6/8 ÷ 2/2 = 3/4.
+- A fraction is in **simplest form** when only 1 divides both numbers.
+> Simplify 12/18. => Both can be divided by 6. 12 ÷ 6 = 2 and 18 ÷ 6 = 3, so **2/3**.
+~ equivalent fractions = fractions that name the same amount
+~ simplest form = when the top and bottom share no factor except 1
+? Which equals 1/3? | 2/6 | 2/3 | 1/6 | 3/1 :: Multiply top and bottom by 2.
+? Simplify 4/8. | 1/2 | 2/8 | 1/4 | 4/2 :: Divide both by 4.
+!n 3/4 = ?/12. What number goes on top? | 9 |  | 0 :: 4 × 3 = 12, so 3 × 3 = 9.
+! What is 10/15 in simplest form? | 2/3 | 5/15 | 1/5 | 3/2 :: Divide both by 5.
+! Which is not equal to 1/2? | 3/5 | 5/10 | 4/8 | 6/12 :: Half of 5 is 2½, not 3.
+## Comparing fractions | front | {"params":{"a":2,"b":3,"c":3,"d":4},"layers":{"second":true,"line":true}}
+^ I can compare two fractions and explain why.
+. Which is bigger, 2/3 or 3/4? Guess first, then look at the number line.
+%reach Keep orange at 2/3. Find a blue fraction bigger than 2/3 but smaller than 3/4. | p:a == 2 & p:b == 3 & m:second > 0.6668 & m:second < 0.7499 | second | Try a bottom number bigger than 4. ; Try 7ths or 10ths. | There is always another fraction in between.
+- **Same bottom**: more parts is bigger. 5/8 > 3/8.
+- **Same top**: a smaller bottom number means bigger parts. 3/4 > 3/8.
+- **Both different**: use ½ to help, or make the bottoms the same.
+- To compare 2/3 and 3/4, use twelfths: 8/12 and 9/12. So 3/4 is bigger.
+- Only compare fractions of the **same size whole**.
+> Which is bigger, 3/8 or 5/9? => Half of 8 is 4, so 3/8 is **less than ½**. Half of 9 is 4½, so 5/9 is **more than ½**. So 5/9 is bigger.
+~ common denominator = the same bottom number for two fractions
+? Which is bigger? | 1/3 | 1/5 | 1/8 | 1/10 :: Fewer parts means bigger parts.
+? Which sign goes between 5/6 and 4/6? | > | < | = | + :: Same size parts, and 5 is more than 4.
+! Which is largest? | 7/8 | 5/8 | 1/2 | 3/4 :: 7/8 is only one small piece away from 1.
+! Ana ate 2/5 of a cake and Ben ate 3/10 of it. Who ate more? | Ana | Ben | They ate the same | You can't tell :: 2/5 = 4/10, which is more than 3/10.
+! Put in order from smallest: 1/2, 1/6, 2/3. | 1/6, 1/2, 2/3 | 1/2, 2/3, 1/6 | 2/3, 1/2, 1/6 | 1/6, 2/3, 1/2 :: In sixths: 1/6, 3/6, 4/6.
+## Adding and subtracting | front | {"params":{"a":1,"b":4,"c":2,"d":4},"layers":{"second":true,"line":true}}
+^ I can add and subtract fractions.
+. Orange and blue have the same size slices. Count them together. Then try different bottoms.
+%reach Make two different fractions that add up to exactly 1. | m:sum between 0.9999 1.0001 & m:compare != 0 | sum | How much more does the orange pie need to be whole? ; Try 2/3 and 1/3. | Same size pieces let you count them up to a whole.
+- **Same bottom**: add or subtract the tops. Keep the bottom. 1/8 + 4/8 = 5/8.
+- **Different bottoms**: first make them the same. 1/2 + 1/3 = 3/6 + 2/6 = 5/6.
+- Never add the bottoms. The bottom tells the **size** of the piece, and that does not change.
+- For mixed numbers, add the wholes and the fractions, and trade if needed.
+> 3/4 − 1/3 => Use twelfths: 9/12 − 4/12 = **5/12**.
+~ like denominators = bottom numbers that are the same
+? What is 2/7 + 3/7? | 5/7 | 5/14 | 6/7 | 1/7 :: Add the tops and keep the sevenths.
+? To add 1/2 and 1/4, first change 1/2 to… | 2/4 | 1/4 | 2/2 | 1/6 :: Now both are fourths.
+! What is 1/2 + 1/5? | 7/10 | 2/7 | 2/10 | 1/7 :: 5/10 + 2/10 = 7/10.
+! What is 5/6 − 1/2? | 1/3 | 4/4 | 4/6 | 1/6 :: 5/6 − 3/6 = 2/6 = 1/3.
+! What is 1¾ + 2½? | 4¼ | 3¼ | 3¾ | 4½ :: 3 wholes and 3/4 + 2/4 = 5/4, which is 1¼. That makes 4¼.
+## Multiplying and dividing | tilt | {"params":{"a":3,"b":4,"c":1,"d":4},"layers":{"second":true,"line":true}}
+^ I can multiply fractions and divide with unit fractions.
+. Orange is 3/4 and blue is 1/4. How many blue slices fit in the orange? That is 3 × 1/4.
+- A whole number times a fraction: 3 × 1/4 = **3/4**. It is 1/4 added three times.
+- A fraction times a fraction: multiply **tops**, then **bottoms**. 1/2 × 3/4 = 3/8. "Of" means multiply.
+- Multiplying by a fraction **less than 1** makes a number **smaller**.
+- 3 ÷ 1/4 asks how many fourths are in 3. There are 4 in each whole, so **12**.
+- 1/3 ÷ 2 means share one third between two: **1/6**.
+> A recipe needs 2/3 cup of milk. You make half of it. How much milk? => ½ × 2/3 = 2/6 = **1/3 cup**.
+~ product = the answer when you multiply
+? What is 4 × 1/5? | 4/5 | 4/20 | 5/4 | 1/20 :: Four one-fifths.
+? What is 1/2 of 1/3? | 1/6 | 2/3 | 1/5 | 2/5 :: 1 × 1 over 2 × 3.
+! What is 2/3 × 3/5? | 2/5 | 5/8 | 6/8 | 10/9 :: 6/15 simplifies to 2/5.
+!n How many 1/3-cup scoops are in 4 cups? | 12 | scoops | 0 :: Three thirds in each cup, and 4 × 3 = 12.
+! You multiply 10 by 3/4. The answer is… | less than 10 | more than 10 | exactly 10 | zero :: You are taking only part of 10.

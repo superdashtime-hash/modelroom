@@ -1,0 +1,445 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://modelroom.example/schema/scene.schema.json",
+ "title": "Model scene",
+ "description": "One reusable 3D scene: which model to load, how it can be manipulated, where the camera goes and what the hotspots say. Topics from any grade can use it.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schemaVersion",
+  "id",
+  "model",
+  "look",
+  "params",
+  "layers",
+  "stage",
+  "timeline",
+  "cameras",
+  "hotspots",
+  "readouts",
+  "tutor"
+ ],
+ "properties": {
+  "$schema": {
+   "type": "string"
+  },
+  "schemaVersion": {
+   "const": "2.0"
+  },
+  "id": {
+   "$ref": "#/$defs/id"
+  },
+  "model": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "type",
+    "alt"
+   ],
+   "properties": {
+    "type": {
+     "type": "string",
+     "description": "Key in the model registry (js/models/index.js)."
+    },
+    "alt": {
+     "type": "string",
+     "minLength": 40,
+     "description": "What a learner who cannot see the canvas needs to know about it."
+    },
+    "note": {
+     "type": "string",
+     "description": "Shown beside the model: simplifications, scale, data sources."
+    },
+    "data": {
+     "type": "object",
+     "description": "Model-specific content such as routes or outlines. Validated by the model, not here."
+    }
+   }
+  },
+  "look": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "backdrop",
+    "tone",
+    "accent"
+   ],
+   "properties": {
+    "backdrop": {
+     "$ref": "#/$defs/color"
+    },
+    "accent": {
+     "$ref": "#/$defs/color"
+    },
+    "tone": {
+     "enum": [
+      "light",
+      "dark"
+     ]
+    },
+    "exposure": {
+     "type": "number"
+    },
+    "keyLight": {
+     "type": "number"
+    },
+    "environment": {
+     "type": "number"
+    }
+   }
+  },
+  "params": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/param"
+   }
+  },
+  "layers": {
+   "type": "array",
+   "maxItems": 9,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "label",
+     "default"
+    ],
+    "properties": {
+     "id": {
+      "$ref": "#/$defs/id"
+     },
+     "label": {
+      "type": "string"
+     },
+     "default": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "stage": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "Which stage tools this model supports. Leave one out and its control is not shown.",
+   "properties": {
+    "explode": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "label"
+     ],
+     "properties": {
+      "label": {
+       "type": "string"
+      }
+     }
+    },
+    "section": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "label"
+     ],
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "default": {
+       "$ref": "#/$defs/unit"
+      }
+     }
+    }
+   }
+  },
+  "timeline": {
+   "oneOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "label",
+      "min",
+      "max",
+      "rate",
+      "loop"
+     ],
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "min": {
+       "type": "number"
+      },
+      "max": {
+       "type": "number"
+      },
+      "default": {
+       "type": "number"
+      },
+      "rate": {
+       "type": "number",
+       "description": "Timeline units per real second. A model may override it."
+      },
+      "loop": {
+       "type": "boolean"
+      },
+      "autoplay": {
+       "type": "boolean"
+      },
+      "readout": {
+       "type": "string",
+       "description": "Measure shown beside the scrubber."
+      }
+     }
+    }
+   ]
+  },
+  "cameras": {
+   "type": "object",
+   "minProperties": 1,
+   "description": "Named keyframes. The first one is the opening view.",
+   "additionalProperties": {
+    "$ref": "#/$defs/camera"
+   }
+  },
+  "readouts": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "maxItems": 8,
+   "description": "Measures shown live in the controls panel."
+  },
+  "hotspots": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/hotspot"
+   }
+  },
+  "tutor": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "focus",
+    "misconceptions"
+   ],
+   "properties": {
+    "focus": {
+     "type": "string",
+     "description": "What the tutor should steer toward."
+    },
+    "misconceptions": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "starters": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ },
+ "$defs": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-zA-Z][a-zA-Z0-9-]*$"
+  },
+  "color": {
+   "type": "string",
+   "pattern": "^#[0-9a-f]{6}$"
+  },
+  "unit": {
+   "type": "number",
+   "minimum": 0,
+   "maximum": 1
+  },
+  "leveled": {
+   "description": "Same idea at two depths. `simple` serves elementary and middle school; `formal` serves high school and university.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "simple",
+    "formal"
+   ],
+   "properties": {
+    "simple": {
+     "type": "string"
+    },
+    "formal": {
+     "type": "string"
+    }
+   }
+  },
+  "param": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id",
+    "label",
+    "min",
+    "max",
+    "step",
+    "default"
+   ],
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "label": {
+     "type": "string"
+    },
+    "min": {
+     "type": "number"
+    },
+    "max": {
+     "type": "number"
+    },
+    "step": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "default": {
+     "type": "number"
+    },
+    "unit": {
+     "type": "string"
+    },
+    "discrete": {
+     "type": "boolean",
+     "description": "Jump rather than glide between values."
+    },
+    "names": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Shown in place of the number, one per whole value."
+    }
+   }
+  },
+  "camera": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "azimuth",
+    "elevation",
+    "distance"
+   ],
+   "properties": {
+    "azimuth": {
+     "type": "number",
+     "description": "Degrees around the model. 0 is the front, 90 its left side."
+    },
+    "elevation": {
+     "type": "number",
+     "minimum": -89,
+     "maximum": 89
+    },
+    "distance": {
+     "type": "number",
+     "exclusiveMinimum": 0,
+     "description": "For a square view; the stage backs up to suit narrow screens."
+    },
+    "target": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 3,
+     "maxItems": 3
+    }
+   }
+  },
+  "state": {
+   "description": "A partial scene state. Anything left out stays as the learner left it.",
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "params": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "number"
+     }
+    },
+    "layers": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "boolean"
+     }
+    },
+    "explode": {
+     "$ref": "#/$defs/unit"
+    },
+    "section": {
+     "$ref": "#/$defs/unit"
+    },
+    "time": {
+     "type": "number"
+    },
+    "playing": {
+     "type": "boolean"
+    }
+   }
+  },
+  "hotspot": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id",
+    "part",
+    "label",
+    "alt",
+    "text"
+   ],
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/id",
+     "description": "Also the anchor name the model positions."
+    },
+    "part": {
+     "$ref": "#/$defs/id"
+    },
+    "label": {
+     "type": "string",
+     "maxLength": 28
+    },
+    "alt": {
+     "type": "string",
+     "description": "Read by screen readers: where it is and what it looks like."
+    },
+    "text": {
+     "$ref": "#/$defs/leveled"
+    },
+    "layer": {
+     "$ref": "#/$defs/id",
+     "description": "Hide the hotspot when this layer is off."
+    },
+    "measures": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "op": {
+   "enum": [
+    "!=",
+    "<",
+    "<=",
+    "==",
+    ">",
+    ">=",
+    "between"
+   ]
+  }
+ }
+}

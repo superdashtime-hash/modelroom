@@ -1,0 +1,776 @@
+@g9 Chemistry of life | The molecules every living thing is built from.
+#
+^ I can explain water's properties.
+. Look at the bent shape: oxygen pulls electrons, so one end is slightly negative. | {"params":{"bonds":2,"lone":2},"layers":{"lone":true}}
+- Water is **polar**; molecules form **hydrogen bonds**. Results: **cohesion** (surface tension), **adhesion** (climbs plants), **high specific heat**, **ice floats**, **universal solvent**.
+- **pH** 0–14: < 7 acid, > 7 base; each step ×10. Blood 7.4. **Buffers** resist change.
+- **Atoms → molecules → macromolecules**. Life: C, H, O, N, P, S.
+> Why do lakes freeze from the top? => Ice is **less dense**
+~ polar = having slightly charged ends
+~ hydrogen bond = a weak attraction between a slightly positive H and a negative atom
+~ buffer = a substance that resists pH change
+? Water rises in a stem by | cohesion and adhesion | gravity | pumping | heat only :: Pull and stick.
+? pH 3 is how many times more acidic than pH 5? | 100 | 2 | 10 | 20 :: 10 × 10.
+! Which property keeps coasts mild? | High specific heat | Low density | Polarity of salt | Surface tension :: Slow to warm or cool.
+! Oil does not dissolve in water because it is | nonpolar | heavy | acidic | hot :: Like dissolves like.
+! Which has the most H⁺ ions? | pH 2 | pH 7 | pH 9 | pH 12 :: Most acidic.
+#
+^ I can describe carbohydrates and lipids.
+. Carbon makes four bonds, so it can build long chains and rings. | {"params":{"bonds":4,"lone":0}}
+- **Carbohydrates**: C, H, O (1:2:1). Monomer: **monosaccharide** (glucose). **Starch** (plants store), **glycogen** (animals), **cellulose** (walls), chitin. Quick energy.
+- **Lipids**: fats, oils, **phospholipids**, steroids. Nonpolar; long-term energy (9 kcal/g), insulation, membranes. **Saturated** (solid) vs. **unsaturated** (double bond, kink).
+- **Dehydration synthesis** joins, removes H_2O; **hydrolysis** splits, adds H_2O.
+> 3 glucose joined → how many waters removed? => **2**
+~ monomer = a small unit that links into a polymer
+~ polymer = a long chain of monomers
+~ hydrolysis = breaking a bond by adding water
+? Animals store glucose as | glycogen | starch | cellulose | chitin :: Liver, muscle.
+? Joining monomers | releases water | uses water | releases oxygen | breaks bonds :: Dehydration.
+!n How many water molecules form when 50 glucose units link in one chain? | 49 |  | 0 :: 50 − 1 = 49
+! Unsaturated fats are liquid because | kinks keep them apart | they are heavy | they have more H | they are proteins :: Double bonds.
+! Humans cannot digest | cellulose | starch | sucrose | glycogen :: Fiber.
+#
+^ I can describe proteins and nucleic acids.
+. Shape matters: a protein's job depends on how it folds, just as this molecule's job depends on its angle. | {}
+- **Proteins**: **20 amino acids** joined by **peptide bonds**. Contain N. Structure: **primary** (order), **secondary** (helix, sheet), **tertiary** (3-D fold), **quaternary** (several chains: hemoglobin).
+- Jobs: enzymes, muscle, antibodies, transport, hormones.
+- **Denature**: heat or pH unfolds it → stops working (cooked egg).
+- **Nucleic acids**: DNA, RNA; monomer **nucleotide**.
+> One wrong amino acid in hemoglobin => **Sickle-cell** disease
+~ amino acid = the building block of proteins
+~ denature = lose shape and function
+? Which element is in all proteins but not in simple sugars? | Nitrogen | Carbon | Oxygen | Hydrogen :: Amino group.
+? The order of amino acids is the | primary structure | secondary | tertiary | quaternary :: Sequence.
+! Boiling an enzyme stops it because | its shape changes | it evaporates | it gains mass | peptide bonds double :: Denatured.
+! Monomer of DNA: | nucleotide | amino acid | glucose | fatty acid :: Sugar, phosphate, base.
+!n A chain has 120 amino acids. How many peptide bonds? | 119 |  | 0 :: 120 − 1 = 119
+#
+^ I can explain enzymes.
+. A substrate must fit the active site, as atoms fit around this center. | {}
+- **Enzymes**: protein **catalysts**: lower **activation energy**; reusable; specific. **Substrate** binds the **active site** (induced fit).
+- Rate depends on **temperature**, **pH** (each has an **optimum**), substrate and enzyme amount.
+- **Saturation**: rate levels off.
+- **Inhibitors**: competitive (block the site), noncompetitive (change shape). Names end **-ase**.
+> Pepsin works at pH 2; in the intestine (pH 8)? => It **stops**
+~ active site = the part of an enzyme where the substrate binds
+~ substrate = the molecule an enzyme acts on
+? An enzyme speeds a reaction by | lowering activation energy | adding heat | being used up | changing products :: Easier path.
+? Lactase breaks down | lactose | lipids | protein | starch :: -ase.
+! Adding more substrate no longer raises the rate. The enzymes are | saturated | denatured | absent | inhibited by water :: All busy.
+! A drug shaped like the substrate that blocks the site is a | competitive inhibitor | cofactor | product | noncompetitive inhibitor :: Competes.
+! A human enzyme is best near | 37°C | 0°C | 70°C | 100°C :: Body heat.
+@g9 Cell structure and transport | Inside the smallest unit of life, and across its border.
+#
+^ I can compare prokaryotes and eukaryotes.
+. This is a eukaryotic cell. Find the nucleus: bacteria have none. | {"layers":{"inside":true}}
+- **Both**: membrane, cytoplasm, DNA, **ribosomes**. **Prokaryotes** (bacteria, archaea): no nucleus, small (1–10 µm), circular DNA. **Eukaryotes**: nucleus, membrane-bound organelles, larger (10–100 µm).
+- **Cell theory**: all life is cells; the basic unit; from other cells.
+- **Endosymbiosis**: mitochondria and chloroplasts were once bacteria (own DNA, double membrane).
+- Small cells: high **surface area : volume**.
+> 1 cm cube: 6 : 1. 2 cm cube => 24 : 8 = **3 : 1**
+~ prokaryote = a cell without a nucleus
+~ eukaryote = a cell with a nucleus
+? Which is in both types? | Ribosomes | Nucleus | Mitochondria | Golgi :: Make protein.
+? Evidence for endosymbiosis: | mitochondria have their own DNA | cells are round | plants are green | nuclei divide :: Like bacteria.
+!n A cube cell has 3 µm sides. What is its surface area divided by its volume? | 2 |  | 0 :: (6 × 3 × 3) ÷ (3 × 3 × 3) = 2
+! Why are cells small? | To trade materials fast enough | To hide | To save DNA | To float :: SA:V.
+! Bacteria are | prokaryotes | eukaryotes | viruses | organelles :: No nucleus.
+#
+^ I can match organelles to jobs.
+. Tap through the parts and say each job aloud. | {"layers":{"inside":true}}
+- **Protein route**: nucleus (DNA) → **ribosome** → **rough ER** → vesicle → **Golgi** (package) → membrane/out.
+- **Mitochondria**: ATP. **Chloroplast**: sugar. **Lysosome**: digests. **Smooth ER**: lipids, detox. **Vacuole**: storage, pressure. **Cytoskeleton**: shape, movement. **Cell wall**: plants, fungi, bacteria.
+- Structure fits job: muscle cells have many mitochondria.
+> Pancreas cells make much insulin => lots of **rough ER and Golgi**
+~ organelle = a cell part with a job
+~ vesicle = a small membrane sac that carries material
+? What packages and ships proteins? | Golgi | Lysosome | Nucleolus | Vacuole :: Post office.
+? Cells that need much energy have many | mitochondria | vacuoles | chloroplasts | walls :: ATP.
+! Order for a secreted protein: | ribosome, rough ER, Golgi, membrane | Golgi, ribosome, ER, nucleus | membrane, Golgi, ER, ribosome | lysosome, ER, Golgi, wall :: Route.
+! Tay-Sachs: waste builds up as an enzyme is missing in | lysosomes | ribosomes | chloroplasts | the wall :: Digestion.
+! Found in plants, not animals: | chloroplasts and cell wall | mitochondria | ribosomes | ER :: And large vacuole.
+#
+^ I can describe the membrane.
+. Switch on the surface and picture two layers of phospholipids. | {"layers":{"surface":true}}
+- **Fluid mosaic**: **phospholipid bilayer** (heads love water, tails avoid it) + **proteins**, cholesterol, carbohydrate tags.
+- **Selectively permeable**: small nonpolar (O_2, CO_2) pass; ions, large polar need **proteins**.
+- **Channels, carriers, pumps, receptors**.
+- Cholesterol keeps it steady.
+> Glucose enters by => a **carrier protein** (facilitated diffusion)
+~ phospholipid bilayer = the two-layer sheet of a membrane
+~ selectively permeable = letting only some things through
+? The inside of the bilayer is | hydrophobic | hydrophilic | salty | full of water :: Tails.
+? What crosses freely? | Oxygen | Na⁺ | Glucose | Protein :: Small, nonpolar.
+! Carbohydrate chains on the surface help with | cell recognition | making ATP | digestion | movement of DNA :: ID tags.
+! *Fluid* means | parts can drift sideways | it is water | it leaks | it melts :: Mosaic moves.
+! Ions need a protein because they are | charged | too light | nonpolar | gases :: Tails repel.
+#
+^ I can predict diffusion and osmosis.
+. Imagine water moving across this border toward the saltier side. | {"layers":{"surface":true}}
+- **Diffusion**: high → low, no energy. **Osmosis**: water toward **more solute**. **Facilitated**: through proteins, no energy. **Active transport**: low → high, **ATP** (Na⁺/K⁺ pump: 3 out, 2 in). **Endo/exocytosis**: vesicles.
+- **Hypertonic** solution (more solute outside) → cell **shrinks**. **Hypotonic** → **swells**, may burst. **Isotonic**: same.
+- Plants: hypotonic → firm (**turgor**); hypertonic → **plasmolysis**.
+> Red cell in pure water => **bursts**
+~ osmosis = the diffusion of water across a membrane
+~ hypertonic = having more solute than the cell
+~ active transport = moving against the gradient using energy
+? Salted slugs lose water because outside is | hypertonic | hypotonic | isotonic | acidic :: Water leaves.
+? Which needs ATP? | Na⁺/K⁺ pump | Osmosis | Diffusion of O₂ | Facilitated diffusion :: Uphill.
+! A cell is 0.9% salt, the solution 5%. Water moves | out of the cell | in | both equally | not at all :: Toward solute.
+!n The pump moves 3 Na⁺ out for each ATP. How many leave with 40 ATP? | 120 | ions | 0 :: 3 × 40 = 120
+! White cells swallow bacteria by | endocytosis | osmosis | exocytosis | diffusion :: Engulf.
+@g9 Photosynthesis and cellular respiration | How life captures energy and spends it.
+#
+^ I can explain ATP.
+. Find a mitochondrion. This is where most ATP is made. | {"layers":{"inside":true}}
+- **ATP**: adenosine + **3 phosphates**. ATP → ADP + P + **energy**. Recharged from food: ADP + P → ATP.
+- Rechargeable battery; you recycle about your own body weight each day.
+- Uses: transport, movement, building.
+- **Autotrophs** make food; **heterotrophs** eat.
+> Break the last phosphate => **energy** released, ADP left
+~ ATP = the molecule cells use for energy
+~ autotroph = an organism that makes its own food
+? ATP becomes ADP by losing | a phosphate | a sugar | oxygen | water only :: Tri → di.
+? ATP is most like a | rechargeable battery | fuel tank for years | wall | seed :: Short term.
+! Which stores energy long term? | Fat | ATP | ADP | Phosphate :: Dense.
+! A mushroom is a | heterotroph | autotroph | producer | plant :: Absorbs food.
+! Which process needs ATP? | Muscle contraction | Diffusion | Osmosis | Sunlight :: Work.
+#
+^ I can explain photosynthesis.
+. In a plant cell, picture stacks of discs inside each chloroplast. | {"params":{"kind":1},"layers":{"inside":true}}
+- **6CO_2 + 6H_2O + light → C_6H_{12}O_6 + 6O_2**. **Light reactions** (thylakoid): split **water**, release **O_2**, make **ATP, NADPH**. **Calvin cycle** (stroma): use them + **CO_2** → sugar (enzyme **RuBisCO**).
+- **Chlorophyll** absorbs red and blue, **reflects green**.
+- Limits: light, CO_2, temperature.
+- **Stomata** open: gas in, water out. C4 and CAM save water.
+> Where does the O_2 come from? => **Water**
+~ thylakoid = the disc where light reactions happen
+~ stroma = the fluid where the Calvin cycle happens
+~ Calvin cycle = the steps that build sugar from CO₂
+? The Calvin cycle needs | CO₂, ATP and NADPH | O₂ and light | glucose | only water :: From light reactions.
+? Plants look green because green light is | reflected | absorbed | made | bent :: Not used much.
+! The light reactions happen in the | thylakoids | stroma | nucleus | mitochondria :: Stacks.
+! Raising light further does nothing. What may limit? | CO₂ or temperature | Light | Oxygen | Chlorophyll color :: Another factor.
+!n How many CO₂ are needed to make 2 glucose? | 12 |  | 0 :: 6 × 2 = 12
+#
+^ I can trace respiration.
+. Follow glucose: first the cytoplasm, then the mitochondrion. | {"layers":{"inside":true}}
+- **C_6H_{12}O_6 + 6O_2 → 6CO_2 + 6H_2O + ATP**.
+- 1 **Glycolysis** (cytoplasm): glucose → 2 pyruvate; net **2 ATP**, NADH; no O_2. 2 **Krebs cycle** (matrix): CO_2, **2 ATP**, NADH, FADH_2. 3 **Electron transport chain** (inner membrane): about **28–34 ATP**; O_2 is the **final electron acceptor** → water.
+- Total about **30–38**. **H⁺ gradient** drives **ATP synthase**.
+- Folds (**cristae**) add area.
+> Why do we breathe O_2? => To **accept electrons** at the end of the chain
+~ glycolysis = splitting glucose in the cytoplasm
+~ electron transport chain = the step that makes most ATP
+? Which step makes the most ATP? | Electron transport chain | Glycolysis | Krebs | Fermentation :: About 30.
+? CO₂ is released mainly in | the Krebs cycle | glycolysis | the ETC | photosynthesis :: Matrix.
+! Cyanide blocks the electron transport chain. Cells die because | ATP making nearly stops | CO₂ builds | glucose is gone | water leaves :: Energy.
+! Oxygen's role is to | accept electrons, forming water | split glucose | carry CO₂ | make NADH :: End of the chain.
+! Respiration and photosynthesis are | nearly opposite equations | the same | only in animals | both in chloroplasts :: Products are reactants.
+#
+^ I can explain fermentation.
+. With no oxygen, only the steps in the cytoplasm keep going. | {"layers":{"inside":true}}
+- No O_2 → **anaerobic**: glycolysis + **fermentation**, which remakes **NAD⁺**. Only **2 ATP** per glucose.
+- **Lactic acid**: muscles, yogurt. **Alcoholic**: yeast → ethanol + CO_2 (bread, beer).
+- Fast but wasteful.
+- Oxygen debt: heavy breathing after a sprint.
+> Why does dough rise? => **CO_2** bubbles from yeast
+~ anaerobic = without oxygen
+~ fermentation = making ATP without oxygen
+? Yeast makes | ethanol and CO₂ | lactic acid | oxygen | glucose :: Alcoholic.
+? The key purpose of fermentation is to | remake NAD⁺ so glycolysis can go on | make much ATP | use O₂ | make water :: Recycle.
+!n Aerobic gives 32 ATP per glucose; fermentation 2. How many times more is aerobic? | 16 | times | 0 :: 32 ÷ 2 = 16
+! During a sprint muscles make | lactic acid | ethanol | starch | chlorophyll :: Short of O₂.
+! Yogurt is made by bacteria doing | lactic acid fermentation | photosynthesis | alcoholic fermentation | the Calvin cycle :: Sour.
+@g9 Cell cycle, mitosis and meiosis | One cell becomes two, or four different ones.
+#
+^ I can describe the cell cycle.
+. Look at the nucleus: its DNA must be copied before the cell can split. | {"layers":{"inside":true}}
+- **Interphase** (about 90%): **G_1** grow, **S** copy DNA, **G_2** prepare. Then **M**: mitosis + **cytokinesis**. **G_0**: resting (nerves).
+- **Sister chromatids** joined at the **centromere**.
+- **Checkpoints** stop damaged cells.
+- Reasons: growth, repair, replace.
+> DNA amount: 1 → after S => **2** copies, same number of chromosomes
+~ interphase = the growth and DNA copying time
+~ chromatid = one copy of a doubled chromosome
+? DNA is copied in | S phase | G₁ | G₂ | M :: Synthesis.
+? Most of a cell's life is | interphase | prophase | cytokinesis | anaphase :: About 90%.
+!n In a sample of 200 cells, 20 are in mitosis. What percent are in interphase? | 90 | % | 0 :: (200 − 20) ÷ 200 × 100 = 90
+! Nerve cells that no longer divide are in | G₀ | S | M | G₂ :: Resting.
+! A checkpoint finds broken DNA. The cell should | repair or self-destruct | divide faster | skip S | make more copies :: Safety.
+#
+^ I can order the stages of mitosis.
+. In your mind, line up the chromosomes across the middle of this cell. | {"layers":{"inside":true}}
+- **PMAT**: **Prophase** (condense, spindle forms, envelope breaks), **Metaphase** (**middle**), **Anaphase** (**apart**), **Telophase** (two nuclei).
+- **Cytokinesis**: animals pinch (**cleavage furrow**); plants build a **cell plate**.
+- Result: **2 identical diploid** cells: 46 → 46.
+- Asexual reproduction uses it.
+> Chromatids moving to opposite ends => **Anaphase**
+~ mitosis = division that makes two identical nuclei
+~ spindle = fibers that pull chromosomes
+? Chromosomes line up in | metaphase | prophase | anaphase | telophase :: M for middle.
+? Plants divide the cytoplasm with | a cell plate | a furrow | a spindle | a vacuole :: Wall.
+!n A cell with 24 chromosomes divides by mitosis. How many has each daughter cell? | 24 |  | 0 :: 48 ÷ 2 = 24
+! Daughter cells of mitosis are | genetically identical | half | all different | haploid :: Copies.
+! Order: | prophase, metaphase, anaphase, telophase | metaphase, prophase, telophase, anaphase | anaphase, telophase, prophase, metaphase | telophase, anaphase, metaphase, prophase :: PMAT.
+#
+^ I can explain meiosis.
+. Two divisions in a row turn one cell like this into four with half the chromosomes. | {"layers":{"inside":true}}
+- **Meiosis**: 1 diploid (2n) → **4 haploid (n)**, all **different**. Makes **gametes**. Human 46 → 23.
+- **Meiosis I** separates **homologous pairs**; **II** separates sister chromatids.
+- Variety from **crossing over** (prophase I), **independent assortment** (2^{23} ≈ 8 million) and random fertilization.
+- n + n → **zygote** 2n.
+> 2n = 8; combinations by assortment? => 2⁴ = **16**
+~ haploid = having one set of chromosomes
+~ diploid = having two sets
+~ crossing over = exchange of DNA between homologous chromosomes
+? Crossing over happens in | prophase I | metaphase II | interphase | telophase I :: Pairs touch.
+? Meiosis makes | gametes | skin cells | clones | bacteria :: Sperm, egg.
+!n 2n = 38 in a cat. How many chromosomes are in its egg? | 19 |  | 0 :: 38 ÷ 2 = 19
+! Homologous chromosomes separate in | anaphase I | anaphase II | prophase II | mitosis :: First division.
+! Siblings differ mainly because of | assortment, crossing over, random fertilization | mitosis | diet | G₀ :: Shuffling.
+#
+^ I can explain division errors and cancer.
+. When the controls break, a cell like this copies itself without stopping. | {"layers":{"inside":true}}
+- **Nondisjunction**: chromosomes fail to separate → **trisomy 21** (Down syndrome), Turner (X), Klinefelter (XXY). Seen on a **karyotype**.
+- **Cancer**: uncontrolled division. **Proto-oncogenes** (gas) stuck on; **tumor suppressors** (brakes, **p53**, BRCA) lost.
+- **Benign** stays; **malignant** spreads (**metastasis**).
+- Causes: smoking, UV, some viruses (HPV), age, genes. Chemo hits dividing cells.
+> Why do hair cells suffer from chemo? => They **divide fast** too
+~ nondisjunction = failure of chromosomes to separate
+~ metastasis = the spread of cancer to other parts
+? Three copies of chromosome 21 cause | Down syndrome | cancer | Turner syndrome | anemia :: Trisomy.
+? A tumor suppressor gene acts like | brakes | gas | wheels | fuel :: Stops division.
+! Tumor that spreads is | malignant | benign | haploid | normal :: Metastasis.
+!n A person with trisomy 21 has how many chromosomes in each cell? | 47 |  | 0 :: 46 + 1 = 47
+! Which vaccine lowers cancer risk? | HPV | Flu | Tetanus | Rabies :: Cervical cancer.
+@g9 Mendelian genetics | Predict offspring with simple probability.
+#
+^ I can solve monohybrid crosses.
+. Each parent gives one strand; the offspring has one allele from each. | {}
+- **Law of segregation**: allele pairs separate in gametes. **Dominance**.
+- **Aa × Aa**: genotype 1:2:1, phenotype **3:1**. **Aa × aa**: 1:1. **AA × aa**: all Aa.
+- **Test cross** with aa shows whether a dominant parent is AA or Aa.
+- Ratios are **expected**; small families vary.
+> Test cross gives any recessive offspring => parent is **Aa**
+~ segregation = separation of alleles into different gametes
+~ test cross = a cross with a homozygous recessive
+? Aa × aa gives recessive in | 50% | 25% | 75% | 0% :: Half.
+?n Aa × Aa: how many of 200 offspring are expected to show the recessive trait? | 50 |  | 0 :: 200 ÷ 4 = 50
+! Which cross gives all dominant phenotype? | AA × aa | Aa × Aa | Aa × aa | aa × aa :: All Aa.
+!n Aa × Aa: what percent of offspring are expected to be heterozygous? | 50 | % | 0 :: 2 ÷ 4 × 100 = 50
+! 48 tall and 52 short plants come from a cross. The parents were likely | Tt × tt | Tt × Tt | TT × tt | tt × tt :: About 1:1.
+#
+^ I can solve dihybrid crosses.
+. Genes on different chromosomes sort on their own. | {}
+- **Independent assortment**. **AaBb × AaBb → 9:3:3:1**.
+- Shortcut: **multiply** separate chances. P(aabb) = ¼ × ¼ = 1/16.
+- Gametes of AaBb: AB, Ab, aB, ab.
+- **Linked** genes break the rule.
+> AaBb × AaBb, P(A_ bb) => ¾ × ¼ = **3/16**
+~ dihybrid cross = a cross following two traits
+~ independent assortment = genes on different chromosomes separate independently
+?n AaBb × AaBb with 320 offspring: how many are expected to be aabb? | 20 |  | 0 :: 320 ÷ 16 = 20
+? How many kinds of gametes does AaBbCC make? | 4 | 2 | 8 | 6 :: 2 × 2 × 1.
+!n AaBb × aabb: what percent are expected to be AaBb? | 25 | % | 0 :: 0.5 × 0.5 × 100 = 25
+! The chance of A_B_ from AaBb × AaBb is | 9/16 | 3/16 | 1/16 | 3/4 :: ¾ × ¾.
+! Genes close together on one chromosome are | linked | independent | recessive | sex-linked always :: Travel together.
+#
+^ I can use other patterns.
+. The code is the same, but not every gene is simply dominant or recessive. | {}
+- **Incomplete dominance**: blend: RR red, RW **pink**. **Codominance**: both show: AB blood, roan cattle. **Multiple alleles**: I^{A}, I^{B}, i.
+- **Sex-linked** (X): color blindness, hemophilia: more in **males** (one X).
+- **Polygenic**: height, skin: bell curve. **Epistasis**; **environment** too.
+- Type **O** = ii; donor to all.
+> I^{A}i × I^{B}i => **A, B, AB, O**, ¼ each
+~ codominance = both alleles show fully
+~ incomplete dominance = the mix is in between
+~ sex-linked = carried on a sex chromosome
+? Pink from red × white is | incomplete dominance | codominance | epistasis | polygenic :: Blend.
+? A colorblind father and noncarrier mother have sons who are | all normal | all colorblind | half colorblind | carriers :: Sons get his Y.
+!n A carrier mother and normal father: what percent of sons are expected to be colorblind? | 50 | % | 0 :: 1 ÷ 2 × 100 = 50
+! Parents AB and O can have children of type | A or B | AB or O | O only | AB only :: Iᴬi or Iᴮi.
+! A trait with a wide range such as height is | polygenic | codominant | sex-linked | simple dominant :: Many genes.
+#
+^ I can read pedigrees.
+. Track one allele from grandparent to grandchild along this code. | {}
+- □ male, ○ female, filled = affected; line = mating.
+- **Recessive**: two unaffected parents, affected child; can **skip**. **Dominant**: every affected child has an affected parent.
+- **X-linked recessive**: mostly males; no father-to-son.
+- Work out genotypes starting from **affected recessives**.
+> Unaffected parents, affected daughter => **autosomal recessive**
+~ pedigree = a chart of a trait through a family
+~ carrier = a person with one recessive allele who shows no trait
+? Two unaffected parents have an affected child. Both are | carriers | homozygous dominant | affected | unrelated to it :: Aa × Aa.
+? Trait in every generation, never from unaffected parents: | dominant | recessive | X-linked recessive | mitochondrial :: No skipping.
+!n Two carriers of cystic fibrosis: what percent chance is there of an affected child? | 25 | % | 0 :: 1 ÷ 4 × 100 = 25
+! Father-to-son passing rules out | X-linkage | dominance | recessive | autosomes :: Son gets Y.
+! In a pedigree a filled circle is | an affected female | an affected male | a carrier male | a twin :: ○ female.
+@g9 Evolution | Descent with modification, tested from every side.
+#
+^ I can use evidence for evolution.
+- **Fossils** (*Archaeopteryx*, *Tiktaalik*), **biogeography** (islands), **homologous** and **vestigial** parts, **embryology**, **molecular** (DNA, cytochrome c), **direct observation** (resistance).
+- **Convergent** evolution → **analogous** parts (shark, dolphin). **Divergent** → homologous.
+- **Relative** and **radiometric** dating.
+- Earth 4.54 billion years; first cells ~3.8–3.5 billion.
+> Human and chimp cytochrome c are identical; yeast differs a lot => **Recent** shared ancestor with chimps
+~ homologous = similar because of shared ancestry
+~ convergent evolution = unrelated species growing alike
+? Bat and butterfly wings are | analogous | homologous | vestigial | embryonic :: Same job only.
+?n A half-life is 5,730 years. How old is a bone with 1/4 of its carbon-14? | 11460 | years | 0 :: 5730 × 2 = 11460
+! Strongest evidence for close relation: | similar DNA sequences | same color | same habitat | same size :: Molecular.
+! Species on islands resemble those | on the nearest mainland | in the same climate far away | in zoos | in fossils only :: Biogeography.
+! Goosebumps in humans are | vestigial | analogous | convergent | harmful :: From furry ancestors.
+#
+^ I can explain natural selection.
+- **Overproduction → variation → selection → adaptation**. Acts on **phenotype**; changes allele frequency.
+- **Directional** (one extreme), **stabilizing** (middle), **disruptive** (both extremes), **sexual**.
+- Peppered moths, finch beaks, antibiotic-resistant **MRSA**.
+- Not goal-directed, not perfect.
+> Birth weight: very small and very large survive less => **Stabilizing**
+~ directional selection = favoring one extreme
+~ stabilizing selection = favoring the average
+? Drought leaves only big hard seeds; big beaks rise. | Directional | Stabilizing | Disruptive | Artificial :: One extreme.
+? Selection acts directly on | phenotype | genotype unseen | mutations wished for | species plans :: What shows.
+! Light and dark mice survive, medium do not: | disruptive | stabilizing | directional | sexual :: Two extremes.
+! Insecticide *causes* resistance? Better: | it selects insects already resistant | insects decide to resist | it feeds them | it makes needed genes :: Variation first.
+!n Average beak depth goes from 9.4 mm to 10.2 mm. By how many mm did it rise? | 0.8 | mm | 0 :: 10.2 − 9.4 = 0.8
+#
+^ I can explain speciation.
+- **Biological species concept**: interbreed, fertile young. **Reproductive isolation**: **geographic (allopatric)**, **behavioral**, **temporal**, mechanical, gametic; hybrids weak or sterile.
+- **Sympatric**: same place (plant **polyploidy**).
+- **Gradualism** vs. **punctuated equilibrium**. **Adaptive radiation**.
+- **Extinction**: background vs. mass (5; K–Pg 66 million years ago).
+> Two frogs breed in different months => **Temporal** isolation
+~ reproductive isolation = being unable to interbreed
+~ adaptive radiation = one species giving rise to many in new niches
+? A canyon divides squirrels. | Allopatric speciation | Sympatric | Temporal | Polyploidy :: Geography.
+? Different mating songs are | behavioral isolation | temporal | mechanical | geographic :: Courtship.
+! Darwin's finches are an example of | adaptive radiation | convergence | mass extinction | cloning :: Many beaks.
+! Long stable periods with short bursts of change: | punctuated equilibrium | gradualism | stabilizing | drift :: Fossil gaps.
+! Mules show that horses and donkeys are | separate species | one species | identical | extinct :: Sterile hybrid.
+#
+^ I can use population genetics.
+- **Gene pool**, **allele frequency**. Causes of change: **mutation, gene flow, genetic drift** (chance; small populations), **nonrandom mating, selection**.
+- **Bottleneck** (cheetahs), **founder effect** (Amish).
+- **Hardy–Weinberg** (no change): **p + q = 1**, **p² + 2pq + q² = 1**. q² = recessive.
+- Start from **q²**.
+> 16% recessive => q = 0.4, p = 0.6; carriers 2pq = **48%**
+~ genetic drift = random change in allele frequency
+~ founder effect = loss of variety when a few start a new group
+?n q² = 0.09. What is p? | 0.7 |  | 0 :: 1 − 0.09 ÷ 0.3 = 0.7
+? A storm kills most lizards by chance. | Bottleneck | Gene flow | Mutation | Selection :: Drift.
+!n p = 0.8 and q = 0.2. What fraction are heterozygous? | 0.32 |  | 0 :: 2 × 0.8 × 0.2 = 0.32
+! Gene flow means | alleles move by migration | DNA copies | chance deaths | breeding by choice :: In or out.
+! Drift is strongest in | small populations | large ones | plants | none :: Chance matters more.
+@g9 Classification and diversity | Sorting millions of species into a family tree.
+#
+^ I can explain taxonomy.
+- **Domain, kingdom, phylum, class, order, family, genus, species** (*Dear King Philip Came Over For Good Soup*).
+- **Binomial**: *Homo sapiens*: genus capital, italic. **Linnaeus**.
+- **3 domains**: **Bacteria, Archaea, Eukarya**. Kingdoms: Protists, Fungi, Plants, Animals.
+- **Cladistics**: shared **derived** traits; **clade** = ancestor + all descendants. **Dichotomous key**.
+> *Canis lupus* and *Canis latrans* => same **genus**
+~ taxonomy = the science of naming and grouping living things
+~ clade = an ancestor and all its descendants
+? Correct form: | *Felis catus* | felis Catus | Felis Catus | FELIS catus :: Genus capital.
+? Which share the most? | Same family | Same order | Same class | Same phylum :: Smallest group listed.
+! Archaea differ from bacteria in | genes and membrane chemistry | having nuclei | being animals | size only :: Separate domain.
+! Birds are in the same clade as | crocodiles and dinosaurs | bats | insects | flying fish :: Archosaurs.
+! The broadest group is | domain | species | family | genus :: Three.
+#
+^ I can compare bacteria and viruses.
+- **Bacteria**: living cells, divide by **binary fission**; most harmless or helpful; **antibiotics** work. Shapes: cocci, bacilli, spirilla. **Conjugation** swaps DNA.
+- **Viruses**: DNA or RNA in a **protein coat**; **not cells**; need a **host**. **Lytic** (burst) and **lysogenic** (hide). **Vaccines**, antivirals; antibiotics **do not** work.
+- **Archaea**: extreme places.
+- **Prions**: misfolded proteins.
+> Doctor refuses antibiotics for a cold. Why? => It is a **virus**
+~ binary fission = splitting in two
+~ host = the organism a parasite or virus uses
+? Which has cells? | Bacteria | Viruses | Both | Neither :: Prokaryotes.
+? Virus bursts the cell in the | lytic cycle | lysogenic cycle | fission | conjugation :: Lyse = break.
+!n A bacterium divides every 20 minutes. How many are there after 2 hours from one? | 64 |  | 0 :: 2 × 2 × 2 × 2 × 2 × 2 = 64
+! HIV attacks | helper T cells | red cells | nerves | skin :: Immune system.
+! Viruses are often called nonliving because they | cannot reproduce without a host | have no genes | are large | eat :: No metabolism.
+#
+^ I can compare fungi and plants.
+- **Fungi**: **chitin** walls, **hyphae**, digest outside then absorb; **decomposers**; yeast, molds, mushrooms; penicillin.
+- **Plants**: cellulose, chloroplasts. **Bryophytes** (moss, no vessels) → **ferns** (**xylem, phloem**, spores) → **gymnosperms** (cones, naked seeds) → **angiosperms** (flowers, fruit; **monocots/dicots**).
+- **Mycorrhizae**: fungi help roots.
+- **Alternation of generations**.
+> Pine tree => **Gymnosperm**
+~ hyphae = threads that make up a fungus
+~ vascular tissue = tubes that carry water and food
+? Fungal cell walls are made of | chitin | cellulose | protein | starch :: Like insects.
+? Which plant has no vessels? | Moss | Fern | Pine | Rose :: Small, damp.
+! Xylem carries | water up | sugar | spores | air :: Phloem carries food.
+! Fruit is found in | angiosperms | ferns | mosses | gymnosperms :: Flowering.
+! Why did seeds help plants on land? | They resist drying and carry food | They need water to swim | They are heavy | They make spores :: Protect embryo.
+#
+^ I can compare animal groups.
+- **Invertebrates** (95%+): **sponges, cnidarians** (stinging), **flatworms, annelids, mollusks, arthropods** (most species), **echinoderms**.
+- **Chordates**: fish, **amphibians, reptiles, birds, mammals**. **Endotherm** (birds, mammals) vs. **ectotherm**.
+- **Symmetry**: radial, bilateral. **Exoskeleton** vs. endo. Trends: head (**cephalization**), body cavity.
+- **Amniotic egg**: freed reptiles from water.
+> Eight legs, exoskeleton => **Arachnid** (arthropod)
+~ ectotherm = an animal warmed by its surroundings
+~ arthropod = an animal with jointed legs and an exoskeleton
+? The phylum with the most species: | Arthropods | Chordates | Mollusks | Sponges :: Insects.
+? A jellyfish has | radial symmetry | bilateral | none | five-part :: Like a wheel.
+! Which are endotherms? | Birds and mammals | Reptiles | Amphibians | Fish mostly :: Make own heat.
+! An octopus is a | mollusk | arthropod | chordate | cnidarian :: With snails.
+! The amniotic egg allowed | laying eggs on land | flight | live birth only | gills :: Shell and fluid.
+@g9 Ecology | Energy flows, matter cycles, and populations rise and fall.
+#
+^ I can trace energy flow.
+- **Producers → primary → secondary → tertiary consumers; decomposers**. Only about **10%** passes up; the rest is heat and life.
+- **Pyramids** of energy (never upside down), biomass, numbers.
+- **GPP − respiration = NPP**.
+- **Biomagnification**. **Biotic/abiotic**; organism → population → community → ecosystem → biome.
+> 20,000 kcal in grass → hawk (3 steps up) => 20,000 → 2,000 → 200 → **20**
+~ trophic level = a step in a food chain
+~ biomass = the total mass of living material
+?n Producers have 50,000 kcal. How much reaches secondary consumers? | 500 | kcal | 0 :: 50000 × 0.1 × 0.1 = 500
+? Why few top predators? | Little energy reaches them | They are lazy | Too big to count | They live long :: 10% rule.
+!n GPP is 900 and respiration 400. What is NPP? | 500 |  | 0 :: 900 − 400 = 500
+! Eating plants instead of beef feeds more people since it | skips an energy loss | tastes better | has more water | needs sun :: Lower level.
+! All the deer in a forest are | a population | a community | an ecosystem | a biome :: One species.
+#
+^ I can trace cycles of matter.
+- **Carbon**: photosynthesis takes in; respiration, burning, decay put back; oceans, fossil fuels store. **Nitrogen**: **fixation** by bacteria (roots of legumes), lightning → **nitrification** → plants → **denitrification**. **Phosphorus**: rock, no gas; slow. **Water**.
+- N_2 is 78% of air but unusable by most.
+- **Fertilizer runoff** → **eutrophication**.
+> Farmer rotates corn with soybeans => **Nitrogen** returned to soil
+~ nitrogen fixation = turning N₂ into forms plants can use
+~ eutrophication = overgrowth from extra nutrients, leading to low oxygen
+? Which organisms fix nitrogen? | Bacteria | Deer | Ferns | Hawks :: In root nodules.
+? Which cycle has no gas phase? | Phosphorus | Carbon | Nitrogen | Water :: Rock.
+! What moves carbon from air to life? | Photosynthesis | Respiration | Burning | Decay :: Into sugar.
+! Fish die in eutrophic lakes because | decomposers use up oxygen | water is cold | algae bite | nitrogen is gone :: Low O₂.
+! Energy flows but matter | cycles | flows out | is destroyed | is created :: Reused.
+#
+^ I can analyze populations.
+- **Exponential** (J) with no limits; **logistic** (S) levels at **carrying capacity K**.
+- **Density-dependent**: food, disease, predators; **independent**: storms, fire.
+- **r-strategists** (many young) vs. **K-strategists** (few, cared for).
+- Growth = (births + immigration) − (deaths + emigration). **Predator–prey** cycles; **competition, mutualism, parasitism, commensalism**; **keystone** species. **Succession**: primary (bare rock), secondary (soil left).
+> Wolves removed → elk eat all willows → beavers vanish => Wolves are a **keystone** species
+~ carrying capacity = the largest population an area can support
+~ keystone species = one whose loss changes the whole community
+?n 500 birds: 80 births, 50 deaths, 10 arrive, 20 leave. How many now? | 520 | birds | 0 :: 500 + 80 + 10 − 50 − 20 = 520
+? Disease spreading faster in crowds is | density-dependent | density-independent | exponential | abiotic only :: Crowding.
+! After a forest fire, regrowth is | secondary succession | primary succession | a climax at once | logistic :: Soil remains.
+! Clownfish and anemone: | mutualism | parasitism | competition | predation :: Both gain.
+!n Mark 40 fish; later catch 50, 10 are marked. About how many fish are there? | 200 | fish | 0 :: 40 × 50 ÷ 10 = 200
+#
+^ I can analyze human impact.
+- **HIPPO**: **H**abitat loss, **I**nvasive species, **P**ollution, **P**opulation, **O**verharvest; + climate change.
+- **Biodiversity** gives food, medicine, clean water, stability.
+- Fix: protected areas, **corridors**, sustainable catch, native plants, renewables.
+- Invasives lack predators: zebra mussels, kudzu.
+> Road splits a forest => build a **wildlife corridor**
+~ biodiversity = the variety of life
+~ invasive species = a non-native species that causes harm
+? The top threat to biodiversity is | habitat loss | zoos | tourism | noise :: HIPPO.
+? Invasive species spread fast as they | have few natural enemies | are pretty | are rare | grow slowly :: Unchecked.
+! A more diverse ecosystem is usually | more stable | weaker | hotter | smaller :: Backups.
+!n A 1,000 km² forest loses 5% in a year. How many km² are left? | 950 | km² | 0 :: 1000 × 0.95 = 950
+! Corridors help because animals can | mix genes and find space | avoid all disease | eat more roads | sleep :: Connect.
+@g9 Human body systems | Trillions of cells kept in balance.
+#
+^ I can explain circulation and breathing.
+. Follow one drop: right side to lungs, left side to body. | {"layers":{"blood":true,"valves":true}}
+- Body → **right atrium → ventricle → lungs → left atrium → ventricle → aorta**. **Arteries** away; **veins** back (valves); **capillaries** exchange.
+- **Red cells** (hemoglobin), **white**, **platelets**, **plasma**. BP 120/80.
+- **Alveoli**: thin, huge area; diffusion. **Diaphragm** pulls down to inhale. CO_2 sets breathing rate.
+- **Cardiac output** = rate × stroke volume. **Homeostasis**.
+> 70 beats × 70 mL => **4.9 L/min**
+~ capillary = a tiny vessel where exchange happens
+~ alveoli = air sacs in the lungs
+? The strongest chamber is the | left ventricle | right atrium | right ventricle | left atrium :: Whole body.
+?n Heart rate 75, stroke volume 80 mL. What is the cardiac output in mL per minute? | 6000 | mL | 0 :: 75 × 80 = 6000
+! The pulmonary artery carries blood that is | low in oxygen | high in oxygen | without cells | clotted :: To the lungs.
+! Your breathing speeds up mainly because blood has more | CO₂ | O₂ | N₂ | sugar :: pH drops.
+! Alveoli suit gas exchange because they are | thin and many | thick | muscular | few :: Area.
+#
+^ I can explain nerves and hormones.
+. Nerves can speed this heart in seconds; hormones like adrenaline follow through the blood. | {"params":{"heartRate":120},"layers":{"nerve":true}}
+- **Neuron**: dendrite → body → axon → **synapse** (neurotransmitter). **Action potential**: Na⁺ in, K⁺ out. **Myelin** speeds.
+- **CNS** brain, cord; **PNS**; **sympathetic** (fight or flight) vs. **parasympathetic** (rest).
+- **Endocrine**: pituitary, thyroid, adrenal, **pancreas**: **insulin** lowers glucose, **glucagon** raises. Slow, long.
+- **Negative feedback** reverses change; positive speeds (birth).
+> After lunch glucose rises => **insulin** out → glucose falls
+~ negative feedback = a response that reverses a change
+~ hormone = a chemical message carried in blood
+~ synapse = the gap between neurons
+? Insulin is made in the | pancreas | liver | thyroid | brain :: Beta cells.
+? Sweating to cool down is | negative feedback | positive feedback | a disease | digestion :: Reverses.
+! Compared with nerves, hormones are | slower but longer lasting | faster | electrical | local only :: Blood travel.
+! Type 1 diabetes: the body | makes no insulin | makes too much | has no glucose | lacks a liver :: Autoimmune.
+!n A signal moves at 100 m/s. How many ms does it need for 1 m? | 10 | ms | 0 :: 1 ÷ 100 × 1000 = 10
+#
+^ I can explain immunity.
+. White cells and antibodies ride in this blood to every tissue. | {"layers":{"blood":true}}
+- **Innate**: skin, mucus, fever, **phagocytes**, inflammation. **Adaptive**: **B cells → antibodies**; **helper T** direct; **killer T** destroy infected cells; **memory cells**.
+- **Antigen**: marker recognized. **Vaccine** → memory without disease. **Active** vs. **passive** (mother's milk).
+- **Allergy**, **autoimmune** disease, **HIV/AIDS**.
+- **Herd immunity**.
+> Second exposure is faster => **memory cells**
+~ antigen = a marker the immune system recognizes
+~ antibody = a protein that binds one antigen
+? Antibodies are made by | B cells | killer T cells | red cells | platelets :: Plasma cells.
+? A baby getting antibodies from milk has | passive immunity | active immunity | an allergy | none :: Borrowed.
+! A vaccine contains | weakened, dead or part of a germ, or its instructions | antibiotics | live strong germs | red cells :: Safe practice.
+! In an autoimmune disease the body | attacks itself | has no B cells | rejects food | makes no fever :: Misfire.
+! Herd immunity protects | those who cannot be vaccinated | only cattle | the vaccinated only | no one :: Fewer spreaders.
+#
+^ I can explain digestion and excretion.
+. Nutrients from the gut enter blood; the heart sends them everywhere, including the kidneys. | {"layers":{"vessels":true}}
+- **Mouth** (amylase) → esophagus (**peristalsis**) → **stomach** (HCl, pepsin) → **small intestine** (most digestion and absorption; **villi**; bile from liver, enzymes from pancreas) → **large intestine** (water) .
+- **Liver**: bile, detox, stores glycogen, makes urea.
+- **Kidneys**: **nephrons**: filter → reabsorb → secrete → urine. **ADH** saves water.
+- Skin and lungs excrete too.
+> Why villi? => **Surface area**
+~ villi = tiny folds that absorb nutrients
+~ nephron = the filtering unit of a kidney
+? Most nutrients are absorbed in the | small intestine | stomach | large intestine | mouth :: Villi.
+? Bile helps digest | fats | starch | protein | vitamins C :: Emulsifies.
+! When you are dehydrated, more ADH makes urine | less and darker | more and clear | sweet | stop forever :: Save water.
+!n Kidneys filter 180 L a day and 1.8 L becomes urine. What percent is reabsorbed? | 99 | % | 0 :: (180 − 1.8) ÷ 180 × 100 = 99
+! Protein digestion starts in the | stomach | mouth | large intestine | liver :: Pepsin.
+@g9 Minerals and rocks | Read Earth's history in stone.
+#
+^ I can identify minerals.
+- **Mineral**: natural, inorganic, solid, crystal, set chemistry. Tests: **hardness** (Mohs 1 talc–10 diamond), **luster, streak, cleavage/fracture, density**, acid (calcite fizzes), magnetism.
+- Color is **unreliable**. Fingernail 2.5, penny 3, glass 5.5.
+- **Silicates** (Si + O) are most of the crust: quartz, feldspar, mica.
+- **Density = mass/volume**.
+> Scratches glass, no cleavage, glassy => **Quartz**
+~ streak = the color of a mineral's powder
+~ cleavage = breaking along flat planes
+? The softest mineral is | talc | gypsum | quartz | diamond :: 1.
+?n A sample is 54 g and displaces 20 mL. What is its density? | 2.7 | g/mL | 0 :: 54 ÷ 20 = 2.7
+! Pyrite looks like gold, but its streak is | greenish black | yellow | white | red :: Fool's gold.
+! Coal is not a mineral because it is | organic | black | soft | solid :: From plants.
+! A mineral scratched by a nail (5.5) but not by a penny (3) has hardness about | 4–5 | 2 | 6 | 9 :: Between.
+#
+^ I can classify igneous rocks.
+- From **magma/lava**. **Intrusive** (slow, **large** crystals): granite, gabbro. **Extrusive** (fast, small): basalt, rhyolite; glass: obsidian; holes: pumice.
+- **Felsic**: light, silica-rich, thick, explosive (continents). **Mafic**: dark, dense, runny (ocean floor).
+- **Porphyry**: two cooling stages.
+- **Bowen**: olivine first, quartz last.
+> Dark, fine-grained => **Basalt**
+~ intrusive = formed underground
+~ mafic = rich in magnesium and iron, dark
+? Large crystals mean | slow cooling | fast cooling | no cooling | pressure :: Underground.
+? The ocean floor is mostly | basalt | granite | marble | sandstone :: Mafic.
+! Granite and rhyolite have the same minerals but differ in | crystal size | color | chemistry | age :: Cooling.
+! Which magma makes explosive volcanoes? | High-silica felsic | Mafic | Basaltic | Any cold :: Thick, traps gas.
+! Pumice floats because of | gas holes | low silica | salt | crystals :: Full of air.
+#
+^ I can explain sedimentary rocks.
+- **Weathering → erosion → deposition → compaction → cementation**. **Clastic** by grain: shale < sandstone < conglomerate/breccia. **Chemical**: rock salt, some limestone. **Organic**: coal, chalk.
+- **Fossils**, layers, ripple marks, mud cracks tell the past place.
+- **Superposition**, **cross-cutting**, **unconformity**.
+- Rounded grains = traveled far.
+> Mud cracks and raindrop marks => **Shallow, drying** mudflat
+~ deposition = dropping of sediment
+~ unconformity = a gap in the rock record
+? Smallest grains form | shale | sandstone | conglomerate | breccia :: Clay.
+? Rounded pebbles suggest | long travel by water | no travel | melting | heat :: Worn.
+! Limestone with shells formed in | a warm shallow sea | a desert | a volcano | a glacier :: Marine.
+! A fault cuts layers 1–4 but not 5. The fault is | younger than 4, older than 5 | older than 1 | younger than 5 | the same as 2 :: Cross-cutting.
+! Rock salt forms when | seawater evaporates | lava cools | sand melts | shells pile up :: Chemical.
+#
+^ I can explain metamorphic rocks and the cycle.
+- **Heat and pressure** change rock **without melting**. **Foliated** (bands): shale → **slate → phyllite → schist → gneiss**. **Nonfoliated**: limestone → **marble**, sandstone → **quartzite**.
+- **Contact** (near magma) vs. **regional** (mountain building).
+- **Rock cycle**: any rock can become any other.
+- Powered by Earth's heat and the sun.
+> Granite squeezed deep => **Gneiss**
+~ foliation = layers of flattened minerals
+~ metamorphic rock = rock changed by heat and pressure
+? Marble comes from | limestone | sandstone | granite | shale :: Calcite.
+? If rock melts and cools it becomes | igneous | metamorphic | sedimentary | a fossil :: Magma.
+! The highest grade is | gneiss | slate | phyllite | schist :: Bands.
+! Baked rock next to magma is | contact metamorphism | regional | cementation | erosion :: Local heat.
+! Which turns gneiss into sediment? | Weathering and erosion | Melting | Pressure | Cooling :: Surface.
+@g9 Atmosphere and weather | Sun-driven air in constant motion.
+#
+^ I can describe the layers.
+- **Troposphere** (0–12 km: weather; cools ~6.5°C/km) → **stratosphere** (**ozone**; warms up) → **mesosphere** (meteors burn; coldest) → **thermosphere** (auroras, ISS) → exosphere.
+- N_2 **78%**, O_2 **21%**, Ar 0.9%, CO_2 0.04%.
+- **Pressure** falls with height: half by 5.5 km.
+- **Conduction, convection, radiation**.
+> 20°C at sea level; at 3 km => 20 − 19.5 = **0.5°C**
+~ troposphere = the lowest layer, where weather happens
+~ ozone layer = the gas layer that absorbs UV
+? Weather happens in the | troposphere | stratosphere | mesosphere | thermosphere :: Lowest.
+? Why does the stratosphere warm with height? | Ozone absorbs UV | Closer to the sun | Volcanoes | Less air :: Heat at top.
+!n At 6.5°C per km, how much colder is it 4 km up? | 26 | °C | 0 :: 6.5 × 4 = 26
+! The most common gas is | nitrogen | oxygen | CO₂ | argon :: 78%.
+! Ears pop on a mountain because | pressure outside drops | it is cold | wind blows | oxygen rises :: Less air above.
+#
+^ I can explain global winds.
+- Sun heats the **equator** most → air rises → **Hadley, Ferrel, polar cells**. **Low** at 0° and 60° (rain); **high** at 30° (deserts) and poles.
+- **Coriolis**: turns **right in the north**, left in the south.
+- **Trade winds** (from east), **westerlies** (30–60°), **polar easterlies**. **Jet stream**.
+- **Sea breeze** by day; land breeze at night.
+> Why are deserts near 30°? => **Sinking**, dry air
+~ Coriolis effect = the turning of moving air due to Earth's spin
+~ jet stream = a fast river of air high up
+? US weather mostly moves | west to east | east to west | north to south | not at all :: Westerlies.
+? At the equator air | rises, bringing rain | sinks | is still | is dry :: Low pressure.
+! In the Northern Hemisphere wind turns | right | left | up | not at all :: Coriolis.
+! On a hot afternoon beach wind blows | from sea to land | from land to sea | upward only | east always :: Land heats faster.
+! Without Earth's spin there would be | one large cell in each hemisphere | no wind | more cells | hurricanes only :: Simple flow.
+#
+^ I can explain fronts and clouds.
+- **Air mass**: mT (warm, wet), cP (cold, dry), cT, mP. **Cold front** (▲): fast, steep, storms, then clear and cool. **Warm front** (●): slow, steady rain. **Occluded**, **stationary**.
+- **Low** (cyclone): in, counterclockwise (NH), rising, clouds. **High**: clear.
+- **Relative humidity**; **dew point**: air saturated. **Clouds**: cirrus high, stratus sheet, cumulus puffy, **cumulonimbus** storm.
+- Close **isobars** = strong wind.
+> Pressure dropping fast => **Storm** coming
+~ front = the border between air masses
+~ dew point = the temperature at which air becomes saturated
+? After a cold front passes, expect | cooler, clearer weather | warm rain for days | fog only | no change :: Dense air moves in.
+? A blue line with triangles is a | cold front | warm front | high | isobar :: Points show direction.
+!n Air holds 12 g/m³ and can hold 20. What is the relative humidity? | 60 | % | 0 :: 12 ÷ 20 × 100 = 60
+! Winds around a low in the north blow | counterclockwise, inward | clockwise, outward | straight in | not at all :: Cyclone.
+! Cooling air at the same moisture makes relative humidity | rise | fall | stay | zero :: Holds less.
+#
+^ I can explain severe weather.
+- **Thunderstorm**: moisture + unstable air + lift. Lightning → **thunder**: 5 s per mile (3 s per km).
+- **Tornado**: supercell; **EF0–5**; Tornado Alley. **Hurricane**: water over **26.5°C**; **eye**, eyewall; **Saffir–Simpson 1–5**; **storm surge** kills most; dies over land.
+- **Watch** = possible; **warning** = happening.
+- Safety: basement; indoors; leave coast.
+> Flash, then thunder 10 s later => about **2 miles**
+~ storm surge = sea water pushed ashore by a storm
+~ supercell = a rotating thunderstorm
+? Tornado *warning* means | seen or on radar: take shelter now | possible later | over | far away :: Act.
+? Hurricanes get energy from | warm ocean water | cold fronts | land | the jet stream :: Evaporation.
+!n Thunder comes 15 s after lightning. How many miles away is it (5 s per mile)? | 3 | miles | 0 :: 15 ÷ 5 = 3
+! Hurricanes weaken over land because they lose | warm water | wind shear | rain | rotation of Earth :: Fuel.
+! The most hurricane deaths come from | flooding and surge | lightning | cold | hail :: Water.
+@g9 Oceans and climate | The sea stores heat, moves it and sets the long-term weather.
+#
+^ I can explain ocean currents.
+. Turn the globe and trace a loop in each ocean basin. | {}
+- **Surface** currents: wind + Coriolis + continents → **gyres**: clockwise in the north. Warm from the equator (**Gulf Stream**), cold toward it (California).
+- **Deep**: **thermohaline**: cold, salty water sinks near Greenland and Antarctica: the **global conveyor**, ~1,000 years.
+- **Upwelling**: cold, nutrient-rich → fisheries.
+- **Salinity** ~35 g/kg. **Tides**: moon.
+> London is milder than Labrador => **Gulf Stream** (and west winds)
+~ gyre = a large loop of ocean currents
+~ thermohaline circulation = deep flow driven by temperature and salt
+~ upwelling = the rise of deep, cold water
+? Surface currents are driven mostly by | wind | salt | tides | fish :: Friction.
+? Upwelling areas are rich in | fish | coral | salt only | ice :: Nutrients.
+!n At 35 g of salt per kg, how many grams are in 4 kg of seawater? | 140 | g | 0 :: 35 × 4 = 140
+! Water sinks when it is | cold and salty | warm and fresh | warm and salty | windy :: Densest.
+! Melting ice adds fresh water, which could | slow the conveyor | speed it | stop tides | warm Greenland :: Less dense.
+#
+^ I can explain El Niño.
+. Find the tropical Pacific, between South America and Indonesia. | {}
+- Normal: **trade winds** push warm water **west**; upwelling off Peru. **El Niño**: trades **weaken** → warm water spreads **east** → less upwelling; rain in Peru, drought in Australia/Indonesia; warm global year.
+- **La Niña**: stronger trades; the opposite.
+- **ENSO**: every 2–7 years.
+- US: wet south, mild north in El Niño.
+> Peru's anchovy catch collapses => **El Niño**
+~ El Niño = warming of the eastern tropical Pacific
+~ La Niña = cooling of the eastern tropical Pacific
+? In El Niño the trade winds | weaken | strengthen | stop Earth's spin | turn cold :: Warm water returns east.
+? Australia in El Niño is often | dry | flooded | snowy | unchanged :: Drought, fires.
+! La Niña makes the eastern Pacific | colder | warmer | saltier only | deeper :: More upwelling.
+! Fish decline off Peru because | fewer nutrients rise | water is too cold | nets break | tides stop :: Warm cap.
+! ENSO returns every | 2–7 years | month | 100 years | season :: Irregular.
+#
+^ I can read climate records.
+. Ice cores come from Greenland and Antarctica. Find both. | {}
+- **Proxies**: **ice cores** (800,000 years; bubbles, oxygen isotopes), **tree rings**, **sediment**, **coral**, pollen.
+- **Milankovitch cycles**: orbit shape 100,000, tilt 41,000, wobble ~23,000 years → **ice ages**.
+- **Albedo**: ice reflects → feedback. **Volcanoes** cool for 1–3 years.
+- **Climate controls**: latitude, height, ocean, mountains (**rain shadow**).
+> Wide tree ring => a **warm, wet** year
+~ proxy = indirect evidence of past climate
+~ albedo = how much light a surface reflects
+? The longest direct air record comes from | ice cores | thermometers | tree rings | diaries :: Bubbles.
+? Fresh snow's albedo is | high | low | zero | negative :: ~0.9.
+! Melting ice → darker surface → more warming. This is | positive feedback | negative feedback | a proxy | albedo gain :: Grows.
+! The dry side of a mountain is the | rain shadow | windward side | gyre | front :: Leeward.
+! A big eruption usually | cools Earth for a year or two | warms for centuries | has no effect | stops wind :: Sulfate haze.
+#
+^ I can explain climate change.
+. Look at the coasts. About 40% of people live within 100 km of one. | {}
+- **CO_2** 280 → 420+ ppm; **methane** ~28 times stronger over 100 years. Fossil fuels ~75–80% of emissions. **+1.2–1.5°C**.
+- **Fingerprints**: stratosphere cools, nights warm faster, C-13 falls.
+- **Effects**: sea level, heat waves, heavy rain, **acidification**, shifting ranges.
+- **Mitigation** and **adaptation**; **Paris** goal: well below 2°C. **Carbon footprint**.
+> Why is it not the sun? => Sun would warm the **stratosphere** too; it is cooling
+~ ocean acidification = seawater growing more acidic from CO₂
+~ mitigation = cutting greenhouse gases
+? Which contributes to sea level rise? | Melting land ice and warmer water | Melting sea ice mainly | More boats | Tides :: Two causes.
+? Acidification harms | shell builders such as corals | whales' teeth | sharks only | seaweed only :: Carbonate.
+!n Sea level rises 4 mm a year. How many cm in 50 years? | 20 | cm | 0 :: 4 × 50 ÷ 10 = 20
+! Which is adaptation? | Raising a road above floods | Solar power | Planting forests | Better mileage :: Live with it.
+! Which activity cuts CO₂ most in a year for one person? | Skipping a long flight | Reusing a bag | Shorter lights use | Fewer straws :: Tonnes.
+@g9 Astronomy | From our neighborhood to the edge of time.
+#
+^ I can explain the life of stars.
+. This sun is a main-sequence star, halfway through a 10-billion-year life. | {}
+- **Fusion**: H → He; gravity in balances pressure out.
+- **Mass decides**: low: nebula → main sequence → **red giant** → **planetary nebula → white dwarf**. High (> 8 suns): **supergiant → supernova → neutron star or black hole**. Big stars live **short**.
+- **H–R diagram**: luminosity vs. temperature. **Blue hot, red cool**. **Spectra** show elements.
+- Heavy elements come from stars.
+> Sun's end => **white dwarf**
+~ nuclear fusion = joining nuclei, releasing energy
+~ H–R diagram = a graph of star brightness against temperature
+? Which star is hottest? | Blue | Red | Yellow | Orange :: 30,000 K.
+? A supernova comes from | a massive star | the sun | a planet | a white dwarf always :: Core collapse.
+! Most stars, including the sun, are on the | main sequence | giant branch | white dwarf area | edge :: Fusing hydrogen.
+! Massive stars live shorter because they | burn fuel far faster | have less fuel | are cold | are old :: Bright.
+! *We are made of star stuff* means | our heavy elements formed in stars | we glow | we came from the sun | stars are alive :: Carbon, iron.
+#
+^ I can describe galaxies.
+. This tiny system is one of hundreds of billions in the Milky Way. | {}
+- **Spiral**, **elliptical** (old stars), **irregular**. **Milky Way**: barred spiral, 100,000 ly, sun 26,000 ly from center; **Sagittarius A***: black hole of 4 million suns.
+- **Local Group**; clusters; **Andromeda** 2.5 million ly.
+- **Dark matter** (~27%): galaxies spin too fast for what we see. **Dark energy** ~68%; normal ~5%.
+- **Parallax**, Cepheids, supernovae measure distance.
+> Parallax 0.1″ => distance 1/0.1 = **10 parsecs**
+~ dark matter = unseen mass known by its gravity
+~ parallax = the apparent shift of a near star
+? Evidence for dark matter: | outer stars orbit too fast | galaxies are bright | red shift | sunspots :: Extra gravity.
+? Elliptical galaxies mostly have | old stars | much gas | spiral arms | young blue stars :: Little new.
+!n A star has a parallax of 0.05 arcseconds. How many parsecs away is it? | 20 | parsecs | 0 :: 1 ÷ 0.05 = 20
+! At a galaxy's center there is usually | a supermassive black hole | a giant planet | nothing | a comet :: Sgr A*.
+! Ordinary matter is about ___ of the universe. | 5% | 50% | 95% | 27% :: Little.
+#
+^ I can explain the Big Bang.
+. Run time forward, then imagine running it back until everything is close together. | {}
+- **13.8 billion** years ago space itself began to expand. Evidence: **redshift** (**Hubble's law** v = H_0 d), **cosmic microwave background** (2.7 K), amounts of **H (75%) and He (25%)**.
+- Expansion is **accelerating**.
+- No center; like dots on a balloon.
+- Atoms at 380,000 years; first stars ~200 million.
+> Galaxy twice as far moves => **twice as fast**
+~ redshift = the stretching of light as space expands
+~ cosmic microwave background = leftover glow from the early universe
+? The afterglow of the Big Bang is | the CMB | sunlight | auroras | a quasar :: Everywhere.
+?n With H₀ = 70 km/s per Mpc, how fast does a galaxy 100 Mpc away recede? | 7000 | km/s | 0 :: 70 × 100 = 7000
+! Hubble's law says | farther galaxies recede faster | near ones are faster | all same | none move :: Proportional.
+! Where is the center of the expansion? | There is none | The sun | The Milky Way | Andromeda :: Everywhere alike.
+! The first elements were mostly | hydrogen and helium | carbon | iron | oxygen :: Three minutes.
+#
+^ I can compare planets and exoplanets.
+. Speed up the day and compare it with a planet that turns in 10 hours, like Jupiter. | {}
+- **Nebular theory**: flat spinning disk explains one direction, one plane. **Frost line**: rocky in, gas out.
+- **Kepler**: ellipse; equal areas; **P² = a³** (years, AU).
+- **Exoplanets** (5,500+): **transit** (dimming), **wobble** (radial velocity). **Habitable zone**: liquid water.
+- Life search: Mars, Europa, Enceladus.
+> a = 4 AU => P² = 64; **P = 8 years**
+~ exoplanet = a planet around another star
+~ habitable zone = the distance where water can be liquid
+?n A planet orbits at 9 AU. How many years is its orbit? | 27 | years | 0 :: 9 × 3 = 27
+? The transit method looks for | a small dip in starlight | a color change | radio talk | craters :: Planet passes.
+! Gas giants formed far out because | ices could freeze there | gas is light | the sun pushed them only | they were captured :: Beyond the frost line.
+! Europa interests scientists for its | ocean under ice | trees | thick air | rings :: Water.
+! All planets orbit the same way because | they formed from one spinning disk | gravity turns left | Jupiter pushes | chance :: Nebula.

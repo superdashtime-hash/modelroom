@@ -1,0 +1,318 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "statistical-inference",
+ "title": "Statistical inference",
+ "subject": "Math",
+ "grade": "high",
+ "level": "grade-12",
+ "scene": "page",
+ "summary": "Use a sample to estimate, test a claim, and say how sure you are.",
+ "standards": [
+  "AP Statistics Units 5-7",
+  "CCSS HSS-IC.B.4"
+ ],
+ "chapters": [
+  {
+   "id": "sampling-distributions",
+   "title": "Sampling distributions",
+   "goal": "I can describe how sample results vary.",
+   "activity": {},
+   "notes": [
+    "A **parameter** describes a population (μ, p). A **statistic** describes a sample (x̄, p̂).",
+    "The sample mean has center μ and **standard error σ/√n**. The sample proportion has √(p(1 − p)/n).",
+    "**Central limit theorem**: for large n (about 30 or more), x̄ is close to normal whatever the population's shape.",
+    "Four times the sample size **halves** the standard error."
+   ],
+   "example": {
+    "q": "σ = 12, n = 36.",
+    "a": "SE = 12/6 = **2**."
+   },
+   "words": [
+    [
+     "statistic",
+     "a number calculated from a sample"
+    ],
+    [
+     "standard error",
+     "the typical distance of a statistic from its parameter"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "σ = 20 and n = 100. What is the standard error of the mean?",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "20 ÷ 10 = 2"
+    },
+    {
+     "q": "Which is a parameter?",
+     "options": [
+      "The mean height of all adults in a country",
+      "The mean of 50 adults measured",
+      "A sample proportion",
+      "A z-score of one person"
+     ],
+     "why": "It describes the whole population."
+    }
+   ],
+   "test": [
+    {
+     "q": "To cut the standard error in half, multiply n by…",
+     "options": [
+      "4",
+      "2",
+      "8",
+      "1/2"
+     ],
+     "why": "SE goes with 1/√n."
+    },
+    {
+     "q": "p = 0.5 and n = 100. What is the standard error of p̂?",
+     "number": 0.05,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "0.5 ÷ 10 = 0.05"
+    },
+    {
+     "q": "What does the central limit theorem say is nearly normal?",
+     "options": [
+      "The distribution of sample means",
+      "The population",
+      "Every sample",
+      "The sample size"
+     ],
+     "why": "It is about averages, not raw data."
+    }
+   ]
+  },
+  {
+   "id": "confidence-intervals",
+   "title": "Confidence intervals",
+   "goal": "I can build and interpret a confidence interval.",
+   "activity": {},
+   "notes": [
+    "**Estimate ± critical value × standard error**. For 95%, z* = 1.96.",
+    "Interpretation: \"We are 95% confident that the **true mean** is between … and …\"",
+    "95% describes the **method**: about 95% of such intervals catch the true value.",
+    "Higher confidence is **wider**. A larger sample is **narrower**.",
+    "Use t in place of z for a mean when σ is unknown."
+   ],
+   "example": {
+    "q": "x̄ = 50, SE = 2. 95% interval?",
+    "a": "50 ± 3.92 = **(46.1, 53.9)**."
+   },
+   "words": [
+    [
+     "margin of error",
+     "critical value × standard error"
+    ],
+    [
+     "confidence level",
+     "how often the method catches the true value"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "SE = 3. What is the 95% margin of error?",
+     "number": 5.88,
+     "unit": "",
+     "tolerance": 0.02,
+     "why": "1.96 × 3 = 5.88"
+    },
+    {
+     "q": "What makes an interval narrower?",
+     "options": [
+      "A larger sample",
+      "Higher confidence",
+      "A larger SD",
+      "A smaller sample"
+     ],
+     "why": "SE shrinks as n grows."
+    }
+   ],
+   "test": [
+    {
+     "q": "A 95% interval for a mean is (10, 14). Which is right?",
+     "options": [
+      "We are 95% confident the true mean is in it",
+      "95% of the data are in it",
+      "The true mean moves in and out",
+      "95% of samples have mean 12"
+     ],
+     "why": "It is a claim about the parameter."
+    },
+    {
+     "q": "A 95% interval is (22, 30). What is the margin of error?",
+     "number": 4.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(30 − 22) ÷ 2 = 4"
+    },
+    {
+     "q": "p̂ = 0.4 and SE = 0.05. What is the upper end of the 95% interval?",
+     "number": 0.498,
+     "unit": "",
+     "tolerance": 0.002,
+     "why": "0.4 + 1.96 × 0.05 = 0.498"
+    }
+   ]
+  },
+  {
+   "id": "hypothesis-tests",
+   "title": "Hypothesis tests",
+   "goal": "I can run a test and interpret a p-value.",
+   "activity": {},
+   "notes": [
+    "**H_0**: no effect. **H_a**: what you suspect. State both about parameters.",
+    "**Test statistic** = (estimate − null value) / SE.",
+    "The **p-value** is the chance of a result at least this extreme **if H_0 is true**.",
+    "p < α: reject H_0. Otherwise **fail to reject**. Never \"accept H_0\".",
+    "The p-value is **not** the chance that H_0 is true."
+   ],
+   "example": {
+    "q": "H_0: μ = 100, x̄ = 104, SE = 2.",
+    "a": "z = 2, two-sided p ≈ **0.046**, so reject at 0.05."
+   },
+   "words": [
+    [
+     "null hypothesis",
+     "the claim of no effect"
+    ],
+    [
+     "p-value",
+     "the chance of data this extreme if the null is true"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "x̄ = 53, null value 50, SE = 1.5. What is z?",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(53 − 50) ÷ 1.5 = 2"
+    },
+    {
+     "q": "p = 0.03 and α = 0.05. What do you do?",
+     "options": [
+      "Reject the null",
+      "Accept the null",
+      "Fail to reject",
+      "Prove the alternative"
+     ],
+     "why": "0.03 < 0.05."
+    }
+   ],
+   "test": [
+    {
+     "q": "p = 0.20 means…",
+     "options": [
+      "data this extreme would happen 20% of the time if the null were true",
+      "the null has a 20% chance of being true",
+      "the effect is 20%",
+      "20% of the data are wrong"
+     ],
+     "why": "It assumes the null is true."
+    },
+    {
+     "q": "Which pair of hypotheses is right for \"the mean has increased from 12\"?",
+     "options": [
+      "H₀: μ = 12, Hₐ: μ > 12",
+      "H₀: μ > 12, Hₐ: μ = 12",
+      "H₀: x̄ = 12, Hₐ: x̄ > 12",
+      "H₀: μ = 12, Hₐ: μ < 12"
+     ],
+     "why": "Use parameters, with the claim in the alternative."
+    },
+    {
+     "q": "p = 0.4. The best conclusion is…",
+     "options": [
+      "there is not enough evidence of an effect",
+      "there is no effect",
+      "the null is proven",
+      "the test failed"
+     ],
+     "why": "Lack of evidence is not proof of no effect."
+    }
+   ]
+  },
+  {
+   "id": "errors-power-and-study-design",
+   "title": "Errors, power and study design",
+   "goal": "I can describe errors and judge what a study can show.",
+   "activity": {},
+   "notes": [
+    "**Type I**: rejecting a true H_0. Its chance is α. **Type II**: missing a real effect (β).",
+    "**Power** = 1 − β. It grows with larger n, larger effects and larger α.",
+    "**Random sampling** lets you generalize to the population. **Random assignment** lets you claim cause.",
+    "Statistically significant does not mean important. Look at the size of the effect."
+   ],
+   "example": {
+    "q": "A trial misses a drug that works. Which error?",
+    "a": "**Type II**: a false negative."
+   },
+   "words": [
+    [
+     "Type I error",
+     "rejecting a true null hypothesis"
+    ],
+    [
+     "power",
+     "the chance of detecting a real effect"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does random assignment allow?",
+     "options": [
+      "A cause-and-effect conclusion",
+      "Generalizing to everyone",
+      "A smaller sample",
+      "No control group"
+     ],
+     "why": "It balances other variables."
+    },
+    {
+     "q": "Lowering α from 0.05 to 0.01 makes Type I errors…",
+     "options": [
+      "less likely",
+      "more likely",
+      "impossible",
+      "the same"
+     ],
+     "why": "But Type II becomes more likely."
+    }
+   ],
+   "test": [
+    {
+     "q": "β = 0.15. What is the power?",
+     "number": 0.85,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "1 − 0.15 = 0.85"
+    },
+    {
+     "q": "A survey of volunteers on a website is weak mainly because…",
+     "options": [
+      "the sample is not random",
+      "it has too many people",
+      "it uses percentages",
+      "it has no p-value"
+     ],
+     "why": "Volunteers differ from the population."
+    },
+    {
+     "q": "With a million people, a 0.1-point difference is significant at p < 0.001. What should you ask next?",
+     "options": [
+      "Is a difference this small important?",
+      "Is p small enough?",
+      "Should n be larger?",
+      "Is the null true?"
+     ],
+     "why": "Huge samples detect trivial effects."
+    }
+   ]
+  }
+ ]
+}

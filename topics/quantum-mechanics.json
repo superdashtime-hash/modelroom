@@ -1,0 +1,313 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "quantum-mechanics",
+ "title": "Quantum mechanics",
+ "subject": "Physics",
+ "grade": "university",
+ "level": "year-3",
+ "scene": "page",
+ "summary": "Wavefunctions, operators, the standard solvable systems and spin.",
+ "standards": [
+  "Third-year quantum mechanics"
+ ],
+ "chapters": [
+  {
+   "id": "wavefunctions-and-measurement",
+   "title": "Wavefunctions and measurement",
+   "goal": "I can normalize states and compute probabilities.",
+   "activity": {},
+   "notes": [
+    "**|ψ|^{2}** is a probability density; ∫|ψ|^{2} dx = 1.",
+    "Observables are **Hermitian operators**: real eigenvalues, orthogonal eigenstates. Measurement gives an eigenvalue a_n with probability |⟨a_n|ψ⟩|^{2} and leaves the system in that eigenstate.",
+    "p̂ = −iħ d/dx. Expectation: ⟨A⟩ = ∫ψ* Âψ dx.",
+    "**[x, p] = iħ**, so σ_xσ_p ≥ ħ/2. In general σ_Aσ_B ≥ |⟨[A, B]⟩|/2.",
+    "Commuting observables share eigenstates and can be known together."
+   ],
+   "example": {
+    "q": "ψ = (3|1⟩ + 4i|2⟩)/5. Probability of state 2?",
+    "a": "|4i/5|^{2} = **0.64**."
+   },
+   "words": [
+    [
+     "Hermitian",
+     "equal to its own conjugate transpose"
+    ],
+    [
+     "commutator",
+     "[A, B] = AB − BA"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "ψ = 0.6|1⟩ + 0.8|2⟩. What is the probability of finding state 1?",
+     "number": 0.36,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "0.6 × 0.6 = 0.36"
+    },
+    {
+     "q": "Why must observables be Hermitian?",
+     "options": [
+      "Their eigenvalues are real",
+      "They commute",
+      "They are positive",
+      "They are unitary"
+     ],
+     "why": "Measured values are real numbers."
+    }
+   ],
+   "test": [
+    {
+     "q": "E₁ = 2 eV has probability 0.75 and E₂ = 6 eV has 0.25. What is ⟨E⟩?",
+     "number": 3.0,
+     "unit": "eV",
+     "tolerance": 0.0,
+     "why": "2 × 0.75 + 6 × 0.25 = 3"
+    },
+    {
+     "q": "Position is measured and found at x₀. At once afterward the momentum is",
+     "options": [
+      "very uncertain",
+      "exactly zero",
+      "unchanged",
+      "exactly known"
+     ],
+     "why": "A narrow ψ(x) is a wide ψ(p)."
+    },
+    {
+     "q": "[A, B] = 0 implies that",
+     "options": [
+      "A and B have a common eigenbasis",
+      "A = B",
+      "both are zero",
+      "A and B are unitary"
+     ],
+     "why": "So both can be sharp at once."
+    }
+   ]
+  },
+  {
+   "id": "the-schr-dinger-equation-in-one-dimension",
+   "title": "The Schrödinger equation in one dimension",
+   "goal": "I can solve wells and barriers.",
+   "activity": {},
+   "notes": [
+    "iħ ∂ψ/∂t = Ĥψ. Energy eigenstates evolve by a phase e^{−iEt/ħ}, so they are **stationary**. Superpositions change at (E_2 − E_1)/ħ.",
+    "**Infinite well** of width L: E_n = n^{2}π^{2}ħ^{2}/2mL^{2}, ψ_n = √(2/L) sin(nπx/L).",
+    "ψ is continuous; ψ′ is too, unless V is infinite. State n has **n − 1 nodes**.",
+    "**Tunneling**: T ≈ e^{−2κL}, κ = √(2m(V − E))/ħ."
+   ],
+   "example": {
+    "q": "E_1 = 4 eV. What is E_3?",
+    "a": "9 × 4 = **36 eV**."
+   },
+   "words": [
+    [
+     "stationary state",
+     "a state whose probability density does not change"
+    ],
+    [
+     "tunneling",
+     "passing through a barrier that is classically forbidden"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Infinite well: E₁ = 2 eV. What photon energy lifts n = 1 to n = 2?",
+     "number": 6.0,
+     "unit": "eV",
+     "tolerance": 0.0,
+     "why": "2 × 4 − 2 = 6"
+    },
+    {
+     "q": "The well is made twice as wide. The energies become",
+     "options": [
+      "1/4 as large",
+      "1/2 as large",
+      "twice as large",
+      "4 times as large"
+     ],
+     "why": "E goes with 1/L²."
+    }
+   ],
+   "test": [
+    {
+     "q": "How many nodes does the n = 5 state have inside the well?",
+     "number": 4.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "5 − 1 = 4"
+    },
+    {
+     "q": "Which has a time-dependent |ψ|²?",
+     "options": [
+      "A superposition of two energies",
+      "The ground state",
+      "Any eigenstate",
+      "The n = 7 state"
+     ],
+     "why": "The relative phase turns."
+    },
+    {
+     "q": "Doubling a thick barrier's width changes T from 10⁻³ to about",
+     "options": [
+      "10⁻⁶",
+      "5 × 10⁻⁴",
+      "2 × 10⁻³",
+      "10⁻⁴"
+     ],
+     "why": "The exponent doubles."
+    }
+   ]
+  },
+  {
+   "id": "oscillator-and-hydrogen",
+   "title": "Oscillator and hydrogen",
+   "goal": "I can use the harmonic oscillator and hydrogen results.",
+   "activity": {},
+   "notes": [
+    "**Oscillator**: E_n = (n + ½)ħω, n = 0, 1, 2… Ladder: a|n⟩ = √n|n − 1⟩, a†|n⟩ = √(n + 1)|n + 1⟩.",
+    "**Zero-point energy** ½ħω follows from uncertainty.",
+    "**Hydrogen**: E_n = −13.6 eV/n^{2}. l = 0 … n − 1, m = −l … l. Degeneracy n^{2}, or **2n^{2} with spin**.",
+    "L^{2} = l(l + 1)ħ^{2}, L_z = mħ."
+   ],
+   "example": {
+    "q": "Photon for n = 3 → 2?",
+    "a": "13.6(1/4 − 1/9) = **1.89 eV** (red)."
+   },
+   "words": [
+    [
+     "zero-point energy",
+     "the lowest possible energy, above zero"
+    ],
+    [
+     "degeneracy",
+     "the number of states with the same energy"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the energy of hydrogen in n = 2?",
+     "number": -3.4,
+     "unit": "eV",
+     "tolerance": 0.0,
+     "why": "−13.6 ÷ 4 = −3.4"
+    },
+    {
+     "q": "Spacing between neighboring oscillator levels is",
+     "options": [
+      "ħω",
+      "½ħω",
+      "nħω",
+      "ħω/n"
+     ],
+     "why": "The levels are evenly spaced."
+    }
+   ],
+   "test": [
+    {
+     "q": "Counting spin, how many states has the n = 3 level of hydrogen?",
+     "number": 18.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × 3 × 3 = 18"
+    },
+    {
+     "q": "a†|3⟩ =",
+     "options": [
+      "2|4⟩",
+      "√3|4⟩",
+      "√3|2⟩",
+      "4|4⟩"
+     ],
+     "why": "√(3 + 1) = 2."
+    },
+    {
+     "q": "For l = 2, how many values can L_z take?",
+     "options": [
+      "5",
+      "2",
+      "3",
+      "4"
+     ],
+     "why": "m = −2, −1, 0, 1, 2."
+    }
+   ]
+  },
+  {
+   "id": "spin-and-identical-particles",
+   "title": "Spin and identical particles",
+   "goal": "I can work with spin-½ and exchange symmetry.",
+   "activity": {},
+   "notes": [
+    "Spin-½: S_z = ±ħ/2, S_i = (ħ/2)σ_i, [S_x, S_y] = iħS_z.",
+    "|+x⟩ = (|↑⟩ + |↓⟩)/√2. A spin at angle θ to z is found up with probability **cos^{2}(θ/2)**.",
+    "Two spin-½: **triplet** (S = 1, symmetric) and **singlet** (S = 0, antisymmetric).",
+    "**Fermions** (half-integer spin) have antisymmetric total states, giving **Pauli exclusion**. **Bosons** are symmetric."
+   ],
+   "example": {
+    "q": "Prepare |+x⟩ and measure S_z.",
+    "a": "±ħ/2 with **50% each**."
+   },
+   "words": [
+    [
+     "fermion",
+     "a particle with half-integer spin"
+    ],
+    [
+     "singlet",
+     "the S = 0 state of two spin-½ particles"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A spin is up along an axis 60° from z. What is the probability of finding S_z up?",
+     "number": 0.75,
+     "unit": "",
+     "tolerance": 0.001,
+     "why": "cos² 30° is 3/4."
+    },
+    {
+     "q": "Which is a boson?",
+     "options": [
+      "Photon",
+      "Electron",
+      "Proton",
+      "Neutron"
+     ],
+     "why": "Spin 1."
+    }
+   ],
+   "test": [
+    {
+     "q": "Measure S_z (up), then S_x, then S_z again. The second S_z result is up with probability",
+     "options": [
+      "1/2",
+      "1",
+      "0",
+      "1/4"
+     ],
+     "why": "Measuring S_x erased S_z."
+    },
+    {
+     "q": "Two electrons share the same spatial orbital. Their spin state is",
+     "options": [
+      "the singlet",
+      "the triplet",
+      "any",
+      "both up"
+     ],
+     "why": "A symmetric space part needs antisymmetric spin."
+    },
+    {
+     "q": "Combining spin 1 with spin ½ gives how many states in all?",
+     "number": 6.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3 × 2 = 6"
+    }
+   ]
+  }
+ ]
+}

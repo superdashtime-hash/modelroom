@@ -1,0 +1,340 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "intro-psychology",
+ "title": "Introduction to psychology",
+ "subject": "Psychology and social science",
+ "grade": "university",
+ "level": "year-1",
+ "scene": "page",
+ "summary": "How psychologists study the mind, and what they know about the brain, learning and memory.",
+ "standards": [
+  "PSY 101"
+ ],
+ "chapters": [
+  {
+   "id": "research-methods",
+   "title": "Research methods",
+   "goal": "I can choose a method and spot what it cannot show.",
+   "activity": {},
+   "notes": [
+    "**Experiments** change an **independent variable** and measure a **dependent variable**. **Random assignment** allows cause-and-effect claims.",
+    "**Correlation** r runs from −1 to +1. It does **not** show cause: there may be a third variable or reversed direction.",
+    "**Double-blind** designs stop expectations from shaping results.",
+    "Case studies are rich but may not generalize. Surveys suffer from wording and self-report bias.",
+    "Ethics: informed consent, no lasting harm, right to withdraw, debriefing."
+   ],
+   "example": {
+    "q": "Ice cream sales and drownings rise together. Why?",
+    "a": "A **third variable**, hot weather, raises both."
+   },
+   "words": [
+    [
+     "independent variable",
+     "what the researcher changes"
+    ],
+    [
+     "confound",
+     "another variable that could explain the result"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which correlation is strongest?",
+     "options": [
+      "−0.8",
+      "+0.5",
+      "+0.1",
+      "−0.3"
+     ],
+     "why": "Strength is the size, not the sign."
+    },
+    {
+     "q": "What lets an experiment show cause?",
+     "options": [
+      "Random assignment",
+      "A large sample",
+      "A survey",
+      "Volunteers"
+     ],
+     "why": "It evens out other differences."
+    }
+   ],
+   "test": [
+    {
+     "q": "A study tests whether caffeine improves recall. Recall is the…",
+     "options": [
+      "dependent variable",
+      "independent variable",
+      "confound",
+      "control group"
+     ],
+     "why": "It is what gets measured."
+    },
+    {
+     "q": "Neither patients nor staff know who has the drug. The study is…",
+     "options": [
+      "double-blind",
+      "single-blind",
+      "correlational",
+      "a case study"
+     ],
+     "why": "Both groups are unaware."
+    },
+    {
+     "q": "Self-esteem and grades correlate. We can conclude…",
+     "options": [
+      "they are related, cause unknown",
+      "self-esteem raises grades",
+      "grades raise self-esteem",
+      "neither matters"
+     ],
+     "why": "Direction and third variables are open."
+    }
+   ]
+  },
+  {
+   "id": "the-brain-and-neurons",
+   "title": "The brain and neurons",
+   "goal": "I can explain how neurons signal and what brain areas do.",
+   "activity": {},
+   "notes": [
+    "**Dendrites** receive, the **axon** carries the **action potential** (all-or-none), **synapses** pass it on with **neurotransmitters**.",
+    "Dopamine: reward, movement. Serotonin: mood, sleep. GABA: inhibits. Acetylcholine: muscles, memory.",
+    "Lobes: **frontal** (planning, movement), **parietal** (touch, space), **temporal** (hearing), **occipital** (vision).",
+    "**Hippocampus** forms new memories. **Amygdala** handles fear. **Cerebellum** coordinates movement.",
+    "**Plasticity**: the brain changes with experience."
+   ],
+   "example": {
+    "q": "H.M. lost both hippocampi. What could he not do?",
+    "a": "Form **new conscious long-term memories**, though he could still learn skills."
+   },
+   "words": [
+    [
+     "action potential",
+     "the all-or-none electrical signal along an axon"
+    ],
+    [
+     "neurotransmitter",
+     "a chemical that carries a signal across a synapse"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which lobe handles vision?",
+     "options": [
+      "Occipital",
+      "Frontal",
+      "Temporal",
+      "Parietal"
+     ],
+     "why": "At the back of the brain."
+    },
+    {
+     "q": "Which structure is key to forming new memories?",
+     "options": [
+      "Hippocampus",
+      "Cerebellum",
+      "Medulla",
+      "Thalamus"
+     ],
+     "why": "As H.M.'s case showed."
+    }
+   ],
+   "test": [
+    {
+     "q": "A stronger stimulus makes a neuron…",
+     "options": [
+      "fire more often",
+      "fire a bigger spike",
+      "fire a faster-moving spike",
+      "stop firing"
+     ],
+     "why": "Spikes are all-or-none."
+    },
+    {
+     "q": "Loss of dopamine neurons is linked to…",
+     "options": [
+      "Parkinson's disease",
+      "color blindness",
+      "dyslexia",
+      "deafness"
+     ],
+     "why": "Dopamine helps control movement."
+    },
+    {
+     "q": "Damage to Broca's area mainly affects…",
+     "options": [
+      "producing speech",
+      "understanding speech",
+      "vision",
+      "balance"
+     ],
+     "why": "Wernicke's area handles comprehension."
+    }
+   ]
+  },
+  {
+   "id": "learning",
+   "title": "Learning",
+   "goal": "I can tell classical from operant conditioning.",
+   "activity": {},
+   "notes": [
+    "**Classical** (Pavlov): a neutral stimulus paired with an **unconditioned stimulus** comes to cause a **conditioned response**.",
+    "**Operant** (Skinner): consequences change behavior. **Reinforcement increases** it, **punishment decreases** it.",
+    "**Positive = add** something, **negative = remove** something. Negative reinforcement is not punishment.",
+    "**Variable-ratio** schedules (slot machines) give the highest, steadiest responding.",
+    "**Observational** learning (Bandura): we copy models."
+   ],
+   "example": {
+    "q": "A seat-belt alarm stops when you buckle up. Which is it?",
+    "a": "Something unpleasant is removed and behavior rises: **negative reinforcement**."
+   },
+   "words": [
+    [
+     "reinforcement",
+     "a consequence that makes behavior more likely"
+    ],
+    [
+     "extinction",
+     "the fading of a response when pairing or reward stops"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A bell alone makes the dog drool after training. The bell is the…",
+     "options": [
+      "conditioned stimulus",
+      "unconditioned stimulus",
+      "conditioned response",
+      "reinforcer"
+     ],
+     "why": "It was neutral before the pairing."
+    },
+    {
+     "q": "Taking away a teen's phone to reduce rudeness is…",
+     "options": [
+      "negative punishment",
+      "negative reinforcement",
+      "positive punishment",
+      "extinction"
+     ],
+     "why": "Something is removed and behavior should fall."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which schedule is a slot machine?",
+     "options": [
+      "Variable ratio",
+      "Fixed ratio",
+      "Variable interval",
+      "Fixed interval"
+     ],
+     "why": "Payoff after an unpredictable number of plays."
+    },
+    {
+     "q": "After food poisoning from shrimp, the smell of shrimp makes you sick. The nausea at the smell is the…",
+     "options": [
+      "conditioned response",
+      "unconditioned response",
+      "conditioned stimulus",
+      "reinforcer"
+     ],
+     "why": "It was learned by pairing."
+    },
+    {
+     "q": "Bandura's Bobo doll studies showed that children…",
+     "options": [
+      "imitate aggression they watch",
+      "only learn by reward",
+      "cannot learn from adults",
+      "ignore models"
+     ],
+     "why": "That is observational learning."
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "title": "Memory",
+   "goal": "I can describe how memory works and why it fails.",
+   "activity": {},
+   "notes": [
+    "**Sensory → short-term/working → long-term**. Working memory holds about 4 to 7 items; **chunking** helps.",
+    "**Explicit**: episodic and semantic. **Implicit**: skills, conditioning.",
+    "**Deep processing**, **spacing** and **self-testing** beat rereading.",
+    "Interference: **proactive** (old blocks new), **retroactive** (new blocks old).",
+    "Memory is **reconstructive**: Loftus showed that wording can change what people recall."
+   ],
+   "example": {
+    "q": "Which works best: 3 hours tonight or 1 hour on 3 days?",
+    "a": "**Three spaced sessions**, by the spacing effect."
+   },
+   "words": [
+    [
+     "working memory",
+     "the small store for what you are thinking about now"
+    ],
+    [
+     "spacing effect",
+     "learning lasts longer when study is spread out"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Knowing how to ride a bike is…",
+     "options": [
+      "implicit memory",
+      "episodic memory",
+      "semantic memory",
+      "sensory memory"
+     ],
+     "why": "It is a skill."
+    },
+    {
+     "q": "You keep typing your old password. That is…",
+     "options": [
+      "proactive interference",
+      "retroactive interference",
+      "decay",
+      "amnesia"
+     ],
+     "why": "Old learning blocks new."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which study habit has the best evidence?",
+     "options": [
+      "Testing yourself over several days",
+      "Rereading",
+      "Highlighting",
+      "Cramming"
+     ],
+     "why": "Retrieval plus spacing."
+    },
+    {
+     "q": "Loftus found that asking how fast cars \"smashed\" rather than \"hit\" led to…",
+     "options": [
+      "higher speed estimates",
+      "better recall",
+      "lower estimates",
+      "no change"
+     ],
+     "why": "The wording changed the memory."
+    },
+    {
+     "q": "Your tenth birthday party is stored in…",
+     "options": [
+      "episodic memory",
+      "semantic memory",
+      "procedural memory",
+      "iconic memory"
+     ],
+     "why": "It is a personal event."
+    }
+   ]
+  }
+ ]
+}

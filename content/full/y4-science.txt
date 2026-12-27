@@ -1,0 +1,789 @@
+@y4 Topology | Shape without distance: what survives stretching.
+#
+^ I can work with open sets.
+. Zoom in near any point: an open set always leaves a little room around it. | {"layers":{"surface":true,"contours":true}}
+- A **topology** on X: ∅, X, any **union**, any **finite intersection** of open sets is open.
+- **Basis** generates; **subspace, product, quotient** topologies.
+- **Closed** = complement open; interior, **closure**, boundary, limit points.
+- **Hausdorff**: distinct points have disjoint neighborhoods. Discrete, trivial, cofinite are test examples.
+> Why only finite intersections? => ∩(−1/n, 1/n) = **{0}**, which is not open in ℝ
+~ topology = the chosen family of open sets on a space
+~ basis = open sets whose unions give all open sets
+?n How many topologies are there on a set with 2 points? | 4 |  | 0 :: 1 + 1 + 2 = 4 (trivial, discrete and two in between)
+? The closure of (0, 1) in ℝ is | [0, 1] | (0, 1) | {0, 1} | ℝ :: Add the limit points.
+! In the discrete topology every subset is | open and closed | only open | only closed | neither :: All sets are open.
+! Limits of sequences are unique in any space that is | Hausdorff | trivial | infinite | cofinite :: Separate two limits.
+! The boundary of ℚ in ℝ is | ℝ | ℚ | ∅ | the irrationals only :: ℚ and its complement are both dense.
+#
+^ I can test continuity.
+. A smooth stretch of this sheet keeps nearby points nearby. | {"layers":{"surface":true}}
+- f is **continuous** iff preimages of open sets are open (equally, of closed sets).
+- **Homeomorphism**: continuous bijection with continuous inverse; the topologist's *same*.
+- **Quotient maps** glue: [0, 1] with ends joined is S¹; the square gives torus, Klein bottle, ℝP².
+- **Topological invariants** (compact, connected, π₁) prove spaces differ.
+> Is [0, 1) → S¹, t ↦ e^{2πit} a homeomorphism? => **No**: a continuous bijection, but the inverse breaks at 1
+~ homeomorphism = a two-way continuous matching of spaces
+~ quotient space = the space made by gluing points
+? (0, 1) is homeomorphic to | ℝ | [0, 1] | S¹ | a point :: Stretch with a tangent function.
+? Any function out of a discrete space is | continuous | constant | open | injective :: Every preimage is open.
+! Gluing opposite sides of a square with no twists gives a | torus | sphere | Klein bottle | Möbius band :: Tube, then ring.
+! Removing one point disconnects ℝ but not ℝ², so they are | not homeomorphic | homeomorphic | both compact | equal in dimension :: An invariant.
+! The projection X × Y → X is always | continuous and open | closed | injective | constant :: Product topology.
+#
+^ I can use compactness.
+. The highest point exists because the region is closed and bounded. | {"layers":{"surface":true,"contours":true}}
+- **Compact**: every open cover has a finite subcover.
+- **Heine–Borel**: in ℝⁿ, compact ⇔ closed and bounded.
+- Continuous images of compact sets are compact ⇒ **extreme values**. Closed in compact is compact; compact in Hausdorff is closed.
+- **Tychonoff**: any product of compact spaces is compact. In metric spaces, equals sequential compactness.
+> Show (0, 1) is not compact => The cover {(1/n, 1)} has **no finite subcover**
+~ open cover = open sets whose union contains the space
+~ finite subcover = finitely many of them that still cover
+? A continuous bijection from a compact space to a Hausdorff space is | a homeomorphism | never open | constant | not closed :: Closed map.
+? Which is compact? | The Cantor set | ℤ | [0, ∞) | ℚ ∩ [0, 1] :: Closed and bounded.
+! Tychonoff's theorem in full is equivalent to | the axiom of choice | Heine–Borel | induction | Zorn's lemma being false :: Kelley.
+! ℚ ∩ [0, 1] fails to be compact since it is not | closed in ℝ | bounded | countable | nonempty :: Misses irrationals.
+! A continuous real function on a compact space is | bounded and attains its bounds | always linear | onto | injective :: Extreme value.
+#
+^ I can use connectedness.
+. The sheet is one piece: you can walk from any point to any other. | {"layers":{"surface":true}}
+- **Connected**: not a union of two disjoint nonempty open sets; only clopen sets are ∅, X.
+- Continuous images stay connected ⇒ **intermediate value theorem**. In ℝ, connected = interval.
+- **Path connected** ⇒ connected; converse fails: **topologist's sine curve**.
+- Components are closed; path components may not be.
+> At any moment two opposite points on the equator share a temperature => apply the IVT to **f(x) − f(−x)**
+~ clopen = both open and closed
+~ component = a largest connected piece
+?n How many components does ℝ minus 3 points have? | 4 |  | 0 :: 3 + 1 = 4
+? ℚ as a subspace of ℝ is | totally disconnected | connected | compact | discrete :: Cut at irrationals.
+! The topologist's sine curve with its limit segment is | connected but not path connected | path connected | not connected | discrete :: Classic example.
+! A continuous map from a connected space to {0, 1} is | constant | onto | injective | open :: Else it splits.
+! GLₙ(ℝ) is not connected because det takes | positive and negative values but never 0 | only 1 | every value | complex values :: Two pieces.
+#
+^ I can use the fundamental group.
+. A loop on this sheet can shrink to a point. Around a hole it could not. | {"layers":{"surface":true}}
+- **π₁(X, x₀)**: loops up to **homotopy**, product = concatenation.
+- π₁(ℝⁿ) = 0, **π₁(S¹) = ℤ** (winding number), π₁(Sⁿ) = 0 for n ≥ 2, torus ℤ², figure eight **free on 2**.
+- **Covering spaces** match subgroups; **Seifert–van Kampen** computes unions.
+- Uses: Brouwer fixed point, fundamental theorem of algebra.
+> Why is there no retraction of a disk to its edge? => It would make ℤ pass through 0 as the **identity**, impossible
+~ homotopy = a continuous deformation of one map into another
+~ simply connected = path connected with trivial π₁
+? The universal cover of the circle is | ℝ | S² | the torus | [0, 1] :: t ↦ e^{2πit}.
+? π₁ of the plane with one point removed is | ℤ | 0 | ℤ² | ℤ/2 :: Like a circle.
+! π₁ of the projective plane is | ℤ/2 | ℤ | 0 | free on 2 :: Double cover by S².
+! Brouwer says a continuous map of a closed disk to itself has a | fixed point | zero | inverse | hole :: No retraction.
+!n A loop goes 5 times around counterclockwise, then 2 clockwise. What is its winding number? | 3 |  | 0 :: 5 − 2 = 3
+@y4 Measure theory | The modern theory of length, integral and probability.
+#
+^ I can use sigma-algebras.
+- A **σ-algebra** has X and is closed under complement and **countable** union.
+- The **Borel** sets are generated by open sets.
+- **Measure**: μ(∅) = 0 and **countably additive** on disjoint sets.
+- **Continuity**: μ(∪) = lim along increasing sets; along decreasing sets if some μ is finite. Probability: μ(X) = 1.
+> Why must a σ-algebra hold countable intersections? => De Morgan: ∩A = **(∪Aᶜ)ᶜ**
+~ measurable space = a set with a σ-algebra
+~ countably additive = the measure of a countable disjoint union is the sum
+?n How many sets are in the smallest σ-algebra on X containing one set A (not ∅ or X)? | 4 |  | 0 :: 2 × 2 = 4 (∅, A, its complement, X)
+? Which is a measure on ℕ? | Counting measure | The largest element | The product of elements | Parity :: Adds.
+! The decreasing sets [n, ∞) have limit measure ≠ measure of the limit as | each has infinite length | they are closed | they are countable | they are unbounded below :: Need finiteness.
+! The Borel σ-algebra on ℝ is generated by | the open intervals | single points only | finite sets | the integers :: Many choices.
+!n μ(A) = 5, μ(B) = 4, μ(A ∩ B) = 2. What is μ(A ∪ B)? | 7 |  | 0 :: 5 + 4 − 2 = 7
+#
+^ I can use Lebesgue measure.
+- **Outer measure**: least total length of interval covers. **Carathéodory** picks the measurable sets.
+- Translation invariant; **countable sets are null**; the **Cantor set** is uncountable and null.
+- **Vitali** set is non-measurable (needs choice).
+- **Regularity**: approximate from outside by open, inside by compact sets. *Almost everywhere* = off a null set.
+> Cover ℚ by intervals of length ε/2ⁿ => total ≤ **ε**, so measure 0
+~ null set = a set of measure zero
+~ outer measure = a size defined for all sets by covering
+?n What is the length of [0, 1] minus the rationals? | 1 |  | 0 :: 1 − 0 = 1
+?n After 2 steps of the Cantor construction, what fraction of [0, 1] remains, to 3 decimals? | 0.444 |  | 0.001 :: (2 ÷ 3) × (2 ÷ 3) = 0.444
+! A Vitali set shows that | some sets are not Lebesgue measurable | ℚ has length 1 | the Cantor set is countable | all sets are Borel :: Choice.
+! The Cantor set is | uncountable with measure 0 | countable | of measure 1/2 | open :: Surprise.
+! A property holds almost everywhere if the exceptions form a | null set | finite set only | open set | countable set only :: Measure 0.
+#
+^ I can define the Lebesgue integral.
+- **Measurable f**: {f > a} measurable for all a.
+- **Simple functions** Σaₖ1_{Aₖ} integrate to Σaₖμ(Aₖ); f ≥ 0: **supremum** of simple functions below.
+- f = f⁺ − f⁻; **integrable** iff ∫|f| < ∞. Agrees with Riemann when that exists; Riemann integrable ⇔ discontinuities null.
+- **Markov**: μ(|f| ≥ a) ≤ ∫|f|/a. **L^{p}** spaces, Hölder.
+> ∫ of the indicator of ℚ on [0, 1] => 1·0 + 0·1 = **0**, though Riemann's does not exist
+~ simple function = one with finitely many values
+~ L¹ = functions with finite integral of absolute value
+?n f = 3 on a set of measure 2 and 5 on a set of measure 4. What is ∫f? | 26 |  | 0 :: 3 × 2 + 5 × 4 = 26
+?n ∫|f| = 10. At most how large is the set where |f| ≥ 5? | 2 |  | 0 :: 10 ÷ 5 = 2
+! Lebesgue's idea is to slice the | range | domain | derivative | graph's length :: By values.
+! If f = g almost everywhere then | their integrals agree | they are equal everywhere | both are continuous | both are 0 :: Null sets.
+! sin(x)/x on (0, ∞) is | improperly Riemann but not Lebesgue integrable | both | neither | Lebesgue only :: ∫|f| diverges.
+#
+^ I can use the convergence theorems.
+- **Monotone convergence**: 0 ≤ fₙ ↑ f ⇒ ∫fₙ → ∫f.
+- **Fatou**: ∫lim inf fₙ ≤ lim inf ∫fₙ.
+- **Dominated convergence**: fₙ → f a.e., |fₙ| ≤ g integrable ⇒ ∫fₙ → ∫f.
+- **Fubini–Tonelli** swaps integrals; **Radon–Nikodym**: ν ≪ μ ⇒ dν = f dμ.
+> fₙ = n·1_{(0,1/n)} => fₙ → 0 but ∫fₙ = **1**: no dominating g
+~ dominating function = one integrable g above every |fₙ|
+~ absolutely continuous = ν is zero wherever μ is
+? To swap an infinite sum of nonnegative functions with an integral you need | nothing more than measurability | uniform convergence | continuity | boundedness :: Monotone convergence.
+?n What is the limit of ∫ over [0, 1] of xⁿ dx as n → ∞? | 0 |  | 0 :: 1 × 0 = 0 (the limit function is 0 almost everywhere)
+! Mass escaping to infinity, as with 1_{[n, n+1]}, shows Fatou's inequality can be | strict | false | reversed always | an equality always :: 0 < 1.
+! Radon–Nikodym derivatives in probability are | densities | variances | moments | sample spaces :: dP/dx.
+! Tonelli's theorem needs the function to be | nonnegative and measurable | integrable first | continuous | bounded :: Then swap freely.
+@y4 Functional analysis | Linear algebra in infinite dimensions.
+#
+^ I can work in Banach spaces.
+- **Norm**; **Banach** = complete. ℓ^{p}, L^{p}, C[0, 1] with sup norm.
+- A linear map is continuous ⇔ **bounded**. **Dual** X*; (ℓ^{p})* = ℓ^{q}, 1/p + 1/q = 1.
+- **Hahn–Banach** extends functionals; **uniform boundedness**, **open mapping**, **closed graph** use Baire.
+- The unit ball is compact ⇔ dimension finite.
+> Is C[0, 1] complete under ∫|f|? => **No**: ramps converge to a step
+~ Banach space = a complete normed vector space
+~ dual space = all bounded linear functionals
+?n If p = 3, what is the conjugate exponent q? | 1.5 |  | 0 :: 3 ÷ (3 − 1) = 1.5
+?n What is the sup norm of f(x) = 4x(1 − x) on [0, 1]? | 1 |  | 0 :: 4 × 0.5 × 0.5 = 1
+! A linear operator is continuous exactly when it is | bounded | injective | surjective | finite rank :: ‖Tx‖ ≤ C‖x‖.
+! Which space is not reflexive? | ℓ¹ | ℓ² | ℓ³ | ℝⁿ :: Its double dual is larger.
+! Pointwise bounded families of operators are uniformly bounded: | Banach–Steinhaus | Hahn–Banach | Riesz | Baire's lemma alone :: Uniform boundedness.
+#
+^ I can work in Hilbert spaces.
+- Complete **inner product**; **Cauchy–Schwarz**; parallelogram law.
+- **Projection**: a unique closest point in a closed convex set; H = M ⊕ M^{⊥}.
+- **Riesz**: every functional is ⟨·, y⟩. Orthonormal **basis**: x = Σ⟨x, eₙ⟩eₙ, **Parseval**.
+- L² Fourier series; every separable one is ℓ².
+> Best constant to f(x) = x in L²[0, 1] => its mean, **1/2**
+~ orthonormal basis = unit, mutually perpendicular vectors that span
+~ Parseval's identity = ‖x‖² equals the sum of squared coefficients
+?n x has coefficients 3, 4 and 12 in an orthonormal basis. What is ‖x‖? | 13 |  | 0 :: 169 ÷ 13 = 13
+? A norm comes from an inner product exactly when it obeys | the parallelogram law | the triangle inequality | completeness | boundedness :: Jordan–von Neumann.
+! Riesz says a Hilbert space's dual is | the space itself, up to conjugation | always bigger | zero | ℓ¹ :: Inner products.
+! In ℓ², the sequence eₙ converges to 0 | weakly but not in norm | in norm | not at all | uniformly :: Norm stays 1.
+!n What is the distance squared from f(x) = x to the constants in L²[0, 1], to 3 decimals? | 0.083 |  | 0.001 :: 1 ÷ 3 − 1 ÷ 4 = 0.083
+#
+^ I can study operators.
+- **Norm** ‖T‖ = sup ‖Tx‖, ‖x‖ = 1; **adjoint** ⟨Tx, y⟩ = ⟨x, T*y⟩.
+- **Self-adjoint** T = T*, **unitary** T*T = TT* = I, **normal**, projections P² = P = P*.
+- **Compact**: maps bounded sets to precompact ones; limits of finite rank; integral operators.
+- **Fredholm alternative**: for I − K, unique solution or a kernel. Unbounded: d/dx, domains matter.
+> Right shift S on ℓ² => S*S = I but SS* ≠ I: **isometry, not unitary**
+~ adjoint = the operator that moves T across the inner product
+~ compact operator = one that turns bounded sequences into ones with convergent subsequences
+?n Multiplication by 3x on L²[0, 1] has what norm? | 3 |  | 0 :: 3 × 1 = 3
+? The identity on an infinite-dimensional Hilbert space is | not compact | compact | finite rank | unbounded :: The ball is not compact.
+! ‖T*T‖ equals | ‖T‖² | ‖T‖ | 1 | 2‖T‖ :: C* identity.
+! A bounded self-adjoint operator has quadratic form ⟨Tx, x⟩ that is | real | imaginary | zero | negative :: Conjugate symmetry.
+! Differentiation on L² is | unbounded and only densely defined | compact | bounded | unitary :: sin(nx) grows.
+#
+^ I can use spectral theory.
+- **Spectrum** σ(T) = {λ: T − λ not invertible}: nonempty, compact, |λ| ≤ ‖T‖. Point, continuous, residual parts.
+- **Compact self-adjoint**: orthonormal eigenbasis, real λₙ → 0.
+- General self-adjoint: **spectral measure**, functional calculus.
+- Uses: Sturm–Liouville, quantum observables. **Spectral radius** = lim ‖Tⁿ‖^{1/n}.
+> Multiplication by x on L²[0, 1] => spectrum **[0, 1]**, no eigenvalues
+~ spectrum = all numbers λ for which T − λ has no bounded inverse
+~ functional calculus = applying functions to operators
+? Eigenvalues of a compact operator can gather only at | 0 | 1 | ∞ | ‖T‖ :: λₙ → 0.
+?n A self-adjoint matrix has eigenvalues −7, 2 and 5. What is its operator norm? | 7 |  | 0 :: 0 + 7 = 7
+! The spectrum of a self-adjoint operator lies in | ℝ | the unit circle | the imaginary axis | the upper half plane :: Real.
+! The spectrum of a unitary operator lies on | the unit circle | ℝ | 0 only | the positive axis :: |λ| = 1.
+! In quantum theory the spectrum of an observable gives | possible measured values | wave speeds | probabilities | phases :: Self-adjoint.
+@y4 Differential geometry | Curvature, from curves to surfaces and beyond.
+#
+^ I can study curves.
+. Follow a slice across the sheet: it is a curve with its own bend. | {"layers":{"surface":true,"slice":true}}
+- Arc length parameter; **T, N, B**; **curvature** κ = |T'|, **torsion** τ.
+- **Frenet–Serret**: T' = κN, N' = −κT + τB, B' = −τN.
+- κ = |r' × r''|/|r'|³. κ and τ fix a space curve up to rigid motion.
+- Plane closed curves: total signed curvature 2π × turning number.
+> Circle of radius 4 => κ = **1/4**
+~ curvature = how fast the unit tangent turns per length
+~ torsion = how fast a curve twists out of its plane
+?n A circle has curvature 0.2. What is its radius? | 5 |  | 0 :: 1 ÷ 0.2 = 5
+?n The helix (3cos t, 3sin t, 4t) has κ = a/(a² + b²). What is κ? | 0.12 |  | 0 :: 3 ÷ (3 × 3 + 4 × 4) = 0.12
+! A space curve with τ = 0 everywhere (κ > 0) lies in | a plane | a sphere | a line | a cone :: B constant.
+! Curvature zero everywhere means | a straight line | a circle | a helix | a point :: T constant.
+!n A simple closed plane curve's total curvature divided by 2π is what, going once counterclockwise? | 1 |  | 0 :: 2 ÷ 2 = 1
+#
+^ I can describe surfaces.
+. The tangent plane touches the sheet at one point. | {"layers":{"surface":true,"tangent":true}}
+- Patch x(u, v), normal x_u × x_v. **First fundamental form** E du² + 2F du dv + G dv²: lengths, angles, area √(EG − F²).
+- **Isometry** keeps the first form: cylinder and plane.
+- **Second form** L, M, N: bending; **shape operator** −dN.
+- Manifolds: charts, tangent spaces, metric.
+> Sphere of radius R: E = R², G = R² sin²φ => area = ∫∫R² sin φ = **4πR²**
+~ first fundamental form = the metric a surface inherits
+~ shape operator = how the normal turns as you move
+?n E = 4, F = 0, G = 9. What is the area element factor √(EG − F²)? | 6 |  | 0 :: 2 × 3 = 6
+? A sheet of paper rolled into a cylinder keeps its | lengths on the surface | normal direction | straightness in space | second form :: Isometry.
+! F = 0 means the coordinate curves meet | at right angles | never | at 45° | tangentially :: x_u · x_v.
+! The second fundamental form measures | bending in space | surface distance | color | area only :: Extrinsic.
+! Great circles are the ___ of a sphere. | geodesics | boundaries | asymptotes | normals :: Shortest locally.
+#
+^ I can use curvature.
+. Change a and b: bowl, trough and saddle have different signs of curvature. | {"params":{"a":0.4,"b":-0.4},"layers":{"surface":true,"tangent":true}}
+- **Principal curvatures** k₁, k₂. **Gauss** K = k₁k₂; **mean** H = (k₁ + k₂)/2.
+- K > 0 dome, < 0 saddle, = 0 flat or cylinder. **Minimal** surfaces: H = 0 (soap films).
+- ***Theorema Egregium***: K depends only on the metric, so no map of the globe is perfect.
+- **Geodesic** x'' tangential part 0; curvature tensors generalize K.
+> Sphere radius 2 => K = **1/4**
+~ Gaussian curvature = the product of the principal curvatures
+~ minimal surface = one with zero mean curvature
+?n k₁ = 3 and k₂ = −2. What is K? | -6 |  | 0 :: 0 − 3 × 2 = -6
+?n With those values, what is H? | 0.5 |  | 0 :: (3 − 2) ÷ 2 = 0.5
+! A cylinder's Gaussian curvature is | 0 | 1/R | 1/R² | −1 :: One direction is straight.
+! Flat maps of Earth must distort because a sphere has | K ≠ 0 | H = 0 | no geodesics | infinite area :: Egregium.
+! Pizza folded along its length stops drooping since K must stay | 0 | positive | negative | large :: Bent one way, stiff the other.
+#
+^ I can use the Gauss–Bonnet theorem.
+. However this sheet is bent inside, its edge and total curvature balance. | {"layers":{"surface":true}}
+- **∫K dA + ∫k_g ds + Σ exterior angles = 2πχ**.
+- Closed surface: ∫K dA = **2πχ**, χ = V − E + F = 2 − 2g.
+- Geodesic **triangle**: angle sum − π = ∫K dA.
+- Geometry meets topology; generalizes to Chern–Gauss–Bonnet, index theorems. Hairy ball: χ(S²) ≠ 0.
+> Triangle with three right angles on a unit sphere => area = 3π/2 − π = **π/2**
+~ Euler characteristic = V − E + F, the same for any triangulation
+~ genus = the number of handles
+?n What is χ of a surface with 3 handles? | -4 |  | 0 :: 2 − 2 × 3 = -4
+? The total curvature of any torus is | 0 | 4π | 2π | −4π :: χ = 0.
+!n A cube has V = 8, E = 12, F = 6. What is χ? | 2 |  | 0 :: 8 − 12 + 6 = 2
+! Triangles on a surface with K < 0 have angle sums | less than 180° | more than 180° | equal to 180° | of 0 :: Hyperbolic.
+! Denting a sphere changes its total curvature by | 0 | 2π | 4π | a small amount :: Topological.
+@y4 Galois theory | Symmetries of roots, and why the quintic resists.
+#
+^ I can use field extensions.
+- **[K : F]** = dimension; **tower law** [L : F] = [L : K][K : F].
+- **Algebraic**: root of a polynomial; **minimal polynomial**; F(α) ≅ F[x]/(m).
+- **Eisenstein** tests irreducibility. **Splitting field**: all roots.
+- **Constructible** numbers have degree a power of 2: no cube doubling, no angle trisection. Finite fields: pⁿ elements.
+> [ℚ(√2, √3) : ℚ] => 2 × 2 = **4**
+~ degree = the dimension of the big field over the small one
+~ minimal polynomial = the monic irreducible polynomial with that root
+?n [L : K] = 3 and [K : F] = 4. What is [L : F]? | 12 |  | 0 :: 3 × 4 = 12
+? Doubling the cube fails since ∛2 has degree | 3 | 2 | 4 | ∞ :: Not a power of 2.
+!n How many elements has the field of degree 4 over 𝔽₃? | 81 |  | 0 :: 3 × 3 × 3 × 3 = 81
+! x⁵ − 6x + 3 is irreducible over ℚ by | Eisenstein with p = 3 | the rational roots alone | degree | parity :: 9 does not divide 3.
+!n What is the degree of the splitting field of x³ − 2 over ℚ? | 6 |  | 0 :: 3 × 2 = 6
+#
+^ I can use automorphisms.
+- **Gal(K/F)**: automorphisms of K that fix F; they **permute roots** of each polynomial over F.
+- |Gal(K/F)| ≤ [K : F]; equality = **Galois** extension ⇔ **normal and separable** ⇔ splitting field of a separable polynomial.
+- Characteristic 0: always separable.
+- **Frobenius** x ↦ x^{p} generates Gal(𝔽_{pⁿ}/𝔽_p), cyclic of order n.
+> ℚ(∛2)/ℚ => only the identity: **not Galois**, other roots are complex
+~ Galois extension = one with as many automorphisms as its degree
+~ Frobenius map = raising to the power p in characteristic p
+? An automorphism of ℚ(√5) must send √5 to | ±√5 | any number | 5 | 0 :: Roots of x² − 5.
+?n What is the order of Gal(ℚ(√2, √3)/ℚ)? | 4 |  | 0 :: 2 × 2 = 4
+! Gal(ℚ(√2, √3)/ℚ) is isomorphic to | ℤ/2 × ℤ/2 | ℤ/4 | S₃ | ℤ/3 :: Each sign flips.
+!n How large is Gal(𝔽₆₄/𝔽₂)? | 6 |  | 0 :: 3 × 2 = 6
+! Which extension of ℚ is not normal? | ℚ(∛2) | ℚ(i) | ℚ(√7) | ℚ(ζ₅) :: Missing roots.
+#
+^ I can use the fundamental theorem.
+- For K/F Galois with group G: **subgroups H ↔ fields K^{H}**, order reversing.
+- [K : K^{H}] = |H|, [K^{H} : F] = [G : H].
+- K^{H}/F is Galois ⇔ **H normal**, with group G/H.
+- **Cyclotomic** ℚ(ζₙ): group (ℤ/n)^{×}, order φ(n). Regular n-gon constructible ⇔ φ(n) a power of 2 (17-gon).
+> Splitting field of x³ − 2, G = S₃ => 3 subgroups of order 2 ↔ ℚ(∛2), ℚ(ω∛2), ℚ(ω²∛2)
+~ fixed field = the elements left alone by a subgroup
+~ cyclotomic field = ℚ with a root of unity added
+?n |G| = 12 and |H| = 3. What is [K^{H} : F]? | 4 |  | 0 :: 12 ÷ 3 = 4
+?n How many fields lie strictly between ℚ and ℚ(√2, √3)? | 3 |  | 0 :: 5 − 2 = 3 (five subgroups, less the two ends)
+! Bigger subgroups match | smaller fixed fields | bigger fixed fields | the same field | no field :: Reversing.
+!n What is the degree of ℚ(ζ₇) over ℚ? | 6 |  | 0 :: 7 − 1 = 6
+! ℚ(ω)/ℚ inside the splitting field of x³ − 2 is Galois because its subgroup A₃ is | normal | trivial | of order 2 | not cyclic :: Index 2.
+#
+^ I can explain why the quintic has no formula.
+- **Solvable by radicals** ⇔ Galois group is a **solvable group** (a chain with abelian quotients).
+- S₂, S₃, S₄ are solvable; **A₅ is simple**, so **S₅ is not**.
+- An irreducible quintic over ℚ with exactly **3 real roots** has group S₅.
+- Example x⁵ − 6x + 3. Some quintics are solvable (x⁵ − 2). Abel–Ruffini 1824; Galois died at 20 in 1832.
+> x⁵ − 6x + 3: complex conjugation is a transposition, 5 divides |G| => G = **S₅**
+~ solvable group = one built from abelian pieces
+~ simple group = one with no normal subgroups but itself and 1
+? The Abel–Ruffini theorem says there is no | general radical formula for degree 5 | real root of quintics | quintic with a root | numerical method :: Roots exist.
+?n What is the order of A₅? | 60 |  | 0 :: 120 ÷ 2 = 60
+! x⁵ − 2 over ℚ is | solvable by radicals | unsolvable | reducible | without real roots :: ⁵√2 and ζ₅.
+! Quartics have a formula because S₄ is | solvable | simple | abelian | cyclic :: V₄ inside A₄.
+! A transposition and a 5-cycle together generate | S₅ | A₅ | ℤ/5 | D₅ :: 5 is prime.
+@y4 Bayesian statistics | Update beliefs with data, by the rules of probability.
+#
+^ I can choose and use priors.
+- **Posterior ∝ likelihood × prior**. Predictive: average over the posterior.
+- **Priors**: informative, **weakly informative**, flat, **Jeffreys** (invariant). Improper priors need a check that the posterior is proper.
+- **Credible interval**: probability statement about the parameter.
+- **Prior predictive** checks; sensitivity. More data ⇒ the prior matters less. Bayes factor compares models.
+> Prior odds 1 : 4, likelihood ratio 8 => posterior odds **2 : 1**
+~ prior = belief about a parameter before the data
+~ credible interval = a range holding the parameter with stated probability
+?n Prevalence 1%, sensitivity 90%, false positives 5%. What is the chance of disease given a positive test, to 3 decimals? | 0.154 |  | 0.001 :: 0.009 ÷ (0.009 + 0.0495) = 0.154
+?n Posterior odds are 3 : 1. What is the probability? | 0.75 |  | 0 :: 3 ÷ (3 + 1) = 0.75
+! A 95% credible interval means | given data and model, 95% probability it holds the parameter | 95% of samples lie in it | the p-value is 5% | the prior is 95% :: Direct.
+! Jeffreys priors are valued as they are | unchanged in form by reparameterizing | always proper | most informative | the same as flat :: Invariance.
+! A prior of exactly 0 for a value means | no data can revive it | it will rise | it is flat | it is improper :: Cromwell's rule.
+#
+^ I can use conjugate models.
+- **Beta–binomial**: Beta(a, b) + s successes, f failures → Beta(a + s, b + f); mean a/(a + b).
+- **Gamma–Poisson**: Gamma(a, b) → Gamma(a + Σx, b + n).
+- **Normal–normal**: **precisions add**; mean is a precision-weighted average.
+- Dirichlet–multinomial. **Shrinkage** toward the prior mean; prior as pseudo-counts.
+> Beta(2, 2), then 7 heads and 3 tails => Beta(9, 5), mean **0.643**
+~ conjugate prior = one whose posterior stays in the same family
+~ precision = one over the variance
+?n Prior Beta(1, 1), 4 successes, 4 failures. What is the posterior mean? | 0.5 |  | 0 :: (1 + 4) ÷ (2 + 8) = 0.5
+?n Prior mean 0 with precision 1; data mean 10 with precision 4. What is the posterior mean? | 8 |  | 0 :: (0 × 1 + 10 × 4) ÷ (1 + 4) = 8
+!n Gamma(2, 1) prior; counts 3, 5 and 2. What is the posterior mean of the rate? | 3 |  | 0 :: (2 + 10) ÷ (1 + 3) = 3
+! A Beta(50, 50) prior compared with Beta(1, 1) | pulls harder toward 0.5 | is flatter | ignores data less | has no mean :: Pseudo-counts.
+! As n grows, the posterior mean nears | the data's estimate | the prior mean | 0 | 0.5 :: Data wins.
+#
+^ I can use MCMC.
+- Sample when the integral is hard: **Markov chain** with the posterior as its stationary law.
+- **Metropolis–Hastings**: accept with min(1, ratio). **Gibbs**: draw each parameter given the rest. **HMC/NUTS** uses gradients (Stan, PyMC).
+- **Checks**: several chains, **R̂ ≈ 1**, trace plots, **effective sample size**, divergences. Warm-up.
+- Alternatives: variational, Laplace, SMC. Normalizing constant cancels.
+> Target 0.2 → proposed 0.05, symmetric => accept with probability **0.25**
+~ stationary distribution = the law a chain settles into
+~ effective sample size = independent draws worth the same information
+?n Current density 0.1, proposed 0.3, symmetric. What is the acceptance probability? | 1 |  | 0 :: 0.3 ÷ 0.3 = 1
+?n 4,000 draws, autocorrelation time 8. About what is the effective sample size? | 500 |  | 0 :: 4000 ÷ 8 = 500
+! R̂ = 1.3 means | the chains have not mixed; run more or fix the model | success | too many draws | a bad prior for sure :: Compare variances.
+! MCMC needs the posterior only up to | a constant factor | a sign | a shift | its mean :: Ratios.
+! Very small proposal steps give | high acceptance but slow exploration | fast mixing | rejection of all | exact draws :: Random walk.
+#
+^ I can build hierarchical models.
+- Groups share a parent: θⱼ ~ N(μ, τ²). **Partial pooling** between none and complete.
+- **Shrinkage** is stronger for small or noisy groups; borrows strength (eight schools).
+- Prior on τ matters: half-normal, half-t; non-centered form fixes funnels.
+- **Posterior predictive checks**; compare by **LOO/WAIC**. Handles multiple comparisons.
+> Hospital with 3 patients, 0 deaths => estimate pulled **toward the average**
+~ partial pooling = sharing information among groups in measured amounts
+~ hyperparameter = a parameter of a prior
+?n Weight on a group's own mean is τ²/(τ² + σ²/n). With τ² = 4, σ² = 12, n = 1, what is it? | 0.25 |  | 0 :: 4 ÷ (4 + 12) = 0.25
+? As τ → 0, partial pooling becomes | complete pooling | no pooling | random | impossible :: All the same.
+! The groups most shrunk are those with | little data | much data | the largest θ always | no variance :: Noisy.
+! A posterior predictive check compares real data with | data simulated from the fitted model | the prior | another study | p-values only :: Does it look alike?
+! LOO estimates | out-of-sample prediction | in-sample fit | the prior | causal effects :: Leave one out.
+@y4 Time series | Data in order: trends, cycles, shocks and forecasts.
+#
+^ I can test for stationarity.
+. A straight trend like this is not stationary: its mean moves. | {"params":{"kind":0,"a":0.5,"k":0,"x":2}}
+- **Weakly stationary**: constant mean, variance, and autocovariance γ(h) by lag only.
+- **ACF, PACF**; white noise band ±1.96/√n.
+- **Random walk** variance grows tσ². **Difference** or detrend; logs calm variance.
+- Tests: **ADF** (null: unit root), **KPSS** (null: stationary). Decompose: trend + season + remainder.
+> x_t = x_{t−1} + e_t => not stationary; Δx_t = e_t **is**
+~ autocorrelation = correlation of a series with its own past
+~ unit root = a random-walk part that makes shocks permanent
+?n A random walk has step variance 2. What is the variance after 50 steps? | 100 |  | 0 :: 50 × 2 = 100
+?n For n = 400, what is the upper white-noise limit for an ACF bar? | 0.098 |  | 0.0005 :: 1.96 ÷ 20 = 0.098
+! ADF p = 0.70 suggests | a unit root cannot be rejected | stationarity is proven | white noise | seasonality :: Null is a unit root.
+! Monthly sales peaking each December need | seasonal differencing or terms | no change | only logs | more variance :: Lag 12.
+! Log then difference gives approximately | growth rates | levels | squares | volatility :: Δ log.
+#
+^ I can build ARIMA models.
+. A shock fades like this curve when φ is less than 1. | {"params":{"kind":3,"a":2,"k":0,"x":2}}
+- **AR(p)**: past values; stationary if roots outside the unit circle, AR(1): |φ| < 1, ACF φ^{h}. **MA(q)**: past shocks; ACF cuts off after q; invertible.
+- PACF cuts off after p for AR.
+- **ARIMA(p, d, q)**, seasonal (P, D, Q)ₛ. **Box–Jenkins**: identify, estimate, check. **AIC**; **Ljung–Box** residuals.
+> x_t = 2 + 0.6x_{t−1} + e_t => mean 2/(1 − 0.6) = **5**
+~ AR = regression of a series on its own past values
+~ MA = a weighted sum of recent shocks
+?n AR(1) with φ = 0.5. What is the autocorrelation at lag 3? | 0.125 |  | 0 :: 0.5 × 0.5 × 0.5 = 0.125
+?n AR(1) with φ = 0.6 and shock variance 16. What is the variance of x? | 25 |  | 0 :: 16 ÷ (1 − 0.36) = 25
+! ACF with a single spike at lag 1 and a decaying PACF suggests | MA(1) | AR(1) | random walk | white noise :: Cutoff at q.
+! In ARIMA(1, 1, 0) the middle 1 is the number of | differences | shocks | lags of x | seasons :: d.
+! Residuals that still show autocorrelation mean | the model misses structure | success | overfit always | no trend :: Ljung–Box.
+#
+^ I can forecast and judge forecasts.
+. Follow the line past the data: the further out, the wider the doubt should be. | {"params":{"kind":0,"a":0.6,"k":1,"x":4}}
+- Best MSE forecast = **conditional mean**; stationary series revert to the mean; random walk: last value.
+- **Exponential smoothing** (ETS), Holt–Winters; state space, **Kalman**.
+- **Errors**: MAE, RMSE, MASE vs. a **naive** benchmark; **rolling origin**, never shuffled. Prediction intervals.
+- Combine forecasts. Multivariate: VAR, Granger causality, cointegration.
+> AR(1), mean 5, φ = 0.6, now 10 => next **8**, then 6.8
+~ rolling-origin evaluation = refit and test forward through time
+~ naive forecast = using the last value as the forecast
+?n Mean 20, φ = 0.5, current value 28. What is the 1-step forecast? | 24 |  | 0 :: 20 + 0.5 × (28 − 20) = 24
+?n Model MAE is 6, naive MAE is 8. What is MASE? | 0.75 |  | 0 :: 6 ÷ 8 = 0.75
+! Random cross-validation on time series is wrong as it | leaks the future into training | is slow | needs seasons | shrinks n :: Order.
+! X Granger-causes Y means X's past | helps predict Y | truly causes Y | equals Y | follows Y :: Predictive only.
+! A random walk's forecast interval grows like | √h | h² | a constant | 1/h :: Variance hσ².
+#
+^ I can model volatility.
+. Calm and wild spells spread like a curve that decays after each shock. | {"params":{"kind":3,"a":1.5,"k":0,"x":1}}
+- Returns: little autocorrelation, but **squares cluster**; fat tails; leverage effect.
+- **ARCH**; **GARCH(1,1)** σ²_t = ω + αε²_{t−1} + βσ²_{t−1}; long-run variance ω/(1 − α − β).
+- EGARCH, GJR; stochastic, **realized**, implied (VIX).
+- **VaR**, expected shortfall; scale by √time.
+> ω = 0.1, α = 0.1, β = 0.8 => long-run variance **1**
+~ volatility clustering = big moves following big moves
+~ value at risk = a loss exceeded only with small probability
+?n ω = 0.2, α = 0.1, β = 0.85. What is the long-run variance? | 4 |  | 0 :: 0.2 ÷ (1 − 0.1 − 0.85) = 4
+?n Daily volatility is 1%. What is it for 16 days, in percent? | 4 | % | 0 :: 1 × 4 = 4
+! GARCH persistence is measured by | α + β | ω | α ÷ β | the mean :: Near 1 lasts.
+! The leverage effect: volatility rises more after | losses | gains | holidays | dividends :: Asymmetric.
+! Expected shortfall improves on VaR by telling | how bad losses are beyond it | the mean gain | the chance of gain | the date :: Tail average.
+@y4 General relativity | Gravity as the shape of spacetime.
+#
+^ I can use the equivalence principle.
+. In orbit you fall freely, so you feel no weight. That was Einstein's clue. | {"params":{"speed":29.8},"layers":{"path":true,"gravity":true}}
+- Inertial mass = gravitational mass (tested to ~1 part in 10¹⁵).
+- **Locally, free fall = no gravity**; a rocket accelerating at g = standing on Earth.
+- ⇒ light bends, **clocks run slower lower down**: Δf/f = gh/c².
+- Tidal effects show real curvature. GPS: +45 μs/day (gravity) − 7 (speed) = +38.
+> Clock 1 m higher on Earth => faster by **1.1 × 10⁻¹⁶**
+~ equivalence principle = no local test tells free fall from empty space
+~ tidal force = the difference of gravity across a body
+?n GPS clocks gain 45 μs a day from height and lose 7 from speed. What is the net gain? | 38 | μs | 0 :: 45 − 7 = 38
+? In a closed box you cannot locally tell gravity from | acceleration | rotation of stars | heat | light :: Einstein's elevator.
+! A photon climbing out of a gravity well is | redshifted | blueshifted | sped up | unchanged :: Loses energy.
+! What reveals real gravity in a falling box? | Tidal drift of separated balls | Weightlessness | A stopped clock | Nothing ever :: Curvature.
+! The Pound–Rebka experiment tested | gravitational redshift | light bending | black holes | gravitational waves :: Harvard tower, 1960.
+#
+^ I can describe curved spacetime.
+. Turn on the well: planets follow the straightest paths through it. | {"params":{"speed":29.8},"layers":{"path":true,"well":true}}
+- **Metric** ds² = g_{μν}dx^{μ}dx^{ν}; tensors keep laws the same in all coordinates.
+- **Geodesic**: x'' + Γx'x' = 0; free particles follow them, maximal proper time.
+- **Christoffel** Γ from ∂g; covariant derivative ∇; parallel transport.
+- **Riemann** curvature = failure to commute; **Ricci**, scalar R. Geodesic deviation = tides.
+> Two travelers go north from the equator and meet => **curvature**, not force
+~ metric = the rule for distance and time between nearby events
+~ geodesic = the straightest path in a curved space
+?n How many independent parts has the symmetric 4 × 4 metric? | 10 |  | 0 :: 4 × 5 ÷ 2 = 10
+? In curved spacetime a falling apple's path is | a geodesic | a forced curve | a circle | spacelike :: No force.
+! Christoffel symbols can all be made zero at a point, which matches | the equivalence principle | flat space everywhere | no curvature | black holes :: Local inertial frame.
+! Riemann = 0 everywhere means space is | flat | closed | expanding | empty only :: Tensor.
+! Wheeler: *Matter tells spacetime how to curve,* and spacetime tells matter | how to move | when to stop | its mass | its color :: Summary.
+#
+^ I can explain Einstein's equations.
+. More mass makes a deeper well. Slide the mass and watch. | {"params":{"speed":34,"mass":1.8},"layers":{"well":true,"path":true}}
+- **G_{μν} + Λg_{μν} = 8πG T_{μν}/c⁴**, G = Ricci − ½Rg.
+- T: energy density, momentum, pressure, stress: **pressure gravitates**; ∇T = 0.
+- Weak, slow limit gives **∇²Φ = 4πGρ**.
+- Nonlinear; **gravitational waves**: two polarizations, speed c; LIGO 2015, strain 10⁻²¹. Λ ~ dark energy.
+> Vacuum, Λ = 0 => **Ricci = 0**, yet Riemann may not be
+~ stress–energy tensor = the source: energy, momentum, pressure and stress
+~ cosmological constant = energy density of empty space in the equations
+?n A strain of 10⁻²¹ on a 4,000 m arm changes its length by how many times 10⁻¹⁸ m? | 4 | ×10⁻¹⁸ m | 0 :: 4000 ÷ 1000 = 4
+? In the weak field limit, Einstein's equations become | Newton's gravity | Maxwell's | Schrödinger's | Dirac's :: Poisson.
+! The first direct gravitational waves came from | merging black holes | the Sun | the Big Bang | a pulsar alone :: GW150914.
+! The equations are nonlinear since | gravity's energy itself gravitates | mass is negative | c varies | time is discrete :: Self-coupling.
+! Ricci = 0 describes | empty space, perhaps curved | flat space only | dust | radiation :: Outside a star.
+#
+^ I can use the Schwarzschild solution.
+. The slow turning of this ellipse is what GR explained for Mercury. | {"params":{"speed":36},"layers":{"path":true,"well":true}}
+- ds² = −(1 − r_s/r)c²dt² + dr²/(1 − r_s/r) + r²dΩ²; **r_s = 2GM/c²** (Sun 3 km, Earth 9 mm).
+- Clock rate √(1 − r_s/r). **Tests**: Mercury 43″/century, light bending 1.75″, Shapiro delay.
+- **ISCO** 3r_s, photon sphere 1.5r_s; **horizon** = coordinate, not curvature, singularity; r = 0 real.
+- Kerr spins; EHT image; Hawking T ∝ 1/M.
+> Clock held at r = 4r_s/3 => rate √(1/4) = **½**
+~ Schwarzschild radius = the horizon size 2GM/c²
+~ event horizon = the surface from which light cannot escape
+?n The Sun's r_s is 3 km. What is it for a 10 solar-mass black hole? | 30 | km | 0 :: 10 × 3 = 30
+?n At r = 1.5r_s, what is 1 − r_s/r, to 3 decimals? | 0.333 |  | 0.001 :: 1 − 1 ÷ 1.5 = 0.333
+! For a distant watcher, an object falling to the horizon | fades and seems to freeze | speeds past | explodes | turns back :: Redshift.
+! Tidal forces at the horizon are weaker for | bigger black holes | smaller ones | none | charged ones only :: ∝ 1/M².
+! GR's 1919 eclipse prediction for light bending was ___ Newton's. | twice | half | equal to | ten times :: 1.75″.
+#
+^ I can apply general relativity to cosmology.
+. On the largest scale there is no center like this one: every place sees the same. | {"params":{"speed":29.8},"layers":{"well":true}}
+- **Cosmological principle** ⇒ **FLRW**: ds² = −c²dt² + a²(t)[…], k = +1, 0, −1.
+- **1 + z = 1/a**. **Friedmann** H² = 8πGρ/3 − kc²/a².
+- Acceleration ä ∝ −(ρ + 3p/c²): w < −1/3 speeds up.
+- Matter a^{2/3}: t ∝; radiation t^{1/2}; Λ exponential. Horizons.
+> Light at z = 3 => universe was **¼** its present size
+~ scale factor = relative size of the universe at a time
+~ cosmological principle = the universe is alike everywhere and in every direction on large scales
+?n A galaxy has z = 4. What was the scale factor when its light left? | 0.2 |  | 0 :: 1 ÷ (1 + 4) = 0.2
+? Redshift of distant galaxies is mainly due to | stretching of space | motion through space | dust | tired light :: Expansion.
+! Acceleration needs a component with | strongly negative pressure | high mass | no energy | positive curvature :: w < −1/3.
+! In a flat universe filled with matter, a grows as | t^{2/3} | t^{1/2} | e^{Ht} | t² :: Friedmann.
+! A positive k means space is | closed, like a sphere | open | flat | empty :: Finite.
+@y4 Advanced quantum mechanics | Approximation, scattering and many particles.
+#
+^ I can use perturbation theory.
+- H = H₀ + λV. **First order**: E¹ = ⟨n|V|n⟩; **second**: Σ|⟨m|V|n⟩|²/(Eₙ − E_m), lowers the ground state.
+- **Degenerate**: diagonalize V in the block (Stark, Zeeman). Fine structure ∝ α².
+- **Time-dependent**: **Fermi's golden rule** 2π/ħ |V|²ρ(E); selection rules Δl = ±1.
+- **Variational** upper bound; WKB.
+> Box with small V = ε in the left half => E¹ = **ε/2**
+~ degenerate = having the same energy
+~ Fermi's golden rule = the rate for transitions into a continuum
+?n ⟨1|V|2⟩ = 0.3 eV and E₁ − E₂ = −9 eV. What is the second-order shift of E₁ in eV? | -0.01 | eV | 0 :: 0 − 0.3 × 0.3 ÷ 9 = -0.01
+? A trial wave function in the variational method gives an energy that is | at least the true ground energy | below it | exact | random :: Upper bound.
+! Doubling the coupling V changes a golden-rule rate by a factor of | 4 | 2 | 8 | 1 :: |V|².
+! In first-order degenerate theory the energy shifts are | eigenvalues of V in the degenerate block | all zero | the average of V | second order :: Diagonalize.
+! The photon dipole rule allows 2p → | 1s | 2s only by two photons | 3p | 1p :: Δl = ±1.
+#
+^ I can analyze scattering.
+- ψ → e^{ikz} + f(θ)e^{ikr}/r; **dσ/dΩ = |f|²**.
+- **Born**: f ∝ Fourier transform of V at momentum transfer q; Yukawa → Rutherford as mass → 0.
+- **Partial waves**: δ_l; σ = (4π/k²)Σ(2l + 1)sin²δ_l; low energy: s-wave, σ = 4πa². **Optical theorem** σ = (4π/k)Im f(0).
+- **Resonance**: δ = π/2, Breit–Wigner, τ = ħ/Γ.
+> Low-energy hard sphere, radius a => a_s = a, σ = **4πa²**, 4 × classical
+~ cross section = the effective target area for scattering
+~ phase shift = how much a potential shifts an outgoing wave
+? The Born approximation works best for | weak potentials or fast particles | strong traps | bound states | slow particles always :: First order in V.
+?n A resonance has width 2 MeV. Its lifetime is ħ/Γ with ħ = 6.58 × 10⁻²² MeV·s. What is it, in units of 10⁻²² s? | 3.29 | ×10⁻²² s | 0 :: 6.58 ÷ 2 = 3.29
+! At very low energy scattering is mainly | s-wave and equal in all directions | forward | p-wave | zero always :: l = 0.
+! The optical theorem follows from | conservation of probability | relativity | charge | spin :: Unitarity.
+!n With only l = 0 and δ = 90°, k = 1, σ is what multiple of π? | 4 | π | 0 :: 4 × 1 = 4
+#
+^ I can handle identical particles.
+- **Bosons** symmetric, **fermions** antisymmetric (spin–statistics); **Slater determinant**; Pauli.
+- Two electrons: singlet (space symmetric), triplet (space antisymmetric).
+- **Exchange** K: Hund's rule, ferromagnetism; helium ortho/para.
+- **Fermi gas** E_F; **BEC**; Hartree–Fock. Clebsch–Gordan addition of spin. Hanbury Brown–Twiss bunching.
+> ½ ⊗ ½ => **3 + 1** states
+~ exchange energy = an energy shift that comes only from symmetry
+~ Slater determinant = an antisymmetric product of orbitals
+?n Three electrons in a 1D box with levels E, 4E, 9E. What is the least total energy, in E? | 6 | E | 0 :: 1 + 1 + 4 = 6
+?n The same levels hold three spinless bosons. What is the least energy, in E? | 3 | E | 0 :: 1 + 1 + 1 = 3
+! In a triplet, two electrons tend to | stay apart in space | overlap | annihilate | have opposite spin :: Antisymmetric in space.
+!n How many states come from combining spin 1 with spin ½? | 6 |  | 0 :: 3 × 2 = 6
+! White dwarfs are held up by | electron degeneracy pressure | heat | fusion | rotation :: Pauli.
+#
+^ I can use second quantization.
+- **Occupation states** |n₁, n₂, …⟩; a†|n⟩ = √(n + 1)|n + 1⟩, a|n⟩ = √n|n − 1⟩.
+- Bosons **[a, a†] = 1**; fermions **{c, c†} = 1**, (c†)² = 0.
+- H = Σεa†a + ½ΣV a†a†aa. **Photons**: field = oscillators; spontaneous emission; coherent states.
+- Field operators ψ(x); BCS, Hubbard. Dirac equation, antiparticles.
+> ⟨n|aa†|n⟩ => **n + 1**
+~ creation operator = one that adds a particle to a state
+~ coherent state = an eigenstate of a, most like a classical wave
+?n a†|3⟩ = c|4⟩. What is c? | 2 |  | 0 :: 4 ÷ 2 = 2
+? (c†)² = 0 expresses | the Pauli principle | charge conservation | gauge symmetry | relativity :: No double filling.
+!n A mode with energy 2 eV per photon holds 5 photons. What is its energy above the vacuum, in eV? | 10 | eV | 0 :: 5 × 2 = 10
+! Spontaneous emission occurs because of | vacuum fluctuations of the field | heat | collisions | gravity :: Quantized light.
+! Laser light is well described by a | coherent state | single number state | Slater determinant | vacuum :: Poisson counts.
+@y4 Particle physics | The smallest pieces and the rules they follow.
+#
+^ I can describe the Standard Model.
+- **Quarks** u c t (+2/3), d s b (−1/3); **leptons** e μ τ, ν; 3 generations.
+- **Forces**: gluons (8, color), photon, **W±, Z** (80, 91 GeV); **Higgs** 125 GeV (2012).
+- **Hadrons**: baryons qqq, mesons qq̄; **confinement**, asymptotic freedom.
+- Missing: gravity, dark matter, neutrino mass, matter excess.
+> Proton uud => 2/3 + 2/3 − 1/3 = **+1**
+~ confinement = quarks are never seen alone
+~ generation = one of three families of matter particles
+?n What is the charge of a particle made of d, d and u, in e? | 0 |  | 0 :: (2 − 1 − 1) ÷ 3 = 0
+? Which particle feels only the weak force (and gravity)? | Neutrino | Electron | Quark | Proton :: No charge or color.
+! Particles get mass in the model through | the Higgs field | gluons | photons | gravity :: Coupling.
+! A π⁺ is made of | u and anti-d | u and d | three quarks | u and anti-u :: +2/3 + 1/3.
+!n Color charge has 3 kinds. How many gluons are there? | 8 |  | 0 :: 3 × 3 − 1 = 8
+#
+^ I can use symmetries.
+- **Noether**: symmetry ⇒ conservation. Conserved: E, p, J, charge, color, **baryon, lepton number**; strangeness not by weak force.
+- **Gauge** SU(3) × SU(2) × U(1).
+- **P** broken by weak force (Wu 1957); **CP** broken (kaons, B); **CPT** holds.
+- **Spontaneous breaking** → W, Z mass. Neutrino mixing.
+> p → e⁺ + π⁰ => baryon number 1 → 0: **not seen**
+~ gauge symmetry = freedom to change phase at each point, which demands force fields
+~ parity = mirror reflection of space
+? n → p + e⁻ + ? needs, to keep lepton number, | an antineutrino | a neutrino | a photon | a muon :: L = 0.
+? Λ (uds) decays slowly to p π⁻ because strangeness changes only by | the weak force | the strong force | electromagnetism | gravity :: 10⁻¹⁰ s.
+! Wu's cobalt-60 result showed nature | tells left from right | is mirror perfect | breaks energy conservation | has no spin :: Parity.
+! Neutrino oscillation proves that neutrinos have | mass | charge | color | no spin :: Mixing.
+! To explain why matter outlives antimatter we need | CP violation | exact CP | no Higgs | stable neutrons :: Sakharov.
+#
+^ I can use Feynman diagrams.
+- Lines = particles, **vertices** = couplings; internal = **virtual**. Conserve charge, L, B, four-momentum at each.
+- Amplitude ∝ product of couplings and **propagators** 1/(q² − m²); QED vertex √α, α = 1/137.
+- Loops: divergences, **renormalization**, **running couplings**.
+- Rates: |M|² × phase space. Range ~ ħ/mc: weak short.
+> e⁺e⁻ → μ⁺μ⁻ lowest order => 2 vertices: σ ∝ **α²**
+~ virtual particle = an internal line that need not obey E² = p² + m²
+~ propagator = the factor for a particle traveling between vertices
+?n Process with 3 vertices has rate ∝ α to what power? | 3 |  | 0 :: 6 ÷ 2 = 3
+? The weak force looks weak at low energy because | the W is heavy | its charge is tiny | it is slow | photons block it :: 1/M_W².
+! Strong coupling at high energy gets | smaller | larger | infinite | negative :: Asymptotic freedom.
+! Beta decay in quark terms is d → u + | W⁻ | W⁺ | Z | gluon :: Then e⁻ and antineutrino.
+! The electron's g-factor is a triumph of | QED loop calculations | Newton | string theory | chemistry :: 12 digits.
+#
+^ I can explain accelerators and detectors.
+- **√s**: collider 2E; fixed target √(2mE). Linac, synchrotron (radiation ∝ E⁴/m⁴r²). **LHC** 13.6 TeV. **Luminosity** N = Lσ.
+- **Detector layers**: tracker + magnet p = 0.3BR (GeV, T, m); **EM** then **hadronic calorimeter**; **muon** chambers; **missing E_T** = neutrinos.
+- Trigger; b-tagging; jets. **5σ** discovery. Invariant mass peak.
+> Track in tracker, stops in EM calorimeter => **electron**
+~ luminosity = how many collisions per area and time a machine provides
+~ invariant mass = the mass rebuilt from the products' energy and momentum
+?n L = 100 fb⁻¹ and σ = 50 fb. How many events? | 5000 |  | 0 :: 100 × 50 = 5000
+?n B = 2 T, R = 5 m. What is the momentum in GeV/c? | 3 | GeV/c | 0 :: 0.3 × 2 × 5 = 3
+! Energy in the EM calorimeter with no track is a | photon | electron | muon | proton :: Neutral.
+! Particle physics claims a discovery at | 5σ | 2σ | 1σ | 3σ :: ~1 in 3.5 million.
+! Two photons each of 62.5 GeV back to back have an invariant mass of a | Higgs | Z | W | pion :: 125 GeV.
+@y4 Condensed matter | How huge numbers of atoms act together.
+#
+^ I can describe crystals.
+. Change the lattice and count atoms and neighbors. | {"params":{"type":2,"cells":2},"layers":{"atoms":true,"cell":true,"neighbors":true}}
+- **Bravais lattice** (14) + basis; **primitive** and conventional cells; SC, BCC, FCC, hcp, diamond.
+- **Reciprocal lattice** a_i·b_j = 2πδ_ij; **Brillouin zone**; FCC ↔ BCC.
+- **Diffraction**: Δk = G (Laue = Bragg); **structure factor**: BCC h+k+l even, FCC all odd or all even.
+- Defects; quasicrystals.
+> Simple cubic, a => reciprocal spacing **2π/a**
+~ reciprocal lattice = wave vectors that match the crystal's repeat
+~ structure factor = how atoms in one cell add their waves
+?n How many atoms are in one FCC conventional cell? | 4 |  | 0 :: 8 ÷ 8 + 6 ÷ 2 = 4
+? For BCC, the (100) reflection is | missing | strongest | doubled | split :: 1 + 0 + 0 is odd.
+! Diamond structure is FCC with a basis of | 2 atoms | 1 | 4 | 8 :: Two-point basis.
+!n Packing: a BCC atom has how many nearest neighbors? | 8 |  | 0 :: 2 × 4 = 8
+! The first Brillouin zone is the ___ of the reciprocal lattice. | Wigner–Seitz cell | corner | basis | surface :: Closest points.
+#
+^ I can use phonons.
+. Picture each atom on springs, pulling on its neighbors. | {"params":{"type":0,"cells":3},"layers":{"atoms":true,"neighbors":true}}
+- **Chain** ω = 2√(K/m)|sin(ka/2)|; small k: sound. Two atoms: **acoustic + optical**, gap.
+- 3 acoustic, 3p − 3 optical branches. **Phonons**: bosons ħω.
+- **Heat capacity**: Einstein; **Debye** T³ at low T, 3R high.
+- Thermal expansion and conductivity need **anharmonicity**. Neutrons measure ω(k).
+> NaCl, p = 2 => 3 acoustic + **3 optical**
+~ phonon = one quantum of lattice vibration
+~ Debye temperature = the scale above which all modes are excited
+?n Debye regime: temperature doubles. By what factor does lattice heat capacity rise? | 8 |  | 0 :: 2 × 2 × 2 = 8
+?n A crystal has 3 atoms per primitive cell. How many optical branches? | 6 |  | 0 :: 3 × 3 − 3 = 6
+! At the zone edge of a simple chain the group velocity is | 0 | sound speed | infinite | negative :: Standing wave.
+! Optical modes can couple to light as the atoms | move oppositely with opposite charge | are still | are metals | are hot :: Dipole.
+! Perfectly harmonic crystals would have | no thermal expansion | no sound | no heat capacity | large resistance :: Symmetric well.
+#
+^ I can use band theory.
+. Electrons feel this repeating pattern, and that is what makes bands. | {"params":{"type":3,"cells":2},"layers":{"atoms":true,"cell":true}}
+- **Bloch** ψ = e^{ikr}u(r). Nearly free: **gap 2|V_G|**; tight binding E = ε − 2t cos ka, width 4t (1D).
+- Metal: partly filled; insulator, **semiconductor** by gap. **Effective mass** ħ²/(d²E/dk²); **holes**.
+- **Fermi surface**, C_el = γT; Hall. n_i ∝ e^{−E_g/2kT}; doping; p–n.
+- Topological insulators, graphene.
+> Even electrons per cell can fill bands; odd => **metal**
+~ Bloch wave = a plane wave times a function that repeats with the lattice
+~ effective mass = the mass an electron seems to have in a band
+?n Tight binding in 1D with t = 0.5 eV. What is the band width in eV? | 2 | eV | 0 :: 4 × 0.5 = 2
+? A flat band means the effective mass is | large | small | zero | negative always :: Little curvature.
+! Silicon doped with phosphorus is | n-type | p-type | intrinsic | a metal alloy :: Extra electron.
+! Magnesium with 2 electrons per cell is a metal since its bands | overlap | are full with a gap | are empty | do not exist :: Semimetal idea.
+! Electrons in graphene near the Dirac points behave as if | massless | very heavy | bound | classical :: Linear E(k).
+#
+^ I can explain superconductivity.
+. Even this ordered lattice helps: its vibrations bind electrons in pairs. | {"params":{"type":1,"cells":2},"layers":{"atoms":true,"neighbors":true}}
+- **Zero resistance** below T_c and **Meissner** effect (B expelled). λ **penetration depth**, ξ coherence length; London equations.
+- **BCS**: phonon attraction → **Cooper pairs**; **gap 2Δ = 3.5kT_c**; isotope effect T_c ∝ M^{−1/2}.
+- **Type I / II** (κ = λ/ξ > 1/√2): **vortices** Φ₀ = h/2e. **Josephson** I = I_c sin φ, SQUID.
+- Cuprates to ~135 K; uses: MRI, qubits.
+> Perfect conductor vs. superconductor => only the latter **expels** a field already there
+~ Cooper pair = two electrons bound with opposite momentum and spin
+~ Meissner effect = the pushing out of magnetic field
+? The flux quantum h/2e shows that carriers | come in pairs | are single electrons | are protons | are phonons :: 2e.
+?n If T_c is 9 K for mass M, what is it for an isotope of mass 9M/4, by M^{−1/2}? | 6 | K | 0 :: 9 × 2 ÷ 3 = 6
+! High-field magnets use type II because it | stays superconducting with vortices inside | expels all field always | is warm | is cheap iron :: Mixed state.
+! Heating above T_c | breaks the pairs | freezes them | adds pairs | melts the lattice :: Gap closes.
+! High-T_c cuprates are special as they work above | 77 K, the boiling point of nitrogen | 300 K | 1 K only | 0 °C :: Cheap cooling.
+@y4 Plasma physics | The fourth state of matter: charged, collective and hot.
+#
+^ I can explain Debye shielding.
+- **Plasma**: ionized, quasineutral, collective. λ_D = √(ε₀kT/ne²) = 7.43 × 10² √(T/n) cm (T in eV, n in cm⁻³).
+- Conditions: **λ_D ≪ L**, **N_D ≫ 1**, ω_pτ > 1.
+- **Plasma frequency** ω_p = √(ne²/ε₀m): waves below it reflect. **Sheath** at walls.
+- Saha ionization. Examples: Sun, aurora, neon, ionosphere.
+> AM radio bounces at night, FM passes => **ω_p** of the ionosphere
+~ Debye length = the distance over which a plasma screens a charge
+~ quasineutral = nearly equal positive and negative charge
+?n Density rises 4 times at the same T. The Debye length becomes what fraction? | 0.5 |  | 0 :: 1 ÷ 2 = 0.5
+?n Density rises 9 times. By what factor does ω_p rise? | 3 |  | 0 :: 9 ÷ 3 = 3
+! A wave with frequency below ω_p | is reflected | speeds up | is unaffected | ionizes more :: Cutoff.
+! A plasma needs many particles in a Debye sphere so that screening is | statistical and collective | exact | impossible | magnetic :: N_D ≫ 1.
+! Walls facing a plasma usually charge | negative, since electrons are faster | positive | not at all | with neutrons :: Sheath.
+#
+^ I can follow single-particle motion.
+- **Gyration** ω_c = qB/m, **r_L = mv_⊥/qB**.
+- **Drifts**: E × B/B² (same for all charges); **∇B, curvature** (opposite signs ⇒ current).
+- **Magnetic moment** μ = mv_⊥²/2B conserved → **mirrors**, loss cone sin²θ = B₀/B_max. Van Allen belts.
+- Tokamak: twisted field cancels drifts.
+> E = 100 V/m ⟂ B = 0.5 T => drift **200 m/s**
+~ Larmor radius = the radius of the circle around a field line
+~ adiabatic invariant = something nearly constant when fields change slowly
+?n E = 600 V/m crossed with B = 0.2 T. What is the drift speed in m/s? | 3000 | m/s | 0 :: 600 ÷ 0.2 = 3000
+?n Mirror ratio B_max/B₀ = 4. What is sin²θ at the loss cone edge? | 0.25 |  | 0 :: 1 ÷ 4 = 0.25
+! The E × B drift does not depend on | charge or mass | E | B | direction of B :: Same for all.
+! As a particle moves into stronger B, its perpendicular energy | rises | falls | stays | vanishes :: μ constant.
+! An electron's Larmor radius compared with a proton's at the same speed is | far smaller | larger | the same | zero :: ∝ m.
+#
+^ I can use magnetohydrodynamics.
+- Fluid + Maxwell: ρ dv/dt = **J × B** − ∇p. **Ideal**: E + v × B = 0 ⇒ **frozen-in flux**.
+- Magnetic **pressure B²/2μ₀** and **tension**; **β** = p/(B²/2μ₀).
+- **Alfvén** speed B/√(μ₀ρ). Instabilities: kink, sausage, Rayleigh–Taylor.
+- **Reconnection**: flares, substorms; dynamo; solar wind, Parker spiral.
+> Twisted flux tube beyond a limit => **kink** instability
+~ frozen-in flux = field lines move with a perfectly conducting fluid
+~ beta = plasma pressure over magnetic pressure
+?n Plasma pressure is 2 kPa and magnetic pressure 40 kPa. What is β? | 0.05 |  | 0 :: 2 ÷ 40 = 0.05
+?n B triples. By what factor does magnetic pressure rise? | 9 |  | 0 :: 3 × 3 = 9
+! Solar flares get energy from | reconnecting magnetic fields | sunlight | fission | convection alone :: Stored field.
+! Alfvén waves are like waves on | a stretched string, with field tension | water | glass | air :: Tension.
+! Frozen-in flux breaks down where | resistivity matters in thin sheets | β is low | density is high | fields are zero everywhere :: Reconnection.
+#
+^ I can explain fusion.
+- **D + T → He-4 (3.5 MeV) + n (14.1 MeV)**; best near 10–20 keV (~150 million K). Tunneling.
+- **Lawson**: nTτ ≥ 3 × 10²¹ keV s/m³; **Q** = out/in; ignition: alphas sustain.
+- **Magnetic**: tokamak (ITER), stellarator (W7-X); **inertial**: NIF Q > 1 on target, 2022. Tritium bred from Li.
+- Hard: turbulence, disruptions, materials, neutrons.
+> 17.6 MeV total, alphas keep 3.5 => **20%** stays to heat
+~ Lawson criterion = the density, time and temperature needed for net power
+~ tokamak = a ring-shaped magnetic bottle with a plasma current
+?n A device puts in 50 MW and gets 500 MW of fusion. What is Q? | 10 |  | 0 :: 500 ÷ 50 = 10
+?n Of 17.6 MeV per reaction, how many MeV does the neutron carry if the alpha has 3.5? | 14.1 | MeV | 0 :: 17.6 − 3.5 = 14.1
+! The NIF shot of December 2022 | gave more fusion energy than the laser put on target | ran a power plant | used a tokamak | used no lasers :: But less than wall power.
+! Tritium must be bred since it | is radioactive with a 12-year half-life and scarce | is too heavy | is common in water | is a metal :: From lithium.
+! Heating a plasma to 10 keV is needed so nuclei can | overcome electric repulsion | melt | gain electrons | cool :: Coulomb barrier.
+@y4 Cosmology | The history and makeup of the universe.
+#
+^ I can use the Friedmann equations.
+- H² = H₀²[Ω_r a⁻⁴ + Ω_m a⁻³ + Ω_k a⁻² + Ω_Λ]; **critical density** 3H²/8πG ≈ 9 × 10⁻²⁷ kg/m³.
+- Today: **Ω_Λ ≈ 0.69, Ω_m ≈ 0.31** (baryons 0.05), flat; **13.8 Gyr**.
+- **H₀ tension**: ~67 (CMB) vs. ~73 (distance ladder) km/s/Mpc.
+- Distances: luminosity d_L = (1 + z)χ, angular; Type Ia supernovae.
+> 1/H₀ with 70 km/s/Mpc => **14 Gyr**
+~ critical density = the density that makes space flat
+~ density parameter = a component's share of the critical density
+?n Matter density when the universe was half its size was how many times today's? | 8 |  | 0 :: 2 × 2 × 2 = 8
+?n H₀ = 70 km/s/Mpc. How fast does a galaxy 100 Mpc away recede, in km/s? | 7000 | km/s | 0 :: 70 × 100 = 7000
+! Radiation thins as a⁻⁴ because besides spreading out it | is redshifted | decays | cools matter | is absorbed :: Extra factor.
+! Acceleration was found in 1998 with | Type Ia supernovae | quasars | pulsars | comets :: Too faint.
+! Ω total = 1 means space is | flat | closed | open | empty :: Critical.
+#
+^ I can describe the early universe.
+- **Timeline**: inflation?; quarks → hadrons 10⁻⁵ s; neutrinos free 1 s; **nucleosynthesis** 3 min: 75% H, 25% He; matter–radiation equal 50,000 yr; **recombination** 380,000 yr → **CMB** 2.725 K; dark ages; first stars ~200 Myr; reionization.
+- T ∝ 1/a. **CMB** peaks: flatness, baryons; ΔT/T ~10⁻⁵.
+- Evidence: expansion, CMB, light elements.
+- Lithium puzzle.
+> n : p = 1 : 7 => helium by mass 2/8 = **25%**
+~ recombination = when electrons joined nuclei and light went free
+~ nucleosynthesis = the making of light nuclei in the first minutes
+?n The CMB is 2.7 K today. What was it at z = 9, in K? | 27 | K | 0 :: 2.7 × (1 + 9) = 27
+?n If the ratio of neutrons to protons were 1 : 3, what percent of the mass would be helium? | 50 | % | 0 :: 2 × 1 ÷ (1 + 3) × 100 = 50
+! We cannot see light from before 380,000 years because the universe was | opaque plasma | empty | too cold | dark energy :: Scattering.
+! Heavier elements like iron came mainly from | stars | the first 3 minutes | recombination | inflation :: No stable mass 5 or 8.
+! The first acoustic peak at about 1° shows space is | nearly flat | closed | very open | infinite for sure :: Standard ruler.
+#
+^ I can discuss dark matter and structure.
+- **Evidence**: flat **rotation curves** (Rubin), clusters (Zwicky), **lensing**, **Bullet Cluster**, CMB, growth of structure.
+- **Cold**, non-baryonic; candidates **WIMPs, axions**, sterile neutrinos; not neutrinos (hot). MOND as rival.
+- **Growth**: δ ∝ a; Jeans; halos, cosmic web, **BAO** 150 Mpc.
+- Searches: underground, sky, LHC: none yet.
+> v flat as r doubles => M(r) ∝ r: **doubles**
+~ gravitational lensing = light bent by mass on its way to us
+~ halo = the large ball of dark matter around a galaxy
+? In the Bullet Cluster most mass, by lensing, lies | apart from the hot gas | in the gas | in stars only | nowhere :: Passed through.
+?n v = 200 km/s at 10 kpc and at 30 kpc. By what factor does the enclosed mass grow? | 3 |  | 0 :: 30 ÷ 10 = 3
+! Fast (hot) dark matter would | wash out small structures | make more dwarfs | stop expansion | glow :: Free streaming.
+! Vera Rubin measured | galaxy rotation | the CMB | supernovae | black hole images :: With Ford.
+! BAO serve as | a standard ruler | a clock | a telescope | dark matter particles :: Frozen sound waves.
+#
+^ I can explain inflation and dark energy.
+- **Problems**: **horizon**, **flatness**, monopoles. **Inflation**: exponential ~60 e-folds; inflaton slow roll; **quantum fluctuations → structure**; nearly scale-invariant n_s ≈ 0.965, Gaussian: seen. Tensor B-modes: not yet.
+- Critiques: initial conditions, multiverse.
+- **Dark energy** w ≈ −1; vacuum energy off by 10¹²⁰; hints of change (DESI) debated.
+- Fate: big freeze; rip.
+> 60 e-folds => e⁶⁰ ≈ **10²⁶**
+~ horizon problem = distant sky regions match though they could not have met
+~ inflaton = the field thought to drive inflation
+? Inflation makes space look flat as | any curve looks flat when stretched enough | mass is removed | light bends | k changes sign :: Balloon.
+? Galaxies trace back to | quantum ripples stretched by inflation | explosions | black holes only | tides :: Seeds.
+! A primordial B-mode signal in the CMB would show | gravitational waves from inflation | dark matter | aliens | the Hubble tension :: Tensor.
+! With constant dark energy, distant galaxies will finally | pass beyond our horizon | return | merge with us | stop :: Exponential.
+! For a true cosmological constant, w equals | −1 | 0 | 1/3 | 1 :: p = −ρc².

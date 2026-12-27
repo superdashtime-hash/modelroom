@@ -1,0 +1,318 @@
+@y3 Cell biology | The machinery inside every living cell.
+#
+^ I can explain membranes and transport.
+. Peel back the surface: the membrane is a busy, moving border. | {"params":{"kind":0},"layers":{"surface":true}}
+- **Bilayer** asymmetry (PS inside), rafts, cholesterol; FRAP shows diffusion. **Proteins**: transmembrane helix ~20 aa, GPI.
+- **Transport**: channels (selectivity filter, patch clamp), carriers (GLUT), **pumps** (P-type Na⁺/K⁺ 3:2; V; ABC), symport SGLT. Electrochemical ΔG = RT ln(c₂/c₁) + zFV.
+- **Traffic**: COPII out, COPI back, **clathrin**; Rab, **SNAREs**; M6P → lysosome; endocytosis LDL; autophagy. Signal peptide.
+- Import: nucleus NLS Ran; mitochondria TOM/TIM.
+> No M6P tag => enzymes secreted: **I-cell disease**
+~ SNARE = a protein that zips membranes together
+~ patch clamp = recording current through single channels
+? FRAP recovery shows that membrane proteins | diffuse sideways | are fixed | flip | glow forever :: Fluid.
+? Vesicles from ER to Golgi are coated by | COPII | COPI | clathrin | actin :: Forward.
+! A protein with KDEL at its end is | returned to the ER | secreted | sent to the nucleus | degraded :: Retrieval.
+!n The Na⁺/K⁺ pump moves how many net positive charges out per ATP? | 1 |  | 0 :: 3 − 2 = 1
+! LDL enters cells by | receptor-mediated endocytosis | diffusion | a pump | a pore :: Clathrin.
+#
+^ I can explain the cytoskeleton.
+. Look inside for the tracks that shape the cell and carry cargo. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Actin** 7 nm: ATP, treadmilling, Arp2/3 branches, formin; **myosin**; Rho (stress fibers), Rac (lamellipodia), Cdc42 (filopodia). **Microtubules** 25 nm: GTP cap, **dynamic instability**, + end; **kinesin** (+), **dynein** (−); cilia 9 + 2. **Intermediate**: keratin, lamin: strength.
+- **Junctions**: tight, adherens, desmosomes, gap, hemi; integrins, ECM. Migration.
+- Drugs: taxol, colchicine, cytochalasin.
+- Listeria's comet tail.
+> GTP cap lost => **catastrophe**: shrinks
+~ dynamic instability = switching between growing and shrinking
+~ integrin = a receptor linking matrix to actin
+? Cargo moves toward an axon's tip on | kinesin | dynein | myosin II | keratin :: + end.
+? Taxol treats cancer by | freezing microtubules | cutting DNA | blocking actin | stopping ATP :: Mitosis.
+! Blistering skin disease can come from faulty | keratin or desmosomes | tubulin | clathrin | cilia :: Strength.
+! Rac activation makes | broad sheets at the front | spikes | cell division | tight junctions :: Lamellipodia.
+!n Kinesin steps 8 nm per ATP. How many ATP to go 8 μm (8,000 nm)? | 1000 | ATP | 0 :: 8000 ÷ 8 = 1000
+#
+^ I can explain signaling.
+. A signal at the surface must reach the nucleus. | {"params":{"kind":0},"layers":{"surface":true,"inside":true}}
+- **GPCR** → G protein: Gs cAMP–PKA; Gq IP₃/DAG–Ca²⁺–PKC; Gi. **RTK** → dimer → Grb2–SOS → **Ras–Raf–MEK–ERK**; PI3K–**Akt–mTOR**, PTEN. **JAK–STAT; TGF-β–Smad; Wnt–β-catenin; Notch; Hedgehog; NF-κB**. Nuclear receptors.
+- **Logic**: amplify, scaffold, crosstalk, feedback, adaptation (arrestin), switches (GTPase, kinase).
+- Specificity by context.
+- Cholera toxin locks Gs.
+> Ras stuck in GTP form => **constant growth signal**
+~ kinase = an enzyme that adds phosphate
+~ scaffold protein = one that holds a pathway's parts together
+? PTEN opposes | PI3K | Ras GTP loading | adenylyl cyclase | Notch :: Tumor suppressor.
+? Wnt works by preventing the breakdown of | β-catenin | cAMP | actin | STAT :: To nucleus.
+! IP₃ releases Ca²⁺ from the | ER | nucleus | lysosome | outside :: Channel.
+! Which signal passes only between touching cells? | Notch–Delta | Insulin | Adrenaline | Estrogen :: Juxtacrine.
+! Turning a GTPase off needs | hydrolysis, helped by GAPs | GEFs | a kinase | ubiquitin :: GDP.
+#
+^ I can explain the cell cycle.
+. The nucleus is where the order to divide is given. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Cyclin–CDK**: D–4/6 (G1), E–2 (G1/S), A–2 (S), B–1 (M). Yeast *cdc* mutants (Hartwell, Nurse), Hunt. **Rb–E2F**; CKIs p21, p16. **APC/C** → separase, cyclin B gone.
+- **Checkpoints**: G1 (p53), G2 (Wee1/Cdc25), **spindle** (Mad2). **Mitosis**: cohesin, condensin, kinetochore. **Meiosis**: shugoshin, Spo11.
+- **Apoptosis**: intrinsic (Bcl-2, Bax, cyt c, Apaf-1), extrinsic (Fas); caspases.
+- Quiescence, senescence.
+> p53 → **p21** → CDK2 off => stop in G1
+~ APC/C = the ubiquitin ligase that starts anaphase
+~ kinetochore = protein plate joining chromosome and spindle
+? Rb blocks S phase by holding | E2F | cyclin B | cohesin | caspase :: Until phosphorylated.
+? One unattached chromosome delays | anaphase | G1 | S | cytokinesis only :: SAC.
+! Fusing an S-phase cell with a G1 cell makes the G1 nucleus | begin DNA synthesis | divide | die | shrink :: S-factor.
+! Cytochrome c in the cytosol triggers | caspases | cyclins | actin | Ras :: Apoptosome.
+! Destroying cyclin B lets the cell | leave mitosis | enter S | start G1 checkpoint | copy DNA :: Exit.
+#
+^ I can explain cancer.
+. Compare this healthy layout with a tumor cell's large irregular nucleus. | {"params":{"kind":0},"layers":{"inside":true,"surface":true}}
+- **Hallmarks**: growth signals, ignore stops, no apoptosis, telomerase, angiogenesis, invasion, metabolism (**Warburg**), immune escape, genome instability. **Oncogenes** (gain; Ras, Myc, HER2, BCR–ABL), **suppressors** (two hits; p53, RB, APC). Multi-step (colon). Viruses HPV E6/E7.
+- **EMT**, metastasis. **Therapy**: chemo, radiation, **targeted** (imatinib), antibodies, checkpoint, CAR-T; resistance.
+- Clonal evolution.
+- Prevention.
+> How does HPV push cells toward cancer? => Its E6 protein destroys p53 and E7 disables **Rb**, so both brakes are lost
+~ proto-oncogene = a normal gene that can become cancer-driving
+~ metastasis = spread to distant organs
+? Knudson's two hits explain | inherited vs. sporadic retinoblastoma | HER2 | the flu | Ras :: Both alleles.
+? Imatinib treats CML by blocking | BCR–ABL | p53 | HER2 | telomerase :: Kinase.
+! The Warburg effect is | glycolysis even with oxygen | no glucose use | more mitochondria | cell death :: PET scans.
+! Tumors resist drugs mainly since | varied cells are selected | drugs age | patients eat | DNA is fixed :: Evolution.
+! Losing E-cadherin helps cells | detach and invade | die | stick | divide less :: EMT.
+@y3 Immunology | How the body tells friend from foe.
+#
+^ I can explain innate immunity.
+- **Barriers**; **PRRs**: TLR4 (LPS), TLR3/7/9 (nucleic), NLR **inflammasome** → IL-1β, cGAS–STING. **Cells**: neutrophils (NETs), macrophages, DCs, **NK** (missing self), mast, ILC. 
+- **Complement**: classical, lectin, alternative → C3b opsonin, C5a, MAC. **Cytokines**: TNF, IL-1, IL-6 (fever), **IFN-α/β**. Extravasation: selectin, integrin.
+- Links to adaptive: costimulation.
+- Septic shock.
+> Cell lowers MHC I to hide => **NK** kills it
+~ pattern recognition receptor = a sensor of typical microbe molecules
+~ opsonization = coating a target to help phagocytes
+? LPS is sensed by | TLR4 | TLR9 | the TCR | CD8 :: Gram-negative.
+? All complement paths meet at | C3 | C1 | C9 | factor B :: Convertase.
+! Type I interferons put neighbors in | an antiviral state | apoptosis | mitosis | sleep :: PKR, RNase L.
+! Leukocytes first roll on vessels by | selectins | integrins | antibodies | TCRs :: Then stick.
+! Without C5–C9, patients get repeated | Neisseria infections | flu | allergies | worms :: MAC.
+#
+^ I can explain antibodies and B cells.
+- **Structure** Fab/Fc, CDRs; IgG 150 kDa. **Diversity**: **V(D)J** (RAG), junctional, H × L pairing ~10¹¹; then **somatic hypermutation**, **affinity maturation**, **class switch** (AID) in germinal centers. IgM, D, G, A, E roles.
+- **Development**: bone marrow; pro, pre-BCR, immature; tolerance: editing, deletion. **Activation**: T-dependent (linked recognition), independent. Plasma, memory.
+- **Monoclonals**: hybridoma, humanized. ELISA, flow, K_D.
+- Functions: neutralize, opsonize, ADCC.
+> 40 V × 23 D × 6 J => **5,520** heavy combinations
+~ affinity maturation = antibodies improving over an immune response
+~ class switching = changing the Fc while keeping specificity
+?n 40 V and 5 J light-chain segments give how many combinations? | 200 |  | 0 :: 40 × 5 = 200
+? The antibody that passes the placenta is | IgG | IgM | IgE | IgA :: FcRn.
+! AID deficiency leaves patients with high | IgM only | IgG | IgE | T cells :: No switch.
+! Conjugate vaccines join sugar to protein to gain | T-cell help | taste | speed | IgM only :: Linked recognition.
+! Two drugs from one hybridoma are | identical antibodies | mixed | IgM and IgE | enzymes :: Clone.
+#
+^ I can explain T cells.
+- **MHC I** (all nucleated; cytosol: proteasome, TAP) → **CD8**; **MHC II** (APC; endosome) → **CD4**; cross-presentation. **Restriction** (Zinkernagel–Doherty). HLA diversity.
+- **Thymus**: positive (MHC), **negative** (AIRE) selection. **Activation**: 1 TCR, 2 **CD28–B7**, 3 cytokines; anergy. **Subsets**: Th1 IFN-γ, Th2 IL-4, Th17, Tfh, **Treg** FoxP3. CTL: perforin, granzyme. Checkpoints CTLA-4, **PD-1**.
+- Superantigens.
+- Memory.
+> Signal 1 without 2 => **anergy**
+~ MHC restriction = seeing antigen only with self MHC
+~ anergy = lasting unresponsiveness of a T cell
+? Viral proteins made in the cytosol are shown on | MHC I | MHC II | CD1 only | BCR :: TAP.
+? AIRE mutations cause | autoimmunity | no B cells | allergy to milk | cancer only :: Self antigens hidden.
+! PD-1 blockade treats some cancers by | releasing T-cell brakes | killing directly | feeding NK | blocking B7 only :: Checkpoint.
+! Th2 cells mainly help against | worms, and drive allergy | viruses | TB | tumors :: IL-4, 5, 13.
+! FoxP3 marks | regulatory T cells | Th1 | CTL | B cells :: IPEX if lost.
+#
+^ I can explain vaccines.
+- **Types**: live attenuated (MMR), inactivated, **subunit**, toxoid, conjugate, **viral vector**, **mRNA**. **Adjuvants** (alum, TLR). Aim: neutralizing antibodies, memory, CTL.
+- **Trials** I–III, efficacy = 1 − RR; correlates. **Herd** 1 − 1/R₀. Boosters; waning; variants; cold chain; schedule: maternal antibody.
+- **Hard**: HIV, malaria, universal flu. Safety surveillance; no link with autism.
+- History: Jenner; smallpox 1980.
+> 8 cases among the vaccinated, 162 in an equal placebo group. Efficacy? => 1 − 8/162 = **95%**
+~ adjuvant = an additive that strengthens a response
+~ vaccine efficacy = the percent drop in risk among vaccinated people
+?n In equal groups 10 vaccinated and 100 placebo people fell ill. What is the efficacy in percent? | 90 | % | 0 :: (1 − 10 ÷ 100) × 100 = 90
+?n R₀ = 5 and a vaccine works in 100%. What percent must be immune? | 80 | % | 0 :: (1 − 1 ÷ 5) × 100 = 80
+! mRNA vaccines cannot change our genes as mRNA | stays in the cytoplasm and is soon broken down | is DNA | enters sperm | is a virus :: No integration.
+! Live vaccines are usually avoided in | severely immune-deficient people | adults | athletes | travelers :: Could cause disease.
+! HIV is hard to vaccinate against due to | rapid mutation and hidden latency | large size | cold | bacteria :: Diversity.
+#
+^ I can explain autoimmunity and other disorders.
+- **Tolerance** central/peripheral fails: genes (HLA-B27, DR4), infection (**mimicry**: rheumatic fever), sex, environment. **Organ-specific**: T1D, Graves, Hashimoto, MS, myasthenia; **systemic**: SLE (anti-dsDNA), RA.
+- **Hypersensitivity** I–IV. **Immunodeficiency**: SCID, XLA, CGD, DiGeorge; **AIDS**. **Transplant**: HLA match, hyperacute/acute/chronic, GVHD; cyclosporine.
+- **Treat**: steroids, anti-TNF, rituximab, desensitize.
+- Hygiene hypothesis.
+> Myasthenia: antibodies to **ACh receptor** => weakness
+~ molecular mimicry = microbe parts resembling our own
+~ graft-versus-host disease = donor immune cells attacking the patient
+? Graves' antibodies | stimulate the TSH receptor | destroy joints | block ACh | cut DNA :: Hyperthyroid.
+? Hyperacute rejection is due to | preformed antibodies | new T cells | drugs | infection :: Minutes.
+! Boys with XLA lack | B cells | T cells | neutrophils | complement :: BTK.
+! Anti-TNF drugs help RA but raise the risk of | TB reactivation | diabetes | gout | hair loss :: Granulomas.
+! Epinephrine is given first for | anaphylaxis | SLE | T1D | GVHD :: Type I.
+@y3 Neuroscience | From ion channels to thought.
+#
+^ I can explain action potentials.
+- **Hodgkin–Huxley** (squid, voltage clamp): g_Na m³h, g_K n⁴. **Nernst/GHK**. All-or-none; **refractory** (h). **Cable**: λ = √(r_m/r_i), τ = RC; myelin raises λ; **saltatory** nodes. Speed 0.5–120 m/s.
+- Channels: structure (MacKinnon), channelopathy (epilepsy, long QT). TTX, lidocaine. Rate and temporal **coding**. Optogenetics.
+- Glia: astrocytes, microglia, oligodendrocytes.
+- Na⁺ entry is tiny.
+> Block K⁺ channels (TEA) => **wider** spike
+~ voltage clamp = holding membrane voltage fixed to measure current
+~ length constant = distance over which a signal falls to 37%
+? The peak of the action potential is limited by | E_Na | E_K | rest | E_Cl :: +55 mV.
+?n At 50 m/s how many ms does a spike take over 1 m? | 20 | ms | 0 :: 1 ÷ 50 × 1000 = 20
+! Lidocaine numbs by blocking | Na⁺ channels | K⁺ channels | ACh | Ca²⁺ pumps :: No spikes.
+! Spikes do not travel backward because of | Na⁺ channel inactivation | myelin | gravity | glia :: Refractory.
+! Light-gated channels used to drive neurons are | channelrhodopsins | TRP | NMDA | GABA-A :: Optogenetics.
+#
+^ I can explain synapses.
+- **Release** (Katz): quanta, Ca²⁺⁴, synaptotagmin, SNAREs. **Receptors**: **AMPA** (fast), **NMDA** (Mg²⁺ block, Ca²⁺: coincidence), **GABA-A** (Cl⁻), metabotropic. EPSP/IPSP, reversal potential. **Integration**: temporal, spatial; dendrites.
+- **Modulators**: dopamine (VTA, SN), serotonin (raphe), NE (LC), ACh. Reuptake: SSRIs, cocaine. Gap junctions. Short-term: facilitation, depression.
+- Botulinum, tetanus cleave SNAREs.
+- E/I balance.
+> NMDA opens needs => glutamate **and** depolarization
+~ quantal release = transmitter released in packets
+~ reversal potential = the voltage where a synaptic current flips sign
+? Benzodiazepines act by | boosting GABA-A | blocking NMDA | raising dopamine | opening Na⁺ :: Calm.
+?n Mean EPP is 12 mV and one quantum gives 0.4 mV. What is the quantal content? | 30 |  | 0 :: 12 ÷ 0.4 = 30
+! Parkinson's results from losing dopamine cells in the | substantia nigra | cortex | hippocampus | raphe :: Movement.
+! Two weak inputs arriving at once on different dendrites show | spatial summation | LTP | temporal summation | inhibition :: Add.
+! Cocaine raises dopamine by blocking its | reuptake | synthesis | receptors | release :: DAT.
+#
+^ I can explain sensory systems.
+- **Common**: transduction, receptive field, adaptation, maps, labeled lines. **Vision**: rods/cones, hyperpolarize (cGMP); **center–surround**; LGN; V1: **orientation** (Hubel–Wiesel), columns; dorsal/ventral.
+- **Hearing**: hair cells, tip links; **tonotopy**; ITD/ILD. **Touch**: Merkel, Meissner, Pacinian; dorsal columns vs. **pain** spinothalamic; homunculus. **Smell** (Buck–Axel), taste. Vestibular.
+- Weber's law.
+- Cortical plasticity.
+> Dim star seen beside gaze => **rods** off center
+~ receptive field = the region of stimuli that affects a neuron
+~ tonotopy = a map of sound frequency
+? Light makes a rod | hyperpolarize | fire spikes | depolarize | die :: Dark current.
+? Cutting the right spinothalamic tract loses pain on the | left body | right body | face | both :: Crosses.
+! Simple cells in V1 respond best to | an oriented bar | dots | tones | faces :: Hubel–Wiesel.
+! Low sounds are located mostly by | time difference | level difference | pitch | echo :: ITD.
+! Face-blindness follows damage in the | fusiform gyrus | V1 | cerebellum | MT :: Ventral.
+#
+^ I can explain learning and memory.
+- **Hebb**; **LTP** (Bliss–Lømo): NMDA → Ca²⁺ → CaMKII → AMPA in; late: CREB, protein. LTD; STDP. **Aplysia** (Kandel): habituation, sensitization: 5-HT, cAMP.
+- **Systems**: hippocampus (H.M.; **place cells**, grid cells), amygdala (fear), cerebellum (LTD, eyeblink), striatum (habit; **dopamine prediction error**, Schultz). Consolidation, sleep replay, engrams (Tonegawa). Morris maze.
+- Critical periods; adult neurogenesis debated.
+- Alzheimer's.
+> Expected juice omitted => dopamine **dips**
+~ long-term potentiation = a lasting increase in synaptic strength
+~ prediction error = the gap between reward received and expected
+? NMDA blockers in the hippocampus impair | learning a water maze | old habits | vision | reflexes :: Morris.
+? London taxi drivers have larger | posterior hippocampi | amygdalae | cerebella | V1 :: Space.
+! Grid cells are found in the | entorhinal cortex | striatum | retina | thalamus :: Mosers.
+! Patients without an amygdala have trouble with | fear conditioning | skill learning | speech | walking :: S.M.
+! Late LTP, unlike early, needs | new protein synthesis | no Ca²⁺ | sleep only | myelin :: CREB.
+@y3 Developmental biology | One cell becomes a whole animal.
+#
+^ I can explain fertilization and early stages.
+- **Gametes**: acrosome, zona pellucida; species recognition (bindin, Juno–Izumo). **Block to polyspermy**: fast (voltage), slow (**cortical granules**, Ca²⁺ wave). Activation; centrosome from sperm.
+- **Cleavage** (yolk decides), **blastula, gastrulation**: three germ layers; **neurulation**. **Maternal → zygotic** transition. Mammals: compaction, ICM/trophoblast, implantation; twins.
+- Imprinting: need both parents.
+- Models: frog, fly, worm, zebrafish, mouse, chick.
+> Mouse with two maternal genomes => fails: **imprinting**
+~ gastrulation = movements that form the germ layers
+~ polyspermy = entry of more than one sperm
+? *It is not birth, marriage or death, but ___ which is truly the most important time*: | gastrulation | cleavage | puberty | fertilization :: Wolpert.
+? The slow block to polyspermy depends on | cortical granules | voltage | yolk | cilia :: Envelope hardens.
+! The skin and nervous system come from | ectoderm | mesoderm | endoderm | trophoblast :: Outer.
+!n How many cells are there after 6 cleavages? | 64 |  | 0 :: 2 × 2 × 2 × 2 × 2 × 2 = 64
+! The inner cell mass becomes | the embryo itself | the placenta only | the zona | yolk :: ICM.
+#
+^ I can explain patterning.
+- **Morphogen** gradients: **French flag** (Wolpert). **Fly**: *bicoid* (maternal), gap → pair-rule → segment polarity → **Hox** (colinear; *Antennapedia*). **Organizer** (Spemann–Mangold): chordin vs. BMP. **Induction, competence**; lateral inhibition (Notch).
+- **Neural tube**: Shh ventral, BMP dorsal. **Limb**: AER (FGF), ZPA (Shh), Wnt; Somite clock. Turing patterns.
+- Conserved toolkit: *Pax6*.
+- Left–right: nodal cilia.
+> ZPA grafted to front of wing => **mirror-image** digits
+~ morphogen = a signal giving cells different fates by dose
+~ Hox genes = genes that set identity along the body axis
+? A *bicoid* mutant mother's embryos lack | head and thorax | tail | gut | symmetry :: Anterior.
+? The Spemann–Mangold organizer works by secreting | BMP inhibitors | BMP | Shh only | FGF only :: Dorsal.
+! Legs growing on a fly's head result from | *Antennapedia* expression there | *bicoid* loss | radiation only | Pax6 :: Homeotic.
+! Mouse *Pax6* turned on in a fly's leg makes | a fly eye | a mouse eye | a leg | nothing :: Deep homology.
+! Zebra stripes may form by | Turing reaction–diffusion | Hox | gravity | clocks :: Activator–inhibitor.
+#
+^ I can explain organ formation.
+- **Epithelial–mesenchymal** talk; branching (lung, kidney: GDNF–Ret). **Neural crest**: EMT, migrates; face, melanocytes, PNS. **Heart** tube, looping; cardiac defects. **Eye**: optic cup induces lens. **Gut** tube; pancreas Pdx1. **Sex**: SRY → testis; AMH, testosterone.
+- **Morphogenesis**: adhesion, apical constriction; programmed death (webbing). Growth control: Hippo. Organoids.
+- **Teratogens**: thalidomide, alcohol, retinoic acid; critical windows. Folic acid.
+- Regeneration: planaria, axolotl.
+> Digits separate => **apoptosis** between them
+~ neural crest = migrating cells that form many tissues
+~ induction = one tissue directing another's fate
+? In mice without SRY activity, XY gonads become | ovaries | testes | kidneys | absent :: Default path.
+? Spina bifida results from failed closing of the | neural tube | gut | heart | lens :: Folate.
+! Removing the optic cup prevents a | lens | nose | heart | ear :: Inducer.
+! Thalidomide harmed limbs only if taken | in a short window of early pregnancy | at birth | late | before conception :: Critical.
+! Pigment cells come from | neural crest | endoderm | somites only | blood :: Migrate.
+#
+^ I can explain stem cells.
+- **Potency**: toti-, **pluri-** (ES), multi-, uni-. **Self-renewal**; asymmetric division; **niche** (intestinal crypt Wnt, bone marrow). **iPS** (Yamanaka: Oct4, Sox2, Klf4, c-Myc). **Cloning** (Gurdon, Dolly). Transdifferentiation (MyoD).
+- **Waddington** landscape; epigenetics. **Uses**: marrow transplant, disease models, organoids, retina trials. Risks: teratoma, rejection; **ethics**: embryos, 14-day rule; unproven clinics.
+- Cancer stem cells.
+- Lineage tracing.
+> Patient's skin → iPS → neurons => **disease in a dish**
+~ pluripotent = able to form all cells of the body
+~ niche = the surroundings that keep stem cells as they are
+? Gurdon's frog experiments showed that | specialized nuclei keep all genes | genes are lost | eggs lack DNA | cells never change :: Nuclear transfer.
+? iPS cells are made from | adult body cells | only embryos | eggs | bacteria :: Reprogram.
+! Blood stem cells are | multipotent | totipotent | unipotent | pluripotent :: Blood lines.
+! A danger of leftover pluripotent cells in transplants is | teratoma | flu | allergy | fever :: Tumor.
+! An asymmetric division yields | one stem and one specializing cell | two stems | two neurons | no cells :: Balance.
+@y3 Evolutionary biology | The theory that ties biology together.
+#
+^ I can model selection.
+- **Fitness** w; Δp = pq[p(w₁₁ − w₁₂) + q(w₁₂ − w₂₂)]/w̄. **Directional, balancing** (heterozygote: p̂ = t/(s + t); negative frequency), disruptive. **Quantitative**: R = h²S; Lande–Arnold gradients.
+- **Sexual**: Fisher runaway, good genes. **Kin**: rB > C; group debate. **Trade-offs**, constraints; adaptation tests; spandrels (Gould–Lewontin). Red Queen; sex's twofold cost. Life history, senescence.
+- Artificial, natural examples: *Biston*, Darwin's finches (Grants), LTEE (Lenski).
+- Levels of selection.
+> s = 0.2 vs. AA, t = 0.8 vs. aa => p̂ = 0.8/1 = **0.8**
+~ selection coefficient = the loss of fitness of a genotype
+~ exaptation = a trait now used for something new
+?n Heterozygote advantage with s = 0.1 against AA and t = 0.3 against aa. What is p̂ of A? | 0.75 |  | 0 :: 0.3 ÷ (0.1 + 0.3) = 0.75
+?n Half-siblings have r = 0.25. A cost of 1 needs a benefit greater than what? | 4 |  | 0 :: 1 ÷ 0.25 = 4
+! A new beneficial recessive spreads at first | very slowly | at once | never | faster than a dominant :: Hidden.
+! Feathers probably first served warmth or display: | exaptation | a mistake | drift | homoplasy :: Later flight.
+! Lenski's *E. coli* famously evolved to | use citrate in air | photosynthesize | form eyes | infect humans :: Gen. ~31,500.
+#
+^ I can model drift and gene flow.
+- **Wright–Fisher**: Var(Δp) = pq/2N. **Fixation** p₀; new neutral 1/2N; time ~4N. H_t = H₀(1 − 1/2N)^{t}. **N_e** = 4N_{m}N_{f}/(N_m + N_f); harmonic mean over bottlenecks.
+- Beneficial fixes ~**2s**. Drift beats selection if |s| < 1/2N_e. **Migration** F_ST ≈ 1/(4Nm + 1): **1 migrant** a generation. **Coalescent**: E T₂ = 2N.
+- Founder, bottleneck.
+- Nearly neutral (Ohta).
+> 5 males, 45 females => N_e = 4·225/50 = **18**
+~ coalescent = tracing gene copies back to a common ancestor
+~ founder effect = lost variety when a few start a new population
+?n N_m = 10 and N_f = 40. What is N_e? | 32 |  | 0 :: 4 × 10 × 40 ÷ 50 = 32
+?n With Nm = 1, what is F_ST? | 0.2 |  | 0 :: 1 ÷ (4 × 1 + 1) = 0.2
+!n s = 0.02. What is the approximate chance that a new beneficial mutation fixes? | 0.04 |  | 0 :: 2 × 0.02 = 0.04
+! Drift is strongest in populations that are | small | large | asexual | growing :: 1/2N.
+!n In a diploid population of 500, what is the chance a new neutral mutation fixes? | 0.001 |  | 0 :: 1 ÷ (2 × 500) = 0.001
+#
+^ I can explain molecular evolution.
+- **Neutral theory** (Kimura): substitution rate = **μ**: **molecular clock**. **dN/dS**: < 1 purifying, ≈ 1 neutral, > 1 positive. **McDonald–Kreitman**; Tajima's D; **selective sweeps** (lactase). Codon bias; C-value.
+- **Duplication**: neo-/subfunctionalization; globins; **horizontal transfer**; transposons; de novo genes. Evo-devo *cis*-regulation (stickleback *Pitx1*). Ancient DNA: Neanderthal ~2%.
+- Saturation: Jukes–Cantor.
+- Genome conflict.
+> dN 0.02, dS 0.20 => **0.1**: strong constraint
+~ purifying selection = removal of harmful changes
+~ selective sweep = a rising allele dragging along its neighbors
+?n Two species differ at 4% of neutral sites; rate 1% per lineage per million years. How long since the split? | 2 | My | 0 :: 4 ÷ (2 × 1) = 2
+? dN/dS well above 1 in an immune gene suggests | positive selection | purifying | no selection | error :: Arms race.
+! Synonymous changes evolve faster since they are | mostly invisible to selection | helpful | lethal | rare :: Neutral.
+! Kimura's rate of neutral substitution depends on | mutation rate only | population size | selection | sex :: 2Nμ × 1/2N.
+! Marine sticklebacks lost pelvic spines in lakes by changing | a *Pitx1* enhancer | its protein | all Hox genes | ribosomes :: Regulation.
+#
+^ I can use phylogenetics.
+- **Methods**: distance (NJ), **parsimony** (fewest changes), **likelihood, Bayesian**; **bootstrap**. **Homology vs. homoplasy**; outgroup roots; **long-branch attraction**. Mono-, para-, polyphyly. Gene tree ≠ species tree: incomplete lineage sorting, introgression.
+- **Uses**: dating with fossils, comparative method (independent contrasts), outbreaks. **Species concepts**: biological, phylogenetic; **speciation**: allo-, sympatric; Dobzhansky–Muller; reinforcement; ring species. **Macroevolution**: radiations, mass extinction, stasis.
+- Trees: rotate nodes freely.
+- Unrooted trees for 4 taxa: 3.
+> Birds excluded from *Reptilia* => **paraphyletic**
+~ homoplasy = likeness not due to shared ancestry
+~ bootstrap support = how often a branch reappears in resampled data
+? Whales and hippos being closest relatives shows Artiodactyla without whales is | paraphyletic | monophyletic | polyphyletic | a clade :: Leaves out descendants.
+?n How many unrooted trees are there for 5 taxa? | 15 |  | 0 :: 3 × 5 = 15
+! Hybrid sterility from genes that never met before is a | Dobzhansky–Muller incompatibility | bottleneck | homology | sweep :: Allopatry.
+! Two fast-evolving lineages wrongly grouped shows | long-branch attraction | ILS | reinforcement | parsimony proof :: Chance matches.
+! Swapping the two branches at a node | does not change relationships | reverses evolution | changes time | makes a new species :: Rotate.

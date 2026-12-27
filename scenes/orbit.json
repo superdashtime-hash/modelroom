@@ -1,0 +1,265 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "orbit",
+ "model": {
+  "type": "orbit",
+  "alt": "A glowing star at the center of a faint funnel-shaped grid, with a small banded planet traveling around it. An arrow on the planet shows its velocity and a second arrow points toward the star, showing gravity. Shaded slices show the area swept in equal times.",
+  "note": "Distances, speeds and times are to scale. The star and planet are drawn far larger than they would be."
+ },
+ "look": {
+  "backdrop": "#1d1a2b",
+  "tone": "dark",
+  "accent": "#ff8b5e",
+  "exposure": 1.05,
+  "environment": 0.25,
+  "keyLight": 0.5
+ },
+ "params": [
+  {
+   "id": "speed",
+   "label": "Launch speed",
+   "min": 18,
+   "max": 46,
+   "step": 0.1,
+   "default": 29.8,
+   "unit": "km/s"
+  },
+  {
+   "id": "mass",
+   "label": "Star’s mass",
+   "min": 0.4,
+   "max": 2.5,
+   "step": 0.01,
+   "default": 1,
+   "unit": "Suns"
+  }
+ ],
+ "layers": [
+  {
+   "id": "path",
+   "label": "Path",
+   "default": true
+  },
+  {
+   "id": "velocity",
+   "label": "Velocity arrow",
+   "default": true
+  },
+  {
+   "id": "gravity",
+   "label": "Gravity arrow",
+   "default": true
+  },
+  {
+   "id": "areas",
+   "label": "Equal-time slices",
+   "default": false
+  },
+  {
+   "id": "well",
+   "label": "Gravity well",
+   "default": true
+  }
+ ],
+ "stage": {},
+ "timeline": {
+  "label": "Time",
+  "min": 0,
+  "max": 1,
+  "default": 0.12,
+  "rate": 0.12,
+  "loop": true,
+  "autoplay": true,
+  "readout": "clock"
+ },
+ "cameras": {
+  "tilt": {
+   "azimuth": 24,
+   "elevation": 32,
+   "distance": 5.6,
+   "target": [
+    -0.15,
+    0,
+    0
+   ]
+  },
+  "top": {
+   "azimuth": 0,
+   "elevation": 86,
+   "distance": 7,
+   "target": [
+    -0.35,
+    0,
+    0
+   ]
+  },
+  "slices": {
+   "azimuth": 0,
+   "elevation": 86,
+   "distance": 8.2,
+   "target": [
+    -0.8,
+    0,
+    0
+   ]
+  },
+  "close": {
+   "azimuth": 60,
+   "elevation": 18,
+   "distance": 3.4,
+   "target": [
+    0.3,
+    0,
+    0
+   ]
+  },
+  "wide": {
+   "azimuth": 20,
+   "elevation": 48,
+   "distance": 8.5,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "side": {
+   "azimuth": 10,
+   "elevation": 12,
+   "distance": 4.8,
+   "target": [
+    0,
+    -0.25,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "shape",
+  "eccentricity",
+  "speedNow",
+  "distance",
+  "period",
+  "escape",
+  "kepler"
+ ],
+ "hotspots": [
+  {
+   "id": "planet",
+   "part": "planet",
+   "label": "Planet",
+   "alt": "Small banded planet on its path around the star.",
+   "text": {
+    "simple": "It is falling toward the star all the time. It also moves sideways so fast that it keeps missing.",
+    "formal": "In free fall: gravity supplies all of the acceleration, and none is needed to keep it moving forward."
+   },
+   "measures": [
+    "speedNow",
+    "distance"
+   ]
+  },
+  {
+   "id": "star",
+   "part": "star",
+   "label": "Star",
+   "alt": "Glowing star at one focus of the path.",
+   "text": {
+    "simple": "Its pull reaches the planet across empty space. A heavier star pulls harder.",
+    "formal": "Sits at one focus of the ellipse, not at the center. The other focus is empty."
+   },
+   "measures": [
+    "pull"
+   ]
+  },
+  {
+   "id": "velocity",
+   "part": "velocity",
+   "label": "Velocity",
+   "alt": "Green arrow on the planet, pointing along its path.",
+   "text": {
+    "simple": "Which way the planet is going right now, and how fast. Longer means faster.",
+    "formal": "Always tangent to the path. Scaled so its length is proportional to speed."
+   },
+   "layer": "velocity",
+   "measures": [
+    "speedNow"
+   ]
+  },
+  {
+   "id": "gravity",
+   "part": "gravity",
+   "label": "Gravity",
+   "alt": "Orange arrow on the planet, pointing at the star.",
+   "text": {
+    "simple": "The star’s pull. It bends the path but never points forward along a circle.",
+    "formal": "Acceleration GM/r². On a circle it is perpendicular to velocity, so speed stays constant. On an ellipse part of it acts along the path."
+   },
+   "layer": "gravity",
+   "measures": [
+    "pull"
+   ]
+  },
+  {
+   "id": "perihelion",
+   "part": "perihelion",
+   "label": "Closest point",
+   "alt": "Orange dot where the path is nearest the star.",
+   "text": {
+    "simple": "The planet is moving fastest here.",
+    "formal": "Perihelion. Angular momentum is conserved, so the smallest r goes with the largest v."
+   },
+   "layer": "path"
+  },
+  {
+   "id": "aphelion",
+   "part": "aphelion",
+   "label": "Farthest point",
+   "alt": "Blue dot where the path is farthest from the star.",
+   "text": {
+    "simple": "The planet is moving slowest here, like a ball at the top of a throw.",
+    "formal": "Aphelion. Kinetic energy is at a minimum and potential energy at a maximum."
+   },
+   "layer": "path"
+  },
+  {
+   "id": "areas",
+   "part": "areas",
+   "label": "Equal-time slices",
+   "alt": "Twelve shaded slices between the star and the path.",
+   "text": {
+    "simple": "Each slice took the same amount of time. Some are short and fat, some long and thin.",
+    "formal": "Kepler’s second law. Each slice covers one twelfth of the period and has the same area."
+   },
+   "layer": "areas",
+   "measures": [
+    "area"
+   ]
+  },
+  {
+   "id": "well",
+   "part": "well",
+   "label": "Gravity well",
+   "alt": "Funnel-shaped grid below the star.",
+   "text": {
+    "simple": "A picture of how strong the pull is. Steeper means stronger.",
+    "formal": "A plot of potential, proportional to −M/r. It is a graph, not a literal dent that things roll into."
+   },
+   "layer": "well"
+  }
+ ],
+ "tutor": {
+  "focus": "An orbit is free fall that keeps missing; velocity and gravity are different arrows; circular orbits are a special case.",
+  "misconceptions": [
+   "Planets need a forward push to keep moving.",
+   "There is no gravity in space.",
+   "The star sits at the center of the ellipse.",
+   "The gravity well is a real dent that planets roll around in."
+  ],
+  "starters": [
+   "Why doesn’t it fall in?",
+   "Why is it faster near the star?",
+   "What makes a circle special?"
+  ]
+ }
+}

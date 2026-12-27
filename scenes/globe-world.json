@@ -1,0 +1,362 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "globe-world",
+ "model": {
+  "type": "globe",
+  "alt": "A globe with sand-colored land and blue-green sea. Colored rings mark the equator, the tropics and the polar circles, and a white line marks the prime meridian. Dots mark the continents and oceans.",
+  "note": "Coastlines: Natural Earth.",
+  "data": {
+   "lines": true,
+   "anchors": {
+    "africa": [
+     20,
+     5
+    ],
+    "europe": [
+     15,
+     50
+    ],
+    "asia": [
+     95,
+     45
+    ],
+    "northAmerica": [
+     -100,
+     45
+    ],
+    "southAmerica": [
+     -60,
+     -12
+    ],
+    "australia": [
+     134,
+     -25
+    ],
+    "antarctica": [
+     60,
+     -82
+    ],
+    "pacific": [
+     -150,
+     5
+    ],
+    "atlanticOcean": [
+     -32,
+     25
+    ],
+    "indian": [
+     78,
+     -22
+    ],
+    "arctic": [
+     0,
+     87
+    ],
+    "southern": [
+     -120,
+     -62
+    ],
+    "equator": [
+     -8,
+     0
+    ],
+    "prime": [
+     0,
+     30
+    ],
+    "tropicN": [
+     -45,
+     23.44
+    ],
+    "polarN": [
+     -30,
+     66.56
+    ]
+   }
+  }
+ },
+ "look": {
+  "backdrop": "#1c3b52",
+  "tone": "dark",
+  "accent": "#ffd08a",
+  "exposure": 1,
+  "environment": 0.55,
+  "keyLight": 2.6
+ },
+ "params": [],
+ "layers": [
+  {
+   "id": "lines",
+   "label": "Lines on the globe",
+   "default": true
+  }
+ ],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "africa": {
+   "azimuth": 105,
+   "elevation": 8,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "asia": {
+   "azimuth": 175,
+   "elevation": 28,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "americas": {
+   "azimuth": 5,
+   "elevation": 12,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "australia": {
+   "azimuth": 225,
+   "elevation": -18,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "south": {
+   "azimuth": 150,
+   "elevation": -78,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "north": {
+   "azimuth": 100,
+   "elevation": 78,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "zero": {
+   "azimuth": 90,
+   "elevation": 0,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "atlantic": {
+   "azimuth": 60,
+   "elevation": 18,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "lat",
+  "lon"
+ ],
+ "hotspots": [
+  {
+   "id": "africa",
+   "part": "africa",
+   "label": "Africa",
+   "alt": "Land in the middle of the map, crossed by the equator.",
+   "text": {
+    "simple": "The second-largest continent. The equator crosses it, and the Sahara, the largest hot desert, covers the north.",
+    "formal": "The second-largest continent. The equator crosses it, and the Sahara, the largest hot desert, covers the north."
+   }
+  },
+  {
+   "id": "europe",
+   "part": "europe",
+   "label": "Europe",
+   "alt": "Land north of Africa.",
+   "text": {
+    "simple": "A small continent joined to Asia. It has many peninsulas.",
+    "formal": "A small continent joined to Asia. It has many peninsulas."
+   }
+  },
+  {
+   "id": "asia",
+   "part": "asia",
+   "label": "Asia",
+   "alt": "Largest land area, east of Europe.",
+   "text": {
+    "simple": "The largest continent, with the most people and the highest mountain, Mount Everest.",
+    "formal": "The largest continent, with the most people and the highest mountain, Mount Everest."
+   }
+  },
+  {
+   "id": "northAmerica",
+   "part": "northAmerica",
+   "label": "North America",
+   "alt": "Land in the north-west.",
+   "text": {
+    "simple": "Includes Canada, the United States, Mexico and Central America.",
+    "formal": "Includes Canada, the United States, Mexico and Central America."
+   }
+  },
+  {
+   "id": "southAmerica",
+   "part": "southAmerica",
+   "label": "South America",
+   "alt": "Land south of North America.",
+   "text": {
+    "simple": "Home of the Amazon rainforest and the Andes, the longest mountain range on land.",
+    "formal": "Home of the Amazon rainforest and the Andes, the longest mountain range on land."
+   }
+  },
+  {
+   "id": "australia",
+   "part": "australia",
+   "label": "Australia",
+   "alt": "Island continent in the south-east.",
+   "text": {
+    "simple": "The smallest continent. It lies completely south of the equator.",
+    "formal": "The smallest continent. It lies completely south of the equator."
+   }
+  },
+  {
+   "id": "antarctica",
+   "part": "antarctica",
+   "label": "Antarctica",
+   "alt": "White land at the bottom of the globe.",
+   "text": {
+    "simple": "The coldest continent, covered in ice. No one lives there permanently.",
+    "formal": "The coldest continent, covered in ice. No one lives there permanently."
+   }
+  },
+  {
+   "id": "pacific",
+   "part": "pacific",
+   "label": "Pacific Ocean",
+   "alt": "Largest ocean, between Asia and the Americas.",
+   "text": {
+    "simple": "The largest and deepest ocean. It is bigger than all the land put together.",
+    "formal": "The largest and deepest ocean. It is bigger than all the land put together."
+   }
+  },
+  {
+   "id": "atlanticOcean",
+   "part": "atlanticOcean",
+   "label": "Atlantic Ocean",
+   "alt": "Ocean between the Americas and Europe and Africa.",
+   "text": {
+    "simple": "The second-largest ocean.",
+    "formal": "The second-largest ocean."
+   }
+  },
+  {
+   "id": "indian",
+   "part": "indian",
+   "label": "Indian Ocean",
+   "alt": "Ocean south of India.",
+   "text": {
+    "simple": "The third-largest ocean, mostly south of the equator.",
+    "formal": "The third-largest ocean, mostly south of the equator."
+   }
+  },
+  {
+   "id": "arctic",
+   "part": "arctic",
+   "label": "Arctic Ocean",
+   "alt": "Ocean around the North Pole.",
+   "text": {
+    "simple": "The smallest ocean, with ice floating on much of it.",
+    "formal": "The smallest ocean, with ice floating on much of it."
+   }
+  },
+  {
+   "id": "southern",
+   "part": "southern",
+   "label": "Southern Ocean",
+   "alt": "Ocean around Antarctica.",
+   "text": {
+    "simple": "The ocean that circles Antarctica.",
+    "formal": "The ocean that circles Antarctica."
+   }
+  },
+  {
+   "id": "equator",
+   "part": "lines",
+   "label": "Equator",
+   "alt": "Yellow ring around the middle.",
+   "text": {
+    "simple": "0° latitude. It splits Earth into the Northern and Southern Hemispheres.",
+    "formal": "0° latitude. It splits Earth into the Northern and Southern Hemispheres."
+   },
+   "layer": "lines"
+  },
+  {
+   "id": "prime",
+   "part": "lines",
+   "label": "Prime meridian",
+   "alt": "White line from pole to pole through London.",
+   "text": {
+    "simple": "0° longitude. It splits Earth into the Eastern and Western Hemispheres.",
+    "formal": "0° longitude. It splits Earth into the Eastern and Western Hemispheres."
+   },
+   "layer": "lines"
+  },
+  {
+   "id": "tropicN",
+   "part": "lines",
+   "label": "Tropic of Cancer",
+   "alt": "Orange ring north of the equator.",
+   "text": {
+    "simple": "About 23.4° N. Between the two tropics it is hot all year.",
+    "formal": "About 23.4° N. Between the two tropics it is hot all year."
+   },
+   "layer": "lines"
+  },
+  {
+   "id": "polarN",
+   "part": "lines",
+   "label": "Arctic Circle",
+   "alt": "Pale blue ring near the top.",
+   "text": {
+    "simple": "About 66.6° N. North of here the Sun does not set on some summer days.",
+    "formal": "About 66.6° N. North of here the Sun does not set on some summer days."
+   },
+   "layer": "lines"
+  }
+ ],
+ "tutor": {
+  "focus": "Every place has an address made of latitude and longitude.",
+  "misconceptions": [
+   "Lines of latitude run up and down.",
+   "Africa is a country.",
+   "The equator is drawn on the ground."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

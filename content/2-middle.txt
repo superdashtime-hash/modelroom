@@ -1,0 +1,541 @@
+@ cells | biology | g7 | cell | Cells | Take apart an animal and a plant cell to see how each part keeps it alive.
+@std NGSS MS-LS1-1, MS-LS1-2, MS-LS1-6, MS-LS1-7
+## Cell theory | front | {"params":{"kind":0},"section":0.6,"explode":0}
+^ I can state the cell theory and tell prokaryotes from eukaryotes.
+. Turn the cell and slide the cut. Even one cell is a crowded three-dimensional space, not the flat circle in many books.
+- **Cell theory** has three parts: all living things are made of one or more cells; the cell is the basic unit of life; all cells come from existing cells.
+- **Unicellular** organisms are one cell, like bacteria and amoebas. **Multicellular** organisms have many cells that specialize.
+- **Prokaryotic** cells (bacteria and archaea) are small and have **no nucleus**. Their DNA floats in the cytoplasm.
+- **Eukaryotic** cells (animals, plants, fungi, protists) have a **nucleus** and membrane-bound **organelles**.
+- All cells have a membrane, cytoplasm, DNA and ribosomes.
+> A microscope has a 10× eyepiece and a 40× objective. What is the total magnification? => Multiply them: 10 × 40 = **400×**.
+~ organelle = a structure inside a cell with its own job
+~ prokaryote = a cell with no nucleus, such as a bacterium
+~ eukaryote = a cell with a nucleus and membrane-bound organelles
+? Which is NOT part of cell theory? | All cells have a nucleus | All living things are made of cells | Cells come from existing cells | The cell is the basic unit of life :: Bacteria have no nucleus.
+? A cell has DNA and ribosomes but no nucleus. It is… | a prokaryote | an animal cell | a plant cell | a virus :: No nucleus means prokaryotic.
+! Which structure is found in every kind of cell? | Ribosomes | Nucleus | Chloroplasts | Mitochondria :: Every cell has to make proteins.
+!n An eyepiece is 10× and the objective is 25×. What is the total magnification? | 250 | × | 0 :: 10 × 25.
+! Why is a virus not considered a cell? | It cannot reproduce without a host cell | It is too large | It has a nucleus | It has chloroplasts :: A virus has no cytoplasm or ribosomes and needs a host.
+## The control center and the factory | near | {"params":{"kind":0},"section":0.6,"explode":0}
+^ I can describe how the nucleus, ribosomes, ER and Golgi make and ship proteins.
+. Tap the nucleus, the blue sheets, the dots and the yellow stack. They work like an assembly line.
+%pick Click the organelle that sorts and packages proteins for shipping. | golgi | It looks like a stack of plates. ; It is yellow. | The Golgi packs proteins into vesicles and sends them to the right place. | er=The ER makes and moves proteins. Where do they go next? ; nucleus=The nucleus holds the instructions. ; mitochondria=These release energy.
+- The **nucleus** stores DNA. The instructions are copied and sent out through pores in its envelope.
+- **Ribosomes** read the instructions and build **proteins**.
+- **Rough ER** has ribosomes on it and folds proteins. **Smooth ER** makes lipids and breaks down toxins.
+- The **Golgi apparatus** modifies, sorts and packages proteins into **vesicles**.
+- The path: nucleus → ribosome → rough ER → Golgi → membrane or elsewhere.
+> A pancreas cell makes lots of digestive enzymes, which are proteins. Which organelles would it have plenty of? => **Ribosomes, rough ER and Golgi**, because it makes and ships a lot of protein.
+~ nucleus = the organelle that stores DNA and controls the cell
+~ ribosome = the structure that builds proteins
+~ vesicle = a small membrane bubble that carries materials
+? Where are proteins built? | On ribosomes | In the nucleus | In vacuoles | In the cell wall :: Ribosomes join amino acids.
+? What makes rough ER "rough"? | Ribosomes on its surface | Broken membranes | Cell wall pieces | Crystals :: The dots are ribosomes.
+! What is the correct path of a protein leaving the cell? | Ribosome, ER, Golgi, membrane | Golgi, nucleus, ER, membrane | Membrane, Golgi, ribosome, ER | ER, mitochondria, nucleus, Golgi :: Build, fold, package, ship.
+! A poison stops ribosomes from working. What happens first? | The cell cannot make proteins | The cell loses its DNA | The cell wall melts | Photosynthesis speeds up :: Proteins come only from ribosomes.
+! Which organelle contains the cell's genetic instructions? | Nucleus | Golgi apparatus | Lysosome | Vacuole :: DNA is kept in the nucleus.
+## Energy: mitochondria and chloroplasts | right | {"params":{"kind":1},"section":0.6,"explode":0}
+^ I can compare photosynthesis and cellular respiration.
+. This is a plant cell. Find both the green ovals and the red beans. A plant needs both.
+%pick Click an organelle that captures sunlight. | chloroplast | It is green. ; It is found only in the plant cell. | Chloroplasts store the Sun's energy in sugar. | mitochondria=These release energy from sugar. They do not catch light. ; vacuole=This stores water.
+- **Chloroplasts** do **photosynthesis**: carbon dioxide + water + light → glucose + oxygen. In symbols: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.
+- **Mitochondria** do **cellular respiration**: glucose + oxygen → carbon dioxide + water + energy (**ATP**).
+- The two are nearly opposite. The products of one are the raw materials of the other.
+- Plants do **both**. Animals do only respiration.
+- Cells that need a lot of energy, such as muscle, have many mitochondria.
+> A plant is kept in the dark for a day. Which process stops and which continues? => **Photosynthesis stops** because it needs light. **Respiration continues**, using stored sugar.
+~ photosynthesis = using light energy to make glucose from carbon dioxide and water
+~ cellular respiration = releasing energy from glucose, usually with oxygen
+~ ATP = the molecule cells use to carry energy
+? What does photosynthesis make? | Glucose and oxygen | Carbon dioxide and water | ATP and nitrogen | Protein and salt :: Light energy is stored in glucose.
+? Which cells carry out cellular respiration? | Both plant and animal cells | Only animal cells | Only plant cells | Only bacteria :: Plants have mitochondria too.
+! What are the raw materials of cellular respiration? | Glucose and oxygen | Carbon dioxide and water | Light and water | Protein and fat only :: They react to release energy.
+! Which cell would have the most mitochondria? | A heart muscle cell | A skin surface cell | A red blood cell | An onion skin cell :: The heart works nonstop. Mature red blood cells have none.
+! In which organelle is light energy turned into chemical energy? | Chloroplast | Mitochondrion | Nucleus | Ribosome :: The energy is stored in glucose bonds.
+## Plant versus animal | apart | {"params":{"kind":1},"section":0.6,"explode":0.7}
+^ I can compare plant and animal cells.
+. Slide "Cell type" between animal and plant. What appears? What disappears?
+- Plant cells have a **cell wall**, **chloroplasts** and a **large central vacuole**. Animal cells do not.
+- The **cell wall** is stiff cellulose outside the membrane. It gives support and a boxy shape.
+- The **central vacuole** stores water. A full vacuole presses on the wall. This **turgor pressure** keeps plants upright.
+- Animal cells have small vacuoles, **lysosomes** that digest waste, and **centrioles** that help in cell division.
+- **Both** have a nucleus, membrane, cytoplasm, mitochondria, ribosomes, ER and Golgi.
+> A plant is wilting. What has happened in its cells? => The central vacuoles **lost water**, so turgor pressure dropped and the cells no longer push firmly on their walls.
+~ cell wall = a stiff layer outside the membrane of plant cells
+~ turgor pressure = the push of water in the vacuole against the cell wall
+~ lysosome = an organelle with enzymes that break down waste
+? Which is found in plant cells but not animal cells? | Cell wall | Mitochondria | Nucleus | Cell membrane :: Animals have no cell walls.
+? What mostly fills the central vacuole? | Water | Air | DNA | Oil :: Water and dissolved materials.
+! A cell has a nucleus, a wall and no chloroplasts. It could be… | a root cell of a plant | a human skin cell | a bacterium | a frog cell :: Root cells are underground, so they do not need chloroplasts.
+! Which organelle breaks down worn-out cell parts? | Lysosome | Ribosome | Golgi apparatus | Chloroplast :: It contains digestive enzymes.
+! Which job does the cell wall do that the membrane does not? | Give rigid support | Hold DNA | Release energy | Make proteins :: The membrane is flexible.
+## Crossing the membrane | right | {"params":{"kind":0},"section":0.6,"explode":0}
+^ I can explain diffusion, osmosis and active transport.
+. Look at the thin outer layer. Everything the cell needs must get through it.
+- The membrane is **selectively permeable**: it lets some things through and not others.
+- **Diffusion** is movement from **high to low** concentration. It needs **no energy**.
+- **Osmosis** is the diffusion of **water** through a membrane, toward the side with more dissolved material.
+- **Active transport** moves materials from **low to high**. It needs energy (ATP).
+- In fresh water an animal cell **swells**. In very salty water it **shrinks**. A plant cell's wall stops it bursting.
+> A celery stick is put in salty water and goes limp. Why? => There is more dissolved salt outside, so water leaves the cells by **osmosis** and turgor pressure falls.
+~ diffusion = movement from high to low concentration
+~ osmosis = diffusion of water through a membrane
+~ active transport = moving materials from low to high concentration using energy
+~ selectively permeable = letting only some substances through
+? Which process needs energy from the cell? | Active transport | Diffusion | Osmosis | All of them :: It moves materials "uphill".
+? In diffusion, particles move from… | high to low concentration | low to high concentration | cold to hot | outside to inside only :: They spread out until even.
+! A red blood cell is placed in pure water. It will… | swell and may burst | shrink | stay the same | divide :: Water enters by osmosis.
+! Oxygen moves from the blood, where there is more, into a cell, where there is less. This is… | diffusion | osmosis | active transport | digestion :: High to low, no energy.
+! Raisins put in water get plump. This shows… | osmosis | active transport | respiration | photosynthesis :: Water moves toward the higher sugar concentration.
+## From cells to organisms | front | {"params":{"kind":0},"section":0.6,"explode":0}
+^ I can explain why cells are small, how they divide, and how they build a body.
+. Imagine making this cell ten times wider. Food would have to travel much farther to reach the middle.
+- Cells stay **small** so materials can get in and out fast. As a cell grows, its **volume** grows faster than its **surface area**.
+- Cells divide by **mitosis**. One cell makes **two identical** cells, for growth and repair.
+- The stages are **prophase, metaphase, anaphase, telophase** (PMAT). DNA is copied before, in **interphase**.
+- Levels of organization: **cell → tissue → organ → organ system → organism**.
+- **Specialized** cells have shapes that fit their jobs: long nerve cells, root hairs with extra surface, disc-shaped red blood cells.
+> A cube-shaped cell has sides of 2 units. Find its surface area to volume ratio. => Surface area 6 × 2² = 24. Volume 2³ = 8. Ratio 24 ÷ 8 = **3 to 1**. A cube with sides of 1 has 6 to 1.
+~ mitosis = division of the nucleus that gives two identical sets of DNA
+~ tissue = a group of similar cells working together
+~ specialized cell = a cell with a shape and parts suited to one job
+? What is the correct order? | Cell, tissue, organ, organ system | Tissue, cell, organ, organ system | Organ, tissue, cell, organ system | Cell, organ, tissue, organ system :: Small to large.
+? Mitosis produces… | two identical cells | four different cells | one larger cell | two different cells :: Each gets a full copy of the DNA.
+! Why are cells small? | Materials move in and out faster | They run out of DNA | They are easier to see | Large cells are heavier than water :: A small cell has more surface for its volume.
+!n A cube-shaped cell has sides of 3 units. What is its surface area ÷ volume? | 2 |  | 0.01 :: 54 ÷ 27 = 2.
+! In which stage do chromosomes line up in the middle of the cell? | Metaphase | Prophase | Anaphase | Telophase :: M for middle.
+
+@ waves | physics | g8 | wave | Waves, sound and light | Shake a rope, squeeze some air, and learn the rules every wave follows.
+@std NGSS MS-PS4-1, MS-PS4-2, MS-PS4-3
+## What a wave carries | rope | {"params":{"amp":0.35,"length":1.2,"freq":0.8},"layers":{"rope":true,"air":false,"marks":false,"second":false},"playing":true}
+^ I can explain that waves transfer energy, not matter.
+. Watch only the yellow bead. The wave runs to the right. Does the bead go with it?
+- A **wave** is a disturbance that carries **energy** from place to place.
+- The material a wave moves through is its **medium**. The medium moves back and forth but does **not** travel along.
+- **Mechanical waves** (sound, water, rope, earthquake) need a medium.
+- **Electromagnetic waves** (light, radio, X-rays) do not. They can cross empty space.
+> A duck sits on a pond as waves pass. Does it get carried to the shore? => No. It mostly **bobs up and down**. The energy moves to the shore, not the water.
+~ wave = a disturbance that transfers energy
+~ medium = the material a mechanical wave travels through
+? What does a wave transfer? | Energy | Matter | Water | Particles :: The medium returns to where it was.
+? Which wave can travel through empty space? | Light | Sound | A water wave | A rope wave :: Light is electromagnetic.
+! An explosion on the Moon could be seen but not heard by an astronaut. Why? | Sound needs a medium | Light is louder | The Moon has no gravity | Sound is slower than light :: There is no air to carry sound.
+! As a wave passes along a rope, one point on the rope… | moves up and down | travels to the end | stays completely still | spins around :: It returns to its starting place.
+! Which of these is a mechanical wave? | Sound | Radio | X-ray | Sunlight :: Sound needs matter to travel through.
+## Two kinds of motion | both | {"params":{"amp":0.35,"length":1.2,"freq":0.8},"layers":{"rope":true,"air":true,"marks":false,"second":false},"playing":true}
+^ I can compare transverse and longitudinal waves.
+. The rope moves up and down. The air particles below move left and right. Both waves travel to the right.
+%pick Click the wave that is like sound. | air | Sound moves through air. ; Look for bunching up and spreading out. | In sound, particles move back and forth along the direction of travel. | rope=This one moves up and down, across the direction of travel.
+- **Transverse**: the medium moves **at right angles** to the direction of travel. Examples: light, a shaken rope. It has **crests** and **troughs**.
+- **Longitudinal**: the medium moves **parallel** to the direction of travel. Example: sound. It has **compressions** and **rarefactions**.
+- Earthquakes make both: P waves are longitudinal and arrive first; S waves are transverse.
+> A spring toy is pushed and pulled along its length. Which kind of wave is it? => The coils move in the same direction as the wave, so it is **longitudinal**.
+~ transverse wave = a wave whose medium moves across the direction of travel
+~ longitudinal wave = a wave whose medium moves along the direction of travel
+~ compression = a place where particles are crowded together
+~ rarefaction = a place where particles are spread apart
+? Sound is which kind of wave? | Longitudinal | Transverse | Electromagnetic | Surface :: Air particles move back and forth along its path.
+? The top of a transverse wave is the… | crest | trough | compression | node :: The bottom is the trough.
+! In a compression, particles are… | close together | far apart | standing still | missing :: High pressure.
+! In which wave do particles move at right angles to the wave's direction? | Transverse | Longitudinal | Sound | P wave :: Like a rope shaken up and down.
+! Which part of a sound wave has the lowest pressure? | Rarefaction | Compression | Crest | Amplitude :: Particles are spread out there.
+## Measuring waves | rope | {"params":{"amp":0.35,"length":1.2,"freq":0.8},"layers":{"rope":true,"air":false,"marks":true,"second":false},"playing":true}
+^ I can identify amplitude, wavelength, frequency and period.
+. Two arrows measure the wave. Change one slider at a time and see which arrow changes.
+%reach Make a wave with a period of 0.5 seconds. | m:period between 0.49 0.51 | period | The period is the time for one wave. ; How many waves fit in one second? | Two waves a second means half a second each.
+- **Amplitude**: from rest to crest. It shows how much **energy** the wave has.
+- **Wavelength** (λ): from one crest to the next, in meters.
+- **Frequency** (f): waves per second, in **hertz (Hz)**.
+- **Period** (T): the time for one wave. **T = 1 ÷ f**.
+- Doubling the amplitude gives **four times** the energy.
+> 12 waves pass a dock in 4 seconds. Find the frequency and period. => f = 12 ÷ 4 = **3 Hz**. T = 1 ÷ 3 = about **0.33 s**.
+~ amplitude = the distance from rest to a crest
+~ wavelength = the distance from one crest to the next
+~ frequency = the number of waves each second, in hertz
+~ period = the time for one full wave
+? Frequency is measured in… | hertz | meters | seconds | joules :: One hertz is one wave each second.
+? Which property shows a wave's energy? | Amplitude | Period | Color | Medium :: Bigger amplitude, more energy.
+!n 20 waves pass in 5 seconds. What is the frequency? | 4 | Hz | 0 :: 20 ÷ 5.
+!n A wave has a frequency of 10 Hz. What is its period? | 0.1 | s | 0.001 :: 1 ÷ 10.
+! A wave measures 6 cm from its lowest point to its highest. What is its amplitude? | 3 cm | 6 cm | 12 cm | 1.5 cm :: Amplitude is from rest to crest, half of the total height.
+## Wave speed | rope | {"params":{"amp":0.35,"length":1.2,"freq":0.8},"layers":{"rope":true,"air":false,"marks":true,"second":false},"playing":true}
+^ I can use speed = frequency × wavelength.
+. Raise the frequency, then the wavelength. Watch the wave speed reading.
+%reach Make a wave that moves at 3 m/s with a wavelength of 1.5 m. | m:speed between 2.95 3.05 & m:wavelength between 1.47 1.53 | speed | Set the wavelength first. ; What times 1.5 makes 3? | Speed is frequency times wavelength: 2 × 1.5 = 3.
+- **v = f × λ**: speed = frequency × wavelength.
+- Speed depends on the **medium**. Sound: about 343 m/s in air, 1,480 in water, 5,000 or more in steel. It is usually fastest in **solids**.
+- Light travels at **300,000 km/s** in empty space and slows down in water or glass.
+- In the same medium, higher frequency means **shorter** wavelength, because the speed stays the same.
+> A sound in air has a frequency of 686 Hz. Speed is 343 m/s. Find the wavelength. => λ = v ÷ f = 343 ÷ 686 = **0.5 m**.
+~ wave speed = how fast a wave travels: frequency × wavelength
+? A wave has f = 5 Hz and λ = 2 m. What is its speed? | 10 m/s | 2.5 m/s | 7 m/s | 0.4 m/s :: 5 × 2.
+? Sound usually travels fastest through… | solids | gases | liquids | empty space :: Particles are close and tightly linked.
+!n A wave travels at 24 m/s with a wavelength of 3 m. What is its frequency? | 8 | Hz | 0 :: 24 ÷ 3.
+! In the same medium, the frequency doubles. The wavelength… | halves | doubles | stays the same | becomes four times longer :: The speed stays the same.
+!n You see lightning and hear thunder 6 seconds later. Sound travels 340 m/s. How many meters away was it? | 2040 | m | 10 :: 340 × 6 = 2,040 m.
+## Sound | air | {"params":{"amp":0.35,"length":0.8,"freq":1.5},"layers":{"rope":false,"air":true,"marks":false,"second":false},"playing":true}
+^ I can connect pitch and loudness to frequency and amplitude.
+. Change frequency, then amplitude. One would change the note you hear. The other would change how loud it is.
+- Sound begins with a **vibration**.
+- **Pitch** is how high or low a sound is. Higher **frequency** means higher pitch.
+- **Loudness** depends on **amplitude**. It is measured in **decibels (dB)**. Above about 85 dB, sound can harm hearing over time.
+- Humans hear about **20 to 20,000 Hz**. Above that is **ultrasound**.
+- **Echoes** are reflected sound. Bats and sonar use them to find things.
+- The **Doppler effect**: a siren sounds higher as it comes toward you and lower as it goes away.
+> A boat's sonar pulse returns after 0.4 s. Sound in water travels 1,500 m/s. How deep is it? => The sound goes down **and** back: 1,500 × 0.4 = 600 m, so the depth is 600 ÷ 2 = **300 m**.
+~ pitch = how high or low a sound seems
+~ decibel = the unit for sound level
+~ echo = a reflected sound
+~ Doppler effect = the change in pitch when a sound source moves
+? A higher-pitched sound has a higher… | frequency | amplitude | speed | wavelength :: Pitch goes with frequency.
+? You turn up the volume. What increases? | Amplitude | Frequency | Pitch | Speed :: Louder sounds carry more energy.
+! A guitar string is made shorter. It vibrates faster, so the pitch… | goes up | goes down | stays the same | disappears :: Faster vibration means higher frequency.
+!n A sonar echo returns in 2 s. Sound travels at 1,500 m/s in water. How deep is the water in meters? | 1500 | m | 0 :: 1,500 × 2 ÷ 2, because it goes down and back.
+! As an ambulance drives away, its siren sounds… | lower | higher | the same | silent :: The waves reaching you are stretched out.
+## Light and what waves do | front | {"params":{"amp":0.35,"length":1.2,"freq":0.8,"amp2":0.35,"phase":0},"layers":{"rope":true,"air":false,"marks":false,"second":true},"playing":true}
+^ I can describe reflection, refraction, diffraction, interference and the EM spectrum.
+. A second, blue wave has joined. The white beads show the two added together. Shift the second wave.
+%reach Make the two waves cancel out. | m:total < 0.03 & p:amp >= 0.1 | total | Crests must meet troughs. ; Shift by half a wave: 180°. | Two waves can add up to nothing. That is destructive interference.
+- **Reflection**: bouncing off. The angle in equals the angle out.
+- **Refraction**: bending when a wave changes speed in a new medium. This is why a straw looks bent in water.
+- **Diffraction**: spreading around edges and through gaps.
+- **Interference**: waves adding. **Constructive** makes a bigger wave; **destructive** makes a smaller one.
+- **Electromagnetic spectrum**, from long wavelength to short: **radio, microwave, infrared, visible, ultraviolet, X-ray, gamma**. Shorter waves carry more energy.
+- Visible colors run red (longest) to violet (shortest). An object's color is the light it **reflects**.
+> A red apple is in pure blue light. What color does it look? => It reflects red and absorbs blue. There is no red light to reflect, so it looks **black**.
+~ reflection = a wave bouncing off a surface
+~ refraction = a wave bending as its speed changes
+~ diffraction = a wave spreading around an edge or through a gap
+~ interference = waves combining when they meet
+~ electromagnetic spectrum = all the kinds of light, from radio to gamma
+? A straw looks bent in a glass of water because of… | refraction | reflection | diffraction | absorption :: Light changes speed as it leaves the water.
+? Which has the longest wavelength? | Radio waves | Visible light | X-rays | Gamma rays :: Radio waves can be many meters long.
+! Two crests meet. What happens? | They add to make a bigger crest | They cancel | They bounce back | They stop :: Constructive interference.
+! Light hits a mirror at 35° from the normal. It leaves at… | 35° | 55° | 70° | 90° :: The angles are equal.
+! A leaf looks green because it… | reflects green light | absorbs green light | makes green light | bends green light :: The other colors are mostly absorbed.
+
+@ atoms | chemistry | g8 | atom | Atoms and the periodic table | Build any of the first twenty elements and learn to read the periodic table.
+@std NGSS MS-PS1-1, MS-PS1-2, MS-PS1-5
+## Inside the atom | near | {"params":{"protons":6,"neutrons":6,"electrons":6}}
+^ I can describe protons, neutrons and electrons.
+. Turn the atom. Find the red, gray and blue parts. Which ones sit together in the middle?
+%pick Click a particle that has a negative charge. | electrons | It is outside the nucleus. ; It is small and blue. | Negative electrons are attracted to the positive nucleus. | protons=Protons are positive. ; neutrons=Neutrons have no charge.
+- An **atom** is the smallest piece of an element.
+- **Protons**: charge +1, mass 1 unit, in the **nucleus**.
+- **Neutrons**: no charge, mass 1 unit, in the nucleus.
+- **Electrons**: charge −1, almost no mass, outside the nucleus.
+- Nearly all the **mass** is in the nucleus, but nearly all the **space** is outside it.
+- Models changed with evidence: Dalton (solid ball), Thomson (electrons), Rutherford (nucleus), Bohr (energy levels), and today's electron **cloud**.
+> Rutherford shot tiny particles at gold foil. Most went through, but a few bounced back. What did that show? => Atoms are **mostly empty space** with a **tiny, dense, positive nucleus**.
+~ atom = the smallest piece of an element
+~ nucleus = the dense center of an atom, with protons and neutrons
+~ electron = a tiny negative particle outside the nucleus
+? Where is most of an atom's mass? | In the nucleus | In the electrons | Spread evenly | In the empty space :: Protons and neutrons are about 1,800 times heavier than electrons.
+? Which particle has no charge? | Neutron | Proton | Electron | Nucleus :: Neutral, like its name.
+! Who discovered the nucleus with a gold foil experiment? | Rutherford | Dalton | Thomson | Bohr :: A few particles bounced back.
+! What is the charge of a nucleus? | Positive | Negative | Neutral | It changes daily :: It holds protons and neutrons.
+! What fills most of an atom's volume? | Space where the electrons are | Protons | Neutrons | Air :: The nucleus is tiny.
+## Atomic number and mass number | near | {"params":{"protons":8,"neutrons":8,"electrons":8}}
+^ I can find protons, neutrons and electrons from an element's numbers.
+. Change only the protons. The element's name changes every time.
+%reach Build a neutral sodium-23 atom. | p:protons == 11 & p:neutrons == 12 & p:electrons == 11 | isotope | Sodium has atomic number 11. ; 23 is protons plus neutrons. | The proton count gives the name; the mass number gives the neutrons.
+- **Atomic number** = number of **protons**. It decides the **element**.
+- **Mass number** = protons + neutrons.
+- **Neutrons = mass number − atomic number**.
+- In a **neutral** atom, electrons = protons.
+- The symbol ²³₁₁Na shows the mass number on top and the atomic number below.
+> How many protons, neutrons and electrons are in neutral ²⁷₁₃Al? => Protons **13**. Neutrons 27 − 13 = **14**. Electrons **13**.
+~ atomic number = the number of protons
+~ mass number = protons plus neutrons
+? What decides which element an atom is? | Its protons | Its neutrons | Its electrons | Its mass :: Change the protons and you change the element.
+? An atom has 9 protons and 10 neutrons. What is its mass number? | 19 | 9 | 10 | 1 :: 9 + 10.
+!n How many neutrons are in potassium-39 (atomic number 19)? | 20 | neutrons | 0 :: 39 − 19.
+!n A neutral atom has 15 protons. How many electrons does it have? | 15 | electrons | 0 :: Charges must balance.
+! An atom has 17 protons, 18 neutrons and 17 electrons. It is… | chlorine-35 | argon-35 | chlorine-18 | sulfur-34 :: 17 protons is chlorine, and 17 + 18 = 35.
+## Isotopes and ions | mid | {"params":{"protons":6,"neutrons":8,"electrons":6}}
+^ I can explain isotopes and ions.
+. This is carbon-14. Change the neutrons and it is still carbon. Now change the electrons and watch the charge.
+%reach Make a chloride ion: chlorine with a charge of 1−. | p:protons == 17 & m:charge == -1 | charge | Chlorine has 17 protons. ; It needs one extra electron. | One extra electron gives 1− and a full outer shell.
+- **Isotopes** are atoms of the same element with different numbers of **neutrons**: carbon-12, carbon-13, carbon-14.
+- Some isotopes are **radioactive**: their nuclei break down. Carbon-14 is used to date old remains.
+- **Average atomic mass** on the periodic table is a weighted average of the isotopes.
+- An **ion** has a charge. **Losing** electrons makes a **positive** ion (cation). **Gaining** makes a **negative** ion (anion).
+- **Charge = protons − electrons.**
+> An ion has 12 protons and 10 electrons. What is its charge? => 12 − 10 = **2+**. It is Mg²⁺.
+~ isotope = an atom of the same element with a different number of neutrons
+~ ion = an atom with a charge because it lost or gained electrons
+~ radioactive = having a nucleus that breaks down and gives off radiation
+? Carbon-12 and carbon-14 have different numbers of… | neutrons | protons | electrons | shells :: Both have 6 protons.
+? An atom loses one electron. Its charge becomes… | 1+ | 1− | 0 | 2+ :: It now has one more proton than electrons.
+!n An ion has 8 protons and 10 electrons. What is its charge? Use − for negative. | -2 |  | 0 :: 8 − 10 = −2, the oxide ion.
+! An element is 75% mass 35 and 25% mass 37. What is its average atomic mass? | 35.5 | 36 | 36.5 | 37 :: 0.75 × 35 + 0.25 × 37 = 35.5.
+! What happens when an atom gains a proton? | It becomes a different element | It becomes an isotope | It becomes a negative ion | Nothing changes :: Protons decide the element. This takes a nuclear reaction.
+## Electron shells | all | {"params":{"protons":11,"neutrons":12,"electrons":11}}
+^ I can draw electron shells and find valence electrons.
+. This is sodium. Count the electrons on each ring. How many are on the last one?
+%reach Build a neutral atom with exactly 7 outer electrons. | m:valence == 7 & m:charge == 0 | valence | Fluorine and chlorine work. ; Protons and electrons must match. | Seven outer electrons means one short of full, which makes it very reactive.
+- Electrons fill **shells** from the inside out. For the first 20 elements: **2, 8, 8, 2**.
+- Electrons in the outer shell are **valence electrons**. They control how an atom reacts.
+- A **full** outer shell (8, or 2 for helium) is very stable. This is the **octet rule**.
+- Atoms lose, gain or share electrons to get a full outer shell.
+> Write the electron arrangement of phosphorus (15). => 2 in the first, 8 in the second, 5 left: **2, 8, 5**. It has **5 valence electrons**.
+~ shell = an energy level where electrons are found
+~ valence electron = an electron in the outer shell
+~ octet rule = atoms tend to react so as to have eight outer electrons
+? How many electrons fit in the first shell? | 2 | 8 | 1 | 18 :: Then the second shell starts.
+? What is the electron arrangement of oxygen (8)? | 2, 6 | 8 | 6, 2 | 2, 4, 2 :: Fill the first shell with 2, then 6 are left.
+!n How many valence electrons does silicon (14) have? | 4 | electrons | 0 :: 2, 8, 4.
+! Which element has a full outer shell? | Neon (10) | Sodium (11) | Oxygen (8) | Carbon (6) :: 2, 8 is full.
+! Magnesium (12) reacts. It will most likely… | lose 2 electrons | gain 2 electrons | gain 6 electrons | lose 8 electrons :: 2, 8, 2 becomes 2, 8.
+## Reading the periodic table | all | {"params":{"protons":3,"neutrons":4,"electrons":3}}
+^ I can use groups and periods to predict properties.
+. Build lithium (3), sodium (11) and potassium (19). What do their outer shells have in common?
+- Elements are in order of **atomic number**.
+- **Groups** are columns. Elements in a group have the same number of valence electrons and **similar properties**.
+- **Periods** are rows. The period number tells how many shells are used.
+- **Metals** (left and center) are shiny, bend, and conduct. **Nonmetals** (right) are dull or gases and conduct poorly. **Metalloids**, like silicon, are in between.
+- Group 1 **alkali metals** are very reactive. Group 17 **halogens** are reactive nonmetals. Group 18 **noble gases** hardly react.
+- Alkali metals get **more** reactive going down. Halogens get **less** reactive going down.
+> Element X has the arrangement 2, 8, 7. Where is it on the table, and how does it react? => 3 shells: **period 3**. 7 valence electrons: **group 17**. It is chlorine and it **gains 1 electron**.
+~ group = a column of the periodic table
+~ period = a row of the periodic table
+~ metalloid = an element with some properties of metals and some of nonmetals
+~ noble gas = a group 18 element that rarely reacts
+? Elements in the same group have the same number of… | valence electrons | shells | neutrons | protons :: So they react in similar ways.
+? Which group hardly reacts? | Noble gases | Halogens | Alkali metals | Transition metals :: Their outer shells are full.
+! An element is shiny, bends without breaking and conducts electricity. It is probably… | a metal | a nonmetal | a noble gas | a halogen :: Those are properties of metals.
+! Which is most reactive? | Potassium | Sodium | Lithium | Argon :: Alkali metals get more reactive going down.
+! An element has the electrons 2, 8, 2. It is in… | period 3, group 2 | period 2, group 3 | period 2, group 2 | period 3, group 8 :: Three shells and two valence electrons.
+## Compounds and reactions | mid | {"params":{"protons":11,"neutrons":12,"electrons":10}}
+^ I can explain ionic and covalent bonds and balance a simple equation.
+. This sodium has lost one electron, so it is Na⁺. Look: its outer shell is now full.
+- An **element** has one kind of atom. A **compound** has two or more kinds **bonded** in a fixed ratio. A **mixture** is not bonded.
+- **Ionic bond**: electrons **move** from a metal to a nonmetal, and the ions attract. Example: NaCl.
+- **Covalent bond**: nonmetals **share** electrons. Example: H₂O.
+- In a chemical reaction atoms are rearranged, never made or destroyed: **conservation of mass**.
+- **Balance** equations by changing the big numbers (coefficients), never the small ones: 2H₂ + O₂ → 2H₂O.
+> Balance: N₂ + H₂ → NH₃. => 2 N on the left needs 2 NH₃. That uses 6 H, so 3 H₂: **N₂ + 3H₂ → 2NH₃**.
+~ compound = a substance of two or more elements bonded in a fixed ratio
+~ ionic bond = the attraction between positive and negative ions
+~ covalent bond = a bond made by sharing electrons
+~ conservation of mass = the total mass does not change in a reaction
+? In an ionic bond, electrons are… | transferred | shared | destroyed | made :: One atom gives and the other takes.
+? How many atoms are in one molecule of CO₂? | 3 | 2 | 1 | 4 :: One carbon and two oxygens.
+! Which has covalent bonds? | H₂O | NaCl | MgO | KBr :: Both elements are nonmetals.
+!n 4 g of hydrogen reacts completely with 32 g of oxygen. How many grams of water form? | 36 | g | 0 :: Mass is conserved.
+! Which equation is balanced? | 2Mg + O₂ → 2MgO | Mg + O₂ → MgO | Mg + O₂ → 2MgO | 2Mg + 2O₂ → 2MgO :: Two Mg and two O on each side.
+
+@ silk-road | history-geography | g6 | globe-trade | Trade routes and empires | Slide through 1,900 years of the Silk Road, the Mongols and the first ocean empires.
+@std C3 D2.His.1.6-8, C3 D2.Geo.7.6-8
+## A network, not a road | =silk-road/slide
+^ I can explain what the Silk Road was and why it began.
+. Drag the year. Routes light up while people used them and fade when they stopped. Tap the city dots along the red line.
+- The **Silk Road** was a **network** of land routes joining China, Central Asia, India, the Middle East and the Mediterranean.
+- It opened around **130 BCE**, when China's **Han dynasty** sent the envoy **Zhang Qian** west to find allies and horses.
+- Few people traveled the whole way. Goods passed between many **merchants**, and the price rose each time.
+- **Caravans** of camels crossed deserts from **oasis** to oasis. **Caravanserais** gave travelers a safe place to rest.
+- The name is modern. A German geographer made it popular in 1877.
+> Why did silk cost so much more in Rome than in China? => It passed through many merchants. Each added **transport costs, taxes and profit**.
+~ caravan = a group of traders traveling together
+~ oasis = a place in a desert with water
+~ caravanserai = a roadside inn for caravans
+~ Han dynasty = the Chinese dynasty that opened the Silk Road
+? The Silk Road is best described as… | a network of trade routes | one paved road | a river | a Roman army road :: It had many branches.
+? Which Chinese dynasty opened the Silk Road? | Han | Ming | Qing | Song :: Around 130 BCE.
+! Who was Zhang Qian? | A Han envoy sent west | A Mongol ruler | A Roman trader | An Italian explorer :: His reports helped open trade.
+! Why did goods become more expensive as they went west? | Each merchant added costs and profit | They got heavier | They were rare in China | Camels were free :: Many hands, many markups.
+! What was the main purpose of a caravanserai? | Safe rest for travelers | Making silk | Training soldiers | Collecting rainwater :: They stood about a day's travel apart.
+## Goods, ideas and germs | asia | {"time":700,"playing":false,"section":0,"layers":{"routes":true,"empire":true,"plates":false}}
+^ I can describe what spread along the Silk Road and its effects.
+. Tap Samarkand. Things that weigh nothing, like ideas, traveled this road too.
+- **From China**: silk, porcelain, tea, paper, gunpowder. **From the west**: horses, glass, wool, gold and silver. **From India**: spices, cotton, gems.
+- Traders carried **luxury goods**: light, valuable and worth the trip.
+- **Cultural diffusion** is the spread of ideas. **Buddhism** spread from India to China. **Islam** spread across Central Asia.
+- **Technology** spread: papermaking reached the Islamic world after 751 CE and Europe later.
+- **Disease** spread as well. The **Black Death** (bubonic plague) reached Europe in 1347 and killed about a third or more of its people.
+> Why was silk traded over long distances but not rice? => Silk is **light and valuable**. Rice is **heavy and cheap**, so carrying it would cost more than it earns.
+~ cultural diffusion = the spread of ideas and customs from one culture to another
+~ luxury good = something valuable that people want but do not need
+~ Black Death = the plague that killed much of Europe's population from 1347
+? Which religion spread from India to China along the Silk Road? | Buddhism | Christianity | Judaism | Shinto :: Monks traveled with traders.
+? Which was made in China and wanted in the west? | Silk | Wool | Glass | Horses :: China kept silk-making secret for centuries.
+! What is cultural diffusion? | The spread of ideas between cultures | A kind of tax | The mixing of paints | A war over trade :: Trade moves more than goods.
+! What harmful thing spread along trade routes in the 1300s? | Plague | Paper | Buddhism | Horses :: The Black Death.
+! Which would be the best trade good for a long camel trip? | Spices | Bricks | Water | Hay :: Light and valuable.
+## Sea and sand | indian | {"time":1000,"playing":false,"section":0,"layers":{"routes":true,"empire":false,"plates":false}}
+^ I can compare Indian Ocean and trans-Saharan trade with the Silk Road.
+. The purple line is the sea route. The line in Africa crosses the Sahara. Tap the dots.
+- **Indian Ocean trade** linked East Africa, Arabia, India, Southeast Asia and China.
+- Sailors used the **monsoon winds**, which blow one way in summer and the other way in winter.
+- Ships could carry **heavy goods** like timber, rice and pottery. Shipping was cheaper than camels.
+- Swahili city-states such as **Kilwa** grew rich in East Africa.
+- **Trans-Saharan trade** moved **gold** north from West Africa and **salt** south from the desert.
+- The empires of **Ghana, Mali and Songhai** taxed this trade. **Mansa Musa** of Mali made a famous pilgrimage to Mecca in 1324.
+> A sailor goes from Arabia to India in July. When can he sail back? => He waits for the **winter monsoon**, which blows the other way, from about November.
+~ monsoon = a wind that changes direction with the seasons
+~ Mansa Musa = the wealthy ruler of Mali who visited Mecca in 1324
+~ city-state = a city that rules itself
+? Which winds did Indian Ocean sailors use? | Monsoons | Trade winds only | Tornadoes | Polar winds :: They reverse twice a year.
+? What two goods were most important in trans-Saharan trade? | Gold and salt | Silk and tea | Tobacco and sugar | Wool and glass :: Gold went north and salt went south.
+! Why could ships carry heavier goods than camels? | Water supports heavy loads cheaply | Ships are faster in deserts | Camels refuse food | Ships had engines :: One ship could carry as much as many hundreds of camels.
+! Which West African ruler became famous for his pilgrimage to Mecca? | Mansa Musa | Kublai Khan | Zhang Qian | Ibn Battuta :: He gave away so much gold that its value fell in Cairo.
+! How did Ghana, Mali and Songhai become wealthy? | They taxed the gold and salt trade | They conquered China | They built the Silk Road | They sold tobacco :: They controlled the southern end of the routes.
+## The Mongol Empire | =silk-road/empire
+^ I can explain how the Mongols rose and how they affected trade.
+. Move the year from 1206 to 1279. The red area is the empire's rough outline.
+- In **1206** Temujin united the tribes of the steppe and became **Genghis Khan**.
+- The Mongols won with fast **horse archers**, skilled planning, siege engineers and fear. Cities that resisted were often destroyed, and many people were killed.
+- It became the **largest connected land empire** in history, about 24 million km².
+- His grandson **Kublai Khan** conquered China and founded the **Yuan dynasty** (1271–1368).
+- During the **Pax Mongolica** ("Mongol peace") trade was safer. Travellers used the **yam**, a system of relay stations.
+- **Marco Polo** reached Kublai Khan's court in the 1270s. After about 1260 the empire split into four **khanates**.
+> Were the Mongols only destroyers? Give evidence for both sides. => **Destroyed**: cities such as Baghdad (1258), with huge loss of life. **Built links**: safe roads, relay stations and religious tolerance that increased trade.
+~ steppe = a wide, dry grassland
+~ Pax Mongolica = the period when Mongol rule made trade safer
+~ khanate = a land ruled by a khan
+~ Yuan dynasty = the Mongol dynasty in China, 1271–1368
+? Who united the Mongols in 1206? | Genghis Khan | Kublai Khan | Marco Polo | Attila :: Genghis Khan means roughly "universal ruler".
+? What was the Pax Mongolica? | A time of safer trade under Mongol rule | A Mongol weapon | A peace treaty with Rome | A kind of tent :: One power controlled most of the route.
+! Which dynasty did Kublai Khan start in China? | Yuan | Han | Ming | Tang :: It lasted until 1368.
+! What was the yam? | A relay system for messengers | A Mongol food | A type of ship | A city wall :: Riders changed horses at stations.
+! Which gave the Mongols an advantage in war? | Fast horse archers | A strong navy | Tanks | Large castles :: They could move and shoot at speed.
+## The turn to the oceans | =silk-road/sea
+^ I can explain why trade shifted to the oceans and what followed.
+. Around 1450 the land route fades. Tap Elmina on the African coast.
+- Land trade declined after the Mongol Empire broke up. In **1453** the **Ottomans** took **Constantinople**, and trade through it became more costly for Europeans.
+- Europeans looked for sea routes. **Vasco da Gama** reached India in **1498**. **Columbus** reached the Caribbean in **1492**.
+- China had also sent great fleets under **Zheng He** (1405–1433), but then stopped.
+- The **Columbian Exchange** moved crops, animals, people and disease between the hemispheres. Potatoes, maize and tomatoes went east; horses, wheat and sugar went west. Smallpox killed huge numbers of Indigenous people.
+- **Triangular trade** carried goods to Africa, enslaved Africans across the **Middle Passage** to the Americas, and sugar, tobacco and cotton to Europe. About **12.5 million** Africans were forced onto ships, and nearly 2 million died at sea.
+> Give one cause and one effect of European ocean exploration. => **Cause**: the wish for direct access to Asian spices. **Effect**: the Columbian Exchange, including the spread of smallpox.
+~ Columbian Exchange = the movement of plants, animals, people and disease between the hemispheres after 1492
+~ Middle Passage = the forced voyage of enslaved Africans across the Atlantic
+~ Ottoman Empire = the empire that took Constantinople in 1453
+? What happened in 1453? | The Ottomans took Constantinople | Columbus sailed | The Mongols took China | Rome was founded :: It affected trade between Europe and Asia.
+? Which food came from the Americas to Europe? | Potatoes | Wheat | Rice | Sugar cane :: So did maize and tomatoes.
+! What was the Middle Passage? | The forced voyage of enslaved Africans to the Americas | A mountain pass in Asia | A canal in Egypt | The middle of the Silk Road :: Conditions were brutal and many died.
+! Who first sailed from Europe around Africa to India? | Vasco da Gama | Christopher Columbus | Zheng He | Marco Polo :: He arrived in 1498.
+! What caused the greatest loss of Indigenous lives in the Americas after 1492? | Diseases such as smallpox | Volcanoes | Lack of horses | Trade taxes :: People had no immunity to these diseases.
+## Thinking like a historian | steppe | {"time":1279,"playing":false,"section":0,"layers":{"routes":true,"empire":true,"plates":false}}
+^ I can use sources, dates and cause and effect.
+. Look at the empire and the red route together. A map is a source too. What does it leave out?
+- **Primary sources** come from the time: letters, coins, travelers' accounts. **Secondary sources** are written later, like textbooks.
+- Ask who made a source, when, why and for whom. This helps you find **bias**.
+- **BCE** years count down; **CE** years count up. There is no year 0.
+- Find **causes** (why it happened) and **effects** (what changed). Look for short-term and long-term ones.
+- **Timeline**: 130 BCE Silk Road opens; 751 papermaking spreads; 1206 Genghis Khan; 1271 Yuan; 1324 Mansa Musa; 1347 plague; 1453 Constantinople; 1492 Columbus; 1498 da Gama.
+> How many years passed between 130 BCE and 1206 CE? => Add them and take away 1, because there is no year 0: 130 + 1206 − 1 = **1,335 years**.
+~ primary source = evidence made at the time
+~ secondary source = a later account that uses other sources
+~ bias = a one-sided view
+? Which is a primary source about the Mongol Empire? | A letter written in 1246 by a visitor to the khan | A modern textbook | A film from 2007 | A website :: It was made at the time by someone there.
+? Which came first? | The Silk Road opened | Genghis Khan became ruler | The Black Death | Columbus sailed :: Around 130 BCE.
+! Put in order: Mansa Musa's pilgrimage, fall of Constantinople, Genghis Khan unites the Mongols. | Genghis Khan, Mansa Musa, Constantinople | Mansa Musa, Genghis Khan, Constantinople | Constantinople, Genghis Khan, Mansa Musa | Genghis Khan, Constantinople, Mansa Musa :: 1206, 1324, 1453.
+! A Persian writer whose city was destroyed describes the Mongols as monsters. A historian should… | use it but consider the writer's point of view | ignore it | treat every word as fact | decide the Mongols never existed :: Every source has a viewpoint.
+! Which century is the year 1347 in? | 14th | 13th | 12th | 15th :: The 1300s are the 14th century.
+
+@ volume-surface-area | math | g7 | solids | Volume and surface area | Fill, wrap and unfold solid shapes until the formulas make sense.
+@std CCSS 6.G.A.2, 6.G.A.4, 7.G.B.6, 8.G.C.9
+## Volume of a box | three | {"params":{"shape":0,"width":4,"depth":3,"height":2},"explode":0,"layers":{"cubes":true,"ghost":false}}
+^ I can find the volume of a rectangular prism.
+. Count the cubes in the bottom layer. Now raise the height by 1. How many cubes did you add?
+%reach Build a box with a volume of exactly 60 cubic units. | p:shape == 0 & m:volume between 59.99 60.01 | volume | Think of three numbers that multiply to 60. ; Try 5 × 4 × 3. | The bottom layer times the number of layers.
+- **Volume** is the space inside a solid, in **cubic units** (cm³, m³).
+- One layer holds **length × width** cubes. The height is the number of layers.
+- **V = l × w × h**, or **V = B × h**, where B is the area of the base.
+- This works with fractions too: ½ × 2 × 3 = 3.
+- To find a missing side, divide: h = V ÷ (l × w).
+> A fish tank is 50 cm long, 30 cm wide and holds 45,000 cm³. How tall is it? => 45,000 ÷ (50 × 30) = 45,000 ÷ 1,500 = **30 cm**.
+~ volume = the amount of space inside a solid
+~ base = the face the height is measured from
+~ prism = a solid with two matching parallel bases joined by rectangles
+?n A box is 5 by 4 by 3. What is its volume? | 60 | cubic units | 0 :: 5 × 4 × 3.
+? Volume is measured in… | cubic units | square units | units | degrees :: It counts cubes.
+!n A box has a volume of 96, a length of 8 and a width of 3. What is its height? | 4 | units | 0 :: 96 ÷ 24.
+!n A box measures 2½ by 4 by 6. What is its volume? | 60 | cubic units | 0 :: 2.5 × 4 = 10, and 10 × 6 = 60.
+! The base of a prism has an area of 15 cm² and its height is 6 cm. Its volume is… | 90 cm³ | 21 cm³ | 90 cm² | 45 cm³ :: V = B × h.
+## Surface area of a box | above | {"params":{"shape":0,"width":4,"depth":3,"height":2},"explode":0.7,"layers":{"cubes":false,"ghost":false}}
+^ I can use a net to find surface area.
+. Pull the faces apart. They come in matching pairs. How many different sizes are there?
+- **Surface area** is the total area of all the faces, in **square units**.
+- A **net** is a solid unfolded flat.
+- A box has 3 pairs of faces: **SA = 2lw + 2lh + 2wh**.
+- A cube with side s: **SA = 6s²**.
+- Use surface area for wrapping or painting. Use volume for filling.
+> Find the surface area of a 4 × 3 × 2 box. => 2(4×3) + 2(4×2) + 2(3×2) = 24 + 16 + 12 = **52 square units**.
+~ surface area = the total area of all the outside faces
+~ net = a flat pattern that folds into a solid
+?n A cube has sides of 5. What is its surface area? | 150 | square units | 0 :: 6 × 25.
+? You want to paint a box. You need its… | surface area | volume | height | perimeter :: Paint covers the outside.
+!n What is the surface area of a 6 × 2 × 3 box? | 72 | square units | 0 :: 2(12) + 2(18) + 2(6) = 24 + 36 + 12.
+!n A cube has a surface area of 54. How long is each side? | 3 | units | 0 :: 54 ÷ 6 = 9, and √9 = 3.
+! How many faces are on the net of a rectangular prism? | 6 | 4 | 8 | 5 :: Three matching pairs.
+## Triangular prisms and combined solids | three | {"params":{"shape":0,"width":6,"depth":4,"height":4},"explode":0,"layers":{"cubes":true,"ghost":false}}
+^ I can find volumes of other prisms and combined solids.
+. Imagine slicing this box in half from corner to corner. Each half is a triangular prism with half the volume.
+- For **any prism**, V = B × h. For a triangular prism, B = ½ × base × height of the triangle.
+- The "height" of a prism is the distance **between the two bases**, even if the prism is lying down.
+- **Combined solids**: split into simple parts and add. For a hole, subtract.
+- Surface area of a triangular prism: 2 triangles + 3 rectangles.
+- When two solids are joined, do not count the faces that touch.
+> A tent has a triangular end 2 m wide and 1.5 m high, and is 3 m long. Find its volume. => B = ½ × 2 × 1.5 = 1.5 m². V = 1.5 × 3 = **4.5 m³**.
+~ triangular prism = a prism whose bases are triangles
+~ composite solid = a solid made of two or more simpler solids
+?n A triangular prism has a base area of 12 and a length of 5. What is its volume? | 60 | cubic units | 0 :: B × h.
+? How many faces does a triangular prism have? | 5 | 6 | 4 | 3 :: Two triangles and three rectangles.
+!n A triangle has a base of 6 and a height of 4. It is the base of a prism 10 long. Find the volume. | 120 | cubic units | 0 :: ½ × 6 × 4 = 12, and 12 × 10 = 120.
+!n A 4 × 4 × 4 cube has a 1 × 1 × 4 hole through it. What volume is left? | 60 | cubic units | 0 :: 64 − 4.
+! Two cubes with sides of 1 are glued face to face. The surface area is… | 10 | 12 | 11 | 6 :: 12 faces, minus the 2 that touch.
+## Cylinders | three | {"params":{"shape":1,"width":4,"depth":3,"height":5},"explode":0,"layers":{"cubes":false,"ghost":false}}
+^ I can find the volume and surface area of a cylinder.
+. The base is a circle now. Pull it apart: two circles and one side. Unroll the side in your mind. What shape is it?
+%reach Build a cylinder with a radius of 3 and a volume between 225 and 230. | p:shape == 1 & m:radius == 3 & m:volume between 225 230 | volume | The width is the diameter, twice the radius. ; Divide 226 by the area of the base, about 28.3. | π × 3² × 8 is about 226.
+- A cylinder is like a prism with a **circle** for a base: **V = πr²h**.
+- The **radius** is half the diameter. Check which one you are given.
+- The side unrolls into a **rectangle**: its width is the circumference 2πr and its height is h.
+- **SA = 2πr² + 2πrh**.
+- Use π ≈ 3.14, or leave π in the answer for an exact value.
+> Find the volume of a can with diameter 6 cm and height 10 cm. => r = 3. V = π × 3² × 10 = **90π ≈ 283 cm³**.
+~ cylinder = a solid with two parallel circular bases
+~ radius = the distance from the center of a circle to its edge
+~ lateral area = the area of the sides, without the bases
+? The formula for the volume of a cylinder is… | πr²h | 2πrh | ⅓πr²h | πdh :: Area of the base times height.
+? A cylinder's side unrolls into a… | rectangle | circle | triangle | sector :: Its length is the circumference.
+!n A cylinder has a radius of 2 and a height of 7. Its volume is how many times π? | 28 | π | 0 :: π × 4 × 7.
+!n A cylinder has a diameter of 10 and a height of 4. Find its volume. Use π = 3.14. | 314 | cubic units | 1.5 :: r = 5, so 3.14 × 25 × 4 = 314.
+! What is the total surface area of a cylinder with r = 3 and h = 5? | 48π | 45π | 30π | 39π :: 2π(9) + 2π(15) = 18π + 30π.
+## Cones, pyramids and spheres | three | {"params":{"shape":2,"width":4,"depth":3,"height":5},"explode":0,"layers":{"cubes":false,"ghost":true}}
+^ I can find the volume of cones, pyramids and spheres.
+. The cone sits inside a clear cylinder of the same size. Guess how much of it the cone fills. Then read "Share".
+%reach Find a shape that fills exactly two thirds of its clear cylinder. | m:share between 66 67 | share | Try each shape with the Shape slider. ; It has no flat faces. | A sphere fills two thirds of the cylinder around it. Archimedes was proud of this one.
+- A **cone** is ⅓ of the matching cylinder: **V = ⅓πr²h**.
+- A **pyramid** is ⅓ of the matching prism: **V = ⅓Bh**.
+- A **sphere**: **V = (4/3)πr³**. Its surface area is **4πr²**.
+- For cones and pyramids, use the **vertical height**, not the slant height.
+- **Slant height** is used for surface area. Find it with the Pythagorean theorem.
+> Find the volume of a sphere with radius 3. => (4/3) × π × 27 = **36π ≈ 113**.
+~ cone = a solid with one circular base and one point
+~ pyramid = a solid with a polygon base and triangles meeting at a point
+~ sphere = a perfectly round solid
+~ slant height = the distance down the side of a cone or pyramid
+? A cone and a cylinder have the same base and height. The cone holds… | one third as much | one half as much | the same | two thirds as much :: Three cones fill the cylinder.
+?n A pyramid has a base area of 36 and a height of 5. What is its volume? | 60 | cubic units | 0 :: ⅓ × 36 × 5.
+!n A cone has a radius of 3 and a height of 4. Its volume is how many times π? | 12 | π | 0 :: ⅓ × 9 × 4.
+!n A sphere has a radius of 6. Its volume is how many times π? | 288 | π | 0 :: 4/3 × 216.
+!n A cone has a radius of 5 and a vertical height of 12. What is its slant height? | 13 | units | 0 :: √(25 + 144) = √169.
+## Scaling | three | {"params":{"shape":0,"width":2,"depth":2,"height":2},"explode":0,"layers":{"cubes":true,"ghost":false}}
+^ I can predict how area and volume change when a shape grows.
+. This cube has sides of 2. Make every side 4. What happens to the volume?
+%reach Make a cube with 8 times the volume of a 2 × 2 × 2 cube. | p:shape == 0 & p:width == 4 & p:depth == 4 & p:height == 4 | volume | 2 × 2 × 2 is 8, so you need 64. ; What number times itself three times is 64? | Doubling every side makes 2 × 2 × 2 = 8 times the volume.
+- If every length is multiplied by **k**, then **area** is multiplied by **k²** and **volume** by **k³**.
+- Doubling only **one** side of a box doubles its volume.
+- Doubling the **radius** of a cylinder makes its volume **4 times** bigger, because r is squared.
+- Units: 1 m = 100 cm, so 1 m² = 10,000 cm² and 1 m³ = 1,000,000 cm³. Also 1 cm³ = 1 mL.
+> A model car is 1/10 the size of the real one. The model needs 5 mL of paint. How much for the real car, with the same thickness? => Area scales by 10² = 100. So 5 × 100 = **500 mL**.
+~ scale factor = the number every length is multiplied by
+? A cube's sides are tripled. Its volume becomes… | 27 times bigger | 3 times bigger | 9 times bigger | 6 times bigger :: 3³ = 27.
+? A shape's lengths are doubled. Its surface area becomes… | 4 times bigger | 2 times bigger | 8 times bigger | 6 times bigger :: 2² = 4.
+!n A solid has a volume of 5 cm³. Every length is multiplied by 4. What is the new volume in cm³? | 320 | cm³ | 0 :: 5 × 64.
+! A cylinder's radius doubles and its height stays the same. The volume is… | 4 times bigger | 2 times bigger | 8 times bigger | the same :: r is squared.
+!n How many cubic centimeters are in 2 liters? | 2000 | cm³ | 0 :: 1 L = 1,000 mL = 1,000 cm³.

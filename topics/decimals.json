@@ -1,0 +1,298 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "decimals",
+ "title": "Decimals",
+ "subject": "Math",
+ "grade": "elementary",
+ "level": "grade-5",
+ "scene": "place-value",
+ "summary": "Read, compare, add, multiply and divide decimals.",
+ "standards": [
+  "CCSS 5.NBT.A.3",
+  "CCSS 5.NBT.B.7"
+ ],
+ "chapters": [
+  {
+   "id": "decimal-places",
+   "title": "Decimal places",
+   "goal": "I can read and write decimals to thousandths.",
+   "activity": {},
+   "notes": [
+    "Each place to the right is worth **ten times less**: ones, tenths, hundredths, thousandths.",
+    "0.1 = 1/10. 0.01 = 1/100. 0.001 = 1/1000.",
+    "3.275 = 3 + 2/10 + 7/100 + 5/1000. Read it \"three and two hundred seventy-five thousandths\".",
+    "Zeros at the end do not change the value: 0.5 = 0.50."
+   ],
+   "example": {
+    "q": "What is the 6 worth in 4.062?",
+    "a": "It is in the hundredths place: **6/100 = 0.06**."
+   },
+   "words": [
+    [
+     "tenth",
+     "one of ten equal parts"
+    ],
+    [
+     "hundredth",
+     "one of a hundred equal parts"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Write 7 tenths and 4 hundredths as a decimal.",
+     "number": 0.74,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "7 ÷ 10 + 4 ÷ 100 = 0.74"
+    },
+    {
+     "q": "Which equals 0.3?",
+     "options": [
+      "0.30",
+      "0.03",
+      "3.0",
+      "0.003"
+     ],
+     "why": "A zero at the end does not change the value."
+    }
+   ],
+   "test": [
+    {
+     "q": "Write 9/1000 as a decimal.",
+     "number": 0.009,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "9 ÷ 1000 = 0.009"
+    },
+    {
+     "q": "In 12.387, which digit is in the hundredths place?",
+     "options": [
+      "8",
+      "3",
+      "7",
+      "2"
+     ],
+     "why": "Tenths 3, hundredths 8, thousandths 7."
+    },
+    {
+     "q": "The 4 in 0.4 is worth how many times the 4 in 0.04?",
+     "options": [
+      "10 times",
+      "100 times",
+      "4 times",
+      "the same"
+     ],
+     "why": "One place to the left is ten times more."
+    }
+   ]
+  },
+  {
+   "id": "comparing-and-rounding",
+   "title": "Comparing and rounding",
+   "goal": "I can compare and round decimals.",
+   "activity": {},
+   "notes": [
+    "Compare from the left, place by place. **More digits does not mean bigger**: 0.6 > 0.58.",
+    "Write zeros to line them up: 0.60 and 0.58.",
+    "To round, look at the next digit. 5 or more, round up.",
+    "3.476 rounds to 3.48 (hundredths), 3.5 (tenths) and 3 (whole)."
+   ],
+   "example": {
+    "q": "Order 0.45, 0.405, 0.5.",
+    "a": "Write 0.450, 0.405, 0.500. Smallest first: **0.405, 0.45, 0.5**."
+   },
+   "words": [
+    [
+     "round",
+     "change to a close number that is easier to use"
+    ],
+    [
+     "place",
+     "where a digit sits in a number"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is greatest?",
+     "options": [
+      "0.7",
+      "0.65",
+      "0.099",
+      "0.619"
+     ],
+     "why": "7 tenths beats 6 tenths."
+    },
+    {
+     "q": "Round 5.283 to the nearest tenth.",
+     "number": 5.3,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "53 ÷ 10 = 5.3"
+    }
+   ],
+   "test": [
+    {
+     "q": "Which is true?",
+     "options": [
+      "2.09 < 2.1",
+      "2.09 > 2.1",
+      "2.09 = 2.9",
+      "2.1 < 2.01"
+     ],
+     "why": "2.09 < 2.10."
+    },
+    {
+     "q": "Round 0.8461 to the nearest hundredth.",
+     "number": 0.85,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "85 ÷ 100 = 0.85"
+    },
+    {
+     "q": "Which number is between 1.2 and 1.3?",
+     "options": [
+      "1.25",
+      "1.32",
+      "1.02",
+      "1.35"
+     ],
+     "why": "1.20, 1.25, 1.30."
+    }
+   ]
+  },
+  {
+   "id": "adding-and-subtracting",
+   "title": "Adding and subtracting",
+   "goal": "I can add and subtract decimals.",
+   "activity": {},
+   "notes": [
+    "**Line up the decimal points**, so tenths go under tenths.",
+    "Fill empty places with zeros: 5 − 1.37 is 5.00 − 1.37.",
+    "Then add or subtract as with whole numbers.",
+    "Estimate first: 4.8 + 3.15 is about 8."
+   ],
+   "example": {
+    "q": "6.4 + 2.875",
+    "a": "6.400 + 2.875 = **9.275**."
+   },
+   "words": [
+    [
+     "align",
+     "line up"
+    ],
+    [
+     "regroup",
+     "trade one from a place for ten of the next"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 3.6 + 1.47?",
+     "number": 5.07,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3.6 + 1.47 = 5.07"
+    },
+    {
+     "q": "What is 8 − 2.35?",
+     "number": 5.65,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "8 − 2.35 = 5.65"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 12.05 + 0.968?",
+     "number": 13.018,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "12.05 + 0.968 = 13.018"
+    },
+    {
+     "q": "You pay $20 for a $13.45 book. How much change do you get?",
+     "number": 6.55,
+     "unit": "dollars",
+     "tolerance": 0.0,
+     "why": "20 − 13.45 = 6.55"
+    },
+    {
+     "q": "Ed says 0.5 + 0.12 = 0.17. What went wrong?",
+     "options": [
+      "He did not line up the places",
+      "He should have subtracted",
+      "He forgot to round",
+      "Nothing, it is right"
+     ],
+     "why": "0.50 + 0.12 = 0.62."
+    }
+   ]
+  },
+  {
+   "id": "multiplying-and-dividing",
+   "title": "Multiplying and dividing",
+   "goal": "I can multiply and divide with decimals.",
+   "activity": {},
+   "notes": [
+    "× 10, 100, 1000 moves digits **left** 1, 2, 3 places. ÷ moves them **right**.",
+    "To multiply, ignore the points, then put back as many decimal places as the factors have **together**.",
+    "0.3 × 0.4: 3 × 4 = 12, two places, 0.12.",
+    "To divide by a decimal, make the divisor whole: 4.8 ÷ 0.6 = 48 ÷ 6 = 8."
+   ],
+   "example": {
+    "q": "2.5 × 1.2",
+    "a": "25 × 12 = 300. Two decimal places: 3.00 = **3**."
+   },
+   "words": [
+    [
+     "decimal places",
+     "digits after the decimal point"
+    ],
+    [
+     "power of ten",
+     "10, 100, 1000 and so on"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 0.7 × 6?",
+     "number": 4.2,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "0.7 × 6 = 4.2"
+    },
+    {
+     "q": "What is 3.45 × 100?",
+     "number": 345.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3.45 × 100 = 345"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 1.5 × 0.4?",
+     "number": 0.6,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "1.5 × 0.4 = 0.6"
+    },
+    {
+     "q": "What is 7.2 ÷ 0.9?",
+     "number": 8.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "72 ÷ 9 = 8"
+    },
+    {
+     "q": "A 6 m rope is cut into 0.75 m pieces. How many pieces?",
+     "number": 8.0,
+     "unit": "pieces",
+     "tolerance": 0.0,
+     "why": "600 ÷ 75 = 8"
+    }
+   ]
+  }
+ ]
+}

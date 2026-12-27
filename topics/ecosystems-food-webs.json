@@ -1,0 +1,337 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "ecosystems-food-webs",
+ "title": "Ecosystems and food webs",
+ "subject": "Science",
+ "grade": "elementary",
+ "level": "grade-5",
+ "scene": "page",
+ "summary": "Follow energy and matter through living things and back again.",
+ "standards": [
+  "NGSS 5-PS3-1",
+  "NGSS 5-LS1-1",
+  "NGSS 5-LS2-1"
+ ],
+ "chapters": [
+  {
+   "id": "energy-from-the-sun",
+   "title": "Energy from the Sun",
+   "goal": "I can explain how plants get energy and materials.",
+   "activity": {},
+   "notes": [
+    "Almost all energy in food **started in the Sun**.",
+    "Plants use sunlight, **water** and **carbon dioxide** to make sugar. This is **photosynthesis**. They give off oxygen.",
+    "Most of the material in a plant comes from **air and water**, not soil.",
+    "Soil gives small amounts of **minerals** and holds the roots."
+   ],
+   "example": {
+    "q": "A willow gained 75 kg in a pot, but the soil lost only about 60 g. Where did the mass come from?",
+    "a": "From **water and carbon dioxide**. This was a real experiment by van Helmont."
+   },
+   "words": [
+    [
+     "photosynthesis",
+     "how plants use sunlight to make sugar from water and carbon dioxide"
+    ],
+    [
+     "carbon dioxide",
+     "a gas in the air that plants take in"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Where does most of a tree's material come from?",
+     "options": [
+      "Air and water",
+      "Soil",
+      "Sunlight turned into wood",
+      "Other plants"
+     ],
+     "why": "Sunlight gives energy, not material."
+    },
+    {
+     "q": "What gas do plants give off when they make sugar?",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Steam"
+     ],
+     "why": "Animals need that oxygen."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which three things does a plant need for photosynthesis?",
+     "options": [
+      "Light, water, carbon dioxide",
+      "Soil, oxygen, heat",
+      "Sugar, water, oxygen",
+      "Light, soil, sugar"
+     ],
+     "why": "These make sugar and oxygen."
+    },
+    {
+     "q": "You eat a hamburger. Where did its energy first come from?",
+     "options": [
+      "The Sun",
+      "The cow",
+      "The soil",
+      "The grill"
+     ],
+     "why": "Sun → grass → cow → you."
+    },
+    {
+     "q": "A plant grows in water with minerals and no soil. Is this possible?",
+     "options": [
+      "Yes, if it has light and air",
+      "No, plants eat soil",
+      "Only at night",
+      "Only for trees"
+     ],
+     "why": "Soil is not the plant's food."
+    }
+   ]
+  },
+  {
+   "id": "producers-consumers-decomposers",
+   "title": "Producers, consumers, decomposers",
+   "goal": "I can sort living things by how they get food.",
+   "activity": {},
+   "notes": [
+    "**Producers** make their own food: plants, algae.",
+    "**Consumers** eat other living things. **Herbivores** eat plants, **carnivores** eat animals, **omnivores** eat both.",
+    "**Decomposers**, such as fungi and bacteria, break down dead things and waste. They return minerals to the soil.",
+    "Without decomposers, dead matter would pile up and minerals would run out."
+   ],
+   "example": {
+    "q": "Sort: grass, hawk, mushroom, rabbit.",
+    "a": "Producer: **grass**. Herbivore: **rabbit**. Carnivore: **hawk**. Decomposer: **mushroom**."
+   },
+   "words": [
+    [
+     "producer",
+     "a living thing that makes its own food"
+    ],
+    [
+     "decomposer",
+     "a living thing that breaks down dead matter"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is a decomposer?",
+     "options": [
+      "A fungus",
+      "A wolf",
+      "A daisy",
+      "A deer"
+     ],
+     "why": "Fungi break down dead matter."
+    },
+    {
+     "q": "A bear eats berries and fish. It is…",
+     "options": [
+      "an omnivore",
+      "a herbivore",
+      "a producer",
+      "a decomposer"
+     ],
+     "why": "It eats plants and animals."
+    }
+   ],
+   "test": [
+    {
+     "q": "What do decomposers give back to plants?",
+     "options": [
+      "Minerals",
+      "Sunlight",
+      "Oxygen only",
+      "Seeds"
+     ],
+     "why": "Plants take minerals up through roots."
+    },
+    {
+     "q": "Which is a producer?",
+     "options": [
+      "Algae",
+      "A shrimp",
+      "A mushroom",
+      "A gull"
+     ],
+     "why": "Algae make sugar from light."
+    },
+    {
+     "q": "What would happen with no decomposers?",
+     "options": [
+      "Dead matter would pile up",
+      "Plants would grow faster",
+      "The Sun would dim",
+      "Animals would make food"
+     ],
+     "why": "Nothing would recycle the materials."
+    }
+   ]
+  },
+  {
+   "id": "food-chains-and-webs",
+   "title": "Food chains and webs",
+   "goal": "I can read a food web and predict changes.",
+   "activity": {},
+   "notes": [
+    "A **food chain** shows one path: grass → grasshopper → frog → snake.",
+    "The **arrow points to the eater**. It shows where energy goes.",
+    "A **food web** joins many chains.",
+    "If one living thing disappears, others change. Fewer frogs can mean more grasshoppers and less grass.",
+    "Only about **a tenth** of the energy passes to the next level. The rest is used or lost as heat."
+   ],
+   "example": {
+    "q": "In grass → mouse → owl, what happens to the mice if owls disappear?",
+    "a": "Fewer mice are eaten, so **mice increase**, and then grass may decrease."
+   },
+   "words": [
+    [
+     "food web",
+     "many food chains joined together"
+    ],
+    [
+     "predator",
+     "an animal that hunts others"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does the arrow in a food chain show?",
+     "options": [
+      "Where the energy goes",
+      "Who is bigger",
+      "Who hunts",
+      "The way animals walk"
+     ],
+     "why": "From the eaten to the eater."
+    },
+    {
+     "q": "Seeds → mouse → hawk. What eats the mouse?",
+     "options": [
+      "The hawk",
+      "The seeds",
+      "Nothing",
+      "Another mouse"
+     ],
+     "why": "The arrow points to the eater."
+    }
+   ],
+   "test": [
+    {
+     "q": "In algae → shrimp → fish → seal, the fish all die. What happens first to the shrimp?",
+     "options": [
+      "They increase",
+      "They decrease",
+      "Nothing",
+      "They turn to algae"
+     ],
+     "why": "Fewer fish eat them."
+    },
+    {
+     "q": "Why are there fewer hawks than mice?",
+     "options": [
+      "Less energy reaches the top",
+      "Hawks are faster",
+      "Mice are smarter",
+      "Hawks eat grass"
+     ],
+     "why": "Energy is lost at each step."
+    },
+    {
+     "q": "Plants hold 5,000 units of energy. About a tenth passes on. How much do plant eaters get?",
+     "number": 500.0,
+     "unit": "units",
+     "tolerance": 0.0,
+     "why": "5000 ÷ 10 = 500"
+    }
+   ]
+  },
+  {
+   "id": "balance-and-change",
+   "title": "Balance and change",
+   "goal": "I can describe a healthy ecosystem and what can harm it.",
+   "activity": {},
+   "notes": [
+    "An **ecosystem** is all the living and nonliving things in a place, acting together.",
+    "A healthy ecosystem has **many kinds** of living things.",
+    "An **invasive species** is brought from elsewhere and spreads. It may have no predators.",
+    "Pollution, building and climate change also cause harm.",
+    "Matter **cycles** round and round. Energy flows **one way** and must keep coming from the Sun."
+   ],
+   "example": {
+    "q": "A new fish with no predators enters a lake. What may happen?",
+    "a": "It **multiplies** and eats the food of native fish, so **native fish decline**."
+   },
+   "words": [
+    [
+     "ecosystem",
+     "living and nonliving things acting together in a place"
+    ],
+    [
+     "invasive species",
+     "a living thing from elsewhere that spreads and causes harm"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is a nonliving part of an ecosystem?",
+     "options": [
+      "Water",
+      "Moss",
+      "A beetle",
+      "Bacteria"
+     ],
+     "why": "Air, water, soil and light are not alive."
+    },
+    {
+     "q": "Why do invasive species spread fast?",
+     "options": [
+      "They often have no predators",
+      "They are always large",
+      "They make sunlight",
+      "They do not eat"
+     ],
+     "why": "Nothing keeps their numbers down."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which ecosystem is likely to recover best from a disease that kills one plant?",
+     "options": [
+      "One with many kinds of plants",
+      "One with a single plant",
+      "One with no animals",
+      "One with no water"
+     ],
+     "why": "Others can take its place."
+    },
+    {
+     "q": "How is energy different from matter in an ecosystem?",
+     "options": [
+      "Energy flows through; matter cycles",
+      "Matter flows out; energy cycles",
+      "Both cycle",
+      "Neither moves"
+     ],
+     "why": "New energy must come from the Sun."
+    },
+    {
+     "q": "What happens to the carbon in a fallen leaf?",
+     "options": [
+      "Decomposers return it to the air and soil",
+      "It disappears",
+      "It turns into sunlight",
+      "It stays forever"
+     ],
+     "why": "Matter is reused."
+    }
+   ]
+  }
+ ]
+}

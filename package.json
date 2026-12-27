@@ -1,0 +1,8 @@
+{
+  "name": "modelroom",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "python3 -m http.server 5173", "test": "node --test test/*.test.mjs" },
+  "devDependencies": { "ajv": "8.17.1", "three": "0.160.0" }
+}

@@ -1,0 +1,526 @@
+@g7 Art history overview | A walk from cave walls to screens.
+#
+^ I can describe ancient art.
+- **Prehistoric**: Lascaux caves, *Venus of Willendorf*. **Egypt**: figures by rule (head sideways, shoulders front), made for eternity.
+- **Greece**: from stiff to **lifelike**; ideal bodies, **contrapposto** (weight on one leg). **Rome**: realistic portraits, concrete, arches, mosaics.
+- Purpose: religion, power, memory.
+> A pharaoh is drawn far larger than others. Why? => Size shows **importance**, not distance.
+~ contrapposto = a relaxed pose with weight on one leg
+~ relief = sculpture raised from a flat surface
+? Egyptian figures show the head | from the side | from the back | from above | hidden :: With the eye front.
+? Greek sculptors aimed for | ideal, lifelike bodies | flat gold | abstract shapes | caricature :: Harmony.
+! The Romans were known for portraits that were | realistic, with wrinkles | always young | faceless | animal-headed :: Respect for age.
+! Lascaux is famous for | cave paintings | pyramids | mosaics | columns :: Bulls and horses.
+! Contrapposto makes a statue look | natural | stiff | flat | tiny :: Hips and shoulders tilt.
+#
+^ I can describe Renaissance and Baroque art.
+- **Renaissance**: perspective, anatomy, balance: Leonardo, Michelangelo, Raphael.
+- **Baroque** (1600s): drama, motion, strong light: **Caravaggio, Rembrandt, Bernini, Gentileschi, Velázquez**; **Vermeer** quiet rooms.
+- Then **Rococo**, **Neoclassical** (David: order), **Romantic** (Turner, Goya: emotion, nature).
+> Calm triangle, clear light. Or a dark room with one beam. => **Renaissance**; **Baroque**
+~ Baroque = a dramatic style of the 1600s
+~ sfumato = soft, smoky edges, as in the *Mona Lisa*
+? Strong spotlights in dark scenes suggest | Baroque | Renaissance | Egyptian | Pop :: Caravaggio.
+? Who painted *Girl with a Pearl Earring*? | Vermeer | Rembrandt | Goya | Raphael :: Dutch, about 1665.
+! Romantic painters stressed | emotion and wild nature | cold logic | flat signs | machines :: Turner's storms.
+! Balanced triangles and calm mark the | High Renaissance | Baroque | Rococo | Dada :: Raphael.
+! Artemisia Gentileschi is known for | strong heroines | landscapes | soup cans | dots :: *Judith*.
+#
+^ I can describe modern art.
+- **Impressionism** (1870s; Monet: light, quick strokes). **Post-** (Van Gogh, Cézanne, Seurat's dots). **Expressionism** (Munch). **Cubism** (Picasso, Braque: many views). **Surrealism** (Dalí, Kahlo's dreamlike images). **Abstract Expressionism** (Pollock, Rothko). **Pop** (Warhol, Lichtenstein).
+- **Harlem Renaissance**: Aaron Douglas, Augusta Savage.
+- Photography freed painters from copying reality.
+> A face seen from front and side at once. => **Cubism**
+~ abstract = not showing things as they look
+? Melting clocks are by | Dalí | Monet | Picasso | Warhol :: Surrealism.
+? Monet's group painted | light and quick moments | dreams | soup cans | gods :: Impressionists.
+! Seurat made pictures from | tiny dots | torn paper | drips | cubes :: Pointillism.
+! Pop art took its images from | ads and comics | the Bible | caves | storms :: Everyday life.
+! Photography pushed painters to | try new ways of seeing | stop | copy more exactly | use only gray :: Why copy?
+#
+^ I can discuss art around the world.
+- **Africa**: masks and carving in ritual; Benin bronzes; influenced Picasso. **Islamic**: pattern and calligraphy. **China**: ink landscapes, empty space. **Japan**: woodblocks (Hokusai). **India**: temple sculpture, Mughal miniatures. **Americas**: Maya stone, Andean weaving, Navajo sand painting; **Mexican murals** (Rivera).
+- Many works were **used**, not hung.
+- **Repatriation**: returning taken art, as with some **Benin bronzes**.
+> A museum shows a mask alone in a case. What is missing? => The **dance, music and ceremony**
+~ repatriation = returning objects to where they came from
+~ mural = a large painting on a wall
+? Rivera is known for | murals of workers and history | tiny portraits | caves | dots :: Mexico, 1920s–40s.
+? Chinese ink landscapes often leave | empty space | bright red | gold frames | no trees :: Part of the meaning.
+! Masks in many African cultures are made for | ceremonies | walls only | shops | kings' beds :: Performance.
+! Why return the Benin bronzes? | They were looted in 1897 | They broke | They are copies | They are heavy :: By British troops.
+! Hokusai worked in | woodblock prints | oil | bronze | glass :: Many copies.
+@g7 Songwriting and composition | Build a tune, set it on chords and shape a song.
+#
+^ I can write a melody.
+- **Contour**: rise and fall. Mostly **steps**, a few **leaps**, one **high point**.
+- **Motif**: short idea; repeat, **sequence** (move up or down), flip, stretch.
+- Phrases of 2 or 4 bars; leave **space**. End on **do** for rest.
+- Match **word stress** to strong beats.
+> Motif C D E. Sequence up a step? => **D E F**
+~ sequence = a motif repeated at a new pitch
+~ contour = the shape of a melody
+? What makes a melody easy to sing? | Mostly steps | All leaps | No repeats | Huge range :: Small moves.
+? Moving a motif to start a step higher is a | sequence | rest | chord | key signature :: Same shape.
+! The highest note is best used | once, at the peak | in every bar | never | first only :: A climax.
+! In *beautiful*, the stress falls on *beau*. Put it on a | strong beat | weak beat | rest | repeat sign :: Natural speech.
+! A melody that ends on *do* feels | finished | open | scary | loud :: Home.
+#
+^ I can choose chords.
+- Chords from a scale by number: in C: I C, ii Dm, iii Em, **IV F, V G, vi Am**, vii° Bdim. Capital = major.
+- Favorites: **I–V–vi–IV**, I–IV–V, ii–V–I.
+- **Tonic** (rest), **subdominant** (move), **dominant** (tension → I).
+- **Harmonize**: pick a chord that holds the melody's main note.
+> I–V–vi–IV in C? => **C–G–Am–F**
+~ chord progression = a series of chords
+~ dominant = the V chord, which pulls back to I
+? In G major the V chord is | D | C | G | Em :: G A B C D.
+? Which chord feels like home? | I | V | IV | ii :: Tonic.
+! In C major, vi is | A minor | F major | E minor | G major :: Sixth note.
+! The melody holds E in C major. Which chord fits? | C | F | G | Dm :: C E G.
+! A minor chord often sounds | sadder | louder | faster | higher :: Lowered third.
+#
+^ I can plan song structure.
+- **Verse** tells, **pre-chorus** builds, **chorus** states the main idea (**hook**), **bridge** surprises.
+- Contrast sections: range, rhythm, thickness.
+- **Lyrics**: one idea, images not abstractions, rhyme scheme, conversational.
+- Common: verse–chorus–verse–chorus–bridge–chorus. Also **AABA**, **12-bar blues**, **strophic** (hymns).
+> *I am sad.* Stronger? => *Two cups on the table, one still clean.*
+~ hook = the catchy part people remember
+~ strophic = the same music for every verse
+? Where does the title often go? | In the chorus | In the bridge only | In the intro | Nowhere :: The hook.
+? What does the bridge offer? | Something new | The same verse | The end | A count-in :: Contrast.
+! Which is an image, not an abstraction? | Rain on an empty swing | Loneliness | Sadness forever | Pain :: You can see it.
+! A hymn with the same tune for all verses is | strophic | AABA | rondo | sonata :: One melody.
+! How can a chorus feel bigger? | Higher notes and more parts | Softer and lower | Fewer words only | Slower fade :: Contrast with the verse.
+#
+^ I can record a song.
+- **DAW**: software with **tracks** (GarageBand, BandLab). **MIDI**: note data you can edit. **Audio**: recorded sound.
+- Steps: **metronome** → scratch → rhythm → harmony → vocals → **mix** (volume, **pan**, **EQ**, **reverb**, compression) → **master** → export.
+- **Clipping**: too loud, distorts; keep peaks below 0 dB.
+- Mic a hand away; quiet, soft room.
+> The voice is buried by guitar. Fix? => Lower the guitar, **EQ** space, or **pan** it.
+~ DAW = software for recording and editing music
+~ MIDI = data that tells instruments what to play
+~ mixing = balancing the tracks
+? Which can you change note by note after playing? | MIDI | Audio only | A CD | A speaker :: It is data.
+? What is clipping? | Distortion from too much level | Cutting hair | A short song | An echo :: Red lights.
+! Pan moves a sound | left or right | up in pitch | faster | louder only :: In the stereo field.
+! Why record with a metronome? | So all tracks line up | To add bass | For reverb | To tune :: Steady tempo.
+! Reverb makes a voice sound as if it is in | a larger space | a phone | the past | a car :: Echoes.
+@g7 Nutrition and fitness | Fuel, strength and a fair view of your body.
+#
+^ I can explain energy balance.
+- **Calorie**: unit of energy. **Carbs 4, protein 4, fat 9** kcal per gram (alcohol 7).
+- Use: **basal metabolism** (about 60–70%), moving, digesting. Teens need more: they are growing (about 1,800–3,000 kcal, varies a lot).
+- **Diets** that cut whole groups or meals are unsafe for growing bodies.
+- Hunger and fullness signals are good guides.
+> 30 g carbs, 10 g protein, 5 g fat => 120 + 40 + 45 = **205 kcal**
+~ calorie = a unit of food energy
+~ basal metabolism = the energy your body uses at rest
+?n A snack has 20 g of carbs, 5 g of protein and 8 g of fat. How many kcal? | 172 | kcal | 0 :: 20 × 4 + 5 × 4 + 8 × 9 = 172
+? Most energy is used for | keeping the body alive at rest | running | chewing | thinking about food :: Basal metabolism.
+!n How many kcal come from 12 g of fat? | 108 | kcal | 0 :: 12 × 9 = 108
+! Why should teens not follow strict diets? | They are growing | Food is cheap | They sleep more | Diets are long :: Bones, brain, muscles.
+! Which gives the most energy per gram? | Fat | Protein | Carbohydrate | Water :: 9 kcal.
+#
+^ I can choose macronutrients well.
+- **Carbs**: pick whole grains, beans, fruit (**fiber**). **Protein**: muscles; **complete** (meat, eggs, soy) or combined (rice + beans). **Fats**: **unsaturated** (nuts, fish, olive oil) over **saturated**; avoid **trans**.
+- **Micronutrients**: **iron** (blood), **calcium + vitamin D** (bones), vitamin C.
+- **Water**. Limit sports and energy drinks.
+- Read labels: **serving size**, added sugar, sodium. 5% daily value is low; 20% high.
+> Label: 2 servings, 150 kcal each; you eat all. => **300 kcal**
+~ fiber = plant material that aids digestion
+~ complete protein = one with all essential amino acids
+? Which is an unsaturated fat? | Olive oil | Butter | Lard | Trans fat :: Liquid at room temperature.
+?n A bag has 3 servings with 9 g of sugar each. How many grams in the bag? | 27 | g | 0 :: 3 × 9 = 27
+! Iron helps blood carry | oxygen | sugar | calcium | water :: Hemoglobin.
+! Rice and beans together give | complete protein | trans fat | no fiber | vitamin D :: Amino acids fill in.
+! 25% daily value of sodium per serving is | high | low | zero | perfect :: 20% or more.
+#
+^ I can plan training.
+- **Five parts**: cardio endurance, muscular strength, muscular endurance, flexibility, body composition.
+- **FITT**: **F**requency, **I**ntensity, **T**ime, **T**ype. **Overload**, **progression** (a little more), **specificity**, **reversibility**, **rest**.
+- **60 min** a day; muscle and bone work 3 days a week.
+- **Max heart rate** ≈ 220 − age; target 60–85%.
+- Injury: rest, ice, compress, raise; pain that lasts → doctor.
+> Age 13: max => 220 − 13 = **207**
+~ overload = working harder than usual to improve
+~ FITT = frequency, intensity, time, type
+?n What is the estimated maximum heart rate at age 12? | 208 | beats/min | 0 :: 220 − 12 = 208
+? Running 3 days instead of 2 changes | frequency | intensity | time | type :: How often.
+!n Max heart rate is 200. What is 70% of it? | 140 | beats/min | 0 :: 200 × 0.7 = 140
+! Reversibility means | you lose fitness if you stop | run backward | rest daily | lift slowly :: Use it or lose it.
+! Which trains flexibility? | Stretching | Sprinting | Push-ups | Cycling :: Range of motion.
+#
+^ I can keep a healthy body image.
+- Bodies come in many sizes; puberty changes shape; **BMI** is a rough screen, not a verdict.
+- Media use **filters, poses, edits**. Unfollow what hurts.
+- **Eating disorders** are serious illnesses: **anorexia** (too little), **bulimia** (binge and purge), **binge eating**. Any gender. Signs: hiding food, skipping meals, constant weight talk, over-exercise.
+- Get help: parent, nurse, doctor. Talk about **what bodies can do**, not looks.
+> Friend: *I can't eat until I earn it.* => Say you **care**, and **tell a trusted adult**.
+~ body image = how you see and feel about your body
+~ eating disorder = an illness with harmful eating behavior
+? Who can have an eating disorder? | Anyone | Only girls | Only models | Only adults :: All genders and sizes.
+? Which comment is most helpful? | You played with so much energy. | You look thinner! | Did you gain weight? | I wish I had your legs. :: Not about looks.
+! A warning sign is | always leaving after meals to be alone | eating lunch | liking salad | playing tennis :: Hiding purging.
+! BMI is limited because it | cannot tell muscle from fat | needs blood | is secret | is for animals :: Rough only.
+! What should you do first if worried about a friend? | Tell a trusted adult | Watch them | Post about it | Diet with them :: Early help works best.
+@g7 Reproductive health | Clear facts about bodies, babies and respect.
+#
+^ I can name reproductive anatomy.
+- **Male**: **testicles** (make sperm and testosterone) in the **scrotum**; **epididymis** (store), **vas deferens**, **prostate** (fluid), **urethra**, **penis**.
+- **Female**: **ovaries** (eggs, estrogen), **fallopian tubes**, **uterus**, **cervix**, **vagina**; outside: **vulva**.
+- Using correct names helps you talk to a doctor and stay safe.
+- Bodies vary, and that is normal.
+> Path of an egg => **Ovary → fallopian tube → uterus**
+~ ovary = the organ that holds and releases eggs
+~ testicle = the organ that makes sperm
+~ uterus = the organ where a baby grows
+? Where are sperm made? | Testicles | Prostate | Bladder | Penis :: Millions a day.
+? Which organ holds a growing baby? | Uterus | Ovary | Stomach | Vagina :: The womb.
+! The egg travels through the | fallopian tube | urethra | vas deferens | cervix first :: From ovary to uterus.
+! Why use correct names? | To speak clearly about health | To be rude | To confuse | For jokes :: Doctors need to know.
+! The lower opening of the uterus is the | cervix | ovary | vulva | scrotum :: It leads to the vagina.
+#
+^ I can explain the menstrual cycle.
+- About **28 days** (21–45 in teens). Day 1 = first day of the **period** (3–7 days).
+- **Ovulation**: an egg is released, about 14 days **before** the next period.
+- The lining thickens; if no pregnancy, it sheds.
+- **Cramps** and mood changes are common (**PMS**): heat, exercise, pain medicine with an adult's OK. See a doctor if pain stops you, bleeding soaks a pad each hour, or none by **15**.
+- Products: pads, tampons (change in 4–8 hours; **toxic shock** is rare but serious), cups.
+> Cycle 30 days. Ovulation? => About day **16**
+~ ovulation = the release of an egg from an ovary
+~ menstrual cycle = the monthly changes that prepare for pregnancy
+? Day 1 of the cycle is | the first day of the period | ovulation | the last day of the period | any Monday :: Counting starts there.
+?n A cycle is 32 days. About which day is ovulation, 14 days before the next period? | 18 | day | 0 :: 32 − 14 = 18
+! What sheds during a period? | The lining of the uterus | The ovary | Skin | An egg only :: It was not needed.
+! Is it normal for a teen's cycle to be uneven at first? | Yes | No | Only at 18 | Only in twins :: It settles in time.
+! Which needs a doctor? | Soaking a pad every hour | Mild cramps | A 5-day period | Feeling tired once :: Heavy bleeding.
+#
+^ I can explain how pregnancy begins.
+- During **sexual intercourse**, sperm enter the vagina; one may join an egg in the fallopian tube: **fertilization** → **zygote** → **embryo** (to week 8) → **fetus**. About **40 weeks** from the last period.
+- **Placenta** and **umbilical cord** bring oxygen and food.
+- **Abstinence** (not having sex) is the only 100% sure way to prevent pregnancy and **STIs**. Other methods: condoms (also lower STI risk), pills, implants; ask a doctor.
+- STIs may show **no signs**; tests and treatment exist. **HPV vaccine** at 11–12 prevents cancers.
+> Can pregnancy happen the first time? => **Yes**
+~ fertilization = the joining of sperm and egg
+~ placenta = the organ that feeds a fetus
+~ STI = an infection passed by sexual contact
+? Where does fertilization usually happen? | Fallopian tube | Uterus | Ovary | Vagina :: Then it moves to the uterus.
+? What carries oxygen to a fetus? | Umbilical cord and placenta | Its lungs | The stomach | The cervix :: From the mother's blood.
+! Which prevents pregnancy 100%? | Abstinence | Condoms | Luck | Pills :: Others can fail.
+! How can you tell if someone has an STI? | A medical test | By looking | By asking once | By age :: Often no signs.
+! The HPV vaccine helps prevent | some cancers | pregnancy | colds | acne :: Cervical and others.
+#
+^ I can explain consent and respect.
+- **Consent**: a clear, free, **sober**, reversible **yes**. Silence is not yes. You can change your mind at any time. Laws set an **age of consent**; children cannot consent to sex with adults.
+- Applies to hugs, photos, everything.
+- **Pressure, threats, guilt** cancel consent.
+- **Sexual harassment and abuse** are never the victim's fault. Tell; in the U.S. RAINN **1-800-656-4673**.
+- Respect everyone, whatever their gender or whom they like.
+> *They didn't say no.* Is that consent? => **No.** Only a clear yes is.
+~ consent = free and clear agreement
+~ harassment = unwanted comments, touching or messages
+? Which is consent? | A clear, free yes | Silence | Yes after begging | Yes last week :: Now and freely.
+? May someone change their mind? | Yes, at any time | No | Only once | Only in writing :: It stops there.
+! *If you loved me, you would* is | pressure | consent | respect | a boundary :: Guilt.
+! A friend asks for a private photo. | Say no; for minors it is illegal | Send it | Trade | Edit one :: Tell an adult.
+! Someone was abused last year. Can they still tell? | Yes, it is never too late | No | Only police | Only with proof :: And not their fault.
+@g7 Python basics | Write real programs with a few simple parts.
+#
+^ I can use variables and types.
+- `name = "Ada"` (**str**), `age = 13` (**int**), `height = 1.6` (**float**), `is_on = True` (**bool**).
+- **Operators**: + − * / ; **//** whole division; **%** remainder; two stars for power.
+- `age += 1` adds one. **Names**: letters, digits, underscore; no spaces; not starting with a digit.
+- Convert: `int("5")`, `str(5)`, `float("2.5")`. `type(x)` tells the type.
+> `17 // 5` and `17 % 5`? => **3** and **2**
+~ integer (int) = a whole number type
+~ modulo (%) = the remainder after division
+?n What is 23 % 4 in Python? | 3 |  | 0 :: 23 − 4 × 5 = 3
+? Which name is allowed? | `total_2` | 2total | my total | class :: No space or leading digit; *class* is reserved.
+!n `x = 5; x += 3; x = x * 2.` What is x? | 16 |  | 0 :: (5 + 3) × 2 = 16
+! `type(3.0)` is | float | int | str | bool :: It has a point.
+! How do you test if n is even? | n % 2 == 0 | n / 2 | n // 2 == 0 | n = 2 :: No remainder.
+#
+^ I can use input and output.
+- `print("Hi", name)` adds a space. **f-string**: `print(f"You are {age}")`.
+- `input("Name? ")` always gives a **string**. `age = int(input("Age? "))`.
+- `"5" + 3` → **TypeError**. `"ab" * 3` → `ababab`.
+- `len("cat")` 3; `name.upper()`; `name[0]`.
+- Comments: `# like this`.
+> a = input() gets 4; print(a + a)? => **44** (text)
+~ f-string = a string with values placed in braces
+~ comment = a note the computer skips
+? What type does input() return? | str | int | float | bool :: Always text.
+? `print("ha" * 3)` shows | hahaha | ha3 | ha ha ha | an error :: Repeats.
+! `"7" + 2` gives | a TypeError | 9 | 72 | 7 :: Mixed types.
+! Which prints `Age: 13` when a = 13? | print(f"Age: {a}") | print("Age: a") | print(Age: a) | print("Age: {a}") :: Needs the f.
+!n What is len("Python")? | 6 |  | 0 :: 5 + 1 = 6
+#
+^ I can use if statements.
+- `if score >= 90:` … `elif score >= 80:` … `else:` … Checks from the **top**; stops at the first true one.
+- **==, !=, <, >, <=, >=**; **and, or, not**.
+- **Indent** the block (4 spaces); end the line with a **colon**.
+- Order matters: put the strictest test first.
+> score = 85 → => skips 90, matches **80** branch only
+~ condition = an expression that is True or False
+~ elif = else if
+? What does != mean? | Not equal | Equal | Store | Less :: Opposite of ==.
+? `x = 7; if x > 5 and x < 10` is | True | False | an error | 7 :: Both hold.
+! `if x > 0: A; elif x > 10: B.` With x = 20, which runs? | A | B | both | neither :: First true wins.
+! `not (3 > 5)` is | True | False | 3 | an error :: 3 > 5 is False.
+! What error comes from `if x = 5:`? | SyntaxError | TypeError | no error | NameError :: Needs ==.
+#
+^ I can use loops.
+- `for i in range(5):` 0–4. `range(2, 6)`: 2, 3, 4, 5. `range(0, 10, 2)`: 0, 2, 4, 6, 8.
+- `while guess != secret:` repeat until; make sure something **changes** or it never ends.
+- **Accumulator**: `total = 0` before; `total += x` inside.
+- `break` leaves; `continue` skips to the next.
+- **Nested** loops multiply.
+> Sum of 1 to 4: total = 0; for i in range(1, 5): total += i => **10**
+~ accumulator = a variable that builds up a result
+~ infinite loop = a loop that never ends
+?n How many times does `for i in range(3, 9)` run? | 6 | times | 0 :: 9 − 3 = 6
+?n `t = 1; for i in range(4): t = t * 2.` What is t? | 16 |  | 0 :: 1 × 2 × 2 × 2 × 2 = 16
+!n A loop of 5 has a loop of 3 inside. How many times does the inside run? | 15 | times | 0 :: 5 × 3 = 15
+! `while True:` with no break | never ends | runs once | is an error | runs twice :: Infinite.
+!n What is the last value in range(1, 20, 5)? | 16 |  | 0 :: 1 + 5 × 3 = 16
+@g7 Web pages | Give content structure, then style.
+#
+^ I can write HTML.
+- **HTML** gives **structure** with **tags**: `<p>Hello</p>`. **Element** = open tag + content + close tag.
+- Page: `<!DOCTYPE html>, <html>, <head>` (title, links; not seen), `<body>` (seen).
+- **h1–h6** headings, **p**, **ul/ol/li** lists, **strong**, **em**, **div**, **section, nav, main, footer**.
+- **Attributes** give details: `<p class="note">`. **Nest** properly: close the inner one first.
+> A bulleted list of two items? => `<ul><li>Tea</li><li>Milk</li></ul>`
+~ tag = a label in angle brackets, such as <p>
+~ attribute = extra information inside an opening tag
+? Which is the largest heading? | h1 | h6 | head | title :: h1 is the main one.
+? What goes in the body? | What visitors see | Only styles | The page title | The server :: Visible content.
+! A numbered list uses | ol | ul | li only | nl :: Ordered list.
+! Which is nested right? | <p><em>Hi</em></p> | <p><em>Hi</p></em> | <em><p>Hi</em></p> | <p>Hi<em></p> :: Inner closes first.
+! HTML controls a page's | structure | color | database | speed :: CSS is for looks.
+#
+^ I can style with CSS.
+- Rule: `selector { property: value; }`: `p { color: navy; font-size: 18px; }`.
+- Selectors: `p` (element), `.note` (**class**, many), `#top` (**id**, one).
+- **Box model**: content → **padding** → **border** → **margin**.
+- **Cascade**: more specific wins; later wins ties. External file: `<link rel="stylesheet" href="style.css">`.
+- **Flexbox** for rows; **media queries** for small screens.
+> Make all `.warn` red. => `.warn { color: red; }`
+~ CSS = the language that styles web pages
+~ padding = space inside the border
+~ margin = space outside the border
+? Which selects class="card"? | .card | #card | card | *card :: Dot for class.
+? Space between text and its border is | padding | margin | color | width :: Inside.
+! Which wins on `<p id="a" class="b">`: p, .b or #a? | #a | .b | p | none :: Most specific.
+!n Content is 200px wide, with 10px padding and 2px border on each side. What is the total width in px? | 224 | px | 0 :: 200 + 2 × 10 + 2 × 2 = 224
+! Why keep CSS in its own file? | One change updates every page | It is longer | It is required by law | To hide text :: Reuse.
+#
+^ I can add links and images.
+- `<a href="https://nasa.gov">NASA</a>`. **Relative**: `about.html`; **absolute**: full URL.
+- `<img src="cat.jpg" alt="Gray cat asleep on a book">`: no closing tag.
+- Paths: `images/cat.jpg`; `../` goes up a folder.
+- Link text should make sense alone: not *click here*. **Compress** images; use ones you may use.
+> The image does not show. Check? => **File name, folder, spelling, capital letters**
+~ href = the address a link goes to
+~ alt text = words that describe an image
+? Which attribute holds an image's file? | src | href | alt | link :: Source.
+? Which is the best link text? | See the lunch menu | Click here | Link | More :: Clear on its own.
+! `../photo.png` looks | one folder up | in the same folder | on another site | nowhere :: Two dots.
+! Which is an absolute link? | https://example.com/a.html | a.html | images/a.png | #top :: Full address.
+! What shows if the image cannot load? | The alt text | The src | The CSS | An ad :: And screen readers read it.
+#
+^ I can make a page accessible.
+- For people who are blind, deaf, have low vision, or use only a **keyboard**.
+- **Alt text**, headings in order, **contrast** at least **4.5 : 1**, **captions**, **labels** on form fields, do not use **color alone**, visible focus, `<button>` for buttons.
+- **Semantic HTML** helps **screen readers**.
+- Good for all: captions in noisy places, contrast in the sun.
+> A form marks errors only in red. Fix? => Add **words or an icon** too.
+~ accessibility = making things work for everyone
+~ screen reader = software that reads a page aloud
+? Who needs captions? | Deaf people and anyone in a noisy place | Only children | No one | Only coders :: Helps many.
+? Why use headings in order? | Screen readers use them to move around | They look big | For color | They load faster :: An outline.
+! What is the least contrast ratio for normal text? | 4.5 to 1 | 1 to 1 | 2 to 1 | 21 to 1 :: The common guideline.
+! What alt text suits a purely decorative line? | Empty: alt="" | "line picture image" | the file name | none of the attribute :: Then it is skipped.
+! How do you test for keyboard use? | Move through with the Tab key | Shout at it | Use a mouse | Print it :: Every control reachable.
+@g7 Hardware and networks | What is inside the box and how boxes talk.
+#
+^ I can explain CPU and memory.
+- **CPU**: runs instructions: **fetch → decode → execute**. Speed in **GHz** (billions of cycles a second); more **cores** = more at once.
+- **RAM**: fast, **volatile** (lost when off). **Storage**: SSD/HDD, permanent. **Cache**: tiny, fastest, in the CPU. **GPU**: graphics, many small jobs.
+- **Motherboard** joins all. **OS** (Windows, macOS, Linux, Android) manages hardware.
+- Slow with many tabs? Likely low RAM.
+> 3 GHz = how many cycles a second? => **3 billion**
+~ CPU = the part that carries out instructions
+~ volatile = lost when power goes off
+~ operating system = software that manages the computer
+? Which keeps files when the power is off? | SSD | RAM | Cache | CPU :: Storage.
+? The CPU's cycle is | fetch, decode, execute | print, save, close | copy, paste, cut | load, sleep, stop :: Over and over.
+! Order from fastest to slowest. | Cache, RAM, SSD | SSD, RAM, cache | RAM, SSD, cache | RAM, cache, SSD :: Nearer the CPU is faster.
+! What does a GPU do best? | Many simple jobs at once | Store photos | Connect to Wi-Fi | Type :: Graphics.
+! The operating system | manages hardware and programs | is a web page | is a chip | is a cable :: Between them.
+#
+^ I can describe networks.
+- **LAN** (a building), **WAN** (wide; the internet is the largest). **Client** asks, **server** gives.
+- **Switch** joins devices in a LAN; **router** joins networks; **modem** joins your home to the provider; **access point** gives Wi-Fi.
+- **Bandwidth**: how much per second (Mbps). **Latency**: delay (ms).
+- **Topology**: star, bus, ring, **mesh**.
+- **Wired** is faster and steadier; wireless is handy.
+> Download 100 megabytes at 80 Mbps. => 100 × 8 ÷ 80 = **10 s**
+~ bandwidth = how much data can move each second
+~ latency = the delay before data arrives
+~ server = a computer that provides things to others
+? What links your home network to others? | Router | Keyboard | Monitor | Switch only :: Between networks.
+?n How many seconds does a 50-megabyte file take at 40 megabits per second? | 10 | s | 0 :: 50 × 8 ÷ 40 = 10
+! Video calls feel laggy when there is high | latency | storage | contrast | RAM :: Delay.
+! In a star network, if the center fails, | all lose connection | nothing changes | one device fails | it is faster :: All depend on it.
+! Your browser is a | client | server | router | modem :: It requests pages.
+#
+^ I can explain how the internet works.
+- **IP address**: IPv4 (*192.0.2.1*) or IPv6. **DNS**: name → address. **Packets**: header (from, to, number) + data.
+- **TCP**: reliable, checks and resends. **UDP**: fast, no check (games, calls). **HTTP/HTTPS**: web; **S** = encrypted.
+- Load a page: type URL → DNS → request → packets → browser draws.
+- **Fault tolerant**: many paths. No one owns it all.
+> Why does losing one cable not stop the internet? => Packets take **another route**.
+~ protocol = a set of rules for communication
+~ DNS = the system that turns names into IP addresses
+~ encryption = scrambling data so only the right reader can use it
+? What does the S in HTTPS tell you? | The link is encrypted | The site is honest | It is fast | It is a school :: Not that it is trustworthy.
+? Which checks that all packets arrive? | TCP | UDP | DNS | HTML :: Resends lost ones.
+! What does DNS do? | Finds the address for a name | Encrypts | Draws the page | Stores photos :: Lookup.
+! Which suits a live game? | UDP | TCP for each move | Mail | Printing :: Speed over perfection.
+! Why is each packet numbered? | To put them back in order | For price | For luck | To hide them :: They may arrive mixed.
+#
+^ I can explain security.
+- **CIA**: **C**onfidentiality, **I**ntegrity, **A**vailability.
+- **Malware**: **virus** (attaches to files), **worm** (spreads alone), **trojan** (disguised), **ransomware** (locks files), **spyware**. **Phishing** tricks people.
+- Defend: **updates**, **strong passwords + 2FA**, **firewall**, backups, no unknown links or USB drives.
+- **Caesar cipher**: shift letters. Modern: **public key**.
+- Public Wi-Fi: avoid banking or use a **VPN**.
+> Decode KHOOR with shift 3 back. => **HELLO**
+~ malware = harmful software
+~ firewall = a filter that blocks unwanted traffic
+~ ransomware = malware that locks files and demands money
+? What spreads on its own through networks? | Worm | Trojan | Firewall | Cookie :: No click needed.
+? Best defense against ransomware loss? | Backups kept separate | Paying | A new mouse | Dark mode :: Restore the files.
+! Encode CAT with a shift of 1. | DBU | BZS | CAT | DAT :: C→D, A→B, T→U.
+! Why install updates? | They fix security holes | They slow you | For new colors | To use space :: Attackers know the old holes.
+! *Integrity* means data is | not changed wrongly | secret | reachable | large :: The I in CIA.
+@g7 Spanish: everyday life | Talk about what you do, eat, go to and plan.
+#
+^ I can use regular present-tense verbs.
+- **-ar** (hablar): *hablo, hablas, habla, hablamos, habláis, hablan*. **-er** (comer): *como, comes, come, comemos, coméis, comen*. **-ir** (vivir): *vivo, vives, vive, vivimos, vivís, viven*.
+- Drop the subject: *Hablo* = I speak. **No**: put before the verb: *No como carne.*
+- Questions: *¿Vives aquí?* *¿Qué, quién, dónde, cuándo, por qué, cómo?*
+- Irregular *yo*: *hago, pongo, salgo, tengo, voy, sé, veo*.
+> *We eat at two.* => ***Comemos a las dos.***
+~ infinitive = the basic form ending in -ar, -er or -ir
+~ conjugate = change a verb to match its subject
+? *Ellos ___ en Lima.* (vivir) | viven | vivimos | vive | vivan :: They live.
+? *Tú ___ mucho.* (comer) | comes | comas | come | como :: -er, tú.
+! *Nosotros ___ inglés.* (hablar) | hablamos | hablemos | hablan | habláis :: -amos.
+! *No ___ la tele.* (yo, ver) | veo | ves | vo | vio :: Irregular yo.
+! *¿___ estudias? En casa.* | Dónde | Cuándo | Quién | Por qué :: At home answers where.
+#
+^ I can talk about food and places.
+- **Food**: *el pan, el arroz, el pollo, la carne, el pescado, la manzana, las verduras, el agua, la leche, el jugo*. Meals: *el desayuno, el almuerzo, la cena*.
+- *Me gusta la sopa. Me gust**an** las uvas.* (plural thing)
+- **Order**: *Quisiera … / Para mí … / La cuenta, por favor.* *¿Cuánto cuesta?*
+- **Places**: *la escuela, la tienda, el mercado, el parque, la biblioteca, el cine*. *Está cerca de / lejos de / al lado de*. *a la derecha, a la izquierda*.
+> *I like apples.* => ***Me gustan las manzanas.***
+~ desayuno = breakfast
+~ la cuenta = the bill
+~ biblioteca = library
+? *Me ___ los tacos.* | gustan | gusta | gusto | gustas :: Tacos is plural.
+? *El almuerzo* is | lunch | breakfast | dinner | a snack :: Midday.
+! To ask the price, say | ¿Cuánto cuesta? | ¿Dónde está? | ¿Qué hora es? | ¿Quién es? :: How much.
+! *La biblioteca está al lado del parque.* The library is | next to the park | far from the park | in the park | behind the school :: al lado de.
+! *a la izquierda* means | on the left | on the right | straight | near :: derecha is right.
+#
+^ I can use ir to talk about plans.
+- **ir**: *voy, vas, va, vamos, vais, van*. *Voy al cine* (a + el = **al**); *a la escuela*.
+- **Near future**: **ir + a + infinitive**: *Voy a estudiar mañana.*
+- *querer* (*quiero, quieres*), *poder* (*puedo*), *tener que* + infinitive (have to).
+- *hoy, mañana, el sábado, este fin de semana, la próxima semana*.
+> *She is going to cook tonight.* => ***Ella va a cocinar esta noche.***
+~ ir = to go
+~ mañana = tomorrow
+~ tener que = to have to
+? *Nosotros ___ a la playa.* | vamos | van | voy | va :: We go.
+? *I'm going to read* is | Voy a leer | Voy leer | Voy a leo | Leo a voy :: ir + a + infinitive.
+! *Vamos ___ parque.* | al | a el | a la | del :: a + el.
+! *Tengo que trabajar* means | I have to work | I like to work | I worked | I have work clothes :: Must.
+! *¿Quieres ir al cine?* is an | invitation | order | apology | address :: Do you want to go?
+#
+^ I can make words agree.
+- Nouns: most **-o** masculine, **-a** feminine; exceptions: *el día, el mapa, el problema, la mano, la foto*. **-ción, -dad** feminine.
+- Adjectives: *alto/alta/altos/altas*; *grande(s)*, *azul(es)* no gender change.
+- Plural: vowel + s, consonant + es, z → ces (*lápiz, lápices*).
+- *este, esta, estos, estas* (this); *ese* (that). *buen amigo, mal día, gran hombre*.
+> *the red hands* => ***las manos rojas***
+~ agreement = when words match in gender and number
+? *___ problema es grande.* | El | La | Los | Una :: Masculine exception.
+? Plural of *luz*? | luces | luzes | luzs | luz :: z → c.
+! *Las chicas son ___.* | altas | altos | alta | alto :: Feminine plural.
+! *___ ciudad es bonita.* (this) | Esta | Este | Estos | Eso :: -dad is feminine.
+! *Tengo dos lápices ___.* | azules | azul | azulas | azulos :: Plural, no gender.
+@g7 French: everyday life | Talk about what you do, eat, go to and plan.
+#
+^ I can use regular present-tense verbs.
+- **-er** (parler): *parle, parles, parle, parlons, parlez, parlent*. **-ir** (finir): *finis, finis, finit, finissons, finissez, finissent*. **-re** (attendre): *attends, attends, attend, attendons, attendez, attendent*.
+- *on* = we/people, takes the *il* form.
+- Question: *Tu parles ? / Est-ce que tu parles ? / Parles-tu ?* Negative: *ne … pas, ne … jamais, ne … rien*.
+- Irregular: *faire*: *fais, fais, fait, faisons, faites, font*. *manger → nous mangeons*.
+> *We finish at noon.* => ***Nous finissons à midi.***
+~ infinitif = the basic form ending in -er, -ir or -re
+? *Vous ___ le bus.* (attendre) | attendez | attendent | attendons | attends :: vous → -ez.
+? *Ils ___ les devoirs.* (finir) | finissent | finit | finissons | finisses :: -issent.
+! *On ___ français.* (parler) | parle | parlons | parlent | parles :: Like il.
+! *I never eat meat* is | Je ne mange jamais de viande | Je mange ne jamais viande | Je mange pas jamais | Jamais ne mange je :: ne … jamais.
+! *Qu'est-ce que tu ___ ?* (faire) | fais | fait | faites | faire :: What are you doing?
+#
+^ I can talk about food and places.
+- **Food**: *le pain, le fromage, le poulet, le poisson, la viande, la pomme, les légumes, l'eau, le lait*. Meals: *le petit déjeuner, le déjeuner, le dîner*.
+- **Partitive** (some): *du pain, de la viande, de l'eau, des pommes*. After *pas*: **de**: *pas de lait*.
+- *J'aime le fromage* (in general, le/la/les). *Je voudrais … L'addition, s'il vous plaît. C'est combien ?*
+- **Places**: *la boulangerie, le marché, la gare, l'école, la bibliothèque*. *près de, loin de, à côté de; à gauche, à droite, tout droit*.
+> *I drink some water, not milk.* => ***Je bois de l'eau, pas de lait.***
+~ boulangerie = bakery
+~ l'addition = the bill
+~ gare = train station
+? *Je mange ___ pain.* | du | de la | des | de :: Masculine, some.
+? *Il n'y a pas ___ fromage.* | de | du | le | des :: After pas.
+! *J'aime ___ chocolat.* | le | du | de | un peu :: In general.
+! *À gauche* means | on the left | on the right | straight on | far :: droite is right.
+! To pay in a café, ask for | l'addition | la gare | le marché | la clé :: The bill.
+#
+^ I can use aller to talk about plans.
+- **aller**: *vais, vas, va, allons, allez, vont*. *à + le = **au**, à + les = **aux***: *au cinéma, à la plage, à l'école, aux magasins*.
+- **Near future**: **aller + infinitive**: *Je vais étudier demain.* Negative: *Je **ne** vais **pas** étudier.*
+- *vouloir* (*je veux*), *pouvoir* (*je peux*), *devoir* (*je dois*).
+- *aujourd'hui, demain, ce soir, ce week-end, la semaine prochaine*.
+> *She is going to cook tonight.* => ***Elle va cuisiner ce soir.***
+~ aller = to go
+~ demain = tomorrow
+~ devoir = must, to have to
+? *Nous ___ à la plage.* | allons | allez | vont | vais :: We go.
+? *Je vais ___ cinéma.* | au | à le | à la | aux :: à + le.
+! *They are going to eat* is | Ils vont manger | Ils vont mangent | Ils mangent aller | Ils va manger :: aller + infinitive.
+! Make negative: *Tu vas partir.* | Tu ne vas pas partir. | Tu vas ne partir pas. | Ne tu vas partir. | Tu vas partir ne pas. :: Around vas.
+! *Je dois travailler* means | I must work | I want to work | I can work | I worked :: devoir.
+#
+^ I can make words agree.
+- Feminine: add **-e**: *grand/grande*; **-eux → -euse** (*heureux/heureuse*); **-f → -ve** (*actif/active*); *blanc/blanche, beau/belle, vieux/vieille, nouveau/nouvelle*.
+- Plural: **-s**; **-eau → -eaux**; **-al → -aux** (*cheval/chevaux*).
+- Before a masculine vowel: *bel, vieil, nouvel*: *un bel arbre*.
+- *ce, cet, cette, ces* (this/these).
+- Clues: **-tion, -té, -ette** feminine; **-age, -ment, -eau** masculine.
+> *three beautiful white houses* => ***trois belles maisons blanches***
+~ accord = agreement in gender and number
+? Feminine of *heureux*? | heureuse | heureuxe | heureue | heureuxse :: -eux → -euse.
+? Plural of *journal*? | journaux | journals | journales | journaus :: -al → -aux.
+! *___ arbre est vieux.* (this) | Cet | Ce | Cette | Ces :: Masculine before a vowel.
+! *une voiture ___* (new, before the noun: une ___ voiture) | nouvelle | nouveau | nouvel | nouveaux :: Feminine.
+! *La nation* is feminine because of | -tion | -a | la nuit | its size :: A sure clue.

@@ -1,0 +1,647 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "plate-tectonics",
+ "title": "Plate tectonics and hazards",
+ "subject": "Earth science",
+ "grade": "high",
+ "level": "grade-9",
+ "scene": "globe-plates",
+ "summary": "Read Earth's moving plates to explain mountains, earthquakes and volcanoes.",
+ "standards": [
+  "NGSS HS-ESS1-5",
+  "HS-ESS2-1",
+  "HS-ESS2-3",
+  "HS-ESS3-1"
+ ],
+ "chapters": [
+  {
+   "id": "inside-earth",
+   "title": "Inside Earth",
+   "goal": "I can describe Earth's layers and how we know about them.",
+   "activity": {
+    "text": "Earth is cut open. No one has drilled past about 12 km, so how could we know what is down there?",
+    "camera": "cut",
+    "set": {
+     "section": 0.95,
+     "layers": {
+      "plates": true
+     },
+     "params": {
+      "age": 0
+     }
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the layer that is liquid metal.",
+     "accept": [
+      "outerCore"
+     ],
+     "wrong": {
+      "mantle": "The mantle is solid rock that flows very slowly.",
+      "innerCore": "The inner core is solid because the pressure is so high."
+     },
+     "hints": [
+      "S waves cannot pass through it.",
+      "It is between the mantle and the center."
+     ],
+     "success": "Its flow makes the magnetic field."
+    }
+   },
+   "notes": [
+    "By **composition**: crust, mantle, core. **Continental crust** is thick (30–70 km), granitic and less dense (2.7 g/cm³). **Oceanic crust** is thin (about 7 km), basaltic and denser (3.0).",
+    "By **behavior**: rigid **lithosphere** (crust and uppermost mantle), weak **asthenosphere**, lower mantle, **liquid outer core**, **solid inner core**.",
+    "Evidence is from **seismic waves**. **P waves** pass through solids and liquids; **S waves** only through solids. The S-wave shadow zone shows the outer core is liquid.",
+    "Internal heat comes from **radioactive decay** and heat left from Earth's formation."
+   ],
+   "example": {
+    "q": "S waves from an earthquake are not detected on the far side of Earth. What does that show?",
+    "a": "Something in between stops them. S waves can't cross a **liquid**, so the outer core must be liquid."
+   },
+   "words": [
+    [
+     "lithosphere",
+     "the rigid outer shell broken into plates"
+    ],
+    [
+     "asthenosphere",
+     "the weak, slowly flowing layer beneath the lithosphere"
+    ],
+    [
+     "seismic wave",
+     "a wave of energy from an earthquake"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which layer is liquid?",
+     "options": [
+      "Outer core",
+      "Mantle",
+      "Inner core",
+      "Lithosphere"
+     ],
+     "why": "Iron and nickel, moving."
+    },
+    {
+     "q": "Which crust is denser?",
+     "options": [
+      "Oceanic",
+      "Continental",
+      "They are equal",
+      "It depends on the season"
+     ],
+     "why": "Basalt is denser than granite, so it sinks at trenches."
+    }
+   ],
+   "test": [
+    {
+     "q": "Tectonic plates are pieces of…",
+     "options": [
+      "lithosphere",
+      "crust only",
+      "asthenosphere",
+      "outer core"
+     ],
+     "why": "Crust plus the rigid upper mantle."
+    },
+    {
+     "q": "Why is the inner core solid even though it is hotter than the outer core?",
+     "options": [
+      "Pressure is greater",
+      "It is made of rock",
+      "It has no heat",
+      "It is ice"
+     ],
+     "why": "Pressure raises the melting point."
+    },
+    {
+     "q": "Which wave cannot travel through liquid?",
+     "options": [
+      "S wave",
+      "P wave",
+      "Sound wave",
+      "Both P and S"
+     ],
+     "why": "Liquids do not resist sideways shaking."
+    }
+   ]
+  },
+  {
+   "id": "evidence-for-moving-plates",
+   "title": "Evidence for moving plates",
+   "goal": "I can give evidence for continental drift and sea-floor spreading.",
+   "activity": {
+    "text": "Look at South America and Africa. Then use the two sliders to see how much sea floor could form.",
+    "camera": "atlantic",
+    "set": {
+     "section": 0,
+     "layers": {
+      "plates": true
+     },
+     "params": {
+      "age": 0,
+      "rate": 2.5
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "The Atlantic near here is about 4,500 km wide. At 2.5 cm a year, how long did it take to open?",
+     "goal": {
+      "all": [
+       {
+        "measure": "spread",
+        "op": "between",
+        "value": [
+         4450.0,
+         4550.0
+        ]
+       },
+       {
+        "param": "rate",
+        "op": "==",
+        "value": 2.5
+       }
+      ]
+     },
+     "watch": "spread",
+     "hold": 0.6,
+     "hints": [
+      "Keep the rate at 2.5.",
+      "Raise the time until the new floor is 4,500 km."
+     ],
+     "success": "About 180 million years, which matches the oldest Atlantic rocks."
+    }
+   },
+   "notes": [
+    "**Wegener** (1912) proposed **continental drift** from Pangaea. Evidence: the fit of coastlines, matching **fossils** (Mesosaurus, Glossopteris), matching rocks and mountains, and glacial marks in warm places. He had no convincing mechanism.",
+    "**Hess** proposed **sea-floor spreading** in the 1960s.",
+    "**Magnetic stripes** are symmetrical on both sides of ridges, because rock records Earth's field reversals as it cools.",
+    "Sea floor is **youngest at ridges** and gets older away from them. No ocean floor is much older than 200 million years.",
+    "**GPS** now measures plates moving about 1–10 cm a year."
+   ],
+   "example": {
+    "q": "Rock 300 km from a ridge is 12 million years old. How fast has this plate moved, in cm a year?",
+    "a": "300 km = 30,000,000 cm. ÷ 12,000,000 years = **2.5 cm a year**."
+   },
+   "words": [
+    [
+     "Pangaea",
+     "the supercontinent that began to break up about 200 million years ago"
+    ],
+    [
+     "sea-floor spreading",
+     "the making of new ocean crust at mid-ocean ridges"
+    ],
+    [
+     "paleomagnetism",
+     "the record of Earth's magnetic field in rocks"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Where is the youngest ocean floor?",
+     "options": [
+      "At mid-ocean ridges",
+      "At trenches",
+      "Along beaches",
+      "Under continents"
+     ],
+     "why": "New crust forms there."
+    },
+    {
+     "q": "What was the main weakness of Wegener's idea?",
+     "options": [
+      "He could not explain how continents move",
+      "He had no fossils",
+      "The coastlines do not fit",
+      "He denied Pangaea"
+     ],
+     "why": "The mechanism came later."
+    }
+   ],
+   "test": [
+    {
+     "q": "A plate moves 5 cm a year. How many kilometers does it move in 10 million years?",
+     "number": 500.0,
+     "unit": "km",
+     "tolerance": 0.0,
+     "why": "5 × 10,000,000 = 50,000,000 cm = 500 km."
+    },
+    {
+     "q": "What do symmetrical magnetic stripes show?",
+     "options": [
+      "New crust spreads both ways from a ridge",
+      "Earth has no magnetic field",
+      "Continents are sinking",
+      "The core is solid"
+     ],
+     "why": "Each side records the same reversals."
+    },
+    {
+     "q": "Fossils of Mesosaurus, a freshwater reptile, are found in Brazil and southern Africa. This suggests…",
+     "options": [
+      "the continents were once joined",
+      "it swam across the Atlantic",
+      "it evolved twice",
+      "the ocean was fresh"
+     ],
+     "why": "It could not have crossed a salt ocean."
+    }
+   ]
+  },
+  {
+   "id": "plate-boundaries",
+   "title": "Plate boundaries",
+   "goal": "I can match boundary types to landforms and events.",
+   "activity": {
+    "text": "Visit the dots in Iceland, Japan, the Himalaya, the Andes and California. Sort them by how the plates move.",
+    "camera": "asia",
+    "set": {
+     "section": 0,
+     "layers": {
+      "plates": true
+     },
+     "params": {
+      "age": 0
+     }
+    }
+   },
+   "notes": [
+    "**Divergent** (apart): mid-ocean ridges and rift valleys; shallow quakes and gentle basalt eruptions. Mid-Atlantic Ridge, East African Rift.",
+    "**Convergent, ocean–continent**: the ocean plate **subducts**; trench, volcanic mountain range. Andes, Cascades.",
+    "**Convergent, ocean–ocean**: trench and **volcanic island arc**. Japan, Aleutians, Mariana.",
+    "**Convergent, continent–continent**: neither sinks far; high mountains, few volcanoes. Himalaya.",
+    "**Transform** (sliding past): strong shallow quakes, no volcanoes. San Andreas.",
+    "Deep earthquakes happen only in **subduction zones**."
+   ],
+   "example": {
+    "q": "A coast has a deep trench offshore and a line of explosive volcanoes 200 km inland. Which boundary is it?",
+    "a": "**Ocean–continent convergence**. The sinking plate releases water, which lowers the melting point of the mantle and makes magma."
+   },
+   "words": [
+    [
+     "subduction",
+     "the sinking of one plate beneath another"
+    ],
+    [
+     "divergent boundary",
+     "where plates move apart"
+    ],
+    [
+     "convergent boundary",
+     "where plates move together"
+    ],
+    [
+     "transform boundary",
+     "where plates slide past each other"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The Himalaya formed at which kind of boundary?",
+     "options": [
+      "Continent–continent convergent",
+      "Divergent",
+      "Transform",
+      "Ocean–ocean convergent"
+     ],
+     "why": "India pushes into Eurasia."
+    },
+    {
+     "q": "Which boundary has earthquakes but usually no volcanoes?",
+     "options": [
+      "Transform",
+      "Divergent",
+      "Ocean–ocean convergent",
+      "Ocean–continent convergent"
+     ],
+     "why": "No magma is made there."
+    }
+   ],
+   "test": [
+    {
+     "q": "Why does the oceanic plate sink under the continental plate?",
+     "options": [
+      "It is denser",
+      "It is thicker",
+      "It moves faster",
+      "It is hotter"
+     ],
+     "why": "Old oceanic plate is cold and dense."
+    },
+    {
+     "q": "What produces magma above a subducting plate?",
+     "options": [
+      "Water released from the plate lowers the mantle's melting point",
+      "Friction alone",
+      "The core heats it",
+      "Sunlight"
+     ],
+     "why": "This is called flux melting."
+    },
+    {
+     "q": "Where are the deepest earthquakes found?",
+     "options": [
+      "Subduction zones",
+      "Mid-ocean ridges",
+      "Transform faults",
+      "Hotspots"
+     ],
+     "why": "Down to about 700 km, inside sinking plates."
+    }
+   ]
+  },
+  {
+   "id": "what-drives-the-plates",
+   "title": "What drives the plates",
+   "goal": "I can explain the forces that move plates and how hotspots work.",
+   "activity": {
+    "text": "The Pacific Plate is ringed by trenches. Plates with long trenches move fastest. What might be pulling?",
+    "camera": "pacific",
+    "set": {
+     "section": 0.5,
+     "layers": {
+      "plates": true
+     },
+     "params": {
+      "age": 0
+     }
+    }
+   },
+   "notes": [
+    "**Mantle convection**: hot rock rises, cools, spreads and sinks. The mantle is **solid** but flows over long times.",
+    "**Slab pull**: a cold, dense plate sinks and drags the rest. This is probably the **strongest** force.",
+    "**Ridge push**: plates slide away from raised ridges.",
+    "**Hotspots** are plumes that stay nearly still while plates move over them. The **Hawaiian chain** gets older to the northwest.",
+    "Island ages give a plate's **speed and direction**."
+   ],
+   "example": {
+    "q": "Kauai is about 5.1 million years old and 500 km from the active volcano on Hawaii. Estimate the speed of the Pacific Plate.",
+    "a": "500 km = 5 × 10⁷ cm; ÷ 5.1 × 10⁶ years ≈ **9.8 cm a year**, to the northwest."
+   },
+   "words": [
+    [
+     "convection",
+     "heat transfer by rising warm and sinking cool material"
+    ],
+    [
+     "slab pull",
+     "the force from a sinking plate dragging the plate behind it"
+    ],
+    [
+     "hotspot",
+     "a source of magma that stays almost fixed below a moving plate"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which force is thought to contribute most to plate motion?",
+     "options": [
+      "Slab pull",
+      "Tides",
+      "Wind",
+      "Earth's spin"
+     ],
+     "why": "Fast plates have long subducting edges."
+    },
+    {
+     "q": "The Hawaiian Islands formed because of…",
+     "options": [
+      "a hotspot",
+      "a divergent boundary",
+      "a transform fault",
+      "two continents colliding"
+     ],
+     "why": "They are far from any plate edge."
+    }
+   ],
+   "test": [
+    {
+     "q": "Hawaiian islands get older to the northwest. The plate is moving…",
+     "options": [
+      "northwest",
+      "southeast",
+      "northeast",
+      "it is not moving"
+     ],
+     "why": "Older islands have been carried farther."
+    },
+    {
+     "q": "A volcano 240 km from a hotspot is 4 million years old. How fast is the plate moving, in cm a year?",
+     "number": 6.0,
+     "unit": "cm a year",
+     "tolerance": 0.0,
+     "why": "24,000,000 cm ÷ 4,000,000 years."
+    },
+    {
+     "q": "Mantle rock moves by…",
+     "options": [
+      "slow flow while solid",
+      "melting completely",
+      "breaking into plates",
+      "blowing like wind"
+     ],
+     "why": "Solid rock can creep over millions of years."
+    }
+   ]
+  },
+  {
+   "id": "earthquakes-and-volcanoes",
+   "title": "Earthquakes and volcanoes",
+   "goal": "I can explain how earthquakes are measured and why volcanoes differ.",
+   "activity": {
+    "text": "Trace the orange lines around the Pacific. About 80–90% of earthquakes happen along the edges of this ocean: the Ring of Fire.",
+    "camera": "americas",
+    "set": {
+     "section": 0,
+     "layers": {
+      "plates": true
+     },
+     "params": {
+      "age": 0
+     }
+    }
+   },
+   "notes": [
+    "**Elastic rebound**: rocks bend, store energy, then snap along a **fault**. The **focus** is underground; the **epicenter** is on the surface above it.",
+    "**Magnitude** measures energy. Each whole step is **10 times** the ground motion and about **32 times** the energy. **Intensity** (Mercalli) measures the effects at a place.",
+    "P and S arrival times give **distance**; **three** stations locate the epicenter.",
+    "Faults: **normal** (pulling apart), **reverse/thrust** (pushing together), **strike-slip** (sliding).",
+    "**Shield volcanoes**: runny, low-silica basalt, gentle eruptions. **Composite volcanoes**: thick, high-silica, gas-rich magma, explosive.",
+    "Subduction quakes that lift the sea floor can cause **tsunamis**."
+   ],
+   "example": {
+    "q": "How much more energy does a magnitude 7 release than a magnitude 5?",
+    "a": "Two steps: 32 × 32 ≈ **1,000 times**."
+   },
+   "words": [
+    [
+     "epicenter",
+     "the point on the surface above an earthquake's focus"
+    ],
+    [
+     "magnitude",
+     "a measure of an earthquake's size on a logarithmic scale"
+    ],
+    [
+     "tsunami",
+     "a series of waves caused by a sudden movement of the sea floor"
+    ],
+    [
+     "composite volcano",
+     "a steep, explosive volcano of layered lava and ash"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Ground motion in a magnitude 6 is how many times that in a magnitude 4?",
+     "options": [
+      "100",
+      "2",
+      "20",
+      "1,000"
+     ],
+     "why": "10 × 10."
+    },
+    {
+     "q": "How many seismic stations are needed to find an epicenter?",
+     "options": [
+      "3",
+      "1",
+      "2",
+      "10"
+     ],
+     "why": "Three circles meet at one point."
+    }
+   ],
+   "test": [
+    {
+     "q": "Explosive eruptions come from magma that is…",
+     "options": [
+      "thick with much gas and silica",
+      "runny with little gas",
+      "cold and solid",
+      "low in silica"
+     ],
+     "why": "Gas gets trapped and pressure builds."
+    },
+    {
+     "q": "The longer the time between P and S waves, the…",
+     "options": [
+      "farther the earthquake",
+      "closer the earthquake",
+      "deeper the ocean",
+      "weaker the building"
+     ],
+     "why": "P waves pull ahead with distance."
+    },
+    {
+     "q": "Which fault type forms where rocks are pulled apart?",
+     "options": [
+      "Normal",
+      "Reverse",
+      "Thrust",
+      "Strike-slip"
+     ],
+     "why": "The block above the fault slides down."
+    }
+   ]
+  },
+  {
+   "id": "living-with-hazards-and-earth-s-history",
+   "title": "Living with hazards, and Earth's history",
+   "goal": "I can evaluate risk and use rocks to tell time.",
+   "activity": {
+    "text": "Millions of people live near these lines. Why stay?",
+    "camera": "africa",
+    "set": {
+     "section": 0,
+     "layers": {
+      "plates": true
+     },
+     "params": {
+      "age": 0
+     }
+    }
+   },
+   "notes": [
+    "**Risk = hazard × exposure × vulnerability.** A smaller earthquake can kill more people where buildings are weak. Compare Haiti in 2010 (magnitude 7.0) with Chile in 2010 (8.8).",
+    "**Reduce risk** with building codes, base isolation, land-use planning, tsunami warnings and drills. Earthquakes can be **forecast** as probabilities, not predicted by date.",
+    "**Benefits** of plate activity: fertile soil, **geothermal energy**, minerals.",
+    "The **supercontinent cycle** repeats about every 400–600 million years.",
+    "**Relative dating**: superposition (oldest at the bottom), cross-cutting, index fossils. **Radiometric dating** uses half-lives. Earth is about **4.6 billion** years old.",
+    "Plate tectonics affects **climate** by moving continents, changing ocean currents, and through volcanic CO₂ and rock weathering."
+   ],
+   "example": {
+    "q": "A mineral has ¼ of its original uranium-235 (half-life 704 million years). How old is it?",
+    "a": "¼ is two half-lives: 2 × 704 = **1,408 million years**."
+   },
+   "words": [
+    [
+     "vulnerability",
+     "how easily people and buildings are harmed"
+    ],
+    [
+     "half-life",
+     "the time for half of a radioactive sample to decay"
+    ],
+    [
+     "superposition",
+     "in undisturbed layers, the oldest is at the bottom"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is most useful for reducing earthquake deaths?",
+     "options": [
+      "Strong building codes",
+      "Predicting the exact day",
+      "Moving every city",
+      "Stopping plates"
+     ],
+     "why": "Most deaths come from collapsing buildings."
+    },
+    {
+     "q": "In undisturbed layers, the oldest rock is…",
+     "options": [
+      "at the bottom",
+      "at the top",
+      "in the middle",
+      "at the surface"
+     ],
+     "why": "The law of superposition."
+    }
+   ],
+   "test": [
+    {
+     "q": "A sample has 1/8 of its parent isotope left. How many half-lives have passed?",
+     "number": 3.0,
+     "unit": "half-lives",
+     "tolerance": 0.0,
+     "why": "½ × ½ × ½."
+    },
+    {
+     "q": "A fault cuts through layers A and B but not C. The fault is…",
+     "options": [
+      "younger than A and B, older than C",
+      "older than A",
+      "younger than C",
+      "the same age as A"
+     ],
+     "why": "Cross-cutting relationships."
+    },
+    {
+     "q": "Iceland makes much of its heat from geothermal energy because it is…",
+     "options": [
+      "on a spreading ridge and hotspot",
+      "in a cold climate",
+      "on a transform fault",
+      "on old crust"
+     ],
+     "why": "Hot rock is close to the surface."
+    }
+   ]
+  }
+ ]
+}

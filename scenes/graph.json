@@ -1,0 +1,149 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "graph",
+ "model": {
+  "type": "graph",
+  "alt": "A square grid with an x-axis and a y-axis. A curve crosses it, with a ball marking one point. A straight line can show the slope there, and shading can show the area under the curve."
+ },
+ "look": {
+  "backdrop": "#cdd6e2",
+  "tone": "light",
+  "accent": "#b0341f",
+  "exposure": 0.95,
+  "environment": 0.8,
+  "keyLight": 1.8
+ },
+ "params": [
+  {
+   "id": "kind",
+   "label": "Curve",
+   "min": 0,
+   "max": 5,
+   "step": 1,
+   "default": 0,
+   "discrete": true,
+   "names": [
+    "Line",
+    "Parabola",
+    "Cubic",
+    "Absolute value",
+    "Exponential",
+    "Square root"
+   ]
+  },
+  {
+   "id": "a",
+   "label": "Stretch (a)",
+   "min": -3,
+   "max": 3,
+   "step": 0.25,
+   "default": 1
+  },
+  {
+   "id": "h",
+   "label": "Shift right (h)",
+   "min": -4,
+   "max": 4,
+   "step": 0.5,
+   "default": 0
+  },
+  {
+   "id": "k",
+   "label": "Shift up (k)",
+   "min": -4,
+   "max": 12,
+   "step": 0.5,
+   "default": 0
+  },
+  {
+   "id": "x",
+   "label": "Marker x",
+   "min": -5,
+   "max": 5,
+   "step": 0.01,
+   "default": 1
+  }
+ ],
+ "layers": [
+  {
+   "id": "tangent",
+   "label": "Slope line",
+   "default": false
+  },
+  {
+   "id": "area",
+   "label": "Area from 0 to x",
+   "default": false
+  }
+ ],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "front": {
+   "azimuth": 0,
+   "elevation": 2,
+   "distance": 9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "tilt": {
+   "azimuth": 24,
+   "elevation": 14,
+   "distance": 8.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "equation",
+  "at",
+  "height",
+  "slope",
+  "area"
+ ],
+ "hotspots": [
+  {
+   "id": "marker",
+   "part": "marker",
+   "label": "Marker",
+   "alt": "Dark ball on the curve.",
+   "text": {
+    "simple": "This point is (x, y). Slide x to move it.",
+    "formal": "This point is (x, y). Slide x to move it."
+   },
+   "measures": [
+    "at",
+    "height"
+   ]
+  },
+  {
+   "id": "origin",
+   "part": "axes",
+   "label": "Origin",
+   "alt": "Where the axes cross.",
+   "text": {
+    "simple": "The point (0, 0).",
+    "formal": "The point (0, 0)."
+   }
+  }
+ ],
+ "tutor": {
+  "focus": "Every number in an equation does one job on its graph.",
+  "misconceptions": [
+   "Shifting right means adding inside the bracket.",
+   "The slope of a curve is the same everywhere."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

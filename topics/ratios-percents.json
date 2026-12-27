@@ -1,0 +1,289 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "ratios-percents",
+ "title": "Ratios, rates and percents",
+ "subject": "Math",
+ "grade": "middle",
+ "level": "grade-6",
+ "scene": "page",
+ "summary": "Compare amounts with ratios, find unit rates and work with percents.",
+ "standards": [
+  "CCSS 6.RP.A.1",
+  "CCSS 6.RP.A.3"
+ ],
+ "chapters": [
+  {
+   "id": "ratios",
+   "title": "Ratios",
+   "goal": "I can write ratios and find equivalent ones.",
+   "activity": {},
+   "notes": [
+    "A **ratio** compares two amounts: 3 red to 2 blue is 3 : 2 or 3/2.",
+    "**Order matters**. 3 : 2 is not 2 : 3.",
+    "Part-to-part (red to blue, 3 : 2) differs from part-to-whole (red to all, 3 : 5).",
+    "Multiply or divide both parts by the same number for an **equivalent ratio**: 3 : 2 = 6 : 4 = 15 : 10."
+   ],
+   "example": {
+    "q": "Paint mixes 5 yellow to 2 blue. How much blue goes with 20 yellow?",
+    "a": "20 is 5 × 4, so blue is 2 × 4 = **8**."
+   },
+   "words": [
+    [
+     "ratio",
+     "a comparison of two amounts"
+    ],
+    [
+     "equivalent ratios",
+     "ratios that show the same comparison"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Dogs to cats is 4 : 3. There are 12 dogs. How many cats?",
+     "number": 9.0,
+     "unit": "cats",
+     "tolerance": 0.0,
+     "why": "12 ÷ 4 × 3 = 9"
+    },
+    {
+     "q": "Which is equivalent to 6 : 8?",
+     "options": [
+      "9 : 12",
+      "8 : 6",
+      "7 : 9",
+      "12 : 14"
+     ],
+     "why": "Both simplify to 3 : 4."
+    }
+   ],
+   "test": [
+    {
+     "q": "A recipe uses 2 cups of rice to 5 cups of water. How much water for 6 cups of rice?",
+     "number": 15.0,
+     "unit": "cups",
+     "tolerance": 0.0,
+     "why": "6 ÷ 2 × 5 = 15"
+    },
+    {
+     "q": "A class has boys to girls 3 : 4 and 28 students. How many girls?",
+     "number": 16.0,
+     "unit": "girls",
+     "tolerance": 0.0,
+     "why": "28 ÷ 7 × 4 = 16"
+    },
+    {
+     "q": "A bag has 5 red and 7 green marbles. What is the ratio of red to all?",
+     "options": [
+      "5 : 12",
+      "5 : 7",
+      "7 : 12",
+      "12 : 5"
+     ],
+     "why": "All means 5 + 7 = 12."
+    }
+   ]
+  },
+  {
+   "id": "unit-rates",
+   "title": "Unit rates",
+   "goal": "I can find and use a unit rate.",
+   "activity": {},
+   "notes": [
+    "A **rate** compares different units: 150 miles in 3 hours.",
+    "A **unit rate** is for **one**: 50 miles per hour.",
+    "Divide to find it. Check which unit goes on the bottom.",
+    "Unit prices show the better buy."
+   ],
+   "example": {
+    "q": "4 pens cost $3. What is the price per pen?",
+    "a": "3 ÷ 4 = **$0.75 per pen**."
+   },
+   "words": [
+    [
+     "rate",
+     "a ratio of two different units"
+    ],
+    [
+     "unit rate",
+     "a rate for one of something"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A car goes 240 km in 4 hours. What is its speed in km per hour?",
+     "number": 60.0,
+     "unit": "km/h",
+     "tolerance": 0.0,
+     "why": "240 ÷ 4 = 60"
+    },
+    {
+     "q": "Which is the best buy?",
+     "options": [
+      "10 for $4",
+      "5 for $2.50",
+      "2 for $1",
+      "8 for $4"
+     ],
+     "why": "That is $0.40 each; the rest are $0.50."
+    }
+   ],
+   "test": [
+    {
+     "q": "6 apples cost $4.50. What do 10 cost?",
+     "number": 7.5,
+     "unit": "dollars",
+     "tolerance": 0.0,
+     "why": "4.5 ÷ 6 × 10 = 7.5"
+    },
+    {
+     "q": "A printer makes 45 pages in 3 minutes. How many in 8 minutes?",
+     "number": 120.0,
+     "unit": "pages",
+     "tolerance": 0.0,
+     "why": "45 ÷ 3 × 8 = 120"
+    },
+    {
+     "q": "A tap fills 18 L in 4 minutes. How many minutes to fill 27 L?",
+     "number": 6.0,
+     "unit": "minutes",
+     "tolerance": 0.0,
+     "why": "27 ÷ (18 ÷ 4) = 6"
+    }
+   ]
+  },
+  {
+   "id": "percents",
+   "title": "Percents",
+   "goal": "I can find a percent, a part or a whole.",
+   "activity": {},
+   "notes": [
+    "**Percent** means \"out of 100\". 35% = 35/100 = 0.35.",
+    "**Part** = percent × whole. 20% of 60 = 0.2 × 60 = 12.",
+    "**Whole** = part ÷ percent. If 12 is 20%, the whole is 12 ÷ 0.2 = 60.",
+    "Quick ones: 50% is half, 25% is a quarter, 10% is a tenth."
+   ],
+   "example": {
+    "q": "18 of 24 students passed. What percent?",
+    "a": "18 ÷ 24 = 0.75 = **75%**."
+   },
+   "words": [
+    [
+     "percent",
+     "a part out of 100"
+    ],
+    [
+     "whole",
+     "the full amount, or 100%"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 30% of 90?",
+     "number": 27.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "0.3 × 90 = 27"
+    },
+    {
+     "q": "Write 7/20 as a percent.",
+     "number": 35.0,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "7 ÷ 20 × 100 = 35"
+    }
+   ],
+   "test": [
+    {
+     "q": "15 is 25% of what number?",
+     "number": 60.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "15 ÷ 0.25 = 60"
+    },
+    {
+     "q": "A $80 coat is 15% off. What is the sale price?",
+     "number": 68.0,
+     "unit": "dollars",
+     "tolerance": 0.0,
+     "why": "80 × 0.85 = 68"
+    },
+    {
+     "q": "9 out of 12 shots go in. What percent is that?",
+     "number": 75.0,
+     "unit": "%",
+     "tolerance": 0.0,
+     "why": "9 ÷ 12 × 100 = 75"
+    }
+   ]
+  },
+  {
+   "id": "ratio-tables-and-converting-units",
+   "title": "Ratio tables and converting units",
+   "goal": "I can use tables and ratios to convert units.",
+   "activity": {},
+   "notes": [
+    "A **ratio table** keeps the same ratio in every column.",
+    "Points from a ratio table lie on a **straight line through (0, 0)**.",
+    "Unit conversions are ratios: 1 m = 100 cm, 1 ft = 12 in, 1 h = 60 min.",
+    "Going to a smaller unit, multiply. Going to a bigger unit, divide."
+   ],
+   "example": {
+    "q": "Convert 2.5 hours to minutes.",
+    "a": "2.5 × 60 = **150 minutes**."
+   },
+   "words": [
+    [
+     "ratio table",
+     "a table of equivalent ratios"
+    ],
+    [
+     "convert",
+     "change to another unit"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "How many inches are in 5 feet?",
+     "number": 60.0,
+     "unit": "in",
+     "tolerance": 0.0,
+     "why": "5 × 12 = 60"
+    },
+    {
+     "q": "A table pairs 3 → 7. What pairs with 15?",
+     "number": 35.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "15 ÷ 3 × 7 = 35"
+    }
+   ],
+   "test": [
+    {
+     "q": "Convert 3,400 g to kilograms.",
+     "number": 3.4,
+     "unit": "kg",
+     "tolerance": 0.0,
+     "why": "3400 ÷ 1000 = 3.4"
+    },
+    {
+     "q": "A cyclist goes 18 km per hour. How many meters per minute?",
+     "number": 300.0,
+     "unit": "m",
+     "tolerance": 0.0,
+     "why": "18 × 1000 ÷ 60 = 300"
+    },
+    {
+     "q": "Which table shows equal ratios?",
+     "options": [
+      "2→5, 4→10, 6→15",
+      "2→5, 4→7, 6→9",
+      "2→5, 3→6, 4→7",
+      "2→5, 4→10, 6→16"
+     ],
+     "why": "Each second number is 2.5 times the first."
+    }
+   ]
+  }
+ ]
+}

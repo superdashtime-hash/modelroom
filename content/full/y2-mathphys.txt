@@ -1,0 +1,606 @@
+@y2 Vector calculus | Three theorems that turn what happens inside into what happens on the edge.
+#
+^ I can compute line integrals.
+. The arrows of steepest ascent on this surface form a conservative field. | {"layers":{"gradient":true,"contours":true}}
+- **Scalar**: ∫_C f ds = ∫ f(r(t))|r'(t)| dt. **Work**: ∫_C F·dr = ∫ F(r(t))·r'(t) dt.
+- **Conservative**: F = ∇f ⇔ path independent ⇔ ∮ = 0 (on connected domains). Then ∫ = f(end) − f(start).
+- **Test**: curl F = 0 on a **simply connected** domain. In 2-D, P_y = Q_x.
+- Find f by integrating P, then matching Q.
+> F = ⟨2xy, x²⟩ from (0, 0) to (2, 3) => f = x²y: **12**
+~ conservative field = a field that is the gradient of a function
+~ simply connected = without holes
+?n F = ⟨2x, 2y⟩ from (1, 0) to (0, 3). What work is done? | 8 |  | 0 :: 9 − 1 = 8
+? Which field is conservative? | ⟨y, x⟩ | ⟨−y, x⟩ | ⟨y, 2x⟩ | ⟨x, x⟩ :: P_y = Q_x.
+!n What is ∫ F·dr for F = ⟨3, 4⟩ along the segment from (0, 0) to (2, 1)? | 10 |  | 0 :: 3 × 2 + 4 × 1 = 10
+! The field ⟨−y, x⟩/(x² + y²) has zero curl but ∮ = 2π round the origin because | its domain has a hole | it is linear | it is conservative | curl is wrong :: Not simply connected.
+!n What is ∫_C 5 ds along a curve of length 6? | 30 |  | 0 :: 5 × 6 = 30
+#
+^ I can use Green's theorem.
+. Think of the floor region below and the curve around its edge. | {"layers":{"floor":true}}
+- For a positively oriented (counterclockwise) simple closed curve: **∮ P dx + Q dy = ∬ (Q_x − P_y) dA**.
+- **Flux form**: ∮ F·n ds = ∬ div F dA.
+- **Area** = ½∮ (x dy − y dx).
+- Needs smooth P, Q **everywhere** inside; else cut out the bad point.
+> ∮ −y dx + x dy around the unit circle => ∬2 dA = **2π**
+~ positive orientation = the region stays on your left
+~ circulation = the line integral around a closed curve
+?n What is ∮ 3y dx + 5x dy counterclockwise around a region of area 4? | 8 |  | 0 :: (5 − 3) × 4 = 8
+? Reversing the direction of the curve | changes the sign | does nothing | doubles it | gives 0 :: Orientation.
+!n F = ⟨x, y⟩. What is the outward flux across the edge of a square of side 3? | 18 |  | 0 :: 2 × 3 × 3 = 18
+! ½∮ x dy − y dx computes | area | length | flux | slope :: Green.
+! ∮ x² dx + y³ dy around any closed curve is | 0 | the area | 2π | 1 :: Q_x = P_y = 0.
+#
+^ I can compute surface integrals.
+. Tilted patches of this surface have more area than their shadows on the floor. | {"layers":{"surface":true,"floor":true,"tangent":true}}
+- r(u, v): **dS = |r_u × r_v| du dv**. For z = g(x, y): dS = √(1 + g_x² + g_y²) dA.
+- **Flux** ∬ F·n dS = ∬ F·(r_u × r_v) du dv; graph, upward: ∬(−Pg_x − Qg_y + R) dA.
+- Sphere: dS = a² sin φ dφ dθ.
+- Orientation: closed surfaces outward.
+> F = ⟨0, 0, z⟩ through the top disk z = 2, radius 1 => **2π**
+~ flux = flow through a surface
+~ parametric surface = a surface described by two parameters
+? The surface area element for z = 2x + 2y is dS = | 3 dA | √5 dA | 4 dA | dA :: √(1 + 4 + 4).
+?n What is the area of the part of z = 2x + 2y above a region of area 5? | 15 |  | 0 :: 3 × 5 = 15
+!n A constant field ⟨0, 0, 4⟩ passes up through a flat horizontal region of area 6. What is the flux? | 24 |  | 0 :: 4 × 6 = 24
+! Flux of a field that is tangent to the surface everywhere is | 0 | the area | maximal | negative :: F·n = 0.
+! A Möbius band has no surface flux since it is | not orientable | closed | flat | infinite :: One side.
+#
+^ I can use Stokes' theorem.
+. The rim of the surface controls the total swirl across it. | {"layers":{"surface":true}}
+- **∮_C F·dr = ∬_S (∇ × F)·n dS**, right-hand rule. Any surface with the same edge gives the same result.
+- **Curl** = local rotation; ∇ × ∇f = 0.
+- Pick the easiest surface: usually a flat disk.
+- Green's theorem is the flat case.
+> curl F = ⟨0, 0, 3⟩, C circle radius 2 in the xy-plane => **12π**
+~ curl = a vector measuring rotation of a field
+~ right-hand rule = fingers along C, thumb along n
+?n curl F = ⟨0, 0, 5⟩ and C bounds a flat horizontal region of area 4. What is the circulation? | 20 |  | 0 :: 5 × 4 = 20
+? Stokes over a closed surface (no edge) gives | 0 | the volume | the area | 4π :: No boundary.
+! The z-part of curl⟨P, Q, R⟩ is | Q_x − P_y | P_x + Q_y | R_z | P_y − Q_x :: Green.
+! curl(∇f) equals | 0 | div f | f | ∇²f :: Always.
+! A hemisphere and a flat disk share an edge. The flux of curl F through them (matching orientation) is | equal | double | opposite always | zero :: Stokes.
+#
+^ I can use the divergence theorem.
+. Imagine closing this surface into a solid: what leaves equals what is made inside. | {"layers":{"surface":true,"floor":true}}
+- **∬_{∂E} F·n dS = ∭_E div F dV**, outward normal.
+- **Div** > 0 source, < 0 sink. div(curl F) = 0.
+- Inverse-square field: flux 4π if the origin is inside, 0 if not → **Gauss's law**.
+- Laplacian ∇²f = div ∇f.
+> F = ⟨x, y, z⟩, sphere radius R => 3·(4/3)πR³ = **4πR³**
+~ divergence = net outflow per unit volume
+~ Laplacian = the divergence of the gradient
+?n F = ⟨x, 2y, 3z⟩. What is the outward flux from a box of volume 2? | 12 |  | 0 :: (1 + 2 + 3) × 2 = 12
+? div F = 0 everywhere means total flux from any closed region is | 0 | 4π | 1 | the volume :: Incompressible.
+!n F = ⟨5x, y, −2z⟩ and a cube of side 2. What is the outward flux? | 32 |  | 0 :: (5 + 1 − 2) × 8 = 32
+! For F = r/|r|³ and a sphere around the origin, you cannot apply the theorem directly because | F blows up at the origin | div is 3 | it is closed | F is constant :: Singular.
+! div⟨x², y², z²⟩ at (1, 2, 3) is | 12 | 6 | 14 | 36 :: 2 + 4 + 6.
+@y2 Ordinary differential equations | Find the function when all you know is how it changes.
+#
+^ I can solve first-order equations.
+. Every point of the plane gets a slope; solutions follow them. | {"params":{"kind":3},"layers":{"tangent":true}}
+- **Separable**; **linear** y' + py = q: integrating factor μ = e^{∫p}; (μy)' = μq. **Exact** M_y = N_x. **Bernoulli**, homogeneous substitutions.
+- **Existence–uniqueness**: f, f_y continuous → one solution through each point.
+- **Autonomous** y' = f(y): equilibria, phase line.
+- Mixing: rate in − rate out.
+> y' + 2y = 6 => y = **3 + Ce^{−2t}**
+~ integrating factor = a multiplier that makes the left side a derivative
+~ equilibrium solution = a constant solution
+? The integrating factor for y' + (3/t)y = t is | t³ | e^{3t} | 3 ln t | t^{−3} :: e^{3 ln t}.
+?n For y' = 2(5 − y), what is the stable equilibrium? | 5 |  | 0 :: 10 ÷ 2 = 5
+!n A 100 L tank with pure water gets 2 L/min of 5 g/L brine and drains 2 L/min. How many grams of salt in the long run? | 500 | g | 0 :: 5 × 100 = 500
+! For y' = y(4 − y), y = 0 is | unstable | stable | semistable | not an equilibrium :: Grows away.
+! y' = 3y^{2/3}, y(0) = 0 has more than one solution as | f_y is not continuous at 0 | it is linear | it is exact | y = 0 fails :: y = 0, t³.
+#
+^ I can solve second-order linear equations.
+. Damping multiplies oscillation by a falling exponential. | {"params":{"kind":3}}
+- ay'' + by' + cy = 0: **ar² + br + c = 0**. Real distinct e^{r₁t}, e^{r₂t}; repeated e^{rt}, te^{rt}; complex e^{αt}(cos βt, sin βt).
+- **Nonhomogeneous** y = y_h + y_p: undetermined coefficients (× t if it matches), **variation of parameters**. **Wronskian** ≠ 0.
+- **Oscillator** mx'' + bx' + kx = F: over, critical, under; **resonance**.
+- Superposition holds.
+> y'' + 4y = 8 => y = c₁cos 2t + c₂sin 2t + **2**
+~ characteristic equation = the quadratic from trying e^{rt}
+~ Wronskian = a determinant that tests independence of solutions
+? y'' − 5y' + 6y = 0 has solutions | e^{2t}, e^{3t} | e^{−2t}, e^{−3t} | cos 2t, sin 3t | e^{t}, e^{6t} :: Roots 2, 3.
+?n For x'' + 6x' + kx = 0, what k gives critical damping? | 9 |  | 0 :: 6 × 6 ÷ 4 = 9
+! The trial y_p for y'' + y = sin t is | t(A cos t + B sin t) | A sin t | At sin 2t | A :: Resonance.
+! Roots −1 ± 3i give | e^{−t}(c₁cos 3t + c₂sin 3t) | e^{3t}cos t | e^{−t} + e^{3t} | cos 3t only :: α, β.
+!n A 2 kg mass on a 50 N/m spring: what is the natural frequency ω? | 5 | rad/s | 0 :: 50 ÷ 2 ÷ 5 = 5
+#
+^ I can use Laplace transforms.
+. The transform weighs a signal by a decaying exponential. | {"params":{"kind":3},"layers":{"area":true}}
+- **F(s) = ∫₀^{∞} e^{−st}f(t) dt**. 1 → 1/s; tⁿ → n!/s^{n+1}; e^{at} → 1/(s − a); sin bt → b/(s² + b²); cos → s/(s² + b²).
+- **f' → sF − f(0)**; f'' → s²F − sf(0) − f'(0). **Shifts**: e^{at}f → F(s − a); u(t − c)f(t − c) → e^{−cs}F. **δ → 1**. **Convolution** → product.
+- Steps: transform, solve, partial fractions, invert.
+> y' + y = 1, y(0) = 0 => Y = 1/(s(s + 1)): **1 − e^{−t}**
+~ convolution = ∫ f(τ)g(t − τ) dτ
+~ delta function = an idealized instant kick of total size 1
+? L{e^{2t}} = | 1/(s − 2) | 1/(s + 2) | 2/s | e^{−2s} :: Shift.
+? L⁻¹{3/(s² + 9)} = | sin 3t | cos 3t | 3 sin 3t | e^{−3t} :: b = 3.
+!n What is L{t²} at s = 1? | 2 |  | 0 :: 2 ÷ 1 = 2
+! A switch turned on at t = 4 brings the factor | e^{−4s} | e^{4s} | 1/(s − 4) | 4s :: u(t − 4).
+! Response to δ(t) is called the | impulse response | step | steady state | transient only :: Transfer function.
+#
+^ I can solve linear systems.
+. Each eigenvector is a straight-line solution growing or decaying like this. | {"params":{"kind":3}}
+- **x' = Ax**: x = Σc_i e^{λ_i t}v_i. Complex λ → spirals; repeated → te^{λt} with generalized vector. **e^{At}**.
+- Higher-order equations become systems.
+- **Phase portraits**: node, saddle, spiral, center by **trace T, det D**: λ = (T ± √(T² − 4D))/2.
+- Forced: variation of parameters.
+> λ = −1, −3 => **stable node**
+~ phase portrait = a picture of all solution paths
+~ matrix exponential = the matrix that carries initial states forward in time
+? λ = 2, −5 gives a | saddle | stable node | center | spiral :: Opposite signs.
+?n A has trace 6 and determinant 8. What is the larger eigenvalue? | 4 |  | 0 :: 6 − 2 = 4
+! λ = ±3i gives a | center | saddle | sink | source :: Pure oscillation.
+! x'' + 3x' + 2x = 0 as a system has matrix rows (0, 1) and | (−2, −3) | (2, 3) | (−3, −2) | (1, 0) :: y = x'.
+! det A < 0 means the origin is a | saddle | center | stable spiral | sink :: Product of λ.
+#
+^ I can analyze stability of nonlinear systems.
+. Near an equilibrium, replace the curve by its tangent. | {"params":{"kind":1,"a":-1,"h":0,"k":4,"x":2},"layers":{"tangent":true}}
+- Equilibria: f = g = 0. **Linearize** with the **Jacobian**; eigenvalues decide unless real parts are 0.
+- **Stable, asymptotically stable, unstable**. **Lyapunov** function V: V' ≤ 0.
+- **Predator–prey**: closed cycles; **competition**; **pendulum**; **limit cycle** (van der Pol).
+- **Bifurcation**: saddle-node, pitchfork, Hopf. Chaos needs 3-D flow.
+> Upright pendulum => eigenvalues ± : **saddle**, unstable
+~ Jacobian = the matrix of first partial derivatives
+~ limit cycle = an isolated closed orbit that attracts or repels
+?n For x' = x² − 9, what is the stable equilibrium? | -3 |  | 0 :: 0 − 9 ÷ 3 = -3
+? Linearization fails to decide when eigenvalues | have zero real part | are negative | are positive | are real :: Center case.
+! In Lotka–Volterra the inner equilibrium is surrounded by | closed orbits | saddles | straight lines | spirals out :: Cycles.
+! x' = r + x² gains or loses two equilibria as r crosses 0: | saddle-node | Hopf | pitchfork | none :: Bifurcation.
+! Chaos cannot happen in an autonomous flow of dimension | 2 | 3 | 4 | 10 :: Poincaré–Bendixson.
+@y2 Probability theory | Randomness made exact.
+#
+^ I can use the axioms.
+- **(Ω, F, P)**: P ≥ 0, P(Ω) = 1, **countable additivity**. Consequences: P(Aᶜ) = 1 − P(A); inclusion–exclusion; union bound.
+- **Conditional**, multiplication, **total probability**, **Bayes**. **Independence**: pairwise ≠ mutual.
+- Counting: combinations, hypergeometric.
+- Borel–Cantelli (idea).
+> Monty Hall: switch wins => **2/3**
+~ sample space = the set of all outcomes
+~ law of total probability = splitting an event over cases
+?n P(A) = 0.4, P(B) = 0.5, P(A ∪ B) = 0.7. What is P(A ∩ B)? | 0.2 |  | 0 :: 0.4 + 0.5 − 0.7 = 0.2
+?n In a group of 2 people, the chance they do not share a birthday is what (365 days)? | 0.9973 |  | 0.0001 :: 364 ÷ 365 = 0.99726
+!n Two of 10 bulbs are bad; you draw 2 without replacing. What is P(both good)? | 0.6222 |  | 0.0005 :: 8 × 7 ÷ (10 × 9) = 0.6222
+! Disjoint events with positive probability are | dependent | independent | equal | complements :: One excludes the other.
+!n Coin F is fair, coin D has two heads; pick one at random, see heads. What is P(D)? | 0.6667 |  | 0.001 :: 0.5 ÷ (0.5 + 0.25) = 0.6667
+#
+^ I can use random variables.
+- X: Ω → ℝ. **CDF** F(x) = P(X ≤ x): nondecreasing, right-continuous, 0 → 1. **PMF**, **PDF** f = F'.
+- **Discrete**: Bernoulli, binomial, geometric, negative binomial, Poisson. **Continuous**: uniform, **exponential** (memoryless), normal, gamma, beta.
+- **Transform**: Y = g(X): f_Y = f_X(g⁻¹(y))|dg⁻¹/dy|. Inverse-CDF sampling.
+- Poisson ≈ binomial, large n, small p.
+> X ~ Exp(2): P(X > 1) => **e^{−2}** ≈ 0.135
+~ cumulative distribution function = the chance of being at most x
+~ memoryless = the future wait does not depend on time already waited
+?n f(x) = cx on [0, 2]. What is c? | 0.5 |  | 0 :: 1 ÷ 2 = 0.5
+? For exponential X, P(X > 5 given X > 3) equals | P(X > 2) | P(X > 5) | P(X > 3) | 0 :: Memoryless.
+!n X is uniform on [2, 10]. What is P(X < 4)? | 0.25 |  | 0 :: (4 − 2) ÷ (10 − 2) = 0.25
+! A density may be greater than 1 because | only its integral must be 1 | it is a probability | it is a mistake | it is a CDF :: Uniform on [0, ½].
+! If U is uniform on (0, 1), −ln(U)/λ is | exponential(λ) | normal | uniform | Poisson :: Inverse CDF.
+#
+^ I can compute expectations.
+- **E g(X) = Σ or ∫ g f**. **Linearity** always. Var = E X² − (E X)². **MGF** M(t) = E e^{tX}: M⁽ⁿ⁾(0) = E Xⁿ.
+- **Indicators**: E(count) = Σ P.
+- **Tower** E X = E[E[X|Y]]; Var X = E Var(X|Y) + Var E(X|Y).
+- **Inequalities**: Markov P(X ≥ a) ≤ E X/a; **Chebyshev** ≤ 1/k²; Jensen; Cauchy–Schwarz.
+> n hats returned at random: E(matches) => n·(1/n) = **1**
+~ indicator = a variable that is 1 if an event happens, else 0
+~ moment generating function = E of e to the tX
+?n E X = 3 and Var X = 4. What is E X²? | 13 |  | 0 :: 4 + 9 = 13
+? Chebyshev: at least what share lies within 3 standard deviations? | 8/9 | 2/3 | 95% | 99.7% :: 1 − 1/9.
+!n Expected number of distinct faces in 2 die rolls? | 1.8333 |  | 0.001 :: 6 × (1 − 25 ÷ 36) = 1.8333
+!n On average how many rolls to see all 6 faces? | 14.7 |  | 0.01 :: 6 + 3 + 2 + 1.5 + 1.2 + 1 = 14.7
+! Jensen: for convex g, E g(X) is | at least g(E X) | at most g(E X) | equal always | negative :: x².
+#
+^ I can use joint distributions.
+- f(x, y); **marginal** integrate out; **conditional** f/f_Y; independent ⇔ product.
+- **Cov** = E XY − E X E Y; ρ. Var(X + Y) = Var X + Var Y + 2Cov. Uncorrelated ≠ independent.
+- **Convolution** for sums: Poisson + Poisson; normal + normal; exponentials → gamma. **Jacobian** change.
+- **Bivariate normal**: conditional mean linear; order statistics.
+> X ~ U(−1, 1), Y = X² => Cov 0, **dependent**
+~ marginal distribution = the distribution of one variable alone
+~ covariance = how two variables move together
+?n Var X = 4, Var Y = 9, Cov = 2. What is Var(X + Y)? | 17 |  | 0 :: 4 + 9 + 2 × 2 = 17
+? The sum of independent Poisson(2) and Poisson(5) is | Poisson(7) | Poisson(10) | binomial | normal exactly :: Add rates.
+!n E X = 2, E Y = 3 and E XY = 7. What is the covariance? | 1 |  | 0 :: 7 − 2 × 3 = 1
+! f(x, y) = 2 on 0 < x < y < 1. X and Y are | dependent | independent | uniform alone | uncorrelated :: Triangle support.
+!n For independent uniforms on (0, 1), what is the expected maximum of 4? | 0.8 |  | 0 :: 4 ÷ 5 = 0.8
+#
+^ I can use limit theorems.
+- **Modes**: almost sure ⇒ in probability ⇒ in distribution. **WLLN, SLLN**: X̄_n → μ.
+- **CLT**: √n(X̄ − μ)/σ → N(0, 1). Continuity correction. **Delta method**: √n(g(X̄) − g(μ)) → N(0, g'(μ)²σ²). **Slutsky**.
+- **Cauchy** has no mean: LLN fails.
+- Rate Berry–Esseen 1/√n; Hoeffding bounds.
+> 100 dice: sum ~ N(350, 291.7) => SD ≈ **17**
+~ convergence in probability = the chance of being far from the limit goes to 0
+~ delta method = finding the limit law of a function of an average
+?n X has μ = 10, σ = 6, n = 36. What is the SD of the average? | 1 |  | 0 :: 6 ÷ 6 = 1
+? Averages of Cauchy variables | do not settle | tend to 0 | are normal | tend to 1 :: No mean.
+!n 400 fair coin flips: what is the SD of the number of heads? | 10 |  | 0 :: 400 × 0.25 ÷ 10 = 10
+! The strong law differs from the weak in the type of | convergence | mean | variance | sample :: Almost sure.
+!n g(x) = x², μ = 3, σ = 1. What is the delta-method SD of √n(X̄² − 9)? | 6 |  | 0 :: 2 × 3 × 1 = 6
+@y2 Mathematical proof | Read, build and write arguments that cannot fail.
+#
+^ I can work with sets and functions.
+- **A ⊆ B**: take x ∈ A, show x ∈ B. Equality: both ways. De Morgan for families. **Cartesian** product, power set.
+- **Function**: domain, codomain, image f(A), **preimage** f⁻¹(B). f⁻¹ respects ∪, ∩, complement; f(A ∩ B) ⊆ f(A) ∩ f(B).
+- **Injective, surjective, bijective**; composition; inverse exists iff bijective.
+- Vacuous truth; empty set in all.
+> For f(x) = x², compare f({−1} ∩ {1}) with f({−1}) ∩ f({1}) => The first is ∅, the second is **{1}**: only ⊆ holds
+~ preimage = all inputs that land in a given set
+~ surjective = every element of the codomain is hit
+? f: ℤ → ℤ, f(n) = 2n is | injective, not surjective | surjective only | bijective | neither :: Odd missed.
+? If g∘f is injective then | f is injective | g is injective | both | neither must be :: Standard.
+! To prove A = B you show | A ⊆ B and B ⊆ A | |A| = |B| | A ∩ B = ∅ | A ⊆ B only :: Double inclusion.
+! ∅ ⊆ A is true | for every A | never | only if A = ∅ | if A is finite :: Vacuous.
+!n How many functions are there from a 3-element set to a 2-element set? | 8 |  | 0 :: 2 × 2 × 2 = 8
+#
+^ I can work with relations.
+- R ⊆ A × A. **Equivalence** (reflexive, symmetric, transitive) ↔ **partition**; class [a]; quotient A/~; **well-defined** maps on classes.
+- **Partial order** (antisymmetric): Hasse diagram, maximal vs. maximum, sup/inf; total, well orders. **Zorn's lemma** ⇔ choice.
+- ℤ, ℚ built as quotients.
+- Mod n arithmetic is well defined.
+> (a, b) ~ (c, d) iff ad = bc => builds **ℚ**
+~ partition = splitting a set into disjoint nonempty pieces
+~ well-defined = not depending on which representative is chosen
+? *Divides* on positive integers is a | partial order | equivalence | total order | function :: Antisymmetric.
+?n How many equivalence relations are on a set of 3 elements? | 5 |  | 0 :: 1 + 3 + 1 = 5
+! *x ~ y iff |x − y| < 1* fails to be | transitive | symmetric | reflexive | a relation :: 0, .9, 1.8.
+! Before defining f([a]) = a² mod n you must check it is | well-defined | onto | odd | finite :: Representatives.
+! In the order of divisibility on {2, 3, 4, 12}, 12 is | the maximum | minimal | not comparable | the inf :: All divide 12.
+#
+^ I can compare infinities.
+- |A| = |B| iff a bijection exists. **Countable**: ℕ, ℤ, ℚ, finite products, countable unions. **Uncountable**: ℝ, by **Cantor's diagonal**; (0, 1) ~ ℝ.
+- **Cantor**: |A| < |P(A)|: consider {x : x ∉ f(x)}. **Schröder–Bernstein**: injections both ways.
+- **Continuum hypothesis** independent of ZFC.
+- Hilbert's hotel.
+> The algebraic numbers are countable. What about the rest of ℝ? => The **transcendentals** must be uncountable
+~ countable = able to be listed by the natural numbers
+~ diagonal argument = building an item that differs from every one listed
+? Which set is uncountable? | The irrationals | ℚ | ℤ × ℤ | Finite strings of letters :: ℝ minus ℚ.
+? The diagonal number differs from the n-th listed number in | the n-th digit | the first digit | all digits | sign :: Never on list.
+! Schröder–Bernstein lets you prove equal size with | two injections | one injection | two surjective guesses | counting :: Both ways.
+! |P(ℕ)| equals | |ℝ| | |ℕ| | |ℚ| | a finite number :: Binary.
+! The set of all infinite 0–1 sequences is | uncountable | countable | finite | empty :: Diagonal.
+#
+^ I can write clear proofs.
+- **Structure**: state what is given and wanted; unpack definitions; choose method; write in **sentences**; signal *Let, Suppose, Then, Hence*.
+- **Quantifier discipline**: *let ε > 0 be given; choose δ = …*. Uniqueness: assume two. Existence: construct or not.
+- **WLOG** only when symmetric. Avoid: assuming the conclusion, examples as proof, undefined symbols.
+- Scratch work ≠ proof; then polish.
+> Show a group's identity is unique => If e and e' both work, then e = e·e' = **e'**
+~ WLOG = without loss of generality: treating one of several alike cases
+~ constructive proof = one that builds the object
+? To prove a statement *for all x*, begin | Let x be arbitrary | Take x = 1 | Suppose all x | Choose a nice x :: General.
+? Starting from the desired equation and reaching 0 = 0 is wrong unless | each step is reversible | it is short | x > 0 | it is known :: Direction.
+! To show a solution is unique, usually | suppose two and show they are equal | find it | graph it | square it :: Standard.
+! *Clearly* in a proof should be used | only when truly immediate | often | for hard steps | never by rule :: Honest.
+! The proof *an irrational to an irrational power can be rational* with √2^{√2} is | nonconstructive | induction | wrong | constructive :: One of two cases.
+@y2 Statistical methods | Choose the right analysis and know what it assumes.
+#
+^ I can estimate parameters.
+- **Bias, variance, MSE = bias² + var**; consistent, efficient. **MLE**, method of moments; **Fisher information**; SE.
+- **CIs**: Wald, t, **bootstrap** (resample with replacement). Pooled vs. Welch.
+- **Sample size**: n = (z σ/m)²; power analysis.
+- Robust: median, trimmed mean.
+> Bootstrap 1,000 medians; 2.5th–97.5th percentiles => **95% CI**
+~ bootstrap = estimating uncertainty by resampling the data
+~ mean squared error = bias squared plus variance
+?n An estimator has bias 2 and variance 5. What is its MSE? | 9 |  | 0 :: 2 × 2 + 5 = 9
+?n σ = 10, margin 2 with z = 2: what n is needed? | 100 |  | 0 :: (2 × 10 ÷ 2) × (2 × 10 ÷ 2) = 100
+! A biased estimator can be better if it has | lower MSE | more bias | higher variance | no data :: Shrinkage.
+! In a bootstrap each resample has size | n, with replacement | n/2 | n without replacement | 1 :: Same size.
+! Consistency means the estimator | approaches the truth as n grows | is unbiased always | is normal | has zero variance :: Limit.
+#
+^ I can use ANOVA.
+- H₀: all means equal. **F = MS_between/MS_within**, df k − 1, N − k. Assumes normal, equal variance, independent.
+- **Post hoc**: Tukey HSD, Bonferroni. **Two-way**: main effects, **interaction**. Blocks, repeated measures. η².
+- Diagnostics: residuals, Levene.
+- t² = F for two groups.
+> SSB 60 (df 2), SSW 90 (df 18) => F = 30/5 = **6**
+~ interaction = when one factor's effect depends on another
+~ Bonferroni correction = dividing α by the number of tests
+?n Four groups of 6. What are the within-group degrees of freedom? | 20 |  | 0 :: 24 − 4 = 20
+?n MS between is 48 and MS within 12. What is F? | 4 |  | 0 :: 48 ÷ 12 = 4
+!n Ten comparisons, overall α = 0.05. What is the Bonferroni level for each? | 0.005 |  | 0 :: 0.05 ÷ 10 = 0.005
+! A significant F tells you | at least two means differ | all differ | which differ | variances differ :: Post hoc next.
+! Crossing lines in a two-way plot suggest | interaction | no effect | equal variances | blocking :: Not parallel.
+#
+^ I can use multiple regression.
+- y = Xβ + ε; **β̂ = (XᵀX)⁻¹Xᵀy**. β_j: change per unit of x_j **holding others fixed**. Dummies; interactions; polynomials.
+- **F test**, **adjusted R²**, AIC/BIC, cross-validation. **Multicollinearity**: VIF. **Omitted variable bias**.
+- Diagnostics: residual, QQ, leverage, Cook's D.
+- **Logistic**: log-odds; e^{β} odds ratio.
+> log(p/(1 − p)) = −2 + 0.7x => odds × **2.01** per unit
+~ multicollinearity = predictors strongly related to one another
+~ adjusted R² = R² with a penalty for extra predictors
+? Adding a useless predictor makes R² | rise or stay the same | fall | negative | 1 :: Hence adjusted.
+?n ŷ = 5 + 2x₁ − 3x₂. What is the prediction at x₁ = 4, x₂ = 1? | 10 |  | 0 :: 5 + 2 × 4 − 3 × 1 = 10
+! A categorical variable with 4 levels needs how many dummies (with intercept)? | 3 | 4 | 1 | 2 :: Baseline.
+! A VIF of 20 warns of | multicollinearity | outliers | nonnormality | a small n :: Inflated SE.
+! In logistic regression a coefficient of 0 means an odds ratio of | 1 | 0 | ½ | e :: e⁰.
+#
+^ I can use nonparametric tests.
+- When assumptions fail or data are ranks. **Sign, Wilcoxon signed-rank** (paired), **Mann–Whitney** (two groups), **Kruskal–Wallis** (k), **Spearman**, **permutation**; **χ²** tables, **Fisher's exact** (small). KS.
+- Less power if normal (Wilcoxon ~95%), more with heavy tails.
+- χ² expected ≥ 5; df (r − 1)(c − 1).
+- McNemar for paired binary.
+> Pain scale 1–5, two groups => **Mann–Whitney**
+~ permutation test = comparing the result with shuffled labels
+~ rank = a value's place in order
+? Before/after ordinal scores of the same people: | Wilcoxon signed-rank | Mann–Whitney | Kruskal–Wallis | χ² :: Paired.
+?n A 3 × 4 table has how many degrees of freedom? | 6 |  | 0 :: (3 − 1) × (4 − 1) = 6
+!n In a χ² test one cell has 30 observed and 20 expected. What does it add? | 5 |  | 0 :: 10 × 10 ÷ 20 = 5
+! A permutation test is valid because under H₀ | labels are exchangeable | data are normal | n is large | variances are 0 :: Shuffle.
+! Three independent skewed groups: | Kruskal–Wallis | paired t | sign test | Pearson r :: Ranks.
+@y2 Modern physics | The discoveries of 1900–1930 that rebuilt physics.
+#
+^ I can use special relativity.
+. Particles in this atom's inner shells move fast enough for small relativistic effects. | {"params":{"protons":20,"neutrons":20,"electrons":20},"layers":{"electrons":true}}
+- **Postulates**: same laws; c constant. **γ = 1/√(1 − v²/c²)**. Time dilation Δt = γΔt₀; length L₀/γ; simultaneity is relative; **Lorentz** transform; velocity addition (u + v)/(1 + uv/c²).
+- **p = γmv; E = γmc²; E² = (pc)² + (mc²)²**; K = (γ − 1)mc².
+- Interval s² invariant. Muons. Twin.
+- Doppler √((1 + β)/(1 − β)).
+> v = 0.6c => γ **1.25**
+~ proper time = time measured by one clock present at both events
+~ rest energy = mc²
+?n v = 0.8c. What is γ? | 1.6667 |  | 0.001 :: 1 ÷ 0.6 = 1.6667
+?n A 100 m ship passes at γ = 2. How long does it look in your frame? | 50 | m | 0 :: 100 ÷ 2 = 50
+!n A particle with mc² = 3 GeV has pc = 4 GeV. What is E in GeV? | 5 | GeV | 0 :: (9 + 16) ÷ 5 = 5
+!n Two ships approach, each at 0.5c. What is their relative speed as a fraction of c? | 0.8 | c | 0 :: (0.5 + 0.5) ÷ (1 + 0.25) = 0.8
+! Two events at the same time in one frame, apart in space, are in a moving frame | not simultaneous | simultaneous | reversed always | the same place :: Relative.
+#
+^ I can explain photons and matter waves.
+. An electron drops a level and one photon leaves. | {"params":{"protons":1,"neutrons":0,"electrons":1},"layers":{"electrons":true}}
+- **Planck** E = hf solves the UV catastrophe; **photoelectric** K_max = hf − φ; **Compton** Δλ = (h/m_{e}c)(1 − cos θ), 0.00243 nm.
+- **de Broglie** λ = h/p; electron diffraction (Davisson–Germer); **Heisenberg** ΔxΔp ≥ ħ/2.
+- hc = 1,240 eV·nm.
+- Duality; pair production ≥ 1.022 MeV.
+> 400 nm on φ = 2.1 eV => 3.1 − 2.1 = **1.0 eV**
+~ work function = least energy to free an electron from a metal
+~ de Broglie wavelength = h divided by momentum
+?n What is the energy of a 620 nm photon in eV? | 2 | eV | 0 :: 1240 ÷ 620 = 2
+? Raising light's intensity (above threshold) raises | the number of electrons | their maximum energy | the work function | c :: More photons.
+!n A photon scatters straight back (180°). By how much does its wavelength grow, in pm (2.43 pm unit)? | 4.86 | pm | 0 :: 2.43 × 2 = 4.86
+! An electron is squeezed into a smaller space; its momentum spread | grows | shrinks | is 0 | is fixed :: Heisenberg.
+! Heavy objects show no wave effects since λ is | far too small | infinite | negative | fixed :: h tiny.
+#
+^ I can use the Bohr atom.
+. This hydrogen atom's allowed orbits were Bohr's bold guess. | {"params":{"protons":1,"neutrons":0,"electrons":1},"layers":{"nucleus":true,"electrons":true}}
+- **Rutherford** nucleus. **L = nħ**; r_n = n²a₀/Z (0.0529 nm); **E_n = −13.6 Z²/n² eV**.
+- Lines: Lyman (→1, UV), **Balmer** (→2, visible), Paschen. 1/λ = R(1/n_f² − 1/n_i²).
+- Franck–Hertz; Moseley. Fails: many electrons, intensities, angular momentum of ground state (0).
+- Lasers: stimulated emission.
+> What photon does the 3 → 2 jump in hydrogen give? => 13.6(1/4 − 1/9) = **1.89 eV**, 656 nm, red
+~ ground state = the lowest energy level
+~ ionization energy = energy to remove an electron fully
+?n What is the energy of n = 2 in hydrogen? | -3.4 | eV | 0 :: 0 − 13.6 ÷ 4 = -3.4
+?n What is the ionization energy of He⁺ (Z = 2) from its ground state? | 54.4 | eV | 0 :: 13.6 × 4 = 54.4
+!n The n = 3 orbit is how many times as wide as n = 1? | 9 |  | 0 :: 3 × 3 = 9
+! Visible hydrogen lines end at n = | 2 | 1 | 3 | 4 :: Balmer.
+! The Bohr model wrongly gives the ground state | angular momentum ħ | energy −13.6 eV | size 0.053 nm | one electron :: Really 0.
+#
+^ I can use the Schrödinger equation.
+. The electron is really a cloud whose shape comes from a wave equation. | {"params":{"protons":2,"neutrons":2,"electrons":2},"layers":{"electrons":true}}
+- **−(ħ²/2m)ψ'' + Uψ = Eψ**; |ψ|² density, normalized, continuous. 
+- **Box**: ψ_n = √(2/L) sin(nπx/L); **E_n = n²h²/8mL²**. Finite well leaks; **tunneling** T ~ e^{−2κL}. **Oscillator** (n + ½)ħω.
+- **Hydrogen**: n, l, m_l, m_s; **Pauli**.
+- Expectation ⟨x⟩ = ∫ψ*xψ.
+> Box E₁ = 2 eV => E₃ = **18 eV**
+~ tunneling = passing through a barrier that classical physics forbids
+~ zero-point energy = the lowest energy, above zero
+?n E₁ in a box is 3 eV. What photon energy lifts n = 1 to n = 2? | 9 | eV | 0 :: 3 × 4 − 3 = 9
+? For a particle in the n = 2 box state, the chance is zero at | the center | L/4 | 3L/4 | nowhere :: Node.
+!n How many electron states has l = 2? | 10 |  | 0 :: 2 × 5 = 10
+! Making a barrier twice as thick makes tunneling | far rarer (exponential) | half | double | the same :: e^{−2κL}.
+! Scanning tunneling microscopes work since current | depends steeply on distance | is constant | needs light | is magnetic :: Atoms.
+#
+^ I can explain nuclei.
+. Count nucleons; binding them loses a little mass. | {"params":{"protons":6,"neutrons":8,"electrons":6},"layers":{"nucleus":true}}
+- R = 1.2A^{1/3} fm. **Binding** Δm·931.5 MeV; peak near **Fe-56**, ~8.8 MeV/nucleon.
+- **α, β⁻, β⁺/EC, γ**; Q value; **N = N₀e^{−λt}**, activity λN; t½ = ln 2/λ. Series; dating.
+- **Fission** ~200 MeV; chain, critical; **fusion** D–T 17.6 MeV. Dose: Gy, Sv.
+- Strong force; neutrino saves energy in β.
+> A × 8 => radius × **2**
+~ activity = decays per second
+~ Q value = energy released in a reaction
+?n ²³⁸₉₂U emits an alpha. What is the daughter's Z? | 90 |  | 0 :: 92 − 2 = 90
+?n Activity falls from 800 to 100 Bq in 30 days. What is the half-life in days? | 10 | days | 0 :: 30 ÷ 3 = 10
+!n Mass falls by 0.01 u. How many MeV is released? | 9.315 | MeV | 0 :: 0.01 × 931.5 = 9.315
+! Beta decay's spread of electron energies led to the idea of the | neutrino | photon | proton | alpha :: Pauli.
+! Both fission of heavy and fusion of light nuclei release energy because | binding per nucleon peaks in the middle | mass grows | protons vanish | gravity helps :: Iron.
+@y2 Classical mechanics | Newton's physics rebuilt around energy and symmetry.
+#
+^ I can use Lagrangians.
+. Choose r and θ for this orbit and the equations follow. | {"params":{"speed":29.8},"layers":{"path":true}}
+- **L = T − V**; **d/dt(∂L/∂q̇) = ∂L/∂q** from **δS = 0**. Generalized coordinates remove constraint forces.
+- **Cyclic** q: p = ∂L/∂q̇ conserved. **Noether**: symmetry → conservation. Constraints: Lagrange multipliers.
+- L not unique: + dF/dt.
+- Steps: T, V, L, equations, check limits.
+> Pendulum: L = ½ml²θ̇² + mgl cos θ => **θ̈ = −(g/l) sin θ**
+~ generalized coordinate = any variable that fixes the configuration
+~ cyclic coordinate = one that does not appear in L
+? Time symmetry gives conservation of | energy | momentum | angular momentum | charge :: Noether.
+? For L = ½m(ṙ² + r²θ̇²) − V(r), the conserved quantity is | mr²θ̇ | mṙ | r | θ :: θ cyclic.
+!n How many degrees of freedom has a double pendulum in a plane? | 2 |  | 0 :: 4 − 2 = 2
+! A bead on a frictionless fixed wire: the wire's force | never appears in L | equals mg | adds energy | is V :: Constraint.
+! Adding a constant to V changes | nothing in the motion | the period | momentum | mass :: Derivatives.
+#
+^ I can use Hamiltonians.
+. Energy as a function of position and momentum fixes the whole motion. | {"params":{"speed":29.8},"layers":{"well":true,"path":true}}
+- **H = Σp q̇ − L** (= T + V usually). **q̇ = ∂H/∂p, ṗ = −∂H/∂q**. First order, **phase space**.
+- **Poisson bracket** {f, g}; df/dt = {f, H} + ∂f/∂t. {q, p} = 1 → quantum [x, p] = iħ.
+- **Liouville**: phase volume preserved. Canonical transforms; action–angle.
+- Oscillator orbits are ellipses.
+> H = p²/2m + ½kx² => ẋ = p/m, **ṗ = −kx**
+~ phase space = the space of positions and momenta
+~ Poisson bracket = the classical cousin of the commutator
+? If H has no explicit time dependence then | H is conserved | p is conserved | L = 0 | q is cyclic :: dH/dt = 0.
+? A quantity f with {f, H} = 0 is | conserved | zero | growing | cyclic :: Constant.
+!n A system of 5 free particles in 3-D has a phase space of what dimension? | 30 |  | 0 :: 2 × 3 × 5 = 30
+! Paths in phase space never cross because | the state fixes the future | energy is zero | they are circles | mass is constant :: Unique.
+! Liouville's theorem says a blob in phase space keeps its | volume | shape | position | energy spread zero :: Incompressible.
+#
+^ I can solve central-force problems.
+. Try speeds that give circles, ellipses and escape. | {"params":{"speed":38},"layers":{"path":true,"areas":true,"well":true}}
+- **Reduced mass** μ = m₁m₂/(m₁ + m₂). L conserved → plane, equal areas. **Effective potential** V + L²/2μr².
+- **Kepler**: r = p/(1 + e cos θ); E < 0 ellipse, 0 parabola, > 0 hyperbola. T² = 4π²a³/GM. E = −GMm/2a.
+- **Bertrand**: only 1/r and r² close always. Precession hints at extra forces.
+- **Scattering**: Rutherford ∝ 1/sin⁴(θ/2).
+> An orbit has e = 0.5. Compare its far and near distances => r_max/r_min = 1.5/0.5 = **3**
+~ effective potential = potential plus the centrifugal term
+~ eccentricity = how stretched an orbit is
+?n Two equal masses of 4 kg: what is the reduced mass? | 2 | kg | 0 :: 4 × 4 ÷ (4 + 4) = 2
+? A comet with E > 0 follows a | hyperbola | circle | ellipse | parabola :: Unbound.
+!n Perihelion 1 AU, aphelion 7 AU. What is the period in years? | 8 | y | 0 :: 4 × 2 = 8
+! A circular orbit sits at the ___ of the effective potential. | minimum | maximum | zero | edge :: Stable.
+! Slow turning of Mercury's ellipse beyond Newton was explained by | general relativity | drag | Vulcan | tides alone :: 43″/century.
+#
+^ I can analyze small oscillations.
+. Nudge a circular orbit and it oscillates gently about it. | {"params":{"speed":31},"layers":{"path":true}}
+- Near a minimum: V ≈ ½ΣK_{ij}x_{i}x_j. **det(K − ω²M) = 0** → **normal modes**: all move at one frequency.
+- Two masses, three springs k: ω² = k/m (in phase), 3k/m (out).
+- **Beats** from weak coupling. Damped, driven: amplitude F₀/m/√((ω₀² − ω²)² + (γω)²); **Q** = ω₀/γ.
+- Chain → dispersion, waves.
+> Symmetric mode: middle spring unstretched => ω = **√(k/m)**
+~ normal mode = a motion in which every part has the same frequency
+~ quality factor = sharpness of resonance
+?n How many normal modes have 3 coupled masses on a line? | 3 |  | 0 :: 1 + 1 + 1 = 3
+? A zero-frequency mode means | the system can drift as a whole | it is unstable | an error | resonance :: Free molecule.
+!n k/m = 9 for two masses and three equal springs. What is ω² of the out-of-phase mode? | 27 |  | 0 :: 3 × 9 = 27
+! At high Q the resonance peak is | tall and narrow | short and wide | absent | at 0 :: Low damping.
+! Weakly joined pendulums trade energy at the | difference of mode frequencies | sum | average | natural only :: Beats.
+#
+^ I can analyze rigid bodies.
+. Earth's own axis wobbles like a slow top while it orbits. | {"params":{"speed":29.8},"layers":{"path":true}}
+- **Inertia tensor** I; **principal axes**. L = Iω not always ∥ ω. **Euler's equations** I₁ω̇₁ = (I₂ − I₃)ω₂ω₃ + τ₁.
+- **Intermediate axis** spin is unstable (tennis racket). **Precession** Ω = mgr/(Iω). Free precession.
+- **Rotating frames**: centrifugal, **Coriolis** −2mω × v.
+- Euler angles.
+> Fast top precesses => slower as **spin rises**
+~ principal axis = an axis about which L is parallel to ω
+~ Coriolis force = an apparent sideways force in a rotating frame
+? A book flipped about its middle-length axis | tumbles unstably | spins steadily | stops | precesses slowly :: Intermediate.
+? In the Northern Hemisphere, moving air is deflected | to the right | to the left | up | not at all :: Coriolis.
+!n A top precesses at 2 rad/s. If its spin doubles, what is the rate? | 1 | rad/s | 0 :: 2 ÷ 2 = 1
+! The inertia tensor in principal axes is | diagonal | zero | antisymmetric | all equal :: Three moments.
+! Unbalanced tires shake because | L is not along the axle | they are round | I = 0 | gravity is off :: Dynamic balance.
+@y2 Mathematical methods | The working mathematician's kit for physical science.
+#
+^ I can use complex numbers.
+. A turning complex number has a wave as its shadow. | {"params":{"amp":0.4,"phase":90},"layers":{"rope":true,"second":true}}
+- **z = re^{iθ}**; Euler; roots; log is many-valued. Use **e^{iωt}** for oscillations, take Re.
+- **Phasors**: derivative → iω. |z₁ + z₂|² = |z₁|² + |z₂|² + 2|z₁||z₂|cos Δφ (interference).
+- cos³θ, sums via geometric series. Hyperbolic: cosh ix = cos x.
+- Impedance.
+> Re[(3 − 4i)e^{iωt}] => amplitude **5**
+~ phasor = a complex number standing for amplitude and phase
+~ principal value = the chosen branch of a many-valued function
+?n What is |(1 + i)⁴|? | 4 |  | 0 :: 2 × 2 = 4
+? i^{i} (principal value) is | e^{−π/2} | −1 | i | 1 :: e^{i·iπ/2}.
+!n Two waves of amplitude 3 and 4 are 90° out of phase. What is the total amplitude? | 5 |  | 0 :: (9 + 16) ÷ 5 = 5
+! d²/dt² of Ae^{iωt} is | −ω²Ae^{iωt} | iωA | ω²A | A/ω² :: (iω)².
+! cosh(ix) = | cos x | i sin x | cosh x | −cos x :: Euler.
+#
+^ I can use Fourier series.
+. Add a second wave: two sines already bend toward new shapes. | {"params":{"amp":0.4,"amp2":0.15,"length":1.5},"layers":{"rope":true,"second":true}}
+- f = a₀/2 + Σ(a_n cos nx + b_n sin nx); **a_n = (1/π)∫f cos nx**. Even → cos; odd → sin. Complex c_n.
+- **Convergence**: at jumps, midpoint; **Gibbs** ~9%. Smooth → fast decay. **Parseval**.
+- **Transform**: f̂(k); Gaussian ↔ Gaussian; ΔxΔk ≥ ½; convolution ↔ product.
+- Square wave: (4/π)Σ sin((2k+1)x)/(2k+1).
+> At a jump from 0 to 1 the series gives => **½**
+~ orthogonal functions = functions whose product integrates to zero
+~ Parseval's theorem = total energy equals the sum over harmonics
+? The Fourier series of an odd function has only | sines | cosines | constants | even terms :: Symmetry.
+? A narrower pulse has a frequency spread that is | wider | narrower | zero | the same :: Uncertainty.
+! A square wave's harmonics fall as | 1/n | 1/n² | e^{−n} | n :: Jump.
+! Gibbs overshoot near a jump, with more terms, | moves closer but does not shrink | vanishes | doubles | becomes 0 :: 9%.
+!n What is the average value of sin²x over a period? | 0.5 |  | 0 :: 1 ÷ 2 = 0.5
+#
+^ I can use vector calculus in physics.
+. Pressure waves are divergence in action: air crowds and spreads. | {"params":{"amp":0.3},"layers":{"air":true}}
+- **∇, ∇·, ∇×, ∇²** in Cartesian, **cylindrical, spherical** (∇²f = (1/r²)∂_r(r²∂_r f) + …).
+- Identities: ∇×∇f = 0; ∇·∇×A = 0; ∇×(∇×A) = ∇(∇·A) − ∇²A.
+- **Continuity**: ∂ρ/∂t + ∇·J = 0. **Index** notation, δ_ij, ε_ijk. **δ function**: ∇²(1/r) = −4πδ³(r).
+- **Helmholtz**.
+> ∇·(r̂/r²) => **4πδ³(r)**
+~ continuity equation = local conservation written as a PDE
+~ Kronecker delta = 1 if indices match, else 0
+? ∂ρ/∂t + ∇·J = 0 states | conservation of charge | Ohm's law | Gauss's law | energy loss :: Local.
+?n What is δ_ii summed over 3 dimensions? | 3 |  | 0 :: 1 + 1 + 1 = 3
+! ∇²(r²) in 3-D is | 6 | 2 | 3 | 0 :: 2 + 2 + 2.
+! If ∇×E = 0 then E can be written as | −∇V | ∇×A | a constant | ∇·V :: Potential.
+!n What is ∇·r in three dimensions? | 3 |  | 0 :: 1 + 1 + 1 = 3
+#
+^ I can solve PDEs by separation.
+. A standing wave is a separated solution: shape times oscillation. | {"params":{"amp":0.4,"amp2":0.4},"layers":{"rope":true,"second":true}}
+- **Wave** u_tt = c²u_xx; **heat** u_t = αu_xx; **Laplace** ∇²u = 0; Schrödinger.
+- **Separate** u = X(x)T(t) → constant −k²; boundary conditions pick k_n; sum with Fourier coefficients.
+- Special functions: **Legendre** (sphere), **Bessel** (cylinder), Hermite. **Green's functions**.
+- d'Alembert f(x − ct) + g(x + ct).
+> Heat, ends at 0: mode n decays as e^{−α(nπ/L)²t} => high n **vanish first**
+~ separation of variables = trying a product of one-variable functions
+~ Green's function = the response to a point source
+? A round drum's radial shapes are | Bessel functions | sines | Legendre polynomials | exponentials :: Cylinder.
+?n In heat flow mode 1 decays at rate 2 per second. What is the rate for mode 3? | 18 | 1/s | 0 :: 2 × 3 × 3 = 18
+! A solution of Laplace's equation has its maximum | on the boundary | inside | at the center | nowhere :: Maximum principle.
+! f(x − ct) is a wave moving | right at speed c | left | nowhere | outward :: Shape kept.
+! Boundary conditions turn k into | discrete values | any value | zero | complex always :: nπ/L.
+@y2 Electronics | Build circuits that amplify, switch and decide.
+#
+^ I can use diodes.
+- **p–n junction**: depletion; conducts forward (~**0.7 V** Si, 0.2–0.3 Schottky, 2–3 LED). I = I_s(e^{V/nV_T} − 1), V_T ≈ 25 mV.
+- **Rectifier**: half, bridge (2 drops); capacitor filter ripple ≈ I/(fC). **Zener** regulates. Clipper, clamp.
+- LED resistor R = (V_s − V_f)/I.
+- Photodiode, solar cell.
+> 5 V, red LED 2 V, 10 mA => **300 Ω**
+~ rectifier = a circuit that turns AC into DC
+~ depletion region = the zone at a junction empty of free carriers
+?n A 9 V supply, 3 V LED and 20 mA. What resistor? | 300 | Ω | 0 :: (9 − 3) ÷ 0.02 = 300
+? A bridge rectifier uses | both halves of the wave | only the positive half | no diodes | a Zener :: 4 diodes.
+!n A bridge's silicon diodes drop how much in total? | 1.4 | V | 0 :: 2 × 0.7 = 1.4
+! A Zener diode is used in | reverse breakdown | forward only | no bias | light :: Regulate.
+! A larger filter capacitor makes ripple | smaller | larger | faster | the same :: 1/C.
+#
+^ I can use transistors.
+- **BJT**: I_C = βI_B; active V_BE ≈ 0.7; saturation V_CE ≈ 0.2 (switch). **MOSFET**: gate voltage > V_th; I_D = ½k(V_GS − V_th)²; no gate current.
+- **Common emitter** gain ≈ −R_C/R_E (with R_E), **follower** gain ~1, low output Z. g_m = I_C/V_T.
+- Bias with divider. **CMOS** inverter: little static power.
+- Flyback diode on coils.
+> I_B 20 μA, β 100 => I_C **2 mA**
+~ gain = output change divided by input change
+~ threshold voltage = the gate voltage where a MOSFET turns on
+?n β = 150 and I_C = 3 mA. What is the base current in μA? | 20 | μA | 0 :: 3000 ÷ 150 = 20
+? To drive a motor from a microcontroller pin, use | a transistor switch | the pin directly | a Zener | a capacitor :: Current.
+!n R_C = 4.7 kΩ and R_E = 470 Ω. What is the approximate voltage gain? | -10 |  | 0 :: 0 − 4700 ÷ 470 = -10
+! An emitter follower is used to | buffer | invert | rectify | oscillate :: Low output impedance.
+! CMOS chips use most power when they | switch | sit still | are off | are cold :: CV²f.
+#
+^ I can use op-amps.
+- **Golden rules** with negative feedback: V₊ = V₋; no input current.
+- **Inverting** −R_f/R_in; **noninverting** 1 + R_f/R_g; follower 1; **summing**, **difference**, integrator −1/(RC)∫, comparator (no feedback), Schmitt trigger.
+- Real: GBW (gain × bandwidth), slew rate, offset, rails.
+- **Filters**: f_c = 1/(2πRC).
+> R_f 100 k, R_in 10 k, V_in 0.2 V => **−2 V**
+~ negative feedback = sending output back to oppose the input
+~ gain–bandwidth product = the constant product of gain and top frequency
+?n A noninverting amplifier has R_f = 90 kΩ and R_g = 10 kΩ. What is its gain? | 10 |  | 0 :: 1 + 90 ÷ 10 = 10
+?n GBW is 1 MHz and gain 50. What is the bandwidth in kHz? | 20 | kHz | 0 :: 1000 ÷ 50 = 20
+! In an inverting amplifier the minus input sits at | virtual ground | the supply | V_in | V_out :: V₊ = 0.
+! Without feedback an op-amp acts as a | comparator | follower | filter | resistor :: Rails.
+! Hysteresis in a Schmitt trigger prevents | chatter from noise | gain | heat | offset :: Two thresholds.
+#
+^ I can use digital logic.
+- **Gates**, truth table → SOP → **K-map**. NAND universal. **Adders, mux, decoder**. **Flip-flops** (D, JK, T), registers, **counters** (mod n), **FSM** (Moore/Mealy).
+- Levels, noise margin; propagation delay, **setup/hold**; metastability → synchronizer.
+- **ADC/DAC**: resolution V_ref/2ⁿ. Pull-ups; debouncing. Microcontroller, PWM.
+- FPGA.
+> 10-bit ADC, 5 V => **4.9 mV** a step
+~ setup time = how long data must be steady before the clock edge
+~ duty cycle = the percent of time a pulse is on
+?n How many flip-flops does a mod-10 counter need? | 4 |  | 0 :: 2 + 2 = 4
+?n A 5 V PWM signal has a 30% duty cycle. What is its average voltage? | 1.5 | V | 0 :: 5 × 0.3 = 1.5
+!n An 8-bit ADC spans 0–2.56 V. How many mV is one step? | 10 | mV | 0 :: 2560 ÷ 256 = 10
+! A pushbutton counts several times per press due to | bounce | setup time | noise margin | PWM :: Debounce.
+! In a Moore machine outputs depend on | the state only | input only | state and input | the clock :: Mealy uses both.

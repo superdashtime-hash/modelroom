@@ -1,0 +1,575 @@
+@y4 Game theory | How people choose when the result depends on others.
+#
+^ I can find Nash equilibria.
+- **Players, strategies, payoffs.** **Dominant**, iterated elimination, best response. **Nash**: nobody gains by changing alone.
+- **Mixed**: choose odds that make the **other** indifferent. Nash 1950: every finite game has one.
+- **Classics**: prisoner's dilemma, coordination, battle of the sexes, chicken, matching pennies. **Focal points** (Schelling); Pareto and risk dominance.
+- **Cournot, Bertrand, Hotelling**.
+> Cournot, P = 12 − Q, zero cost => each q = 12/3 = **4**, P = 4
+~ best response = the best choice given what others do
+~ dominant strategy = best no matter what others do
+?n P = 30 − Q with zero cost and two Cournot firms. How much does each make? | 10 |  | 0 :: 30 ÷ 3 = 10
+?n You win 3 if both show heads and 1 if both show tails, else 0. The other mixes heads with chance q so that 3q = 1 − q. What is q? | 0.25 |  | 0 :: 1 ÷ (3 + 1) = 0.25
+! In the prisoner's dilemma the equilibrium is | worse for both than cooperating | best for both | random | unstable :: Dominance.
+! Two firms with equal cost c set prices for the same good. Bertrand predicts price | c | monopoly level | above c | 0 always :: Undercutting.
+! Matching pennies has | only a mixed equilibrium | two pure ones | none | a dominant strategy :: 50–50.
+#
+^ I can solve extensive-form games.
+- **Tree**: nodes, **information sets**. **Backward induction**; **subgame perfection** (Selten) removes **non-credible threats**.
+- **Entry** game; **Stackelberg** first mover; **ultimatum**, centipede: people differ from theory. **Bargaining** Rubinstein: share 1/(1 + δ).
+- **Commitment**: burn bridges. Zermelo: chess.
+- Strategy = plan at **every** node.
+> Entrant in, incumbent: fight 0, share 2 => shares; so **enter**
+~ subgame = a part of the tree that can stand alone
+~ credible threat = one you would really carry out
+?n P = 24 − Q, zero cost. The Stackelberg leader makes a/2. How much is that? | 12 |  | 0 :: 24 ÷ 2 = 12
+?n In Rubinstein bargaining with δ = 0.6, what share goes to the first proposer? | 0.625 |  | 0 :: 1 ÷ (1 + 0.6) = 0.625
+! In ultimatum experiments people often | reject low offers | accept anything | offer 0 | refuse to play :: Fairness.
+! Limiting your own options can help because it | makes a promise or threat believable | confuses you | adds information sets | saves time :: Commitment.
+! A Nash equilibrium that rests on an empty threat is not | subgame perfect | Nash | pure | feasible :: Selten.
+#
+^ I can analyze repeated games.
+- **Finite, known end**: unravels. **Infinite**: value 1 + δ + … = 1/(1 − δ). **Grim trigger** works if **δ ≥ (D − C)/(D − P)**.
+- **Folk theorem**: many outcomes. **Tit-for-tat**; noise → forgiving. **Reputation**; cartels: monitoring, green-porter wars.
+- Renegotiation. Evolution: **ESS**, hawk–dove V/C.
+- Institutions, norms.
+> C 3, D 5, P 1 => δ ≥ 2/4 = **0.5**
+~ discount factor = how much tomorrow counts compared with today
+~ folk theorem = patient players can sustain almost any fair-enough outcome
+?n Cooperate pays 4, cheating 10, punishment 2. What is the least δ for grim trigger? | 0.75 |  | 0 :: (10 − 4) ÷ (10 − 2) = 0.75
+?n What is 5 per period forever worth with δ = 0.9? | 50 |  | 0 :: 5 ÷ (1 − 0.9) = 50
+! A prisoner's dilemma repeated exactly 10 times has, in theory, | defection every round | full cooperation | tit-for-tat | no equilibrium :: Unravel.
+!n Hawk–dove with V = 2, C = 8. What share are hawks at the ESS? | 0.25 |  | 0 :: 2 ÷ 8 = 0.25
+! Cartels break up more often if | cheating is hard to see | firms are few | sales are steady | δ is high :: Monitor.
+#
+^ I can use incomplete information.
+- **Types**, priors: **Bayesian Nash** (Harsanyi). **Signaling** (Spence): separating vs. pooling, costly; **screening** (menus). **Adverse selection** (Akerlof), **moral hazard**.
+- **Auctions**: English, Dutch, first price (bid (n − 1)/n·v uniform), **second price: truth**; **revenue equivalence**; **winner's curse**. **Mechanism design**, revelation, VCG; matching (Gale–Shapley).
+- Cheap talk; herding.
+- PBE.
+> Second price, bids 10, 8, 5 => winner pays **8**
+~ signaling = taking a costly action to show your type
+~ winner's curse = winning because you guessed too high
+?n First-price auction, values uniform on 0–100, 4 bidders. What should value 80 bid? | 60 |  | 0 :: 80 × 3 ÷ 4 = 60
+? In a sealed second-price auction the best bid is | your true value | half of it | above it | zero :: Vickrey.
+! A long warranty is a good signal of quality as it is | cheaper for makers of good products | required | free for all | unseen :: Costly to fake.
+! Insurance firms offering high and low deductibles are | screening | signaling | bluffing | pooling :: Self-select.
+! *Market for lemons* shows how hidden quality may | shrink or destroy a market | raise quality | end risk | fix prices :: Akerlof.
+@y4 Strategy | Why some organizations do better than others, and how to choose.
+#
+^ I can analyze an industry.
+- **PESTEL**; **Porter five forces**: rivalry, entrants, substitutes, buyers, suppliers (+ complements). **Entry barriers**: scale, network, switching costs, access.
+- **Life cycle**; strategic groups; HHI; hypercompetition; **platforms** (tipping, multi-homing). Disruption (Christensen).
+- Define the market. Forces → profit.
+- Industry vs. firm effects.
+> Airlines: low switching, high fixed cost => **weak** profits
+~ barrier to entry = something that keeps new rivals out
+~ network effect = value rising with number of users
+? Few powerful engine makers selling to many plane builders shows strong | supplier power | buyer power | substitutes | entry :: Porter.
+?n Shares are 40, 30, 20 and 10%. What is the HHI? | 3000 |  | 0 :: 40 × 40 + 30 × 30 + 20 × 20 + 10 × 10 = 3000
+! Video calls are, for business flights, a | substitute | rival airline | supplier | complement :: Same need.
+! Disruptive entrants usually start with | simpler, cheaper offers for overlooked users | top customers | best quality | big ads :: Christensen.
+! High exit barriers tend to make rivalry | stronger | weaker | end | illegal :: Trapped capacity.
+#
+^ I can explain competitive advantage.
+- **Generic** (Porter): **cost, differentiation, focus**; stuck in the middle; Blue Ocean. **Value chain**, activity fit (Southwest, IKEA).
+- **RBV: VRIO**: valuable, rare, inimitable, organized; core competence; **dynamic capabilities**. Imitation barriers: causal ambiguity, path dependence.
+- Advantage = wider **WTP − cost** gap. First mover ±.
+- Learning curve.
+> WTP 100, cost 60 vs. rival 90, 55 => **40 > 35**
+~ sustained advantage = one that rivals cannot copy soon
+~ value created = willingness to pay minus cost
+?n Learning curve 80%: unit 1 takes 100 h. How long does unit 4 take? | 64 | h | 0 :: 100 × 0.8 × 0.8 = 64
+? A resource that is valuable but common gives | parity | sustained advantage | loss | monopoly :: VRIO.
+! IKEA is hard to copy since its activities | fit and reinforce one another | are secret | are patented | are few :: System.
+! *Stuck in the middle* means | neither low cost nor different | average size | central location | two products :: Porter.
+! Luxury watches compete by | differentiation focus | broad cost | low price | scale only :: Narrow, high.
+#
+^ I can judge diversification and scope.
+- **Vertical** integration (Williamson: asset specificity, hold-up; make/buy); **horizontal**; **related vs. conglomerate** (discount). **Tests** (Porter): attractive, cost of entry, **better off**. Parenting.
+- **BCG** matrix; GE. **Modes**: build, borrow (alliance), buy. **Global**: CAGE, integration–responsiveness; entry modes.
+- Synergy skeptic. Spin-offs.
+- Agency motives.
+> Specialized die for one buyer => **hold-up** risk → integrate
+~ asset specificity = value lost if an asset is moved to another use
+~ core competence = a shared skill behind many products
+? A slow-growth business with a big share is, in the BCG matrix, a | cash cow | star | dog | question mark :: Milk it.
+? Investors can diversify themselves, so firms need | real synergy | more units | less debt | luck :: Better-off test.
+! Lots of local taste and little scale calls for a ___ strategy. | multidomestic | global standard | export-only | monopoly :: Responsive.
+! CAGE measures distance that is cultural, administrative, geographic and | economic | emotional | ethical | electrical :: Ghemawat.
+! Alliances often beat takeovers when | needs are uncertain and partial | control must be full | partners are rivals in all | cash is unlimited :: Flexible.
+#
+^ I can plan execution.
+- **Structure follows strategy**: functional, divisional, matrix. **7S; balanced scorecard; OKRs**; incentives, culture (*eats strategy*). **Kotter** 8 steps; ambidexterity (explore/exploit).
+- **Governance**: board, CEO duality, ESG, stakeholders. Emergent vs. deliberate (Mintzberg); scenario planning; red team.
+- Case method: diagnosis → options → recommend.
+- Good strategy: **kernel** (Rumelt).
+> Goal *be #1* is not a strategy => need **diagnosis, policy, actions**
+~ emergent strategy = a pattern that forms without being planned
+~ balanced scorecard = measures of finance, customer, process and learning
+? Rumelt's kernel starts with | a diagnosis | a slogan | a budget | a chart :: What's going on.
+? The first of Kotter's steps is | create urgency | celebrate | hire | anchor culture :: Why now.
+! Paying sales staff only for volume while strategy says *profit* is | misaligned incentives | a scorecard | ambidexterity | fit :: Reward A.
+! Honda's small bikes in the US are the classic case of | emergent strategy | failure | forecasting | acquisition :: 1960s.
+! Exploring new businesses and running old ones well together is | ambidexterity | duality | focus | parity :: March.
+@y4 Behavioral economics | How real people decide, and why it matters.
+#
+^ I can explain heuristics and biases.
+- **Bounded rationality** (Simon); System 1/2. **Tversky–Kahneman**: **representativeness** (Linda, base rates), **availability**, **anchoring**. **Overconfidence**, hindsight, confirmation, sunk cost, gambler's/hot hand.
+- **Rational benchmark** first. Gigerenzer: fast & frugal, natural frequencies help.
+- Debias. Replication.
+- Markets may or may not fix it.
+> Linda: teller **and** feminist > teller? => impossible: **conjunction**
+~ heuristic = a mental shortcut
+~ base rate = how common something is to begin with
+?n 1 in 100 has a condition; the test finds all of them and wrongly flags 9 of 99 others. What is the chance a positive person has it? | 0.1 |  | 0 :: 1 ÷ (1 + 9) = 0.1
+? People fear plane crashes after news of one: | availability | anchoring | representativeness | sunk cost :: Vivid.
+! After five reds a gambler bets on black as *due*. This is the | gambler's fallacy | hot hand | anchor | hindsight bias :: Independent.
+! A shirt *was $80, now $40* works by | anchoring | base rates | overconfidence | availability :: First number.
+! Finishing a bad movie because you paid is | the sunk cost fallacy | loss aversion only | rational | discounting :: Past cost.
+#
+^ I can use prospect theory.
+- **Reference point**; **loss aversion** λ ~2; **diminishing sensitivity**: risk averse in gains, seeking in losses; **probability weighting**: overweight small. v = x^{.88}, −2.25(−x)^{.88}.
+- **Endowment effect** (mugs), **status quo**, framing (disease), disposition effect, equity premium. **Mental accounting** (Thaler). Reference-dependent labor: taxis.
+- Allais, Ellsberg.
+- Kőszegi–Rabin.
+> 50–50 win 150, lose 100: refuse => λ > **1.5**
+~ loss aversion = losses hurt more than equal gains please
+~ endowment effect = valuing a thing more once you own it
+?n With value x for gains and 2x for losses, how does a 50–50 bet of +100 or −60 feel? | -10 |  | 0 :: 0.5 × 100 − 0.5 × 2 × 60 = -10
+? Selling winners early and holding losers is the | disposition effect | endowment effect | equity puzzle | anchor :: Reference = price paid.
+! People buy both lottery tickets and insurance because they | overweight small chances | love risk always | hate risk always | ignore chance :: Weighting.
+! *90% survive* beats *10% die* although equal: | framing | endowment | hindsight | sunk cost :: Reference.
+! Treating a tax refund as *fun money* is | mental accounting | loss aversion | discounting | anchoring :: Not fungible.
+#
+^ I can explain time preferences.
+- **Exponential** δ^{t}: consistent. **Present bias β–δ** (Laibson): u₀ + βΣδ^{t}u_t → **reversal**, procrastinate. **Naive vs. sophisticated**; **commitment devices** (Save More Tomorrow, StickK).
+- Projection bias, gym contracts (DellaVigna–Malmendier). Self-control; temptation goods. Marshmallow: revisited.
+- Welfare: which self?
+- Social: **fairness**, reciprocity, inequity aversion.
+> β = 0.5: task cost 10 now, benefit 15 tomorrow => 7.5 < 10: **delay**; planned for later: do
+~ present bias = extra weight on right now
+~ commitment device = limiting your future choices on purpose
+?n β = 0.6, δ = 1. What is 50 next week worth today? | 30 |  | 0 :: 0.6 × 50 = 30
+? Preferring $100 today to $110 tomorrow, but $110 in 31 days to $100 in 30, shows | present bias | exponential discounting | patience | risk love :: Reversal.
+! A person who knows about their own present bias may | pay for commitment | ignore it | never save | discount exponentially :: Sophisticated.
+! *Save More Tomorrow* works by taking savings from | future raises | today's pay | taxes | gifts :: No loss now.
+! People who pay monthly for a gym yet rarely go are mostly | overly optimistic about themselves | rational | uninformed of price | loss averse :: Naive.
+#
+^ I can design and judge nudges.
+- **Nudge** (Thaler–Sunstein): steer without banning or large costs. **Defaults** (401(k), organ), salience, **social norms**, reminders, simplify, timing: **EAST**. **Sludge**.
+- **Evidence**: defaults strong; average effects ~1–2 points in large trials (publication bias). Boosts. **Libertarian paternalism** critique: autonomy, manipulation, i- vs. s-frame.
+- Test by RCT. Transparent.
+- Policy mix with taxes.
+> What did automatic enrollment do for retirement saving in one firm (Madrian–Shea)? => New staff taking part rose from 49% to **86%**
+~ choice architecture = how options are arranged and shown
+~ sludge = friction that makes good choices hard
+? Which is a nudge? | Putting fruit at eye level | Banning candy | A soda tax | A fine :: No force.
+? A subscription that takes ten calls to cancel is | sludge | a boost | a default | a norm :: Friction.
+! Telling homes how their energy use compares with neighbors uses | social norms | defaults | taxes | loss frames only :: Opower.
+! Critics worry nudges can distract from | larger reforms | reminders | data | trials :: Systems.
+! Large trials by nudge units found effects that were | smaller than in published papers | larger | zero always | negative :: Bias.
+@y4 Development economics | Why some places are poor, and what helps.
+#
+^ I can measure and explain poverty.
+. Income differs hugely across these lands, and most of the gap is between countries. | {"layers":{"lines":true}}
+- **Extreme**: $3.00/day (2021 PPP; earlier $2.15): ~1990 38% → **~10%** now; mostly sub-Saharan Africa. **FGT**: headcount, gap, severity. **MPI, HDI**.
+- **Growth**: Lewis dual economy; **poverty traps** (nutrition, big push); convergence? **East Asia**. **Inequality**: Kuznets, elephant curve.
+- *Poor Economics*; *Portfolios of the Poor*. Sen capability.
+- Structural change.
+> Line 3; incomes 1, 2, 4 => headcount **2/3**, gap (2 + 1)/9 = **⅓**
+~ poverty trap = being poor keeps you poor
+~ purchasing power parity = prices adjusted so money buys the same
+?n 40 of 200 people live under the line. What is the headcount rate in percent? | 20 | % | 0 :: 40 ÷ 200 × 100 = 20
+? Poverty gap adds to the headcount | how far below the line people are | the number of rich | growth | inflation :: Depth.
+! Sen measures development by | what people are able to do and be | GDP only | exports | roads :: Capability.
+! Lewis's model has growth come from | moving workers from farms to modern industry | aid | oil | saving nothing :: Surplus labor.
+! Since 1990 most of the fall in extreme poverty took place in | Asia | Europe | Africa | North America :: China, India.
+#
+^ I can discuss health and education.
+. Clean water, schools and clinics are spread unevenly over this map. | {"layers":{"lines":true}}
+- **Health**: ORS, vaccines, **bed nets free** (Cohen–Dupas), **deworming** (Miguel–Kremer; debate), CCT **Progresa**; anemia. Demand for prevention falls sharply with price.
+- **Education**: enrollment up, **learning crisis** (70% can't read a simple text at 10); **teaching at the right level**, structured pedagogy; not only inputs. Returns ~9%/yr.
+- **Gender**: missing women, microfinance; quotas. Child labor; fertility.
+- Early years.
+> Nets: 0 → $0.60 price => uptake **−60 points**
+~ conditional cash transfer = money tied to school or clinic visits
+~ externality = effect on others, such as less disease around
+? Deworming showed the worth of measuring | spillovers to other children | prices | exam cheating | roads :: Externality.
+? Giving more textbooks alone mostly | helped only the top students | helped all | harmed all | cut attendance :: Glewwe.
+! Sorting children by what they can read, not age, is | teaching at the right level | tracking wealth | CCT | big push :: Pratham.
+! Progresa's gradual rollout allowed | a randomized evaluation | lower cost | fraud | taxation :: Mexico.
+! India's reserved seats for women leaders led to | more spending on needs women named, such as water | no change | fewer schools | war :: Chattopadhyay–Duflo.
+#
+^ I can discuss institutions and markets.
+. Borders drawn long ago still mark sharp jumps in income. | {"layers":{"lines":true}}
+- **AJR** 2001: settler mortality → institutions → income; **inclusive vs. extractive**; vs. geography (Sachs), culture. Colonial legacies: mita (Dell), slave trade (Nunn). Korea. Nobel 2024.
+- **Property rights**: titling; **credit**: moral hazard, **microcredit** modest (six RCTs); **insurance**; ROSCAs; mobile money **M-PESA**. **Corruption**; state capacity; conflict; resource curse; **aid** debate.
+- Trade, FDI.
+- Democracy → growth debate.
+> North vs. South Korea at night => same geography, different **institutions**
+~ extractive institutions = rules that let a few take from the many
+~ resource curse = rich in resources, poor in growth
+? Randomized studies find microcredit on average | helps some but does not transform incomes | ends poverty | ruins most | is unused :: Modest.
+? AJR use settler mortality as an | instrument for institutions | outcome | measure of GDP | control for trade :: IV.
+! M-PESA in Kenya made it easier to | send and receive help in bad times | borrow millions | pay tribute | mine gold :: Risk sharing.
+! Farm insurance is often little bought because of | distrust and cash timing | it being free | no risk | laws :: Pay at harvest helps.
+! Oil wealth can weaken | tax ties between state and citizens | sunlight | farming only | language :: Accountability.
+#
+^ I can judge trials and evidence.
+. A trial in one place may not carry over to another far away. | {"layers":{"lines":true}}
+- **RCT** (Banerjee, Duflo, Kremer, Nobel 2019): balance, ITT vs. TOT = ITT/compliance; cluster, power; spillovers.
+- **External validity** (Deaton), general equilibrium, scale-up (Kenya teachers), ethics, *small questions*. Meta-analysis; **cost-effectiveness**. **Cash transfers** (GiveDirectly; multiplier ~2.5), **graduation** programs.
+- Quasi: RDD, DiD. Local researchers.
+- Theory of change.
+> Offered: +4; 50% took it => TOT **8**
+~ intention to treat = effect of the offer, whether or not used
+~ external validity = whether results hold elsewhere
+?n The offer raises savings by 6 on average and 30% take it up. What is the effect on takers? | 20 |  | 0 :: 6 ÷ 0.3 = 20
+?n A program costs 500 and adds 25 school years in all. What is the cost per extra year? | 20 |  | 0 :: 500 ÷ 25 = 20
+! Randomizing by village rather than person mainly deals with | spillovers | cost | language | attrition :: Cluster.
+! Large cash transfers in Kenya raised | incomes even for neighbors | only prices | alcohol use | nothing :: Egger et al.
+! Kenya's contract teacher program worked with an NGO, but failed when run by government: a problem of | scale-up | randomization | sample size | translation :: Bold et al.
+@y4 Financial derivatives | Contracts whose value comes from something else.
+#
+^ I can price futures.
+- **F = Se^{(r − q)T}** or S(1 + r)^{T}; carry: storage +, convenience −. **Arbitrage**: cash and carry. **Margin**, mark to market. Contango/backwardation; **basis** risk.
+- **Hedge** h* = ρσ_S/σ_F; N = h*Q/size; beta hedge. FRA, **swaps**: fixed = par rate. Currency: covered parity.
+- Forward vs. futures: OTC/exchange.
+- Metallgesellschaft.
+> S 100, 5%, 1 y => **105**; market 108 → buy spot, sell futures: **3**
+~ basis = spot price minus futures price
+~ marking to market = settling gains and losses daily
+?n S = 200, simple rate 4% for 6 months, no income. What is the fair forward? | 204 |  | 0 :: 200 × (1 + 0.04 ÷ 2) = 204
+?n ρ = 0.9, σ_S = 0.04, σ_F = 0.045. What is the hedge ratio? | 0.8 |  | 0 :: 0.9 × 0.04 ÷ 0.045 = 0.8
+! A farmer who fears falling corn prices should | sell futures | buy futures | buy calls | do nothing :: Short hedge.
+!n Long 10 contracts of 100 units; the price rises 1.5. What is the gain? | 1500 |  | 0 :: 10 × 100 × 1.5 = 1500
+! If the futures price is far above carry, arbitrageurs | buy spot, sell futures | sell spot, buy futures | wait | buy both :: Cash and carry.
+#
+^ I can use option bounds and strategies.
+- **Bounds**: C ≥ S − Ke^{−rT}; **parity** C − P = S − Ke^{−rT}. American call, no dividend: never early; put may be. Convex in K.
+- **Spreads**: bull, bear, **butterfly**; straddle, strangle; collar. Intrinsic + time. Exotics: barrier, Asian, digital.
+- Structured products.
+- Payoff diagrams.
+> Bull 50/60, net cost 4 => max gain **6**, breakeven 54
+~ butterfly = buy one low, sell two middle, buy one high strike
+~ time value = option price beyond what exercise would pay now
+?n S = 50, PV(K) = 48, C = 5. What is P? | 3 |  | 0 :: 5 + 48 − 50 = 3
+?n A straddle at K = 100 costs 12. How far above 100 must the price end to break even? | 12 |  | 0 :: 0 + 12 = 12
+! A butterfly spread profits when the price ends | near the middle strike | far away | at zero | very high :: Low volatility.
+! Early exercise of an American call on a stock with no dividends | throws away time value | is best | is illegal | adds delta :: Sell instead.
+!n Bull call spread 100/110 costs 3. What is the largest profit? | 7 |  | 0 :: 110 − 100 − 3 = 7
+#
+^ I can use binomial and Black–Scholes pricing.
+- **Replicate**: Δ = (C_u − C_d)/(S_u − S_d). **Risk-neutral** p = (e^{rΔt} − d)/(u − d); u = e^{σ√Δt}. Backward; American max.
+- **Geometric Brownian**, **Itô**; **BS**: C = SN(d₁) − Ke^{−rT}N(d₂), d₁ = [ln(S/K) + (r + σ²/2)T]/σ√T. N(d₂) = risk-neutral chance of exercise; **no μ**.
+- **Implied volatility**, smile/skew. Assumptions fail: jumps, σ varies. Monte Carlo.
+- At-the-money ≈ 0.4Sσ√T.
+> S 100, σ 20%, 1 y ATM, r 0 => **~8**
+~ risk-neutral pricing = pretending assets grow at the risk-free rate, then discounting
+~ implied volatility = the volatility that makes the formula match the market price
+?n u = 1.2, d = 0.9, r = 5% per step (simple). What is p? | 0.5 |  | 0 :: (1.05 − 0.9) ÷ (1.2 − 0.9) = 0.5
+?n With that p, S = 100 and K = 100, what is the call worth, to 2 decimals? | 9.52 |  | 0.01 :: 0.5 × 20 ÷ 1.05 = 9.524
+! The stock's expected return does not appear in Black–Scholes because | the option can be hedged with the stock | it is zero | it is unknown to buyers only | of dividends :: Replication.
+! The volatility skew in stock index options shows the market fears | crashes | rises | dividends | low rates :: Puts dear.
+! N(d₂) is the risk-neutral probability that | the option ends in the money | the stock rises | the hedge fails | volatility falls :: Exercise.
+#
+^ I can hedge with the Greeks.
+- **Delta** N(d₁); **gamma**; **theta** (−); **vega**; rho. Θ + rSΔ + ½σ²S²Γ = rC. **Delta hedge**, rebalance; gamma-neutral needs options.
+- Long gamma pays theta; gains if realized > implied vol. **Portfolio insurance**, 1987. **VaR**, stress; counterparty, CVA. LTCM, CDS 2008; central clearing.
+- Real options.
+- Model risk.
+> Short 1,000 calls, Δ 0.6 => buy **600** shares
+~ gamma = how fast delta changes
+~ theta = value lost as time passes
+?n Δ = 0.5 and Γ = 0.04. The stock rises 2. What is the new Δ? | 0.58 |  | 0 :: 0.5 + 0.04 × 2 = 0.58
+?n Vega is 0.25 per volatility point. Volatility falls by 3 points. By how much does the option's value change? | -0.75 |  | 0 :: 0 − 0.25 × 3 = -0.75
+! Someone long options with delta hedged makes money if | the stock moves more than implied | nothing happens | time passes | volatility falls :: Gamma.
+! Gamma is largest for options that are | at the money near expiry | deep in the money | far out | long dated :: Peaks.
+! Central clearing after 2008 aims to cut | counterparty risk | delta | theta | dividends :: CCP.
+@y4 Entrepreneurship | Turn a problem worth solving into a venture.
+#
+^ I can judge an opportunity.
+- **Problem first**: pain, frequency; **jobs to be done**. **Sources**: change, tech, trends, own experience (Drucker). **Interviews**: *The Mom Test*: past behavior, not opinions.
+- **Market**: **TAM, SAM, SOM**, bottom-up. **Test**: feasible, viable, desirable; timing; founder fit. Effectuation (Sarasvathy). Social ventures.
+- Ideas are cheap.
+- Competitor map.
+> 20,000 shops × $600/y => SAM **$12M**
+~ jobs to be done = the progress a customer hires a product for
+~ TAM = all the money that could be spent on such a product
+?n 5,000 clinics could pay 2,400 a year and you expect 10%. What is yearly revenue? | 1200000 |  | 0 :: 5000 × 0.1 × 2400 = 1200000
+? A better interview question is | When did you last face this, and what did you do? | Would you buy my app? | Isn't it great? | How much do you like me? :: Past facts.
+! Starting with what you have and who you know is | effectuation | causation | arbitrage | pivoting :: Sarasvathy.
+! *Only 1% of China* as market size is weak because it is | top-down with no path | too small | illegal | precise :: Bottom-up.
+! The best evidence of demand is | people paying | praise | likes | a survey :: Behavior.
+#
+^ I can design and test a business model.
+- **Canvas**: 9 blocks. **Lean**: hypothesis → **MVP** → **build–measure–learn** → **pivot/persevere**; smoke test, concierge. **Models**: subscription, marketplace, freemium, ads, licensing.
+- **Unit economics**: **CAC, LTV = margin/churn, LTV/CAC > 3**, payback. **Product–market fit** (40% very disappointed; retention flat).
+- Vanity vs. actionable.
+- Cohorts.
+> $30/mo, 80% margin, churn 4% => LTV = 24/.04 = **$600**
+~ minimum viable product = the smallest thing that tests a key guess
+~ churn = the share of customers lost per period
+?n Ads cost 9,000 and bring 60 customers. What is CAC? | 150 |  | 0 :: 9000 ÷ 60 = 150
+?n Margin per customer is 20 a month and churn 5%. What is LTV? | 400 |  | 0 :: 20 ÷ 0.05 = 400
+! Total sign-ups ever is a | vanity metric | cohort | unit cost | pivot :: Only rises.
+! Dropbox tested demand first with | a video | a full product | a store | TV ads :: MVP.
+! Changing the customer but keeping the technology is a | pivot | failure | churn | scale-up :: Ries.
+#
+^ I can explain funding.
+- **Bootstrapping, friends, grants, crowdfunding, angels, VC, debt**, SBIR. **Stages**: pre-seed → A → …; **SAFE**, notes. **Pre + investment = post**; dilution; option pool; **liquidation preference**, anti-dilution, board, vesting 4 y/1 cliff.
+- VC math: power law, fund 10 y. **Pitch**: problem, solution, market, traction, team, ask. Runway = cash/burn. Exit: IPO, M&A.
+- Bias: women, minorities get little.
+- Not all need VC.
+> $2M on $8M pre => **20%**
+~ runway = months until the money is gone
+~ vesting = earning shares over time
+?n Cash is 600,000 and burn 50,000 a month. How many months of runway? | 12 |  | 0 :: 600000 ÷ 50000 = 12
+?n A founder with 60% sells 25% of the company in new shares. What percent is left? | 45 | % | 0 :: 60 × (1 − 0.25) = 45
+! An investor with a 1× preference put in 5M; the firm sells for 6M. The investor may take | 5M first | 1M | nothing | 6M always :: Before common.
+! VCs look for giant outcomes as | a few winners pay for most losers | rules demand it | small firms are bad | they like risk :: Power law.
+! Vesting protects a team if | a founder leaves early | sales fall | tax rises | a rival enters :: Cliff.
+#
+^ I can plan scaling.
+- **Growth**: channels, viral k = invites × conversion, referral, sales; **chasm** (Moore), beachhead. **Blitzscaling** vs. steady; premature scaling top killer. Network effects.
+- **Organize**: hire, culture, process, delegation; founder → CEO. **Ops**: quality, cash. **Legal**: entity, IP (patent, mark, secret), contracts, privacy.
+- Ethics: Theranos, FTX. **Fail** well: ~half close in 5 y.
+- Intrapreneurs.
+> Each invites 5, 10% join => k **0.5** < 1
+~ viral coefficient = new users each user brings
+~ beachhead market = the small first segment to win
+?n Each user invites 8 people and 25% join. What is k? | 2 |  | 0 :: 8 × 0.25 = 2
+? Crossing the chasm means moving from early adopters to | the early majority | laggards | investors | rivals :: Pragmatists.
+! Hiring 100 sellers before the product keeps customers is | premature scaling | blitz success | bootstrapping | vesting :: Leaky bucket.
+! Theranos is a warning about | false claims and weak oversight | slow growth | patents | small markets :: Integrity.
+! A secret recipe is best kept as a | trade secret | patent | trademark | copyright :: Coca-Cola.
+@y4 Clinical psychology | Assess, help and evaluate, ethically. For study, not a substitute for care.
+#
+^ I can explain assessment.
+- **Interview** (SCID, MSE), **tests**: WAIS (100, 15), MMPI-3, neuropsych; behavioral, self-monitoring. **Case formulation 5 P's**: presenting, predisposing, precipitating, perpetuating, protective.
+- **Psychometrics**: reliability, validity, base rates, incremental; actuarial > clinical (Meehl). **Risk**: suicide: ask, plan, means, **safety plan**. Culture.
+- Feedback therapeutic.
+- Malingering.
+> Which P is each: losing a job, and avoiding friends since? => The job loss is **precipitating**; the avoidance is **perpetuating**
+~ case formulation = a working story of why this person has this problem now
+~ mental status exam = a structured look at present mood, thought and behavior
+? A supportive sister is a ___ factor. | protective | precipitating | perpetuating | presenting :: Strength.
+?n WAIS score 130 is how many standard deviations above the mean? | 2 |  | 0 :: (130 − 100) ÷ 15 = 2
+! Meehl showed that, against clinical judgment, simple formulas do | as well or better | worse | nothing | half as well :: Actuarial.
+! A safety plan includes | warning signs, coping steps, contacts, removing means | a promise only | a test score | a diagnosis :: Stanley–Brown.
+! A test normed on one culture used in another risks | wrong conclusions | better scores | no effect | faster work :: Validity.
+#
+^ I can explain cognitive behavioral therapy.
+- **Beck model**: situation → **automatic thoughts** → feeling, behavior; intermediate, **core beliefs**. **Tools**: thought record, Socratic questions, **behavioral experiments, activation, exposure**, homework, relapse prevention. Collaborative, 12–20 sessions.
+- **Distortions**: all-or-nothing, catastrophizing, mind reading. **Third wave**: ACT, DBT, MBCT. Adaptations: CBT-I, CPT, internet.
+- Structure: agenda.
+- Mechanisms debated.
+> *She didn't text: she hates me* => **mind reading**; test it
+~ automatic thought = a quick thought that pops up and shapes feeling
+~ behavioral experiment = testing a belief by doing something
+? *I failed one quiz, so I'm a total failure* is | all-or-nothing thinking | mind reading | activation | exposure :: Distortion.
+? The therapist's main stance in CBT is | curious teamwork | arguing | silence | giving orders :: Collaborative empiricism.
+! In exposure for panic a client may | spin in a chair to face dizziness | avoid stairs | breathe into a bag forever | take a nap :: Interoceptive.
+! ACT aims at | acceptance and action by values | removing all bad thoughts | dream work | punishment :: Flexibility.
+! Homework matters since | skills are practiced in real life | it fills time | it is graded | insurance asks :: Better outcomes.
+#
+^ I can judge evidence for treatments.
+- **RCT**: waitlist < usual care < active; dismantling; **efficacy vs. effectiveness**; effect d, NNT; blinding hard; **allegiance**. Meta: CBT d ~0.7 depression vs. waitlist; most therapies similar. **Lists** (Div 12). **EBP** = research + expertise + client values.
+- **Common factors** (Wampold), alliance r ~.28. Harmful: conversion therapy, debriefing CISD, rebirthing. Routine outcome monitoring.
+- Access gap, stepped care.
+- Remission, recovery, relapse.
+> CISD after trauma => may **worsen** PTSD
+~ allegiance effect = results favoring the researcher's preferred therapy
+~ effectiveness = how well something works in ordinary practice
+? Evidence-based practice joins research, clinical skill and | client values | insurance | tradition | cost only :: Three legs.
+?n Recovery is 50% with therapy and 30% without. What is the NNT? | 5 |  | 0 :: 100 ÷ (50 − 30) = 5
+! Comparing only with a waitlist tends to | overstate effects | understate them | blind patients | remove bias :: Weak control.
+! Tracking client scores each session helps catch | those getting worse | fraud | therapists' age | seasonality :: Feedback.
+! Conversion therapy is | ineffective and harmful | first-line | untested | a CBT form :: Condemned.
+#
+^ I can apply ethics in practice.
+- **APA principles**: beneficence, fidelity, integrity, justice, respect. **Confidentiality limits**: danger (**Tarasoff**), child/elder abuse, court. **Informed consent**; competence; **multiple relationships**; no sex with clients; records, HIPAA; telehealth law; minors.
+- **Decision model**: define, codes, options, consult, act, review. Culture, power; self-care, burnout; supervision.
+- Training: PhD/PsyD, license.
+- Testing security.
+> Client invites you to a business deal => **decline**
+~ duty to protect = acting when a client seriously threatens someone
+~ multiple relationship = being therapist and something else to the same person
+? A client tells of ongoing abuse of a child. In every US state the therapist must | report it | keep it secret | ask the child first | wait a month :: Mandated.
+? Informed consent happens | at the start and as things change | once ever | after therapy | only in research :: Ongoing.
+! Asked to treat a disorder you never trained in, you should | refer or get training and supervision | improvise | refuse to talk | charge less :: Competence.
+! A former client sends a friend request. Best is to | decline and explain the policy | accept | post about it | block with no word :: Boundary.
+! A good first move in a hard dilemma is to | consult a colleague and the code | act fast | ask online with names | ignore it :: Model.
+@y4 Advanced research design | Make studies that can be trusted.
+#
+^ I can reason about causes.
+- **Potential outcomes** Y(1), Y(0): fundamental problem; ATE, ATT, LATE; SUTVA. **Selection bias**. **DAGs** (Pearl): **confounder** (adjust), **mediator** (don't for total), **collider** (never); backdoor.
+- **Designs**: RCT, matching/propensity, IV, **RDD, DiD**, synthetic control; sensitivity (E-value). Threats: attrition, SUTVA, maturation.
+- Validity: 4 types (Shadish–Cook–Campbell).
+- Estimand first.
+> Talent and looks each cause fame. Why do they seem negatively linked among the famous? => Fame is a **collider**, and we looked only at the famous
+~ potential outcomes = what would happen to a unit under each condition
+~ collider = a variable caused by two others
+? Adjusting for a variable on the path from cause to effect | hides part of the effect | removes bias | is required | adds power :: Mediator.
+?n Naive difference is 12. Without treatment, the treated would have been 5 higher anyway. What is the ATT? | 7 |  | 0 :: 12 − 5 = 7
+! Smoking causes both yellow fingers and cancer: smoking is a | confounder | collider | mediator | instrument :: Common cause.
+! Surveying only hospital patients can create false links by | conditioning on a collider | random error | blinding | matching :: Berkson.
+! Why can't we see an individual's causal effect? | Only one potential outcome is observed | Data are private | Effects are zero | n is small :: Fundamental.
+#
+^ I can design mixed-methods research.
+- **Why mix**: triangulate, complement, develop, explain. **Designs**: **convergent, explanatory sequential** (QUAN → qual), **exploratory sequential** (qual → QUAN), embedded. **Integration**: joint display.
+- **Qual**: purposive, **saturation**, coding, thematic, grounded theory, ethnography, phenomenology; **trust**: credibility, member check, reflexivity, audit trail. κ.
+- Pragmatism. Community-based.
+- Ethics, power.
+> Interview 20 nurses → build survey → 800 => **exploratory**
+~ saturation = when new interviews bring no new themes
+~ joint display = a table that sets numbers and words side by side
+? A survey finds a surprise, then interviews explore why. This is | explanatory sequential | exploratory | convergent | experimental :: QUAN → qual.
+? Purposive sampling picks people because they | can inform the question | are random | are nearby | are paid :: Information-rich.
+! Sharing findings with participants to check them is | member checking | blinding | matching | coding :: Credibility.
+?n Two coders agree 80% of the time; chance is 50%. What is κ? | 0.6 |  | 0 :: (0.8 − 0.5) ÷ (1 − 0.5) = 0.6
+! Reflexivity asks researchers to | examine their own influence | repeat trials | use reflexes | remove themselves fully :: Position.
+! Building theory up from data is | grounded theory | hypothesis testing | meta-analysis | RDD :: Glaser–Strauss.
+#
+^ I can run a meta-analysis.
+- **PRISMA**: question, search, screen (2), extract, risk of bias, pool. **Effects**: d, r, OR. **Weights** 1/v; **fixed vs. random** (τ²); **I²**, prediction interval. **Forest** plot. **Subgroup, meta-regression**.
+- **Publication bias**: **funnel**, Egger, trim & fill, p-curve; *garbage in*. Network, IPD. Living reviews.
+- **GRADE**.
+- Preregister (PROSPERO).
+> 0.4 (v .01), 0.1 (v .04) => (40 + 2.5)/125 = **0.34**
+~ heterogeneity = real differences among study effects
+~ funnel plot = effect against precision, lopsided if small null studies are missing
+?n Study A: d = 0.6, weight 30. Study B: d = 0.2, weight 10. What is the pooled d? | 0.5 |  | 0 :: (0.6 × 30 + 0.2 × 10) ÷ (30 + 10) = 0.5
+? I² = 80% means | most variation is real difference, not chance | 80% are significant | studies are bad | bias is 80% :: Heterogeneity.
+! In a forest plot the diamond is the | pooled effect | largest study | outlier | control :: Summary.
+! An asymmetric funnel may mean | publication bias | perfect data | fixed effects | equal samples :: Missing nulls.
+! Averaging poorly done studies gives | a precise wrong answer | truth | no answer | lower n :: Quality.
+#
+^ I can practice open science.
+- **Crisis**: OSC 2015 ~36–39% replicated. **QRPs**: p-hacking, HARKing, optional stopping, forking paths. **Low power** → winner's curse. PPV = power·R/(power·R + α).
+- **Fixes**: **preregistration, registered reports**, open data/code/materials (FAIR), larger n, many labs, multiverse; smallest effect of interest, equivalence tests. Incentives; CRediT, authorship; fraud: Stapel. AI use disclosed.
+- WEIRD samples.
+- Exploratory is fine if labeled.
+> 20 tests at .05 all null => 1 − .95²⁰ = **64%** ≥ 1 hit
+~ HARKing = presenting a guess made after the data as if made before
+~ registered report = a paper accepted before results are known
+?n Of 1,000 ideas 100 are true. Power 0.8, α = 0.05. What share of significant results are true, to 2 decimals? | 0.64 |  | 0.01 :: 80 ÷ (80 + 45) = 0.64
+? Registered reports fight publication bias since | acceptance does not depend on results | they are free | n is small | data are hidden :: In principle.
+! Checking p after every 10 people and stopping at p < .05 | raises false positives | is efficient and fine | lowers α | adds validity :: Optional stopping.
+! Significant results from tiny studies tend to | exaggerate the effect | understate it | be exact | replicate best :: Winner's curse.
+! An unplanned finding should be | reported as exploratory | hidden | rewritten as predicted | deleted :: Honest.
+@y4 Political theory | Great arguments about how we should live together.
+#
+^ I can compare Hobbes, Locke and Rousseau.
+- **Hobbes** *Leviathan* 1651: nature = war, *nasty, brutish, and short*; covenant → **absolute sovereign**; liberty = silence of law. **Locke** 1689: natural law, property by **labor** (proviso), consent, limited, **right to revolt**. **Rousseau** 1762: *born free, everywhere in chains*; *Discourse* on inequality; **general will**, popular sovereignty; *forced to be free*.
+- **Hume**: no contract. **Wollstonecraft**. Colonial ties of Locke.
+- Montesquieu, Machiavelli before.
+- Consent: tacit?
+> King breaks property rights => Locke: **resist**; Hobbes: obey (unless your life)
+~ general will = what is good for all as citizens
+~ state of nature = life imagined without government
+? Hobbes's subjects keep the right to | defend their own lives | vote | own land | speak freely :: Self-preservation.
+? Locke says you come to own something by | mixing your labor with it | a king's gift | force | finding it first only :: Second Treatise.
+! For Rousseau real freedom is | obeying a law we give ourselves | doing as we please | no society | wealth :: Autonomy.
+! Hume's reply to contract theory is that most states began in | conquest or habit | voting | contracts | prayer :: Of the Original Contract.
+! Wollstonecraft argued women seemed weaker due to | denied education | nature | law of God | diet :: 1792.
+#
+^ I can discuss Mill and utilitarian politics.
+- **Bentham**: greatest happiness; **Mill** *On Liberty* 1859: **harm principle**; **speech**: may be true, partly true, or keeps truth alive; individuality, experiments; **tyranny of the majority** (Tocqueville). *Subjection of Women* 1869; *Representative Government*: plural votes. Paternalism toward *barbarians*: critique.
+- **Problems**: what is harm? offense? paternalism (seat belts). Berlin **negative/positive** liberty.
+- Marx: *On the Jewish Question*.
+- Green: positive liberty.
+> Ban on smoking alone at home => Mill: **no**; indoors with others: yes
+~ harm principle = power may be used against someone only to prevent harm to others
+~ negative liberty = freedom from interference
+? Mill would let a false opinion be heard because | truth grows stronger by contest | all views are true | speech is harmless | kings said so :: Dead dogma.
+? Having no money to travel though no one stops you is a lack of ___ liberty. | positive | negative | natural | legal :: Berlin.
+! *Tyranny of the majority* includes pressure from | social opinion | kings only | foreign states | poverty :: Custom.
+! Bentham called natural rights | nonsense upon stilts | self-evident | holy | useful laws :: Anarchical Fallacies.
+! Critics note that Mill excluded from liberty | colonized peoples he called barbarous | the rich | writers | farmers :: Empire.
+#
+^ I can explain Rawls.
+- ***A Theory of Justice*** 1971: **original position, veil of ignorance**; principles: (1) **equal basic liberties** (first); (2) **fair equality of opportunity** + **difference principle**. **Maximin**; reflective equilibrium; primary goods; against utilitarianism: *separateness of persons*. *Political Liberalism*: overlapping consensus, public reason.
+- Talents = arbitrary.
+- *Law of Peoples*.
+- Institutions: basic structure.
+> (10, 10) vs. (30, 12) vs. (50, 8) => difference principle: **(30, 12)**
+~ veil of ignorance = not knowing your own place when choosing rules
+~ difference principle = inequality is just only if it helps the worst off most
+?n Three plans give the poorest group 14, 17 and 12. Which figure does maximin choose? | 17 |  | 0 :: 17 + 0 = 17
+? Rawls lets basic liberties be traded for wealth | never, in normal conditions | often | always | by vote :: Priority.
+! He says utilitarianism ignores | that persons are separate | happiness | numbers | money :: Sacrifice.
+! *Overlapping consensus* means different faiths and views | support the same political principles for their own reasons | merge | vote alike | disappear :: Pluralism.
+! Being born talented is, for Rawls, | morally arbitrary | deserved | unfair and to be erased | proof of merit :: Lottery.
+#
+^ I can discuss critics.
+- **Nozick**: entitlement; Wilt Chamberlain; minimal state. **Communitarians**: Sandel *unencumbered self*, MacIntyre, Taylor, **Walzer** spheres. **Feminist**: Okin family; Pateman *Sexual Contract*; Young. **Race**: Mills *Racial Contract*; **Fanon**. **Marxist**, Frankfurt, **Habermas** deliberation; **Foucault** power. **Capabilities**: Sen, Nussbaum. **Republican** non-domination (Pettit). Arendt. Global: Pogge.
+- Conservatism: Burke, Oakeshott.
+- Multicultural: Kymlicka.
+- Agonism: Mouffe.
+> Fans freely pay Wilt; equality breaks => **liberty upsets patterns**
+~ entitlement theory = holdings are just if gained and passed on fairly
+~ non-domination = freedom from another's arbitrary power
+? A slave with a kind master is still unfree by the ___ view. | republican | purely non-interference | utilitarian | libertarian minimal :: Pettit.
+? Okin charges that Rawls overlooked | justice within the family | liberty | courts | trade :: Gender.
+! Charles Mills says the real contract was one among | whites, excluding others | all people | kings | workers :: 1997.
+! Foucault sees modern power as working through | norms, knowledge and watching | kings alone | money only | laws only :: Discipline.
+! Burke valued society as a partnership of | the living, the dead and the unborn | buyers and sellers | equals in contract | the young :: Reflections.
+@y4 Social network analysis | See the ties between people, and what travels along them.
+#
+^ I can describe a network.
+- **Nodes, edges**; directed, weighted, two-mode; adjacency matrix. **Density** 2m/n(n − 1). **Path, diameter**, components; **small world** (Milgram, Watts–Strogatz). **Degree** distribution: power law, hubs (preferential attachment; debated).
+- **Data**: name generators, ego vs. whole, traces; missing data; ethics, consent.
+- A²: 2-paths.
+- Reciprocity, transitivity.
+> 5 nodes, 6 edges => density 12/20 = **0.6**
+~ density = existing ties over possible ties
+~ diameter = the longest shortest path
+?n An undirected network has 6 people and 9 ties. What is the density? | 0.6 |  | 0 :: 9 ÷ (6 × 5 ÷ 2) = 0.6
+?n Degrees are 3, 2, 2, 2 and 1. How many edges are there? | 5 |  | 0 :: (3 + 2 + 2 + 2 + 1) ÷ 2 = 5
+! *Six degrees of separation* describes | short paths in huge networks | six friends each | six groups | low density :: Small world.
+! Authors linked to papers make a ___ network. | two-mode | weighted only | complete | directed tree :: Bipartite.
+! Removing 5% of nodes at random hurts a hub-based network little, but removing hubs | breaks it apart | also does little | adds ties | raises density :: Fragile to attack.
+#
+^ I can use centrality.
+- **Degree; closeness** (n − 1)/Σd; **betweenness** (brokers); **eigenvector**, PageRank. Choose by process.
+- **Granovetter**: strength of **weak ties** (jobs). **Structural holes** (Burt), constraint; **closure** (Coleman) trust. Social capital: bonding/bridging (Putnam).
+- Medici. Friendship paradox.
+- Normalize.
+> A star has a center and 4 outer nodes. What is the center's betweenness? => Every outer pair passes through it: C(4, 2) = **6**
+~ betweenness = how often a node lies on shortest paths
+~ weak tie = an acquaintance, often linking to new information
+?n A node is at distances 1, 1, 2 and 2 from the others. What is its closeness, to 3 decimals? | 0.667 |  | 0.001 :: 4 ÷ (1 + 1 + 2 + 2) = 0.667
+? New job leads often come through weak ties because they | reach different circles | care more | are closer | meet daily :: Granovetter.
+! A person who links two groups with no other link has high | betweenness | density | reciprocity | clustering :: Broker.
+! Eigenvector centrality counts ties to ___ people as worth more. | well-connected | isolated | distant | new :: Recursive.
+! On average your friends have more friends than you do as | popular people are counted often | you are shy | data err | ties are weak :: Paradox.
+#
+^ I can find communities.
+- **Homophily** (McPherson); **clustering coefficient** = triangles/possible. **Community**: Girvan–Newman (cut betweenness), **Louvain/Leiden**: **modularity Q**; resolution limit; stochastic block model; cliques, k-core. **Roles**: structural equivalence.
+- **Segregation**, polarization, echo chambers. Selection vs. influence: hard to separate.
+- Karate club 1977.
+- Assortativity.
+> 3 friends, 1 of 3 pairs tied => C = **⅓**
+~ homophily = like people tending to connect
+~ modularity = more ties inside groups than chance predicts
+?n You have 4 friends and 3 ties exist among them. What is your clustering coefficient? | 0.5 |  | 0 :: 3 ÷ (4 × 3 ÷ 2) = 0.5
+? Zachary's karate club is famous because the graph | predicted how the club split | was huge | had no ties | was random :: Benchmark.
+! Friends smoke alike; this may be selection, shared setting or | influence | density | closeness | k-core :: Confounded.
+! Girvan–Newman removes edges with the highest | betweenness | weight | age | degree sum :: Bridges.
+! Two managers who never met but link to the same kinds of people are | structurally equivalent | in a clique | isolated | hubs :: Role.
+#
+^ I can explain diffusion.
+- **SI/SIR on networks**; R₀, hubs; vaccinate acquaintances. **Simple vs. complex contagion** (Centola): needs reinforcement, clusters. **Threshold** (Granovetter), cascades (Watts); **Rogers** S-curve, adopters. **Christakis–Fowler** three degrees: debated.
+- **Influence** maximization, seeding; **experiments**: interference. **Models**: ERGM, SAOM. Misinformation.
+- Interventions.
+- Weak ties: fast news, slow behavior.
+> Thresholds 0, 1, 2, 3, … 99 => **all riot**; change the 1 to 2 → one rioter
+~ complex contagion = spread that needs several contacts
+~ threshold = the share or number of others who must act first
+?n Thresholds are 0, 1, 2, 4 and 5 people. How many finally join? | 3 |  | 0 :: 1 + 1 + 1 = 3 (then the fourth needs 4)
+? Risky new behavior spreads best through | clustered, overlapping ties | long bridges alone | strangers | mass mail :: Centola.
+! Vaccinating random people's friends rather than random people works better because friends are | more connected | older | sicker | closer :: Paradox use.
+! Rogers's first 2.5% are the | innovators | early majority | laggards | leaders :: S-curve.
+! In a network experiment the control group may be affected by treated friends. This is | interference | homophily | attrition | seeding :: SUTVA fails.

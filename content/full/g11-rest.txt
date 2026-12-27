@@ -1,0 +1,391 @@
+@g11 Art history: ancient to medieval | Six thousand years of shapes with a purpose.
+#
+^ I can analyze Egypt and Greece.
+- Method: **form, content, context, function**. **Mesopotamia**: ziggurat, Hammurabi stele.
+- **Egypt**: for eternity: **composite view**, **hierarchical scale**, ka statues, pyramids, *Palette of Narmer*, Amarna style (Akhenaten), Hatshepsut's temple.
+- **Greece**: **Kouros** (stiff) → **Classical** (**contrapposto**, *Doryphoros*, canon) → **Hellenistic** (drama: *Nike, Laocoön*). **Parthenon**: Doric + Ionic, **entasis**, frieze. **Black/red-figure** vases.
+> Weight on one leg, hips tilt => **Contrapposto**: life, balance
+~ contrapposto = a natural stance with weight on one leg
+~ hierarchical scale = larger size for more important people
+? Egyptian figures mix views to show | each part clearly and forever | movement | mistakes | depth :: Function.
+? The *Laocoön* is | Hellenistic | Archaic | Egyptian | Roman portrait :: Emotion.
+! Slight swelling of Greek columns is | entasis | frieze | capital | fluting :: Looks straight.
+! Order of Greek styles: | Archaic, Classical, Hellenistic | Classical, Archaic, Hellenistic | Hellenistic, Classical, Archaic | Archaic, Hellenistic, Classical :: Time.
+! Akhenaten's art looks different as it shows | softer, curving bodies | only gods | no king | Greek dress :: Amarna.
+#
+^ I can analyze Roman art.
+- **Arch, vault, dome, concrete**: **Colosseum**, aqueducts, **Pantheon** (oculus; dome 142 ft). **Verism**: wrinkled Republican portraits → idealized **Augustus of Prima Porta** (propaganda).
+- **Trajan's Column**: continuous narrative. **Pompeii** frescoes, **mosaics**. Triumphal arches; **spolia**.
+- Late: *Tetrarchs*: blocky. **Etruscans** first. Basilica → church.
+> Augustus shown barefoot, young, with Cupid => divine **descent**: propaganda
+~ verism = very realistic portraits, flaws included
+~ oculus = a round opening in a dome
+? What let Romans span huge spaces? | Concrete and the arch | Marble beams | Steel | Wood :: Dome.
+? Verism valued | age and experience | youth | gods | color :: Senators.
+! Trajan's Column tells its story as | one spiral band | separate boxes | text | a map :: Continuous.
+! The Roman basilica plan was later used for | churches | baths | ships | tombs only :: Nave.
+! Reusing old carvings on a new arch is | spolia | verism | fresco | entasis :: Constantine.
+#
+^ I can analyze Islamic art.
+- **Mosque**: **qibla** wall, **mihrab** niche, **minbar**, **minaret**, courtyard. **Dome of the Rock** (691), **Great Mosque of Córdoba** (striped double arches), **Alhambra** (muqarnas), **Taj Mahal** (tomb, 1632–53), Süleymaniye (Sinan).
+- Decoration: **calligraphy** (Qur'an), **geometric**, **arabesque**. No figures in mosques; but figures in **Persian miniatures**.
+- Carpets (Ardabil), tiles, lusterware, metal.
+> Endless star pattern => suggests the **infinite** God
+~ mihrab = the niche showing the direction of Mecca
+~ arabesque = flowing plant-like pattern
+? The mihrab shows | the direction of prayer | the exit | the ruler's seat | time :: Mecca.
+? The most honored Islamic art is | calligraphy | portrait statues | stained glass | opera sets :: Word of God.
+! Honeycomb-like ceiling forms are | muqarnas | minarets | friezes | spolia :: Alhambra.
+! True or not: *Islamic art never shows people.* | Not true: books and palaces do | True everywhere | True only in Spain | It shows only people :: Nuance.
+! The Taj Mahal was built as a | tomb | mosque | palace | fort :: Mumtaz Mahal.
+#
+^ I can analyze medieval and Gothic art.
+- **Early Christian**: catacombs. **Byzantine**: gold mosaics, icons, **Hagia Sophia** (**pendentives**, 537); Ravenna. **Insular**: Book of Kells. **Romanesque**: round arch, thick walls, pilgrims, **tympanum**.
+- **Gothic** (Saint-Denis 1140s; **Chartres**, Notre-Dame): **pointed arch, rib vault, flying buttress** → height, **stained glass**: *divine light* (Suger).
+- **Bayeux** embroidery. **Giotto** → space, emotion.
+> Walls of glass possible since => **Flying buttresses** carry the push
+~ flying buttress = an outside arch that supports a high wall
+~ pendentive = a curved triangle that carries a dome on a square
+? Round arches and thick walls: | Romanesque | Gothic | Byzantine | Greek :: Fortress-like.
+? Abbot Suger linked colored light to | the divine | heat | science | wealth only :: Saint-Denis.
+! Pendentives allow | a round dome over a square room | taller walls | glass | towers :: Hagia Sophia.
+! Giotto broke with Byzantine style through | solid bodies and feeling | gold only | flatness | no faces :: Toward Renaissance.
+! The carved half-circle over a church door is the | tympanum | nave | apse | crypt :: Last Judgment.
+@g11 Music history | Four hundred years by ear.
+#
+^ I can describe Baroque music.
+- **1600–1750**: **basso continuo**, **counterpoint**, ornament, one mood, **terraced dynamics**, harpsichord. **Opera** (Monteverdi), **oratorio** (**Handel** *Messiah*), **cantata**, **fugue**, **concerto** (**Vivaldi** *Four Seasons*, ritornello), suite.
+- **J. S. Bach**: *Brandenburg, Well-Tempered Clavier*. Purcell, **Barbara Strozzi**.
+- Tonality set.
+- Before: chant, Palestrina (Renaissance).
+> One subject enters voice by voice => **Fugue**
+~ basso continuo = a steady bass line with chords filled in
+~ fugue = a piece where one theme enters in each voice in turn
+? Which instrument is typical of Baroque? | Harpsichord | Synthesizer | Saxophone | Tuba :: Continuo.
+? An oratorio is like opera but | without staging, usually sacred | shorter | with dance | in jazz style :: Messiah.
+! Sudden loud–soft levels are | terraced dynamics | crescendo | rubato | swing :: Steps.
+! *The Four Seasons* is a set of | violin concertos | operas | fugues | masses :: Vivaldi.
+! The Baroque ends about | 1750 | 1600 | 1820 | 1900 :: Bach's death.
+#
+^ I can describe Classical music.
+- **1750–1820**: clear, balanced phrases, **homophony**, contrast; **piano**; **sonata form**; **symphony** (4 movements), **string quartet**. Alberti bass.
+- **Haydn** (106 symphonies), **Mozart** (*Figaro*, Requiem, 41), **Beethoven** bridges: *Eroica*, 5th, **9th with chorus**, deaf.
+- Patron → public concerts.
+- Movements: fast, slow, minuet/scherzo, fast.
+> Two contrasting themes, then *develop*, then return => **Sonata form**
+~ homophony = melody with chords
+~ symphony = a large work for orchestra, often in four movements
+? *Father of the symphony*: | Haydn | Bach | Liszt | Verdi :: 100+.
+? A string quartet has | 2 violins, viola, cello | 4 violins | violin, guitar, bass, harp | piano + 3 :: Standard.
+! Beethoven's 9th was new in adding | singers | electric sound | a harpsichord | dance :: Ode to Joy.
+! Compared with Baroque, Classical texture is mostly | melody and accompaniment | dense counterpoint | silence | noise :: Clear.
+! The usual third movement is a | minuet | fugue | funeral march | overture :: Dance.
+#
+^ I can describe Romantic music.
+- **1820–1900**: emotion, nature, nation, individual; big orchestra; **rubato**, chromatic; **program music** (**Berlioz** *Symphonie fantastique*: **idée fixe**), **Lied** (Schubert *Erlkönig*), character pieces (**Chopin**), virtuosos (**Liszt**, Paganini).
+- **Clara Schumann, Fanny Mendelssohn**, Brahms (absolute). **Opera**: **Verdi**, Puccini, **Wagner** (**leitmotif**). **Nationalism**: Smetana, Dvořák, Tchaikovsky, Mussorgsky.
+- → **Mahler**, Strauss.
+> A theme for each character, as in *Star Wars* => **Leitmotif**
+~ program music = music that tells a story or paints a scene
+~ leitmotif = a short theme tied to a person or idea
+? A German art song is a | Lied | fugue | suite | ragtime :: Voice + piano.
+? Stretching the tempo for feeling: | rubato | terraced | staccato | ostinato :: *Robbed time*.
+! Which is nationalist? | Smetana's *Má vlast* | Bach's fugues | a Haydn quartet | Vivaldi's concertos :: *My homeland*.
+! Chopin wrote mostly for | piano | organ | orchestra | choir :: Nocturnes.
+! Wagner wanted opera to be | a total work of art | short | comic only | without orchestra :: Gesamtkunstwerk.
+#
+^ I can describe twentieth-century music.
+- **Impressionism** (**Debussy**: whole-tone, color). **Primitivism** (**Stravinsky** *Rite of Spring* 1913 riot; polyrhythm). **Atonal, 12-tone** (**Schoenberg**). **Neoclassical**, Bartók (folk). **Copland**, **Gershwin**, **Florence Price**, William Grant Still. **Cage** *4′33″* (chance), **minimalism** (Reich, Glass), electronic.
+- **Jazz**: blues → New Orleans → swing → **bebop** (Parker) → cool. → rock, **hip-hop**.
+- Tonality is a choice now.
+> All 12 notes used in a set order => **Serialism**
+~ atonal = without a key center
+~ minimalism = music from short, slowly changing patterns
+? *The Rite of Spring* shocked with | harsh rhythm and dissonance | silence | sweetness | Latin text :: 1913.
+? *4′33″* makes the audience hear | the sounds around them | a fugue | a choir | radio :: Cage.
+! Debussy is linked with | impressionism | serialism | swing | minimalism :: Color.
+! Fast tempos and complex solos in the 1940s: | bebop | swing | ragtime | disco :: Parker, Gillespie.
+! Steve Reich's phasing patterns are | minimalist | Romantic | Baroque | atonal rows :: Slow change.
+@g11 Film studies | Learn how movies make you feel.
+#
+^ I can analyze shots.
+- **Distance**: extreme long, long, medium, **close-up**, ECU. **Angle**: high (weak), low (power), **Dutch**, eye level, POV. **Movement**: pan, tilt, **tracking/dolly**, crane, handheld, zoom.
+- **Mise-en-scène**: set, costume, **lighting** (**high-key** bright; **low-key** shadow), color, blocking. **Depth of field**, rack focus. Rule of thirds.
+- **Citizen Kane** deep focus.
+> Villain from below, half in shadow => **Low angle + low-key**: threat
+~ mise-en-scène = everything arranged in front of the camera
+~ low-key lighting = lighting with deep shadows
+? A tilted frame suggests | unease | calm | wealth | truth :: Dutch.
+? The camera moves sideways on wheels with a runner: | tracking shot | tilt | zoom | cut :: Dolly.
+! First shot showing a whole city is an | establishing shot | ECU | insert | reaction shot :: Where.
+! Shallow focus makes us | look at one subject | see all | sleep | hear :: Blur.
+! A comedy usually uses | high-key lighting | low-key | strobe | candle only :: Bright.
+#
+^ I can analyze editing.
+- **Cut**, dissolve, fade, wipe, **match cut**, **jump cut**. **Continuity**: **180° rule**, 30° rule, eyeline match, **shot/reverse shot**, match on action.
+- **Montage** (Eisenstein *Odessa Steps*): meaning from collision. **Kuleshov effect**. **Cross-cutting** builds suspense (Griffith, Nolan). **Pace**: shot length.
+- **Long take**.
+- *2001* bone → satellite.
+> Neutral face + soup = hungry; + coffin = sad => **Kuleshov**
+~ montage = meaning built by joining shots
+~ cross-cutting = switching between scenes at the same time
+? Breaking the 180° rule makes viewers | lose direction | relax | hear better | see color :: Sides swap.
+? Hero races, bomb ticks, hero races: | cross-cutting | long take | wipe | dissolve :: Suspense.
+! A slow dissolve often means | time passing | a mistake | speed | anger :: Soft.
+! Average shot length of 2 seconds feels | fast, tense | calm | old | sad :: Pace.
+! Jump cuts (Godard) call attention to | the film as a film | the plot | music | costume :: *Breathless*.
+#
+^ I can analyze sound.
+- **Diegetic** (in the world: radio, voices) vs. **nondiegetic** (score, narrator). **Foley**, ambient, ADR, **sound bridge** (J-cut), silence. **Leitmotif** (*Jaws*). **Counterpoint**: happy song, awful scene.
+- *The Jazz Singer* 1927.
+- Score: tempo, key, instrument.
+- Try muting a scene.
+> Characters dance to a song from the jukebox => **Diegetic**
+~ diegetic sound = sound that characters can hear
+~ Foley = everyday sounds added after filming
+? The *Jaws* theme is | nondiegetic | diegetic | Foley | silence :: Shark can't hear it.
+? Footsteps recorded in a studio are | Foley | score | ADR | ambient :: Named after Jack Foley.
+! Sound from the next scene begins early: | sound bridge | jump cut | Foley | fade :: Link.
+! Cheerful music over violence creates | ironic contrast | realism | comfort | continuity :: Counterpoint.
+! Sudden silence usually | raises tension | ends films | is an error | makes us laugh :: Attention.
+#
+^ I can discuss genre.
+- **Genre** = conventions + expectations: **Western, noir** (1940s: femme fatale, shadows), **horror, musical, sci-fi, rom-com, documentary**. Hybrids, **subversion** (*Get Out*).
+- Genres reflect **fears of the time** (1950s aliens = Cold War).
+- **Auteur** theory; movements: German Expressionism, **Italian Neorealism**, **French New Wave**. World: Kurosawa, Ray, Bong.
+- **Review vs. analysis**. Representation: who, how. **Bechdel test**.
+> *Get Out* uses horror to discuss => **racism**
+~ genre = a type with shared conventions
+~ auteur = a director seen as a film's main author
+? Rainy night streets, cynical detective: | film noir | musical | Western | neorealism :: 1940s.
+? Neorealism used | real streets and nonactors | castles | robots | studio musicals :: Bicycle Thieves.
+! A 1950s body-snatcher film may reflect fear of | communism and conformity | TV | cars | jazz :: Era.
+! The Bechdel test asks whether two women | talk about something besides a man | win awards | direct | fight :: Low bar.
+! An analysis differs from a review since it | explains how meaning is made | gives stars | tells the ending | is shorter :: How.
+@g11 Java and data structures | Strong types, solid structures.
+#
+^ I can write Java classes.
+- `public class Dog { private String name; public Dog(String n) { name = n; } public String getName() { return name; } }`
+- **Types**: `int, double, boolean, char` primitive; `String` object. `7 / 2` → 3; `7 / 2.0` → 3.5; `(int) 3.9` → 3; `%`.
+- Compare strings: `.equals()`, not `==`. `main`: `public static void main(String[] args)`.
+- `static`, `final`, `this`, `extends`, `@Override`, `interface`.
+> `"hello".substring(1, 3)` => **"el"**
+~ primitive = a basic value type such as int
+~ private = usable only inside the class
+?n What is `17 / 5 + 17 % 5` in Java? | 5 |  | 0 :: 3 + 2 = 5
+? Compare the text of two Strings with | `.equals()` | `==` | `=` | `!=` :: Reference vs. value.
+!n What is `(int) 7.9 + 1`? | 8 |  | 0 :: 7 + 1 = 8
+! A `static` method belongs to | the class | one object | main only | a package :: Math.sqrt.
+! Private fields read through getters show | encapsulation | recursion | casting | overloading :: Hide.
+#
+^ I can use arrays.
+- `int[] a = {4, 7, 1};` `new int[5]` (zeros). `a[0]`, `a.length`. **Out of bounds** error at `a[a.length]`.
+- `for (int i = 0; i < a.length; i++)`; `for (int x : a)` (cannot change elements).
+- **Algorithms**: sum, max, count, reverse, shift, search. Linear O(n), **binary search** O(log n) sorted. **2-D**: `m[r][c]`; `m.length` rows, `m[0].length` columns.
+- Sorts: selection, insertion O(n²), merge O(n log n).
+> Max: start `max = a[0]`, not 0 => works for **negatives**
+~ array = a fixed-size list of one type
+~ traversal = visiting each element
+?n `int[] a = {2, 4, 6}; a[1] = a[0] + a[2];` What is a[1]? | 8 |  | 0 :: 2 + 6 = 8
+?n What is the last valid index of `new int[12]`? | 11 |  | 0 :: 12 − 1 = 11
+!n At most how many checks does binary search need for 1,000 sorted items? | 10 |  | 0 :: 5 + 5 = 10
+!n How many elements has `new int[4][6]`? | 24 |  | 0 :: 4 × 6 = 24
+! `for (int x : a) x = 0;` leaves the array | unchanged | all 0 | empty | reversed :: Copy.
+#
+^ I can use ArrayLists and other structures.
+- `ArrayList<Integer> list = new ArrayList<>();` `add(x)`, `add(i, x)`, `get(i)`, `set(i, x)`, `remove(i)`, `size()`. Wrapper types.
+- **Removing in a loop**: go **backward** or `i--`.
+- **Stack** (LIFO: push/pop), **queue** (FIFO), **HashMap** (key → value, ~O(1)), **linked list**, tree.
+- Choose by the operation you need most.
+> [5, 5, 8] remove 5s going forward without `i--` => leaves **[5, 8]**: skips one
+~ ArrayList = a list that can grow
+~ stack = last in, first out
+? Undo in an editor is best held in a | stack | queue | 2-D array | set :: Last action first.
+? After `add("a"); add("b"); add(0, "c");` the list is | c, a, b | a, b, c | a, c, b | c, b, a :: Insert at 0.
+!n A list has 7 items; two are removed and three added. What is size()? | 8 |  | 0 :: 7 − 2 + 3 = 8
+! Look up phone numbers by name fastest with a | HashMap | array | queue | stack :: Key.
+! A printer's waiting jobs use a | queue | stack | tree | map :: FIFO.
+#
+^ I can use recursion.
+- **Base case** + **recursive case** closer to base. `int fact(int n) { if (n <= 1) return 1; return n * fact(n - 1); }`
+- No base → **StackOverflowError**. Trace with a **call stack**.
+- Merge sort, binary search, trees, fractals.
+- Naive Fibonacci repeats work → **memoization**.
+> `f(n) = n == 0 ? 0 : n + f(n - 1)`; f(4) => 4 + 3 + 2 + 1 = **10**
+~ recursion = a method calling itself
+~ base case = the simple case that stops recursion
+?n What is fact(5)? | 120 |  | 0 :: 5 × 4 × 3 × 2 × 1 = 120
+? A missing base case leads to | StackOverflowError | 0 | a compile error | nothing :: Endless calls.
+!n g(1) = 2 and g(n) = 3·g(n − 1). What is g(4)? | 54 |  | 0 :: 2 × 3 × 3 × 3 = 54
+! Printing *before* the recursive call of count(n − 1) from 3 gives | 3 2 1 | 1 2 3 | 3 3 3 | nothing :: Order.
+!n Merge sort splits 16 items in half until single. How many levels of splitting? | 4 |  | 0 :: 2 + 2 = 4
+@g11 Databases | Keep facts once, ask anything.
+#
+^ I can describe tables.
+- **Relational**: table = entity; **row** record; **column** field with type. **Primary key** unique; **foreign key** points to another table's key.
+- Types: INTEGER, TEXT, REAL, DATE. **NULL** = unknown.
+- **Constraints**: NOT NULL, UNIQUE, CHECK. **Relationships**: 1–1, **1–many**, **many–many** (junction table).
+- vs. spreadsheet: many users, rules, size. NoSQL.
+> Students–Classes => many-to-many: table **Enrollments`(student_id, class_id)`**
+~ primary key = a column that uniquely identifies each row
+~ foreign key = a column that refers to another table's key
+? Best primary key for students: | `student_id` | `last_name` | grade | birthday :: Unique.
+? One author, many books: the foreign key goes in | books | authors | both | neither :: Many side.
+! NULL means | unknown or missing | zero | empty text always | false :: Not 0.
+! Many-to-many needs | a junction table | two primary keys | one table | no keys :: Middle.
+! A rule that email may not repeat: | UNIQUE | NULL | CHECK (0) | TEXT :: Constraint.
+#
+^ I can write SQL queries.
+- `SELECT name, age FROM students WHERE age >= 16 ORDER BY name DESC LIMIT 5;`
+- `AND, OR, NOT, IN, BETWEEN, LIKE 'A%'`, `IS NULL`, `DISTINCT`.
+- **Aggregate**: `COUNT(*), SUM, AVG, MIN, MAX`; `GROUP BY grade HAVING COUNT(*) > 20`.
+- `INSERT INTO`, `UPDATE … SET … WHERE`, `DELETE FROM … WHERE`. Without WHERE: **all rows**.
+> Average age by grade => `SELECT grade, AVG(age) FROM students GROUP BY grade;`
+~ query = a question asked of a database
+~ aggregate function = one that sums up many rows
+? Names starting with M: | `LIKE 'M%'` | `= 'M'` | `LIKE '%M'` | `IN 'M'` :: % = anything.
+? To filter groups use | HAVING | WHERE | ORDER BY | LIMIT :: After grouping.
+! `DELETE FROM users;` | removes every row | removes one | removes the table | does nothing :: No WHERE.
+! To find missing emails: | `email IS NULL` | `email = NULL` | `email = 0` | `email LIKE NULL` :: IS.
+!n Scores are 70, 80, NULL, 90. What does AVG(score) return? | 80 |  | 0 :: (70 + 80 + 90) ÷ 3 = 80
+#
+^ I can use joins.
+- `SELECT b.title, a.name FROM books b JOIN authors a ON b.author_id = a.id;`
+- **INNER**: matches only. **LEFT**: all left rows, NULL if no match. RIGHT, FULL; self join.
+- No ON → **cross join**: rows × rows.
+- Find missing: `LEFT JOIN … WHERE a.id IS NULL`.
+> Customers with no orders => **LEFT JOIN** orders, keep NULL
+~ join = combining rows from tables with matching values
+~ inner join = keeps only rows that match in both
+? To list all students, even without a club: | LEFT JOIN | INNER JOIN | CROSS JOIN | UNION :: Keep left.
+?n A cross join of 4 rows and 6 rows gives how many rows? | 24 | rows | 0 :: 4 × 6 = 24
+!n 5 customers; 3 have orders: 2, 1 and 4 of them. How many rows does an INNER JOIN with orders give? | 7 | rows | 0 :: 2 + 1 + 4 = 7
+!n How many rows does a LEFT JOIN from those customers give? | 9 | rows | 0 :: 2 + 1 + 4 + 2 = 9
+! `ON` tells the database | how rows match | what to sort | what to delete | the user :: Condition.
+#
+^ I can design databases.
+- **Normalize**: 1NF one value per cell; 2NF depends on whole key; 3NF only on the key. Avoid **update, insert, delete anomalies**.
+- **ER diagram**: entities, attributes, relationships. **Index**: faster reads, slower writes. **Transactions**: **ACID**; bank transfer all or nothing.
+- **SQL injection** → **prepared statements**. Privacy, backups, least privilege.
+- Names clear, consistent.
+> Teacher's phone stored on 30 class rows => move to **Teachers** table
+~ normalization = organizing tables so each fact is stored once
+~ transaction = steps that all succeed or all fail
+? Storing `"red,blue,green"` in one cell breaks | 1NF | 3NF only | ACID | an index :: One value.
+? An index makes | searches faster | storage smaller | inserts faster | typing easier :: Trade-off.
+! Money leaves A but the power fails before B gets it. What prevents this? | a transaction | an index | a join | LIKE :: Atomic.
+! User text put straight into SQL risks | injection | normalization | a slow join | NULL :: Prepared statements.
+! The same address stored twice can become | inconsistent | indexed | encrypted | unique :: Anomaly.
+@g11 Spanish III | Move from facts to wishes, opinions and art.
+#
+^ I can use the subjunctive.
+- **Form**: yo present, drop -o, opposite vowel: *hable, coma, tenga*. **Irregular**: *dé, esté, haya, sepa, sea, vaya* (DISHES). Stem changes; *busque, llegue*.
+- **WEIRDO**: Wishes, Emotions, Impersonal, Recommendations, Doubt, Ojalá + **que** + new subject.
+- *creo que* + indicative; *no creo que* + subjunctive. *cuando* + future sense, *para que, antes de que, a menos que*. Unknown: *Busco un libro que **sea** …*
+- **Imperfect**: *-ara/-iera*: *Quería que vinieras. Si tuviera …, viajaría.*
+> *Quiero que tú ___ (venir).* => **vengas**
+~ ojalá = I hope; God willing
+~ subjuntivo = the mood for wishes, doubt and feelings
+? *Es importante que ellos ___.* (estudiar) | estudien | estudian | estudiaron | estudiar :: Impersonal.
+? *Creo que Ana ___ razón.* | tiene | tenga | tuviera | tener :: Belief: indicative.
+! *Te llamaré cuando ___ a casa.* (llegar) | llegue | llego | llegué | llegaba :: Future.
+! *Si ___ dinero, compraría una casa.* | tuviera | tengo | tendría | tenga :: Unreal.
+! *Quiero ___ médico* (I want to be). | ser | que sea | sea | soy :: Same subject.
+#
+^ I can use perfect tenses.
+- **haber** + participle (-ado/-ido): **present** *he hablado*; **pluperfect** *había hablado*; **future** *habré*; **conditional** *habría*; **subjunctive** *haya, hubiera*.
+- **Irregular**: *abierto, cubierto, dicho, escrito, hecho, muerto, puesto, roto, visto, vuelto*.
+- Nothing between haber and participle: *no lo he visto*. No agreement.
+- *Si hubiera sabido, habría ido.* *acabar de* just.
+> *Cuando llegué, ya ___ (salir).* => **habían salido**
+~ haber = the helping verb *to have*
+~ ya = already
+? *I have written:* | he escrito | he escribido | había escrito | tengo escrito :: Irregular.
+? *¿Has visto a Luis? No, no ___.* | lo he visto | he lo visto | he visto lo | lo visto he :: Before haber.
+! *Si hubiera estudiado, ___ aprobado.* | habría | había | habré | he :: Unreal past.
+! *Me alegro de que ___ venido.* | hayas | has | habías | habrás :: Emotion.
+! Participle of *hacer*: | hecho | hacido | haciendo | hizo :: Irregular.
+#
+^ I can read literature.
+- **Cervantes** *Don Quijote* (1605): ideal vs. real. **Lorca** *La casa de Bernarda Alba*. **Neruda**, **Mistral**; **García Márquez** *Un día de estos*; **Borges**; **Allende**; **Quiroga**; **Martí** *Versos sencillos*.
+- Terms: *la metáfora, el símil, la voz poética, el tema, el tono, el narrador, la ironía*.
+- **Boom**; *realismo mágico*.
+- Read: gist → key words → detail; cognates.
+> *Verde que te quiero verde.* => **Lorca**: *anáfora*, color as symbol
+~ la voz poética = the speaker of a poem
+~ el tema = theme
+? Don Quijote fights windmills believing they are | giants | sheep | kings | ships :: gigantes.
+? *realismo mágico* is linked with | García Márquez | Cervantes | Lorca only | Martí :: Macondo.
+! *Sus ojos son dos luceros* is a | metáfora | símil | hipérbole numérica | rima :: No *como*.
+! José Martí was a poet and hero of | Cuba | Chile | Spain | Mexico :: Guantanamera.
+! *El narrador omnisciente* | knows all | is a character | lies | is absent :: All-knowing.
+#
+^ I can debate and give opinions.
+- *En mi opinión, A mi parecer, Estoy (de) acuerdo / en desacuerdo, Por un lado … por otro, Sin embargo, Además, Por lo tanto, Según …, Aunque*.
+- *Dudo que* + subj.; *Es evidente que* + indic. **Concession**: *Aunque es caro, …*
+- Structure: *tesis, argumentos, contraargumento, conclusión*.
+- Polite: *Entiendo tu punto, pero …*
+> *Es cierto que …; **sin embargo**, …* => concede, then turn
+~ sin embargo = however
+~ por lo tanto = therefore
+? *Estoy de acuerdo* means | I agree | I'm in a chord | I disagree | I remember :: Common.
+? *Dudo que ___ verdad.* | sea | es | será | era :: Doubt.
+! *Por un lado* is followed later by | por otro lado | por eso | porque | por favor :: Pair.
+! *Es evidente que el clima ___.* (cambiar) | está cambiando | esté cambiando | cambie | cambiar :: Certain.
+! *Según el artículo* means | According to the article | Second article | Under the article | Following it closely :: Cite.
+@g11 French III | Express feelings, link ideas, read real authors.
+#
+^ I can use the subjunctive.
+- **Form**: *ils* present stem + **-e, -es, -e, -ions, -iez, -ent**: *que je finisse*. **Irregular**: *sois, aie, aille, fasse, puisse, sache, veuille*.
+- After: *il faut que, vouloir que, être content que, douter que, avoir peur que, bien que, pour que, avant que, jusqu'à ce que*.
+- *penser/croire que* + indicative; **negative/question** → subjunctive. *espérer que* + indicative!
+- Same subject → infinitive: *Je veux partir*.
+> *Il faut que tu ___ (faire) tes devoirs.* => **fasses**
+~ bien que = although
+~ subjonctif = the mood for necessity, wish, doubt, emotion
+? *Je veux qu'il ___.* (venir) | vienne | vient | viendra | venir :: Wish.
+? *J'espère que tu ___ bien.* | vas | ailles | aies | sois :: espérer.
+! *Bien qu'elle ___ fatiguée, elle travaille.* | soit | est | sera | ait :: Subjunctive.
+! *Je suis content que vous ___ là.* | soyez | êtes | serez | ayez :: Emotion.
+! *I want to leave:* | Je veux partir | Je veux que je parte | Je veux pars | Je veux que partir :: Same subject.
+#
+^ I can use relative pronouns.
+- **qui** (subject), **que** (object), **dont** (de …: whose, of which), **où** (where, when). **ce qui, ce que, ce dont** = what.
+- Preposition + **qui** (person) / **lequel** (thing): *la table sur laquelle*; *auquel, duquel*.
+- *le livre dont j'ai besoin*.
+- que → past participle agrees: *la lettre que j'ai écrit**e***.
+> *C'est le film ___ je parle.* (parler de) => **dont**
+~ dont = of which, whose
+~ ce que = what (object)
+? *La femme ___ chante est ma tante.* | qui | que | dont | où :: Subject.
+? *Le livre ___ tu lis est long.* | que | qui | dont | où :: Object.
+! *Dis-moi ___ tu veux.* | ce que | ce qui | que | dont :: What, object.
+! *La chaise sur ___ il est assis* | laquelle | lequel | qui | dont :: Feminine thing.
+! *Le jour ___ je suis né* | où | que | qui | dont :: Time.
+#
+^ I can read literature.
+- **Molière** *Le Bourgeois gentilhomme*; **La Fontaine** fables; **Hugo** *Les Misérables*; **Maupassant** *La Parure* (ironic end); **Baudelaire**; **Prévert** *Déjeuner du matin*; **Camus** *L'Étranger*; **Saint-Exupéry** *Le Petit Prince*; **Francophone**: **Césaire, Senghor** (*négritude*), Mariama Bâ, Maryse Condé.
+- Terms: *le narrateur, le personnage, la métaphore, la comparaison, le thème, l'ironie, la strophe, le vers*. **Passé simple**: *il fut, il alla, il vit*.
+- Read first for who, where and what changes; then underline repeated words and ask what they add to *le thème*.
+> *On ne voit bien qu'avec le cœur.* => **Le Petit Prince**: value unseen
+~ passé simple = the literary past tense
+~ négritude = a movement of pride in Black culture
+? In *La Parure* the necklace was | fake | stolen by a friend | a gift from a king | never lost :: Irony.
+? *il alla* means | he went | he goes | he will go | he had :: Passé simple.
+! *Rapide comme l'éclair* is a | comparaison | métaphore | rime | strophe :: comme.
+! Césaire and Senghor founded | la négritude | l'absurde | le classicisme | the Louvre :: 1930s.
+! La Fontaine is known for | fables | comedies | novels of war | operas :: Le Corbeau et le Renard.
+#
+^ I can debate and give opinions.
+- *À mon avis, Selon moi, Je suis d'accord / pas d'accord, D'une part … d'autre part, Cependant, En revanche, De plus, Donc, Par contre, Il est vrai que … mais*.
+- *Il est évident que* + indic.; *Il est possible que* + subj.
+- **Plan**: *thèse, antithèse, synthèse*.
+- *Je comprends votre point de vue, mais …*
+> *D'une part, c'est cher; ___, c'est utile.* => **d'autre part**
+~ cependant = however
+~ à mon avis = in my opinion
+? *En revanche* shows | contrast | cause | time | example :: On the other hand.
+? *Il est possible qu'il ___.* (pleuvoir) | pleuve | pleut | pleuvra | plu :: Possibility.
+! The French school essay plan is | thèse, antithèse, synthèse | five facts | intro only | list, list, list :: Dialectic.
+! *Je ne pense pas que ce ___ juste.* | soit | est | sera | était que :: Negative opinion.
+! *Donc* means | so, therefore | but | because | although :: Result.

@@ -1,0 +1,1110 @@
+@y3 Real analysis | Calculus rebuilt on proof.
+#
+^ I can use the completeness of the real numbers.
+. The curve crosses zero because the reals have no holes. | {"params":{"kind":1,"a":1,"h":0,"k":-2,"x":1.4}}
+- ℝ is an **ordered field** with the **least upper bound property**: every nonempty set bounded above has a **supremum**.
+- **sup test**: s = sup A iff s is an upper bound and for every ε > 0 some a ∈ A has a > s − ε.
+- **Consequences**: Archimedean property; ℚ and irrationals are **dense**; nested closed intervals meet; √2 exists. ℚ fails.
+- **Triangle inequality** |a + b| ≤ |a| + |b|. Open/closed sets, limit points; **Heine–Borel**: compact in ℝ = closed and bounded.
+> Find sup and inf of {1 − 1/n : n ≥ 1} => inf = 0 (attained at n = 1), **sup = 1**, not attained
+~ supremum = the least upper bound of a set
+~ dense = found between any two real numbers
+? The set {q ∈ ℚ : q² < 2} shows that ℚ | lacks the least upper bound property | is finite | is not ordered | is complete :: √2 ∉ ℚ.
+? Which set is compact in ℝ? | [0, 5] | (0, 5) | [0, ∞) | ℚ ∩ [0, 1] :: Closed and bounded.
+! If s = sup A and ε > 0 then some a in A satisfies | a > s − ε | a > s | a = s | a < s − ε always :: Else s − ε bounds A.
+!n What is the supremum of {3 − 2/n : n ≥ 1}? | 3 |  | 0 :: 3 − 0 = 3
+! The nested interval property can fail for | open intervals | closed bounded intervals | [0, 1/n] | single points :: (0, 1/n) has empty intersection.
+#
+^ I can prove facts about sequences and series.
+. Terms marching along a decaying curve get within any ε of zero. | {"params":{"kind":3}}
+- **a_n → L**: ∀ε > 0 ∃N ∀n ≥ N: |a_n − L| < ε. Limits are unique; convergent ⇒ bounded; algebra; squeeze.
+- **Monotone convergence**: bounded + monotone ⇒ converges. **Bolzano–Weierstrass**: every bounded sequence has a convergent subsequence. **Cauchy** ⇔ convergent in ℝ.
+- **limsup/liminf** always exist (extended).
+- **Series**: Cauchy criterion, comparison, ratio, root; absolute ⇒ convergent; **Riemann rearrangement** for conditional ones.
+> Prove (2n + 1)/(n + 3) → 2 => |a_n − 2| = 5/(n + 3) < ε once **n > 5/ε**
+~ Cauchy sequence = one whose terms get close to one another
+~ subsequence = some terms kept in their order
+?n For a_n = 1/n and ε = 0.01, what is the smallest N with 1/n < ε for all n ≥ N? | 101 |  | 0 :: 100 + 1 = 101
+? The sequence (−1)ⁿ is | bounded but not convergent | unbounded | Cauchy | monotone :: Two subsequential limits.
+! limsup of (−1)ⁿ(1 + 1/n) is | 1 | 0 | −1 | 2 :: Even terms → 1.
+! A conditionally convergent series can be rearranged to sum to | any real number | only its sum | only 0 | nothing :: Riemann.
+! Every bounded sequence of reals has | a convergent subsequence | a limit | a largest term | finitely many terms :: Bolzano–Weierstrass.
+#
+^ I can use continuity rigorously.
+. Pick a band around the output; find a window around the input. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":2}}
+- **ε–δ**: ∀ε ∃δ: |x − c| < δ ⇒ |f(x) − f(c)| < ε. Equivalent: sequences; preimages of open sets are open.
+- On compact sets: **bounded, attains extremes (EVT), uniformly continuous**. **IVT** from connectedness.
+- **Uniform**: one δ for all points. x² is uniform on [0, 1], not on ℝ; 1/x not on (0, 1).
+- **Function sequences**: pointwise vs. **uniform convergence**; uniform limits of continuous functions are continuous (xⁿ on [0, 1] is only pointwise). **Weierstrass M-test**.
+> Show f(x) = 3x + 1 is continuous at c => Given ε take **δ = ε/3**
+~ uniform continuity = the same δ works everywhere
+~ uniform convergence = sup|f_n − f| → 0
+? The Dirichlet function (1 on rationals, 0 on irrationals) is continuous | nowhere | everywhere | at rationals | at 0 only :: Both kinds are dense.
+? xⁿ on [0, 1] converges pointwise to a limit that is | discontinuous | continuous | constant 1 | undefined :: Jumps at 1, so not uniform.
+! A continuous function on [a, b] must be | uniformly continuous | differentiable | monotone | linear :: Compactness.
+!n For f(x) = 4x what is the largest δ for ε = 0.2? | 0.05 |  | 0 :: 0.2 ÷ 4 = 0.05
+! Σ sin(nx)/n² converges uniformly by | the Weierstrass M-test with 1/n² | the ratio test | IVT | EVT :: |term| ≤ 1/n².
+#
+^ I can prove facts about derivatives.
+. The tangent slope matches the average slope somewhere between two points. | {"params":{"kind":1,"a":0.5,"h":0,"k":0,"x":1},"layers":{"tangent":true}}
+- Differentiable ⇒ continuous (not conversely: Weierstrass's nowhere-differentiable function).
+- **Fermat** (interior extremum ⇒ f' = 0) → **Rolle** → **MVT**: f(b) − f(a) = f'(c)(b − a). So f' = 0 ⇒ constant; f' > 0 ⇒ increasing; |f'| ≤ M ⇒ **Lipschitz**.
+- Derivatives have the IVT property (**Darboux**).
+- **Taylor** with Lagrange remainder f^{(n+1)}(c)(x − a)^{n+1}/(n + 1)!. **Smooth ≠ analytic**: e^{−1/x²}.
+> Prove |sin a − sin b| ≤ |a − b| => MVT: = |cos c||a − b| ≤ **|a − b|**
+~ Lipschitz = changing no faster than a constant times the input change
+~ analytic = equal to its Taylor series nearby
+? f(x) = x² sin(1/x), f(0) = 0 is | differentiable with f' not continuous at 0 | not continuous | not differentiable at 0 | analytic :: cos(1/x) oscillates.
+?n f(0) = 2 and f'(x) ≤ 3. What is the greatest possible f(4)? | 14 |  | 0 :: 2 + 3 × 4 = 14
+! Rolle's theorem needs f(a) = f(b), continuity on [a, b] and | differentiability on (a, b) | f'' to exist | f > 0 | f linear :: Hypothesis.
+! A function with a jump cannot be | a derivative | integrable | bounded | monotone :: Darboux.
+!n For f(x) = x² on [1, 5], which c satisfies the MVT? | 3 |  | 0 :: (25 − 1) ÷ (5 − 1) ÷ 2 = 3
+#
+^ I can work with the Riemann integral.
+. Upper and lower sums squeeze this area. | {"params":{"kind":1,"a":0.5,"h":0,"k":1,"x":2},"layers":{"area":true}}
+- **Darboux**: L(f, P) ≤ U(f, P). Integrable iff ∀ε ∃P: **U − L < ε**.
+- Continuous or monotone functions on [a, b] are integrable; bounded f is integrable iff its discontinuities have **measure zero** (Lebesgue). Dirichlet's is not.
+- **FTC**: F(x) = ∫_{a}^{x} f is continuous, and F' = f where f is continuous; ∫f' = f(b) − f(a) if f' is integrable.
+- Uniform limits pass through ∫; pointwise ones may not.
+> Integrate x on [0, 1] with n equal parts => U − L = **1/n** → 0, both → 1/2
+~ partition = a finite set of points cutting up the interval
+~ measure zero = able to be covered by intervals of tiny total length
+?n For f(x) = x on [0, 1] with 4 equal parts, what is the upper sum? | 0.625 |  | 0 :: (0.25 + 0.5 + 0.75 + 1) ÷ 4 = 0.625
+? Which bounded function on [0, 1] is not Riemann integrable? | Dirichlet's | a step function | |x| | cos x :: U = 1, L = 0.
+! f_n = n on (0, 1/n), 0 elsewhere: ∫f_n = 1 but f_n → 0. This shows | pointwise limits do not commute with ∫ | f_n is not integrable | FTC fails | 1 = 0 :: Not uniform.
+!n For f(x) = 2x on [0, 1] with 10 equal parts, what is U − L? | 0.2 |  | 0 :: 2 ÷ 10 = 0.2
+! If f is continuous, d/dx ∫_a^{x²} f(t) dt = | 2x f(x²) | f(x²) | f(x) | 2x f(x) :: Chain rule.
+@y3 Abstract algebra | The structures behind numbers, symmetry and equations.
+#
+^ I can work with groups.
+- **Group**: closed, associative, identity, inverses; **abelian** if commuting. **Order** of element: least n with gⁿ = e.
+- **Examples**: ℤ, ℤ_n, U(n), **S_n** (n!), A_n (n!/2), **D_n** (2n), GL_n. **Cyclic** groups: subgroups ↔ divisors; φ(n) generators.
+- **Permutations**: disjoint cycles: order = **lcm** of lengths; parity: a k-cycle is k − 1 transpositions.
+- Identity and inverses are unique; (ab)⁻¹ = b⁻¹a⁻¹.
+> Order of (1 2 3)(4 5) => lcm(3, 2) = **6**
+~ cyclic group = one generated by a single element
+~ order = size of a group, or least power giving the identity
+?n How many elements has S₅? | 120 |  | 0 :: 5 × 4 × 3 × 2 × 1 = 120
+? What is the order of 4 in ℤ₁₀? | 5 | 2 | 10 | 4 :: 10/gcd(4, 10).
+!n How many generators has ℤ₁₂? | 4 |  | 0 :: 12 × 0.5 × 2 ÷ 3 = 4
+! The permutation (1 2 3 4) is | odd | even | the identity | of order 3 :: 3 transpositions.
+! The smallest nonabelian group is | S₃ | ℤ₆ | Q₈ | V₄ :: Order 6.
+#
+^ I can use subgroups and quotients.
+- **Test**: nonempty and ab⁻¹ ∈ H. **Cosets** partition G; **Lagrange**: |H| divides |G|; order of element divides |G|; prime order ⇒ cyclic.
+- **Normal**: gHg⁻¹ = H ⇔ left = right cosets; then **G/H** is a group. Index 2 ⇒ normal. Kernel, center are normal.
+- **Orbit–stabilizer**; class equation; **Burnside**. **Sylow**: subgroups of order pᵏ exist; n_p ≡ 1 (mod p), n_p divides m.
+- **Simple** groups; A₅.
+> Group of order 15 => n₃ = n₅ = 1, so it is **cyclic**
+~ coset = a shifted copy gH of a subgroup
+~ normal subgroup = one unchanged by conjugation
+?n |G| = 60 and |H| = 12. How many left cosets? | 5 |  | 0 :: 60 ÷ 12 = 5
+? A group of order 20 cannot have a subgroup of order | 8 | 4 | 5 | 10 :: Lagrange.
+! A₄ has order 12 but no subgroup of order 6, so | the converse of Lagrange is false | Lagrange fails | A₄ is simple | A₄ is abelian :: Known example.
+!n How many colorings of a square's 4 corners with 2 colors are distinct under rotation? | 6 |  | 0 :: (16 + 2 + 4 + 2) ÷ 4 = 6
+! G/Z(G) cyclic implies G is | abelian | simple | trivial | infinite :: Standard lemma.
+#
+^ I can use homomorphisms.
+- φ(ab) = φ(a)φ(b). **Kernel** normal; injective iff ker = {e}. **First isomorphism**: G/ker φ ≅ im φ. Second, third, correspondence.
+- **Cayley**: every group embeds in some S_n. **Automorphisms**; Aut(ℤ_n) ≅ U(n).
+- **Finite abelian** groups = products of ℤ_{pᵏ}. ℤ_m × ℤ_n ≅ ℤ_{mn} iff gcd = 1.
+- |φ(g)| divides |g|.
+> det: GL_n(ℝ) → ℝ* => kernel **SL_n**, quotient ≅ ℝ*
+~ kernel = everything sent to the identity
+~ isomorphism = a structure-preserving bijection
+?n How many abelian groups of order 8 are there up to isomorphism? | 3 |  | 0 :: 1 + 1 + 1 = 3
+? ℤ₂ × ℤ₂ is not isomorphic to ℤ₄ because | it has no element of order 4 | sizes differ | it is nonabelian | it is infinite :: Orders.
+!n A homomorphism from a group of order 24 has kernel of order 4. How large is its image? | 6 |  | 0 :: 24 ÷ 4 = 6
+! A homomorphism ℤ₅ → ℤ₇ must be | trivial | onto | injective | an isomorphism :: Orders coprime.
+! ℤ₆ ≅ | ℤ₂ × ℤ₃ | S₃ | ℤ₂ × ℤ₂ | D₃ :: Coprime.
+#
+^ I can work with rings.
+- **Ring**: abelian under +, associative ×, distributive. **Units, zero divisors; integral domain; field**. **Ideal** absorbs products; R/I; **prime** ⇔ R/I domain; **maximal** ⇔ R/I field.
+- **ED ⇒ PID ⇒ UFD**: ℤ, F[x], ℤ[i]. ℤ[√−5] is not a UFD: 6 = 2·3 = (1 + √−5)(1 − √−5).
+- **Irreducible**: roots (deg ≤ 3), **Eisenstein**, Gauss's lemma, mod p. **CRT**.
+- Finite domain ⇒ field.
+> Is x⁴ + 10x + 5 irreducible over ℚ? => Eisenstein with p = 5: **yes**
+~ ideal = a subring that absorbs multiplication
+~ integral domain = a commutative ring without zero divisors
+?n How many units has ℤ₁₀? | 4 |  | 0 :: 10 × 0.5 × 0.8 = 4
+? ℤ[x]/(x) is isomorphic to ℤ, so (x) is | prime but not maximal | maximal | not prime | all of ℤ[x] :: ℤ is a domain, not a field.
+! In ℤ₆ the element 2 is | a zero divisor | a unit | prime ideal | the identity :: 2·3 = 0.
+! F[x] over a field F is a | PID | field | finite ring | ring with zero divisors :: Division algorithm.
+! x² + 1 is irreducible over | ℝ | ℂ | ℤ₂ | ℤ₅ :: No real roots.
+#
+^ I can work with fields.
+- **Extension degree** [K:F]; **tower law** [K:F] = [K:E][E:F]. α algebraic: F(α) ≅ F[x]/(m(x)), degree = deg m.
+- **Finite fields**: one for each pⁿ; multiplicative group cyclic; 𝔽_{pᵐ} ⊆ 𝔽_{pⁿ} iff m divides n. **Characteristic**.
+- **Constructible** lengths have degree 2ᵏ ⇒ cannot double the cube, trisect 60°, or square the circle.
+- Splitting field; algebraic closure.
+> [ℚ(√2, √3) : ℚ] => 2 · 2 = **4**
+~ minimal polynomial = the monic irreducible polynomial with root α
+~ characteristic = how many 1s add to zero, or 0 if never
+?n What is [ℚ(∛2) : ℚ]? | 3 |  | 0 :: 1 + 2 = 3
+? Which size is not possible for a finite field? | 6 | 4 | 9 | 7 :: Not a prime power.
+!n How many nonzero elements has 𝔽₂₇? | 26 |  | 0 :: 27 − 1 = 26
+! Doubling the cube is impossible since ∛2 has degree | 3, not a power of 2 | 2 | 4 | ∞ :: Constructible.
+! 𝔽₄ is built as 𝔽₂[x] modulo | x² + x + 1 | x² + 1 | x² | x² + x :: Irreducible.
+@y3 Complex analysis | Differentiable once means differentiable forever.
+#
+^ I can recognize analytic functions.
+. e^{iθ} runs round this circle: multiplying by it rotates the plane. | {"params":{"angle":60},"layers":{"sine":true,"cosine":true}}
+- f'(z) must be the same from **every direction**. **Cauchy–Riemann**: u_x = v_y, u_y = −v_x (with continuous partials ⇒ analytic).
+- u, v are **harmonic**; find the harmonic conjugate. **Conformal** where f' ≠ 0.
+- e^{z} has period 2πi; **log z = ln|z| + i arg z** needs a branch; z^{c} = e^{c log z}. sin z is unbounded.
+- **Möbius** maps send circles/lines to circles/lines.
+> Is z̄ analytic? => u_x = 1, v_y = −1: **nowhere**
+~ entire = analytic on all of ℂ
+~ branch cut = a line removed to make log single-valued
+? Which is entire? | e^{z} | 1/z | z̄ | Log z :: Everywhere.
+? A harmonic conjugate of u = x² − y² is | 2xy | x² + y² | −2xy | xy :: z².
+! i^{i} (principal) equals | e^{−π/2} | −1 | i | e^{π} :: Log i = iπ/2.
+! |z|² is complex-differentiable | only at 0 | everywhere | nowhere | on the unit circle :: z z̄.
+!n Under w = 1/z, where does z = 0.25 go? | 4 |  | 0 :: 1 ÷ 0.25 = 4
+#
+^ I can use Cauchy's theorem.
+. Walk once round: only what lies inside the loop matters. | {"params":{"angle":360},"layers":{"triangle":true}}
+- **Cauchy–Goursat**: analytic on and inside a closed curve ⇒ ∮f = 0. Paths can be deformed. **∮dz/(z − a) = 2πi**.
+- **Integral formula**: f(a) = (1/2πi)∮f(z)/(z − a) dz; f⁽ⁿ⁾(a) = (n!/2πi)∮f/(z − a)^{n+1}.
+- **Consequences**: infinitely differentiable; **Liouville** (bounded entire ⇒ constant) ⇒ **fundamental theorem of algebra**; **maximum modulus**; Morera.
+- ML bound.
+> ∮ cos z/z dz round |z| = 1 => 2πi·cos 0 = **2πi**
+~ simply connected = having no holes
+~ winding number = times a curve goes round a point
+? ∮ e^{z}/(z − 5) dz round |z| = 1 is | 0 | 2πi e⁵ | 2πi | e⁵ :: 5 is outside.
+? ∮ sin z/z² dz round |z| = 1 is | 2πi | 0 | πi | −2πi :: cos 0.
+! A bounded entire function is | constant | a polynomial of degree 1 | e^{z} | zero only :: Liouville.
+! |f| analytic and nonconstant in a disk reaches its maximum | on the boundary | at the center | inside | nowhere on the closed disk :: Maximum modulus.
+!n Length 4 curve with |f| ≤ 3 on it: what bound does ML give? | 12 |  | 0 :: 3 × 4 = 12
+#
+^ I can use series.
+. Powers of a point inside the circle spiral to zero; outside they fly off. | {"params":{"angle":300}}
+- **Taylor** converges to the nearest singularity. **Laurent** Σ_{−∞}^{∞} c_n(z − a)ⁿ on an annulus.
+- **Singularities**: **removable** (sin z/z), **pole** of order m, **essential** (e^{1/z}; Casorati–Weierstrass, Picard). 
+- **Zeros isolated**; **identity theorem**: agree on a set with a limit point ⇒ equal. Analytic continuation.
+- Geometric series is the main tool.
+> 1/(z(1 − z)) near 0 => 1/z + 1 + z + … : **simple pole**
+~ Laurent series = a power series with negative powers
+~ essential singularity = one with infinitely many negative powers
+? The Taylor radius of 1/(1 + z²) at 0 is | 1 | ∞ | 2 | 0 :: Poles at ±i.
+? (1 − cos z)/z² has at 0 | a removable singularity | a double pole | a simple pole | an essential singularity :: → ½.
+! e^{1/z} near 0 takes | every value but at most one, infinitely often | no values | only positive values | one value :: Picard.
+!n What is the order of the pole of (z − 1)/(z − 1)⁴ at 1? | 3 |  | 0 :: 4 − 1 = 3
+! Two entire functions equal on [0, 1] are | equal everywhere | equal only there | constant | zero :: Identity.
+#
+^ I can use residues.
+. Each full loop counts 2πi for every residue inside. | {"params":{"angle":360},"layers":{"cosine":true}}
+- **Residue** = c₋₁. Simple pole: lim (z − a)f; or p(a)/q'(a). Order m: (1/(m − 1)!) d^{m−1}/dz^{m−1}[(z − a)^{m} f].
+- **Residue theorem**: ∮f = 2πi Σ Res.
+- **Real integrals**: rational (semicircle), Fourier type (**Jordan's lemma**), ∫₀^{2π} trig (z = e^{iθ}), indented and keyhole.
+- **Argument principle**: zeros − poles; **Rouché**.
+> ∫_{−∞}^{∞} dx/(1 + x²) => 2πi · 1/(2i) = **π**
+~ residue = the coefficient of (z − a)^{−1}
+~ argument principle = counting zeros minus poles by winding
+? Res of e^{z}/z³ at 0 is | 1/2 | 1 | 0 | 1/6 :: z²/2!.
+?n What is the residue of (z + 1)/(z − 2) at 2? | 3 |  | 0 :: 2 + 1 = 3
+!n What is the residue of 1/((z − 1)(z − 3)) at 3? | 0.5 |  | 0 :: 1 ÷ (3 − 1) = 0.5
+! ∫_{−∞}^{∞} cos x/(x² + 1) dx = | π/e | π | e | 0 :: Residue at i of e^{iz}/(z² + 1).
+!n By Rouché how many zeros has z⁵ + 3z + 1 in |z| < 1, where 3z dominates? | 1 |  | 0 :: 2 − 1 = 1
+@y3 Partial differential equations | Three equations that run through all of physics.
+#
+^ I can solve the heat equation.
+. High ripples fade first; long ones linger. | {"params":{"amp":0.4,"length":1},"layers":{"rope":true}}
+- **u_t = αu_xx**, from conservation + Fourier's law. **Parabolic**: smooths, one initial condition, infinite speed.
+- **Dirichlet, Neumann, Robin** ends. Ends at 0: u = Σb_n sin(nπx/L)e^{−α(nπ/L)²t}. Insulated: cosines → average.
+- **Heat kernel** (4παt)^{−1/2}e^{−x²/4αt}. **Maximum principle** ⇒ uniqueness. Steady part first for nonzero ends.
+- Width grows like √t.
+> u(x, 0) = 3 sin 2x on [0, π], α = 1 => **3e^{−4t} sin 2x**
+~ Dirichlet condition = fixing the value at the boundary
+~ heat kernel = the spread from a point of heat
+?n Ends are held at 10 and 50 on 0 ≤ x ≤ 4. What is the steady temperature at x = 1? | 20 |  | 0 :: 10 + 40 ÷ 4 = 20
+? An insulated rod ends at | the average starting temperature | 0 | the maximum | the left value :: Heat conserved.
+!n If heat needs 1 hour to spread 2 cm, how many hours to spread 6 cm? | 9 | h | 0 :: 3 × 3 = 9
+! Running the heat equation backward is | ill-posed | easy | the wave equation | steady :: High modes explode.
+! u_x = 0 at an end means it is | insulated | at 0° | heated | moving :: No flux.
+#
+^ I can solve the wave equation.
+. Two travelling waves add to a standing one. | {"params":{"amp":0.35,"amp2":0.35},"layers":{"rope":true,"second":true}}
+- **u_tt = c²u_xx**: hyperbolic; needs u and u_t at t = 0. **d'Alembert**: u = ½[f(x − ct) + f(x + ct)] + (1/2c)∫_{x−ct}^{x+ct} g.
+- **Domain of dependence**, characteristics, finite speed c. Fixed ends reflect inverted.
+- **Modes** sin(nπx/L)cos(nπct/L); f_n = nc/2L. **Energy** constant.
+- **Huygens**: sharp signals in 3-D, wakes in 2-D.
+> f is a bump of height 2, g = 0 => two bumps of height **1** moving apart
+~ characteristic = a line along which signals travel
+~ domain of dependence = the starting points that affect u(x, t)
+?n c = 3. The value at x = 10, t = 2 depends on starts from 4 up to what x? | 16 |  | 0 :: 10 + 3 × 2 = 16
+? Discontinuities in the wave equation | travel along characteristics | smooth at once | vanish | grow :: No smoothing.
+!n A string of length 0.5 m has c = 200 m/s. What is its lowest frequency? | 200 | Hz | 0 :: 200 ÷ (2 × 0.5) = 200
+! At a fixed end a pulse returns | upside down | upright | doubled | not at all :: u = 0.
+! Doubling a string's tension multiplies c by | √2 | 2 | 4 | ½ :: √(T/μ).
+#
+^ I can solve Laplace's equation.
+. A soap film between wavy edges: no bumps inside. | {"params":{"amp":0.2},"layers":{"rope":true}}
+- **∇²u = 0**: elliptic, boundary data only. **Mean value property**; **maximum principle**; unique for Dirichlet; Neumann up to a constant with ∮ = 0.
+- **Rectangle**: sin × sinh. **Disk**: Σrⁿ(a_n cos nθ + b_n sin nθ); **Poisson formula**. Sphere: Legendre.
+- **Poisson** ∇²u = f; **Green's function**, images. Complex: Re of analytic.
+- Potential, steady heat, ideal flow.
+> Disk with u = cos 3θ on r = 1 => **r³cos 3θ**
+~ harmonic = satisfying Laplace's equation
+~ Green's function = response to a point source with zero boundary values
+?n A disk's edge is 100 on half and 20 on the other half. What is u at the center? | 60 |  | 0 :: (100 + 20) ÷ 2 = 60
+? Which is harmonic? | x² − y² | x² + y² | x² | e^{x} :: 2 − 2.
+!n On the unit disk with u = 8cos 2θ at the edge, what is u at r = 0.5, θ = 0? | 2 |  | 0 :: 8 × 0.25 = 2
+! A harmonic function inside a region can have | no interior maximum unless constant | many peaks | a jump | one peak always :: Maximum principle.
+! u_xx + 4u_xy + u_yy = 0 is | hyperbolic | elliptic | parabolic | none :: B² − 4AC = 12 > 0.
+#
+^ I can use Fourier methods.
+. A pulse is a sum of many waves; each mode evolves by itself. | {"params":{"length":0.8,"amp2":0.2},"layers":{"rope":true,"second":true}}
+- **Transform** û(k) = ∫u e^{−ikx}dx: ∂_x → ik. PDE → ODE in t. **Convolution** ↔ product.
+- Heat: û = f̂e^{−αk²t}. Wave: cos ckt. **Schrödinger**: dispersion ω = k²/2.
+- **Sturm–Liouville**: real eigenvalues, orthogonal complete eigenfunctions. Duhamel for sources.
+- **Parseval**; Gaussian ↔ Gaussian; first-order: **characteristics** u_t + cu_x = 0 ⇒ f(x − ct); Burgers' shocks.
+> u_t + 5u_x = 0, u(x, 0) = f => **f(x − 5t)**
+~ dispersion relation = frequency as a function of wavenumber
+~ Sturm–Liouville problem = a boundary eigenvalue problem with orthogonal solutions
+? The transform turns u_xx into | −k²û | ikû | k²û | û/k² :: (ik)².
+? Dispersion means that | different wavelengths travel at different speeds | waves stop | energy is lost | c is fixed :: Packets spread.
+! In Burgers' equation u_t + uu_x = 0, taller parts move faster so a wave can | steepen into a shock | flatten | stop | split evenly :: Nonlinear.
+! Two eigenfunctions of a Sturm–Liouville problem with different eigenvalues are | orthogonal | equal | parallel | complex :: Weight w.
+! A narrow pulse in x is, in k, | wide | narrow | zero | one spike :: Uncertainty.
+@y3 Numerical analysis | Get trustworthy answers from finite computers.
+#
+^ I can analyze error.
+. Zoom near a tangent: subtracting close values loses digits. | {"params":{"kind":1,"a":0.5,"x":1},"layers":{"tangent":true}}
+- **Absolute, relative**; **truncation** vs. **round-off**; machine ε ≈ 2.2 × 10^{−16}. **Cancellation**: rewrite (√(x + 1) − √x = 1/(√(x + 1) + √x)).
+- **Conditioning** (problem) vs. **stability** (algorithm). **Big-O** order: error ~ Ch^{p}.
+- Difference: forward O(h), **central O(h²)**; best h balances: ~ε^{1/3}. **Richardson**: (4D(h/2) − D(h))/3.
+- Halve h: error ÷ 2^{p}.
+> Errors 0.08 → 0.005 when h halves twice => ratio 16: **order 2**
+~ condition number = how much a problem magnifies input error
+~ truncation error = error from stopping an infinite process
+?n A 4th-order method has error 0.016. What is it after halving h? | 0.001 |  | 0 :: 0.016 ÷ 16 = 0.001
+? Subtracting nearly equal numbers loses | relative accuracy | speed | sign always | memory :: Cancellation.
+!n D(h) = 2.04 and D(h/2) = 2.01 for a second-order formula. What does Richardson give? | 2 |  | 0 :: (4 × 2.01 − 2.04) ÷ 3 = 2.0
+! Making h extremely tiny in a difference quotient makes error | grow from round-off | go to 0 | stay | halve :: ε/h.
+! An unstable algorithm on a well-conditioned problem | can still give bad answers | is always fine | is exact | is fast :: Algorithm's fault.
+#
+^ I can find roots.
+. Follow the tangent to the axis: that is one Newton step. | {"params":{"kind":1,"a":1,"h":0,"k":-2,"x":2},"layers":{"tangent":true}}
+- **Bisection**: sure, linear; n ≥ log₂((b − a)/tol). **Newton** x − f/f': **quadratic** near a simple root; fails if f' ≈ 0. **Secant** order 1.618. Brent mixes.
+- **Fixed point** x = g(x) converges if |g'| < 1.
+- Multiple root: Newton linear (×½), use multiplicity.
+- Systems: Jacobian.
+> √2 by Newton from 1.5: 1.5 − 0.25/3 => **1.41667**
+~ quadratic convergence = correct digits about double each step
+~ bracketing = keeping a sign change inside an interval
+?n Newton for x² − 10 from x = 3: what is the next value? | 3.1667 |  | 0.0002 :: (3 + 10 ÷ 3) ÷ 2 = 3.16667
+?n How many bisections shrink an interval of length 1 below 0.001? | 10 |  | 0 :: 9 + 1 = 10
+! g(x) = cos x converges to a fixed point since | |g'| < 1 there | g is even | g(0) = 1 | g > 0 :: |−sin 0.739| ≈ 0.67.
+! Newton's error 10^{−3} becomes next about | 10^{−6} | 10^{−4} | 10^{−3}/2 | 0 :: Quadratic.
+! Which method cannot lose the root once bracketed? | Bisection | Newton | Secant | Fixed point :: Sign change.
+#
+^ I can interpolate.
+. One curve through chosen points: good between, risky beyond. | {"params":{"kind":2,"x":1}}
+- Unique polynomial of degree ≤ n through n + 1 points: **Lagrange, Newton divided differences**. Error f^{(n+1)}(c)/(n + 1)! ∏(x − x_i).
+- **Runge's phenomenon** with equal spacing: use **Chebyshev nodes** or **cubic splines** (C², tridiagonal; natural). Hermite.
+- **Least squares** for noisy data: AᵀAx = Aᵀb, or QR.
+- Don't extrapolate.
+> Points (0, 1), (1, 3), (2, 7) => **1 + 2x + x(x − 1)** = x² + x + 1
+~ spline = smooth piecewise polynomials
+~ divided difference = a slope-like coefficient in Newton's form
+?n With that polynomial what is p(3)? | 13 |  | 0 :: 9 + 3 + 1 = 13
+? Runge's wiggles appear with | high degree and equal spacing | Chebyshev nodes | splines | straight lines :: Ends.
+! A cubic spline has continuous | value, slope and second derivative | value only | third derivative too | no derivatives :: C².
+!n The degree of the polynomial through 6 general points is at most what? | 5 |  | 0 :: 6 − 1 = 5
+! For noisy lab data choose | least squares | exact high-degree interpolation | extrapolation | bisection :: Smooth.
+#
+^ I can integrate numerically.
+. Replace this area by trapezoids or parabolas. | {"params":{"kind":1,"a":0.5,"k":1,"x":2},"layers":{"area":true}}
+- **Trapezoid** O(h²), **Simpson** h/3(1, 4, 2, …, 4, 1) O(h⁴), exact for cubics. **Romberg**. **Gauss** n points: exact degree **2n − 1**. **Adaptive**. **Monte Carlo** 1/√N, good in high dimensions.
+- **ODE**: Euler O(h); **RK4** O(h⁴); **stiff** → implicit (backward Euler). Stability: |1 + hλ| ≤ 1.
+- Smooth periodic: trapezoid is superb.
+- Check by halving h.
+> Simpson on x³ over [0, 2], h = 1: (0 + 4 + 8)/3 => **4**, exact
+~ quadrature = numerical integration
+~ stiff = having very fast and slow parts together
+?n Trapezoid rule with n = 2 for x² on [0, 2]? | 3 |  | 0 :: 0.5 × (0 + 2 × 1 + 4) = 3
+?n Up to what degree is 3-point Gauss quadrature exact? | 5 |  | 0 :: 2 × 3 − 1 = 5
+!n Euler's method for y' = y, y(0) = 1 with h = 0.5: what is y(1)? | 2.25 |  | 0 :: 1.5 × 1.5 = 2.25
+!n Forward Euler on y' = −100y is stable up to what h? | 0.02 |  | 0 :: 2 ÷ 100 = 0.02
+! To halve Monte Carlo error you need ___ the samples. | 4 times | 2 times | 8 times | half :: 1/√N.
+#
+^ I can solve linear systems numerically.
+. Two nearly parallel lines meet at a point that is very sensitive. | {"params":{"kind":0,"a":1,"x":1}}
+- **LU** with **partial pivoting**: ⅔n³; then n² per right side. **Cholesky** for SPD, half. **QR** for least squares. **SVD** best insight.
+- **κ(A)** = ‖A‖‖A⁻¹‖: lose log₁₀κ digits. Small residual ≠ small error.
+- **Iterative**: Jacobi, Gauss–Seidel (diagonal dominance); **CG** (SPD), GMRES; preconditioning; sparse.
+- **Eigen**: power method, QR algorithm. Never invert.
+> κ = 10⁶ in double (16 digits) => about **10** good digits
+~ pivoting = swapping rows to avoid small divisors
+~ residual = b − Ax for a computed x
+?n κ is 1,000 and data have 8 good digits. About how many are left? | 5 |  | 0 :: 8 − 3 = 5
+? To solve with 100 right-hand sides, best is | factor once, then substitute | invert each time | refactor | guess :: LU.
+!n Jacobi for 4x + y = 9, x + 3y = 5 from (0, 0): what is the first x? | 2.25 |  | 0 :: 9 ÷ 4 = 2.25
+! Conjugate gradients needs A to be | symmetric positive definite | triangular | singular | orthogonal :: SPD.
+! The power method finds the eigenvalue that is | largest in size | smallest | zero | complex :: Dominant.
+@y3 Mathematical statistics | Where the formulas of statistics come from.
+#
+^ I can use likelihood.
+- L(θ) = ∏f(x_i; θ); ℓ = log L; **score** ℓ' has mean 0; **MLE** ℓ' = 0 (check ends). **Invariance**: MLE of g(θ) is g(θ̂).
+- **Fisher information** I(θ) = −E ℓ''. **Cramér–Rao**: Var ≥ 1/(nI). MLE is consistent, asymptotically N(θ, 1/(nI)).
+- **Uniform(0, θ)**: θ̂ = max, nonregular.
+- Method of moments; EM algorithm.
+> Exponential rate λ => λ̂ = **1/x̄**
+~ likelihood = the probability of the data seen as a function of θ
+~ Fisher information = how sharply the data point to θ
+?n Exponential waits average 4. What is the MLE of the rate? | 0.25 |  | 0 :: 1 ÷ 4 = 0.25
+? The MLE of σ² in a normal sample divides by | n | n − 1 | n + 1 | √n :: Slightly biased.
+!n Poisson(λ) has I = 1/λ. For λ = 4, n = 100, what is the Cramér–Rao variance bound? | 0.04 |  | 0 :: 4 ÷ 100 = 0.04
+! From data 2, 7, 5 out of Uniform(0, θ), the MLE of θ is | 7 | 4.67 | 14 | 9.33 :: Maximum.
+! If λ̂ = 0.5 is the MLE then the MLE of e^{−λ} is | e^{−0.5} | 0.5 | e^{0.5} | 1 − 0.5 :: Invariance.
+#
+^ I can use sufficiency.
+- T is **sufficient** if data given T are free of θ. **Factorization**: f = g(T, θ)h(x). **Exponential family** exp(η(θ)T(x) − A)h.
+- **Rao–Blackwell**: E(W|T) is never worse. **Complete** sufficient + unbiased ⇒ unique **UMVUE** (**Lehmann–Scheffé**). **Basu**: ancillary ⟂ complete sufficient.
+- **Minimal** sufficient: likelihood ratio test.
+- Bernoulli: Σx.
+> Normal, σ known => T = **x̄**
+~ sufficient statistic = a summary holding all the information on θ
+~ ancillary = having a distribution free of θ
+? For a Bernoulli sample a sufficient statistic is | the number of successes | the first value | the sample order | n only :: Σx.
+? Rao–Blackwellizing an unbiased estimator gives one with | no larger variance | more bias | more variance | no mean :: Condition on T.
+! In Uniform(0, θ) the sufficient statistic is | the maximum | the mean | the median | the minimum :: Indicator.
+!n The UMVUE of θ in Uniform(0, θ) is (n + 1)/n × max. With n = 4 and max = 8 what is it? | 10 |  | 0 :: 5 ÷ 4 × 8 = 10
+! Basu's theorem shows for normal samples that x̄ and s² are | independent | equal | correlated | biased :: Ancillary.
+#
+^ I can use testing theory.
+- **Size α, power β(θ)**. **Neyman–Pearson**: reject when L₁/L₀ > k is most powerful. **UMP** one-sided for monotone likelihood ratio; none two-sided generally.
+- **LRT**: −2 ln Λ → **χ²_{df}**; Wald, score equivalent for large n. t, F, χ² tests are LRTs.
+- **CI ⇔ inverted test**. p-values uniform under H₀. **Multiple**: Bonferroni, FDR (Benjamini–Hochberg).
+- Pivot.
+> −2 ln Λ = 5.2, df 1 (3.84) => **reject**
+~ power function = the chance of rejecting at each θ
+~ pivot = a quantity with a known distribution free of θ
+? The Neyman–Pearson lemma is about | simple vs. simple hypotheses | two-sided tests | estimation | priors :: Most powerful.
+?n Full model has 5 parameters, reduced 2. How many df has the LRT? | 3 |  | 0 :: 5 − 2 = 3
+! Under H₀ a continuous p-value is | uniform on (0, 1) | normal | near 1 | zero :: By CDF.
+! The FDR limits | the expected share of false discoveries | any false positive | power | sample size :: B–H.
+!n X ~ Uniform(0, θ), H₀: θ = 1; reject if x > 0.95. What is the power at θ = 1.9? | 0.5 |  | 0 :: (1.9 − 0.95) ÷ 1.9 = 0.5
+#
+^ I can use Bayesian inference.
+- **π(θ|x) ∝ L(θ)π(θ)**. **Conjugate**: Beta–Binomial: Beta(a + s, b + f); Gamma–Poisson; Normal–Normal: precision-weighted. **Jeffreys**.
+- **Estimates**: mean (squared loss), median (absolute), MAP. **Credible interval**: direct probability. **Predictive**. **Bayes factor**.
+- **Decision**: minimize risk; admissible, minimax; **James–Stein** shrinkage.
+- Prior fades as n grows (**Bernstein–von Mises**).
+> Beta(1, 1), 7 of 10 => Beta(8, 4), mean **2/3**
+~ conjugate prior = one giving a posterior of the same family
+~ credible interval = one containing θ with stated posterior probability
+?n Prior Beta(2, 2), then 6 successes and 2 failures. What is the posterior mean? | 0.6667 |  | 0.001 :: 8 ÷ 12 = 0.66667
+?n Prior N(0, 1), one observation 4 with variance 1. What is the posterior mean? | 2 |  | 0 :: (0 + 4) ÷ 2 = 2
+!n Prior Gamma(shape 3, rate 1), then counts 2, 4, 3 in 3 periods. What is the posterior mean rate? | 3 |  | 0 :: (3 + 9) ÷ (1 + 3) = 3
+! Under absolute error loss the Bayes estimate is the posterior | median | mean | mode | variance :: Decision theory.
+! James–Stein shows for 3 or more normal means that x̄'s are | inadmissible | best | biased | useless :: Shrink.
+@y3 Stochastic processes | Chance unfolding in time.
+#
+^ I can analyze Markov chains.
+- **P(X_{n+1}|past) = P(X_{n+1}|X_n)**. P^{n}: n-step. **Classes**: communicate, transient/recurrent, period, absorbing.
+- **Stationary** πP = π. Irreducible + aperiodic + finite ⇒ converges. **Mean return** 1/π_i. **Detailed balance** ⇒ reversible.
+- **First-step analysis**: gambler's ruin i/N for fair games. PageRank, MCMC.
+- Random walk on ℤ, ℤ² recurrent; ℤ³ transient (Pólya).
+> Sun→rain 0.2, rain→sun 0.4 => π(sun) = 0.4/0.6 = **2/3**
+~ stationary distribution = one unchanged by a step
+~ absorbing state = one never left
+?n P(A→B) = 0.1 and P(B→A) = 0.3. What long-run share of time is in A? | 0.75 |  | 0 :: 0.3 ÷ (0.1 + 0.3) = 0.75
+?n With that chain, what is the mean return time to B? | 4 | steps | 0 :: 1 ÷ 0.25 = 4
+!n In a fair game you hold 3 and stop at 0 or 10. What is the chance of reaching 10? | 0.3 |  | 0 :: 3 ÷ 10 = 0.3
+!n In that game what is the expected length i(N − i)? | 21 |  | 0 :: 3 × (10 − 3) = 21
+! Pólya: a simple random walk in 3 dimensions | may never return | always returns | is periodic only | stops :: Transient.
+#
+^ I can use the Poisson process.
+- Rate λ: N(t) ~ **Poisson(λt)**, independent stationary increments; **gaps Exp(λ)**; T_n ~ Gamma(n, λ).
+- **Merge**: rates add. **Thin** with p: independent, λp, λ(1 − p). **Given N(t) = n**: times uniform.
+- **Compound**: E = λtE(Y), Var = λtE(Y²). Nonhomogeneous: ∫λ.
+- **Inspection paradox**: average gap seen is 2/λ.
+> Calls 6/h: P(none in 10 min) => **e^{−1}** ≈ 0.37
+~ thinning = keeping each event with a fixed probability
+~ inspection paradox = arriving at random favors long gaps
+?n Rate is 3 per hour. What is the expected number in 4 hours? | 12 |  | 0 :: 3 × 4 = 12
+?n Buses come as a Poisson process every 10 min on average. How long do you expect to wait? | 10 | min | 0 :: 10 × 1 = 10
+!n Emails 20/h, 25% are spam. What is the spam rate? | 5 | /h | 0 :: 20 × 0.25 = 5
+! P(process A, rate 2, fires before B, rate 3) = | 2/5 | 3/5 | 1/2 | 2/3 :: λ₁/(λ₁ + λ₂).
+!n Claims come 10 a month with E(Y²) = 5. What is the variance of the monthly total? | 50 |  | 0 :: 10 × 5 = 50
+#
+^ I can analyze queues.
+- **Kendall** A/S/c. **Little's law L = λW** (very general). **M/M/1**: ρ = λ/μ < 1; P_n = (1 − ρ)ρⁿ; **L = ρ/(1 − ρ)**; W = 1/(μ − λ); W_q = ρ/(μ − λ).
+- Continuous-time chains: birth–death balance λP_n = μP_{n+1}. **M/M/c**, Erlang; M/G/1 (Pollaczek–Khinchine): variance hurts.
+- Near ρ = 1 waits explode. Pool servers.
+- PASTA.
+> λ 8, μ 10 => L = 4, W = **0.5**
+~ utilization = share of time servers are busy
+~ Little's law = average number equals arrival rate times time inside
+?n A shop has 12 customers inside on average and 24 arrive an hour. How long do they stay, in minutes? | 30 | min | 0 :: 12 ÷ 24 × 60 = 30
+?n M/M/1 with λ = 9 and μ = 10. What is L? | 9 |  | 0 :: 0.9 ÷ (1 − 0.9) = 9
+!n M/M/1 with λ = 3 and μ = 5 per hour. What is W in hours? | 0.5 | h | 0 :: 1 ÷ (5 − 3) = 0.5
+! At the same ρ, one line for two servers beats two lines since | no server idles while people wait | it looks shorter | λ falls | μ rises :: Pooling.
+! If λ ≥ μ in M/M/1 the queue | grows without limit | is stable | is empty | is constant :: ρ ≥ 1.
+#
+^ I can use Brownian motion.
+- W₀ = 0; independent increments **W_t − W_s ~ N(0, t − s)**; continuous, nowhere differentiable. Limit of random walks. **Quadratic variation** = t.
+- Cov(W_s, W_t) = min(s, t). **Reflection**: P(max ≥ a) = 2P(W_t ≥ a). **Martingale**: E(X_t|past) = X_s; optional stopping.
+- **Itô**: df = f'dW + ½f''dt. **Geometric BM**: S₀exp((μ − σ²/2)t + σW).
+- Diffusion, finance.
+> d(W²) => **2W dW + dt**
+~ martingale = a fair game: expected future equals present
+~ quadratic variation = the limit of summed squared steps
+?n What is the variance of W₉ − W₅? | 4 |  | 0 :: 9 − 5 = 4
+?n What is Cov(W₂, W₇)? | 2 |  | 0 :: 2 × 1 = 2
+!n From 0, what is the chance that W hits 3 before −1? | 0.25 |  | 0 :: 1 ÷ (3 + 1) = 0.25
+! The extra term in Itô's formula comes from | (dW)² = dt | drift | a mistake | dt² :: Quadratic variation.
+! Which is a martingale? | W_t² − t | W_t² | t W_t | |W_t| :: E W² = t.
+@y3 Optimization | Find the best, and prove it is the best.
+#
+^ I can use linear programming.
+. A linear goal over a flat-sided region is best at a corner. | {"layers":{"floor":true,"contours":true}}
+- **max cᵀx, Ax ≤ b, x ≥ 0**. Feasible **polyhedron**; optimum at a **vertex** if finite. Cases: infeasible, unbounded, ties.
+- **Standard form**: slacks. **Simplex**: basis, reduced cost, ratio test; degenerate/cycling (Bland). Interior point: polynomial.
+- **Models**: diet, transport, flow, blending. **Integer** LP: branch and bound, NP-hard; totally unimodular ⇒ integers free.
+- Graph 2 variables.
+> max 3x + 2y, x + y ≤ 4, x ≤ 3 => (3, 1): **11**
+~ slack variable = unused amount of a resource
+~ basic feasible solution = a vertex of the region
+?n Max 5x + 4y with x + y ≤ 6, x ≤ 4, x, y ≥ 0. What is the best value? | 28 |  | 0 :: 5 × 4 + 4 × 2 = 28
+? If no point meets all constraints the LP is | infeasible | unbounded | degenerate | optimal :: Empty.
+!n Min 2x + 3y with x + y ≥ 5 and x ≤ 3. What is the least cost? | 12 |  | 0 :: 2 × 3 + 3 × 2 = 12
+! Simplex moves from vertex to | a neighboring vertex that is no worse | the center | a random point | infinity :: Edge.
+! Rounding an LP answer to integers may be | infeasible or not optimal | always best | faster and exact | illegal :: Branch and bound.
+#
+^ I can use duality.
+. Constraint prices are the slopes where the goal's contour touches the edge. | {"layers":{"contours":true,"gradient":true}}
+- **Dual** of max{cᵀx: Ax ≤ b, x ≥ 0}: **min{bᵀy: Aᵀy ≥ c, y ≥ 0}**. **Weak**: cᵀx ≤ bᵀy. **Strong**: equal at optimum.
+- **Complementary slackness**: y_i(b − Ax)_i = 0. **Shadow price** y_i. Farkas; certificates.
+- Max-flow = min-cut; zero-sum games are LP duals (von Neumann). **Lagrangian** dual; gap.
+- Dual of dual = primal.
+> Resource left over => its price **y = 0**
+~ shadow price = gain from one more unit of a resource
+~ weak duality = any dual value bounds any primal value
+?n A feasible primal gives 40 and a feasible dual 40. What is the optimum? | 40 |  | 0 :: 40 × 1 = 40
+?n A shadow price is 7. About how much is 3 more units of the resource worth? | 21 |  | 0 :: 7 × 3 = 21
+! If the primal is unbounded the dual is | infeasible | unbounded | optimal | zero :: Weak duality.
+! A constraint with positive shadow price must be | tight | loose | removed | redundant :: Slackness.
+! The primal has 3 variables and 5 constraints. The dual has | 5 variables, 3 constraints | 3 variables, 5 constraints | 8 variables | 15 constraints :: Swap.
+#
+^ I can use convexity.
+. A bowl has one bottom; a saddle fools you. | {"params":{"a":1,"b":1},"layers":{"surface":true,"contours":true}}
+- **Set**: contains segments. **Function**: f(λx + (1 − λ)y) ≤ λf(x) + (1 − λ)f(y); ⇔ tangent below; ⇔ **Hessian ⪰ 0**. **Local min = global**.
+- Preserved: sums, max, affine composition. Examples: ‖x‖, x², −log, e^{x}.
+- **KKT**: stationarity ∇f + Σλ∇g + Σν∇h = 0, feasibility, λ ≥ 0, slackness: sufficient if convex; needed with Slater.
+- LP ⊂ QP ⊂ SOCP ⊂ SDP.
+> min x² s.t. x ≥ 3 => x = 3, **λ = 6**
+~ convex function = one lying below its chords
+~ KKT conditions = first-order rules for constrained optima
+? Which function is convex on ℝ? | |x| | x³ | sin x | −x² :: Chords above.
+?n Min x² + y² with x + y = 6. What is the least value? | 18 |  | 0 :: 9 + 9 = 18
+! f with Hessian eigenvalues 2 and −1 at a critical point has there a | saddle | minimum | maximum | flat :: Indefinite.
+! The set {x : f(x) ≤ c} for convex f is | convex | empty | a circle | open :: Sublevel.
+! In KKT, an inactive inequality has multiplier | 0 | 1 | negative | ∞ :: Slackness.
+#
+^ I can use gradient methods.
+. Walk against the arrows: steepest descent zigzags in a narrow valley. | {"params":{"a":0.2,"b":1},"layers":{"gradient":true,"contours":true}}
+- **x ← x − η∇f**. L-smooth: η ≤ 1/L: O(1/k); strongly convex: linear, rate by **κ = L/μ**. Line search (Armijo). **Momentum/Nesterov** O(1/k²).
+- **Newton** H⁻¹∇f: quadratic; quasi-Newton **BFGS**; trust region. **SGD**, minibatch, Adam. **Projected, proximal** (lasso), penalty, barrier.
+- Nonconvex: saddles, restarts.
+- Stop: ‖∇f‖ small.
+> f = x², η = 0.25, x₀ = 4 => **2**, 1, 0.5 …
+~ learning rate = step length η
+~ line search = choosing how far to go along a direction
+?n f(x) = x², x = 5, η = 0.1. What is x after one step? | 4 |  | 0 :: 5 − 0.1 × 10 = 4
+?n For f = 3x² (L = 6), above what η does gradient descent diverge? | 0.333 |  | 0.001 :: 2 ÷ 6 = 0.3333
+! Newton's method on a positive definite quadratic takes | 1 step | n steps | infinite steps | κ steps :: Exact model.
+! Zigzagging happens when the condition number is | large | 1 | 0 | small :: Narrow valley.
+! SGD uses at each step | a random part of the data | all data | no gradient | the Hessian :: Cheap, noisy.
+@y3 Electrodynamics | Fields that act, carry energy and travel as light.
+#
+^ I can solve electrostatics problems.
+. Charge makes a field; fields oscillating together will become light. | {"params":{"amp":0.3},"layers":{"rope":true}}
+- **∇·E = ρ/ε₀, ∇×E = 0, E = −∇V, ∇²V = −ρ/ε₀**. Boundary: ΔE_⊥ = σ/ε₀, E_∥ continuous.
+- **Methods**: Gauss, **images** (plane: −q; force q²/(4πε₀(2d)²)), separation (Legendre), **multipole**: p·r̂/(4πε₀r²). Uniqueness.
+- **Matter**: P, σ_b = P·n̂, **D = ε₀E + P**, ε_r. Energy ½ε₀E².
+- Conductors: V constant.
+> Sphere in uniform E₀ => surface field up to **3E₀**
+~ method of images = replacing a conductor by imagined charges
+~ polarization = dipole moment per volume
+? The dipole's field falls as | 1/r³ | 1/r² | 1/r | 1/r⁴ :: V ~ 1/r².
+?n A capacitor holds 2 μC. A dielectric with ε_r = 3 goes in at fixed voltage. What charge now, in μC? | 6 | μC | 0 :: 2 × 3 = 6
+! A charge q at distance d from a grounded plane feels a force as if −q were at distance | 2d | d | d/2 | 4d :: Image.
+! Inside an empty cavity of a conductor with no charge in it, E is | 0 | large | σ/ε₀ | E₀ :: Shield.
+!n A field doubles. By what factor does its energy density grow? | 4 |  | 0 :: 2 × 2 = 4
+#
+^ I can solve magnetostatics problems.
+. The second wave stands for B: always with E, at right angles. | {"params":{"amp":0.35,"amp2":0.35},"layers":{"rope":true,"second":true}}
+- **∇·B = 0, ∇×B = μ₀J; B = ∇×A**; Coulomb gauge ∇²A = −μ₀J. **Biot–Savart**; Ampère: wire μ₀I/2πs, solenoid μ₀nI.
+- **m = IA**; dipole field like 1/r³; torque m × B.
+- **Matter**: M, J_b = ∇×M, **H = B/μ₀ − M**; para, dia, ferro (hysteresis).
+- **Magnetic forces do no work**. Cyclotron.
+> Loop radius R center => B = **μ₀I/2R**
+~ vector potential = a field A whose curl is B
+~ magnetization = magnetic moment per volume
+? ∇·B = 0 says there are no | magnetic monopoles | currents | loops | dipoles :: No sources.
+?n A long solenoid's turns per meter double and its current triples. By what factor does B grow? | 6 |  | 0 :: 2 × 3 = 6
+! A charged particle in a pure B field keeps its | speed | direction | momentum vector | position :: No work.
+! Materials weakly repelled by magnets are | diamagnetic | paramagnetic | ferromagnetic | conductors :: Opposed.
+! At a surface the ___ component of B is continuous. | perpendicular | parallel | total | rotating :: ∇·B = 0.
+#
+^ I can use Maxwell's equations.
+. A changing E makes B, and a changing B makes E: the pair travels. | {"params":{"amp":0.35,"amp2":0.35},"layers":{"rope":true,"second":true,"marks":true}}
+- **∇·E = ρ/ε₀; ∇·B = 0; ∇×E = −∂B/∂t; ∇×B = μ₀J + μ₀ε₀∂E/∂t**. **Displacement current** saves charge conservation.
+- **Potentials**: E = −∇V − ∂A/∂t; **gauge** freedom; Lorenz.
+- **Poynting** S = E × B/μ₀; energy theorem; momentum S/c²; stress tensor.
+- Covariant: ∂_μF^{μν} = μ₀J^{ν}.
+> Charging capacitor: between plates => **ε₀dE/dt** makes B
+~ displacement current = ε₀∂E/∂t, a changing field acting like a current
+~ Poynting vector = energy flow per area per time
+? Maxwell added the displacement current because Ampère's law | broke conservation of charge | was slow | had no units | used B :: div curl = 0.
+? A gauge transformation changes | potentials, not fields | E and B | charge | c :: Freedom.
+! In a DC wire, energy flows in through | the sides from the fields | the electrons only | the ends only | nowhere :: S points inward.
+! Faraday's law: a curl of E comes from | changing B | static charge | steady current | monopoles :: −∂B/∂t.
+!n A sheet of light has intensity 600 W/m² on a perfect absorber. What is the pressure in μPa? | 2 | μPa | 0 :: 600 ÷ 300000000 × 1000000 = 2
+#
+^ I can analyze electromagnetic waves.
+. Change the wavelength: frequency follows since c is fixed. | {"params":{"length":1.2,"freq":1},"layers":{"rope":true,"marks":true}}
+- **c = 1/√(μ₀ε₀)**; E ⟂ B ⟂ k; **B = E/c**; I = ½cε₀E². **Matter** v = c/n. **Fresnel**: normal R = ((n₁ − n₂)/(n₁ + n₂))²; Brewster; TIR evanescent.
+- **Conductors**: skin depth √(2/μσω). **Plasma** ω_p. Dispersion; group velocity dω/dk.
+- **Waveguides**: cutoff; TE, TM; coax TEM.
+- Polarization.
+> Air to glass 1.5 => R = (0.5/2.5)² = **4%**
+~ skin depth = how far a wave gets into a conductor
+~ group velocity = the speed of a wave packet
+?n E₀ = 300 V/m. What is B₀ in μT? | 1 | μT | 0 :: 300 ÷ 300000000 × 1000000 = 1
+?n Frequency grows 100 times. By what factor does skin depth shrink? | 10 |  | 0 :: 100 ÷ 10 = 10
+!n At normal incidence from n = 1 to n = 3, what fraction reflects? | 0.25 |  | 0 :: (3 − 1) × (3 − 1) ÷ (4 × 4) = 0.25
+! Radio waves bounce off the ionosphere when their frequency is | below the plasma frequency | above it | infinite | zero only :: ω < ω_p.
+! Below its cutoff a waveguide mode | decays | speeds up | doubles | is TEM :: Evanescent.
+#
+^ I can describe radiation.
+. An oscillating source sends waves outward. | {"params":{"freq":2,"amp":0.3},"layers":{"rope":true}}
+- **Accelerating charges radiate**. **Retarded** time t − r/c. **Larmor** P = q²a²/(6πε₀c³). Fields ~ 1/r; power through any sphere constant.
+- **Dipole**: P ∝ **ω⁴**, sin²θ: blue sky. **Antennas**: λ/4, half-wave; gain; arrays. Magnetic dipole weaker.
+- **Relativistic**: γ⁴ or γ⁶, beaming 1/γ: synchrotron. Radiation reaction.
+- Classical atom would collapse.
+> Blue 450 vs. red 650 nm => (650/450)⁴ ≈ **4.4×** scattering
+~ retarded potential = one using the source's past
+~ radiation field = the part falling as 1/r
+?n A dipole's frequency doubles at the same moment. By what factor does power rise? | 16 |  | 0 :: 2 × 2 × 2 × 2 = 16
+? A dipole antenna sends no power | along its axis | sideways | anywhere | upward if horizontal :: sin²θ.
+! A charge moving at constant velocity | does not radiate | radiates strongly | radiates blue | loses mass :: a = 0.
+!n A half-wave antenna for 150 MHz (λ = 2 m) is how long? | 1 | m | 0 :: 2 ÷ 2 = 1
+! Radiated intensity at large r falls as | 1/r² | 1/r | 1/r³ | 1/r⁴ :: (1/r)².
+@y3 Statistical mechanics | From counting states to the laws of heat.
+#
+^ I can use ensembles.
+. Many microstates look like this one warm box. | {"params":{"temp":40,"space":80}}
+- **Postulate**: isolated ⇒ all accessible microstates equal. **S = k ln Ω**. 1/T = ∂S/∂E.
+- **Microcanonical** (E, V, N), **canonical** (T, V, N): **p ∝ e^{−βE}**, **grand** (T, V, μ): e^{−β(E − μN)}. Equal for large N; fluctuations 1/√N.
+- **Two-state** system: negative T possible. Stirling.
+- Ergodic idea.
+> 100 coins, 50 heads: Ω largest => **equilibrium**
+~ microstate = one full detailed arrangement
+~ Boltzmann factor = e^{−E/kT}
+?n Two systems have 10 and 20 microstates. How many has the pair? | 200 |  | 0 :: 10 × 20 = 200
+? A system in contact with a heat bath is described by the | canonical ensemble | microcanonical | grand canonical | none :: Fixed T.
+!n Two states, gap ε = kT ln 3. What fraction is in the upper state? | 0.25 |  | 0 :: 1 ÷ (1 + 3) = 0.25
+! Relative energy fluctuations for N particles scale as | 1/√N | N | 1 | √N :: Tiny.
+! Entropy of mixing two different gases is | positive | zero | negative | infinite :: Gibbs.
+#
+^ I can use the partition function.
+. Heat the box: more high-energy states join in. | {"params":{"temp":120,"space":90}}
+- **Z = Σe^{−βE}**. **U = −∂ln Z/∂β; F = −kT ln Z**; S = −∂F/∂T; P = −∂F/∂V; C = var(E)/kT². Independent: Z = z^{N}, **/N!** if identical.
+- **Ideal gas**: z = V/λ³, λ = h/√(2πmkT); Sackur–Tetrode. **Oscillator** U = ħω(½ + 1/(e^{x} − 1)). Rotor. **Einstein/Debye** T³. Paramagnet tanh.
+- **Equipartition** ½kT; freeze-out.
+- Gibbs paradox.
+> Two levels 0, ε => U = **ε/(e^{ε/kT} + 1)**
+~ partition function = the sum over states of Boltzmann factors
+~ equipartition = ½kT for each quadratic term
+?n A classical 3-D oscillator has how much mean energy, in units of kT? | 3 | kT | 0 :: 6 × 0.5 = 3
+?n At very high T a system with 4 states has Z near what? | 4 |  | 0 :: 1 + 1 + 1 + 1 = 4
+! H₂'s heat capacity at low temperature is 3/2 R since | rotation is frozen out | it is solid | N is small | gravity :: Quantum gap.
+! Dividing by N! fixes | the Gibbs paradox | energy | units | pressure sign :: Identical.
+! Debye's low-temperature heat capacity goes as | T³ | T | constant | 1/T :: Phonons.
+#
+^ I can describe quantum gases.
+. Imagine these particles so cold and dense that their waves overlap. | {"params":{"temp":-80,"space":50}}
+- **FD** 1/(e^{(E−μ)/kT} + 1); **BE** 1/(e^{(E−μ)/kT} − 1); classical if nλ³ ≪ 1.
+- **Fermi gas**: E_F = (ħ²/2m)(3π²n)^{2/3}; U = ⅗NE_F; **degeneracy pressure**; C ∝ T. White dwarfs, metals.
+- **Bosons**: **photons**: Planck, **u ∝ T⁴**, Wien; **BEC** below T_c, N₀/N = 1 − (T/T_c)^{3/2}; phonons.
+- Superfluid He.
+> E = μ in FD => occupation **½**
+~ Fermi energy = the top filled level at zero temperature
+~ Bose–Einstein condensate = many bosons sharing the lowest state
+?n A Fermi gas has E_F = 5 eV. What is its mean energy at T = 0? | 3 | eV | 0 :: 0.6 × 5 = 3
+?n A black body's temperature triples. By what factor does its energy density grow? | 81 |  | 0 :: 3 × 3 × 3 × 3 = 81
+! Only a small share of electrons in a metal carry heat because | only those near E_F can be excited | they are heavy | they are bosons | T is high :: kT/E_F.
+! Photons have chemical potential | 0 | positive | E_F | −∞ :: Not conserved.
+! White dwarfs are held up by | electron degeneracy pressure | gas pressure | light | rotation :: Pauli.
+#
+^ I can describe phase transitions.
+. Cool the gas and watch order appear. | {"params":{"temp":-40,"space":60},"layers":{"lid":true}}
+- **First order**: latent heat, coexistence, Clausius–Clapeyron. **Continuous**: order parameter → 0, diverging ξ, χ; **critical exponents**.
+- **Ising** H = −JΣss: 1-D none; 2-D T_c = 2.27 J/k (Onsager). **Mean field** kT_c = zJ, β = ½. **Landau** F = at m² + bm⁴.
+- **Universality, scaling, renormalization group**. Van der Waals; symmetry breaking.
+- Critical opalescence.
+> m ∝ (T_c − T)^{½} => **mean-field** exponent
+~ order parameter = a quantity that is zero in the disordered phase
+~ universality = different systems sharing the same critical behavior
+? The one-dimensional Ising model with short-range forces | has no transition above T = 0 | orders at 2.27 | is first order | melts :: Domain walls.
+?n Mean field: z = 6 neighbors, J/k = 50 K. What is T_c? | 300 | K | 0 :: 6 × 50 = 300
+! At a continuous transition the correlation length | diverges | is zero | is one atom | is fixed :: All scales.
+! Latent heat is a mark of | first-order transitions | continuous ones | all | none :: Entropy jump.
+! Water at its critical point and a magnet at T_c share exponents: | universality | coincidence | equipartition | ergodicity :: Same class.
+@y3 Optics | What light does when it bends, meets itself and lines up.
+#
+^ I can analyze interference.
+. Shift one wave against another: bright, then dark. | {"params":{"amp":0.3,"amp2":0.3,"phase":180},"layers":{"rope":true,"second":true}}
+- **I = I₁ + I₂ + 2√(I₁I₂)cos δ**. **Coherence** length c/Δν. **Young** y = mλL/d. **Michelson**: 2Δd = mλ. **Films**: 2nt, half-wave shift at higher n.
+- **Fabry–Pérot**: multiple beams, finesse; Newton's rings; holography; LIGO.
+- Visibility (I_max − I_min)/(I_max + I_min).
+- N slits: N² peaks.
+> Equal beams in phase => **4I**, not 2I
+~ coherence length = path difference over which light can interfere
+~ visibility = contrast of fringes
+?n A Michelson mirror moves 0.25 mm and 1,000 fringes pass. What is λ in nm? | 500 | nm | 0 :: 2 × 0.25 ÷ 1000 × 1000000 = 500
+?n Amplitudes 3 and 1 interfere. What is the ratio of maximum to minimum intensity? | 4 |  | 0 :: 16 ÷ 4 = 4
+!n Slits 0.5 mm apart, screen 2 m, λ = 600 nm. What is the fringe spacing in mm? | 2.4 | mm | 0 :: 0.0000006 × 2 ÷ 0.0005 × 1000 = 2.4
+! A soap film just before bursting looks black from reflection because of | a half-wave shift at one surface | absorption | dirt | no water :: t → 0.
+! Two light bulbs give no fringes since they are | incoherent | too bright | white | far :: Random phase.
+#
+^ I can analyze diffraction.
+. Narrow openings spread a wave; long wavelengths spread more. | {"params":{"length":2.2,"amp":0.3},"layers":{"rope":true,"marks":true}}
+- **Fraunhofer** = Fourier transform of the aperture; **Fresnel** near. **Slit** a sin θ = mλ (dark). **Circle** 1.22λ/D: **Rayleigh**. 
+- **Grating** d sin θ = mλ; resolving power R = mN. **Babinet**; Poisson's spot. X-ray Bragg.
+- Fourier optics; Gaussian beam: waist, divergence λ/πw₀.
+- Diffraction limit.
+> 550 nm, D 2.4 m => 1.22λ/D = **2.8 × 10^{−7} rad**
+~ resolving power = λ/Δλ that can be told apart
+~ Airy disk = the central spot from a round opening
+?n A grating with 5,000 lines in second order has what resolving power? | 10000 |  | 0 :: 2 × 5000 = 10000
+? Making a slit narrower makes the central band | wider | narrower | vanish | brighter :: λ/a.
+!n A telescope's diameter is doubled. Its smallest resolved angle is multiplied by what? | 0.5 |  | 0 :: 1 ÷ 2 = 0.5
+! A bright point in the center of a disk's shadow is | Poisson's spot | an error | Airy's ring | a lens :: Waves.
+! The far-field pattern of an aperture is its | Fourier transform | shadow | mirror image | derivative :: Fraunhofer.
+#
+^ I can analyze polarization.
+. Two waves at right angles a quarter cycle apart make circular light. | {"params":{"amp":0.35,"amp2":0.35,"phase":90},"layers":{"rope":true,"second":true}}
+- **Linear, circular, elliptical**; **Jones** vectors (1, i)/√2. **Malus** I₀cos²θ. Unpolarized → ½.
+- **Brewster** tan θ = n₂/n₁. **Birefringence** n_o, n_e: calcite; **wave plates**: λ/4 (lin ↔ circ), λ/2 (rotates 2θ). Optical activity; Faraday.
+- Scattered skylight; LCDs; stress patterns.
+- Fresnel r_p = 0.
+> Half-wave plate at 20° => turns polarization **40°**
+~ birefringence = having two refractive indices by polarization
+~ wave plate = a crystal slab that delays one polarization
+?n Unpolarized 80 W/m² passes two polarizers at 60°. What comes out? | 10 | W/m² | 0 :: 80 ÷ 2 × 0.25 = 10
+? Linear light at 45° through a quarter-wave plate becomes | circular | linear at 90° | dark | unpolarized :: 90° delay.
+!n Three polarizers at 0°, 45°, 90° receive unpolarized 80 W/m². What comes out? | 10 | W/m² | 0 :: 80 ÷ 2 × 0.5 × 0.5 = 10
+! Glare from water is mostly polarized | horizontally | vertically | circularly | not at all :: Brewster.
+! A calcite crystal shows two images because of | birefringence | diffraction | dispersion | TIR :: Two rays.
+#
+^ I can explain lasers.
+. Stimulated photons join in step, like this one clean wave. | {"params":{"amp":0.5,"freq":2},"layers":{"rope":true}}
+- **Einstein** A, B: absorption, spontaneous, **stimulated**. Needs **population inversion** (3–4 levels), pump, **resonator**; threshold gain = loss.
+- **Properties**: coherent, monochromatic, directional, bright. Modes Δν = c/2L; TEM₀₀. **Mode locking**, Q-switch. Types: He–Ne, Nd:YAG, diode, fiber, CO₂.
+- **Uses**: fiber optics, surgery, LIDAR, cooling. Nonlinear: SHG. Safety classes.
+- A/B = 8πhν³/c³.
+> 1,064 nm doubled => **532 nm** green
+~ population inversion = more atoms in the upper than lower level
+~ optical resonator = mirrors sending light back through the gain
+?n A cavity is 0.5 m long. What is the mode spacing in MHz? | 300 | MHz | 0 :: 300000000 ÷ (2 × 0.5) ÷ 1000000 = 300
+? Two levels alone cannot lase by optical pumping since | inversion cannot exceed equal numbers | light is slow | mirrors fail | A = 0 :: Absorb = emit.
+! Q-switching produces | short giant pulses | steady light | color change | cooling :: Store, release.
+! Which is not typical of laser light? | Many random directions | Coherence | Narrow color | High brightness :: Directional.
+!n A 5 mJ pulse lasts 10 ns. What is its peak power in kW? | 500 | kW | 0 :: 0.005 ÷ 0.00000001 ÷ 1000 = 500
+@y3 Astrophysics | The physics that runs stars and galaxies.
+#
+^ I can explain stellar structure.
+. Gravity pulls in everywhere; in a star pressure pushes back. | {"params":{"mass":1},"layers":{"gravity":true}}
+- **Equations**: hydrostatic dP/dr = −Gmρ/r²; mass; energy dL/dr = 4πr²ρε; transport (radiation or **convection**, Schwarzschild criterion). EOS; opacity.
+- **Virial**: 2K + U = 0: negative heat capacity. Center of the Sun 15.7 MK.
+- **Fusion**: Gamow peak; **pp** (T⁴), **CNO** (T¹⁸), 3α. **L ∝ M^{3.5}**; Eddington limit; Chandrasekhar.
+- Neutrinos; helioseismology.
+> Core cools slightly → contracts → heats => **stable** furnace
+~ hydrostatic equilibrium = pressure gradient balancing gravity
+~ opacity = how strongly matter blocks radiation
+?n L ∝ M^{3.5}: a star of 4 solar masses is how many times as luminous? | 128 |  | 0 :: 64 × 2 = 128
+?n Its lifetime ∝ M/L. What fraction of the Sun's? | 0.03125 |  | 0.0001 :: 4 ÷ 128 = 0.03125
+! When a star loses energy and contracts its temperature | rises | falls | is fixed | is zero :: Virial.
+! Massive main sequence stars burn mainly by | the CNO cycle | pp | 3α | fission :: Hotter.
+! Above the Eddington luminosity | radiation blows gas away | gravity wins | fusion stops | light slows :: Limit.
+#
+^ I can explain stellar evolution.
+. A star's mass sets nearly everything about its life. | {"params":{"mass":2.4},"layers":{"gravity":true}}
+- **Jeans** collapse → protostar (Hayashi) → **ZAMS**. **H shell** → red giant → **He flash** (< 2 M☉) → horizontal branch → **AGB** → planetary nebula → WD.
+- **Massive**: onion shells to **iron** → core collapse (99% neutrinos) → NS/BH. **Nucleosynthesis**: s-, r-process (neutron star mergers).
+- **HR** of clusters: **turnoff** = age. Variables: Cepheids.
+- Type Ia: WD.
+> Turnoff at 1 M☉ => cluster about **10 billion years** old
+~ Jeans mass = least mass that collapses under its own gravity
+~ helium flash = sudden start of helium fusion in a degenerate core
+? Fusion stops at iron because | fusing it absorbs energy | it is rare | it is magnetic | it is hot :: Peak binding.
+? A cluster whose blue stars are all gone is | old | young | near | hot :: Turnoff.
+!n A star has 10 times the Sun's fuel but burns it 1,000 times as fast. The Sun lasts 10,000 Myr. How many Myr does the star last? | 100 | Myr | 0 :: 10000 ÷ 100 = 100
+! Gold is made mainly by | the r-process in neutron star mergers | the Sun | the Big Bang | pp fusion :: GW170817.
+! Most of a core-collapse supernova's energy leaves as | neutrinos | light | gas motion | gravity waves :: 99%.
+#
+^ I can describe compact objects.
+. Deepen the well: around compact objects orbits run near light speed. | {"params":{"mass":2.5,"speed":44},"layers":{"well":true,"path":true}}
+- **White dwarf**: electron degeneracy, R ∝ M^{−1/3}, < **1.44 M☉**. **Neutron star**: ~1.4 M☉, 12 km; **pulsars**, spin-down, magnetars; max ~2.2.
+- **Black hole**: r_s = 2GM/c² = **3 km per M☉**; ISCO 3r_s; Kerr; Hawking. **Accretion**: L = ηṀc², η ~0.1; X-ray binaries; jets.
+- **Gravitational waves**: chirp; masses.
+- Sgr A*: 4 million M☉.
+> 10 M☉ => r_s **30 km**
+~ Chandrasekhar limit = greatest mass of a white dwarf
+~ accretion disk = gas spiraling in and glowing
+?n What is the Schwarzschild radius of 4 million solar masses, in million km (3 km each)? | 12 | million km | 0 :: 3 × 4 = 12
+? As a white dwarf gains mass its radius | shrinks | grows | stays | is infinite :: M^{−1/3}.
+! A pulsar's pulses come from | a rotating beam | pulsation | orbiting planets | flares :: Lighthouse.
+!n Accretion at 10% efficiency beats fusion's 0.7% by about how many times? | 14.3 |  | 0.05 :: 10 ÷ 0.7 = 14.29
+! Which orbit is the last stable one round a nonspinning hole? | 3 rₛ | 1 rₛ | 10 rₛ | 0.5 rₛ :: ISCO.
+#
+^ I can describe galaxies.
+. Outer stars should slow like these planets, but in galaxies they don't. | {"params":{"speed":29.8},"layers":{"path":true,"velocity":true}}
+- **Milky Way**: disk, bulge, halo; Sun 8 kpc, 230 km/s. **Rotation curves flat** ⇒ M ∝ r: **dark matter**. **Hubble** sequence; Tully–Fisher; Faber–Jackson.
+- **AGN**: quasars, unified model; M–σ. **Clusters**: virial, X-ray gas, lensing; **Bullet Cluster**. Mergers, feedback. High-z, JWST.
+- Density waves make arms.
+- Star formation peak z ~2.
+> v constant => M(r) = **v²r/G** grows with r
+~ rotation curve = orbital speed against distance from the center
+~ quasar = a very bright accreting supermassive black hole
+? Flat rotation curves suggest | unseen mass | no gravity | old stars | fast light :: Halo.
+?n At twice the radius with equal speed, the enclosed mass is how many times? | 2 |  | 0 :: 2 × 1 = 2
+! Spiral arms are mostly | density waves | fixed strings of stars | black holes | planets :: Winding problem.
+! In the Bullet Cluster, lensing shows most mass is | apart from the hot gas | in the gas | in stars | missing :: Dark matter.
+! Quasars are bright because of | accretion onto black holes | many supernovae | nearness | fusion :: AGN.
+@y3 Physical chemistry: thermodynamics | Which way will it go, and how far?
+#
+^ I can use the laws.
+. Expand and heat: work and heat change the energy of these particles. | {"params":{"temp":60,"space":90},"layers":{"lid":true}}
+- **dU = δq + δw**; w = −∫P dV; reversible isothermal −nRT ln(V₂/V₁). **H = U + PV**; C_p − C_v = nR; adiabatic TV^{γ−1}. State vs. path functions. Joule–Thomson.
+- **dS = δq_rev/T**; ΔS = nC ln(T₂/T₁) + nR ln(V₂/V₁); phase ΔH/T; **third law**.
+- **G = H − TS, A = U − TS**; **dG = −S dT + V dP**; Maxwell relations. Kirchhoff.
+- ΔG ≤ 0 at T, P.
+> Vaporize water: 40,700/373 => ΔS **109 J/K·mol**
+~ state function = one depending only on the present state
+~ Maxwell relation = equal cross-derivatives of a potential
+?n 1 mol gas doubles in volume isothermally. What is ΔS (R = 8.314, ln 2 = 0.693)? | 5.76 | J/K | 0.01 :: 8.314 × 0.693 = 5.7616
+? Which is a path function? | Heat | U | S | H :: Not state.
+!n ΔH = 60 kJ and ΔS = 0.2 kJ/K. Above what temperature is it spontaneous? | 300 | K | 0 :: 60 ÷ 0.2 = 300
+! In free expansion of an ideal gas | w = 0 and ΔU = 0 | w < 0 | T falls | S is constant :: Vacuum.
+!n A monatomic ideal gas has C_v = 1.5R. What is C_p/C_v? | 1.6667 |  | 0.001 :: 2.5 ÷ 1.5 = 1.66667
+#
+^ I can use the chemical potential.
+. Particles wander from high chemical potential to low. | {"params":{"temp":30,"space":100}}
+- **μ_i = (∂G/∂n_i)_{T,P,n}**: matter flows from high to low μ. Ideal gas μ = μ° + RT ln(P/P°); solutions **μ = μ* + RT ln a**. **Gibbs–Duhem**; partial molar.
+- **ΔG_mix = nRTΣx ln x** < 0. **Raoult, Henry**; activity γ. **Debye–Hückel** log γ = −A z²√I.
+- **Colligative**: ΔT = K m i; osmotic Π = iMRT.
+- Fugacity.
+> 50:50 mixing => ΔS = **R ln 2** per mole
+~ chemical potential = Gibbs energy per added mole
+~ activity = the effective concentration
+?n Ideal mix with x_A = 0.4, pure vapor pressure 100 torr. What is P_A? | 40 | torr | 0 :: 0.4 × 100 = 40
+?n What is Π for 0.1 M sugar at 300 K (R = 0.082)? | 2.46 | atm | 0 :: 0.1 × 0.082 × 300 = 2.46
+! Vapor pressure above Raoult's prediction means A–B attraction is | weaker than A–A and B–B | stronger | equal | ionic :: Positive deviation.
+! Adding salt lowers water's | chemical potential | mass | boiling point | density :: x < 1.
+!n What is the ionic strength of 0.1 M CaCl₂? | 0.3 | M | 0 :: 0.5 × (0.1 × 4 + 0.2 × 1) = 0.3
+#
+^ I can use phase behavior.
+. Slide across a boiling point: two phases share one chemical potential. | {"params":{"temp":100,"space":70}}
+- **Equal μ** in phases. **Clapeyron** dP/dT = ΔS/ΔV; **Clausius–Clapeyron** ln(P₂/P₁) = −(ΔH/R)(1/T₂ − 1/T₁). **F = C − P + 2**.
+- Water's solid–liquid slope is negative. **Binary**: P–x–y, lever, **azeotrope**, eutectic; distillation. Critical; van der Waals; surface: Young–Laplace.
+- Metastable.
+- CO₂ triple 5.1 atm.
+> Triple point: C 1, P 3 => F = **0**
+~ azeotrope = a mixture that boils unchanged
+~ degrees of freedom = variables you may set freely
+?n How many degrees of freedom has liquid water alone? | 2 |  | 0 :: 1 − 1 + 2 = 2
+? Dry ice sublimes at 1 atm because | its triple point is above 1 atm | it is ionic | it is heavy | it is wet :: 5.1 atm.
+! Pressing on ice near 0°C favors | liquid | ice | vapor | nothing :: Denser.
+!n A two-phase region at overall 0.5 has compositions 0.3 and 0.8. What fraction is the 0.8 phase? | 0.4 |  | 0 :: (0.5 − 0.3) ÷ (0.8 − 0.3) = 0.4
+! Ethanol–water cannot be fully separated by simple distillation due to | an azeotrope | color | density | the triple point :: 95.6%.
+#
+^ I can analyze equilibrium.
+. Forward and backward rates balance though every particle still moves. | {"params":{"temp":50,"space":80}}
+- **ΔG = ΔG° + RT ln Q; ΔG° = −RT ln K**. **van 't Hoff** ln(K₂/K₁) = −(ΔH°/R)(1/T₂ − 1/T₁). Plot ln K vs. 1/T.
+- K dimensionless with activities; P, inert gas: Le Châtelier. Coupling (ATP).
+- **Electrochemistry** ΔG = −nFE; Nernst. **Kinetics**: rate laws, Arrhenius, TST k = (kT/h)e^{−ΔG‡/RT}.
+- Statistical: K = q ratios.
+> ΔG° = 0 => K = **1**
+~ van 't Hoff equation = how K varies with temperature
+~ standard state = the agreed reference: 1 bar or 1 M
+?n RT is 2.479 kJ/mol; ΔG° = −11.415 kJ/mol. What is ln K? | 4.605 |  | 0.002 :: 11.415 ÷ 2.479 = 4.6047
+?n With E° = 0.5 V and n = 2, F = 96.5 kJ/V, what is ΔG° in kJ? | -96.5 | kJ | 0 :: 0 − 2 × 96.5 × 0.5 = -96.5
+! An exothermic reaction is heated: K | falls | rises | is constant | is 1 :: van 't Hoff.
+! A plot of ln K against 1/T slopes up for | exothermic reactions | endothermic | all | none :: −ΔH/R > 0.
+! Raising ΔG‡ makes a reaction | slower | faster | more complete | exothermic :: TST.
+@y3 Physical chemistry: quantum | Why atoms and molecules have the shapes and colors they do.
+#
+^ I can use the Schrödinger equation.
+. Electron clouds are the squares of solutions to one equation. | {"params":{"protons":1,"neutrons":0,"electrons":1},"layers":{"electrons":true}}
+- **Ĥψ = Eψ**; operators: p = −iħd/dx; ⟨A⟩ = ∫ψ*Âψ; commuting ⇒ sharp together; Δx Δp ≥ ħ/2.
+- **Box** n²h²/8mL²: conjugated dyes. **Oscillator** (v + ½)hν; **rigid rotor** J(J + 1)ħ²/2I, degeneracy 2J + 1. Tunneling in H transfer.
+- **Approximate**: **variational** (E ≥ E₀), perturbation.
+- Normalize, nodes.
+> A chain has 6 π electrons, two per level. Which jump absorbs light? => From n = 3 (highest filled) to **n = 4**
+~ operator = an instruction acting on a function
+~ variational principle = any trial energy is at least the true ground energy
+?n In a box, the 3 → 4 gap is how many h²/8mL²? | 7 |  | 0 :: 16 − 9 = 7
+?n What is the degeneracy of the J = 3 rotor level? | 7 |  | 0 :: 2 × 3 + 1 = 7
+! Longer conjugated chains absorb at | longer wavelengths | shorter | the same | none :: Smaller gap.
+! A trial wavefunction gives −2.85 while the truth is −2.90. This fits since variational energies are | upper bounds | lower bounds | exact | random :: ≥ E₀.
+! The zero-point energy of an oscillator is | ½hν | 0 | hν | 2hν :: v = 0.
+#
+^ I can use the hydrogen atom.
+. One proton, one electron: the only atom solved exactly. | {"params":{"protons":1,"neutrons":0,"electrons":1},"layers":{"nucleus":true,"electrons":true}}
+- ψ = R_{nl}Y_{lm}; E_n = −13.6/n². **Radial nodes n − l − 1; angular l**. Radial distribution 4πr²R²: 1s peak at a₀. n² degeneracy.
+- **Spin**; Pauli antisymmetry: **Slater determinant**. **Many-electron**: Z_eff, SCF (HF), correlation. **Term symbols** ^{2S+1}L_J; Hund; spin–orbit.
+- Selection Δl = ±1.
+- Units: hartree 27.2 eV.
+> 3p => radial nodes 3 − 1 − 1 = **1**
+~ radial distribution function = chance of finding the electron at distance r
+~ term symbol = a label for an atom's total L, S and J
+?n How many radial nodes has 4s? | 3 |  | 0 :: 4 − 0 − 1 = 3
+?n How many orbitals share n = 4 in hydrogen? | 16 |  | 0 :: 4 × 4 = 16
+! The ground term of carbon (2p²) is | ³P | ¹S | ¹D | ²P :: Hund: S = 1, L = 1.
+! In helium the exact equation cannot be solved because of | electron–electron repulsion | spin | the nucleus | mass :: r₁₂.
+! 2s penetrates more than 2p so in many-electron atoms 2s lies | lower | higher | equal | nowhere :: Z_eff.
+#
+^ I can build molecular orbitals.
+. When two such atoms meet, their clouds add or cancel. | {"params":{"protons":8,"neutrons":8,"electrons":8},"layers":{"electrons":true}}
+- **Born–Oppenheimer**. **LCAO**: H₂⁺: E± = (α ± β)/(1 ± S). **Bond order** ½(n_b − n_a). **O₂** paramagnetic; s–p mixing up to N₂. Heteronuclear HF, CO.
+- **Hückel**: α, β; ethylene α ± β; butadiene ±1.618, ±0.618; benzene α + 2β, delocalization 2β. Frontier HOMO–LUMO; Woodward–Hoffmann.
+- VB vs. MO; DFT.
+- Symmetry-adapted.
+> O₂: 10 bonding, 6 antibonding valence+core => order **2**
+~ LCAO = building molecular orbitals from atomic orbitals
+~ delocalization energy = extra stability from spreading π electrons
+?n N₂⁺ has 7 bonding and 2 antibonding valence electrons. What is its bond order? | 2.5 |  | 0 :: (7 − 2) ÷ 2 = 2.5
+? Which molecule has two unpaired electrons? | O₂ | N₂ | F₂ | CO :: π*.
+! He₂ does not form because its bond order is | 0 | 1 | ½ | 2 :: Cancel.
+!n Benzene's π energy is 6α + 8β; three double bonds give 6α + 6β. What is the delocalization energy in β? | 2 | β | 0 :: 8 − 6 = 2
+! The Born–Oppenheimer approximation works since nuclei are | much heavier than electrons | light | charged | fixed by law :: Slow.
+#
+^ I can use spectroscopy.
+. Jumps between levels give each substance its lines. | {"params":{"protons":17,"neutrons":18,"electrons":17},"layers":{"electrons":true}}
+- **Selection rules** from ∫ψ*μψ. **Rotation** 2B(J + 1): spacing 2B → bond length; needs dipole. **Vibration** Δv = ±1: IR needs changing dipole; P, R branches; k = μω². Anharmonic (Morse), overtones. **Raman**: polarizability.
+- **Electronic**: Franck–Condon; fluorescence, phosphorescence (Jablonski). **NMR** ν = γB/2π; ESR. Lasers, lifetimes.
+- H–D shift √2.
+- Beer–Lambert.
+> HCl lines 20.8 cm⁻¹ apart => B = **10.4 cm⁻¹**
+~ Franck–Condon principle = nuclei stay still during an electronic jump
+~ selection rule = a condition for an allowed transition
+? Which gives no pure rotational spectrum? | N₂ | HCl | CO | H₂O :: No dipole.
+?n B = 2 cm⁻¹. Where is the J = 2 → 3 line? | 12 | cm⁻¹ | 0 :: 2 × 2 × (2 + 1) = 12
+! Replacing H by D in C–H lowers its stretch by about | √2 | 2 | 4 | nothing :: √(k/μ).
+! Phosphorescence is slow because it is | spin-forbidden | bright | hot | nuclear :: T₁ → S₀.
+! N₂'s vibration is seen by | Raman | IR | microwave | none :: Polarizability.
+@y3 Biochemistry | Life as chemistry, molecule by molecule.
+#
+^ I can explain proteins.
+. Each base triplet here becomes one amino acid in a folding chain. | {"params":{"open":60},"layers":{"rna":true,"protein":true}}
+- **20 amino acids**: pK_a, **pI**; peptide bond planar; φ/ψ (**Ramachandran**). **Levels** 1°–4°: α-helix 3.6/turn, β-sheets, motifs, domains. **Folding**: hydrophobic effect, Anfinsen; chaperones; amyloid.
+- **Purify**: salt out, IEX, SEC, affinity; SDS-PAGE; assay. **Structure**: X-ray, NMR, cryo-EM, AlphaFold; MS sequencing.
+- **Hemoglobin**: cooperative, Bohr, 2,3-BPG; T/R; Hill n 2.8. Sickle E6V.
+- Collagen.
+> pH > pI => net charge **negative**
+~ isoelectric point = the pH at which net charge is zero
+~ cooperativity = one binding helping the next
+?n A helix has 36 residues at 1.5 Å rise each. How long is it in Å? | 54 | Å | 0 :: 36 × 1.5 = 54
+? Which residue most breaks an α-helix? | Proline | Alanine | Leucine | Glutamate :: No N–H.
+!n An acidic amino acid has pKₐ 2.1 and 3.9 around its neutral form. What is its pI? | 3 |  | 0 :: (2.1 + 3.9) ÷ 2 = 3.0
+! Fetal hemoglobin holds O₂ more tightly because it binds less | 2,3-BPG | iron | CO₂ | heme :: Left shift.
+! SDS-PAGE separates proteins by | size | charge | shape | color :: Uniform charge.
+#
+^ I can use enzyme kinetics.
+. The polymerase copying this strand is an enzyme with its own K_m. | {"params":{"open":50},"layers":{"rna":true}}
+- **v = V_max[S]/(K_m + [S])**; k_cat; **k_cat/K_m** limit 10⁸–10⁹. Lineweaver–Burk: slope K_m/V_max.
+- **Inhibitors**: **competitive** K_m ↑; **uncompetitive** both ↓; **mixed/non** V_max ↓. K_i. Irreversible.
+- **Mechanisms**: acid–base, covalent (**chymotrypsin**: Ser–His–Asp, oxyanion hole), metal. **Allosteric** ATCase; phosphorylation; zymogens. Coenzymes, vitamins.
+- Transition state binding.
+> [S] = 9K_m => v = **90%** V_max
+~ turnover number = reactions per enzyme per second
+~ uncompetitive inhibitor = one binding only the enzyme–substrate complex
+?n V_max = 80 and K_m = 3 mM. What is v at 9 mM? | 60 |  | 0 :: 80 × 9 ÷ (3 + 9) = 60
+?n A competitive inhibitor at [I] = 2K_i. By what factor does K_m rise? | 3 |  | 0 :: 1 + 2 = 3
+!n V_max is 50 μM/s with 0.1 μM enzyme. What is k_cat? | 500 | 1/s | 0 :: 50 ÷ 0.1 = 500
+! In a double-reciprocal plot, lines crossing on the y-axis show | competitive inhibition | noncompetitive | uncompetitive | no inhibition :: Same V_max.
+! Chymotrypsin's reactive serine is activated by | His and Asp | zinc | ATP | biotin :: Triad.
+#
+^ I can trace metabolism.
+. The genes for these pathways are read when the cell needs them. | {"params":{"open":30},"layers":{"rna":true}}
+- **Glycolysis**: 2 ATP, 2 NADH; control **PFK-1** (AMP, F2,6BP +; ATP, citrate −). **Gluconeogenesis** bypasses 3 steps; 6 ATP eq. **PDH**; **TCA**: 3 NADH, FADH₂, GTP per turn. **PPP**: NADPH, ribose.
+- **Glycogen**: phosphorylase/synthase; glucagon, epinephrine, insulin. **Fats**: carnitine; **β-oxidation** palmitate → 8 acetyl-CoA, 7 NADH, 7 FADH₂ (106 ATP); **ketones**; synthesis (ACC, NADPH). **Amino acids**: transamination, **urea cycle**.
+- Fed/fast; Cori cycle.
+- Compartments.
+> Fasting day 3 brain uses => **ketone bodies**
+~ committed step = first irreversible step unique to a pathway
+~ beta-oxidation = breaking fatty acids two carbons at a time
+?n How many cycles of β-oxidation does an 18-carbon fatty acid need? | 8 |  | 0 :: 18 ÷ 2 − 1 = 8
+? High fructose 2,6-bisphosphate signals | speed up glycolysis | make glucose | store fat only | stop PFK :: Insulin.
+! NADPH for fat synthesis comes largely from | the pentose phosphate pathway | the TCA cycle's NADH | glycolysis | urea cycle :: G6PD.
+! Ammonia is made safe in the liver as | urea | uric acid only | nitrate | glycine :: Cycle.
+! Red blood cells depend wholly on glucose as they lack | mitochondria | membranes | enzymes | hemoglobin :: Glycolysis.
+#
+^ I can explain bioenergetics.
+. Even unzipping this helix must be paid for in ATP. | {"params":{"open":80}}
+- **ΔG' = ΔG'° + RT ln Q**; ATP −30.5 (cell ≈ −50) kJ/mol; coupling; high-energy: PEP, creatine-P, acetyl-CoA. **ΔG'° = −nFΔE'°**.
+- **ETC**: I (4H⁺), II (0), III (4), IV (2); Q, cyt c; O₂ 0.82 V. **Chemiosmosis** (Mitchell): Δp ≈ 200 mV; **ATP synthase** 3 ATP/turn. P/O 2.5, 1.5. Total ~30.
+- Uncouplers: DNP, UCP1. Poisons: cyanide IV, rotenone I, oligomycin. **Photosynthesis** Z-scheme.
+- ROS.
+> 10 NADH + 2 FADH₂ => 25 + 3 = **28**, + 4 = 32 at most
+~ proton-motive force = energy stored in a proton gradient
+~ uncoupler = something that lets protons leak back without making ATP
+?n NADH (−0.32 V) to O₂ (0.82 V): what is ΔE'°? | 1.14 | V | 0 :: 0.82 + 0.32 = 1.14
+?n Acetyl-CoA in one TCA turn gives 3 NADH, 1 FADH₂, 1 GTP. How many ATP equivalents? | 10 |  | 0 :: 3 × 2.5 + 1.5 + 1 = 10
+! Brown fat makes heat by | UCP1 letting H⁺ leak | more ATP | shivering | ketones :: Uncouple.
+! Cyanide kills by blocking | complex IV | ATP synthase | glycolysis | complex II :: No O₂ use.
+! Coupling a reaction of +20 to ATP (−30.5 kJ/mol) gives ΔG'° | −10.5 | +50.5 | +10.5 | −30.5 :: Add.
+#
+^ I can explain nucleic acids.
+. Count hydrogen bonds: G–C rungs hold tighter than A–T. | {"params":{"twist":70}}
+- **B-DNA**: 10.5 bp/turn, 3.4 Å; grooves; A, Z. **T_m** rises with GC, salt. **Supercoiling** Lk = Tw + Wr; topoisomerases, gyrase. Nucleosome 147 bp.
+- **RNA**: 2'-OH: labile; hairpins; ribozymes. **Nucleotide synthesis**: purine on ribose; ribonucleotide reductase; folate: methotrexate, 5-FU. Gout.
+- **Replication, transcription, translation** energy; restriction, PCR, sequencing. DNA binding: zinc finger, helix–turn–helix.
+- Hypochromic: A₂₆₀.
+> A₂₆₀ = 1.0 (dsDNA) => **50 μg/mL**
+~ melting temperature = when half the strands separate
+~ supercoiling = twisting of the double helix on itself
+?n How long in nm are 1,000 base pairs of B-DNA (0.34 nm each)? | 340 | nm | 0 :: 1000 × 0.34 = 340
+?n DNA has Tw = 100 and Wr = −6. What is Lk? | 94 |  | 0 :: 100 − 6 = 94
+! RNA breaks in base while DNA does not because of its | 2'-hydroxyl | uracil | phosphate | length :: Attack.
+! Fluoroquinolones block bacterial | gyrase | ribosomes | walls | folate :: Supercoils.
+! Which DNA melts at the highest temperature? | 70% GC | 50% GC | 30% GC | 10% GC :: 3 bonds.
+@y3 Instrumental analysis | Machines that weigh, count and picture molecules.
+#
+^ I can use NMR.
+- Spin ½ in B₀: ΔE = hγB/2π; ¹H 100 MHz at 2.35 T. **Pulse, FID, FT**; T₁, T₂; shielding. **δ ppm**, integration, **J** (Hz, field-free). S/N ∝ √scans, B^{3/2}.
+- **2-D**: COSY (H–H), HSQC (C–H), HMBC (2–3 bonds), **NOESY** (space < 5 Å). DEPT. qNMR; solid MAS; MRI.
+- Solvent CDCl₃, TMS.
+- Exchange.
+> 7.20 ppm at 400 MHz => **2,880 Hz** from TMS
+~ free induction decay = the fading signal after a pulse
+~ coupling constant = the splitting between peaks, in Hz
+?n Peaks are 14 Hz apart on a 700 MHz machine. What is that in ppm? | 0.02 | ppm | 0 :: 14 ÷ 700 = 0.02
+?n To double signal-to-noise how many times more scans? | 4 | times | 0 :: 2 × 2 = 4
+! Which experiment shows protons near in space but not bonded? | NOESY | COSY | HSQC | DEPT :: NOE.
+! J in Hz on a stronger magnet | stays the same | doubles | halves | vanishes :: Field independent.
+! COSY cross peaks link | coupled protons | carbons | distant atoms | solvents :: J.
+#
+^ I can use mass spectrometry.
+- **Ion source**: EI (hard), CI, **ESI** (multiply charged, LC), **MALDI**. **Analyzer**: quadrupole, **TOF** (t ∝ √(m/z)), ion trap, **Orbitrap**, FT-ICR. Resolution m/Δm. **Isotopes**; exact mass → formula.
+- **MS/MS**: b/y ions; SRM quantify. ESI: M = z(m/z − 1.007). Fragment rules.
+- GC–MS, LC–MS; ICP–MS; proteomics.
+- Vacuum.
+> Peaks 1001.0 (z 10) => M ≈ 10 × 1000 = **10,000**
+~ electrospray = making ions from a charged mist
+~ resolution = ability to separate close masses
+?n An ion at m/z 501 carries 2 protons (mass 1 each). What is M? | 1000 |  | 0 :: 2 × (501 − 1) = 1000
+?n In TOF, an ion 4 times heavier (same charge) takes how many times as long? | 2 |  | 0 :: 4 ÷ 2 = 2
+! To tell CO (27.995) from N₂ (28.006) you need | high resolution | a quadrupole only | EI | a lamp :: Δm 0.011.
+! For whole proteins choose | ESI or MALDI | EI | GC | AAS :: Soft.
+! Selected reaction monitoring is prized for | sensitive, specific quantitation | imaging | color | speed of gas :: Triple quad.
+#
+^ I can use IR and UV.
+- **IR**: FTIR (Michelson, FT; multiplex, throughput), ATR; ν̃ ∝ √(k/μ). **Raman**: Stokes, water-friendly, SERS. **UV–Vis**: n→π*, π→π*; Woodward rules; **deviation** from Beer: stray light, polychromatic.
+- **Fluorescence** Φ, Stokes shift, quenching: **Stern–Volmer** F₀/F = 1 + K[Q]; FRET 1/r⁶. **CD**: helices 208/222.
+- Detectors: PMT, CCD, MCT. S/N, lock-in.
+- Double beam.
+> FRET at r = R₀ => efficiency **50%**
+~ attenuated total reflection = IR sampling by an evanescent wave
+~ quantum yield = photons emitted per photon absorbed
+?n F₀/F = 3 at [Q] = 0.02 M. What is K in 1/M? | 100 | 1/M | 0 :: (3 − 1) ÷ 0.02 = 100
+? Raman suits water solutions because water | scatters weakly | absorbs strongly | is colored | is ionic :: IR is swamped.
+! Stray light makes high absorbances read | too low | too high | right | negative :: Plateau.
+! Two dyes with FRET fading as they separate serve as | a molecular ruler | a laser | a scale | a pump :: 1–10 nm.
+!n Φ = 0.6 and 500 photons are absorbed. How many are emitted? | 300 |  | 0 :: 0.6 × 500 = 300
+#
+^ I can use chromatography.
+- **R_s = (√N/4)·((α − 1)/α)·(k/(1 + k))**: N, α, k. **van Deemter**: u_opt = √(B/C); smaller particles (UHPLC). **Gradient**; temperature program.
+- **GC**: capillary, split; FID, ECD (halogens), TCD, MS. **LC**: RP, NP, IEX, SEC, **HILIC**, chiral; UV, DAD, MS. **CE**: EOF, N high. SFC.
+- **Validate**: linearity, LOD, accuracy, precision, robust. Matrix effect.
+- Peak tailing.
+> N × 4 => R_s × **2**
+~ selectivity = ratio of two peaks' retention factors
+~ electroosmotic flow = bulk flow driven by voltage in a capillary
+?n B = 16 and C = 0.04. What is the best flow velocity √(B/C)? | 20 |  | 0 :: 16 ÷ 0.04 ÷ 20 = 20
+?n k₁ = 2 and k₂ = 2.4. What is α? | 1.2 |  | 0 :: 2.4 ÷ 2 = 1.2
+! Pesticides with chlorine in GC are best seen by | ECD | FID | TCD | UV :: Electron capture.
+! Doubling column length multiplies resolution by | √2 | 2 | 4 | ½ :: √N.
+! Mirror-image drugs are separated by | a chiral column | SEC | any C18 | distillation :: Diastereomeric contacts.
+@y3 Molecular biology | How information in DNA is kept, read and edited.
+#
+^ I can explain replication and repair.
+. Open the helix: each strand guides a new partner. | {"params":{"open":60}}
+- **Semiconservative** (Meselson–Stahl). **Origin**: ORC, **licensing** MCM in G1 → once per cycle. **Replisome**: helicase, primase, clamp, Pol ε/δ, FEN1, ligase. Errors: 10^{−5} → proofread 10^{−7} → MMR 10^{−9}. **Telomerase**.
+- **Repair**: direct, **BER** (glycosylase), **NER** (XP), **MMR** (Lynch), **DSB**: NHEJ/HR (BRCA). TLS. **ATM/ATR** checkpoints, p53.
+- Topoisomerase drugs.
+- Transposons.
+> 6 × 10⁹ bp at 10^{−9} => ~**6** errors a division
+~ mismatch repair = fixing wrong pairs missed by the polymerase
+~ telomerase = an enzyme with its own RNA that lengthens chromosome ends
+? After two rounds in ¹⁴N, Meselson–Stahl saw | half hybrid, half light | all hybrid | all heavy | quarter heavy :: Semiconservative.
+?n Forks move 50 bp/s each way. How many minutes to copy 180,000 bp from one origin? | 30 | min | 0 :: 180000 ÷ (2 × 50) ÷ 60 = 30
+! Deaminated cytosine (U in DNA) is removed by | base excision repair | NER | NHEJ | MMR only :: Glycosylase.
+! Origins fire once a cycle because loading of MCM happens | only in G1 | in S | always | in M only :: Licensing.
+! PARP inhibitors kill BRCA-mutant tumors as | they lack another repair path | they grow slowly | they have no DNA | PARP is a virus :: Synthetic lethality.
+#
+^ I can explain transcription.
+. A bubble opens and a single strand of message peels away. | {"params":{"open":50},"layers":{"rna":true}}
+- **Bacteria**: σ⁷⁰ −10/−35; elongation; Rho or hairpin stop. **Eukaryotes**: Pol I rRNA, **II mRNA**, III tRNA; TATA, TFIID…H; Mediator; **CTD** phosphorylation.
+- **Processing**: 5' cap, **splicing** (GU–AG, branch A, snRNPs), poly-A (AAUAAA); alternative; editing. Export. EJC, NMD.
+- α-Amanitin blocks Pol II; rifampicin bacterial.
+- Coupled steps.
+> Mutate intron's GU => **splice error**: intron kept or exon skipped
+~ spliceosome = the RNA–protein machine that removes introns
+~ promoter = the DNA where transcription starts
+? Which polymerase makes mRNA in humans? | Pol II | Pol I | Pol III | Telomerase :: CTD.
+?n A gene has exons of 200, 300 and 100 bases and introns totaling 5,000. How long is spliced mRNA before cap and tail? | 600 | bases | 0 :: 200 + 300 + 100 = 600
+! The first splicing step makes a | lariat | hairpin | cap | codon :: 2'-OH of A.
+! Rho-independent stops need | a GC hairpin then U's | Rho | a ribosome | TATA :: Weak rU–dA.
+! CTD phosphorylation helps link transcription with | RNA processing | replication | translation | repair only :: Platform.
+#
+^ I can explain translation.
+. Watch the message set the order of amino acids. | {"params":{"open":50},"layers":{"rna":true,"protein":true}}
+- **Code**: 61 sense + 3 stop; degenerate, **wobble**. **aaRS** proofread. **Initiation**: bacteria Shine–Dalgarno, fMet; eukaryotes cap scan, **Kozak**, eIF4E, IRES. **Elongation** A–P–E: EF-Tu, EF-G; peptidyl transferase = **rRNA**. **Termination** RFs.
+- **Cost** ~4 ATP eq per amino acid. **Control**: eIF2α-P, mTOR–4E-BP, iron IRE, miRNA. **Targeting** SRP; ubiquitin.
+- Antibiotics: tetracycline A site, chloramphenicol PT.
+- Polysomes.
+> Frameshift +1 near start => **new reading frame**
+~ wobble = loose pairing at a codon's third base
+~ reading frame = how the message is divided into triplets
+?n About how many ATP equivalents make a 250-residue protein? | 1000 |  | 0 :: 4 × 250 = 1000
+? The catalyst of peptide bonds is | ribosomal RNA | a protein enzyme | tRNA synthetase | mRNA :: Ribozyme.
+! Phosphorylated eIF2α causes | a general drop in translation | faster growth | splicing | replication :: Stress.
+! In eukaryotes the small subunit usually finds AUG by | scanning from the cap | Shine–Dalgarno | chance | the poly-A only :: Kozak.
+!n How many different sense codons are there? | 61 |  | 0 :: 64 − 3 = 61
+#
+^ I can explain gene regulation.
+. Most of this DNA is not a gene: much of it decides when genes are read. | {"params":{"open":20}}
+- ***lac*, *trp*** (attenuation), λ switch. **Eukaryotic**: enhancers, TF modules, **chromatin**: HATs/HDACs, H3K4me3 on, H3K27me3/H3K9 off; **DNA methylation**; remodelers; insulators CTCF, TADs.
+- **RNA**: miRNA, siRNA, piRNA, lncRNA (*Xist*). Imprinting; X inactivation. Signaling to genes; combinatorial.
+- mRNA stability.
+- Feedback motifs, bistable.
+> *trp*: plenty of Trp => ribosome fast → **terminator** forms
+~ enhancer = a far-off DNA element that boosts transcription
+~ epigenetic = heritable change without altered DNA sequence
+? Histone acetylation usually makes genes | more active | silent | mutated | shorter :: Open.
+? RNA interference silences by | guiding mRNA cutting or block | deleting genes | methylating tRNA | blocking pores :: RISC.
+! *Xist* RNA | coats and silences one X | codes a protein | adds telomeres | splices :: Dosage.
+! CTCF sites help set | loops and domain borders | codons | origins only | poly-A tails :: TADs.
+! CpG islands methylated at a promoter usually mean the gene is | off | on | duplicated | viral :: Silencing.
+#
+^ I can use molecular techniques.
+. Primers land where the strands part: that is PCR. | {"params":{"open":100}}
+- **PCR**, **qPCR** (Ct; ΔΔCt), RT-PCR; **cloning** (restriction, Gibson, Gateway); **blots**; **sequencing**. **ChIP-seq**, ATAC-seq, RNA-seq, Hi-C. **Reporter** (luciferase, GFP). **CRISPR** KO, KI, CRISPRi, base/prime edit.
+- **Interaction**: Y2H, co-IP. Knockout mice, Cre–lox. FISH; single-cell.
+- **Controls**: no template, housekeeping, off-target.
+- Design primers: 18–22 nt, Tm match.
+> Ct 20 vs. 23 => 2³ = **8×** more
+~ ChIP = pulling down DNA bound by a chosen protein
+~ reporter gene = one whose product is easy to see
+?n Ct values are 18 and 23. How many times more template has the first? | 32 | times | 0 :: 2 × 2 × 2 × 2 × 2 = 32
+? To find where a transcription factor binds genome-wide use | ChIP-seq | Western blot | ELISA | Hi-C :: Antibody.
+! Cre–lox lets you delete a gene in | chosen tissues or times | all species | proteins | RNA only :: Conditional.
+! A band in the no-template PCR lane means | contamination | success | a good primer | low salt :: Repeat.
+! CRISPR knockouts mostly arise through repair by | NHEJ with small indels | HR | BER | MMR :: Frameshift.

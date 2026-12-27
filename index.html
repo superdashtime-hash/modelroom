@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Modelroom</title>
+<meta name="claude:search" content="A study app covering 1,001 school, AP and university topics, sorted by Grades 1 to 12, AP courses and university years 1 to 4+. Subjects include math, English, science, history, geography, computing, arts, health, languages, engineering, economics and psychology. Every topic has chapters with notes, a worked example, vocabulary and practice, then a study sheet and a final test. All topics are written in full. Some have interactive 3D models. Includes an AI tutor. Study guide, exam prep, quiz.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=STIX+Two+Text:ital@0;1&display=swap">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body class="home">
+<a class="skip" href="#rail">Skip to the lesson</a>
+<main id="stage">
+  <canvas id="canvas" tabindex="0" role="img" aria-label="Interactive 3D model" aria-describedby="modelAlt"></canvas>
+  <p id="modelAlt" class="sr"></p>
+  <div id="pins" role="group" aria-label="Points on the model"></div>
+  <div id="tip" hidden></div>
+  <section id="card" role="dialog" aria-labelledby="cardTitle" hidden></section>
+  <div id="coach" hidden></div>
+  <div id="loading"><p>Building the model…</p></div>
+</main>
+
+<section id="home" aria-labelledby="homeTitle">
+  <div class="intro">
+    <strong>Modelroom</strong>
+    <h1 id="homeTitle" tabindex="-1">What grade are you in?</h1>
+  </div>
+  <div id="by" role="group" aria-label="Browse"><button type="button" data-by="grade">By grade</button><button type="button" data-by="course">By course</button></div>
+  <div id="grades"></div>
+  <p id="search"><label for="find">Or search</label><input id="find" type="search" autocomplete="off" placeholder="Try algebra, photosynthesis or Rome"></p>
+  <h2 id="gradeTitle" aria-live="polite"></h2>
+  <p id="listNote"></p>
+  <div id="subjects" role="group" aria-label="Subjects"></div>
+  <div id="topics"></div>
+</section>
+
+<header id="top">
+  <button id="back" type="button">All topics</button>
+  <p id="where"><span id="whereSubject"></span> <b id="whereTitle"></b></p>
+  <button id="helpBtn" type="button">Help</button>
+</header>
+
+<div id="tabs" role="group" aria-label="Panels">
+  <button type="button" data-tab="lesson">Lesson</button><button type="button" data-tab="controls">Controls</button><button type="button" data-tab="tutor">Tutor</button>
+</div>
+
+<aside id="rail" class="panel" aria-label="Lesson" tabindex="-1"></aside>
+
+<aside id="side" class="panel" aria-label="Controls and tutor">
+  <div class="seg" role="group" aria-label="Side panel">
+    <button type="button" data-side="controls">Controls</button><button type="button" data-side="tutor">Tutor</button>
+  </div>
+  <div id="controls"></div>
+  <section id="tutor" aria-label="Tutor">
+    <p id="sees"></p>
+    <div id="log" role="log" aria-live="polite"></div>
+    <div id="starters"></div>
+    <form id="ask"><label class="sr" for="q">Ask the tutor</label><input id="q" autocomplete="off" placeholder="Ask about what you see"><button>Ask</button></form>
+  </section>
+</aside>
+
+<div id="bar" role="group" aria-label="Stage tools"></div>
+<div id="live" class="sr" aria-live="polite"></div>
+
+<dialog id="help" aria-labelledby="helpTitle"></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "sky",
+ "model": {
+  "type": "sky",
+  "alt": "A bright Sun in the center with Earth circling it, tilted on its axis, and a small gray Moon circling Earth. One half of Earth and one half of the Moon are always lit. A small round picture above the Moon shows how it looks from Earth.",
+  "note": "Sizes and distances are not to scale: the real Sun is 109 times wider than Earth and far away."
+ },
+ "look": {
+  "backdrop": "#1a2140",
+  "tone": "dark",
+  "accent": "#ffc54d",
+  "exposure": 1.1,
+  "environment": 0.12,
+  "keyLight": 0.12
+ },
+ "params": [
+  {
+   "id": "hour",
+   "label": "Time of day",
+   "min": 0,
+   "max": 24,
+   "step": 0.1,
+   "default": 12,
+   "unit": "o’clock"
+  }
+ ],
+ "layers": [
+  {
+   "id": "orbit",
+   "label": "Earth’s path",
+   "default": true
+  },
+  {
+   "id": "axis",
+   "label": "Tilted axis",
+   "default": true
+  },
+  {
+   "id": "moon",
+   "label": "Moon",
+   "default": true
+  },
+  {
+   "id": "light",
+   "label": "Sunlight",
+   "default": true
+  }
+ ],
+ "stage": {},
+ "timeline": {
+  "label": "Day of the year",
+  "min": 0,
+  "max": 365,
+  "default": 172,
+  "rate": 6,
+  "loop": true,
+  "autoplay": false,
+  "readout": "date"
+ },
+ "cameras": {
+  "all": {
+   "azimuth": 20,
+   "elevation": 38,
+   "distance": 8.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "summer": {
+   "azimuth": 18,
+   "elevation": 12,
+   "distance": 3.4,
+   "target": [
+    2.5,
+    0,
+    0
+   ]
+  },
+  "winter": {
+   "azimuth": -18,
+   "elevation": 12,
+   "distance": 3.4,
+   "target": [
+    -2.5,
+    0,
+    0
+   ]
+  },
+  "earth": {
+   "azimuth": -40,
+   "elevation": 16,
+   "distance": 2.9,
+   "target": [
+    2.5,
+    0,
+    0
+   ]
+  },
+  "top": {
+   "azimuth": 0,
+   "elevation": 84,
+   "distance": 9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "moon": {
+   "azimuth": 0,
+   "elevation": 50,
+   "distance": 4,
+   "target": [
+    2.5,
+    0.1,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "date",
+  "season",
+  "light",
+  "daylight",
+  "phase",
+  "lit"
+ ],
+ "hotspots": [
+  {
+   "id": "sun",
+   "part": "sun",
+   "label": "Sun",
+   "alt": "Bright ball in the center.",
+   "text": {
+    "simple": "A star. It gives Earth its light and heat, and its gravity holds Earth in orbit.",
+    "formal": "A star. It gives Earth its light and heat, and its gravity holds Earth in orbit."
+   }
+  },
+  {
+   "id": "earth",
+   "part": "earth",
+   "label": "Earth",
+   "alt": "Blue and green ball on the path around the Sun.",
+   "text": {
+    "simple": "Our planet. It spins once a day and goes around the Sun once a year.",
+    "formal": "Our planet. It spins once a day and goes around the Sun once a year."
+   },
+   "measures": [
+    "daylight"
+   ]
+  },
+  {
+   "id": "axis",
+   "part": "axis",
+   "label": "Tilted axis",
+   "alt": "Pale line through Earth’s poles, leaning over.",
+   "text": {
+    "simple": "The line Earth spins around. It leans 23.4° and always points the same way in space.",
+    "formal": "The line Earth spins around. It leans 23.4° and always points the same way in space."
+   },
+   "layer": "axis"
+  },
+  {
+   "id": "you",
+   "part": "you",
+   "label": "You are here",
+   "alt": "Small pink dot in North America.",
+   "text": {
+    "simple": "Watch this dot. When it faces the Sun it is day. When it turns away it is night.",
+    "formal": "Watch this dot. When it faces the Sun it is day. When it turns away it is night."
+   },
+   "measures": [
+    "light",
+    "daylight"
+   ]
+  },
+  {
+   "id": "moon",
+   "part": "moon",
+   "label": "Moon",
+   "alt": "Small gray ball circling Earth.",
+   "text": {
+    "simple": "A ball of rock that goes around Earth. It makes no light; it reflects sunlight.",
+    "formal": "A ball of rock that goes around Earth. It makes no light; it reflects sunlight."
+   },
+   "layer": "moon",
+   "measures": [
+    "phase",
+    "lit"
+   ]
+  }
+ ],
+ "tutor": {
+  "focus": "Day and night come from spin, seasons from tilt, Moon phases from where the Moon is.",
+  "misconceptions": [
+   "Summer happens because Earth is closer to the Sun.",
+   "The Sun goes around Earth.",
+   "Earth’s shadow causes the Moon’s phases."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

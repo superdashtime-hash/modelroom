@@ -1,0 +1,139 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "particles",
+ "model": {
+  "type": "particles",
+  "alt": "A clear box with a sliding lid holding 125 small balls that stand for water particles. When cold they sit in neat rows and wobble. When warm they slide around at the bottom. When very hot they fly all over the box.",
+  "note": "Real particles are far too small to see. This box shows how they move, not how many there are."
+ },
+ "look": {
+  "backdrop": "#cfdde4",
+  "tone": "light",
+  "accent": "#b8431f",
+  "exposure": 0.95,
+  "environment": 0.7,
+  "keyLight": 2.2
+ },
+ "params": [
+  {
+   "id": "temp",
+   "label": "Temperature",
+   "min": -80,
+   "max": 150,
+   "step": 1,
+   "default": -30,
+   "unit": "°C"
+  },
+  {
+   "id": "space",
+   "label": "Space in the box",
+   "min": 45,
+   "max": 100,
+   "step": 1,
+   "default": 100,
+   "unit": "%"
+  }
+ ],
+ "layers": [
+  {
+   "id": "lid",
+   "label": "Lid",
+   "default": true
+  }
+ ],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "front": {
+   "azimuth": 28,
+   "elevation": 14,
+   "distance": 5.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "near": {
+   "azimuth": 20,
+   "elevation": 8,
+   "distance": 4.2,
+   "target": [
+    0,
+    -0.45,
+    0
+   ]
+  },
+  "above": {
+   "azimuth": 30,
+   "elevation": 48,
+   "distance": 5.8,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "state",
+  "name",
+  "how",
+  "speed",
+  "push"
+ ],
+ "hotspots": [
+  {
+   "id": "particle",
+   "part": "particle",
+   "label": "Particle",
+   "alt": "One of the small balls.",
+   "text": {
+    "simple": "One tiny piece of water. It never stops moving, even in ice.",
+    "formal": "One tiny piece of water. It never stops moving, even in ice."
+   },
+   "measures": [
+    "how",
+    "speed"
+   ]
+  },
+  {
+   "id": "lid",
+   "part": "lid",
+   "label": "Lid",
+   "alt": "Flat square on top of the box.",
+   "text": {
+    "simple": "Push it down with the space slider. Only a gas squeezes.",
+    "formal": "Push it down with the space slider. Only a gas squeezes."
+   },
+   "layer": "lid",
+   "measures": [
+    "push"
+   ]
+  },
+  {
+   "id": "box",
+   "part": "box",
+   "label": "Container",
+   "alt": "Clear walls of the box.",
+   "text": {
+    "simple": "A solid keeps its own shape. A liquid takes the shape of the bottom. A gas fills it all.",
+    "formal": "A solid keeps its own shape. A liquid takes the shape of the bottom. A gas fills it all."
+   }
+  }
+ ],
+ "tutor": {
+  "focus": "Particles stay the same; heat changes how they move and how close they are.",
+  "misconceptions": [
+   "Particles themselves melt or get bigger.",
+   "Particles in a solid are still.",
+   "Steam is not water any more."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

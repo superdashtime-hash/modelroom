@@ -1,0 +1,289 @@
+# ap
+## AP Precalculus
+Unit 1, Polynomial and rational functions: rates of change; polynomial zeros and end behavior; rational functions and asymptotes; equivalent forms and transformations; choosing a function model | graph
+Unit 2, Exponential and logarithmic functions: arithmetic and geometric sequences; exponential functions; composition and inverses; logarithms; equations, models and semi-log plots | graph
+Unit 3, Trigonometric and polar functions: sine, cosine and tangent on the circle; sinusoidal graphs and models; inverse trig and equations; identities; polar graphs and rates of change | circle
+Unit 4, Parameters, vectors and matrices: parametric functions; implicit curves and conics; vectors; matrices and linear transformations
+## AP Calculus AB and BC
+Unit 1, Limits and continuity: limits from graphs and tables; limits by algebra; squeeze theorem; continuity and discontinuities; asymptotes and the intermediate value theorem | graph
+Unit 2, Derivative basics: average and instantaneous rate; the limit definition; differentiability; power, product and quotient rules; trig, exponential and log derivatives | graph
+Unit 3, Composite, implicit and inverse functions: chain rule; implicit differentiation; derivatives of inverses; higher-order derivatives
+Unit 4, Contextual applications of derivatives: derivatives in context; straight-line motion; related rates; linear approximation; L'Hospital's rule
+Unit 5, Analytical applications of derivatives: mean and extreme value theorems; increasing, decreasing and extrema; concavity and the second derivative test; sketching f from f'; optimization | graph
+Unit 6, Integration and accumulation: Riemann sums; fundamental theorem of calculus; properties of integrals; substitution; BC parts, partial fractions and improper integrals | graph
+Unit 7, Differential equations: modeling and verifying; slope fields; separation of variables; exponential models; BC Euler's method and logistic growth
+Unit 8, Applications of integration: average value; motion and accumulation; area between curves; volumes with cross sections; discs and washers; BC arc length
+Unit 9, BC parametric, polar and vector functions: parametric derivatives; arc length; vector-valued motion; polar derivatives; polar area
+Unit 10, BC infinite series: geometric series and nth term test; integral, comparison and p-series tests; alternating and ratio tests; Taylor polynomials and error; power series and intervals of convergence
+## AP Statistics
+Unit 1, One-variable data and collecting data: variables and graphs; summary statistics; comparing distributions; sampling and bias; designing experiments
+Unit 2, Probability and distributions: rules of probability; conditional probability and independence; random variables; binomial distributions; normal distributions
+Unit 3, Inference for proportions: sampling distributions; confidence intervals; significance tests; errors and power; comparing two proportions; chi-square tests
+Unit 4, Inference for means: sampling distribution of a mean; t-intervals; t-tests; comparing two means and paired data
+Unit 5, Regression analysis: scatterplots and correlation; least-squares lines; residuals; r-squared and departures from linearity
+## AP Biology
+Unit 1, Chemistry of life: water and hydrogen bonding; elements of life; macromolecules; protein structure | molecule
+Unit 2, Cells: organelles; cell size; membranes and transport; tonicity and osmoregulation; compartments and origins | cell
+Unit 3, Cellular energetics: enzymes; energy and ATP; photosynthesis; cellular respiration
+Unit 4, Cell communication and cell cycle: kinds of signaling; signal transduction; feedback; mitosis; regulation of the cycle | cell
+Unit 5, Heredity: meiosis; genetic diversity; Mendelian genetics; non-Mendelian genetics; environment and phenotype
+Unit 6, Gene expression and regulation: DNA structure and replication; transcription and RNA processing; translation; gene regulation; mutations; biotechnology | dna
+Unit 7, Natural selection: natural and artificial selection; population genetics; Hardy-Weinberg equilibrium; evidence and common ancestry; phylogeny; speciation and origins of life
+Unit 8, Ecology: responses to the environment; energy flow; population ecology; community ecology; biodiversity and disruption
+## AP Chemistry
+Unit 1, Atomic structure and properties: moles and molar mass; mass spectra and composition; electron configuration and PES; periodic trends | atom
+Unit 2, Compound structure and properties: types of bonds; potential energy curves; ionic solids and metals; Lewis diagrams and resonance; VSEPR and hybridization | molecule
+Unit 3, Substances and mixtures: intermolecular forces; solids and liquids; ideal gases and kinetic theory; solutions and chromatography; spectroscopy and Beer-Lambert law | particles
+Unit 4, Chemical reactions: net ionic equations; stoichiometry; titration; acid-base and precipitation; oxidation-reduction
+Unit 5, Kinetics: reaction rates; rate laws; concentration over time; collisions and energy profiles; mechanisms and catalysis
+Unit 6, Thermochemistry: heat and energy diagrams; calorimetry; phase changes; bond enthalpy; enthalpy of formation and Hess's law
+Unit 7, Equilibrium: reversible reactions; Q and K; equilibrium calculations; Le Châtelier's principle; solubility and Ksp
+Unit 8, Acids and bases: pH and strong acids; weak acids and bases; titration curves; structure and acid strength; buffers
+Unit 9, Thermodynamics and electrochemistry: entropy; Gibbs free energy; free energy and K; galvanic cells; electrolysis and Faraday's law
+## AP Environmental Science
+Unit 1, Ecosystems: biomes; carbon, nitrogen, phosphorus and water cycles; primary productivity; energy flow and food webs
+Unit 2, Biodiversity: ecosystem services; island biogeography; ecological tolerance and adaptation; ecological succession
+Unit 3, Populations: K- and r-selected species; survivorship and carrying capacity; age structure and fertility; demographic transition
+Unit 4, Earth systems and resources: plate tectonics; soil; atmosphere and winds; watersheds; seasons, El Niño and La Niña | globe-plates
+Unit 5, Land and water use: tragedy of the commons; agriculture and irrigation; pests and meat; mining, fishing and cities; sustainable practices
+Unit 6, Energy resources: fossil fuels; nuclear power; biomass, solar and wind; water, geothermal and hydrogen; energy math and conservation
+Unit 7, Atmospheric pollution: kinds of air pollutants; smog and thermal inversion; indoor air; acid rain; controls and noise
+Unit 8, Water and land pollution: sources of pollution; eutrophication and dead zones; bioaccumulation; waste and sewage; toxicity and disease
+Unit 9, Global change: ozone; greenhouse effect; climate change; ocean warming and acidification; invasive and endangered species | globe-world
+## AP Physics 1
+Unit 1, Kinematics: scalars and vectors; displacement, velocity and acceleration; motion graphs; relative motion; projectiles
+Unit 2, Forces and dynamics: systems and free-body diagrams; Newton's laws; gravity; friction; springs; circular motion | orbit
+Unit 3, Work, energy and power: kinetic energy; work; potential energy; conservation of energy; power
+Unit 4, Linear momentum: momentum; impulse; conservation of momentum; elastic and inelastic collisions
+Unit 5, Torque and rotational dynamics: rotational kinematics; torque; rotational inertia; equilibrium; Newton's second law for rotation
+Unit 6, Energy and momentum of rotation: rotational kinetic energy; angular momentum; conservation of angular momentum; rolling; orbits | orbit
+Unit 7, Oscillations: simple harmonic motion; period and frequency; graphs of oscillation; energy of oscillators
+Unit 8, Fluids: density and pressure; buoyant force; continuity; Bernoulli's equation
+## AP Physics 2
+Unit 9, Thermodynamics: kinetic theory; ideal gases; heat transfer and specific heat; first law and PV diagrams; entropy and the second law | particles
+Unit 10, Electric force, field and potential: charge and Coulomb's law; electric fields; electric potential; capacitors; energy of charges
+Unit 11, Electric circuits: current and resistance; Ohm's law and power; series and parallel; Kirchhoff's rules; RC circuits
+Unit 12, Magnetism and electromagnetism: magnetic fields; force on moving charges; fields and wires; induction
+Unit 13, Geometric optics: reflection and mirrors; refraction; total internal reflection; lenses
+Unit 14, Waves, sound and physical optics: wave properties; boundaries and standing waves; electromagnetic waves; Doppler effect; diffraction and interference; thin films | wave
+Unit 15, Modern physics: photons and wave-particle duality; Bohr model and spectra; blackbody radiation; photoelectric effect and Compton scattering; nuclear reactions and decay | atom
+## AP Physics C Mechanics
+Unit 1, Kinematics with calculus: vectors; derivatives and motion; integrals and motion; motion in two dimensions
+Unit 2, Dynamics with calculus: free-body diagrams and center of mass; Newton's laws; friction and springs; resistive forces; gravitation and circular motion | orbit
+Unit 3, Work, energy and power with calculus: work as an integral; potential energy functions; conservation of energy; power
+Unit 4, Momentum with calculus: impulse as an integral; conservation of momentum; collisions in one and two dimensions
+Unit 5, Torque and rotational dynamics with calculus: rotational kinematics; torque as a cross product; moments of inertia by integration; rotational dynamics
+Unit 6, Energy and angular momentum: rotational energy; angular momentum; rolling; orbiting satellites | orbit
+Unit 7, Oscillations with calculus: the differential equation of SHM; springs; energy; simple and physical pendulums
+## AP Physics C Electricity and Magnetism
+Unit 8, Charges, fields and Gauss's law: Coulomb's law; fields of continuous charge; electric flux; Gauss's law
+Unit 9, Electric potential with calculus: potential energy; potential of charge distributions; field from potential; conservation of energy
+Unit 10, Conductors and capacitors: conductors in equilibrium; sharing charge; capacitance; dielectrics
+Unit 11, Circuits with calculus: current density and resistivity; power and internal resistance; Kirchhoff's rules; RC circuits
+Unit 12, Magnetic fields: force on moving charges; force on wires; Biot-Savart law; Ampère's law
+Unit 13, Electromagnetic induction: magnetic flux; Faraday's and Lenz's laws; inductance; LR circuits; LC circuits
+## AP Computer Science A
+Unit 1, Using objects and methods: variables and types; expressions and casting; calling methods; Math and random; objects and strings
+Unit 2, Selection and iteration: boolean expressions; if statements; while and for loops; string algorithms; nested loops and run time
+Unit 3, Class creation: abstraction and design; constructors; writing methods; static members; scope and access
+Unit 4, Data collections: arrays; ArrayList; 2D arrays; reading files and data sets; searching and sorting; recursion
+## AP Computer Science Principles
+Big idea 1, Creative development: collaboration; program purpose and function; design process; finding errors
+Big idea 2, Data: binary numbers; data compression; metadata and information; processing data with programs
+Big idea 3, Algorithms and programming: variables and lists; conditionals and booleans; iteration; procedures and abstraction; searching and efficiency; simulation and undecidable problems
+Big idea 4, Computer systems and networks: how the internet works; packets and protocols; fault tolerance; parallel and distributed computing
+Big idea 5, Impact of computing: benefits and harms; digital divide and bias; crowdsourcing; law and ethics; safe computing
+## AP Cybersecurity
+Unit 1, Introduction to security: social engineering; suspicious logins; safe use of public networks; AI in attack and defense
+Unit 2, Securing spaces: cyber foundations and risk; physical vulnerabilities; protecting spaces; detecting physical attacks
+Unit 3, Securing networks: network vulnerabilities and attacks; segmentation; firewalls; secure protocols and wireless; detecting network attacks
+Unit 4, Securing devices: device vulnerabilities and malware; authentication; protecting devices; detecting attacks on devices
+Unit 5, Securing applications and data: application vulnerabilities; access controls; symmetric encryption; asymmetric cryptography; protecting applications; detecting attacks on data
+## AP Business with Personal Finance
+Unit 1, Businesses, competition and new ideas: what a business is; markets and competitive advantage; PESTEL factors; vision and ethics; organization and supply chains
+Unit 2, Marketing: customers and segments; consumer behavior; market research; product and price; place and promotion
+Unit 3, Saving, borrowing and business finance: saving for the future; credit and borrowing; accounting and expenses; raising capital; income statements; balance sheets and cash flow
+Unit 4, Management and strategy: management and leadership; evaluating performance; strategic decisions; strategic frameworks
+Unit 5, Personal goals, budgets and investing: taxes and net income; budgeting and risk; saving and investing
+## AP US History
+Period 1, 1491 to 1607: Native societies; European exploration; Columbian Exchange; labor, slavery and caste; cultural interaction | globe-trade
+Period 2, 1607 to 1754: European colonization; regions of British colonies; transatlantic trade; slavery in the colonies; colonial society and culture
+Period 3, 1754 to 1800: Seven Years' War; causes of the Revolution; winning independence; Articles and Constitution; the new republic
+Period 4, 1800 to 1848: Jefferson and the courts; market revolution; Jacksonian democracy; Second Great Awakening and reform; slavery and southern society
+Period 5, 1844 to 1877: Manifest Destiny; Mexican-American War; road to disunion; Civil War; Reconstruction
+Period 6, 1865 to 1898: the West; New South; industrial capitalism; labor and immigration; Populists and politics
+Period 7, 1890 to 1945: imperialism; Progressives; World War I and the 1920s; Depression and New Deal; World War II
+Period 8, 1945 to 1980: early Cold War; postwar economy and culture; civil rights movement; Vietnam War; Great Society and 1970s
+Period 9, 1980 to the present: Reagan and conservatism; end of the Cold War; economy and migration; challenges of the 21st century
+## AP World History Modern
+Unit 1, Global tapestry 1200 to 1450: Song China; Dar al-Islam; South and Southeast Asia; the Americas; Africa; Europe | globe-trade
+Unit 2, Networks of exchange 1200 to 1450: Silk Roads; Mongol Empire; Indian Ocean; trans-Saharan trade; effects of connection | globe-trade
+Unit 3, Land-based empires 1450 to 1750: expansion with gunpowder; administration; belief systems; comparing empires
+Unit 4, Transoceanic interconnections 1450 to 1750: technology and exploration; Columbian Exchange; maritime empires; labor systems; resistance and social change | globe-trade
+Unit 5, Revolutions 1750 to 1900: Enlightenment; nationalism and revolutions; Industrial Revolution; economic change; society and reform
+Unit 6, Consequences of industrialization 1750 to 1900: reasons for imperialism; state expansion; Indigenous responses; economic imperialism; migration
+Unit 7, Global conflict 1900 to the present: shifting power; World War I; interwar years; World War II; mass atrocities
+Unit 8, Cold War and decolonization: rival superpowers; proxy wars; spread of communism; independence movements; end of the Cold War
+Unit 9, Globalization: technology and disease; environment; economic change; reform movements; global culture and institutions
+## AP European History
+Unit 1, Renaissance and exploration: Italian Renaissance; Northern Renaissance and printing; new monarchies; exploration and rivalry; slave trade and commercial revolution
+Unit 2, Age of Reformation: Luther and Protestant reform; wars of religion; Catholic Reformation; society and politics; Mannerism and Baroque art
+Unit 3, Absolutism and constitutionalism: English Civil War and Glorious Revolution; mercantilism and agriculture; Dutch Golden Age; balance of power; absolutism in France, Prussia and Russia
+Unit 4, Scientific, philosophical and political change: Scientific Revolution; Enlightenment ideas; population and daily life; culture and arts; enlightened absolutism
+Unit 5, Conflict, crisis and reaction: rise of global markets; French Revolution; Napoleon; Congress of Vienna; Romanticism
+Unit 6, Industrialization and its effects: spread of industry; second industrial revolution; social effects; ideologies and 1848; reform and response
+Unit 7, 19th-century perspectives: nationalism; unification of Italy and Germany; Darwin and new sciences; imperialism; art and culture
+Unit 8, 20th-century global conflicts: World War I; Russian Revolution; Versailles and depression; fascism and totalitarianism; World War II and the Holocaust
+Unit 9, Cold War and contemporary Europe: rebuilding and Cold War; decolonization; fall of communism; European Union; migration, technology and culture
+## AP US Government and Politics
+Unit 1, Foundations of American democracy: democratic ideals; Federalists and Anti-Federalists; Articles to Constitution; checks and balances; federalism
+Unit 2, Interactions among branches: Congress; the presidency; the judiciary; the bureaucracy
+Unit 3, Civil liberties and civil rights: First Amendment; Second and Fourth Amendments; due process and incorporation; equal protection; civil rights laws
+Unit 4, Ideologies and beliefs: political socialization; public opinion polls; party ideologies; economic and social policy
+Unit 5, Political participation: voting rights and turnout; parties; interest groups; elections and campaigns; campaign finance and media
+## AP Comparative Government and Politics
+Unit 1, Political systems and regimes: states, nations and regimes; democracy and authoritarianism; sources of power; federal and unitary systems; legitimacy and stability
+Unit 2, Political institutions: parliamentary and presidential systems; executives; legislatures; judiciaries
+Unit 3, Political culture and participation: civil society; political culture and ideology; participation; civil rights and cleavages
+Unit 4, Parties, elections and citizen groups: electoral systems; party systems; social movements; pluralism and corporatism
+Unit 5, Economic and political change: globalization; economic liberalization; social policies; demographic change and resources
+## AP Human Geography
+Unit 1, Thinking geographically: maps and projections; geographic data; spatial concepts; scale; regions | globe-world
+Unit 2, Population and migration: distribution and density; population pyramids; demographic transition; Malthus and policies; migration
+Unit 3, Cultural patterns: cultural landscapes; diffusion; language; religion; effects of diffusion
+Unit 4, Political patterns: states and nations; boundaries; gerrymandering and governance; devolution; supranationalism
+Unit 5, Agriculture and rural land use: agricultural regions; origins and revolutions; Von Thünen model; global agriculture; women and food challenges
+Unit 6, Cities and urban land use: origin of cities; rank-size and primate cities; urban models; infrastructure and sustainability; urban challenges
+Unit 7, Industry and development: Industrial Revolution; economic sectors and Weber; measuring development; Rostow and Wallerstein; trade and sustainability
+## AP Psychology
+Unit 1, Biological bases of behavior: heredity and environment; nervous system and neurons; the brain; sleep; sensation
+Unit 2, Cognition: perception; thinking and decisions; memory; forgetting; intelligence
+Unit 3, Development and learning: research on development; physical and cognitive development; language; attachment and social development; classical and operant conditioning; social and cognitive learning
+Unit 4, Social psychology and personality: attribution; attitudes; group influence; personality theories; motivation; emotion
+Unit 5, Mental and physical health: stress and coping; positive psychology; explaining disorders; categories of disorders; treatment
+Science practices, Research methods: experiments and variables; correlation and other designs; statistics in psychology; ethics
+## AP Macroeconomics
+Unit 1, Basic concepts in macro: scarcity and opportunity cost; production possibilities curve; comparative advantage; supply and demand
+Unit 2, Indicators and the business cycle: circular flow and GDP; unemployment; price indices and inflation; real and nominal GDP; business cycles
+Unit 3, National income and price determination: aggregate demand; multipliers; aggregate supply; equilibrium and self-adjustment; fiscal policy
+Unit 4, Financial sector: financial assets and interest rates; money; banks and money creation; monetary policy; loanable funds
+Unit 5, Long-run consequences of policy: policy mix; Phillips curve; money growth; deficits and crowding out; economic growth
+Unit 6, Open economy: balance of payments; exchange rates; foreign exchange market; net exports and capital flows
+## AP Microeconomics
+Unit 1, Basic concepts in micro: scarcity and systems; production possibilities; comparative advantage; marginal analysis; consumer choice
+Unit 2, Supply and demand: demand and supply; elasticity; equilibrium and surplus; government intervention; international trade
+Unit 3, Production and perfect competition: production function; short-run costs; long-run costs; profit maximization; perfect competition
+Unit 4, Imperfect competition: monopoly; price discrimination; monopolistic competition; oligopoly and game theory
+Unit 5, Factor markets: derived demand; changes in demand and supply; hiring decisions; monopsony
+Unit 6, Market failure and government: efficiency; externalities; public goods; antitrust and regulation; inequality
+## AP African American Studies
+Unit 1, Origins of the African diaspora: the African continent; ancient societies; Sudanic empires; West Central and East Africa; kinship and global Africans | globe-trade
+Unit 2, Freedom, enslavement and resistance: transatlantic slave trade; slavery and law; culture and identity; revolts and maroons; abolition and freedom
+Unit 3, The practice of freedom: Reconstruction; Jim Crow; building institutions; New Negro movement and Harlem Renaissance; Great Migration and Garvey
+Unit 4, Movements and debates: anticolonialism and Négritude; civil rights movement; Black Power and Black arts; Black feminism; Black life today
+## AP English Language and Composition
+Reading rhetoric: rhetorical situation; claims and evidence; reasoning and organization; style and tone
+Argument essay: taking a position; thesis; evidence and commentary; counterarguments; a line of reasoning
+Synthesis essay: reading sources; joining a conversation; citing sources; avoiding summary
+Rhetorical analysis essay: exigence, audience and purpose; rhetorical choices; explaining effects; writing the essay
+Style and revision: sentence variety; diction and syntax; transitions; revising multiple-choice drafts
+Exam strategy for AP Lang: exam format; multiple-choice passages; timing the essays; scoring rubrics
+## AP English Literature and Composition
+Short fiction: character; setting; plot structure; narrator and perspective; figurative language
+Poetry: speaker and structure; imagery and comparison; sound and form; ambiguity and symbols
+Longer fiction and drama: complex characters; conflict and structure; symbols and motifs; themes and social values
+Poetry analysis essay: reading the prompt; defensible thesis; evidence and commentary; sophistication
+Prose analysis essay: close reading; literary choices; line of reasoning; writing in 40 minutes
+Literary argument essay: choosing a work; interpretation; using evidence from memory; complexity
+## AP Art History
+Unit 1, Global prehistory: Paleolithic works; Neolithic works; materials and purpose
+Unit 2, Ancient Mediterranean: Near East; Egypt; Greece; Etruscans and Rome
+Unit 3, Early Europe and colonial Americas: late antique and Byzantine; Islamic and medieval Europe; Renaissance; Baroque; colonial Americas
+Unit 4, Later Europe and Americas: Neoclassicism and Romanticism; Realism to Post-Impressionism; early modernism; architecture; postwar art
+Unit 5, Indigenous Americas: Mesoamerica; Andes; North America
+Unit 6, Africa: power and kingship; masquerade; sculpture and spirit; architecture
+Unit 7, West and Central Asia: Petra and Buddhist sites; mosques and shrines; manuscripts and carpets
+Unit 8, South, East and Southeast Asia: Buddhist art; Hindu temples; China; Japan and Korea
+Unit 9, The Pacific: Micronesia and architecture; Polynesia; Melanesia
+Unit 10, Global contemporary: identity and politics; materials and technology; installation and site; global voices
+How to analyze art: visual analysis; contextual analysis; comparison and attribution; exam essays
+## AP Music Theory
+Unit 1, Pitch, major scales and rhythm: pitch and notation; rhythm and meter; major scales and keys; dynamics and tempo
+Unit 2, Minor scales, intervals and texture: minor scales; other scales; intervals; transposition; melody, timbre and texture
+Unit 3, Triads and seventh chords: triad qualities; Roman numerals; inversions and figured bass; seventh chords
+Unit 4, Voice leading and cadences: SATB rules; soprano-bass counterpoint; harmonic function; cadences; seventh chords in motion
+Unit 5, Chord progressions: predominant chords; vi and iii; cadential six-four; other six-four chords
+Unit 6, Embellishments and motives: passing and neighbor tones; suspensions; other embellishing tones; motives and sequences
+Unit 7, Secondary function: secondary dominants; resolving them; secondary leading-tone chords; part writing
+Unit 8, Modes and form: modes; phrases and periods; common sections; sight-singing and dictation
+## AP Spanish Language and Culture
+Families and communities in Spanish: vocabulary; customs and family life; past tenses; email reply
+Identities in Spanish: vocabulary; beliefs and national identity; subjunctive; project questions
+Beauty and art in Spanish: vocabulary; artists and architecture; comparisons and relative clauses; project presentation
+Science and technology in Spanish: vocabulary; access and ethics; future and conditional; reading charts and articles
+Contemporary life in Spanish: vocabulary; education, work and travel; ser, estar, por and para; audio tasks
+Global challenges in Spanish: vocabulary; environment, economy and migration; si clauses; argumentative essay
+## AP Spanish Literature and Culture
+La época medieval: Conde Lucanor; romances; themes and context
+El siglo XVI: Lazarillo de Tormes; Garcilaso; crónicas and Indigenous voices
+El siglo XVII: Don Quijote; El burlador de Sevilla; Góngora and Quevedo; Sor Juana
+La literatura romántica, realista y naturalista: Bécquer and Espronceda; Heredia; Las medias rojas; Rima and form
+La Generación del 98 y el Modernismo: Martí and Darío; Machado and Unamuno; San Manuel Bueno
+Teatro y poesía del siglo XX: Lorca; Neruda and Guillén; Storni, Burgos and Morejón; El hombre que se convirtió en perro
+El Boom latinoamericano: Borges; Cortázar; Rulfo and Fuentes; García Márquez; Allende
+Escritores contemporáneos: Rivera; Ulibarrí; Montero; exam essays
+## AP French Language and Culture
+Families and communities in French: vocabulary; family life in the Francophone world; past tenses; email reply
+Identities in French: vocabulary; language and identity; subjunctive; project questions
+Beauty and art in French: vocabulary; art, film and heritage; relative pronouns; project presentation
+Science and technology in French: vocabulary; ethics and discovery; future and conditional; reading charts and articles
+Contemporary life in French: vocabulary; education, work and leisure; pronouns; audio tasks
+Global challenges in French: vocabulary; environment, peace and migration; si clauses; argumentative essay
+## AP German Language and Culture
+Families and communities in German: vocabulary; family life in German-speaking countries; past tenses; email reply
+Identities in German: vocabulary; history and identity; cases and adjective endings; project questions
+Beauty and art in German: vocabulary; art, music and design; relative clauses; project presentation
+Science and technology in German: vocabulary; inventors and ethics; passive voice; reading charts and articles
+Contemporary life in German: vocabulary; school, work and leisure; word order; audio tasks
+Global challenges in German: vocabulary; environment and migration; subjunctive II; argumentative essay
+## AP Italian Language and Culture
+Families and communities in Italian: vocabulary; family and regional life; past tenses; email reply
+Identities in Italian: vocabulary; regions and emigration; subjunctive; project questions
+Beauty and art in Italian: vocabulary; art, fashion and opera; relative pronouns; project presentation
+Science and technology in Italian: vocabulary; scientists and ethics; future and conditional; reading charts and articles
+Contemporary life in Italian: vocabulary; school, work and food; object pronouns, ci and ne; audio tasks
+Global challenges in Italian: vocabulary; environment and migration; se clauses; argumentative essay
+## AP Chinese Language and Culture
+Families and communities in Chinese: vocabulary; family roles and customs; measure words; story narration
+Identities in Chinese: vocabulary; values and names; aspect particles; email reply
+Beauty and art in Chinese: vocabulary; calligraphy, painting and opera; comparisons; project presentation
+Science and technology in Chinese: vocabulary; daily technology and inventions; complements; reading tasks
+Contemporary life in Chinese: vocabulary; festivals, school and food; 把 and 被 sentences; project questions
+Global challenges in Chinese: vocabulary; cities and environment; connectors; listening tasks
+## AP Japanese Language and Culture
+Families and communities in Japanese: vocabulary; family and uchi-soto; plain and polite forms; story narration
+Identities in Japanese: vocabulary; seasons and values; particles; project questions
+Beauty and art in Japanese: vocabulary; traditional and pop arts; noun modification; project presentation
+Science and technology in Japanese: vocabulary; daily technology; te-form patterns; reading tasks
+Contemporary life in Japanese: vocabulary; school, food and travel; keigo; email reply
+Global challenges in Japanese: vocabulary; environment and aging society; conditionals; listening tasks
+## AP Latin
+Reading Latin prose: cases and uses; verb forms; participles and ablative absolutes; indirect statement; subjunctive clauses
+Pliny on Vesuvius: letter 6.16; letter 6.20; context; style and translation
+Pliny on ghosts, Trajan and life: letter 7.27; letters to Trajan; letters to Calpurnia; Roman values
+Reading Latin poetry: dactylic hexameter; scansion; figures of speech; poetic word order
+Vergil's Aeneid, books 1 and 2: proem and Juno; the storm; Laocoön and the horse; themes
+Vergil's Aeneid, books 4 to 12: Dido; the underworld; war in Italy; Turnus and the ending
+Exam skills for AP Latin: translation; short answer; sight reading; short essays; course project
+## AP Art and Design
+Portfolio basics: 2-D, 3-D and drawing; sustained investigation; selected works; scoring
+Inquiry and investigation: asking a question; practice, experiment and revise; documenting process; written evidence
+Design skills: elements; principles; materials, processes and ideas; synthesis
+## AP Seminar
+Research and inquiry: question and explore; understand and analyze; evaluate multiple perspectives; credibility of sources
+Building arguments: line of reasoning; synthesis; citing and avoiding plagiarism; counterarguments
+Performance tasks and exam: team project; individual essay; presentations; end-of-course exam
+## AP Research
+Designing a study: finding a gap; research question; literature review; choosing a method; ethics
+Carrying out research: collecting data; analyzing data; limitations; keeping a process record
+Academic paper and defense: structure of the paper; discussion and conclusion; citation; presentation and oral defense

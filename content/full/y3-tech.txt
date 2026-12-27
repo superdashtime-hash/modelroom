@@ -1,0 +1,838 @@
+@y3 Operating systems | The software that shares one machine among many programs.
+#
+^ I can explain processes and threads.
+- **PCB**, address space; states. **Kernel/user mode**; **system call** trap; interrupts. `fork/exec/wait`. **Context switch** cost (TLB, cache). **Threads**: shared heap, own stack; user vs. kernel.
+- **IPC**: pipes, shared memory, messages, sockets, signals. **Kernels**: monolithic, micro, hybrid; VMs, containers (namespaces, cgroups).
+- Limited direct execution: timer interrupt.
+- Boot.
+> Process makes a `read` => user → kernel, **blocks**, another runs
+~ system call = a request to the kernel through a trap
+~ container = a process group isolated by the kernel
+? How does the OS regain control from a looping program? | Timer interrupt | It cannot | The user | fork :: Preempt.
+? Threads of one process do not share | stacks | heap | code | open files :: Own registers too.
+! A container differs from a virtual machine by | sharing the host's kernel | having its own kernel | using no CPU | being slower to start :: Light.
+! Switching threads of one process is cheaper as | the address space stays | no registers change | the disk helps | it is illegal :: TLB kept.
+! Device drivers run in user space in a | microkernel | monolithic kernel | BIOS | shell :: Isolation.
+#
+^ I can compare schedulers.
+- **Metrics**: turnaround, response, throughput, fairness. **FCFS** (convoy), **SJF/SRTF** (optimal mean, starve), **RR** (quantum), **priority** (aging; inversion → inheritance), **MLFQ**, lottery, **CFS** (vruntime). Multicore: affinity, load balance. Real time: **EDF**, rate monotonic.
+- I/O-bound first helps.
+- Predict bursts: τ = αt + (1 − α)τ.
+- Quantum too small → overhead.
+> Jobs 8, 4, 1 by SJF finish 1, 5, 13 => mean **6.33**
+~ turnaround time = completion minus arrival
+~ priority inversion = a high task waiting on a low one
+?n Jobs of 10, 2, 3 arrive together under FCFS in that order. What is the average waiting time? | 7.333 |  | 0.001 :: (0 + 10 + 12) ÷ 3 = 7.3333
+?n With SJF instead, what is it? | 2.333 |  | 0.001 :: (0 + 2 + 5) ÷ 3 = 2.3333
+! The Mars Pathfinder resets came from | priority inversion | deadlock in space | bad batteries | paging :: Inheritance fixed it.
+! MLFQ lowers a job's priority when it | uses its full time slices | waits for I/O | is short | is new :: CPU-bound.
+!n Tasks use 2 of every 10 ms and 6 of every 15 ms. What is the total utilization? | 0.6 |  | 0 :: 2 ÷ 10 + 6 ÷ 15 = 0.6
+#
+^ I can explain memory management.
+- **Paging**: VPN → PFN, valid, protect, dirty, ref bits; **TLB**; multi-level, inverted. **EAT** = hit·(t + m) + miss·(t + 2m). **Demand paging**; fault steps. **Replacement**: OPT, FIFO (Belady), **LRU**, **clock**. **Thrashing**, working set. COW, mmap, huge pages. Kernel: buddy, slab.
+- Segmentation; fragmentation.
+- Meltdown → KPTI.
+- Swap.
+> 32-bit, 4 KB pages, 4 B entries: 2²⁰ × 4 => **4 MB** flat table
+~ page fault = a trap when a page is not in memory
+~ thrashing = spending more time paging than working
+?n TLB hit rate 90%, TLB 0 ns, memory 100 ns, one-level table. What is the average access time? | 110 | ns | 0 :: 0.9 × 100 + 0.1 × 200 = 110
+?n Reference 1, 2, 3, 1, 4, 1 with 3 frames under LRU. How many faults? | 4 |  | 0 :: 3 + 1 = 4
+! Belady's anomaly means more frames can give | more faults under FIFO | fewer always | no TLB | thrash in LRU :: Not a stack algorithm.
+! The clock algorithm approximates | LRU | OPT exactly | LIFO | random :: Ref bit.
+! The cure for thrashing is | run fewer processes or add memory | a faster CPU | more threads | smaller disk :: Working sets.
+#
+^ I can explain file systems.
+- **Inode**: metadata, direct + indirect pointers; directory maps name → inode; **hard/soft links**. Allocation: contiguous, linked (FAT), indexed, **extents**. Free bitmap; buffer cache. **Crash**: fsck, **journaling** (metadata/data), COW (ZFS), log-structured.
+- **Disks**: seek + rotate; SSTF, SCAN. **SSD**: erase blocks, FTL, wear. **RAID** 0, 1, 5, 6, 10. Permissions; NFS.
+- `fsync`.
+- VFS.
+> 12 direct 4 KB + single indirect (1,024) => 48 KB + **4 MB**
+~ journaling = writing intentions to a log before changing data
+~ inode = the record describing a file
+?n RAID 5 on five 2 TB disks gives how much space? | 8 | TB | 0 :: (5 − 1) × 2 = 8
+? Deleting the original name leaves a hard-linked file | still readable | broken | empty | locked :: Link count.
+!n A disk spins at 7,200 rpm. What is the average rotational delay in ms? | 4.17 | ms | 0.01 :: 60000 ÷ 7200 ÷ 2 = 4.1667
+! After a crash journaling lets the system | replay the log quickly | lose files | rescan everything | reformat :: Fast.
+! SSDs spread writes over cells for | wear leveling | speed of seeks | RAID | encryption :: Limited cycles.
+#
+^ I can write correct concurrent code.
+- **Race**, critical section; mutual exclusion, progress, bounded wait. **Atomic**: test-and-set, CAS. **Mutex, semaphore, condition variable** (`while`, not `if`), monitor. **Classic**: producer–consumer, readers–writers, philosophers.
+- **Deadlock** (Coffman 4): prevent (order locks), avoid (Banker's), detect. Livelock, starvation. Memory order, fences; lock-free ABA.
+- Spin vs. block.
+- Amdahl.
+> Philosophers: all pick left first => deadlock; one picks **right** first: fixed
+~ condition variable = a queue for threads awaiting a condition
+~ compare-and-swap = an atomic update if the value is unchanged
+? Which breaks circular wait? | A global lock order | More locks | Sleeping | Faster CPU :: Coffman.
+? Waiting on a condition uses `while` because | the condition may be false again on waking | it is faster | syntax | locks need it :: Mesa.
+!n A bounded buffer of 8 slots starts empty. What is the initial value of the semaphore *empty slots*? | 8 |  | 0 :: 8 − 0 = 8
+! Spinlocks are sensible when | the wait is very short on multicore | waits are long | there is one core | doing I/O :: No switch.
+! Threads that keep reacting to one another without progress are in | livelock | deadlock | a race | a monitor :: Corridor dance.
+@y3 Computer networks | How packets find their way and arrive whole.
+#
+^ I can explain layers.
+- **TCP/IP**: application, transport, network, link, physical (OSI 7). **Encapsulation**. **Packet vs. circuit** switching. **Delay** = processing + queue + transmission L/R + propagation d/s; throughput = bottleneck; loss.
+- **Apps**: HTTP/1.1, 2, 3 (QUIC), DNS (hierarchy, caching), SMTP, DHCP, CDN; sockets; client–server, P2P.
+- **Link**: Ethernet CSMA/CD, switches learn MACs, ARP; Wi-Fi CSMA/CA; CRC. VLAN.
+- End-to-end principle.
+> 1,500 B at 12 Mb/s => 12,000/12M = **1 ms**
+~ encapsulation = wrapping data with each layer's header
+~ propagation delay = travel time of a signal along the link
+?n A link is 2,000 km at 200,000 km/s. What is the propagation delay in ms? | 10 | ms | 0 :: 2000 ÷ 200000 × 1000 = 10
+? A switch forwards frames by | MAC address | IP address | port number | URL :: Layer 2.
+!n A path has links of 100, 20 and 50 Mb/s. What is the best throughput? | 20 | Mb/s | 0 :: 20 × 1 = 20
+! DNS turns names into | IP addresses | MACs | ports | keys :: A records.
+! Wi-Fi avoids rather than detects collisions since a station | cannot hear while sending | is too fast | has no MAC | uses fiber :: Hidden node.
+#
+^ I can explain TCP and IP.
+- **IP**: best effort; IPv4 32-bit, **CIDR**, NAT, TTL, fragments; IPv6 128. **UDP** vs. **TCP**: 3-way handshake, seq/ACK, retransmit (RTO, 3 dup ACKs), **flow** (rwnd), **congestion**: slow start, AIMD, CUBIC, BBR.
+- **Reliable**: stop-and-wait U = L/R/(RTT + L/R); sliding window; GBN, SR. BDP = R × RTT.
+- Fairness.
+- ICMP, ping, traceroute.
+> /26 => 64 addresses, **62** hosts
+~ congestion window = the sender's own limit on data in flight
+~ bandwidth–delay product = data that fits in the pipe
+?n Bandwidth 100 Mb/s and RTT 80 ms. How many MB fill the pipe? | 1 | MB | 0 :: 100 × 0.08 ÷ 8 = 1
+?n cwnd starts at 1 segment in slow start. What is it after 4 RTTs? | 16 |  | 0 :: 1 × 2 × 2 × 2 × 2 = 16
+! On three duplicate ACKs, TCP Reno | halves cwnd | sets it to 1 | doubles it | closes :: Mild loss.
+! Live video calls often use UDP because | late data are useless | it is encrypted | it is ordered | it retransmits :: Delay.
+!n How many addresses are in a /20 block? | 4096 |  | 0 :: 1024 × 4 = 4096
+#
+^ I can explain routing.
+- **Forwarding** (local, longest prefix) vs. **routing** (global). **Link state** (Dijkstra; OSPF), **distance vector** (Bellman–Ford; RIP; count to infinity, poison reverse). **BGP**: AS paths, policy, eBGP/iBGP; hijacks. **SDN**. Router: queues, AQM (RED, CoDel), bufferbloat. Multicast, anycast.
+- Hierarchy scales.
+- QoS.
+- D(x) = min{c + D(y)}.
+> Table: 10.0.0.0/8, 10.1.0.0/16; dest 10.1.2.3 => **/16**
+~ longest prefix match = choosing the most specific route
+~ autonomous system = a network under one administration
+?n Neighbors A (cost 2) and B (cost 5) report distances 7 and 3 to X. What is my best cost? | 8 |  | 0 :: 5 + 3 = 8
+? BGP chooses routes mainly by | policy | shortest delay | hop count only | bandwidth :: Business.
+! *Count to infinity* troubles | distance vector | link state | BGP path vector | static routes :: Bad news slow.
+! OSPF routers each hold | a full map of the area | only neighbors' tables | AS paths | MACs :: Flood.
+! Overlarge router buffers cause | long delay (bufferbloat) | less loss and no harm | errors | loops :: Queue.
+#
+^ I can explain network security.
+- **CIA**. **TLS 1.3**: certificate (CA), ECDHE, forward secrecy, AEAD. **IPsec/VPN**, SSH, DNSSEC, WPA3. **Threats**: sniffing, spoofing, **MITM**, DDoS (SYN flood, amplification), ARP poisoning. **Defense**: firewall (stateful), IDS/IPS, segmentation, **zero trust**, SYN cookies, patch.
+- Test only systems you may.
+- Email SPF, DKIM, DMARC.
+- Logs.
+> Padlock shown => encrypted to that **domain**, not proof it is honest
+~ forward secrecy = old sessions stay safe if a key leaks later
+~ certificate authority = a trusted signer of site identities
+? SYN cookies protect against | SYN floods | phishing | sniffing | ARP spoofing :: No state.
+? The certificate in TLS proves | the server's identity | the user's name | the page is true | speed :: CA.
+! Amplification attacks rely on | spoofed source addresses | strong passwords | TLS | NAT :: Reflect.
+! *Never trust, always verify* is | zero trust | NAT | DMZ only | WEP :: Inside too.
+! A stateful firewall tracks | connections | users' faces | viruses only | cables :: Replies allowed.
+@y3 Algorithms | Design it, prove it, and know its limits.
+#
+^ I can use divide and conquer.
+- Split, solve, combine; **Master**. Merge sort, quicksort (random pivot E n log n), **quickselect/median of medians** O(n), closest pair, **Karatsuba** n^{1.585}, **Strassen** n^{2.807}, **FFT** n log n. Inversions.
+- Correct by induction.
+- Lower bound n log n for comparison sorts; radix.
+- Randomized: Las Vegas/Monte Carlo.
+> T = 2T(n/2) + n => **n log n**
+~ recurrence = a cost formula in terms of smaller sizes
+~ inversion = a pair out of order
+? T(n) = 7T(n/2) + n² is | Θ(n^{2.81}) | Θ(n²) | Θ(n³) | Θ(n² log n) :: log₂7.
+?n How many inversions has 3, 1, 4, 2? | 3 |  | 0 :: 2 + 0 + 1 = 3
+! Polynomials of degree n multiply fastest with | FFT | Horner | binary search | merge sort :: n log n.
+! Finding the median in worst-case linear time uses | median of medians | full sorting | a heap of all | BFS :: Groups of 5.
+! T(n) = T(n/2) + 1 is | Θ(log n) | Θ(n) | Θ(1) | Θ(n log n) :: Binary search.
+#
+^ I can use dynamic programming.
+- **Optimal substructure + overlap**. Define state, recurrence, base, order, answer, recover. **LCS** O(mn), **edit distance**, **knapsack** O(nW) (pseudo-poly), LIS n log n, matrix chain n³, **Bellman–Ford, Floyd–Warshall**, weighted intervals, tree DP, bitmask TSP n²2ⁿ.
+- Top-down memo/bottom-up; save space.
+- States × transition.
+- Proof: cut-and-paste.
+> Coins {1, 3, 4}, make 6 => DP **2** (3 + 3), greedy 3
+~ memoization = storing answers to subproblems
+~ state = what must be known to continue
+?n What is the edit distance between *kitten* and *sitting*? | 3 |  | 0 :: 1 + 1 + 1 = 3
+?n Knapsack capacity 5; items (weight, value): (2, 3), (3, 4), (4, 5). What is the best value? | 7 |  | 0 :: 3 + 4 = 7
+! LCS of ABCBDAB and BDCABA has length | 4 | 3 | 5 | 6 :: BCBA.
+! 0/1 knapsack's O(nW) is not polynomial since W | is exponential in its number of bits | is small | is real | is n :: Pseudo.
+!n Matrices 10×30, 30×5, 5×60: what is the fewest scalar multiplications? | 4500 |  | 0 :: 10 × 30 × 5 + 10 × 5 × 60 = 4500
+#
+^ I can use greedy algorithms.
+- Works when **greedy choice** + substructure: prove by **exchange** or *stays ahead*. **Interval scheduling** (earliest finish), **Huffman**, **MST** (Kruskal, Prim: cut property), **Dijkstra** (nonneg.), fractional knapsack, minimize lateness (EDD). **Matroids**.
+- Union–find α(n). Caching: Belady.
+- Set cover greedy ln n.
+- Test counterexamples.
+> Intervals [1, 4], [3, 5], [0, 6], [5, 7] => pick [1, 4], [5, 7]: **2**
+~ exchange argument = turning any optimum into the greedy one step by step
+~ cut property = the lightest edge across a cut is in some MST
+? To fit most talks in a room choose next the one that | ends first | starts first | is shortest | conflicts least :: Room left.
+?n Frequencies 5, 2, 1, 1 give a Huffman code with what total length? | 15 |  | 0 :: 5 × 1 + 2 × 2 + 1 × 3 + 1 × 3 = 15
+! Greedy by value/weight is optimal for | fractional knapsack | 0/1 knapsack | TSP | LCS :: Split.
+! Dijkstra fails with | negative edges | cycles | many nodes | directed edges :: Finalized early.
+! An MST of n nodes has how many edges? | n − 1 | n | n² | log n :: Tree.
+#
+^ I can use graph algorithms.
+- **BFS/DFS** O(V + E): topological, **SCC** (Tarjan, Kosaraju), bridges, bipartite. **Shortest**: Dijkstra E log V, Bellman–Ford VE (negative cycle), DAG linear, Johnson, A*. **Max flow**: Ford–Fulkerson, Edmonds–Karp VE²; **max-flow min-cut**; bipartite matching, project selection.
+- Euler vs. Hamilton.
+- Model the problem as a graph.
+- Residual graph.
+> Assign workers to jobs => **bipartite matching** via flow
+~ residual graph = remaining capacity plus undo edges
+~ strongly connected = each reachable from each other
+? To detect arbitrage in currency rates look for | a negative cycle in −log rates | an MST | a bipartite graph | a bridge :: Bellman–Ford.
+?n Edges s→a 5, s→b 4, a→t 3, b→t 6, a→b 2. What is the max flow? | 9 |  | 0 :: 3 + 6 = 9
+! Max flow equals | the capacity of a min cut | the longest path | total capacity | V × E :: Theorem.
+! Which is easy? | An Euler circuit | A Hamiltonian cycle | TSP | Longest path :: Even degrees.
+! Shortest paths in a DAG take | O(V + E) | O(V³) | O(2ⁿ) | O(VE) :: Topological.
+#
+^ I can discuss NP-completeness.
+- **P, NP** (verify), co-NP, NP-hard/complete. **Cook–Levin** SAT. **Reduce** known hard A ≤_p B. **List**: 3-SAT, clique, independent set, vertex cover, Hamilton, TSP, subset sum, 3-coloring, partition.
+- **Cope**: approximate (vertex cover 2, metric TSP 1.5, PTAS), FPT, heuristics, ILP/SAT solvers, special cases.
+- P ≠ NP open.
+- 2-SAT, 2-coloring in P.
+> Independent set size k ⇔ vertex cover size n − k => **reduction**
+~ NP-complete = in NP and at least as hard as all of NP
+~ approximation ratio = worst case of algorithm over optimum
+? To show B is NP-hard you | reduce a known NP-hard problem to B | reduce B to it | solve B | test B :: Direction!
+?n A graph of 10 vertices has a largest independent set of 6. How large is its smallest vertex cover? | 4 |  | 0 :: 10 − 6 = 4
+! If one NP-complete problem is in P then | P = NP | P is empty | NP is finite | nothing :: All.
+! Which is in P? | 2-SAT | 3-SAT | Clique | Subset sum :: SCC.
+! Taking both ends of uncovered edges gives a vertex cover at most ___ times the best. | 2 | 1.5 | log n | n :: Matching.
+@y3 Artificial intelligence | Make machines search, reason and learn.
+#
+^ I can use search.
+- **State space**. **Uninformed**: BFS, DFS, IDDFS, UCS. **Informed**: greedy, **A***: f = g + h; **admissible** (never over), consistent. Local: hill climb, annealing, genetic. **CSP**: backtrack, MRV, LCV, forward check, AC-3. **Games**: **minimax**, **alpha–beta** (b^{m/2}), eval; expectimax; MCTS.
+- Heuristics from relaxed problems.
+- Complete, optimal, time, space.
+- AlphaGo.
+> 8-puzzle: Manhattan ≥ misplaced => **better** h
+~ admissible heuristic = one that never overestimates
+~ alpha–beta pruning = skipping branches that cannot matter
+? With h = 0, A* becomes | uniform-cost search | DFS | greedy | hill climbing :: f = g.
+?n b = 3 and depth 4: how many nodes are at the last level? | 81 |  | 0 :: 3 × 3 × 3 × 3 = 81
+! Simulated annealing accepts worse moves to | escape local optima | save time | prune | be exact :: Temperature.
+! In CSPs, MRV picks the variable with | fewest legal values | most values | lowest name | no constraints :: Fail first.
+! In a minimax tree MIN nodes give 3, 5, 2. MAX picks | 5 | 2 | 3 | 10 :: Best.
+#
+^ I can use knowledge and logic.
+- **Agents** (PEAS). **Propositional**: entailment, resolution, forward/backward chaining (Horn), DPLL. **FOL**: unification, Skolem. **Ontologies**, frames, description logic. **Planning**: STRIPS (precondition, add, delete), partial order, GraphPlan, heuristics. Frame problem. Expert systems (MYCIN); knowledge graphs.
+- Sound, complete.
+- Closed world.
+- Symbolic vs. subsymbolic.
+> KB: P → Q, P; add ¬Q => empty clause: **Q proved**
+~ unification = finding substitutions that make terms equal
+~ resolution = the rule (A ∨ B), (¬B ∨ C) ⊢ A ∨ C
+? Unify Knows(John, x) and Knows(y, Mary): | {y/John, x/Mary} | {x/John} | fails | {x/y} :: Match.
+? Forward chaining starts from | known facts | the goal | negation | random :: Data-driven.
+! Resolution proves a claim by | contradiction | example | induction | voting :: Refutation.
+! In STRIPS an action needs its ___ to be true. | preconditions | effects | delete list | goal :: Then change.
+! Knowing what does not change after an action is the | frame problem | halting problem | Turing test | horizon effect :: McCarthy–Hayes.
+#
+^ I can reason under uncertainty.
+- **Bayes nets**: DAG, CPTs; joint = ∏P(x_i|parents); **d-separation**: chain, fork, collider (explaining away). **Inference**: enumeration, variable elimination, sampling (rejection, likelihood weighting, Gibbs). **HMM**: filter, smooth, **Viterbi**; Kalman, particle. **Decisions**: utility, **MDP**: **Bellman** V = max_a Σ P(R + γV'); value/policy iteration; POMDP.
+- Naive Bayes.
+- VPI.
+- Discount γ.
+> Burglary ⟂ earthquake, but given alarm => **dependent**
+~ Markov blanket = parents, children and children's parents
+~ explaining away = one cause making another less likely
+?n Three yes/no variables in a chain A → B → C: how many independent numbers? | 5 |  | 0 :: 1 + 2 + 2 = 5
+?n Reward 1 each step forever, γ = 0.9. What is the value? | 10 |  | 0 :: 1 ÷ (1 − 0.9) = 10
+! The most likely hidden state sequence is found by | Viterbi | A* only | EM alone | alpha–beta :: DP.
+! In A → B ← C with B unseen, A and C are | independent | dependent | equal | hidden :: Collider.
+! Value iteration converges because the update is | a contraction | random | linear only | greedy :: γ < 1.
+#
+^ I can explain learning.
+- **Supervised** (tree: information gain; perceptron; logistic; NN; kNN; SVM), **unsupervised** (k-means, EM, PCA), **reinforcement**: TD, **Q-learning** Q ← Q + α[r + γ max Q' − Q], ε-greedy, DQN, policy gradient. **Bias–variance**, regularize, validation. Deep nets, transformers, LLMs.
+- **Ethics**: bias, privacy, transparency, misuse, jobs, alignment. Turing test; Chinese room.
+- No free lunch.
+- Data leak.
+> Split leaves both groups 50:50 as before => gain **0**
+~ information gain = drop in entropy from a split
+~ exploration = trying actions to learn about them
+?n Q = 2, α = 0.5, r = 1, γ = 0.9, max Q' = 10. What is the new Q? | 6 |  | 0 :: 2 + 0.5 × (1 + 0.9 × 10 − 2) = 6
+? A single perceptron cannot learn | XOR | AND | OR | NOT :: Not separable.
+! High training but low test accuracy: | overfitting | underfitting | exploration | convergence :: Variance.
+! k-means is ___ learning. | unsupervised | supervised | reinforcement | symbolic :: No labels.
+! An agent that never explores may | miss better actions | learn faster always | be optimal | crash :: Greedy.
+@y3 Programming languages | What programs mean, and why languages differ.
+#
+^ I can describe syntax.
+- **Lexical** (regex), **CFG/BNF**, parse tree → **AST**; **ambiguity** (dangling else), precedence, associativity; LL/LR. Concrete vs. abstract; sugar. **Scope**: static/dynamic; binding; shadowing; free variables. Blocks, declarations.
+- Homoiconic Lisp; macros, hygiene.
+- Grammar for a − b − c: left recursive.
+- Semantics separate.
+> E → E − T with 8 − 3 − 2 => (8 − 3) − 2 = **3**
+~ abstract syntax tree = program structure without punctuation
+~ static scope = names found by program text nesting
+?n Under a right-associative reading, what is 8 − 3 − 2? | 7 |  | 0 :: 8 − (3 − 2) = 7
+? Static scoping resolves a free variable where a function is | defined | called | last assigned | printed :: Lexical.
+! *a[i]* being `*(a+i)` in C is | syntactic sugar | a macro | ambiguity | a type :: Desugar.
+! Two parse trees for one string means the grammar is | ambiguous | regular | typed | empty :: Fix.
+! Hygienic macros avoid | accidental name capture | types | loops | recursion :: Fresh.
+#
+^ I can explain types.
+- **Static/dynamic, strong/weak**; inference (**Hindley–Milner**, unification). **Polymorphism**: parametric, subtype, ad hoc (overload, type classes). **Sum/product (ADTs)**, option vs. null. Variance: functions **contra** in argument, co in result. **Soundness**: progress + preservation. Gradual, dependent, linear (Rust ownership).
+- Judgment Γ ⊢ e : τ.
+- Generics: erasure/monomorph.
+- Types as documentation.
+> `fun f x = x` => **'a → 'a**
+~ type soundness = well-typed programs do not get stuck
+~ parametric polymorphism = one code working for any type
+? The type of map is | (a → b) → [a] → [b] | [a] → a | a → b | [a] → [a] :: Transform.
+?n A sum of Bool and Bool has how many values? | 4 |  | 0 :: 2 + 2 = 4
+! Function types are ___ in their argument type. | contravariant | covariant | invariant always | linear :: Accept more.
+! Option types prevent | null errors | loops | slow code | overflow :: Must check.
+! Rust's borrow checker prevents at compile time | data races and use after free | all bugs | infinite loops | logic errors :: Ownership.
+#
+^ I can program functionally.
+- **Pure**, referential transparency; immutable; **first-class** functions, **closures**, currying; **map/filter/fold**; recursion, **tail calls**; pattern match. **λ-calculus**: α, **β** (λx.e) v → e[v/x]; Church numerals; Y. **Lazy** vs. strict. **Monads**: sequence effects; functor.
+- Benefits: test, parallel.
+- Persistent structures.
+- Church–Rosser.
+> (λx. x x) y => **y y**
+~ closure = a function together with its captured variables
+~ currying = turning many arguments into a chain of one-argument functions
+?n What is foldr (−) 0 [5, 3, 1]? | 3 |  | 0 :: 5 − (3 − (1 − 0)) = 3
+?n What is foldl (−) 0 [5, 3, 1]? | -9 |  | 0 :: 0 − 5 − 3 − 1 = -9
+! `take 3 [1..]` works in Haskell due to | laziness | types | monads | mutation :: Infinite list.
+! A tail call can be run | without growing the stack | only once | in parallel | lazily only :: Reuse frame.
+! Church numeral 2 is | λf.λx. f (f x) | λf.λx. x | λx. x | λf. f f :: Apply twice.
+#
+^ I can give programs semantics.
+- **Operational**: small-step →, big-step ⇓. **Denotational**: meaning as math function; fixed points. **Axiomatic**: **Hoare** {P} C {Q}; loop **invariant**; weakest precondition. **Evaluation**: call by value/name/need/reference. Exceptions, continuations. Memory: GC (mark–sweep, copying, generational, refcount). Equivalence. Undefined behavior.
+- Partial vs. total correctness.
+- Concurrency models: actors, CSP.
+- Verified compilers: CompCert.
+> Fill in the end condition: {x = 3} x := x + 1 {?} => {**x = 4**}
+~ loop invariant = a fact true before and after every pass
+~ garbage collection = automatic freeing of unreachable memory
+? wp(x := x + 1, x > 5) is | x > 4 | x > 6 | x > 5 | x = 5 :: Substitute.
+? Reference counting alone cannot free | cycles | large objects | strings | arrays :: Counts stay.
+! Total correctness adds to partial | termination | speed | types | tests :: Variant.
+! Call by name may differ from call by value when an argument | loops or has effects but is unused | is a number | is typed | is short :: Never evaluated.
+! Generational GC relies on the fact that | most objects die young | all live long | memory is infinite | cycles are rare :: Nursery.
+@y3 Computer architecture | How hardware runs billions of instructions a second.
+#
+^ I can explain pipelines.
+- **IF ID EX MEM WB**. **Hazards**: structural, **data** (forward; load-use 1 stall), **control** (predict: 2-bit, tournament; BTB; speculate). CPI = 1 + stalls. **ISA**: RISC/CISC. **Superscalar, out-of-order**: Tomasulo, renaming (WAR, WAW), ROB. ILP limits.
+- Speedup ≤ stages.
+- Exceptions precise.
+- Spectre.
+> 20% branches, 10% mispredicted, penalty 15 => CPI **1.3**
+~ forwarding = passing results to a later instruction before write-back
+~ branch prediction = guessing a branch to keep the pipeline full
+?n Single cycle is 800 ps; a pipeline's slowest stage is 200 ps. What is the ideal speedup? | 4 |  | 0 :: 800 ÷ 200 = 4
+?n Loads are 25%, and 40% of them cause a 1-cycle stall. What is CPI? | 1.1 |  | 0 :: 1 + 0.25 × 0.4 = 1.1
+! Register renaming removes | false (name) dependences | true dependences | branches | cache misses :: WAR, WAW.
+! Which always needs a stall even with forwarding? | Load then immediate use | Add then use | Two adds | A store :: MEM late.
+! A reorder buffer lets instructions | commit in order | fetch faster | skip decode | use less power :: Precise.
+#
+^ I can explain caches.
+- **Address**: tag, index, offset. **Direct, set-associative, full**. **AMAT = hit + miss rate × penalty**; multilevel. **3 Cs**. Write-through/back; allocate; LRU. **Optimize**: larger blocks, associativity, prefetch, blocking, nonblocking, victim. **VIPT**. DRAM: banks, row buffer; HBM.
+- Inclusive/exclusive.
+- Loop interchange.
+- Memory wall.
+> L1 1 cyc, 5%; L2 10, 20%; mem 100 => 1 + .05(10 + 20) = **2.5**
+~ average memory access time = expected cycles per access
+~ write-back = updating memory only when a dirty block leaves
+?n A 64 KB direct-mapped cache has 64-byte lines. How many lines? | 1024 |  | 0 :: 65536 ÷ 64 = 1024
+?n Hit 2 cycles, miss rate 3%, penalty 100. What is AMAT? | 5 | cycles | 0 :: 2 + 0.03 × 100 = 5
+! Raising associativity mainly cuts | conflict misses | cold misses | hit time | block size :: Fewer clashes.
+! Larger blocks help | spatial locality | temporal only | writes only | tag size growth :: Neighbors.
+! A write-back cache needs a | dirty bit | TLB | second CPU | parity only :: Modified.
+#
+^ I can explain parallelism.
+- **Flynn**: SISD, **SIMD** (AVX, GPU SIMT), MIMD. **Amdahl** 1/((1 − p) + p/n); **Gustafson**. **Multicore**: **coherence** **MESI** snoop/directory; **false sharing**; **consistency**: SC, TSO, relaxed, fences. Atomic LL/SC. SMT. **Interconnect**. Roofline.
+- Task/data parallel; OpenMP, MPI, CUDA.
+- Dennard's end 2005.
+- Accelerators TPU.
+> p = 0.95, n = ∞ => max **20×**
+~ cache coherence = all cores seeing one value for each location
+~ false sharing = cores fighting over one line with different data
+?n p = 0.8 on 4 cores. What is the speedup? | 2.5 |  | 0 :: 1 ÷ (0.2 + 0.8 ÷ 4) = 2.5
+? In MESI, a line that is changed and only here is | Modified | Exclusive | Shared | Invalid :: Dirty.
+! A GPU shines at | the same work on much data | branchy serial code | I/O | small tasks :: SIMT.
+! Why did clock speeds level off about 2005? | Power density | No demand | Law | Cache size :: Dennard.
+! Relaxed memory models need ___ to order writes. | fences | more cores | caches | pages :: Barriers.
+#
+^ I can measure performance.
+- **T = IC × CPI × cycle**. MIPS misleads. **Speedup**; geometric mean (SPEC). **Power** ∝ CV²f; energy = P × t; perf/W. **Reliability**: MTTF, **availability** = MTTF/(MTTF + MTTR); ECC. Benchmarks, profiling. Cost, yield. Queue near 100%.
+- Make the common case fast.
+- Latency vs. bandwidth.
+- Simulators.
+> V −15%, f −15% => 0.85³ = **61%** power
+~ availability = the share of time a system works
+~ CPI = average clock cycles per instruction
+?n 2 billion instructions, CPI 1.5, 3 GHz. How many seconds? | 1 | s | 0 :: 2 × 1.5 ÷ 3 = 1
+?n MTTF is 999 h and MTTR 1 h. What is availability in percent? | 99.9 | % | 0 :: 999 ÷ 1000 × 100 = 99.9
+!n Machine A needs 10 s and B 15 s. A is how many times as fast? | 1.5 |  | 0 :: 15 ÷ 10 = 1.5
+! To average speedup ratios use the | geometric mean | arithmetic mean | maximum | mode :: Consistent.
+!n An enhancement speeds 40% of run time by 10 times. What is the total speedup? | 1.5625 |  | 0.001 :: 1 ÷ (0.6 + 0.04) = 1.5625
+@y3 Theory of computation | What can be computed at all, and at what cost?
+#
+^ I can use automata.
+- **DFA, NFA, regex** equal; subset construction; closure. **Pumping lemma**: |xy| ≤ p, |y| > 0, xy^{i}z ∈ L. **Myhill–Nerode**: classes = minimal states. Decidable: emptiness, equivalence.
+- Regular: finite memory.
+- To prove nonregular: pick s, all splits.
+- GNFA → regex.
+> 0ⁿ1ⁿ: s = 0^{p}1^{p}, y all 0s => pump: **unequal**
+~ distinguishable = strings that some ending separates
+~ closure = staying in the class under an operation
+?n The smallest DFA for strings whose third symbol from the end is 1 has how many states? | 8 |  | 0 :: 2 × 2 × 2 = 8
+? Which is regular? | Strings with no 11 | {ww} | {0ⁿ1ⁿ} | primes in unary :: Finite memory.
+! L is regular iff its Myhill–Nerode classes are | finite in number | infinite | one | countable only :: States.
+! In the pumping lemma the adversary chooses | the split xyz | the string s | i | L :: You pick s, i.
+! The complement of a regular language is | regular | context-free only | undecidable | finite :: Swap accept states.
+#
+^ I can use grammars.
+- **CFG**; derivations; ambiguity (inherent). **CNF** (n-length: 2n − 1 steps); **CYK** O(n³). **PDA** ≡ CFG; deterministic ⊂. **Pumping** uvxyz: aⁿbⁿcⁿ, ww not CF. Closed: ∪, concat, *; **not** ∩, complement; ∩ regular OK.
+- Emptiness decidable; ambiguity, equality not.
+- Hierarchy type 0–3.
+- Palindromes.
+> S → aSb ∣ ε => **aⁿbⁿ**
+~ pushdown automaton = a finite automaton with a stack
+~ Chomsky normal form = rules only A → BC or A → a
+?n In Chomsky normal form a string of length 7 needs how many steps? | 13 |  | 0 :: 2 × 7 − 1 = 13
+? Which is not context-free? | aⁿbⁿcⁿ | aⁿbⁿ | palindromes | balanced brackets :: Two counts.
+! Context-free languages are not closed under | intersection | union | concatenation | star :: aⁿbⁿc* ∩ a*bⁿcⁿ.
+! Whether a CFG is ambiguous is | undecidable | in P | regular | trivial :: No algorithm.
+! CYK runs in time about | n³ | n | 2ⁿ | log n :: DP.
+#
+^ I can use Turing machines.
+- **TM**: tape, head, δ(q, a) = (q', b, L/R). Accept, reject, loop. **Decidable vs. recognizable**. Variants equal: multitape (quadratic), nondeterministic, enumerators, RAM. **Universal**. **Church–Turing thesis**. Encodings ⟨M⟩; countably many TMs, uncountably many languages.
+- L decidable ⇔ L and co-L recognizable.
+- Busy beaver.
+- Lambda calculus.
+> Decide aⁿbⁿcⁿ => cross off one of each per **pass**
+~ decidable = some machine always halts with the right answer
+~ universal machine = one that runs any described machine
+? A multitape machine compared to one tape is | equally powerful, faster by at most a square | stronger | weaker | undecidable :: Simulate.
+? If L and its complement are both recognizable L is | decidable | undecidable | finite | regular :: Run in parallel.
+! Some languages have no TM because | languages outnumber machines | tapes end | states are few | time stops :: Cantor.
+! The Church–Turing thesis cannot be proved since | *algorithm* is informal | it is false | it is new | TMs are finite :: Claim.
+! A recognizer on a string outside L may | run forever | accept | reject only | crash :: Loop.
+#
+^ I can discuss undecidability and complexity.
+- **Halting** A_TM undecidable: diagonal D(⟨M⟩). **Reductions** ≤_m. **Rice**: any nontrivial property of the language. PCP, Hilbert's 10th, tiling. co-A_TM not recognizable.
+- **Complexity**: P ⊆ NP ⊆ PSPACE = NPSPACE (Savitch) ⊆ EXP; hierarchy theorem; TQBF, L, NL. BPP, IP = PSPACE.
+- Busy beaver uncomputable; Kolmogorov.
+- Practice: approximate, restrict.
+> *Does this program ever print 0?* => **undecidable**
+~ reduction = turning one problem into another
+~ Rice's theorem = no program can decide a nontrivial property of what programs compute
+? A perfect virus detector is impossible by | Rice's theorem | Moore's law | P vs NP | Savitch :: Behavior.
+? To show E_TM undecidable you | reduce the halting problem to it | reduce it to halting | run it | list it :: Direction.
+! PSPACE equals | NPSPACE | P | NP for sure | EXP :: Savitch.
+! Which is known to be strictly inside EXP? | P | PSPACE | NP | EXP itself :: Time hierarchy.
+! *M has 5 states* is | decidable | undecidable by Rice | unrecognizable | NP-hard :: About the code, not language.
+@y3 Heat transfer | Conduction, convection, radiation, and machines that use them.
+#
+^ I can analyze conduction.
+. Fast particles pass energy to slow neighbors: conduction. | {"params":{"temp":90,"space":50}}
+- **q'' = −k dT/dx**; **R**: L/kA; cylinder **ln(r₂/r₁)/2πLk**; convection 1/hA; contact. U. **Critical radius** k/h. **Heat equation**, generation: T_max = T_s + q̇L²/2k. **Fins**: η, m = √(hP/kA).
+- **Transient**: **Bi = hL_c/k < 0.1 lumped**: e^{−t/τ}, τ = ρVc/hA; Fo; semi-infinite √(αt). Numerical nodes.
+- 1-D series circuit.
+- k: Cu 400, steel 50, air 0.026.
+> k 0.04, L 0.1, ΔT 20 => **8 W/m²**
+~ Biot number = inner over outer thermal resistance
+~ thermal resistance = temperature drop per watt
+?n R values are 0.2, 0.5 and 0.3 K/W in series with ΔT 40 K. How much heat flows? | 40 | W | 0 :: 40 ÷ (0.2 + 0.5 + 0.3) = 40
+?n k = 0.05 W/m·K and h = 10 W/m²·K. What is the critical insulation radius in mm? | 5 | mm | 0 :: 0.05 ÷ 10 × 1000 = 5
+! Lumped analysis is fine when | Bi < 0.1 | Bi > 10 | Fo = 0 | k is small :: Uniform inside.
+! Fins should be used on the side with | low h (gas) | high h | no flow | vacuum only :: Largest resistance.
+!n ρVc/hA = 50 s. How long until the temperature gap falls to 37%? | 50 | s | 0 :: 50 × 1 = 50
+#
+^ I can analyze convection.
+. Moving fluid carries the heated particles off. | {"params":{"temp":70,"space":90}}
+- **q'' = h(T_s − T_∞)**; **Nu = hL/k**, Re, **Pr = ν/α**, Gr, Ra. **Plate** laminar 0.332Re^{½}Pr^{⅓}; turbulent 0.0296Re^{0.8}. **Pipe** laminar **3.66** (T_s), 4.36 (q''); **Dittus–Boelter** 0.023Re^{0.8}Pr^{0.4}. T_m, LMTD. **Natural** Ra^{¼}, ^{⅓}. Boiling: nucleate, CHF; condensation.
+- Reynolds analogy.
+- Film temperature.
+- Pick geometry, regime, correlation.
+> Turbulent pipe: velocity × 2 => h × 2^{0.8} = **1.74**
+~ Nusselt number = convection compared with conduction in the fluid
+~ Prandtl number = momentum over heat diffusion
+?n Nu = 3.66, k = 0.6, D = 0.01 m. What is h? | 219.6 | W/m²·K | 0 :: 3.66 × 0.6 ÷ 0.01 = 219.6
+? Liquid metals have Pr that is | very small | large | 1 | negative :: Heat spreads fast.
+!n Water at 0.5 kg/s (4,180 J/kg·K) warms 10 K. What heat in kW? | 20.9 | kW | 0 :: 0.5 × 4180 × 10 ÷ 1000 = 20.9
+! Past the critical heat flux in boiling, | a vapor film forms and the wall overheats | h rises | water freezes | nothing :: Burnout.
+! Natural convection is driven by | buoyancy | pumps | radiation | friction :: Density.
+#
+^ I can analyze radiation.
+. Hot matter glows: energy leaves even through empty space. | {"params":{"temp":150,"space":100}}
+- **E = εσT⁴**, σ = 5.67 × 10^{−8}; Planck, **Wien 2,898 μm·K**; α + ρ + τ = 1; **Kirchhoff** ε = α. **View factors**: reciprocity A₁F₁₂ = A₂F₂₁, summation. Net: small in large εσA(T₁⁴ − T₂⁴); plates σ(ΔT⁴)/(1/ε₁ + 1/ε₂ − 1); **shields**. h_r.
+- Selective surfaces; greenhouse.
+- Kelvin!
+- Gray, diffuse.
+> One shield with equal ε => heat **halved**
+~ view factor = share of radiation from one surface reaching another
+~ emissivity = radiation compared with a black body
+?n A sphere sits inside a large enclosure. What is F from sphere to enclosure? | 1 |  | 0 :: 1 − 0 = 1
+?n A₁ = 2, A₂ = 8 and F₁₂ = 1. What is F₂₁? | 0.25 |  | 0 :: 2 × 1 ÷ 8 = 0.25
+!n A surface goes from 300 K to 600 K. By what factor does emission rise? | 16 |  | 0 :: 2 × 2 × 2 × 2 = 16
+! A solar collector coating should have | high solar α, low infrared ε | low α, high ε | both high | both low :: Selective.
+!n At what wavelength in μm does a 1,449 K body peak? | 2 | μm | 0 :: 2898 ÷ 1449 = 2
+#
+^ I can size heat exchangers.
+. Two streams on either side of a wall trade energy. | {"params":{"temp":70,"space":70}}
+- **q = UA ΔT_lm**; ΔT_lm = (ΔT₁ − ΔT₂)/ln(ΔT₁/ΔT₂). **Counterflow** > parallel. **ε–NTU**: C_min, ε = q/q_max, NTU = UA/C_min; C_r = 0: 1 − e^{−NTU}. 1/UA sum + **fouling**. Types: shell-and-tube (F), plate, cross-flow.
+- Energy: ṁcΔT both sides.
+- LMTD to size; NTU to rate.
+- Pinch.
+> ΔT 40 and 20 => 20/ln 2 = **28.9 K**
+~ log mean temperature difference = the right average ΔT along an exchanger
+~ effectiveness = actual over maximum possible heat
+?n q = 60 kW, U = 500 W/m²·K, LMTD = 30 K. What area is needed? | 4 | m² | 0 :: 60000 ÷ (500 × 30) = 4
+?n C_min = 2 kW/K; hot in at 90°C, cold in at 20°C; ε = 0.5. What is q? | 70 | kW | 0 :: 0.5 × 2 × (90 − 20) = 70
+! Only in counterflow can | cold outlet exceed hot outlet | heat flow uphill | C be 0 | U be infinite :: Crossing.
+! Scale on tubes | lowers U | raises U | changes nothing | raises ε :: Fouling.
+!n Counterflow with ΔT = 25 K at both ends has what LMTD? | 25 | K | 0 :: 25 × 1 = 25
+@y3 Control systems | Make machines do what you ask, steadily.
+#
+^ I can model systems.
+. A straight line through an operating point stands in for the curve. | {"params":{"kind":1,"a":0.5,"x":1},"layers":{"tangent":true}}
+- **Open/closed loop**; plant, sensor, actuator. ODEs: mass–spring, RC, **DC motor**, tanks; analogies. **Linearize**. **State space** ẋ = Ax + Bu, y = Cx + Du. **First order** K/(τs + 1); **second** ω_n²/(s² + 2ζω_n s + ω_n²).
+- Disturbance, noise; saturation.
+- Identify from step.
+- Dead time.
+> Step to 63% in 2 s => **τ = 2 s**
+~ plant = the system being controlled
+~ feedback = using the output to adjust the input
+? Which is closed-loop? | A thermostat heater | A toaster timer | A washing machine on time | A fixed sprinkler :: Senses.
+?n A first-order system has gain 5 and gets a step of 2. What final value? | 10 |  | 0 :: 5 × 2 = 10
+!n With τ = 3 s about how long to settle within 2% (4τ)? | 12 | s | 0 :: 4 × 3 = 12
+! State variables of a mass–spring are | position and velocity | force and mass | k and m | time only :: Energy stores.
+! Linearizing works best | near the operating point | far away | for all inputs | never :: Small signals.
+#
+^ I can use transfer functions.
+. Exponentials are the building blocks of every response. | {"params":{"kind":3}}
+- **G = Y/U**, zero initial. **Blocks**: series product, parallel sum, **feedback G/(1 + GH)**; Mason. **Poles** → modes; zeros. **Specs**: OS = e^{−πζ/√(1−ζ²)}; t_s ≈ 4/ζω_n; t_p = π/ω_d. **Steady-state error**: type 0, 1, 2: K_p, K_v; 1/(1 + K_p), 1/K_v. Final value theorem.
+- Sensitivity 1/(1 + GH).
+- Dominant poles.
+- RHP zero: undershoot.
+> G = 10/(s + 1), H = 1 => **10/(s + 11)**
+~ pole = a root of the denominator
+~ system type = number of integrators in the loop
+?n Unity feedback with K_p = 9. What is the step steady-state error? | 0.1 |  | 0 :: 1 ÷ (1 + 9) = 0.1
+?n Poles at −2 ± j3. What is the 2% settling time (4/σ)? | 2 | s | 0 :: 4 ÷ 2 = 2
+! ζ smaller gives overshoot that is | larger | smaller | zero | fixed :: Ring.
+! An integrator in the loop makes step error | zero | infinite | 1 | 1/K :: Type 1.
+!n G = 20/(s² + 4s + 25): what is ω_n? | 5 | rad/s | 0 :: 25 ÷ 5 = 5
+#
+^ I can judge stability.
+. A growing exponential is a pole on the right. | {"params":{"kind":3},"layers":{"tangent":true}}
+- **BIBO** ⇔ all poles in LHP. **Routh–Hurwitz**: sign changes = RHP poles. **Root locus**: from poles to zeros as K grows; asymptotes. **Bode**: gain margin, **phase margin** (≥ 45°, ζ ≈ PM/100); **Nyquist** Z = N + P. Delay subtracts phase ωT.
+- Lead adds phase; lag cuts error.
+- Bandwidth ~ speed.
+- Waterbed.
+> For which K is s³ + 2s² + 3s + K stable? => Routh needs 2 · 3 > K > 0, so **0 < K < 6**
+~ phase margin = extra lag allowed before instability
+~ root locus = paths of closed-loop poles as gain changes
+?n For s³ + 4s² + 5s + K, below what K is it stable? | 20 |  | 0 :: 4 × 5 = 20
+?n Phase at gain crossover is −135°. What is the phase margin? | 45 | ° | 0 :: 180 − 135 = 45
+! Poles −1, −2 ± j, +0.1 make the system | unstable | stable | marginal | faster :: RHP.
+! Time delay in a loop | reduces phase margin | adds margin | changes nothing | raises gain :: Lag.
+! A lead compensator mainly | improves transient and margin | removes error | slows | adds delay :: Phase.
+#
+^ I can tune PID control.
+. Think of P, I and D as value, area and slope of the error. | {"params":{"kind":1,"a":0.5,"k":1,"x":2},"layers":{"tangent":true,"area":true}}
+- **u = K_p e + K_i∫e + K_d ė**. **P** speed, offset; **I** removes offset, overshoot; **D** damping, noise. **Tune**: Ziegler–Nichols (0.6K_u, T_u/2, T_u/8), IMC, manual. **Windup** → clamp; filter D; derivative on measurement. Cascade, feedforward.
+- Digital: sample 10–30× bandwidth; discrete PID.
+- State feedback, LQR, Kalman, MPC.
+- Check actuator limits.
+> Steady offset remains => add **I**
+~ integral windup = the I term growing while the actuator is stuck
+~ feedforward = acting on a measured disturbance before error appears
+?n K_u = 10. What is the Ziegler–Nichols PID gain K_p? | 6 |  | 0 :: 0.6 × 10 = 6
+? The response oscillates too much after adding I. Try | more D or less I | more I | a delay | no sensor :: Damp.
+! Noisy sensors make trouble mostly for the | D term | I term | P term | setpoint :: Differentiates.
+!n P-only: G(0) = 2, K_p = 4.5. What is the step error fraction? | 0.1 |  | 0 :: 1 ÷ (1 + 2 × 4.5) = 0.1
+! LQR chooses gains by | minimizing a weighted cost of state and input | trial | noise | Routh :: Optimal.
+@y3 Signals and systems | Every signal is a sum of simpler ones.
+#
+^ I can use convolution.
+. Add an echo: shift, scale and sum. | {"params":{"amp":0.35,"amp2":0.2,"phase":60},"layers":{"rope":true,"second":true}}
+- **Signals**: CT/DT, periodic, even/odd, energy/power; u, δ (sifting). **Systems**: linear, time-invariant, causal, stable, memory. **LTI**: y = x * h = ∫x(τ)h(t − τ)dτ. DT sum; lengths N + M − 1. Series h₁*h₂.
+- Causal: h = 0, t < 0. Stable: ∫|h| < ∞.
+- Step response = ∫h.
+- Flip, slide, multiply, add.
+> [1, 2] * [1, 1, 1] => **[1, 3, 3, 2]**
+~ impulse response = output for an input δ
+~ time-invariant = delaying the input just delays the output
+?n Sequences of lengths 5 and 4 convolve to what length? | 8 |  | 0 :: 5 + 4 − 1 = 8
+? y(t) = t·x(t) is | linear but time-varying | nonlinear | LTI | not linear :: t factor.
+! x(t) * δ(t − 3) = | x(t − 3) | x(3) | 3x(t) | δ(t) :: Shift.
+! h(t) = e^{2t}u(t) is | causal but unstable | stable | noncausal | memoryless :: Grows.
+!n For [2, 1] * [3, 4], what is the middle value? | 11 |  | 0 :: 2 × 4 + 1 × 3 = 11
+#
+^ I can use Fourier analysis.
+. One spike in frequency is one endless wave in time. | {"params":{"amp":0.4,"freq":2},"layers":{"rope":true}}
+- **Series** c_k = (1/T)∫xe^{−jkω₀t}; **CTFT**: rect ↔ **sinc**; δ ↔ 1; cos ↔ two δ. **Properties**: shift ↔ phase, **modulation**, convolution ↔ product, derivative jω, scaling, Parseval, duality. **H(jω)**: filters; ideal LP noncausal. **DTFT** 2π periodic; **DFT/FFT** N log N, leakage, window.
+- AM radio.
+- Phase matters.
+- Distortionless: flat, linear phase.
+> x(2t) => ½X(jω/2): **wider** spectrum
+~ frequency response = gain and phase for each sinusoid
+~ spectral leakage = spread caused by cutting a signal's length
+?n 1,000 samples at 8,000 Hz: what is the DFT bin spacing? | 8 | Hz | 0 :: 8000 ÷ 1000 = 8
+? Multiplying by cos ω_c t moves the spectrum | to ±ω_c | to 0 | nowhere | to 2ω only :: Modulation.
+! An LTI system fed cos 5t outputs | a cosine at 5 | cos 10t | noise | a constant :: Eigenfunction.
+!n If H(j5) has magnitude 0.5 and the input amplitude is 6, what is the output amplitude? | 3 |  | 0 :: 0.5 × 6 = 3
+! A short pulse in time is, in frequency, | broad | narrow | a single line | zero :: Trade-off.
+#
+^ I can use Laplace and z-transforms.
+. A decaying wave has a pole left of the axis. | {"params":{"amp":0.4},"layers":{"rope":true}}
+- **X(s)**, s = σ + jω; **ROC**. Right-sided: right of the rightmost pole. Stable ⇔ ROC includes jω. ODE → H(s). Initial/final value. **z**: aⁿu[n] ↔ 1/(1 − az⁻¹), |z| > |a|; delay z⁻¹; stable: poles **inside unit circle**. FIR/IIR; bilinear.
+- Inverse by partial fractions.
+- Pole–zero → response.
+- z = e^{sT}.
+> y[n] = 0.5y[n − 1] + x[n] => H = **1/(1 − 0.5z⁻¹)**
+~ region of convergence = the s or z values where the transform exists
+~ IIR filter = one whose impulse response never ends
+?n For that filter, what is the DC gain H(1)? | 2 |  | 0 :: 1 ÷ (1 − 0.5) = 2
+? A discrete pole at z = 1.2 (causal) means | unstable | stable | FIR | no response :: Outside.
+! FIR filters are always | stable | faster | IIR | noncausal :: Zeros only.
+!n X(s) = 6/(s(s + 3)). What is the final value of x(t)? | 2 |  | 0 :: 6 ÷ 3 = 2
+! s = jω turns the Laplace transform into the | Fourier transform | z-transform | DFT | derivative :: If in ROC.
+#
+^ I can explain sampling.
+. Sample too slowly and a fast wave looks like a slow one. | {"params":{"freq":3,"length":0.6},"layers":{"rope":true,"marks":true}}
+- **Nyquist**: f_s > 2B. Sampled spectrum repeats every f_s; **aliasing**: |f − kf_s|. **Antialias** LPF; reconstruct sinc, ZOH. **Quantize**: SNR ≈ **6.02N + 1.76 dB**; dither. Decimate (filter first), interpolate. Oversample, ΔΣ.
+- CD 44.1 kHz.
+- Wagon wheel.
+- Bandpass sampling.
+> 7 kHz sampled at 10 kHz => **3 kHz** alias
+~ aliasing = a high frequency posing as a low one
+~ quantization = rounding samples to fixed levels
+?n Voice to 4 kHz needs at least what sample rate in kHz? | 8 | kHz | 0 :: 2 × 4 = 8
+?n A 900 Hz tone is sampled at 1,000 Hz. What frequency appears? | 100 | Hz | 0 :: 1000 − 900 = 100
+!n Each added bit improves SNR by about how many dB? | 6.02 | dB | 0.05 :: 7.78 − 1.76 = 6.02
+! The antialias filter must come | before the sampler | after it | in software only | never :: Too late.
+!n Stereo 16-bit at 44,100 Hz gives how many bits per second? | 1411200 | bit/s | 0 :: 44100 × 16 × 2 = 1411200
+@y3 Structural analysis | Trace every load to the ground.
+#
+^ I can analyze determinate structures.
+- **Stability, determinacy**: truss m + r = 2j. **Loads**: dead, live, wind, snow, seismic; tributary area; combos 1.2D + 1.6L. **Truss** joints/sections, zero-force. **Beams/frames**: V, M; dV/dx = −w, dM/dx = V. **Cables**: H = wL²/8h; **three-hinged arch**.
+- Sketch deflected shape.
+- Superposition.
+- Counterflexure where M = 0.
+> Cable w 10 kN/m, L 40, sag 5 => H **400 kN**
+~ tributary area = the floor area a member carries
+~ statically determinate = solvable by equilibrium alone
+?n A truss has 7 joints and 3 reactions. How many bars make it determinate? | 11 |  | 0 :: 2 × 7 − 3 = 11
+?n A beam carries floor strips 3 m wide with 4 kN/m². What line load? | 12 | kN/m | 0 :: 3 × 4 = 12
+!n Design load for D = 10, L = 5 by 1.2D + 1.6L? | 20 | kN | 0 :: 1.2 × 10 + 1.6 × 5 = 20
+! A parabolic arch under uniform load has bending moment | near zero | maximum | negative | infinite :: Pure compression.
+! In a rectangle of pinned bars without a diagonal, the frame is | unstable | determinate | rigid | redundant :: Racks.
+#
+^ I can use influence lines.
+- Response at one point as a **unit load moves**. **Müller-Breslau**: remove the restraint, give unit displacement. Reaction at A: 1 → 0; shear jump 1; moment peak ab/L. **Use**: ΣP·y; w × area. **Max**: place at peak, wheel trains. Trusses, floor girders.
+- Moment diagram ≠ influence line.
+- Determinate: straight lines.
+- Absolute max moment near midspan.
+> A 10 m beam, section 4 m from the left. Peak of the moment influence line? => ab/L = 4·6/10 = **2.4 m**
+~ influence line = a graph of one response against load position
+~ Müller-Breslau principle = the influence line is the deflected shape after a release
+?n Simple beam of 8 m: what is the midspan moment influence value there? | 2 | m | 0 :: 4 × 4 ÷ 8 = 2
+?n With that, what moment does a 50 kN wheel at midspan cause? | 100 | kN·m | 0 :: 50 × 2 = 100
+!n Uniform live load 6 kN/m on the whole beam gives what midspan moment? | 48 | kN·m | 0 :: 6 × 0.5 × 8 × 2 = 48
+! For greatest shear at a section, load | only one side of it | everywhere | nowhere | the supports :: Same sign.
+! Influence lines matter most for | bridges with moving loads | statues | dead load only | cables :: Vehicles.
+#
+^ I can calculate deflections.
+- **Double integration**, **moment–area** (θ = area of M/EI; t), **conjugate beam**, **virtual work**: Δ = ΣnNL/AE; ∫mM/EI dx. **Castigliano** ∂U/∂P. Maxwell reciprocal. Settlement, temperature, fabrication: Σnδ.
+- **Table**: PL³/48EI, 5wL⁴/384EI, PL³/3EI, wL⁴/8EI. **Limits** L/360.
+- Units consistent.
+- Camber.
+> Truss joint: n 0.5, N 20 kN, L 4 m, AE 40,000 kN => **1 mm** for that bar
+~ virtual work = finding displacement using an imagined unit load
+~ camber = upward curve built in to offset sag
+?n The live deflection limit L/360 for a 7,200 mm span is what? | 20 | mm | 0 :: 7200 ÷ 360 = 20
+?n A bar with n = −1, N = −60 kN, L = 3 m, AE = 90,000 kN adds how many mm? | 2 | mm | 0 :: 60 × 3 ÷ 90000 × 1000 = 2
+! Maxwell: deflection at B from a load at A equals | deflection at A from the same load at B | zero | twice | the slope :: Reciprocal.
+!n Doubling a beam's depth cuts its deflection to what fraction? | 0.125 |  | 0 :: 1 ÷ 8 = 0.125
+! The slope change between two points equals | the area under M/EI | shear area | load | EI :: First theorem.
+#
+^ I can analyze indeterminate structures.
+- **Force method**: redundant, compatibility Δ₀ + fX = 0. **Displacement**: **slope–deflection**, **moment distribution** (K = 4EI/L, 3EI/L; DF; CO ½; FEM wL²/12, PL/8), **stiffness matrix** KD = F: bar AE/L, assemble. Three-moment. Approx: portal, cantilever.
+- Pros: stiffer, redundant; cons: settlement, temperature stresses.
+- Propped cantilever: R = 3wL/8.
+- Software: check equilibrium.
+> A beam fixed at both ends carries w. Where is the moment largest? => At the ends, **wL²/12**; midspan has only wL²/24
+~ redundant = an extra support or member force
+~ carry-over factor = the share of moment passed to the far end
+?n A propped cantilever carries 8 kN/m on 6 m. What is the prop force? | 18 | kN | 0 :: 3 × 8 × 6 ÷ 8 = 18
+?n Two equal-EI members of 4 m and 6 m meet, far ends fixed. What is the distribution factor of the 4 m one? | 0.6 |  | 0 :: 6 ÷ (6 + 4) = 0.6
+!n A fixed-ended beam with P = 40 kN at midspan of 5 m: what are the end moments? | 25 | kN·m | 0 :: 40 × 5 ÷ 8 = 25
+! Support settlement causes stress in | indeterminate structures only | determinate ones | none | cables only :: Extra restraint.
+! In the stiffness method unknowns are | displacements | forces | loads | areas :: KD = F.
+@y3 Machine design | Parts that last: strong, stiff and safe.
+#
+^ I can use failure theories.
+- **Ductile**: **von Mises** σ' = √(σ² + 3τ²), Tresca (conservative; S_sy = 0.5 vs. 0.577S_y). **Brittle**: max normal, Mohr–Coulomb. **n = S/σ**. **Stress concentration** K_t: brittle always, ductile static local yield. **Fracture** K_I = βσ√(πa) < K_IC.
+- Choose n: uncertainty, risk, cost.
+- Reliability; tolerance.
+- Hardness ~ S_ut ≈ 3.45 HB MPa.
+> σ 80, τ 35 => √(6400 + 3675) = **100 MPa**
+~ von Mises stress = one number standing for a mixed stress state
+~ factor of safety = strength over stress
+?n S_y = 350 MPa and σ' = 140 MPa. What is n? | 2.5 |  | 0 :: 350 ÷ 140 = 2.5
+? For cast iron use | Mohr–Coulomb | von Mises | Tresca | none :: Brittle.
+!n A plate with a hole has K_t = 2.5 and nominal 60 MPa. What is the peak stress? | 150 | MPa | 0 :: 2.5 × 60 = 150
+! Tresca compared with von Mises is | more conservative | less safe | equal always | for brittle :: Hexagon inside.
+! A crack twice as long lowers allowed stress by a factor of | √2 | 2 | 4 | 1 :: 1/√a.
+#
+^ I can design for fatigue.
+- **S–N**; **endurance** S_e' ≈ 0.5S_ut (steel ≤ 700); aluminum none. **Marin** S_e = k_a k_b k_c k_d k_e S_e'. K_f = 1 + q(K_t − 1). σ_a, σ_m: **Goodman** σ_a/S_e + σ_m/S_ut = 1/n; Gerber, Soderberg. **Miner** Σn/N = 1. Low cycle; Paris law.
+- 90% of failures are fatigue.
+- **Improve**: polish, radius, shot peen.
+- Beach marks.
+> S_ut 600 => S_e' **300 MPa**
+~ endurance limit = the stress below which steel never fails by fatigue
+~ mean stress = the average of maximum and minimum
+?n Stress cycles from 20 to 180 MPa. What is the alternating stress? | 80 | MPa | 0 :: (180 − 20) ÷ 2 = 80
+?n σ_a = 60, σ_m = 90, S_e = 200, S_ut = 450. What is Goodman's n? | 2 |  | 0 :: 1 ÷ (60 ÷ 200 + 90 ÷ 450) = 2
+!n A part uses 20,000 of 50,000 cycles at one stress. What share of 10,000-cycle life at a higher stress is left? | 0.6 |  | 0 :: 1 − 20000 ÷ 50000 = 0.6
+! Shot peening helps by leaving the surface in | compression | tension | shear | heat :: Closes cracks.
+! Fatigue cracks usually start at | the surface near notches | the center | cold spots | thick parts :: Stress raisers.
+#
+^ I can design shafts and joints.
+- **Shafts**: M, T diagrams; **DE–Goodman** d; stiffness, **critical speed**; keys, shoulders. **Bearings**: L₁₀ = (C/P)³ × 10⁶ rev (balls), 10/3 roller; journal. **Bolts**: preload, stiffness C; **welds** 0.707h; springs k = d⁴G/8D³N. Clutches, brakes, belts T₁/T₂ = e^{μθ}.
+- Preload cuts bolt fatigue.
+- Fits: clearance, press.
+- Standard sizes.
+> Ball bearing load × 2 => life ÷ **8**
+~ L₁₀ life = the life 90% of bearings reach
+~ preload = tension put in a bolt when tightened
+?n C = 30 kN and P = 6 kN for a ball bearing. What is L₁₀ in million revolutions? | 125 |  | 0 :: 5 × 5 × 5 = 125
+?n A shaft carries 12 kW at 1,200 rpm (125.66 rad/s). What torque? | 95.5 | N·m | 0.1 :: 12000 ÷ 125.66 = 95.496
+! Shafts should run well away from the | critical speed | rated torque | room temperature | key size :: Whirl.
+!n A fillet weld with 10 mm leg has what throat? | 7.07 | mm | 0 :: 0.707 × 10 = 7.07
+! A high bolt preload in a joint | reduces the load swing the bolt feels | weakens it | loosens | adds weight :: Fatigue.
+#
+^ I can design gears.
+- **Involute**, 20° pressure angle, **module** m = d/N; p = πm; contact ratio > 1.2; undercut. **Ratio** = N₂/N₁; trains; planetary. **Forces** W_t = 2T/d; W_r = W_t tan φ; helical axial. **Lewis** σ = W_t/(F m Y); AGMA; **pitting** (Hertz). Worm: high ratio, low η.
+- Idler reverses only.
+- Harden; lubricate.
+- Design flow: ratio → teeth → face → check.
+> N 20, m 3 => d **60 mm**
+~ module = pitch diameter per tooth
+~ pitting = surface fatigue from repeated contact
+?n A 20-tooth pinion at 1,800 rpm drives 60 teeth. What is the output speed? | 600 | rpm | 0 :: 1800 × 20 ÷ 60 = 600
+?n Two gears with module 4 and 18 and 42 teeth: what is the center distance? | 120 | mm | 0 :: 4 × (18 + 42) ÷ 2 = 120
+!n T = 30 N·m on a pinion of diameter 0.06 m. What is W_t? | 1000 | N | 0 :: 2 × 30 ÷ 0.06 = 1000
+! Helical gears compared to spur are | quieter but with axial thrust | noisier | only for 90° | without sliding :: Gradual contact.
+! An idler gear between two others changes | direction only | the ratio | torque ratio | module :: Cancels.
+@y3 Chemical reaction engineering | Choose the reactor, size it, run it safely.
+#
+^ I can write mole balances.
+- **In − out + generation = accumulation**. **Batch** dN_A/dt = r_AV; **CSTR** V = F_{A0}X/(−r_A); **PFR** dF_A/dV = r_A; V = F_{A0}∫dX/(−r_A); **PBR** W. **τ = V/v₀**. **Levenspiel plot**: CSTR rectangle, PFR area. Series.
+- X = conversion. Stoichiometric table; **ε = y_{A0}δ**.
+- CSTR contents = exit.
+- Space velocity.
+> −r_A falls with X => **PFR smaller**
+~ conversion = the share of reactant used
+~ space time = reactor volume over inlet flow
+?n F_A0 = 10 mol/s, X = 0.8, −r_A = 0.4 mol/L·s at exit. What CSTR volume? | 20 | L | 0 :: 10 × 0.8 ÷ 0.4 = 20
+?n V = 100 L and v₀ = 5 L/min. What is τ? | 20 | min | 0 :: 100 ÷ 5 = 20
+! Many small CSTRs in series behave like | a PFR | one CSTR | a batch with no reaction | a mixer :: Limit.
+! When the rate rises with conversion (autocatalytic), start with | a CSTR | a PFR | no reactor | a pump :: Fast at start.
+!n A → 2B, pure A gas. What is ε? | 1 |  | 0 :: 2 − 1 = 1
+#
+^ I can use rate laws.
+- −r_A = kC_A^{α}C_B^{β}; **k = Ae^{−E/RT}**; reversible K. **Integrated**: first ln(1/(1 − X)) = kt; second X/(1 − X) = kC₀t. **Data**: integral, differential, half-lives, initial rates. **Mechanisms**: PSSH, RLS; **Michaelis–Menten**; chain. 
+- Units of k reveal order.
+- E from ln k vs. 1/T.
+- Elementary?
+> First order k 0.1/min, X 0.9 => ln 10/0.1 = **23 min**
+~ pseudo-steady state = treating a reactive intermediate's net rate as zero
+~ rate-limiting step = the slow step setting the pace
+?n First order, k = 0.5/min in a CSTR with τ = 6 min. What is X? | 0.75 |  | 0 :: 0.5 × 6 ÷ (1 + 0.5 × 6) = 0.75
+?n Tripling C_A makes the rate 9 times larger. What is the order? | 2 |  | 0 :: 18 ÷ 9 = 2
+! k in L/mol·s means overall order | 2 | 1 | 0 | 3 :: Units.
+!n Second order with kC₀ = 0.1/min in batch. How long for X = 0.5? | 10 | min | 0 :: 0.5 ÷ 0.5 ÷ 0.1 = 10
+! At high substrate an enzyme reaction is ___ order in substrate. | zero | first | second | negative :: Saturated.
+#
+^ I can design reactors.
+- **Isothermal** algorithm: balance, rate, stoichiometry, combine; **pressure drop** (Ergun). **Multiple**: selectivity S = r_D/r_U: C high for higher order → PFR; low → CSTR/semi-batch; series: optimum τ. **Nonisothermal**: energy balance: adiabatic T = T₀ + (−ΔH)X/ΣΘC_p; interstage cooling; **multiple steady states**; **runaway**.
+- Exothermic reversible: optimum T falls with X.
+- RTD: E(t), channeling.
+- Safety: T2 Labs, Bhopal.
+> r_D = k₁C_A, r_U = k₂C_A² => keep C_A **low**: CSTR
+~ selectivity = desired product made per undesired
+~ thermal runaway = heat made faster than removed
+?n Adiabatic rise at full conversion is 200 K, T₀ = 350 K. What is T at X = 0.6? | 470 | K | 0 :: 350 + 0.6 × 200 = 470
+? To make B in A → B → C you should | stop at the best time | wait longest | use a huge CSTR | cool to 0 :: Intermediate.
+! If the desired reaction has higher activation energy, use | high temperature | low temperature | no catalyst | vacuum :: Gains more.
+!n 8 mol D and 2 mol U are made. What is the overall selectivity? | 4 |  | 0 :: 8 ÷ 2 = 4
+! Residence time tracing finding tracer far too early shows | channeling | good mixing | slow reaction | no flow :: Bypass.
+#
+^ I can explain catalysis.
+- Lowers E, not K. **Steps**: external diffusion, pore, **adsorb** (Langmuir θ = KP/(1 + KP)), react, desorb. **LHHW**, Eley–Rideal. **Effectiveness** η = tanh φ/φ; **Thiele** φ = L√(k/D_e); Weisz–Prater. **Deactivate**: sinter, coke, poison. BET area. Zeolites, three-way converter, Haber.
+- Volcano (Sabatier).
+- Apparent E halves in pore limit.
+- TOF.
+> KP = 1 => θ = **½**
+~ Thiele modulus = reaction speed compared with pore diffusion
+~ coking = carbon covering catalyst sites
+?n K = 3/atm and P = 1 atm. What fraction of sites is covered? | 0.75 |  | 0 :: 3 ÷ (1 + 3) = 0.75
+? A large Thiele modulus means the pellet's center is | starved of reactant | hottest always | fully used | empty of catalyst :: Diffusion limit.
+! To reduce pore limits use | smaller pellets | larger pellets | more heat | less flow :: Shorter L.
+! Sulfur in fuel harms catalytic converters by | poisoning | cooling | cleaning | sintering only :: Binds.
+! The best catalyst binds reactants | neither too weakly nor too strongly | as strongly as possible | not at all | forever :: Sabatier.
+@y3 Digital systems | From gates to a working processor on a chip.
+#
+^ I can design combinational logic.
+- **SOP/POS, K-map** (don't-cares), Quine–McCluskey; hazards. **Blocks**: mux (any function), decoder, encoder, comparator, **adders**: ripple O(n), **carry-lookahead** g = ab, p = a⊕b; multiplier; ALU; barrel shifter. CMOS: NAND = 4 transistors; delay, fan-out, power.
+- 2's complement subtract: invert + 1.
+- LUTs in FPGA.
+- Critical path.
+> f = Σm(0, 1, 2, 3) of 3 variables => **A'**
+~ don't care = an input combination whose output does not matter
+~ hazard = a brief wrong output during a change
+?n How many select lines has a 16-to-1 multiplexer? | 4 |  | 0 :: 2 + 2 = 4
+?n Each full adder has a 2 ns carry delay. What is the delay for 32 ripple bits? | 64 | ns | 0 :: 32 × 2 = 64
+! Carry generate is | a AND b | a XOR b | a OR b | NOT a :: Both 1.
+! Any function of n inputs fits a ___-to-1 mux. | 2ⁿ | n | n² | 2n :: Truth table.
+!n How many transistors has a CMOS 3-input NAND? | 6 |  | 0 :: 3 × 2 = 6
+#
+^ I can design sequential logic.
+- **Latch vs. flip-flop**; **T_clk ≥ t_cq + t_logic + t_setup**; **hold**: t_cq + t_min ≥ t_hold. Skew. **Counters**, shift registers, LFSR; register files. **Synchronizer**, metastability MTBF; async reset release. Memory: SRAM 6T, DRAM 1T1C, flash. Pipeline.
+- Synchronous design rule: one clock.
+- Clock gating.
+- Handshake CDC.
+> t_cq 1, logic 7, setup 2 ns => f_max **100 MHz**
+~ clock skew = the clock's different arrival times
+~ metastability = a flip-flop stuck between 0 and 1 for a while
+?n t_cq = 0.5, logic 3, setup 0.5 ns. What is the top clock rate in MHz? | 250 | MHz | 0 :: 1000 ÷ (0.5 + 3 + 0.5) = 250
+? A hold violation is fixed by | adding delay to the short path | a slower clock | a faster gate | more setup :: Independent of T.
+!n A maximal 4-bit LFSR cycles through how many states? | 15 |  | 0 :: 16 − 1 = 15
+! Signals from another clock domain pass first through | a two-flop synchronizer | an adder | a latch only | DRAM :: Settle.
+! DRAM must be refreshed as its | capacitors leak | gates switch | clock stops | flash wears :: Charge.
+#
+^ I can design state machines.
+- **Moore** (state) vs. **Mealy** (state + input; earlier). Steps: diagram → table → encode (binary, **one-hot**, Gray) → next-state logic → verify unused states. **Datapath + controller** (FSMD): GCD, UART, vending. Minimize states; reset.
+- Three-block HDL style.
+- Overlap detectors.
+- Safe default.
+> Detect 101 overlapping (Mealy) => **3** states
+~ one-hot encoding = one flip-flop per state
+~ datapath = registers and units that move and change data
+?n A machine with 9 states in binary needs how many flip-flops? | 4 |  | 0 :: 3 + 1 = 4
+? Mealy outputs can change | with the input at once | only at clock edges | never | at reset only :: Combinational.
+! One-hot is popular on FPGAs because | flip-flops are plentiful and logic is simple | it uses fewest flops | it is slower | it saves states :: Speed.
+!n How many flip-flops does one-hot need for 9 states? | 9 |  | 0 :: 9 × 1 = 9
+! An unused state with no exit may cause | lock-up | speed | lower power | resets :: Default.
+#
+^ I can use hardware description languages.
+- **Verilog/VHDL** describe **hardware**, not steps. `assign`, `always @(*)` with `=`; `always @(posedge clk)` with `<=`. **Latches** inferred by missing branches. Parameters, generate. **Simulate** testbench → **synthesize** → place & route → timing. `initial`, `#10` not synthesizable. Coverage, assertions, formal.
+- FPGA vs. ASIC.
+- Lint; reset.
+- X-propagation.
+> `if (en) q = d;` in comb block, no else => **latch**
+~ nonblocking assignment = <=, updating all at the clock edge
+~ synthesis = turning a description into gates
+? Two flops swapping values need | nonblocking `<=` | blocking `=` | a latch | delay :: Old values.
+? Which cannot be synthesized? | `#10 a = 1;` | `assign y = a & b;` | `y <= y + 1;` | `case` :: Delay.
+! `always @(*)` describes | combinational logic | flip-flops | memory only | a testbench :: Any input.
+! Best for a million identical low-cost chips: | ASIC | FPGA | breadboard | CPU :: Volume.
+! *Timing not met* after routing means | the critical path is too slow | syntax error | no clock | too few pins :: Pipeline.

@@ -1,0 +1,1046 @@
+@g1 Living and nonliving things | Find out what makes something alive.
+#
+^ I can tell what living things do.
+- **Living** things grow, need food, need water and can make more of their own kind.
+- Living things respond. A cat runs from a noise. A plant bends to the light.
+- **Nonliving** things do not grow, eat or have babies. A rock and a chair are nonliving.
+- Moving does not make something alive. A car moves, but it is not alive.
+> Is a tree alive? It does not walk. => Yes. It grows, needs water and makes seeds. It is **living**.
+~ living = alive
+~ nonliving = not alive
+? Which one is living? | A bird | A cloud | A toy bear | A bike :: A bird eats, grows and lays eggs.
+? What do all living things do? | Grow | Talk | Fly | Walk :: Plants and animals all grow.
+! A robot moves and talks. Is it living? | No, it does not grow or eat | Yes, it moves | Yes, it talks | Only when it is on :: Moving and talking are not enough.
+! Which one is nonliving? | A rock | A worm | A flower | A child :: Rocks do not grow like living things or need food.
+! Which shows that a plant is alive? | It grows new leaves | It is green | It is in a pot | It is small :: Growing is something living things do.
+#
+^ I can name what living things need.
+- Animals need **food, water, air** and a safe place called **shelter**.
+- Plants need **water, air, light** and space to grow.
+- Plants make their own food. Animals eat plants or other animals.
+- A **need** keeps you alive. A toy is not a need.
+> A plant is in a dark closet. It has water. Why does it look sick? => It has no **light**. Plants use light to make food.
+~ need = something you must have to live
+~ shelter = a safe place to live
+? Which does a rabbit need? | Water | A hat | A bell | Paint :: All animals need water.
+? What do plants need that is not on the list "water, air, space"? | Light | Toys | Shoes | Milk :: Plants use light to make food.
+! Where does a bird find shelter? | In a nest | In a cloud | In the rain | In its food :: A nest keeps eggs and babies safe.
+! Which does a fish need to live? | Food | A bed | A coat | A lamp :: Animals must eat.
+! How do most plants get food? | They make it using light | They catch it | They buy it | They ask for it :: Plants make food in their leaves.
+#
+^ I can tell plants from animals.
+- Most animals can move from place to place. Most plants stay in one spot.
+- Animals eat food. Plants make food from light, water and air.
+- Many plants have roots, stems and leaves. Animals have parts like legs, wings or fins.
+- Bugs, fish, birds and people are all animals.
+> Is a spider an animal? => Yes. It is alive, it moves and it **eats food**. All animals do that.
+~ plant = a living thing that makes its own food
+~ animal = a living thing that eats food
+? Which one is a plant? | Grass | Ant | Frog | Snail :: Grass has roots and makes its own food.
+? Which one is an animal? | Fish | Tree | Moss | Rose :: A fish eats and swims.
+! What can a plant do that a dog cannot? | Make food from light | Grow | Use water | Be alive :: Dogs must eat.
+! A bee lands on a flower. Which is the animal? | The bee | The flower | Both | Neither :: The bee moves and eats.
+! Which is true for plants and animals? | Both are living | Both have legs | Both have leaves | Both can run :: They grow and need water and air.
+#
+^ I can sort things as living or nonliving.
+- Ask: Does it grow? Does it need food and water? Can it make more like itself?
+- If the answer is yes, it is living.
+- Some things **were once** living, like a wooden table or a dry leaf. They came from living things.
+- Fire and rivers move, but they are nonliving.
+> Sort: duck, spoon, bush, sand. => Living: **duck, bush**. Nonliving: **spoon, sand**.
+~ sort = put into groups
+~ once living = was alive before, or came from something alive
+? Which group is all living? | cat, tree, worm | cat, rock, tree | cup, worm, bee | sun, sand, frog :: Each one grows and needs water.
+? Which came from something that was once living? | A wooden bench | A glass jar | A metal pan | A rock :: Wood comes from trees.
+! Which group is all nonliving? | cup, rock, sock | cup, ant, rock | grass, sand, car | bird, box, hat :: None of them grow or need food.
+! A seed is dry and still. Is it living? | Yes, it can grow into a plant | No, it does not move | No, it is hard | Only if it is big :: A seed is resting until it gets water.
+! Which question helps you sort best? | Does it grow and need food? | Is it pretty? | Is it big? | Do I like it? :: Living things grow and need food.
+@g1 Parts of plants | Meet roots, stems, leaves, flowers and seeds.
+#
+^ I can tell what roots and stems do.
+- **Roots** grow down into the soil. They take in water and hold the plant in place.
+- The **stem** holds the plant up. It carries water from the roots to the leaves.
+- A tree trunk is a big, woody stem.
+- We eat some roots, like carrots, and some stems, like celery.
+> Why does a tree not fall over in the wind? => Its **roots** hold it in the ground.
+~ root = the part that grows down and takes in water
+~ stem = the part that holds the plant up
+? Which part takes in water? | Roots | Flower | Seed | Fruit :: Roots are in the wet soil.
+? What does the stem do? | Holds the plant up | Makes seeds | Eats bugs | Digs :: It also carries water.
+! Which one is a root we eat? | Carrot | Apple | Lettuce | Corn :: A carrot grows down in the soil.
+! You put a white flower in blue water. The petals turn blue. What carried the water up? | The stem | The petals | The air | The vase :: Water moves up inside the stem.
+! What is the trunk of a tree? | A stem | A root | A leaf | A seed :: It holds the tree up.
+#
+^ I can tell what leaves do.
+- **Leaves** use light, water and air to make food for the plant.
+- Most leaves are green and many are flat, so they catch lots of light.
+- Leaves come in many shapes and sizes.
+- Some trees drop their leaves in fall. Others stay green all year.
+> A plant loses all its leaves and cannot grow new ones. What happens? => It cannot **make food**, so it may die.
+~ leaf = the part that makes food for the plant
+? What do leaves make? | Food for the plant | Seeds | Soil | Rain :: They use light to do it.
+? Why are many leaves flat? | To catch light | To roll away | To hold soil | To hide seeds :: More flat space catches more light.
+! What do leaves need to make food? | Light, water and air | Only soil | Milk | Darkness :: All three are used.
+! Which do we eat that is a leaf? | Lettuce | Carrot | Peach | Pea :: Lettuce is a bunch of leaves.
+! A plant on a window sill leans to the glass. Why? | It grows toward light | It is tired | It wants to go outside | The soil is heavy :: Leaves get more light that way.
+#
+^ I can tell what flowers and seeds do.
+- **Flowers** make seeds.
+- Bright petals and sweet smells bring bees and birds. They help the flower make seeds.
+- Many flowers turn into **fruit**. The seeds are inside or on the fruit.
+- Each **seed** can grow into a new plant of the same kind.
+> You open an apple. What are the small brown things? => They are **seeds**. Each could grow into an apple tree.
+~ flower = the part that makes seeds
+~ seed = the part that can grow into a new plant
+~ fruit = the part that holds seeds
+? What is the job of a flower? | To make seeds | To hold up the plant | To drink water | To dig :: Seeds become new plants.
+? Where are the seeds of a peach? | Inside the fruit | In the leaf | On the root | In the soil only :: The hard pit in the middle holds the seed.
+! What grows from a bean seed? | A bean plant | A rose | An apple tree | Any plant :: Seeds grow into the same kind.
+! Why do many flowers have bright petals? | To bring bees and other animals | To scare the rain | To hold water | To make soil :: Animals help flowers make seeds.
+! Which part would you plant to grow a new sunflower? | The seed | The petal | A dry leaf | A bee :: A seed holds a tiny new plant.
+#
+^ I can tell how a seed grows into a plant.
+- A seed needs **water**, **air** and enough **warmth** to start.
+- First a **root** comes out and grows down.
+- Then a **shoot** pushes up to the light.
+- Leaves open, and the plant makes its own food. Later it makes flowers and new seeds.
+> Put in order: flower, seed, small plant with leaves, root comes out. => **Seed → root comes out → small plant → flower.**
+~ sprout = start to grow
+~ shoot = the first stem that comes up
+? What comes out of a seed first? | The root | A flower | A fruit | A big leaf :: The root goes down to find water.
+? What does a seed need to start growing? | Water | A bee | Paint | A friend :: Water wakes the seed up.
+! Which comes last? | New seeds | The root | The shoot | The first leaves :: Flowers come late, and they make seeds.
+! One seed has water. One seed stays dry. Which will sprout? | The one with water | The dry one | Both | Neither :: Seeds need water to start.
+! Which way does the shoot grow? | Up | Down | Sideways only | It does not grow :: It grows up to the light.
+@g1 Parts of animals | See how body parts help animals live.
+#
+^ I can tell what body parts do.
+- Animals use body parts to see, hear, eat, move and stay safe.
+- **Eyes** see. **Ears** hear. A **nose** smells.
+- Ducks have webbed feet to swim. Hawks have sharp claws to catch food.
+- The shape of a part often fits its **job**. A long beak reaches deep into a flower.
+> Why does a giraffe have a long neck? => It helps it **reach** leaves high in trees.
+~ beak = the hard mouth of a bird
+~ job = what a part is for
+? What do ears do? | Hear | Smell | Taste | Fly :: Big ears catch more sound.
+? A duck's webbed feet help it | swim | sing | see | sleep :: They push water like paddles.
+! Which teeth are good for tearing meat? | Sharp teeth | Flat teeth | No teeth | Soft teeth :: Lions have sharp teeth. Cows have flat ones.
+! An elephant uses its trunk to | pick up food and drink | walk | hear | grow leaves :: The trunk works like a nose and a hand.
+! A bird has a strong, short beak. What is it good for? | Cracking seeds | Sipping from long flowers | Swimming | Hearing :: Strong beaks break hard shells.
+#
+^ I can tell how animals move.
+- Animals **walk, run, hop, swim, fly, climb** or **slide**.
+- Fish use **fins** and a tail. Birds use **wings**.
+- Frogs and rabbits have strong back legs for hopping.
+- Snakes have no legs. They push with their belly and strong muscles.
+> A new animal has fins and no legs. Where does it live? => In the **water**. Fins are for swimming.
+~ fin = a flat part a fish uses to swim
+~ wing = a part used to fly
+? What helps a fish swim? | Fins | Paws | Wings | Ears :: Fins steer and push.
+? Which animal hops? | Rabbit | Snake | Shark | Worm :: Its back legs are strong.
+! Which animal moves without legs? | Snake | Dog | Ant | Duck :: It slides on its belly.
+! A penguin is a bird. How does it use its wings? | To swim | To fly high | To dig | To hear :: Its wings work like flippers.
+! Which body part helps a monkey hold branches? | Hands | Fins | A shell | A beak :: Its hands can grip.
+#
+^ I can tell how animals stay safe.
+- Some animals **hide**. Their color matches the place around them. This is **camouflage**.
+- Some have hard **shells**, like a turtle.
+- Some have **spines**, like a porcupine.
+- Some run fast, stay in groups, or make a bad smell, like a skunk.
+> A white hare sits in the snow. Why is it hard to see? => Its fur **matches** the snow. That is camouflage.
+~ camouflage = colors or shapes that help an animal hide
+~ shell = a hard cover
+? How does a turtle stay safe? | It pulls into its shell | It flies away | It roars | It climbs a tree :: The shell is hard to bite.
+? What does a porcupine have to keep safe? | Spines | A shell | Fins | Wings :: Sharp spines hurt.
+! A green bug sits on a green leaf. This is an example of | camouflage | hopping | singing | shelter building :: It is hard to see.
+! Why do zebras stay in groups? | Many eyes can watch for danger | To be louder | To get wet | To find shoes :: A group can spot a lion sooner.
+! A skunk stays safe by | making a bad smell | hiding in a shell | flying | growing spines :: Other animals stay away.
+#
+^ I can tell how parents and babies are alike.
+- Baby animals look **like their parents**, but not exactly the same.
+- A puppy grows into a dog. A kitten grows into a cat. A calf grows into a cow.
+- Many parents feed their babies and keep them safe.
+- Some babies change a lot. A tadpole becomes a frog. A caterpillar becomes a butterfly.
+> A brown cow has a calf. Will the calf be a cow or a horse? => A **cow**. Babies are the same kind as their parents. Its color may be different.
+~ parent = a mother or father
+~ young = baby animals
+? What does a kitten grow into? | A cat | A dog | A fox | A cow :: A kitten is a baby cat.
+? How do many birds care for babies? | They bring food to the nest | They teach them to read | They leave right away | They give them toys :: Chicks cannot find food yet.
+! What does a tadpole grow into? | A frog | A fish | A snake | A bird :: It grows legs and loses its tail.
+! A black dog has one brown puppy. Why is that not strange? | Babies can look a little different | It is not a dog | The puppy is sick | Dogs change into cats :: Alike, but not the same.
+! Which is a baby sheep? | A lamb | A calf | A cub | A chick :: Calves are cows, cubs are bears, chicks are birds.
+@g1 Light and shadow | Explore where light comes from and what makes a shadow.
+#
+^ I can name things that make light.
+- We need **light** to see. In a room with no light at all, you see nothing.
+- The **Sun** gives light in the day.
+- Lamps, candles, fire and fireflies make light too. These are **light sources**.
+- The Moon does not make its own light. It shines because sunlight hits it.
+- Never look right at the Sun. It can hurt your eyes.
+> Is a mirror a light source? => No. It only **bounces** light from somewhere else.
+~ light source = something that makes its own light
+~ dark = with little or no light
+? Which one makes its own light? | A candle | A spoon | A window | The Moon :: The flame gives light.
+? What gives most of our light in the day? | The Sun | The Moon | Lamps | Clouds :: The Sun is very bright.
+! Why should you never look right at the Sun? | It can hurt your eyes | It will go away | It is rude | It makes you cold :: The light is far too strong.
+! You are in a cave with no light. What can you see? | Nothing | Only white things | Only big things | Everything :: You need light to see.
+! Why can we see the Moon? | Sunlight bounces off it | It is on fire | It has lamps | It makes its own light :: The Moon is rock that is lit by the Sun.
+#
+^ I can tell what light can pass through.
+- Light goes **through** clear glass, water and clear plastic. You can see through them.
+- Some light goes through thin paper or wax paper. Things look blurry.
+- Light does **not** go through wood, metal or cardboard.
+- We pick materials for their job. Windows are clear. Curtains block light.
+> You want a room to be very dark. Which is better, a clear sheet or thick cloth? => **Thick cloth.** It blocks the light.
+~ clear = you can see through it
+~ block = stop
+? Which can you see through? | A clear glass | A wooden door | A brick | A metal pan :: Light goes right through.
+? Which blocks light? | Cardboard | Clear plastic | Water | Air :: No light goes through.
+! Why are windows made of glass? | It lets light in | It is soft | It blocks light | It is made of wood :: You can see out, too.
+! Through wax paper, a toy looks blurry. Why? | Only some light gets through clearly | No light gets through | The toy moved | It is night :: Some light passes, but it is scattered.
+! Which would make the best sun shade? | Thick cloth | Clear plastic | A glass sheet | A net with big holes :: It blocks the most light.
+#
+^ I can tell how a shadow is made.
+- A **shadow** is a dark place where light is blocked.
+- You need light, something that blocks it, and a place for the shadow to fall.
+- The shadow is on the side **away** from the light.
+- Move closer to a lamp, and your shadow gets **bigger**.
+- Outside, shadows are long in the morning and evening and short around noon.
+> The Sun is in front of you. Where is your shadow? => **Behind** you, away from the light.
+~ shadow = a dark shape made when light is blocked
+? What makes a shadow? | Something blocks light | Something makes light | Rain | Dark paint :: Your body stops the light.
+? The lamp is on your left. Where is your shadow? | On your right | On your left | Above the lamp | Nowhere :: It is on the side away from the light.
+! When is your shadow shortest outside? | Around noon | Early morning | Sunset | Midnight :: The Sun is highest then.
+! You move your hand closer to a lamp. Its shadow on the wall gets | bigger | smaller | red | clear :: It blocks more of the light.
+! Why does clear glass make only a weak shadow? | Most light goes through it | It is heavy | It makes light | It is too big :: Little light is blocked.
+#
+^ I can tell what mirrors do to light.
+- A **mirror** bounces light. We say it **reflects** light.
+- You see yourself because light goes from you to the mirror and back to your eyes.
+- Smooth, shiny things reflect best. Still water can work like a mirror.
+- You can use a mirror to send light to a new place, or to see around a corner.
+> You shine a flashlight at a mirror. Where does the light go? => It **bounces off** and lights up another spot.
+~ reflect = bounce light back
+~ mirror = something very smooth and shiny that shows you a picture of what is in front
+? What does a mirror do to light? | Bounces it | Soaks it up | Makes it | Colors it :: It reflects light.
+? Which works most like a mirror? | A shiny spoon | A towel | A brick | A leaf :: It is smooth and shiny.
+! You want light to go around a corner. What can you use? | A mirror | A rock | A book | A sock :: Turn it to bounce the light.
+! Can you see yourself in a mirror in a totally dark room? | No, there is no light to bounce | Yes, mirrors make light | Yes, if you smile | Only your hands :: No light means nothing to reflect.
+! Why can you see trees in a still pond? | The water reflects light | Trees grow under water | The water is green | It is a painting :: Smooth water is like a mirror.
+@g1 Sound | Find out that shaking makes sound.
+#
+^ I can tell that sound comes from shaking.
+. Press play and watch the air move back and forth. That fast shaking is what your ear picks up. | {"params":{"freq":1},"layers":{"air":true}}
+- Sound is made when something **vibrates**. That means it shakes back and forth very fast.
+- Touch your throat and hum. You can feel it shake.
+- Pluck a rubber band. When it stops shaking, the sound stops.
+- Sound can make things shake too. Loud music can make rice hop on a drum.
+> You hit a drum, then put your hand on it. The sound stops. Why? => Your hand stopped it from **vibrating**.
+~ vibrate = shake back and forth very fast
+~ sound = what you hear
+? What makes sound? | Something shaking | Something shiny | Something cold | Something red :: No shaking, no sound.
+? You hum with a hand on your throat. What do you feel? | Shaking | Nothing | Light | Water :: Your voice comes from parts that vibrate.
+! A bell rings. You hold it tight. Why does it stop? | It can no longer shake | It is too warm | It is dark | It is full :: Holding it stops the vibration.
+! Rice on a drum jumps when you play loud music close by. What does this show? | Sound can make things shake | Rice is alive | Drums are magic | Music is heavy :: The sound moves the drum skin.
+! Which part of a guitar shakes to make sound? | The strings | The case | The color | The strap :: You pluck them.
+#
+^ I can make loud and soft sounds.
+. Slide the first height control up, then down. Bigger shaking is a louder sound. | {"params":{"amp":0.5}}
+- A **loud** sound comes from big shaking. A **soft** sound comes from small shaking.
+- Hit a drum hard for loud. Tap it for soft.
+- Sounds seem softer when they are **far away**.
+- Very loud sounds can hurt your ears. Cover them or move away.
+> How do you make a drum sound softer? => **Tap it gently.** It shakes less.
+~ loud = with a lot of sound
+~ soft = quiet
+? Which sound is loud? | A fire truck siren | A whisper | A falling leaf | A cat's step :: Sirens must be heard far away.
+? A dog barks and runs far away. The bark sounds | softer | louder | higher | the same :: Sound gets weaker with distance.
+! What should you do near a very loud noise? | Cover your ears or move away | Go closer | Shout | Sit still and listen :: Loud sounds can harm hearing.
+! You pluck a string harder. The sound is | louder | softer | gone | shorter :: The string shakes more.
+! Which is the softest? | A whisper | A shout | Thunder | A drum :: A whisper is very quiet.
+#
+^ I can tell high sounds from low sounds.
+. Slide the speed of the shaking up. Faster shaking is a higher sound. | {"params":{"freq":2.5}}
+- **High** sounds come from fast shaking, like a bird's tweet or a whistle.
+- **Low** sounds come from slower shaking, like a big drum or a cow.
+- Short strings and small things often sound higher. Long strings and big things sound lower.
+- High and low is not the same as loud and soft. A whistle can be high and soft.
+> A big bell and a tiny bell ring. Which is higher? => The **tiny bell**. Small things shake faster.
+~ high sound = a squeaky sound, like a whistle
+~ low sound = a deep sound, like a big drum
+? Which sound is high? | A mouse squeak | A lion's roar | Thunder | A big drum :: A squeak is made by fast shaking.
+? Which will sound lower? | A long, thick string | A short, thin string | A tiny bell | A whistle :: It shakes more slowly.
+! A sound that is high and soft could be | a baby bird far away | a loud truck | a big drum | thunder :: High means squeaky, soft means quiet.
+! You make a string shorter by pressing it. The sound gets | higher | lower | louder every time | silent :: A short string shakes faster.
+! What makes a sound high? | Fast shaking | Big shaking | Slow shaking | No shaking :: Big shaking makes it loud, not high.
+#
+^ I can use sound to send a message.
+- People use sound to send messages: bells, sirens, horns, drums and phones.
+- Talking is sending a message with sound.
+- A **code** is a set of sounds that mean something. Two claps could mean "sit down".
+- Both people must know the code.
+- We can send messages with light too, like a traffic light.
+> You want to tell a friend in another room "come here" without talking. How? => Agree on a **code**, like three knocks.
+~ message = something you want someone to know
+~ code = sounds or signs that have a meaning
+? What message does a fire alarm send? | Get out now | Time for lunch | Sit down | Go to sleep :: Everyone must leave safely.
+? Which uses sound to send a message? | A school bell | A stop sign | A red light | A letter :: You hear it ring.
+! Why must both friends know the code? | So they know what it means | So it is louder | So it is a secret from them | So it rhymes :: A code only works if both understand.
+! How does a string-and-cup phone carry your voice? | The string shakes | The string is wet | Light goes in the cup | The cup talks :: Pull the string tight so it can vibrate.
+! Which would work best to call someone far across a field? | A loud whistle | A whisper | A soft hum | A tiny bell :: Loud sounds go farther.
+@g1 Day, night and sky | Watch the Sun, Moon and stars and look for patterns.
+#
+^ I can tell what I see in the day sky.
+. Press play and watch the Earth turn. Find the bright side. It is day there. | {"params":{"hour":12}}
+- In the day we see the **Sun**. It gives us light and heat.
+- The Sun is a **star**. It looks big because it is much closer than other stars.
+- The Sun seems to move across the sky. Really, the **Earth turns**.
+- Clouds can hide the Sun, but it is still there.
+> It is cloudy at noon. Is the Sun gone? => No. It is **behind the clouds**. That is why it is still light.
+~ Sun = the star that gives us light and heat
+? What gives us light in the day? | The Sun | The Moon | Street lamps | Clouds :: Sunlight fills the sky.
+? What is the Sun? | A star | A planet | A cloud | A moon :: It is the closest star to us.
+! Why does the Sun look bigger than other stars? | It is much closer | It is the only star | It is made of gold | It is next to a cloud :: Close things look bigger.
+! Why does the Sun seem to move across the sky? | The Earth turns | Wind pushes it | It is flying around us each day | Clouds pull it :: We are on the turning Earth.
+! Which can you feel from the Sun? | Heat | Rain | Snow | Sound :: The Sun warms the ground and your skin.
+#
+^ I can tell what I see in the night sky.
+- At night we can see **stars** and often the **Moon**.
+- Stars are there in the day too. The bright Sun makes them too hard to see.
+- The Moon's shape seems to change a little each night. It takes about a month to go around.
+- You can see the Moon in the day sometimes.
+> Where do the stars go in the day? => **Nowhere.** The sky is too bright to see them.
+~ star = a ball of hot, glowing gas far away
+~ Moon = the ball of rock that goes around Earth
+? When is it easiest to see stars? | On a clear, dark night | At noon | When it rains | At breakfast :: The sky must be dark and clear.
+? What seems to change shape from night to night? | The Moon | The Sun | A star | The sky :: We see different lit parts.
+! Can you ever see the Moon in the day? | Yes, sometimes | No, never | Only in winter | Only from a plane :: Look for it in a clear blue sky.
+! Why do stars look tiny? | They are very far away | They are tiny | They are cold | They are made of dust :: Many are as big as the Sun or bigger.
+! About how long does it take the Moon to go through all its shapes? | A month | A day | An hour | A year :: That pattern repeats.
+#
+^ I can tell about sunrise and sunset.
+- At **sunrise** the Sun comes up. The day begins.
+- At **sunset** the Sun goes down. Night begins.
+- The Sun comes up in the **east** and goes down in the **west**.
+- This happens every day. It is a **pattern** you can count on.
+> It is getting light and birds start to sing. Is it sunrise or sunset? => **Sunrise.** The day is beginning.
+~ sunrise = when the Sun comes up
+~ sunset = when the Sun goes down
+? What comes after sunset? | Night | Noon | Morning | Lunch :: The sky gets dark.
+? Where does the Sun come up? | In the east | In the west | In the north | In the sea :: It goes down in the west.
+! Which order is right? | Sunrise, noon, sunset | Sunset, noon, sunrise | Noon, sunrise, sunset | Sunrise, sunset, noon :: The Sun is highest around noon.
+! Will the Sun come up tomorrow? How do you know? | Yes, it does every day | No, it is tired | Only if it is warm | Only on school days :: It is a pattern that does not stop.
+! When does the Sun look highest in the sky? | Around noon | At sunrise | At sunset | At night :: It is in the middle of its path.
+#
+^ I can tell how days change in the year.
+. Look at the Earth in summer, then in winter. Which one has more of the top half in light? | {"params":{"hour":12}}
+- In **summer** there are more hours of daylight. The Sun sets late.
+- In **winter** there are fewer hours of daylight. It gets dark early.
+- In spring and fall, days are in between.
+- This pattern happens again every year.
+> You play outside after dinner and it is still light. Which season is it likely to be? => **Summer.** The days are long.
+~ daylight = light from the Sun
+~ season = spring, summer, fall or winter
+? Which season has the longest days? | Summer | Winter | Fall | They are all the same :: The Sun is up for the most hours.
+? In winter it gets dark | early | late | at noon | never :: Days are short.
+! Which season has the fewest hours of daylight? | Winter | Summer | Spring | Fall :: The Sun is up for a short time.
+!n The Sun is up for 9 hours in winter and 15 hours in summer. How many more hours in summer? | 6 | hours | 0 :: 15 − 9 = 6
+! After winter, days get | longer | shorter | darker | colder and shorter :: Spring brings more light.
+@g1 Weather and seasons | Look at the weather each day and across the year.
+#
+^ I can name kinds of weather.
+- **Weather** is what the air outside is like today.
+- It can be sunny, cloudy, rainy, windy, snowy or stormy.
+- Weather can change from day to day, or even hour to hour.
+- Clouds are made of tiny drops of water. Dark clouds often bring rain.
+> Leaves blow around and your hat flies off. What is the weather? => It is **windy**.
+~ weather = what it is like outside
+~ storm = bad weather with strong wind and often rain
+? You see dark clouds. What may come? | Rain | A rainbow at once | A hot sun | Stars :: Dark clouds hold lots of water.
+? What is wind? | Moving air | Falling water | Cold light | A kind of cloud :: You feel it push you.
+! Which is a kind of weather? | Snowy | Monday | Green | Night :: It tells what it is like outside.
+! What should you do when you hear thunder? | Go inside | Stand under a tree | Swim | Fly a kite :: Lightning is dangerous.
+! It was sunny at 9 and raining at 2. What does this show? | Weather can change in a day | The clock is wrong | It is two days | Rain is warm :: Weather does not stay the same.
+#
+^ I can tell about the four seasons.
+- The **seasons** are spring, summer, fall and winter. They come in the same order each year.
+- **Spring**: it gets warmer and plants start to grow.
+- **Summer**: the warmest season. **Fall**: it gets cooler and many leaves drop.
+- **Winter**: the coldest season. Some places get snow.
+- Not every place is the same. Some places are warm all year with a wet and a dry season.
+> The leaves turn red and drop. Which season is next? => It is fall, so **winter** is next.
+~ season = a part of the year with its own weather
+? Which season comes after spring? | Summer | Fall | Winter | Spring again :: Spring, summer, fall, winter.
+? When do many plants start to grow? | Spring | Winter | Fall | At night :: It gets warmer and rainy.
+! Which is the coldest season? | Winter | Summer | Spring | Fall :: The Sun is up for a short time.
+! What do many trees do in fall? | Drop their leaves | Grow flowers | Make snow | Move away :: They rest in winter.
+! What comes after winter? | Spring | Fall | Summer | The end :: The seasons start again.
+#
+^ I can use a thermometer.
+- **Temperature** tells how hot or cold it is.
+- A **thermometer** measures temperature in **degrees**.
+- A higher number is warmer. A lower number is colder.
+- Water freezes at 32 degrees Fahrenheit, which is 0 degrees Celsius.
+> Monday is 50 degrees and Tuesday is 65 degrees. Which day is warmer? => 65 is more than 50, so **Tuesday**.
+~ temperature = how hot or cold something is
+~ thermometer = a tool that measures temperature
+? What does a thermometer measure? | How hot or cold it is | How long it is | How heavy it is | What time it is :: It shows temperature.
+? Which is the warmest? | 80 degrees | 40 degrees | 20 degrees | 60 degrees :: The biggest number is the warmest.
+!n It was 40 degrees. It got 10 degrees warmer. How many degrees now? | 50 | degrees | 0 :: 40 + 10 = 50
+! The number on the thermometer goes down. It is getting | colder | warmer | windier | later :: Lower means colder.
+! What happens to a puddle when it is colder than freezing? | It turns to ice | It gets hot | It turns green | It grows :: Water freezes when it is very cold.
+#
+^ I can choose clothes for the weather.
+- Clothes keep us warm, dry or cool.
+- Cold: coat, hat, gloves. Put on **layers**.
+- Rain: raincoat, boots, umbrella.
+- Hot and sunny: light clothes, a sun hat, sunscreen, and drink water.
+- Check the **forecast**. It tells what the weather may be later.
+> The forecast says cold and wet. What do you wear? => A **warm coat that keeps out rain**, and boots.
+~ forecast = what people think the weather will be
+~ layers = clothes worn one on top of another
+? What do you wear in the snow? | Coat and gloves | Swimsuit | Sandals | A sun hat only :: They keep you warm.
+? What keeps you dry in the rain? | A raincoat | A wool sock | A scarf | Sunglasses :: Water runs off it.
+! Why drink more water on a hot day? | You sweat and lose water | Water is blue | To get taller | It is winter :: Your body needs it back.
+! Why look at a forecast? | To get ready for the weather | To change the weather | To tell time | To find a friend :: It helps you plan.
+! It is cold now but will be warm later. What is smart? | Wear layers you can take off | Wear only a T-shirt | Stay in bed | Wear two hats :: Layers let you change.
+@g1 Families and communities | Learn about the people around you and how they help.
+#
+^ I can tell about different families.
+- A **family** is people who care for each other.
+- Families can be big or small. Some have one parent, two parents, grandparents, foster parents or stepparents.
+- Families speak different languages, eat different foods and have different **traditions**.
+- People in a family share jobs, like cooking and cleaning.
+> Lin lives with her grandpa. Is that a family? => **Yes.** They care for each other.
+~ family = people who care for each other
+~ tradition = something a family does again and again
+? What do all kinds of families do? | Care for each other | Live in big houses | Have a pet | Eat the same food :: Families can look very different.
+? Which is a tradition? | Making the same soup every New Year | Losing a shoe | Getting a cold | Falling down :: It is done again and again.
+! Which is a way to help your family? | Set the table | Hide the plates | Shout | Leave toys on the stairs :: Everyone can do a job.
+! Your friend's family eats a food you have never seen. What is a kind thing to say? | "What is it? Can you tell me about it?" | "That is weird." | "Yuck." | "You should not eat that." :: Asking kindly shows respect.
+! Which is true? | Families can be big or small | All families have two children | All families look the same | Only parents make a family :: There are many kinds.
+#
+^ I can tell about my neighborhood.
+- A **neighborhood** is the place around your home where people live.
+- It may have homes, a school, a park, shops or a library.
+- A **community** is people who live, work or learn together.
+- Some communities are in a busy **city**, some in a **suburb** and some in the **country**.
+> There are farms, few houses and lots of land. What kind of place is this? => The **country**.
+~ neighborhood = the area around your home
+~ community = a group of people who live or work together
+? Where can you borrow books? | The library | The bakery | The fire station | The bank :: Libraries lend books to everyone.
+? Which place has many tall buildings and lots of people? | A city | A farm | A forest | A lake :: Cities are busy.
+! Who is your neighbor? | Someone who lives near you | Someone on TV | Someone far away | A king :: Near is the clue.
+! Which one is a community? | The people at your school | A pile of rocks | An empty box | A cloud :: They learn together.
+! Why do people share a park? | Everyone can use it | Only one person owns it | It is for cars | It is a secret :: A park belongs to the community.
+#
+^ I can tell who helps in my community.
+- **Firefighters** put out fires. **Doctors and nurses** help sick people.
+- **Teachers** help us learn. **Mail carriers** bring letters.
+- Bus drivers, farmers, cleaners and shop workers help every day too.
+- Helpers often use special tools and clothes.
+> Someone wears a helmet and carries a hose. Who is it? => A **firefighter**.
+~ helper = someone who does something for others
+~ job = work someone does
+? Who helps you when you are sick? | A doctor | A pilot | A baker | A singer :: Doctors find out what is wrong.
+? What does a mail carrier do? | Brings letters | Puts out fires | Fixes teeth | Grows corn :: Mail means letters and packages.
+! Who grows much of our food? | Farmers | Dentists | Teachers | Drivers :: Farms grow plants and raise animals.
+! Why does a firefighter wear a heavy coat? | To stay safe from heat | To look nice | To swim | To run faster :: Fire is very hot.
+! How can you thank a helper? | Say thank you or make a card | Ignore them | Take their tools | Hide :: Kind words matter.
+#
+^ I can work well with others.
+- Working together can make a big job **faster** and more fun.
+- **Take turns**, listen and share.
+- When you do not agree, talk about it. Find something that is **fair** to both.
+- Everyone can do a part they are good at.
+> Two kids want the same swing. What can they do? => **Take turns.** Each one counts to 50.
+~ cooperate = work together
+~ take turns = one goes, then the other
+? What helps a team? | Listening to each other | Shouting | Doing nothing | Grabbing :: Good teams listen.
+? Picking up trash in the park with others is a way to | help the community | make a mess | win a prize | skip school :: Everyone enjoys a clean park.
+! You and a friend want to play different games. What is fair? | Play one, then the other | Only play yours | Stop being friends | Cry until you win :: Both get a turn.
+! Ten kids clean the room in 5 minutes. One kid alone would take | longer | less time | no time | 5 minutes too :: Many hands make it quick.
+! What does cooperate mean? | Work together | Work alone | Win | Go first :: Co- means together.
+@g1 Rules and fairness | Find out why we have rules and how groups choose.
+#
+^ I can tell why we have rules.
+- A **rule** tells what we should or should not do.
+- Rules keep us **safe**, help us be **fair** and help us **learn**.
+- Home, school and games all have rules.
+- If there were no rules, people could get hurt or treated badly.
+> Why is there a rule "walk in the hall"? => If kids run, they could **bump and get hurt**. The rule keeps them safe.
+~ rule = something that tells you what to do or not do
+~ safe = not in danger
+? Which rule keeps you safe? | Wear a helmet on your bike | Share the crayons | Raise your hand | Return library books :: A helmet protects your head.
+? Which rule helps everyone be heard? | Raise your hand | Tie your shoes | Eat lunch | Run fast :: One person talks at a time.
+! What could happen in a game with no rules? | People would argue about how to play | Everyone would win | It would be safer | It would be shorter :: Rules make play fair.
+! Why do we have a rule about washing hands before lunch? | To keep from getting sick | To be last in line | To use water | To make noise :: It washes germs away.
+! Which is a good class rule? | Be kind to others | Only tall kids can play | Take what you want | Never ask questions :: It is fair to everyone.
+#
+^ I can tell a rule from a law.
+- A **law** is a rule for everyone in a town, state or country.
+- "Stop at a red light" is a law. "Put your bag on the hook" is a classroom rule.
+- Leaders make laws. In many places, people choose those leaders.
+- There are **consequences** when a rule or law is broken.
+> "No shoes on the sofa." Is this a rule or a law? => A **rule**. It is only for one home.
+~ law = a rule everyone in a place must follow
+~ consequence = what happens because of what you did
+? Which is a law? | Cars must stop at red lights | Make your bed | Line up by height | No hats at dinner :: Every driver must do it.
+? Who must follow a country's laws? | Everyone there | Only children | Only police | No one :: Laws are for all.
+! Kai throws sand after being asked to stop. He has to leave the sandbox. That is a | consequence | law | vote | reward :: It happened because of what he did.
+! Who helps make sure people follow laws? | Police officers | Bakers | Pilots | Singers :: That is part of their job.
+! Why do we have seat belt laws? | To keep people safe in cars | To make cars faster | To save gas | To look good :: Belts protect you in a crash.
+#
+^ I can make a fair choice.
+- **Fair** means everyone is treated in a good and right way.
+- Fair does not always mean the same. A child who needs glasses gets glasses.
+- Before you choose, stop and think: How will others feel?
+- If you do something wrong, say sorry and try to **make it right**.
+> You broke your friend's crayon. What should you do? => Say **sorry** and give one of yours.
+~ fair = right for everyone
+~ honest = telling the truth
+? Four kids share 8 grapes. What is fair? | 2 each | 5 for one kid | 8 for the oldest | None :: Everyone gets the same.
+? You find a lost toy. What is honest? | Give it back | Keep it | Hide it | Break it :: It belongs to someone.
+! A friend with a broken leg gets to use the elevator. Is that fair? | Yes, they need it | No, never | Only on Mondays | Only if they win :: Fair means people get what they need.
+! You knocked over a tower by mistake. What makes it right? | Say sorry and help build it | Run away | Blame someone | Laugh :: Helping fixes the harm.
+! Before you choose, it helps to ask | How will this make others feel? | Who is looking? | What time is it? | Can I hide it? :: Think of others.
+#
+^ I can tell how voting works.
+- **Voting** is a way for a group to choose.
+- Each person gets **one vote**.
+- The choice with the **most** votes wins.
+- Even if your choice does not win, you go along with the group. You can try again next time.
+> Red gets 6 votes, blue gets 9 and green gets 4. Which color wins? => **Blue.** 9 is the most.
+~ vote = a choice you make in a group
+~ most = the biggest number
+? How many votes does each person get? | One | Two | None | As many as they want :: That keeps it fair.
+? Soccer gets 8 votes and tag gets 11. What will they play? | Tag | Soccer | Both | Neither :: 11 is more than 8.
+!n 12 kids vote. 7 choose apples. The rest choose pears. How many choose pears? | 5 | kids | 0 :: 12 − 7 = 5
+! Your choice did not win. What should you do? | Join in with the group | Vote again and again | Get angry | Leave the class :: Being a good sport is part of voting.
+! Why is voting fair? | Everyone has a say | The teacher always picks | The loudest wins | Only winners vote :: Each vote counts the same.
+@g1 Maps of my world | Read simple maps and find your place in the world.
+#
+^ I can tell what a map shows.
+. Turn the globe. The blue parts are water. The other parts are land. Which is there more of? | {}
+- A **map** is a drawing of a place seen from **above**, like a bird would see it.
+- A **globe** is a round model of the Earth.
+- Maps help us find places and learn where things are.
+- On many maps, blue means **water**.
+> You draw your room as if you were on the ceiling looking down. What did you make? => A **map** of your room.
+~ map = a drawing of a place from above
+~ globe = a ball-shaped model of Earth
+? A map shows a place from | above | below | inside | long ago :: Like a bird flying over.
+? What shape is a globe? | Round like a ball | Flat | A cube | A cone :: The Earth is round.
+! On most maps and globes, blue shows | water | sand | trees | roads :: Seas, lakes and rivers.
+! Which would help you find the zoo in your city? | A city map | A globe | A clock | A storybook :: A globe is too big a view.
+! What covers more of the Earth? | Water | Land | Snow | Cities :: Most of Earth is ocean.
+#
+^ I can read map symbols.
+- A **symbol** is a small picture or color that stands for something real.
+- A tree picture may mean a park. A line may mean a road.
+- The **map key** tells what each symbol means.
+- Check the key first. Different maps can use different symbols.
+> The key shows a small tent. On the map there is a tent by the lake. What is there? => A **place to camp**.
+~ symbol = a picture that stands for something
+~ map key = a box that tells what the symbols mean
+? Where do you look to find out what a symbol means? | The map key | The back of the map | The biggest road | The sky :: It is also called a legend.
+? What would a small book symbol most likely mean? | A library | A lake | A farm | A bridge :: Books are in a library.
+! Why do maps use symbols? | Real things are too big to draw in full | To make it a puzzle | To hide things | To save color :: A small picture is quick to read.
+! The key says a blue line is a river. You see a blue line. What is it? | A river | A road | A fence | A train :: The key tells you.
+! You make a map of a park. Which is a good symbol for a playground? | A small swing | A fish | A star with no key | A blank spot :: It looks like what it stands for.
+#
+^ I can use left, right, near and far.
+- **Left** and **right** tell which side. Hold up your left hand with the thumb out. It makes an L.
+- **Near** means close. **Far** means a long way.
+- **North, south, east** and **west** are directions on a map. North is often at the top.
+- Directions tell how to get from one place to another.
+> The shop is next door. The beach takes an hour by car. Which is near? => The **shop**.
+~ direction = which way to go
+~ near = close by
+~ far = a long way off
+? On most maps, which way is at the top? | North | South | East | West :: Check the arrow to be sure.
+? You are facing north. What is behind you? | South | North | East | West :: South is the opposite of north.
+! Which tells someone how to get there? | Turn left at the park | I like the park | The park is green | Parks are fun :: It gives a direction.
+! You turn right, then right again. You face | back the way you came | the same way as before | up | left :: Two right turns make you face the other way.
+! On a map, the school is 1 step from home and the store is 6 steps. Which is farther? | The store | The school | Home | They are the same :: 6 steps is more than 1.
+#
+^ I can tell about my home, town and country.
+. Turn the globe and look for the place where you live. | {}
+- Your **home** is in a town or city.
+- Your town is in a state or region. That is in a **country**.
+- Your country is on a **continent**, a very big piece of land.
+- All of them are on the planet **Earth**. Each one is inside the next, like nesting cups.
+> Put these from smallest to biggest: country, home, Earth, town. => **Home, town, country, Earth.**
+~ country = a land with its own government
+~ continent = one of the very big pieces of land on Earth
+? Which is the biggest? | Earth | A town | A country | A street :: Everything is on Earth.
+? Which is inside a town? | A street | A country | A continent | The Earth :: Towns have many streets.
+! Which goes from small to big? | Street, town, country | Country, town, street | Town, street, country | Earth, town, home :: Each one holds the one before.
+! What is on your home address? | Your street and town | Your age | Your favorite food | Your shoe size :: It helps people find your home.
+! Who should you tell your address to? | A trusted adult or police officer if you are lost | Everyone online | A stranger in a car | No one, ever :: They can help you get home.
+@g1 Past and present | Compare long ago with now.
+#
+^ I can tell the past from the present.
+- The **past** is what already happened. The **present** is now. The **future** has not happened yet.
+- Yesterday is the past. Today is the present. Tomorrow is the future.
+- Long ago, many people had no cars, lights or phones.
+- Some things stay the same: families, games, stories and food.
+> "My great-grandma rode a horse to school." Is it past or present? => The **past**. Rode tells us it already happened.
+~ past = time that is over
+~ present = now
+~ future = time to come
+? Which is in the past? | Yesterday | Today | Tomorrow | Next year :: It is already over.
+? Which would you not see long ago? | A computer | A horse | A candle | A bucket :: Computers are quite new.
+! Which has stayed the same from long ago to now? | Children play games | Everyone rides horses | Homes have no lights | Letters are the only way to talk :: Toys change, but play does not.
+! What is the future? | Time that has not come yet | Time long ago | Right now | A clock :: Tomorrow is the future.
+! Long ago, people read at night by the light of | candles and lamps with oil | computers | phones | flashlights :: There were no electric lights.
+#
+^ I can learn from family stories.
+- Older people can tell you what life was like when they were young.
+- Photos, letters and old toys tell stories too.
+- Ask questions: *Where did you live? What did you play?*
+- People may remember the same day in different ways. That is why it helps to ask more than one person.
+> What is a good question to ask Grandpa about school long ago? => **"What was your school day like?"** It lets him tell a story.
+~ history = the story of the past
+~ remember = keep in your mind
+? Who could tell you about life 50 years ago? | A grandparent | A baby | A puppy | A friend who is six :: They were alive then.
+? Which can show you how people dressed long ago? | An old photo | A new shoe | A map key | A clock :: Photos show real people.
+! Two aunts tell the same story in different ways. Why? | People remember things differently | One must be mean | It never happened | Aunts do not know anything :: Memories are not all the same.
+! Which question is about the past? | What did you play when you were little? | What is for dinner tonight? | What will you do tomorrow? | Are you cold? :: Did and were tell about the past.
+! Why do families share stories? | So we know where we come from | To fall asleep only | To trick people | To forget them :: Stories keep the past alive.
+#
+^ I can compare old and new tools.
+- People make **tools** to make work easier.
+- Long ago people washed clothes by hand. Now many use a machine.
+- Letters took days or weeks. Now a message can take seconds.
+- New does not mean better for everything. A broom still works well!
+> Match the old thing with the new one: candle. => A candle gave light. Now we use an **electric lamp**.
+~ tool = a thing that helps you do a job
+~ invent = make something new that no one had before
+? Which is the newest? | A smartphone | A quill pen | A wagon | A candle :: Phones like this are new.
+? What did people use before cars to go far on land? | Horses and wagons | Planes | Buses | Rockets :: Trains came later, then cars.
+! What does a washing machine do that people did by hand? | Wash clothes | Cook | Read | Drive :: It saves time.
+! Why do people invent new tools? | To make a job easier or faster | To make work harder | To use more metal | To forget the old ones :: Tools solve problems.
+! Which old tool do we still use a lot? | A spoon | A wagon to go to work | A stone knife | A quill pen :: Some tools work so well that they stay.
+#
+^ I can read a timeline.
+- A **timeline** shows things in the order they happened.
+- The first thing is on the left. The latest is on the right.
+- It uses dates, years or ages.
+- You can make one about your own life.
+> Lee: born, age 1 walked, age 4 got a brother, age 6 started first grade. What came just before first grade? => **He got a brother**, at age 4.
+~ timeline = a line that shows what happened in order
+~ date = the day, month and year
+? On a timeline, what is on the far left? | What happened first | What happened last | Today | The title only :: Time goes from left to right.
+? Which goes first on your timeline? | The day you were born | Your first day of school | Losing a tooth | Today :: Everything else came later.
+!n Mia got a bike at age 4 and learned to swim at age 6. How many years between them? | 2 | years | 0 :: 6 − 4 = 2
+! 2010, 2015, 2020. Which year is latest? | 2020 | 2015 | 2010 | They are the same :: The biggest year is the latest.
+! What does a timeline help you see? | The order of events | How tall people were | Where places are | How things taste :: It puts time in a line.
+@g1 Needs, wants and money | Learn how people get what they need and want.
+#
+^ I can tell needs from wants.
+- A **need** is something you must have to live: food, water, a home, clothes.
+- A **want** is something nice to have, like a toy or candy.
+- We cannot have everything we want. We have to **choose**.
+- Buy needs first. Then see if there is money for wants.
+> Water, a kite, a warm coat in winter, a balloon. Which are needs? => **Water** and a **warm coat**.
+~ need = something you must have
+~ want = something you would like to have
+? Which is a need? | Food | A game | A balloon | A ring :: You cannot live without food.
+? Which is a want? | A new toy truck | Water | A home | Clothes :: It is fun, but you can live without it.
+! A family has $20. They need bread and want a movie. What should come first? | Bread | The movie | Neither | Popcorn :: Needs come first.
+! Why do we have to choose? | We cannot have everything | Choosing is a game | Shops are closed | Everything is free :: Money and time run out.
+! Which list has only needs? | Water, food, a home | Water, candy, a doll | A bike, food, a movie | A ball, a kite, a hat :: You need each of them to live safely.
+#
+^ I can tell goods from services.
+- **Goods** are things you can touch and buy: apples, shoes, books.
+- **Services** are work people do for you: cutting hair, fixing a car, teaching.
+- Some shops give both. A bakery sells bread, a good. A waiter brings your food, a service.
+- People who make goods or give services are called **producers**. People who use them are **consumers**.
+> A dentist cleans your teeth. Is that a good or a service? => A **service**. The dentist does work for you.
+~ good = a thing you can buy
+~ service = work someone does for you
+? Which is a good? | A pencil | A haircut | A bus ride | A swim lesson :: You can hold it.
+? Which is a service? | Fixing a bike | A bike | A banana | A shoe :: It is work done for you.
+! Who gives a service? | A bus driver | A loaf of bread | A coat | A pumpkin :: The driver takes you places.
+! You buy a book. You are a | consumer | producer | service | good :: Consumers buy or use things.
+! A farmer grows and sells corn. The corn is | a good | a service | a want only | a job :: Corn is a thing you can buy.
+#
+^ I can tell how people earn money.
+- Most people **earn** money by working at a job.
+- They use the money to buy what their family needs and wants.
+- Kids may earn a little by doing extra jobs at home.
+- Some work is not paid, but it is still important, like caring for a baby.
+> Ana gets $2 each time she rakes leaves. She rakes 3 times. How much does she earn? => 2 + 2 + 2 = **$6**.
+~ earn = get money for work
+~ job = work someone does, often for money
+? How do most adults get money? | By working | By wishing | From trees | By finding it :: They earn it.
+?n You earn $5 on Monday and $4 on Friday. How many dollars in all? | 9 | dollars | 0 :: 5 + 4 = 9
+!n Sam earns $1 for each window. He washes 8 windows. How many dollars? | 8 | dollars | 0 :: 8 × 1 = 8
+! Which is work that is often not paid? | Helping your grandma | Driving a taxi | Working at a bank | Selling shoes :: We do it because we care.
+! Why do people work? | To earn money and to help others | To be bored | To lose money | To hide :: Both are good reasons.
+#
+^ I can choose to save or spend.
+- To **spend** is to use money now. To **save** is to keep it for later.
+- Saving a little at a time helps you buy something big.
+- When you choose one thing, you give up another.
+- People keep savings in a jar or a **bank**.
+> A ball costs $10. Eli has $6. How much more must he save? => 10 − 6 = **$4**.
+~ save = keep for later
+~ spend = use money to buy something
+~ bank = a safe place for money
+? You keep $3 in a jar for a new book. You are | saving | spending | earning | losing :: You keep it for later.
+?n You have $9 and spend $4. How many dollars are left? | 5 | dollars | 0 :: 9 − 4 = 5
+!n You save $2 every week for 5 weeks. How many dollars do you have? | 10 | dollars | 0 :: 2 + 2 + 2 + 2 + 2 = 10
+! You have $5. A car costs $5 and a doll costs $5. You buy the car. What did you give up? | The doll | The car | Both | Nothing :: You could only buy one.
+! Why is a bank a good place for a lot of money? | It is safe | It is loud | It is free food | It is far :: Money at home can get lost.
+@g1 Colors and lines | Mix colors, draw lines and make patterns.
+#
+^ I can name the primary colors.
+- In painting, the **primary colors** are **red, yellow** and **blue**.
+- You cannot make them by mixing other paints in your set.
+- You can use them to make many other colors.
+- Red and yellow look warm, like fire. Blue looks cool, like water.
+> You have only three paints and want to make lots of colors. Which three? => **Red, yellow and blue.**
+~ primary color = red, yellow or blue
+? Which is a primary color? | Yellow | Green | Orange | Purple :: The others are mixed.
+? Which color looks cool, like water? | Blue | Red | Orange | Yellow :: Reds and yellows look warm.
+! Which group is all primary colors? | Red, yellow, blue | Red, green, blue-green | Orange, purple, green | Black, white, gray :: These are the three to mix with.
+! Which color would make a picture of a hot fire? | Red | Blue | Green | Gray :: Fire looks warm.
+! Can you mix two paints from your set to make pure yellow? | No, it is a primary color | Yes, red and blue | Yes, green and red | Yes, black and white :: You start with it.
+#
+^ I can mix colors.
+- Red + yellow = **orange**. Yellow + blue = **green**. Red + blue = **purple**.
+- These are **secondary colors**.
+- Add **white** to make a color lighter. Red and white make pink.
+- Add a tiny bit of **black** to make it darker.
+- Mix too many colors and you get brown.
+> You need green for grass, but you have no green paint. What do you do? => Mix **yellow and blue**.
+~ mix = put together
+~ secondary color = orange, green or purple
+? What do red and yellow make? | Orange | Green | Purple | Blue :: Think of a sunset.
+? What do red and blue make? | Purple | Orange | Green | Yellow :: Like a grape.
+! How do you make light blue? | Blue and white | Blue and black | Blue and red | Blue and yellow :: White makes it lighter.
+! How do you make pink? | Red and white | Red and black | Red and blue | Yellow and blue :: A light red is pink.
+! Why wash your brush between colors? | So the colors stay clean | So it grows | So it is heavy | So the paper is wet :: Old paint mixes in and changes the color.
+#
+^ I can draw different lines.
+- A **line** is a mark that goes from one place to another.
+- Lines can be **straight, curved, zigzag, wavy, thick** or **thin**.
+- Lines can show a feeling. Zigzags feel busy. Soft curves feel calm.
+- Lines join to make shapes.
+> Which line would you use for a calm sea? => A soft, **wavy** line.
+~ zigzag = a line that goes sharply up and down
+~ curved = bent like part of a circle
+? Which line looks like lightning? | Zigzag | Curved | Dotted | Wavy :: It has sharp turns.
+? Which kind of line makes a circle? | Curved | Straight | Zigzag | Broken :: It bends all the way around.
+! What happens when a line goes around and meets itself? | It makes a shape | It goes away | It gets thin | It turns red :: Lines make shapes.
+! Which would you draw for tall fence posts? | Straight lines up and down | Wavy lines | Circles | Dots :: Posts stand straight.
+! Which line feels busy and exciting? | Zigzag | One flat line | A soft curve | A thin, still line :: Sharp turns feel full of energy.
+#
+^ I can make a pattern.
+- A **pattern** repeats. You can say what comes next.
+- Red, blue, red, blue is an **AB** pattern.
+- Red, red, blue, red, red, blue is an **AAB** pattern.
+- Patterns are on clothes, floors, baskets and animals.
+> Circle, star, star, circle, star, star. What comes next? => The part "circle, star, star" repeats. Next is a **circle**.
+~ pattern = something that repeats
+~ repeat = happen again
+? Dot, line, dot, line, dot, … What is next? | Line | Dot | Star | Square :: It is an AB pattern.
+? Which one is a pattern? | Red, green, red, green | Red, blue, pink, black | One big dot | A blank page :: It repeats.
+! Square, square, triangle, square, square, … What is next? | Triangle | Square | Circle | Star :: The part square, square, triangle repeats.
+! Which animal has a striped pattern? | Zebra | Elephant | Polar bear | Pig :: Black and white stripes repeat.
+! Which is an ABC pattern? | Red, blue, green, red, blue, green | Red, blue, red, blue | Red, red, red | Red, red, blue, red, red, blue :: Three different things repeat.
+@g1 Rhythm and singing | Keep a beat, sing high and low, loud and quiet.
+#
+^ I can keep a steady beat.
+- The **beat** is like the heartbeat of music. It stays the same.
+- You can clap, tap, march or nod to it.
+- Listen first. Then join in.
+- **Rhythm** is not the same as the beat. Rhythm is the pattern of long and short sounds, like the words of a song.
+> You march in time to a song. Your feet go left, right, left, right. What are you keeping? => The **beat**.
+~ beat = the steady pulse of music
+~ rhythm = a pattern of long and short sounds
+? A steady beat is | even, like a clock | sometimes fast, then stopped | only loud | a high note :: Tick, tick, tick.
+? Which helps you find the beat? | Tapping your foot | Closing the book | Singing the words fast | Standing on one leg :: Your body feels it.
+! What in your body keeps a beat? | Your heart | Your hair | Your nose | Your elbow :: It thumps again and again.
+! You clap every word of "Twinkle, twinkle, little star". You are clapping the | rhythm | beat only | loudness | title :: Star is long, and the others are shorter.
+! Your class claps, but one child gets faster and faster. What should they do? | Listen and match the group | Clap louder | Stop forever | Go even faster :: The beat should stay steady.
+#
+^ I can move fast and slow with music.
+- The speed of music is called **tempo**.
+- **Fast** music can make you want to run or dance.
+- **Slow** music can make you feel calm or sleepy.
+- The same song can be sung fast or slow.
+> You want to help a baby sleep. Should you sing fast or slow? => **Slow.** That is why it is called a lullaby.
+~ tempo = how fast or slow music is
+~ lullaby = a soft song for sleep
+? Which song is most likely slow? | A lullaby | A race song | A jumping song | A marching band song :: It helps babies sleep.
+? Music gets faster. What changed? | The tempo | The words | The singer | The color :: Tempo is speed.
+! Which would fit a running horse? | Fast music | Very slow music | No beat | A lullaby :: Fast feet, fast beat.
+! Which animal would you move like for slow music? | A turtle | A cheetah | A bee | A rabbit :: Turtles go slowly.
+! What does tempo tell you? | How fast the music is | How loud it is | How high it is | Who wrote it :: Speed, not loudness.
+#
+^ I can sing loud and quiet.
+- Musicians say **forte** for loud and **piano** for quiet.
+- Quiet singing still needs clear words.
+- Singing loud is not shouting. Shouting hurts your voice.
+- Music can get louder bit by bit, or quieter bit by bit.
+> A song is about a tiny mouse. How should you sing it? => **Quietly**, so it sounds small.
+~ forte = loud
+~ piano = quiet
+? Which word means loud in music? | Forte | Piano | Tempo | Beat :: Piano means quiet.
+? How would you play a storm? | Loud | Very quiet | Without sound | Sleepy :: Storms boom.
+! Why should you not shout when you sing? | It can hurt your voice | It is too quiet | It is too slow | It is a rule of math :: Use a strong singing voice.
+! A song goes from very soft to very loud. What changed? | How loud it is | How high it is | The words | The speed :: Soft to loud is about volume.
+! Which word means quiet in music? | Piano | Forte | Fast | High :: It is also the name of an instrument.
+#
+^ I can hear high and low notes.
+- A **note** is one musical sound. The highness or lowness of it is its **pitch**.
+- Birds sing high. A tuba plays low.
+- A **melody** is notes that go up and down to make a tune.
+- Show it with your hand: up for high, down for low.
+> You sing "do, re, mi, fa, so". Do the notes go up or down? => They go **up**. Each one is higher.
+~ note = one musical sound
+~ pitch = how high or low a sound is
+~ melody = the tune of a song
+? Which makes low notes? | A big tuba | A tiny whistle | A small bird | A little bell :: Big things often sound low.
+? A tune goes up, up, up. The notes get | higher | lower | louder | slower :: Up means higher pitch.
+! What do we call the tune you can hum? | The melody | The beat | The tempo | The drum :: It is made of high and low notes.
+! A child sings "la" and a dad sings "la" deeper. The dad's note is | lower | higher | faster | quieter for sure :: Deep means low.
+! High and low tell about | pitch | tempo | loudness | words :: Tempo is speed.
+@g1 Healthy habits | Take care of your body every day.
+#
+^ I can wash my hands well.
+- **Germs** are tiny living things, too small to see. Some make you sick.
+- Wash with **soap and water** for about **20 seconds**. That is as long as singing "Happy Birthday" twice.
+- Wash before you eat, after the toilet, and after you cough, sneeze or play outside.
+- Rinse and dry well.
+> You played in the mud, and now it is lunch. What first? => **Wash your hands** with soap.
+~ germ = a tiny living thing that can make you sick
+~ habit = something you do again and again
+? When should you wash your hands? | Before you eat | Only on Sundays | Only when they look dirty | Never :: You cannot see germs.
+? What works best to wash germs away? | Soap and water | A quick wipe on your shirt | Cold air | Just looking :: Soap lifts germs off.
+! About how long should you scrub? | 20 seconds | 1 second | 1 hour | 2 seconds :: Sing Happy Birthday two times.
+! Why wash hands that look clean? | Germs are too small to see | To use the soap | To make them wet | To get in line :: Clean-looking hands can carry germs.
+! What should you do when you sneeze? | Use a tissue or your elbow | Sneeze on a friend | Hold it with your hands and then eat | Spin around :: It stops germs from spreading.
+#
+^ I can take care of my teeth.
+- Brush **two times** a day, in the morning and before bed.
+- Brush for **two minutes**: fronts, backs and tops.
+- Sugar feeds germs that make holes in teeth. The holes are called **cavities**.
+- Clean between teeth with floss. See a dentist.
+> Why brush before bed? => Food stays on your teeth **all night** if you do not.
+~ cavity = a hole in a tooth
+~ dentist = a doctor for teeth
+?n You brush 2 times a day. How many times in 3 days? | 6 | times | 0 :: 2 + 2 + 2 = 6
+? What can too much candy do to teeth? | Make cavities | Make them grow | Make them blue | Nothing :: Germs use the sugar.
+! How long should you brush each time? | 2 minutes | 2 seconds | 2 hours | 20 minutes :: That is long enough to reach every tooth.
+! Which drink is best for your teeth? | Water | Soda | Juice all day | Sweet tea :: It has no sugar.
+! Baby teeth fall out. Should you still brush them? | Yes, you need them now | No, they do not matter | Only the top ones | Only on birthdays :: They help you chew and hold space for new teeth.
+#
+^ I can tell why sleep matters.
+- Sleep helps you **grow, learn** and **fight germs**.
+- Children aged 6 to 12 need about **9 to 12 hours** each night.
+- Go to bed at the same time each night.
+- Turn off screens before bed. Read or listen to a calm story.
+> Zoe is grumpy and cannot think at school. She went to bed very late. What would help? => **More sleep.** Go to bed earlier.
+~ sleep = rest for your body and brain
+~ routine = things you do in the same order each day
+? What does sleep help you do? | Grow and learn | Get cavities | See in the dark | Fly :: Your brain and body work while you sleep.
+? What is a good thing to do before bed? | Read a calm book | Play a loud video game | Eat candy | Run races :: Calm things help you fall asleep.
+!n You go to bed at 8 at night and wake up at 6. Four hours before midnight and 6 after. How many hours of sleep? | 10 | hours | 0 :: 4 + 6 = 10
+! How many hours should a 7-year-old sleep? | 9 to 12 | 2 to 3 | 5 to 6 | 20 :: Growing bodies need more than adults do.
+! Which can make it hard to fall asleep? | A bright screen | A dark room | A quiet room | A warm bath :: The light tells your brain to stay awake.
+#
+^ I can choose foods that help me grow.
+- Eat many kinds of food: **fruit, vegetables, grains, protein** and milk foods.
+- Half of your plate can be fruit and vegetables.
+- **Protein** foods like beans, eggs, fish and meat help you grow.
+- Sweets are for **sometimes**. Water is the best drink.
+- Some people cannot eat some foods. That is called an **allergy**. Never tease or share food without asking.
+> Which lunch is better: chips and soda, or rice, beans, carrots and water? => **Rice, beans, carrots and water.** It has many kinds of food.
+~ protein = food that helps your body grow
+~ allergy = when a food makes someone sick
+? Which is a vegetable? | Carrot | Egg | Bread | Cheese :: It grows in the ground and is part of a plant.
+? Which should you eat only sometimes? | Candy | Apples | Beans | Peas :: It has lots of sugar.
+! Which food gives lots of protein? | Eggs | Candy | Lettuce | Soda :: Protein helps you grow.
+! Your friend has a nut allergy. What should you do? | Do not share nuts | Hide a nut in the food | Laugh | Tell them to try one :: Allergies can be very dangerous.
+! Why eat many colors of fruit and vegetables? | Each helps your body in its own way | To match your shirt | They taste the same | To fill the bowl :: Different plants have different good things.
+@g1 Staying safe | Know what to do at the road, near fire and when you need help.
+#
+^ I can cross the road safely.
+- Hold a grown-up's hand.
+- **Stop** at the edge. **Look** left, right, and left again. **Listen** for cars.
+- Cross at a **crosswalk**. Walk, do not run.
+- In many places a red signal means stop, and a walking person means you can cross. Still look first!
+- In countries where cars drive on the left, look right first.
+> The walk sign is on, but a car is coming fast. What do you do? => **Wait.** Cross only when it is clear.
+~ crosswalk = a painted place to cross the road
+~ signal = a light that tells you to stop or go
+? What do you do first at the edge of a road? | Stop | Run | Close your eyes | Play :: Stop, look, listen.
+? Where is the best place to cross? | At a crosswalk | Between parked cars | On a hill | Anywhere :: Drivers expect people there.
+! Why not cross between parked cars? | Drivers cannot see you | It is too far | Cars are pretty | It is cold :: You may step out in front of a car.
+! Your ball rolls into the road. What should you do? | Stop and ask a grown-up | Run after it | Crawl after it | Shout at the ball :: A car may be coming.
+! What protects your head on a bike? | A helmet | A hat | A scarf | Glasses :: Wear it every time.
+#
+^ I can be safe around fire.
+- Never play with matches, lighters or candles. Tell a grown-up if you find them.
+- If you hear a smoke alarm, **get out and stay out**. Go to your meeting place.
+- **Crawl low** under smoke. The air is cleaner near the floor.
+- If your clothes catch fire: **stop, drop and roll**. Cover your face.
+- Never go back in for a toy or a pet. Tell a firefighter.
+> There is smoke in the hall. How do you go? => **Low, on hands and knees**, to the way out.
+~ smoke alarm = a thing that beeps loudly when there is smoke
+~ meeting place = the spot outside where your family will go
+? What do you do if your clothes catch fire? | Stop, drop and roll | Run | Jump | Hide :: Running makes fire bigger.
+? You find matches. What do you do? | Tell a grown-up | Light one | Put them in your bed | Give them to a baby :: Matches are not toys.
+! Where should you not go in a fire? | Under the bed | Out the door | To the meeting place | To a neighbor :: Firefighters may not find you.
+! Your teddy bear is inside. The house is on fire. What do you do? | Stay outside and tell a firefighter | Run back in | Go in quickly | Climb in a window :: Nothing is worth going back for.
+! Why crawl in smoke? | Cleaner air is near the floor | It is faster | To find toys | To be quiet :: Smoke goes up.
+#
+^ I can name grown-ups I trust.
+- A **trusted adult** is a grown-up who keeps you safe, like a parent, grandparent, teacher or school nurse.
+- Your body belongs to **you**. You can say no to a touch you do not like.
+- Never go anywhere with someone without asking your grown-up first.
+- If someone asks you to keep a secret that feels bad, **tell**. You will not be in trouble. Keep telling until someone helps.
+> A person you do not know says, "Come see my puppy." What do you do? => Say **no**, go away and **tell** a trusted adult.
+~ trusted adult = a grown-up who keeps you safe
+~ stranger = someone you do not know
+? Who is a trusted adult at school? | Your teacher | A friend who is six | Someone at the gate you do not know | A puppy :: Teachers help keep you safe.
+? A touch makes you feel bad. What can you say? | "No!" and tell an adult | Nothing | "Thank you" | "It is my fault" :: It is never your fault.
+! Someone says, "Do not tell your mom." It feels wrong. What should you do? | Tell a trusted adult | Keep the secret | Forget it | Tell only your cat :: Bad secrets should be told.
+! You told one adult, but they did not help. What now? | Tell another adult | Give up | Say nothing again | Think it was silly :: Keep telling until someone helps.
+! You are lost in a store. Who can help? | A worker at the desk | A person who says "come to my car" | No one | Another lost child :: Stay in the store and ask a worker.
+#
+^ I can call for help.
+- In an **emergency** someone is badly hurt, there is a fire, or someone is in danger.
+- In the United States and Canada, call **911**. In many European countries it is **112**. In the UK it is **999** or 112. Learn yours.
+- Say your **name**, **where you are** and **what is wrong**. Stay on the phone.
+- Never call for fun. Someone else may need help.
+> Your grandma fell and will not wake up. What do you do? => **Call the emergency number.** Say where you are and what happened.
+~ emergency = a very serious problem that needs help right now
+~ address = where you live
+? Which is an emergency? | A house on fire | A lost sock | A broken crayon | A boring day :: It is dangerous right now.
+? What should you tell the person on the phone? | Where you are | Your favorite color | A joke | What you ate :: Help must be able to find you.
+! When should you hang up? | When the helper tells you to | Right away | After you say hello | When you get bored :: They may need to ask more.
+! Is it OK to call the emergency number as a joke? | No, someone may need real help | Yes, it is funny | Yes, on birthdays | Only at night :: It wastes helpers' time.
+! Why learn your address by heart? | So helpers can find you | To win a game | To write a story | To sing it :: You may need it in a hurry.
+@g1 Using a computer | Know the parts, use them and take care of them.
+#
+^ I can name the parts of a computer.
+- The **screen** shows words and pictures.
+- The **keyboard** has keys with letters and numbers. The **mouse** or touchpad moves the pointer.
+- **Speakers** play sound. A **camera** takes pictures.
+- Phones and tablets are computers too. You touch the screen.
+> You want to write your name. Which part do you use? => The **keyboard**.
+~ screen = the part you look at
+~ keyboard = the part with letter keys
+~ mouse = the part you move to point
+? Which part shows you a picture? | The screen | The mouse | The keyboard | The plug :: You look at the screen.
+? Which part do sounds come from? | Speakers | Screen | Keys | Mouse :: Speakers speak!
+! Which one is a computer? | A tablet | A lamp | A book | A chair :: It can run programs.
+! What do you use to move the pointer? | A mouse or touchpad | A speaker | A cable | A camera :: Slide it and the pointer moves.
+! Which part would you use to take a photo? | The camera | The keyboard | The speaker | The plug :: It works like an eye.
+#
+^ I can use a mouse and keyboard.
+- **Click** means press the mouse button once. **Double-click** means press two times fast.
+- To **drag**, hold the button down and move.
+- The **space bar** makes a space. **Backspace** takes away the last letter.
+- **Shift** and a letter makes a capital. **Enter** starts a new line.
+> You typed *catt*. How do you fix it? => Press **Backspace** once. Now it says *cat*.
+~ click = press and let go of the mouse button
+~ drag = hold and move
+~ space bar = the long key that makes a space
+? Which key makes a space between words? | The space bar | Enter | Shift | A :: It is the longest key.
+? What do you hold to type a capital letter? | Shift | Backspace | Enter | The space bar :: Hold Shift and press the letter.
+! You want to move a picture on the screen. What do you do? | Drag it | Click it away | Press Enter | Turn it off :: Hold and move.
+! Which key takes away a mistake? | Backspace | Space bar | Shift | M :: It removes the last letter.
+! What is a double-click? | Two quick clicks | Two mice | One long press | Two keys :: Click, click.
+#
+^ I can open and save my work.
+- Click or tap a small picture called an **icon** to open a program.
+- **Save** your work so you can find it later.
+- Give it a **name** that tells what it is, like *My cat story*.
+- Close the program when you are done.
+> You wrote a story and turned off the computer without saving. What may happen? => Your story may be **lost**. Save first!
+~ icon = a small picture that opens something
+~ save = keep your work on the computer
+~ file = a piece of work saved on a computer
+? What does saving do? | Keeps your work for later | Prints it | Deletes it | Makes it longer :: You can open it again.
+? Which is the best name for a file about frogs? | Frog facts | aaaa | Thing | 1 :: You will know what is in it.
+! What is an icon? | A small picture you click | A big book | A kind of mouse | A password :: It opens a program.
+! What should you do before you close your story? | Save it | Delete it | Turn off the lights | Type more spaces :: Then it will be there next time.
+! You cannot find your drawing. What would have helped? | A good file name | A bigger mouse | A louder speaker | A new chair :: Names help you find things.
+#
+^ I can take care of devices and stay safe.
+- Hold a tablet with **two hands**. Walk, do not run.
+- Keep food and drinks **away**.
+- Keep your **password** secret. Share it only with your grown-up.
+- Ask before you go to a new website. If something makes you feel bad, **tell a grown-up**.
+- Take breaks. Rest your eyes and move your body.
+> You are thirsty at the computer. What should you do? => Get up and drink **away from the computer**.
+~ password = a secret word that keeps your things safe
+~ device = a computer, tablet or phone
+? Where should your drink be? | Away from the computer | On the keyboard | On the screen | Under the mouse :: Spills break computers.
+? Who can know your password? | Your parent or guardian | Everyone in class | Someone online | The mail carrier :: Keep it secret from others.
+! A message pops up that scares you. What do you do? | Tell a grown-up | Click on it | Keep it a secret | Type your address :: They will help.
+! Someone online asks where you live. What do you do? | Do not tell, and get a grown-up | Tell them | Send a photo | Ask where they live :: Keep facts about you private.
+! Why take breaks from the screen? | To rest your eyes and move | To let the screen sleep | To save letters | To make it faster :: Your body needs to move.
+@g1 Step-by-step instructions | Think like a programmer with clear steps.
+#
+^ I can put steps in order.
+- Many jobs have **steps**. The order matters.
+- You put on socks **before** shoes.
+- Some steps can swap. You can put on a hat or gloves first.
+- A computer does steps in exactly the order you give.
+> Order: rinse, put on soap, wet hands, scrub. => **Wet, soap, scrub, rinse.**
+~ step = one thing to do
+~ order = what comes first, next and last
+? You make toast. What comes first? | Get bread | Eat it | Put butter on the toast | Wash the plate :: You need bread to start.
+? Which two steps can be swapped? | Put on a hat, put on a scarf | Put on socks, put on shoes | Fill the cup, drink | Open the door, walk out :: Either one can be first.
+! Plant a seed: 1 cover it, 2 dig a hole, 3 put in the seed. Which order is right? | 2, 3, 1 | 1, 2, 3 | 3, 1, 2 | 2, 1, 3 :: Dig, drop, cover.
+! What happens if you put on shoes before socks? | It does not work well | It is the same | It is faster | Shoes grow :: Order matters.
+! How does a computer follow steps? | In the order you give | In any order | Backward | Only the ones it likes :: It does just what you say.
+#
+^ I can follow an algorithm.
+- An **algorithm** is a list of steps to do a job. A recipe is one.
+- Each step must be **clear**. "Go forward 2 steps" is clearer than "go over there".
+- A **program** is an algorithm written for a computer.
+- Do one step at a time. Do not skip any.
+> A robot faces a wall 3 steps away. You say: forward 2, turn right. Will it hit the wall? => **No.** It stops 1 step before the wall and turns.
+~ algorithm = steps to do a job
+~ program = steps a computer can follow
+? Which is an algorithm? | A recipe for soup | A bowl | The color red | A nap :: It is a list of steps.
+? Which step is clearest? | Turn left | Go that way | Move a bit | Do the thing :: Anyone could follow it.
+!n A robot starts at 0. It goes forward 3, forward 4, then back 2. What number is it on? | 5 | | 0 :: 3 + 4 − 2 = 5
+! You follow the steps: draw a square, put a triangle on top. What did you draw? | A house | A fish | A car | A moon :: A square with a pointy roof.
+! Why must steps for a robot be very clear? | It does only what you say | It is sleepy | It can guess what you mean | It likes long words :: It cannot guess.
+#
+^ I can find and fix mistakes.
+- A mistake in the steps is called a **bug**. Fixing it is **debugging**.
+- Do the steps one at a time. Stop where it goes wrong.
+- Change **one** thing. Then try again.
+- Everyone makes bugs, even experts.
+> Steps to brush teeth: put paste on brush, rinse, brush teeth. What is the bug? => **Rinse** is too soon. It should come after brushing.
+~ bug = a mistake in the steps
+~ debug = find and fix a mistake
+? What is a bug in a program? | A mistake | An ant | A game | A key :: It makes the program do the wrong thing.
+? What is the best way to find a bug? | Try one step at a time | Start all over with no plan | Get mad | Change everything :: You see where it goes wrong.
+! A robot should reach 5. Steps: forward 2, forward 2. What is the fix? | Add forward 1 | Add back 1 | Take out a step | Turn left :: 2 and 2 is 4. It needs 1 more.
+! Pour milk, get a glass, drink. What is wrong? | Get the glass first | Drink first | Nothing | Use juice :: You need the glass before you pour.
+! You fixed one bug. What do you do next? | Try it again | Stop and never test | Add new bugs | Delete it all :: Test to see if it works now.
+#
+^ I can use a loop to repeat steps.
+- When you do the same thing again and again, you can use a **loop**.
+- "Clap, clap, clap, clap" is the same as **"repeat 4 times: clap"**.
+- Loops make programs shorter.
+- More than one step can be in a loop: "repeat 3 times: hop, clap".
+> What does "repeat 2 times: jump, spin" make you do? => **Jump, spin, jump, spin.**
+~ loop = steps that repeat
+~ repeat = do again
+?n Repeat 5 times: hop 2 times. How many hops? | 10 | hops | 0 :: 2 + 2 + 2 + 2 + 2 = 10
+? Which is the same as "step, step, step"? | Repeat 3 times: step | Repeat 2 times: step | Repeat 3 times: hop | Step once :: There are three steps.
+! Repeat 3 times: clap, stamp. How does it end? | With a stamp | With a clap | With a hop | It never ends :: Each time you finish with a stamp.
+!n A robot does "repeat 4 times: forward 3". How many steps forward? | 12 | steps | 0 :: 3 + 3 + 3 + 3 = 12
+! Why use a loop? | It is shorter than writing each step | It is louder | It makes bugs | It stops the program :: Say it once and repeat.

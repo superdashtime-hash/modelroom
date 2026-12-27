@@ -1,0 +1,778 @@
+@y3 Econometrics | Use data to measure cause and effect in the economy.
+#
+^ I can use least squares.
+. The best line keeps the squared gaps as small as possible. | {"params":{"kind":0,"a":0.8,"h":0,"k":1,"x":2}}
+- y = β₀ + β₁x + u; **β̂₁ = Cov(x, y)/Var(x)**; matrix (X'X)⁻¹X'y. **Residuals** orthogonal to x, sum 0. **R²**.
+- **Gauss–Markov**: linear, random sample, no perfect collinearity, **E(u|x) = 0**, homoskedastic ⇒ **BLUE**.
+- **Partialling out** (Frisch–Waugh). **Omitted variable bias** = β₂δ. Logs: elasticity, semi-elasticity 100β%. Quadratics, dummies, interactions.
+- Causal needs exogeneity.
+> log(wage) = 1.5 + 0.08 educ => one more year ≈ **8%** higher wage
+~ exogenous = uncorrelated with the error term
+~ BLUE = best linear unbiased estimator
+?n Cov(x, y) = 6 and Var(x) = 4. What is the slope? | 1.5 |  | 0 :: 6 ÷ 4 = 1.5
+? In log(q) = 3 − 1.2 log(p), 1% higher price changes quantity by | −1.2% | −12% | 1.2 units | −0.012% :: Elasticity.
+!n Ability raises wages by 2 per point, and each year of school comes with 0.5 points more ability. How large is the bias if ability is left out? | 1 |  | 0 :: 2 × 0.5 = 1
+! Unbiasedness of OLS fails if | E(u given x) ≠ 0 | errors are not normal | n is small | R² is low :: Exogeneity.
+! Including dummies for every category plus an intercept causes | perfect collinearity | bias only | high R² | autocorrelation :: Dummy trap.
+#
+^ I can make inferences.
+. The slope we see is one draw from many possible lines. | {"params":{"kind":0,"a":0.5,"k":1,"x":1},"layers":{"tangent":true}}
+- **se(β̂₁) = σ̂/√(SST_x)**, σ̂² = SSR/(n − k − 1). **t = β̂/se**; CI. **F** = [(SSR_r − SSR_u)/q]/[SSR_u/(n − k − 1)]. Large-sample normal. Economic vs. statistical significance. VIF.
+- p-hacking, multiple tests. Prediction interval wider.
+- Precision: n, spread of x, noise.
+- Chow test: do groups differ?
+> β̂ = 0.6, se 0.2 => t **3**: significant
+~ standard error = estimated spread of an estimator
+~ joint test = testing several coefficients together
+?n β̂ = 5 and se = 2. What is the lower 95% limit using 1.96? | 1.08 |  | 0.001 :: 5 − 1.96 × 2 = 1.08
+?n SSR restricted 120, unrestricted 100, q = 2, df = 50. What is F? | 5 |  | 0 :: (120 − 100) ÷ 2 ÷ (100 ÷ 50) = 5
+! Two highly correlated regressors can be jointly significant yet | individually insignificant | biased | dropped by law | exogenous :: F vs. t.
+! More variation in x makes the slope's standard error | smaller | larger | the same | zero :: SST_x.
+! A coefficient of 0.0001 with t = 9 is | statistically but maybe not economically important | useless | biased | causal :: Size.
+#
+^ I can handle heteroskedasticity and serial correlation.
+. When the spread widens along the line, the usual errors mislead. | {"params":{"kind":0,"a":1,"x":3}}
+- **Var(u|x) varies**: OLS still unbiased; usual se wrong. **Detect**: residual plot, Breusch–Pagan, White. **Fix**: **robust (White) se**, WLS/GLS, logs. **Clusters**: clustered se. **Time**: autocorrelation: Durbin–Watson, Newey–West (HAC); **unit root**: spurious regression; difference, cointegration.
+- LPM is always heteroskedastic.
+- Default: robust.
+- Few clusters: careful.
+> Food spending vs. income fans out => **robust** errors
+~ heteroskedasticity = error spread changing with x
+~ spurious regression = trending series that look related by accident
+? Heteroskedasticity makes OLS coefficients | unbiased but with wrong usual standard errors | biased | zero | impossible :: Inference only.
+? Students within classrooms call for | clustered standard errors | no errors | dropping classes | logs :: Correlated.
+! Two random walks regressed on each other often show | a false high R² | no fit | exact zero | causality :: Spurious.
+! Weighted least squares gives more weight to observations with | smaller error variance | larger variance | larger y | missing x :: Precise.
+! A Durbin–Watson near 2 suggests | no first-order autocorrelation | strong positive | strong negative | unit root :: 2(1 − ρ).
+#
+^ I can use instruments and natural experiments.
+. Shifts in one curve trace out the other: that is how an instrument works. | {"params":{"kind":0,"a":-1,"k":5,"x":2}}
+- **Endogeneity**: omitted, simultaneity, measurement error (**attenuation**). **IV z**: **relevant** (F > 10), **exogenous + excluded**. **2SLS**; Wald = Δy/Δx by z. **LATE**: compliers. Hausman, overid tests.
+- **RCT**, **RDD** (cutoff, continuity), **DiD** (**parallel trends**). Examples: quarter of birth, draft lottery, rainfall.
+- Weak instruments bias.
+- Tell the story of z.
+> Draft number raises service 0.16, cuts earnings 400 => −400/0.16 = **−2,500**
+~ instrument = a variable that moves x but affects y only through x
+~ local average treatment effect = the effect on those moved by the instrument
+?n z raises schooling by 0.5 year and wages by 4%. What is the IV return per year in percent? | 8 | % | 0 :: 4 ÷ 0.5 = 8
+?n Treated went 10 → 18, control 9 → 13. What is the difference-in-differences? | 4 |  | 0 :: (18 − 10) − (13 − 9) = 4
+! Random error in measuring x pushes its slope | toward zero | up | to infinity | nowhere :: Attenuation.
+! RDD compares people | just above and below a cutoff | far apart | over time only | at random schools :: Like twins.
+! The exclusion restriction can be | argued but not directly proven | tested with R² | ignored | shown by F > 10 :: Untestable.
+#
+^ I can use panel data.
+. Follow each unit's own line over time. | {"params":{"kind":0,"a":0.6,"k":2,"x":0}}
+- y_it = βx_it + a_i + λ_t + u_it. **Fixed effects** (within, dummies) remove constant a_i; **first difference**; **random effects** if a_i ⟂ x; Hausman. Time dummies; cluster by unit. **Staggered DiD** issues; event study. Dynamic: Nickell bias, Arellano–Bond. **Limited**: probit/logit, Tobit; marginal effects. Attrition.
+- FE cannot estimate time-constant x.
+- Synthetic control.
+- Forecast vs. cause.
+> Beer tax & deaths: pooled +, FE **−** => states differ
+~ fixed effect = everything constant about a unit
+~ event study = effects traced by time before and after
+? Fixed effects cannot estimate the effect of | a trait that never changes | a tax change | income changes | policy timing :: Swept out.
+? Random effects needs the unit effect to be | uncorrelated with x | zero | large | correlated :: Else FE.
+! With 2 periods, fixed effects equals | first differences | pooled OLS | IV | probit :: Same.
+! A flat line of pre-treatment event-study effects supports | parallel trends | reverse cause | bias | autocorrelation :: No early gap.
+! For a yes/no outcome, common models are | logit and probit | Tobit only | DiD | 2SLS :: 0–1.
+@y3 Corporate finance | Which projects to take, how to pay for them, what to give back.
+#
+^ I can value firms and projects.
+- **NPV** of incremental FCF = EBIT(1 − T) + D&A − capex − ΔNWC. **WACC** = E/V r_E + D/V r_D(1 − T); project risk; **pure play** unlever: β_U = β_E/(1 + (1 − T)D/E). **Terminal** FCF/(WACC − g). EV → equity: − debt + cash. APV, FTE. **Real options**. Sensitivity.
+- No interest in FCF.
+- Inflation consistent.
+- Comparables check.
+> FCF₁ 50, WACC 9%, g 4% => EV **1,000**
+~ enterprise value = value of operations to all investors
+~ terminal value = worth of all flows after the forecast
+?n EBIT 100, T = 25%, D&A 20, capex 30, ΔNWC 5. What is FCF? | 60 |  | 0 :: 100 × 0.75 + 20 − 30 − 5 = 60
+?n EV = 900, debt 300, cash 50, 65 shares. What is a share worth? | 10 |  | 0 :: (900 − 300 + 50) ÷ 65 = 10
+!n Peer β_E = 1.6 with D/E = 1 and no tax. What is the unlevered β? | 0.8 |  | 0 :: 1.6 ÷ 2 = 0.8
+! For a risky new line of business discount at | the project's own cost of capital | the firm's average | the risk-free rate | the loan rate :: Risk.
+! Interest payments are left out of FCF as they are | already in WACC | illegal | sunk | small :: Double count.
+#
+^ I can discuss capital structure.
+- **MM I** (no tax): V independent; **II**: r_E = r_U + (r_U − r_D)D/E. **Tax**: V_L = V_U + T·D. **Trade-off**: distress costs; **agency**: overinvest (risk shifting), **debt overhang**; discipline (Jensen). **Pecking order**: internal, debt, equity; signaling. Market timing. Personal tax (Miller).
+- High-growth, intangible: low debt.
+- Covenants.
+- Leverage ratios.
+> r_U 10, r_D 6, D/E 1 => r_E **14%**
+~ debt overhang = refusing good projects as gains go to lenders
+~ pecking order = preferring internal funds, then debt, then equity
+?n V_U = 500, debt 200, T = 25%. What is V_L? | 550 |  | 0 :: 500 + 0.25 × 200 = 550
+?n r_U = 12%, r_D = 7%, D/E = 0.5 without tax. What is r_E in percent? | 14.5 | % | 0 :: 12 + (12 − 7) × 0.5 = 14.5
+! Stock prices tend to fall when a firm issues shares since investors infer | shares may be overpriced | more tax | less risk | a merger :: Signal.
+! In perfect markets leverage changes | the risk of equity, not firm value | firm value | cash flows | nothing at all :: MM.
+! Which firm can carry most debt? | A utility with steady cash | A biotech start-up | A software start-up | A mine explorer :: Tangible.
+#
+^ I can discuss payout.
+- **Dividends** (regular, special), **repurchases**; ex-date. **MM irrelevance**. **Frictions**: taxes, clienteles, **signaling** (Lintner smoothing), agency (free cash flow), flexibility. Repurchases growing. Splits, stock dividends. Residual policy.
+- Price drops ≈ dividend on ex-day.
+- EPS up from buyback isn't value itself.
+- Cash hoards.
+> 100 shares × $10, pay $2 => ex price **$8**, wealth same
+~ ex-dividend date = when new buyers no longer get the dividend
+~ clientele effect = firms attracting investors who like their payout
+?n A firm with 1,000 shares at 50 uses 5,000 to buy back stock. How many shares remain? | 900 |  | 0 :: 1000 − 5000 ÷ 50 = 900
+?n What is the price per share after that buyback, in theory? | 50 |  | 0 :: (50000 − 5000) ÷ 900 = 50
+! Cutting a dividend usually | lowers the stock price as bad news | raises it | does nothing | is illegal :: Signal.
+! Managers smooth dividends, found | Lintner | Miller | Jensen | Fama only :: 1956.
+!n Earnings 80, needed equity investment 50. What does residual policy pay? | 30 |  | 0 :: 80 − 50 = 30
+#
+^ I can analyze mergers.
+- **Horizontal, vertical, conglomerate**. **NPV** = synergy − premium. **Synergies**: costs, revenue, tax, financial. Cash vs. **stock** (exchange ratio; share risk). **Hostile**: tender, proxy; defenses: **poison pill**, white knight, staggered board. **LBO**. Evidence: targets gain ~20–30%, bidders ~0: hubris, empire. Antitrust HHI. Spin-offs. IPO: underprice.
+- EPS accretion ≠ value.
+- Due diligence.
+- Integration fails often.
+> V_A 500, V_B 100, synergy 30, pay 120 => NPV **+10**
+~ synergy = extra value from joining
+~ poison pill = rights that dilute a hostile bidder
+?n Target is worth 200, synergy 50, price paid 260. What is the bidder's NPV? | -10 |  | 0 :: 200 + 50 − 260 = -10
+? Paying in stock when shares are overvalued | benefits the bidder's old owners | hurts them | changes nothing | is banned :: Share risk.
+! Average gains from takeovers go mostly to | target shareholders | bidders | lenders | workers :: Premium.
+! A buyout funded mostly by debt is a/an | LBO | IPO | spin-off | proxy :: Leverage.
+!n Four firms with 25% share each: two merge. By how much does the HHI rise? | 1250 |  | 0 :: 2 × 25 × 25 = 1250
+@y3 Operations management | Make and deliver things well, on time, at low cost.
+#
+^ I can forecast demand.
+- **Patterns**: level, trend, season, cycle, random. **Moving average**, weighted, **exponential smoothing** F = F + α(A − F); Holt, Winters; regression; **seasonal index**. Qualitative: Delphi. **Errors**: **MAD**, MSE, **MAPE**, bias, **tracking signal**.
+- Aggregate forecasts better; short better.
+- α high reacts.
+- Always wrong: give range.
+> F 100, A 120, α 0.3 => **106**
+~ exponential smoothing = moving the forecast by a share of the last error
+~ MAD = the mean absolute error of forecasts
+?n Sales were 40, 50 and 45. What is the 3-period moving average? | 45 |  | 0 :: (40 + 50 + 45) ÷ 3 = 45
+?n Yearly forecast 1,200; July's index is 1.5. What is July's forecast? | 150 |  | 0 :: 1200 ÷ 12 × 1.5 = 150
+!n Errors are 5, −3 and 4. What is the MAD? | 4 |  | 0 :: (5 + 3 + 4) ÷ 3 = 4
+! A tracking signal of +7 shows | constant under-forecasting | good forecasts | random error | seasonality :: Bias.
+! Forecasts are more accurate for | total sales of all colors | one color in one store | far years | new products :: Pooling.
+#
+^ I can manage inventory.
+- **EOQ** √(2DS/H); costs equal; robust. **ROP** = dL + zσ√L. **Service level**; **newsvendor** C_u/(C_u + C_o). Quantity discount; **ABC**; turns, days. **JIT/kanban**, pull; **MRP** BOM, lead times; ERP. Risk pooling √n.
+- Safety stock ∝ σ.
+- Holding ~20–30%.
+- Little's law.
+> D 1,000, S 10, H 2 => EOQ **100**
+~ safety stock = extra units held against surprise demand
+~ reorder point = the stock level that triggers an order
+?n Daily demand 20, lead time 4 days, safety stock 15. What is the reorder point? | 95 |  | 0 :: 20 × 4 + 15 = 95
+?n A paper costs 1, sells for 4, no salvage. What is the critical ratio? | 0.75 |  | 0 :: 3 ÷ (3 + 1) = 0.75
+!n Demand quadruples. By what factor does EOQ rise? | 2 |  | 0 :: 4 ÷ 2 = 2
+!n Four warehouses' independent safety stocks of 100 each merge into one. How much is needed? | 200 |  | 0 :: 4 × 100 ÷ 2 = 200
+! JIT works by | pulling only what is needed next | large batches | extra stock | long lead times :: Kanban.
+#
+^ I can manage quality and processes.
+- **Bottleneck** sets capacity; **cycle time**, **Little** WIP = rate × flow time; utilization; layouts; line balancing; **TOC**. **TQM**: Deming PDCA; cost of quality; Pareto, fishbone. **SPC**: x̄ ± 3σ/√n, R, p charts; **C_pk**. **Six Sigma** DMAIC 3.4 ppm; **lean** 7 wastes, 5S, poka-yoke.
+- Common vs. special cause.
+- Hour lost at bottleneck = lost for system.
+- Queues.
+> Steps 4, 6, 3 min => cycle **6 min**, 10/h
+~ bottleneck = the slowest resource
+~ process capability = whether natural variation fits the limits
+?n The bottleneck takes 5 minutes a unit. What is hourly capacity? | 12 |  | 0 :: 60 ÷ 5 = 12
+?n μ = 50, σ = 1, limits 46 and 53. What is C_pk? | 1 |  | 0 :: (53 − 50) ÷ 3 = 1
+!n x̄ chart: mean 20, σ = 2, n = 4. What is the upper limit? | 23 |  | 0 :: 20 + 3 × 2 ÷ 2 = 23
+! One point beyond control limits suggests | a special cause | common variation | good quality | wrong product :: Investigate.
+! A plug that fits only one way is | poka-yoke | kanban | 5S | takt :: Mistake-proof.
+#
+^ I can manage supply chains.
+- **Bullwhip**: forecast updates, batching, price promos, gaming → share data, small lots, EDLP. **Efficient vs. responsive** (Fisher); postponement; **make/buy**, sourcing: single/dual; contracts: buyback, revenue share. **Networks**, transport modes; 3PL, cross-dock. **Risk**: resilience, visibility. **Sustainable**, reverse. Location: center of gravity.
+- SCOR.
+- Total landed cost.
+- Aggregate plan: chase/level.
+> Sweaters knit white, **dyed late** => postponement (Benetton)
+~ bullwhip effect = order swings growing up the chain
+~ cross-docking = moving goods from truck to truck with no storage
+? Sharing store sales data with suppliers mainly | reduces the bullwhip | raises price | adds stock | slows orders :: Real demand.
+? Fashion with short life needs a chain that is | responsive | cheapest | farthest | rigid :: Fisher.
+!n Unit price 10, freight 2, duty 1, handling 0.5. What is landed cost? | 13.5 |  | 0 :: 10 + 2 + 1 + 0.5 = 13.5
+! A buyback contract encourages retailers to | stock more | stock less | quit | cut price only :: Share risk.
+! Relying on one supplier in one place risks | disruption | higher quality | more data | low prices :: Dual source.
+@y3 International trade | Why nations trade, who gains, and what policy does.
+#
+^ I can use comparative advantage.
+. Follow the routes: places sell what they give up least to make. | {"layers":{"routes":true}}
+- **Ricardo**: a_L; relative cost; trade if autarky prices differ; terms between; **wages** follow absolute productivity. **Gains**: PPF vs. CPF. Many goods chain. Evidence: productivity vs. exports.
+- **Myths**: need absolute advantage; low wages unfair; exploit.
+- Specific factors: winners, losers inside.
+- Transport: gravity model T = AY₁Y₂/D.
+> Home a_C 1, a_W 2; Foreign 6, 3 => Home exports **cheese**
+~ autarky = no trade
+~ terms of trade = export price over import price
+?n Home needs 2 h per wine and 1 h per cloth. What is the opportunity cost of a wine in cloth? | 2 | cloth | 0 :: 2 ÷ 1 = 2
+?n Gravity: distance doubles with exponent −1. Trade falls to what fraction? | 0.5 |  | 0 :: 1 ÷ 2 = 0.5
+! A country worse at everything can still gain by | exporting where its disadvantage is least | closing | raising wages | copying :: Comparative.
+! In the specific-factors model, owners of the factor tied to the import-competing sector | lose | gain | are unaffected | emigrate :: Price falls.
+! The relative wage in Ricardo lies between | the productivity ratios of the two goods | 0 and 1 | equal always | prices :: Bounds.
+#
+^ I can use Heckscher–Ohlin.
+. Regions rich in land, labor or capital send different goods. | {"layers":{"routes":true,"empire":true}}
+- **Export goods using your abundant factor**. **Stolper–Samuelson**: price ↑ → real return of its intensive factor ↑, other ↓. **Rybczynski**. **Factor price equalization**. **Leontief paradox**; HOV, technology.
+- **New trade** (Krugman): scale economies, variety, **intra-industry**; **Melitz**: productive firms export. External economies, clusters.
+- Trade & wages; skill-biased technology; *China shock*.
+- Offshoring.
+> US skilled-rich opens => skilled wage **up**, unskilled down (relative)
+~ factor abundance = having relatively more of an input
+~ intra-industry trade = swapping similar goods
+? By Rybczynski, more labor at fixed prices | raises labor-intensive output and lowers the other | raises both | lowers both | changes nothing :: Shift.
+? France and Germany trading cars shows | scale economies and variety | factor abundance | autarky | dumping :: Krugman.
+! Leontief found US exports in 1947 were | labor-intensive, a surprise | capital-intensive | zero | farm only :: Paradox.
+! In Melitz, opening to trade makes the least productive firms | exit | export | grow | merge :: Reallocate.
+! In a labor-abundant country HO predicts trade | raises wages | lowers wages | ends jobs | no change :: Stolper–Samuelson.
+#
+^ I can analyze trade policy.
+. Rules, wars and tolls have bent these routes for centuries. | {"params":{"pace":80},"layers":{"routes":true}}
+- **Tariff**: consumers −(a+b+c+d), producers +a, government +c; **DWL b + d**; **large country** terms-of-trade gain e → optimal tariff, retaliation. **Quota** rents; VER; **subsidy** loses more. Effective protection.
+- **Arguments**: infant industry, revenue, security, second-best, strategic (Brander–Spencer). **Politics**: concentrated benefits (Olson). Import substitution vs. export-led.
+- Labor, environment standards.
+- Cost per job saved high.
+> World 10, tariff 2: imports 60 → 40 => revenue **80**, DWL ½·2·20 = **20**
+~ quota rent = profit from holding import rights
+~ optimal tariff = the one that maximizes a large country's welfare
+?n Tariff 5 with imports of 30 left. What is the revenue? | 150 |  | 0 :: 5 × 30 = 150
+?n That tariff cut imports from 50 to 30. What is the deadweight loss (small country)? | 50 |  | 0 :: 0.5 × 5 × (50 − 30) = 50
+! Compared with an equal tariff, a quota gives the rents to | license holders | the treasury | consumers | nobody :: Often foreign.
+! Trade barriers persist though costly because | gains are concentrated and organized | voters love them | they are free | WTO demands them :: Olson.
+! A small country's optimal tariff is | 0 | 10% | 100% | infinite :: No price power.
+#
+^ I can discuss agreements.
+. Many of these links now run under written rules. | {"layers":{"routes":true}}
+- **GATT 1947 → WTO 1995**: **MFN**, national treatment, bound tariffs, dispute settlement (Appellate Body blocked since 2019). Rounds; Doha. Exceptions: safeguards, antidumping, FTAs. **FTA/customs union/single market**: NAFTA → USMCA, EU, RCEP, CPTPP; rules of origin.
+- **Creation vs. diversion** (Viner). TRIPS, services, digital. Trade wars 2018–.
+- Prisoner's dilemma solved by reciprocity.
+- Aid for trade.
+> Tariff-free Mexico replaces cheaper Asia => **diversion**
+~ most favored nation = the same tariff for all members
+~ trade creation = replacing costly home output with partner imports
+? A customs union differs from a free trade area by | a common external tariff | free labor | one currency | no tariffs inside :: Outer wall.
+? Why does the GATT help countries lower tariffs? | It solves a mutual dilemma | It bans trade | It pays them | It sets prices :: Reciprocity.
+! Rules of origin stop | goods slipping in through the lowest-tariff member | all trade | services | dumping :: Transship.
+! Selling abroad below home price or cost is | dumping | diversion | a quota | arbitrage :: Duty.
+! Integration raises welfare most if it | creates more than diverts | diverts | closes ports | adds paperwork :: Viner.
+@y3 Investments | Build portfolios and price what is in them.
+#
+^ I can use portfolio theory.
+- **E(r_p) = Σwr; σ_p² = w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂**. **Markowitz** frontier; min variance; **CAL**, **tangency** max Sharpe; **separation**. Utility U = E − ½Aσ²: y* = (E − r_f)/(Aσ²). n assets: → average covariance. Estimation error; constraints.
+- ρ < 1 diversifies.
+- International; correlations rise in crises.
+- Rebalance.
+> σ 20, 20, ρ 0, 50/50 => **14.1%**
+~ efficient frontier = portfolios with most return for each risk
+~ tangency portfolio = the risky mix with the best Sharpe ratio
+?n Half in A (10%) and half in B (6%). What is the expected return? | 8 | % | 0 :: 0.5 × 10 + 0.5 × 6 = 8
+?n ρ = −1, σ_A = 30%, σ_B = 10%. What weight in A gives zero risk? | 0.25 |  | 0 :: 10 ÷ (30 + 10) = 0.25
+!n E − r_f = 0.08, σ² = 0.04, A = 4. What share goes in the risky portfolio? | 0.5 |  | 0 :: 0.08 ÷ (4 × 0.04) = 0.5
+! All investors with the same views hold the same risky mix: | separation | anomaly | arbitrage | hedging :: Tobin.
+! With many equal stocks risk falls to the | average covariance | zero | average variance | highest σ :: Systematic.
+#
+^ I can use the CAPM and factor models.
+- **E(r_i) = r_f + β_i[E(r_m) − r_f]**; β = Cov/Var. **SML** (β) vs. **CML** (σ). **α**; Treynor, Sharpe, Jensen, information ratio. Tests: flat SML, Roll critique. **APT**; **Fama–French** 3/5, momentum; single index R².
+- **Arbitrage**: law of one price.
+- β drifts to 1.
+- Costs, taxes.
+> r_f 3, prem 5, β 1.2 => 9%; forecast 11 => **α = 2%**
+~ security market line = expected return against beta
+~ Jensen's alpha = return beyond the CAPM's
+?n Cov(i, m) = 0.03 and Var(m) = 0.02. What is β? | 1.5 |  | 0 :: 0.03 ÷ 0.02 = 1.5
+? A stock above the SML is | underpriced | overpriced | fair | riskless :: Extra return.
+!n Weights 0.6 and 0.4, betas 1.5 and 0.5. What is the portfolio β? | 1.1 |  | 0 :: 0.6 × 1.5 + 0.4 × 0.5 = 1.1
+! HML in Fama–French is the return of | value over growth | small over big | market over T-bills | winners over losers :: Book/market.
+! Stocks with negative beta should offer | less than the risk-free rate | the market return | more than the market | exactly 0 :: Insurance.
+#
+^ I can use derivatives.
+- **Forward** F = S(1 + r)^{T}; futures, margin. **Call** max(S − K, 0), **put** max(K − S, 0). **Put–call parity** C + PV(K) = P + S. **Strategies**: protective put, covered call, straddle, spread, collar. **Factors**: S, K, T, σ, r, D. **Binomial** hedge; **Black–Scholes**; delta. Swaps.
+- Writers risk large losses.
+- American ≥ European; calls w/o dividend not exercised early.
+- Uses: hedge, speculate.
+> S 50, K 45, C 8 => intrinsic 5, time **3**
+~ put–call parity = a fixed price link between calls and puts
+~ straddle = buying a call and put at the same strike
+?n Buy a call K = 100 for 6. The stock ends at 115. What is the profit? | 9 |  | 0 :: 115 − 100 − 6 = 9
+?n S = 100, P = 5, PV(K) = 97. What is C? | 8 |  | 0 :: 5 + 100 − 97 = 8
+! More volatility makes | both calls and puts worth more | calls less | puts less | no change :: Upside only.
+!n S goes to 120 or 90; call K = 105 pays 15 or 0. What is the hedge ratio? | 0.5 |  | 0 :: 15 ÷ (120 − 90) = 0.5
+! A covered call gives up | upside beyond the strike | all risk | dividends | the premium :: Trade.
+#
+^ I can discuss market efficiency.
+- **EMH** forms. **Evidence**: event studies, random walk, most active funds lag after fees; **anomalies**: size, value, momentum, January, post-earnings drift; joint hypothesis. **Behavioral**: overconfidence, loss aversion, herding, limits to arbitrage (LTCM); **bubbles** 1637, 2000, 2008. Shiller, Fama both Nobel 2013.
+- **Indexing**. Survivorship, data mining bias. Fees compound.
+- Grossman–Stiglitz paradox.
+- Technical analysis weak.
+> 1% fee, 30 y at 6% => lose about **25%** of final wealth
+~ joint hypothesis problem = tests check efficiency and a risk model together
+~ survivorship bias = seeing only funds that lasted
+? Prices jump at once on news, then no drift: supports | semi-strong efficiency | inefficiency | weak only | bubbles :: Event study.
+? Studying only funds alive today makes results look | too good | too bad | right | random :: Losers gone.
+! If markets were perfectly efficient no one would pay for research, so they cannot quite be: | Grossman–Stiglitz | Roll | Markowitz | Lintner :: Paradox.
+! Mispricing may last since arbitrage is | risky and costly | illegal | free | instant :: Limits.
+!n Out of 1,024 random traders, how many beat a coin-flip market 10 years running on average? | 1 |  | 0 :: 1024 ÷ 1024 = 1
+@y3 Marketing research | Find out what customers do and want, properly.
+#
+^ I can design research.
+- **Process**: decision → problem → objectives → design → data → analysis → report. **Exploratory** (focus groups, depth, secondary), **descriptive** (survey, panel), **causal** (experiment, A/B, test market). **Secondary** first; syndicated. **Questionnaire**: wording, scales (Likert, semantic differential), order, pretest. Ethics: consent, no sugging.
+- Validity; budget.
+- Observation, neuromarketing.
+- Qual → quant.
+> Why are sales down? => **exploratory** first
+~ secondary data = data gathered earlier for another purpose
+~ test market = a trial launch in limited places
+? Which shows that a new package causes more sales? | A controlled store test | A focus group | A survey | Reading reports :: Causal.
+? *Don't you love our tasty soup?* is | leading | neutral | open | a scale :: Bias.
+! A funnel questionnaire goes from | general to specific | specific to general | hard to easy | personal first :: Order.
+! Selling disguised as research is | sugging, unethical | a panel | sampling | normal :: Trust.
+! Focus group results should not be | generalized as percentages | used for ideas | recorded | moderated :: Small.
+#
+^ I can choose a sample.
+- **Population → frame → method → size**. **Probability**: SRS, systematic, stratified, cluster; **non**: convenience, judgment, quota, snowball. n = z²p(1 − p)/e²; finite correction. **Errors**: sampling, frame, nonresponse, response. Weighting. Online panels.
+- Bigger ≠ unbiased.
+- Incidence rate.
+- Subgroups need own n.
+> e 5%, p .5 => **385**
+~ sampling frame = the list from which a sample is drawn
+~ nonresponse bias = answerers differing from non-answerers
+?n Response rate 20% and you need 300 answers. How many invitations? | 1500 |  | 0 :: 300 ÷ 0.2 = 1500
+?n To cut the margin of error to one third, the sample must grow how many times? | 9 | times | 0 :: 3 × 3 = 9
+! Phoning only landlines gives an error of | frame | random sampling | interviewer | rounding :: Coverage.
+! A sample set to match 50% women and 30% under 25, filled by whoever is handy, is | quota | stratified random | cluster | systematic :: Not random.
+! A million self-selected web votes are | still biased | exact | random | better than 1,000 random :: Selection.
+#
+^ I can analyze data.
+- **Prepare**: edit, code, clean. **Describe, cross-tab χ²**, t, ANOVA, **regression**. **Multivariate**: **factor** (items → dimensions), **cluster** (segments), **discriminant/logit**, **conjoint** (part-worths), MDS perceptual maps. CLV, RFM, churn, text mining. A/B lift.
+- Correlation vs. cause.
+- Practical significance.
+- Missing data.
+> Part-worth range price 60, brand 40 => price importance **60%**
+~ conjoint analysis = finding what features people trade off
+~ cluster analysis = grouping similar customers
+? To reduce 30 attitude items to a few themes use | factor analysis | cluster | χ² | conjoint :: Dimensions.
+?n A: 40 of 1,000 buy; B: 50 of 1,000. What is the relative lift in percent? | 25 | % | 0 :: (50 − 40) ÷ 40 × 100 = 25
+!n Margin 30 a year, 80% retained; simple CLV = margin ÷ (1 − retention). What is it? | 150 |  | 0 :: 30 ÷ (1 − 0.8) = 150
+! To find segments use | cluster analysis | t-test | regression only | a pie chart :: Groups.
+! Gender by brand preference is tested with | χ² | correlation r | paired t | MDS :: Categories.
+#
+^ I can report findings.
+- **Executive summary** first: decision, answer, evidence. Structure; limits; method appendix. **Charts**: honest axes, one message, title states finding. Recommendations tied to objectives; confidence; next step. Oral: audience, story, rehearse. Dashboards. Avoid data dumps.
+- *So what?*
+- Do not hide bad news.
+- Visual access.
+> Title *Q7 results* => *Two in three buyers would **pay for delivery***
+~ executive summary = a one-page version for deciders
+~ actionable = pointing to something one can do
+? The best order for a busy manager is | conclusion, then support | method first | tables first | history first :: Answer first.
+? A bar chart starting at 90 instead of 0 | exaggerates differences | is clearer | is required | hides data :: Axis.
+! Limitations should be | stated plainly | left out | in tiny print | blamed on others :: Honest.
+! Share over time across 12 months is best as | a line chart | a pie | a table of 1,000 rows | a map :: Trend.
+! *62.3785% agree* for n = 80 is | falsely precise | exact | better | required :: Round.
+@y3 Abnormal psychology | Understanding mental disorders with science and respect. For study, not diagnosis.
+#
+^ I can explain classification.
+- **Abnormal**: distress, dysfunction, deviance, danger; culture, context. **DSM-5-TR, ICD-11**: categories, reliability; critiques: comorbidity, labels (Rosenhan), medicalize; **dimensional** (RDoC, HiTOP). **Biopsychosocial**; **diathesis–stress**. Assessment: interview (SCID), tests, MSE. History: asylums, moral treatment, deinstitutionalization.
+- Prevalence ~1 in 5 yearly (US).
+- Stigma; person-first language.
+- Cultural concepts of distress.
+> Genes for risk + job loss => **diathesis–stress**
+~ comorbidity = having two or more disorders at once
+~ diathesis = an underlying vulnerability
+? HiTOP improves on DSM by treating problems as | dimensions | sins | single genes | fixed types :: Spectrum.
+? Which is most needed before calling a behavior a disorder? | Distress or impaired function | Being rare | Being odd | Being loud :: Harm.
+! Two clinicians agreeing on a diagnosis shows | reliability | validity | comorbidity | etiology :: Inter-rater.
+! *A person with schizophrenia* is an example of | person-first language | a label | a diagnosis | jargon :: Respect.
+! Rosenhan's 1973 study raised doubts about | labels in hospitals, though its data are disputed | drugs | genes | therapy cost :: Critique.
+#
+^ I can explain anxiety and related disorders.
+- **Specific phobia, social, panic, agoraphobia, GAD**. Separate chapters: **OCD** (obsessions/compulsions), **PTSD** (intrusion, avoidance, mood, arousal > 1 month). **Causes**: conditioning + avoidance (Mowrer), catastrophic misinterpretation (Clark), amygdala, GABA, temperament. **Treat**: **exposure (ERP)**, CBT, SSRIs; benzodiazepines short.
+- Lifetime ~30%.
+- Safety behaviors keep fear.
+- Preparedness.
+> Racing heart → *heart attack!* → more panic => **vicious circle**
+~ exposure = facing a feared thing safely until fear falls
+~ compulsion = an act repeated to lower anxiety
+? The main treatment for OCD is | exposure and response prevention | hypnosis | dream analysis | rest :: ERP.
+? Avoidance keeps a phobia through | negative reinforcement | punishment | extinction | modeling :: Relief.
+! Worry about many things most days for 6 months fits | GAD | panic | PTSD | OCD :: General.
+! PTSD can be diagnosed only after | a month of symptoms | a day | a year | a scan :: Before: acute stress.
+! People fear snakes more easily than cars: | preparedness | GABA | habituation | labeling :: Seligman.
+#
+^ I can explain mood disorders.
+- **MDD**: 5 of 9, 2 weeks, incl. low mood or anhedonia; **persistent**; **bipolar I** (mania ≥ 1 week), **II** (hypomania + MDD). **Causes**: heritability ~40% / ~80%; stress; **Beck** triad, **learned helplessness/hopelessness**, rumination; HPA, monoamine theory incomplete. **Treat**: CBT, behavioral activation, IPT, SSRIs, ECT, TMS, ketamine; **lithium**.
+- **Suicide**: warning signs; ask directly; limit means; crisis line (988 in US).
+- Women ~2×.
+- Relapse prevention.
+> SSRI alone in bipolar => risk of **mania**
+~ anhedonia = loss of interest or pleasure
+~ mania = abnormally high mood and energy with impairment
+? Beck's triad is negative views of | self, world and future | sleep, food, work | past, present, dreams | mind, body, soul :: Cognitive.
+? Asking a person about suicide | does not plant the idea and can help | makes it worse | is illegal | is rude :: Evidence.
+! First-line long-term drug for bipolar I is often | lithium | caffeine | an SSRI alone | benzodiazepine :: Stabilizer.
+! Behavioral activation has patients | schedule rewarding activities | rest more | recall childhood | avoid people :: Reinforce.
+! ECT today is | given under anesthesia, for severe cases | banned | without consent | a punishment :: Effective.
+#
+^ I can explain psychosis.
+- **Schizophrenia**: positive (delusions, hallucinations, disorganized), **negative**, cognitive; ≥ 6 months; ~0.7–1%; onset late teens–20s. **Causes**: MZ ~48%; dopamine (mesolimbic), glutamate; pregnancy, cannabis, city, migration; **expressed emotion** relapse. **Treat**: antipsychotics (D₂; EPS, tardive; metabolic; clozapine), CBTp, family, **early intervention** (CSC), work support.
+- Most are not violent; more often victims.
+- Not split personality.
+- Outcome varied: recovery possible.
+> Sort these: hearing voices, flat expression => Voices are **positive** (added); flat expression is **negative** (missing)
+~ delusion = a firm false belief held against evidence
+~ negative symptom = loss of something normal, such as speech or drive
+? If one identical twin is affected the other is in | about half of cases | all | none | 1% :: Genes not all.
+? Families high in criticism raise | relapse risk | cure rates | IQ | dopamine :: EE.
+! Clozapine is kept for resistant cases due to | a dangerous white cell drop | cost only | taste | weakness :: Blood tests.
+! Schizophrenia is | not multiple personalities | a split self | caused by bad mothers | untreatable :: Myths.
+! Earlier treatment of first psychosis leads to | better outcomes | worse | no change | mania :: DUP.
+#
+^ I can compare treatments.
+- **Psychodynamic, humanistic, behavioral, cognitive, ACT, DBT** (borderline), family, group; **meds**; brain stimulation. **Evidence**: RCT, meta (d ~0.8 vs. none); Dodo bird; common factors, alliance; placebo. **Other disorders**: eating (FBT, CBT-E), substance (MI, methadone), personality, autism, ADHD.
+- Access, culture, telehealth; stepped care. Ethics, consent, confidentiality limits.
+- Combined often best.
+- Lifestyle helps.
+> Severe eating disorder teen => **family-based** treatment first
+~ therapeutic alliance = trust and shared goals of client and therapist
+~ dialectical behavior therapy = skills therapy for intense emotions and self-harm
+? DBT was built by Linehan for | borderline personality disorder | phobias | autism | dementia :: Skills.
+? Motivational interviewing works by | drawing out a person's own reasons to change | scaring | commanding | ignoring :: Ambivalence.
+! *All therapies win equally* is named the | Dodo bird verdict | placebo rule | halo | Barnum effect :: Debated.
+! A therapist may break confidentiality to | prevent serious harm | gossip | please parents of adults | publish names :: Limit.
+! Placebo groups in drug trials are needed as | expectation itself brings improvement | drugs are safe | people lie | law only :: Compare.
+@y3 Biological psychology | The brain and body behind behavior.
+#
+^ I can explain neurons and chemistry.
+- **Resting, action potential, synapse** steps; **NTs**: glutamate, GABA, dopamine (pathways), 5-HT, NE, ACh, endorphins. **Agonist/antagonist**; drugs: caffeine (adenosine), nicotine, opioids, stimulants; tolerance. Glia. Hormones, HPA. **Methods**: EEG (time), **fMRI** (BOLD, space), PET, TMS, lesion, single unit, optogenetics.
+- Reverse inference caution.
+- Split levels.
+- Genes × environment.
+> Curare blocks ACh receptor => **paralysis**: antagonist
+~ BOLD signal = blood oxygen changes used in fMRI
+~ agonist = a drug that copies or boosts a transmitter
+? Which has millisecond timing? | EEG | fMRI | PET | CT :: Electrical.
+? TMS lets researchers | disturb a region briefly to test cause | see blood flow | map genes | stain cells :: Causal.
+! Caffeine keeps you awake by blocking | adenosine receptors | GABA | dopamine | melatonin :: Sleep pressure.
+! *The amygdala lit up, so they were afraid* is | reverse inference | proof | double dissociation | causal :: Many functions.
+! L-dopa helps Parkinson's because it | crosses into the brain and becomes dopamine | blocks ACh | is GABA | kills cells :: Precursor.
+#
+^ I can describe brain systems.
+- **Hind, mid, fore**; lobes; **motor/somatosensory** homunculus; limbic; basal ganglia; cerebellum; **PFC** (Gage; planning), insula. **Lateralization**: split brain (Sperry–Gazzaniga). **Language** Broca/Wernicke; agnosias, neglect. **Plasticity**: Merzenich, phantom limb. Networks: default mode. **Ventricles**, BBB.
+- Double dissociation.
+- 10% myth false.
+- Consciousness disorders.
+> Word in left visual field, split brain => left hand can pick it, **cannot say** it
+~ double dissociation = two patients with opposite losses
+~ plasticity = the brain's ability to reorganize
+? Phineas Gage's injury affected | personality and planning | vision | speech | balance :: PFC.
+? Left-hemisphere control of speech holds in most | right-handed people | nobody | children only | left-eyed people :: ~95%.
+! Phantom limb feelings fit with | neighboring areas taking over cortex | dead nerves only | imagination | damage to eyes :: Remap.
+! Someone who sees but cannot recognize objects has | agnosia | aphasia | apraxia | amnesia :: Ventral.
+! We use only 10% of our brains: | false | true | true at night | true of children :: Scans.
+#
+^ I can explain sleep and rhythms.
+- **SCN** clock ~24.2 h; light → melanopsin; melatonin; *per* genes. **Two-process**: S (adenosine) + C. **Stages** N1–N3, REM; 90 min. **Functions**: restore, clear waste, memory. **Loss**: attention, mood, metabolism. **Disorders**: insomnia (CBT-I), narcolepsy (orexin), apnea, RBD, jet lag. Dreams: activation–synthesis.
+- Teens late phase.
+- REM paralysis.
+- Hygiene tips.
+> Fly east, wake too early for new time => **advance** clock with morning light
+~ suprachiasmatic nucleus = the brain's master clock
+~ orexin = a transmitter that keeps us awake
+? People with narcolepsy often lack | orexin | melatonin | adenosine | GABA :: Hypocretin.
+? Best first treatment of chronic insomnia is | CBT-I | nightly pills forever | alcohol | naps :: Evidence.
+! Deep slow-wave sleep is most in the | first half of the night | last hour | afternoon | REM :: Then REM grows.
+! Blind people without melanopsin cells tend to | drift off the 24-hour day | sleep never | dream more | wake at dawn :: No reset.
+! Muscles are paralyzed in | REM | N3 | N1 | waking :: Brainstem.
+#
+^ I can explain emotion and motivation.
+- **Theories**: James–Lange, Cannon–Bard, Schachter, constructed (Barrett); Ekman debate. **Amygdala**: LeDoux low/high road. Stress: SAM, **HPA** cortisol; Sapolsky; health. **Reward**: dopamine wanting vs. opioid liking (Berridge); **addiction**: cue, tolerance, PFC. **Hunger**: hypothalamus, leptin, ghrelin; thirst; sex; oxytocin.
+- Regulation: reappraisal.
+- Set point debate.
+- Aggression.
+> Leptin-lacking mouse => **obese**, always hungry
+~ incentive salience = the *wanting* pull of a cue
+~ HPA axis = the hormone chain that ends in cortisol
+? Ghrelin | raises hunger | lowers it | makes insulin | causes sleep :: Stomach.
+? Addicts may crave a drug yet not enjoy it much: | wanting ≠ liking | tolerance only | withdrawal only | habituation :: Berridge.
+! LeDoux's fast path goes from thalamus to | amygdala directly | cortex first | hippocampus | cerebellum :: Low road.
+! Long-lasting cortisol can harm the | hippocampus | eye | bones only | tongue :: Memory.
+! Reappraisal means | changing how you interpret a situation | hiding feelings | leaving | drugs :: Healthy.
+@y3 Personality | What makes you, you, and how we know.
+#
+^ I can explain traits.
+- **Allport, Cattell 16PF, Eysenck PEN, Big Five OCEAN** (lexical + factor), HEXACO. **Stability**: rank order rises with age; mean: C, A up, N down. **Heritability** ~40–50%; nonshared environment. **Predict**: C → work, health; N → distress. **Person–situation** (Mischel): r ~.3; interaction; aggregation; if–then signatures. Culture.
+- Dark triad.
+- States vs. traits.
+- Types (MBTI) weak.
+> Twins apart r .5 => **heritable** half
+~ lexical hypothesis = important traits become words
+~ interactionism = behavior from person and situation together
+? Which Big Five trait best predicts job performance overall? | Conscientiousness | Openness | Extraversion | Agreeableness :: Meta-analysis.
+? Mischel's 1968 book argued that | situations matter more than trait tests suggest | traits are perfect | genes rule | Freud was right :: Debate.
+! With age most people become more | conscientious and agreeable | neurotic | open always | extraverted :: Maturity.
+! Averaging behavior over many days makes traits predict | better | worse | equally | not at all :: Aggregate.
+! A flaw of the MBTI is | low retest reliability and forced types | too few items | Big Five basis | cost only :: Dichotomies.
+#
+^ I can explain psychodynamic views.
+- **Freud**: unconscious; id–ego–superego; **defenses**; stages; dreams, slips. **Neo**: Jung (archetypes, introversion), Adler (inferiority), Horney (culture, anxiety), Erikson, Sullivan; **object relations**, **attachment** adult styles. **Critique**: unfalsifiable, cases, sexism; **support**: implicit processes, defenses (repressive coping).
+- Projective tests.
+- Transference.
+- Historical value.
+> Angry at boss, kicks a chair => **displacement**
+~ defense mechanism = an unconscious way to lower anxiety
+~ archetype = a shared inherited image in Jung's theory
+? Seeing your own envy in others is | projection | denial | sublimation | regression :: Freud.
+? Horney answered Freud's *penis envy* by stressing | culture and power | biology | dreams | toilet training :: Social.
+! Turning aggression into surgery or sport is | sublimation | repression | reaction formation | projection :: Mature.
+! The main scientific complaint about Freud is | claims that cannot be tested | too many numbers | no theory | animal studies :: Popper.
+! An adult who avoids closeness and depends on no one shows ___ attachment. | avoidant | anxious | secure | disorganized :: Dismissing.
+#
+^ I can explain humanistic and social-cognitive views.
+- **Rogers**: self-concept, congruence, **unconditional positive regard**, actualizing. **Maslow**. **Existential** (Frankl meaning). **Self-determination**. **Bandura**: reciprocal determinism, **self-efficacy**; **Rotter** locus of control; Kelly constructs; Mischel CAPS, delay of gratification. Dweck mindset. **Self**: esteem, narcissism, narrative identity (McAdams). Positive psychology.
+- Critique: vague, Western.
+- Efficacy sources: mastery, models, persuasion, state.
+- Learned optimism.
+> *I can pass if I study* => **self-efficacy**, internal locus
+~ congruence = match between self-image and experience
+~ reciprocal determinism = person, behavior and environment shaping each other
+? The strongest source of self-efficacy is | mastery experience | praise | watching films | luck :: Doing.
+? *It's all luck and powerful others* is an ___ locus of control. | external | internal | actual | ideal :: Rotter.
+! Rogers thought conditions of worth lead to | incongruence | actualization | id | archetypes :: Conditional love.
+! McAdams studies personality as | a life story | reflexes | genes | IQ :: Narrative.
+! Frankl's therapy centers on | meaning | reward | dreams | reflex :: Logotherapy.
+#
+^ I can judge personality assessment.
+- **Self-report**: NEO, **MMPI** (empirical keying, validity scales), CPI. **Projective**: Rorschach (Exner), TAT: weak validity mostly. Behavioral, observer, ESM, digital traces, implicit. **Reliability, validity, incremental**; response sets: social desirability, acquiescence; faking. **Barnum effect**. Use in hiring: legal, integrity tests.
+- Informants add.
+- Norms, culture fairness.
+- Multitrait–multimethod.
+> *You have great unused capacity* rated 85% accurate => **Barnum**
+~ empirical keying = choosing items that separate groups, whatever they say
+~ incremental validity = prediction added beyond other measures
+? The MMPI's validity scales detect | faking or careless answers | IQ | talent | age :: Lie scale.
+? People accept vague horoscopes as personal due to | the Barnum effect | reliability | norms | keying :: Forer.
+! Rorschach is criticized mainly for | weak validity for many uses | cost of ink | length | language :: Projective.
+! Reverse-scored items help control | acquiescence | age | IQ | sampling :: Yea-saying.
+! Friends' ratings often predict behavior | as well as or better than self-ratings | never | only for children | by law :: Blind spots.
+@y3 Criminology | Why crime happens, how it is counted, and what works.
+#
+^ I can compare theories of crime.
+- **Classical** (Beccaria), **rational choice, routine activity**; **biosocial** (Lombroso rejected; genes × environment, lead). **Psychological**. **Social**: **disorganization** (Shaw–McKay; collective efficacy, Sampson), **strain** (Merton, Agnew), **learning** (Sutherland, Akers), **control** (Hirschi; **self-control** Gottfredson), **labeling** (Lemert, Becker), **conflict**, feminist, critical race. **Life course** (Moffitt; Sampson–Laub turning points).
+- Age–crime curve peaks late teens.
+- Integrate.
+- Crime falls since 1990s: why.
+> Marriage, steady job → desistance => **turning points**
+~ collective efficacy = neighbors' trust and willingness to step in
+~ desistance = stopping offending
+? Moffitt's small group who offend from childhood on are | life-course-persistent | adolescence-limited | late starters | white collar :: ~5%.
+? A cleaned-up lot with fewer thefts fits | routine activity and environment theories | labeling | strain | biology :: Opportunity.
+! Hirschi asks | why people don't commit crime | why they do | who benefits | what genes do :: Bonds.
+! Lombroso's *born criminal* idea is | discredited | proved | current | feminist :: 1876.
+! Secondary deviance follows | being labeled | poverty | leaving school | birth :: Lemert.
+#
+^ I can judge crime measurement.
+- **Police data** (UCR → **NIBRS**), **victim surveys** (NCVS), **self-report**; homicide best measured. **Dark figure**: ~half of violent, ~⅔ of property crimes unreported. Clearance. Rates per 100,000. **Problems**: definitions, recording, police activity, telescoping. Fear vs. risk; media. White-collar undercounted.
+- Triangulate.
+- Trends: US violent peak 1991.
+- Hot spots: ~5% of places, 50% of crime.
+> 30 murders in 600,000 => **5** per 100,000
+~ dark figure of crime = crimes never recorded
+~ telescoping = placing an event in the wrong time period
+?n A city of 250,000 has 20 homicides. What is the rate per 100,000? | 8 |  | 0 :: 20 ÷ 250000 × 100000 = 8
+? A rise in drug arrests may simply show | more policing | more use for sure | fewer police | less crime :: Activity.
+! Victim surveys cannot count | homicide | theft | assault | burglary :: No victim to ask.
+!n 1,000 thefts happen, 400 are reported and 60 cleared. What percent of reported thefts are cleared? | 15 | % | 0 :: 60 ÷ 400 × 100 = 15
+! Whose offending do self-report studies show as closer than arrest data suggest? | Different races and classes | Countries | The old and young | Nobody's :: Selection.
+#
+^ I can evaluate policing.
+- **Models**: reactive, **community, problem-oriented (SARA)**, **hot spots** (works modestly), broken windows (mixed), intelligence-led, predictive (bias loops). **Legitimacy: procedural justice** (Tyler). **Issues**: stops, disparities, force, body cameras (mixed), accountability; training de-escalation. Kansas City patrol experiment 1974. Clearance.
+- Rights: search, Miranda.
+- Alternatives: crisis teams.
+- Displacement small.
+> Cars are stolen nightly from one garage. Use SARA => Scan, analyze (no lights, no guard), respond (light and gate it), then **assess** the change
+~ procedural justice = fair treatment that builds trust
+~ hot spot = a small place with much crime
+? Kansas City found random patrol levels | had little effect on crime | cut crime by half | raised crime | ended fear :: 1974.
+? Focusing on hot spots mostly | reduces crime without simply moving it | moves all crime | does nothing | raises it :: Reviews.
+! Predictive software trained on past arrests can | repeat old bias | remove bias | read minds | be random :: Feedback loop.
+! People obey the law more when they see police as | fair and respectful | frightening | rare | armed :: Tyler.
+! Sending mental health teams to some calls aims to | reduce force and match need | cut pay | raise arrests | delay :: Alternative.
+#
+^ I can evaluate punishment.
+- **Aims**: retribution, deterrence, incapacitation, rehabilitation, **restoration**. **Deterrence**: **certainty > severity**. **Mass incarceration**: US ~530+ per 100,000, racial gaps; war on drugs; plea bargains ~95%; bail. **What works**: **RNR**, CBT, education, reentry; boot camps, Scared Straight fail. **Death penalty**: no proven deterrence; exonerations. Collateral effects on families. Norway.
+- Recidivism ~⅔ rearrested in 3 y.
+- Risk tools: fairness.
+- Cost–benefit.
+> Doubling sentence vs. doubling chance of arrest => **latter** deters more
+~ recidivism = offending again after punishment
+~ restorative justice = repairing harm among victim, offender and community
+? Programs like *Scared Straight* | tend to increase offending | halve it | cure drug use | are untested :: RCTs.
+? The risk–need–responsivity model puts most treatment on | higher-risk people | lowest risk | everyone equally | victims :: Match.
+! US incarceration grew about fivefold from the 1970s mainly due to | policy, not only crime | more murders alone | immigration | aging :: Sentencing.
+! Most US convictions come through | plea bargains | jury trials | judges alone | appeals :: ~95%.
+! A victim meeting the offender to agree on repair is | restorative | retributive | incapacitating | deterrent :: Harm.
+@y3 Public policy | How problems become laws, and laws become results.
+#
+^ I can explain agenda setting.
+- **Problem ≠ condition**. **Kingdon**: problem, policy, politics **streams** → **window**, entrepreneurs. **Punctuated equilibrium** (Baumgartner–Jones), venues, images. **Advocacy coalitions**; focusing events; framing; issue attention cycle (Downs); interests; nondecisions (Bachrach–Baratz). Media, polls.
+- Stages model: simple but useful.
+- Path dependence.
+- Who defines?
+> School shooting + ready bill + new majority => **window** opens
+~ policy window = a short time when change is possible
+~ policy entrepreneur = someone who pushes an idea when the time comes
+? Long calm broken by sudden change is | punctuated equilibrium | incrementalism only | streams | capture :: Friction.
+? Keeping an issue off the table is | nondecision power | framing | veto override | focus group :: Second face.
+! Calling a tax *death tax* or *estate tax* is | framing | evaluation | implementation | rent :: Words.
+! Kingdon's streams must | join | stay apart | vanish | be laws :: Couple.
+! A hurricane drawing attention to flood rules is a | focusing event | coalition | venue | cycle end :: Kingdon.
+#
+^ I can analyze policy.
+- **Bardach's steps**: define, evidence, **alternatives**, **criteria** (effective, efficient, equity, feasible), project, **trade-offs**, decide, tell. **Market failure** rationale; government failure. **Tools**: regulate, tax, subsidy, provide, inform, **nudge**. **CBA**: discount, shadow price, **VSL**; CEA; distribution. Stakeholders. Include status quo.
+- Memo style.
+- Uncertainty: sensitivity.
+- Unintended effects.
+> Benefits 12 M in 1 y, cost 10 M now, r 5% => NPV **+1.43 M**
+~ status quo option = doing nothing new, used as baseline
+~ value of a statistical life = money people trade for small changes in death risk
+?n A rule costs 60 million and saves 6 lives. What is the cost per life saved, in millions? | 10 | million | 0 :: 60 ÷ 6 = 10
+?n People pay 100 each to cut death risk by 1 in 100,000. What VSL does that imply, in millions? | 10 | million | 0 :: 100 × 100000 ÷ 1000000 = 10
+! A carbon tax corrects a | negative externality | public good | monopoly | budget gap only :: Pigou.
+! Which should every option table include? | The status quo | Only new ideas | The author's favorite alone | Slogans :: Baseline.
+! A higher discount rate makes long-run climate benefits look | smaller | larger | the same | infinite :: PV.
+#
+^ I can explain implementation.
+- **Pressman–Wildavsky**: many clearances. **Top-down vs. bottom-up**; **street-level bureaucrats** (Lipsky) discretion. **Principal–agent**, federalism, contracts, capacity; administrative **burden** (Herd–Moynihan). Rule making: notice & comment; capture. Pilots, scale. Logic model: inputs → activities → outputs → outcomes.
+- Clear goals, funds, support.
+- Healthcare.gov.
+- Coproduction.
+> 20 steps each 95% likely => 0.95²⁰ ≈ **36%** all succeed
+~ street-level bureaucrat = a front-line worker who shapes policy by choices
+~ administrative burden = the cost of learning about and proving eligibility
+?n Three needed approvals each have a 0.8 chance. What is the chance of all three? | 0.512 |  | 0 :: 0.8 × 0.8 × 0.8 = 0.512
+? *Number of people trained* is an | output | outcome | input | impact :: Not yet change.
+! Long forms and office visits cause | eligible people to miss benefits | less fraud only | more takers | faster aid :: Burden.
+! A regulator serving the industry it oversees is | captured | neutral | elected | street-level :: Stigler.
+! Teachers adapting a new curriculum shows | bottom-up discretion | veto | nondecision | CBA :: Lipsky.
+#
+^ I can evaluate policy.
+- **Needs, process, outcome, impact, efficiency**. **Counterfactual**; **RCT, RDD, DiD**, matching, synthetic control. **Threats**: selection, history, spillover. **Null** results useful. Cost-effectiveness; heterogeneity; external validity. **Use**: evidence clearinghouses; politics. Goodhart's law. Equity lens; participants' voice.
+- Examples: Head Start, Moving to Opportunity, Oregon Medicaid, Progresa.
+- Preregister.
+- Ethics.
+> Before–after only: trend? => need **comparison** group
+~ counterfactual = what would have happened without the policy
+~ Goodhart's law = a measure that becomes a target stops being a good measure
+? Oregon used a ___ to give out Medicaid slots, allowing strong study. | lottery | queue | test | fee :: Random.
+?n Jobs rose 6 points with training and 4 in a similar group without. What is the effect in points? | 2 |  | 0 :: 6 − 4 = 2
+! Schools paid by test scores cutting art shows | Goodhart's law | RDD | spillover | capture :: Target.
+! If the program also helps neighbors in the control group, the effect is | underestimated | exact | overestimated | zero always :: Spillover.
+! Finding a program does not work is | valuable knowledge | a wasted study | proof of fraud | rare :: Learn.
+@y3 International relations theory | Big ideas about war, order and cooperation.
+#
+^ I can explain realism.
+- **States**, **anarchy**, power, self-help. **Classical** (Thucydides, Machiavelli, Morgenthau: human nature); **structural** (Waltz: distribution; bipolar stable); **offensive** (Mearsheimer) vs. **defensive** (offense–defense, Jervis); neoclassical. **Security dilemma, balance** (internal, external), bandwagon, hegemonic stability, power transition (*Thucydides Trap*).
+- Relative gains.
+- Critique: change, domestic, norms.
+- End of Cold War unpredicted.
+> A builds missiles for defense, B feels threatened => **security dilemma**
+~ anarchy = no authority above states
+~ balancing = joining or arming against the strongest threat
+? Waltz explains outcomes by | the structure of the system | leaders' minds | culture | trade :: Third image.
+? Offensive realists expect great powers to | seek regional hegemony | relax | disarm | trust :: Mearsheimer.
+! Joining the stronger side is | bandwagoning | balancing | buck-passing | appeasing :: Opposite.
+! *The strong do what they can and the weak suffer what they must* is from | Thucydides | Kant | Wilson | Wendt :: Melian.
+! Realists doubt cooperation mainly due to | relative gains and cheating | language | cost | distance :: Trust.
+#
+^ I can explain liberalism.
+- **Kant triangle**: democracy, trade, institutions. **Democratic peace** (norms, structure; robust correlation), **interdependence** (Keohane–Nye), **neoliberal institutionalism**: anarchy but regimes cut costs, monitor, shadow of the future (Axelrod **tit-for-tat**). Liberal order; Ikenberry. Wilson; preference-based (Moravcsik). Two-level games (Putnam).
+- Absolute gains.
+- Critique: 1914 trade; order in crisis.
+- NGOs, MNCs.
+> Repeated PD, high δ => **cooperate**
+~ regime = shared rules and expectations in one area
+~ two-level game = bargaining abroad and at home at once
+? Democratic peace says democracies rarely | fight each other | fight at all | trade | ally :: Dyadic.
+? For Keohane, institutions help mostly by | providing information and lowering costs | using armies | ending anarchy | electing leaders :: Rational.
+! Axelrod's winning strategy was | tit-for-tat | always defect | random | always cooperate :: Nice, provocable.
+! A critic of *trade brings peace* points to | 1914 | 1957 | 1989 | 2004 :: Europe traded a lot.
+! A senate that must ratify gives a negotiator | a stronger hand abroad at times | no power | veto on others | more wars :: Schelling.
+#
+^ I can explain constructivism and critical theories.
+- **Wendt**: *Anarchy is what states make of it*: Hobbesian, Lockean, Kantian cultures. **Norms**: life cycle (Finnemore–Sikkink), taboo (nuclear, Tannenwald), identity. **English School** society of states. **Marxist** world-systems; **feminist** (Enloe, Tickner); **postcolonial**; poststructural; green. Securitization (Copenhagen).
+- Ideas constitute interests.
+- 500 British vs. 5 North Korean nukes.
+- Method: discourse, process.
+> UK nukes don't scare US => **identity** matters
+~ norm = a shared standard of proper behavior
+~ securitization = presenting an issue as an existential threat
+? Norms spread fastest after a | tipping point | war only | vote of UN | treaty expiry :: Cascade.
+? Enloe asks | *Where are the women?* | Who has nukes? | What is power? | Who won? :: Feminist.
+! Calling migration *an invasion* is an example of | securitization | balancing | liberal peace | regime :: Speech act.
+! World-systems theory divides the world into | core, periphery, semiperiphery | East and West | free and unfree | land and sea :: Wallerstein.
+! The English School stresses | an international society with rules | pure anarchy | class | genes :: Bull.
+#
+^ I can analyze security.
+- **War causes** (Fearon): private information, commitment, indivisible; levels of analysis; misperception (Jervis). **Deterrence** (credible, second strike, MAD), compellence; extended; **arms control**; proliferation (Sagan–Waltz). **Civil war**: greed/grievance, state weakness. **Terror**: strategic, networks; counterinsurgency. **Peacekeeping** works (Fortna). R2P, sanctions. **New**: cyber, AI, climate, human security.
+- War deaths long-term trend debated.
+- Alliances: entrap/abandon.
+- Diplomacy.
+> Rising power can't promise restraint later => **commitment** problem
+~ second strike = the ability to hit back after a first attack
+~ human security = safety of people, not only states
+? Fearon asks why war happens though it is | costly for both | cheap | popular | legal :: Bargain exists.
+? Subs help stability by securing | second-strike ability | first strikes | trade | borders :: Hidden.
+! Research finds UN peacekeeping generally | lowers the risk of war returning | raises it | has no effect | ends all war :: Fortna.
+! Fear of being dragged into an ally's war is | entrapment | abandonment | compellence | hedging :: Alliance dilemma.
+! Sanctions work best when goals are | modest and many states join | huge | secret | alone :: ~⅓.
+@y3 Urban studies | How cities grow, house, move and plan.
+#
+^ I can explain urban growth.
+- **Why cities**: **agglomeration** (sharing, matching, learning), transport, market. **Models**: bid-rent (Alonso), Burgess, Hoyt, multiple nuclei; LA School. **Rank–size** (Zipf), primate. **Global cities** (Sassen). Suburbs, sprawl, edge; shrinking (Detroit); megacities; informal. **Growth machine** (Molotch). Jacobs: diversity, *eyes on the street*. Superlinear scaling (~1.15).
+- 56% urban → 68% 2050 (UN).
+- Segregation index.
+- Resilience.
+> City 1: 8 M; rank 4 by Zipf => **2 M**
+~ agglomeration economies = gains from being near others
+~ primate city = one far larger than any other in the country
+?n By the rank–size rule, the largest city has 9 million. How many millions in the 3rd? | 3 | million | 0 :: 9 ÷ 3 = 3
+? Bid-rent theory says land price falls with | distance from the center | height | age | latitude :: Access.
+! *Eyes on the street* is from | Jane Jacobs | Le Corbusier | Moses | Burgess :: 1961.
+! Molotch's growth machine is | a coalition of land interests | a factory | a rail plan | software :: Politics.
+! Workers producing more in dense areas shows | agglomeration | congestion | filtering | sprawl :: Productivity.
+#
+^ I can explain housing.
+- **Tenure**, affordability (≤ 30% income); supply: zoning, land, cost; **filtering**; elasticity. **Policy**: public housing, vouchers, LIHTC, inclusionary, **rent control** (tenants gain, supply falls), YIMBY upzoning. **Gentrification**, displacement; **redlining**, exclusion; Moving to Opportunity. **Homelessness**: housing first. Informal settlements: upgrade, title (de Soto). Land value tax.
+- Vienna social housing.
+- Evictions (Desmond).
+- Mortgage, 2008.
+> Income 4,000, rent 1,600 => **40%**: cost-burdened
+~ filtering = housing passing to lower-income people as it ages
+~ housing first = giving homes without preconditions
+?n Monthly income is 5,000. What is the most rent under the 30% rule? | 1500 |  | 0 :: 5000 × 0.3 = 1500
+? Homelessness across US cities tracks best with | housing costs | drug use | weather | bus routes :: Colburn–Aldern.
+! Housing First programs show | high rates of staying housed | failure | higher cost always | no research :: RCTs.
+! A common side effect of strict rent control is | less rental supply | more building | lower quality of roads | no tenants :: Trade-off.
+! Moving young children to lower-poverty areas led to | higher adult earnings | lower | no change ever | worse health :: Chetty.
+#
+^ I can explain transport.
+- **Accessibility vs. mobility**. **Induced demand** (fundamental law of congestion). **Congestion pricing** (Singapore, London, Stockholm, New York 2025). Modes: capacity: car lane ~1,600 people/h, BRT, metro 40,000+. **TOD**; 15-minute city; complete streets; Vision Zero; parking (Shoup). 4-step model; equity; emissions. AVs, e-bikes.
+- Marchetti: ~1 h/day.
+- Value of time.
+- Speed kills.
+> Widen road 10% => traffic +**~10%** in years
+~ induced demand = new road space drawing new trips
+~ transit-oriented development = dense mixed building around stations
+?n A bus carries 60 and one comes every 2 minutes. How many people per hour? | 1800 |  | 0 :: 60 × 30 = 1800
+? Congestion pricing works by | charging for scarce road space at peak | banning cars | building lanes | free parking :: Externality.
+! A pedestrian's risk of death rises sharply as car speed goes from | 30 to 50 km/h | 5 to 10 | 0 to 5 | 100 to 110 only :: Vision Zero.
+! Free parking, says Shoup, | hides costs and adds traffic | cuts traffic | is efficient | helps walking :: High cost.
+! Accessibility measures | what can be reached in a time | speed | lane length | car sales :: Destinations.
+#
+^ I can explain planning.
+- **History**: Garden City (Howard), Haussmann, City Beautiful, **modernism** (Le Corbusier, Moses), urban renewal; Jacobs; New Urbanism. **Tools**: comprehensive plan, **zoning** (Euclid 1926; use, FAR), environmental review, eminent domain (Kelo). **Theory**: rational, incremental (Lindblom), **advocacy** (Davidoff), communicative; **ladder of participation** (Arnstein). Climate: adapt, heat islands, green infrastructure. NIMBY. GIS.
+- Equity planning.
+- Tactical urbanism.
+- Copenhagen, Curitiba.
+> Lot 1,000 m², FAR 3 => **3,000 m²** floor
+~ floor area ratio = total floor area over lot area
+~ urban heat island = a city warmer than its surroundings
+?n A 2,000 m² lot has FAR 4 and the building covers half of it. How many full floors? | 8 |  | 0 :: 2000 × 4 ÷ 1000 = 8
+? On Arnstein's ladder, a meeting that only informs is | tokenism | citizen control | partnership | delegated power :: Low rung.
+! Davidoff wanted planners to | speak for groups left out | stay neutral | serve builders | draw parks only :: Advocacy.
+! Trees and pale roofs help cities by | cooling them | raising rent | adding noise | slowing rain only :: Heat island.
+! Single-family-only zoning tends to | limit supply and separate incomes | mix incomes | cut car use | lower prices :: Exclusion.

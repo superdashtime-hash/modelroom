@@ -1,0 +1,478 @@
+@g7 Phrases, clauses and modifiers | Put every part of a sentence where it belongs.
+#
+^ I can tell phrases from clauses and name clause types.
+- **Phrase**: no subject–verb pair (*under the old bridge*). **Clause**: has both.
+- **Independent** clause stands alone. **Dependent** (subordinate) cannot: *because it rained*.
+- Kinds of dependent clause: **adjective** (*who, which, that*), **adverb** (*when, if, although*), **noun** (*What she said* surprised us).
+- **Simple** 1 independent; **compound** 2; **complex** 1 + dependent; **compound-complex** 2 + dependent.
+> *Although he was tired, Sam ran, and he won.* => **Compound-complex**
+~ phrase = a group of words without a subject and verb pair
+~ dependent clause = a clause that cannot stand alone
+? *after the game ended* is a | dependent clause | phrase | independent clause | sentence :: It has a subject and verb but does not stand alone.
+? *running down the hill* is a | phrase | dependent clause | independent clause | compound sentence :: No subject.
+! *The dog that bit me ran away.* The dependent clause is | that bit me | The dog ran away | ran away | The dog :: An adjective clause.
+! *I cooked, and she cleaned.* This is | compound | simple | complex | compound-complex :: Two independent clauses.
+! In *What you need is sleep*, the clause *What you need* acts as | a noun | an adjective | an adverb | a verb :: It is the subject.
+#
+^ I can fix misplaced modifiers.
+- A **modifier** should sit **next to** what it describes.
+- **Misplaced**: *She served soup to guests in paper bowls.* Fix: *She served guests soup in paper bowls.*
+- Watch **only, almost, nearly, just**: *I almost ate all of it* / *I ate almost all of it*.
+> *I saw a deer driving to work.* => ***Driving to work, I saw a deer.***
+~ modifier = a word or group of words that describes another
+~ misplaced modifier = a modifier too far from what it describes
+? Fix: *He wore a hat on his head that was too small.* | On his head he wore a hat that was too small. | He wore on a hat too small. | His head wore a hat too small. | A hat that was small on his head he wore too. :: The hat was small.
+? *Only Ana ate cake* means | no one else ate cake | Ana ate nothing else | Ana just tasted it | Ana owns a cake :: *Only* limits Ana.
+! Which is misplaced? | We found the keys walking the dog. | Walking the dog, we found the keys. | We found the keys while we walked the dog. | The keys were found by us. :: The keys were not walking.
+! *She nearly earned $100* suggests she | did not get it | earned $95 | earned exactly $100 | lost $100 :: Compare *earned nearly $100*.
+! Which is clear? | The boy with the red bat hit the ball. | The boy hit the ball with the red bat's friend. | The ball hit the boy with the bat red. | With red, the boy hit the bat ball. :: The phrase is next to boy.
+#
+^ I can fix dangling modifiers.
+- **Dangling**: what it describes is **missing**. *Walking home, the rain began.* Who was walking?
+- Fix 1: name the doer right after the comma: *Walking home, **I** felt the rain begin.* Fix 2: make a clause: ***As I walked** home, the rain began.*
+- Test: the word right after the comma must be the one doing the *-ing*.
+> *After eating lunch, the bell rang.* => *After **we ate** lunch, the bell rang.*
+~ dangling modifier = a modifier with nothing in the sentence to describe
+? Which has a dangling modifier? | Tired from the trip, the bed looked good. | Tired from the trip, Leo lay down. | Leo was tired from the trip. | Because he was tired, Leo slept. :: The bed was not tired.
+? Fix: *Running late, the bus was missed.* | Running late, Mia missed the bus. | Late running, the bus missed. | The bus was running late, missed. | Running late, it was missed by the bus. :: Mia was late.
+! *To win the game, practice is needed.* Better: | To win the game, you need practice. | To win, practice needs the game. | Practice to win is needed the game. | Winning the game, practice is. :: Name who.
+! Which is right? | Covered in mud, the dog ran inside. | Covered in mud, the door opened. | Covered in mud, Mom yelled at the dog. | Covered in mud, the floor was wet by the dog. :: The dog is muddy.
+! The word after the opening phrase's comma should be | the doer | a verb | a place | an adverb :: It names who the phrase is about.
+#
+^ I can combine sentences.
+- Pick the link that shows the **relationship**: *because* (cause), *although* (contrast), *while* (time), *who/which* (extra detail).
+- Turn a sentence into an **appositive** or **participial phrase**: *Ms. Diaz is our coach. She called us.* → *Ms. Diaz, **our coach**, called us.*
+- **Coordinate adjectives** take a comma if you can swap them or put *and* between: *a cold, windy day* but *a big red barn*.
+- Cut **repeated** words.
+> *The bridge is old. It was built in 1890. It shakes.* => ***The old bridge, built in 1890, shakes.***
+~ coordinate adjectives = equal adjectives separated by a comma
+? Which needs a comma? | a long, boring talk | a small brick house | three old cars | a dark blue coat :: Long and boring can swap.
+? Best link: *She was ill. She came.* | Although she was ill, she came. | Because she was ill, she came. | She was ill, so she came. | Ill if she came. :: Contrast.
+! Combine: *Rome is a city. It is in Italy. It is very old.* | Rome, a city in Italy, is very old. | Rome is a city, it is in Italy, it is old. | Rome Italy old. | Rome is, a city in Italy, old very. :: An appositive.
+! Combine: *The phone rang. Everyone froze.* | When the phone rang, everyone froze. | The phone rang everyone froze. | Although the phone, froze. | Everyone rang, the phone froze. :: Time.
+! What is wrong in *a big, red barn*? | No comma is needed | It needs two commas | Red comes first | Nothing at all :: You would not say red big barn.
+@g7 Theme and how it develops | Follow a big idea from the first page to the last.
+#
+^ I can track a theme across a text.
+- **Topic**: a word (*power*). **Theme**: a statement (*Power tests who you really are*).
+- Look for **patterns**: repeated images, symbols, words, hard choices.
+- Note how it appears at the **start, middle and end**. Does it deepen or turn?
+- A story can have more than one theme.
+> A locked garden, a sick boy, both slowly open and grow. => ***Care brings people and places back to life.***
+~ theme = a statement about life that a text supports
+~ motif = an image or idea that comes back
+? Which is a theme? | Fear shrinks when it is shared. | Fear | A boy and a ghost | The scary house :: A full statement.
+? A bird in a cage keeps appearing. It is a | motif | climax | narrator | setting :: It returns with meaning.
+! Which sentence is too broad to be a good theme? | Life is hard. | Loyalty can cost you your freedom. | Secrets grow heavier with time. | Pride blinds people to help. :: It fits any story.
+! To track a theme you should | note where it appears and changes | read only the end | count pages | list names :: Follow it.
+! A theme should fit | the whole text | one line | the cover | only the hero :: All the evidence.
+#
+^ I can link theme to setting and character.
+- Characters' **choices** and their **results** carry the theme.
+- **Setting** presses on them: war, a strict school, a drought.
+- **Contrasting** characters (**foils**) show two answers to one question.
+- Write: *Because [setting], [character] must …, which shows that …*
+> In a town of rationing, a girl shares her bread and gains friends. => ***Generosity means most when there is little.***
+~ foil = a character who contrasts with another
+? Two brothers face the same loss. One turns bitter, the other kind. They are | foils | narrators | settings | symbols :: Opposite answers.
+? What best reveals theme? | What a character learns from a choice | Eye color | A page number | The font :: Result shows meaning.
+! A story on a sinking ship tests who will help. Setting | forces the choice | is not important | is the narrator | is a foil :: There is no time or room.
+! A greedy man loses his friends. The theme likely | warns about greed | praises greed | is about boats | is not there :: Result = judgment.
+! A drought makes neighbors fight over a well. It shows how | setting drives conflict | plots end | poems rhyme | narrators lie :: Scarcity.
+#
+^ I can back up a theme with evidence.
+- Choose **2–3** moments: early, turning point, end.
+- **Quote sandwich**: introduce, quote, explain.
+- Explain **how** the evidence shows the theme; do not just retell.
+- Use **present tense** for literature.
+> Quote: *When Ona gives away the last coin, she says, "It was never mine."* Explain it. => **This shows** that she values people over money.
+~ quote sandwich = introduce, quote and explain a piece of evidence
+? What comes after a quote? | An explanation | Another quote only | The end | A new topic :: Link it to the theme.
+? Which tense for a story? | She hides the letter. | She hid the letter yesterday to me. | She will have hid. | She had been hide. :: Literary present.
+! Theme: *Courage is quiet.* Best evidence? | She keeps walking to school past the jeering crowd | She has brown hair | The school is brick | It is Monday :: Quiet action.
+! Which only retells? | Then he goes home and eats. | His silence shows guilt. | This choice reveals his fear. | The broken cup stands for the family. :: No meaning given.
+! Why use moments from different parts? | To show the theme develops | To fill space | To skip the middle | To confuse :: From start to end.
+#
+^ I can write an objective summary of literature.
+- **SWBST**: Somebody, Wanted, But, So, Then.
+- Include main characters, conflict, turning point, result, and the theme.
+- No opinions, no quotes needed, no small details.
+- Present tense.
+> *Goldilocks* => *A girl enters a bear family's home and uses their things, but is found and flees.*
+~ objective = free of personal opinion
+? In SWBST, *But* tells the | problem | hero | ending | goal :: What gets in the way.
+? Which line belongs in a summary? | Jonas learns the truth and escapes. | I loved Jonas. | Jonas has pale eyes. | It is a must-read. :: Key event, no opinion.
+! How long is a good summary? | Much shorter than the text | As long | Longer | One word :: Only the main points.
+! Which is an opinion? | The ending is unfair. | The king dies. | Ana leaves home. | The brothers reunite. :: It judges.
+! Put in order: So, Somebody, But, Wanted, Then. | Somebody, Wanted, But, So, Then | Wanted, So, But, Somebody, Then | But, So, Then, Wanted, Somebody | Then, So, But, Wanted, Somebody :: SWBST.
+@g7 Poetry and drama | Hear how sound and form carry meaning.
+#
+^ I can analyze sound and rhythm.
+- **Meter**: a pattern of stressed and unstressed beats. **Iamb**: da-DUM. **Iambic pentameter**: 5 iambs.
+- **Alliteration** (first sounds), **assonance** (vowels inside), **consonance** (consonants), **onomatopoeia** (buzz).
+- **Rhyme scheme**: ABAB, AABB. **Slant rhyme**: near rhyme (*soul/all*).
+- Ask: what does the sound **do**? Hard sounds feel harsh; long vowels slow you.
+> *"Double, double toil and trouble"*: => alliteration and a heavy beat sound like a **spell**.
+~ meter = a regular pattern of beats
+~ iamb = an unstressed beat followed by a stressed one
+~ assonance = repeated vowel sounds inside words
+? *The rain in Spain stays mainly* shows | assonance | onomatopoeia | simile | meter only :: Long a.
+?n How many syllables are in a line of iambic pentameter? | 10 | syllables | 0 :: 5 × 2 = 10
+! *Crack, snap, hiss* are | onomatopoeia | metaphors | slant rhymes | stanzas :: Words that sound like what they mean.
+! Rhymes: *night, day, light, way*. Scheme? | ABAB | AABB | ABBA | ABCB :: Night/light, day/way.
+! Harsh *k* and *t* sounds in a war poem make it feel | violent | sleepy | sweet | slow :: Like shots.
+#
+^ I can link form and meaning.
+- **Sonnet**: 14 lines, often about love, with a **turn** (volta). **Haiku**: 5-7-5. **Free verse**: no set pattern. **Ode, elegy** (for the dead), **ballad** (story), **villanelle**.
+- **Line breaks** and **enjambment** (running over) change speed and stress. **Caesura**: a pause inside a line.
+- White space can show silence. Shape can match subject.
+> A poem about loneliness has one word on a line. => The **space around it** looks lonely.
+~ stanza = a group of lines in a poem
+~ enjambment = a sentence that runs over the end of a line
+~ volta = the turn in a poem's thought
+? How many lines has a sonnet? | 14 | 10 | 12 | 20 :: Shakespeare wrote 154 of them.
+? A poem that mourns someone is an | elegy | ode | epic | anthem :: *O Captain! My Captain!*
+! Why might a poet use free verse? | To sound natural or free | To obey rules | To rhyme more | To be shorter :: Form fits the idea.
+! *But* at line 9 of a sonnet often marks the | volta | title | rhyme | meter :: The argument turns.
+! Short broken lines in a poem about running suggest | breathlessness | sleep | wealth | a long life :: Form mirrors action.
+#
+^ I can explain soliloquies and other parts of drama.
+- **Soliloquy**: a character alone speaks thoughts aloud. **Monologue**: a long speech to others. **Aside**: to the audience; others do not hear.
+- **Dramatic irony**: we know what a character does not.
+- **Acts** and **scenes**; **stage directions** in italics.
+- **Tragedy** ends in disaster, **comedy** happily.
+> *"To be, or not to be"*: Hamlet, alone. => A **soliloquy**: we hear his doubt.
+~ soliloquy = a speech of a character's thoughts, alone on stage
+~ aside = words only the audience hears
+~ dramatic irony = when the audience knows more than a character
+? We know the letter is fake, but Malvolio does not. This is | dramatic irony | an aside | meter | a monologue :: We know more.
+? A long speech to other characters is a | monologue | soliloquy | aside | chorus :: They hear it.
+! What does a soliloquy give the audience? | A character's true thoughts | Lighting cues | A song | The ending :: No reason to lie.
+! *(Whispers to audience) He suspects nothing.* | Aside | Soliloquy | Scene | Act :: Others on stage do not hear.
+! How do plays mostly show character? | Speech and action | Long description | Narrator's notes | Footnotes :: No narrator.
+#
+^ I can compare a text with a film or performance.
+- Text: you **imagine**; you get thoughts and exact words. Film: **light, sound, music, camera, acting** decide for you.
+- **Close-up**: feeling. **Low angle**: power. **High angle**: weakness. **Dark light**: danger.
+- What was **cut, added, changed**, and why? What effect does it have?
+> The book says *he was afraid*. The film shows shaking hands and silence. => Same idea; the film uses a **close-up and sound**.
+~ adaptation = a work remade in another form
+? A low camera angle makes a character look | powerful | weak | sad | far :: We look up.
+? What can a novel do more easily than a film? | Give inner thoughts | Play music | Show a face | Move fast :: In the character's words.
+! A film leaves out a minor character. Most likely to | save time | change the author | please the book | add length :: Films are short.
+! Low, slow music as a door opens builds | tension | comedy | rhyme | a flashback :: Sound sets mood.
+! Which is a strong comparison? | The film's dim light makes the same scene more frightening than the page. | The film is better. | The book is long. | I saw it. :: Names a tool and its effect.
+@g7 Informational texts | See how facts, people and events fit together.
+#
+^ I can find two or more central ideas.
+- Long texts often build **several** central ideas. Track each with its evidence.
+- Ask of each section: *What point does this make?* Then see how they join.
+- Check with the **title, headings, topic sentences, repeated terms**.
+> Part 1: bees feed us. Part 2: bees are dying. Central ideas => **We depend on bees**, and **they are in danger**.
+~ central idea = a main point developed through a text
+? How do you find a second central idea? | See if sections make different points | Read the last word | Look for a date | Count photos :: Each needs support.
+? A text covers the cost of the canal and the lives lost. Ideas? | It cost much money and many lives | Canals are wet | Workers ate lunch | Ships are big :: Two main points.
+! A central idea must be supported by | many details | one joke | the font | the index :: Across the text.
+! Which is only a detail? | The bridge has 600 bolts. | The bridge changed the city. | Building it cost lives. | Trade grew because of it. :: A small fact.
+! Two central ideas in a text usually | connect | clash always | are unrelated | cancel :: One leads to the other.
+#
+^ I can explain how people, events and ideas interact.
+- **People shape events** (*Parks's refusal set off a boycott*), **events shape people**, **ideas shape both**.
+- Look for *led to, influenced, as a result, inspired*.
+- Draw arrows: A → B → C.
+> How did Gutenberg's press lead to new ideas? => Press → cheap books → more readers → **new ideas spread**
+~ influence = to have an effect on
+? *Reading Thoreau led Gandhi to nonviolence, which inspired King.* This shows | ideas passing between people | a coincidence | a setting | a rhyme :: A chain of influence.
+? Which signals influence? | inspired | next to | also | under :: One acts on another.
+! *The drought pushed families west, where they faced low pay.* What started it? | The drought | Low pay | The west | Families :: First cause.
+! An event that changes a leader's mind shows | events shaping people | people shaping events | nothing | a text feature :: Direction of the arrow.
+! What is the best tool to see a chain of causes? | A flow chart | A pie chart | A map key | A glossary :: Arrows.
+#
+^ I can analyze structure.
+- **Chronological, compare–contrast, cause–effect, problem–solution, description, argument**.
+- Ask how a **paragraph** or section **fits**: does it define, give an example, shift, or answer an objection?
+- **Headings, sidebars, graphics** add or repeat ideas.
+> A text on plastic opens with a turtle's story. Why? => To **hook** readers and make the problem real.
+~ structure = the way a text is organized
+? *Unlike frogs, toads have dry skin.* Structure? | Compare–contrast | Problem–solution | Chronological | Argument :: Unlike.
+? Why would a section define a term? | So the rest can be understood | To end the text | To fill space | To disagree :: It sets a base.
+! A text gives three causes, then what came of them. | Cause–effect | Description | Sequence of a recipe | Compare–contrast :: Causes and results.
+! A paragraph begins *However, not all scientists agree.* It | shifts to another view | concludes | defines | gives a date :: However.
+! A sidebar usually | adds extra detail | states the thesis | lists errors | ends the text :: Off to the side.
+#
+^ I can explain an author's purpose and view.
+- Purpose: **inform, persuade, entertain, explain, reflect**, often more than one.
+- Point of view shows in **word choice, what is stressed or left out**, and how the author **separates** their view from others.
+- *Some claim … but in fact …* marks the author's position.
+> *Zoos **claim** to protect animals.* What does *claim* hint? => The author **doubts** it.
+~ stance = the author's position on an issue
+? *Thankfully, the law passed.* The author | supports the law | opposes it | is neutral | wrote it :: Thankfully.
+? A recipe's purpose is to | explain how | persuade | entertain | mourn :: Steps.
+! How does an author set themselves apart from others? | Critics argue …, but the data show … | They stop writing | They use bold | They agree with all :: Names the other view, then answers.
+! A travel ad says little about the rainy season. This is | leaving out facts | a citation | balance | a glossary :: It serves the purpose.
+! *So-called experts* shows the author | does not respect them | admires them | is one | quotes them :: A loaded phrase.
+@g7 Evaluating arguments | Decide which claims deserve belief.
+#
+^ I can judge claims and reasoning.
+- **Sound** reasoning: the reasons **lead to** the claim. Ask: *If this were true, would the claim follow?*
+- A claim can be **true** but badly argued. Judge the reasoning, not only the claim.
+- **Fallacies**: **slippery slope** (one step → disaster), **either/or**, **circular** (*it's best because it's better*), **red herring** (off topic), **straw man** (twisting the other side).
+> *If we allow gum, soon kids will bring whole meals!* => **Slippery slope**
+~ sound = logical and well supported
+~ straw man = a false, weaker version of the other side's view
+? *Either you love this plan or you hate our school.* | Either/or | Circular | Red herring | Sound :: There are other choices.
+? *He is honest because he never lies.* | Circular | Slippery slope | Straw man | Bandwagon :: Says the same twice.
+! *You ask about my grades? Look at how clean my room is!* | Red herring | Straw man | Either/or | Sound :: Changes the subject.
+! *She wants less homework, so she thinks learning is worthless.* | Straw man | Circular | Red herring | Bandwagon :: She did not say that.
+! Reasoning is sound when | the reasons lead to the claim | it is loud | it is short | many agree :: Logic.
+#
+^ I can judge evidence.
+- **Relevant**, **sufficient**, **credible**, **current**.
+- Types: **statistics, examples, expert testimony, anecdotes** (one story; weakest).
+- Check: sample size, who paid, date, exact words.
+- Percents can hide small numbers: *up 100%* may be from 1 to 2.
+> *9 of 10 dentists agree!* What do you ask? => **How many were asked, by whom, and what exactly?**
+~ credible = able to be trusted
+~ anecdote = a short personal story
+? Weakest proof for a claim about millions? | One person's story | A national study | Census data | Three studies that agree :: One case.
+? A 1985 article on cell phones is weak because it is | out of date | too long | relevant | credible :: Things changed.
+! *Crime doubled!* From 2 cases to 4. This is | true but misleading | false | sufficient | an anecdote :: Small base.
+! Claim: *Uniforms raise grades.* Which is relevant? | Grades before and after uniforms | The color of uniforms | Cost of shoes | A photo of a school :: Measures the claim.
+! Who is the most credible on earthquakes? | A geologist | A movie star | A house seller | A neighbor :: Expert in the field.
+#
+^ I can detect bias.
+- **Bias**: a lean that affects judgment. Signs: **loaded words**, **one side only**, **cherry-picking**, **money or gain**.
+- **Everyone** has a view. Good writers **admit** it and treat others fairly.
+- Compare how **different sources** tell the same event.
+- Watch your own **confirmation bias**: liking what agrees with you.
+> *Rioters* or *protesters*? => The word shows the writer's **lean**.
+~ confirmation bias = noticing only what fits what you already believe
+~ cherry-picking = choosing only the data that helps you
+? A study of candy paid for by a candy company may have | a conflict of interest | no bias | perfect data | an anecdote :: It gains.
+? Showing only the three good years of ten is | cherry-picking | fair | lateral reading | citing :: Hides the rest.
+! You believe a post right away because it fits your view. | Confirmation bias | Straw man | Credibility | Slippery slope :: Check it the same way.
+! Which headline is most neutral? | Council approves tax by 4–3 vote | Council grabs your cash | Heroes save schools with tax | Foolish vote hits families :: Facts only.
+! To balance bias, read | several sources | only one | only headlines | comments :: Compare.
+#
+^ I can compare how authors shape one topic.
+- Same facts, different **emphasis, evidence, interpretation**.
+- Make a chart: claim, evidence, tone, omissions.
+- Judge which is better **supported**, not which you like.
+> A on a factory: *500 jobs*. B: *smoke near the school*. => They **choose different facts** to stress.
+~ emphasis = what a writer gives the most weight
+? Writers differ most in | what they stress | the alphabet | the date | the topic itself :: Emphasis.
+? To judge two arguments you compare | evidence and reasoning | length | authors' ages | page color :: Support.
+! A stresses cost; B stresses safety. A fair reader | weighs both | picks A at once | ignores both | adds gossip :: Then decides.
+! Which would show that B left something out? | A gives a fact B never mentions | B is longer | A has a title | Both have dates :: Omission.
+! *Both agree the river is polluted, but A blames farms and B blames the city.* They differ on | cause | fact of pollution | the river | nothing :: Interpretation.
+@g7 Argument essays | Make a case that can stand up to a critic.
+#
+^ I can write a claim and answer a counterclaim.
+- **Claim**: arguable, specific, one sentence: *Our city should ban leaf blowers before 9 a.m.*
+- **Counterclaim**: the best point against you. Then **rebut** it: *Some say … **However**, …*
+- Do not pick a silly counterclaim; a strong one makes you look fair.
+> Counter: *Uniforms limit freedom.* Rebut? => ***However**, students can still express themselves with hair, shoes and clubs.*
+~ rebuttal = an answer that weakens a counterclaim
+~ thesis = the main claim of an essay
+? Which is arguable? | Schools should teach cooking. | Schools have rooms. | Cooking uses heat. | I like to cook. :: People disagree.
+? Which begins a rebuttal? | However, the data show | Some people say | In conclusion | For example :: It turns back to your side.
+! Which claim is most specific? | Our school should open the gym at lunch. | Exercise is good. | Things should change. | Gyms exist. :: Who, what, when.
+! Why include a counterclaim? | To show you have thought it through | To lose | To add words | To change topic :: It builds trust.
+! *Some say recycling costs too much. However, landfills cost more each year.* The second sentence is the | rebuttal | claim | counterclaim | hook :: It answers.
+#
+^ I can organize reasons and evidence.
+- Order: hook + background + thesis; reason 1; reason 2; counterclaim and rebuttal; conclusion.
+- Put your **strongest** reason last or first, not in the middle.
+- Each paragraph: **reason → evidence → explanation → link**.
+- **Transitions**: *for instance, furthermore, consequently*.
+> Reason: *Later starts help health.* Evidence? => *Teens who start at 8:30 or later **sleep about 30 more minutes**.*
+~ transition = a word or phrase that links ideas
+? What should follow evidence? | Explanation | A new claim | Nothing | The title :: Tell why it matters.
+? Which adds a point? | Furthermore | However | Although | Unless :: In addition.
+! Which paragraph order is right? | Reason, evidence, explanation | Evidence, title, reason | Explanation, reason, hook | Link, hook, evidence :: Claim small, then prove.
+! *Consequently* shows | result | contrast | example | time only :: As a result.
+! Two reasons say the same thing. You should | merge them and find another | keep both | repeat a third time | delete the thesis :: Each must add.
+#
+^ I can keep a formal style.
+- No slang, contractions sparingly, no *I think* (it is weaker).
+- **Precise** words: *harmful* not *bad*. Active verbs.
+- Avoid *you* and *a lot*. Use third person.
+- Respectful tone even toward opponents.
+> *I think kids get way too much homework and it's dumb.* => ***Students receive more homework than research supports.***
+~ formal style = careful, exact language for school and work
+? Which is formal? | The policy reduces waste. | The policy is awesome. | You guys need this. | It's kinda good. :: Exact.
+? Why cut *I think*? | It weakens the claim | It is a lie | It is spelled wrong | It is rude :: Just state it.
+! Replace *a lot of kids*. | many students | tons of kids | loads | kids galore :: Formal and brief.
+! Best verb: *Smoke ___ the lungs.* | damages | messes up | does stuff to | gets :: Precise.
+! Which respects opponents? | Critics raise a fair concern about cost. | Only fools disagree. | They are lying. | Nobody cares what they say. :: Then answer it.
+#
+^ I can write a strong conclusion.
+- **Restate** the thesis in **new words**, **sum up** the reasons, then widen: *So what?* **Call to action** or a lasting image.
+- No new evidence. No *In conclusion, that is my essay.*
+- Echo the hook to close the circle.
+> Thesis: *Ban early leaf blowers.* End: => ***A quiet morning costs the city nothing. It is time to give it back.***
+~ call to action = a line that asks readers to do something
+? What does not belong in a conclusion? | A new statistic | The thesis reworded | A final thought | A call to action :: Too late to explain.
+? *So what?* asks for | why it matters | a joke | the date | more reasons :: The larger meaning.
+! Which is a call to action? | Write to the council today. | Trees are tall. | There are three reasons. | I have finished. :: Do something.
+! To echo the hook means to | return to the opening image or idea | copy the first line | shout | add a hook :: Full circle.
+! Which restates *Schools should plant gardens*? | A garden belongs beside every classroom. | Schools should plant gardens. | Gardens are green. | Do schools exist? :: Same claim, new words.
+@g7 Research projects | Ask well, check sources and give credit.
+#
+^ I can write a focused research question.
+- Good: **open**, **narrow**, answerable, worth asking. *How did the 1918 flu change U.S. schools?*
+- Too **broad**: *What is flu?* Too **narrow**: *When did it begin?*
+- Let it **change** as you learn. Add 3–4 smaller questions.
+- Choose **keywords**; use quotation marks and *AND*.
+> Narrow *sharks*. => ***How does losing sharks affect coral reefs?***
+~ research question = the question a project sets out to answer
+? Which is best? | How does screen time affect teens' sleep? | What is sleep? | Is sleep good? | How long is a night? :: Open and focused.
+? Which is too broad? | What is history? | Why did Rome build aqueducts? | How did tea change Boston? | How do bees find flowers? :: Endless.
+! Searching *"coral bleaching" AND cause* finds pages with | the exact phrase and the word cause | either word | no coral | only pictures :: Quotes hold words together.
+! Midway, you learn your question has no sources. You | adjust the question | quit | invent facts | copy one :: Normal in research.
+! A yes/no question is weak because | it needs no exploring | it is rude | it is long | it is a fact :: One word ends it.
+#
+^ I can judge sources.
+- **CRAAP**: **C**urrency, **R**elevance, **A**uthority, **A**ccuracy, **P**urpose.
+- **Primary** (diary, data, photo) and **secondary** (book about it).
+- **.gov, .edu** are often good; **.com, .org** vary. Wikipedia: good to **start**; use its references.
+- Agree with **two other** sources.
+> A page on vaccines sells vitamins and names no author. => Fails **Authority** and **Purpose**.
+~ primary source = a source made at the time by someone involved
+~ authority = the author's knowledge and right to speak on it
+? Which letter asks *Who wrote it?* | Authority | Currency | Relevance | Purpose :: Expertise.
+? A soldier's letter from 1863 is | primary | secondary | fiction | an index :: From the time.
+! Purpose asks | why it was made | when | how long | what color :: To inform or sell?
+! How should you use an encyclopedia article? | For background and its source list | As your only source | Copy it | Never :: Start there.
+! Three good sites agree and one blog does not. Trust | the three, but check why it differs | the blog | none | the newest only :: Corroborate.
+#
+^ I can paraphrase without plagiarizing.
+- **Quote**: exact words in quotation marks. **Paraphrase**: your words **and** your sentence structure, same length. **Summary**: shorter.
+- Method: read, **look away**, write, compare.
+- All three need a **citation**.
+- Swapping a few words is **patchwriting**: still plagiarism.
+> *"Bats can eat up to 1,000 insects an hour."* => ***In a single hour, one bat may catch as many as a thousand bugs** (Lee 12).*
+~ paraphrase = put into your own words and structure
+~ patchwriting = changing only a few words of a source
+? Changing *big* to *large* and keeping the rest is | plagiarism | a paraphrase | a quote | a summary :: Structure is the same.
+? Does a paraphrase need a citation? | Yes | No | Only if long | Only online :: The idea is theirs.
+! When is a direct quote best? | When the exact words matter | Always | Never | When you are tired :: Famous or precise wording.
+! What need not be cited? | Common knowledge, like Paris is in France | A study's result | A writer's theory | A photo :: Known to all.
+! The first step in paraphrasing is | understand it | copy it | change every third word | cite it wrong :: Then look away.
+#
+^ I can cite sources.
+- **MLA** in-text: (Author page): (Lee 12). No author: (*"Short Title"*).
+- **Works Cited**: author, title, publisher, date, URL; **alphabetical**; hanging indent.
+- Article titles in **quotation marks**, books and sites in *italics*.
+- Every in-text citation matches an entry, and the other way round.
+> Lee, Ann. *Night Wings*. Reef Press, 2019. In text? => **(Lee 12)**
+~ citation = a note that tells where information came from
+~ Works Cited = the list of sources at the end in MLA style
+? An MLA in-text citation has | author and page | title and date | URL | your name :: No comma.
+? Works Cited is ordered | alphabetically | by date | by length | by use :: By author's last name.
+! Which goes in quotation marks? | An article title | A book title | A publisher | A page number :: Short works.
+! Why cite? | Give credit and let readers check | To add length | To hide | To impress only :: Honesty and proof.
+! A text has (Ruiz 4), but no Ruiz in the list. | An entry is missing | It is fine | Delete all | Ruiz is the title :: They must match.
+@g7 Historical fiction and memoir | Real times, told as stories.
+#
+^ I can separate fact from fiction.
+- **Historical fiction**: real time and place, some real events; invented characters or talk.
+- Compare with a **historical account**: what is the same, changed, added?
+- Writers change things for **drama** or to give a **voice** to people left out.
+- An **author's note** often says what is real. **Anachronism**: something in the wrong time.
+> A boy in 1776 checks his wristwatch. => **Anachronism**
+~ historical fiction = an invented story set in a real past
+~ anachronism = something that does not belong in the time shown
+? In a novel on the Civil War, what is most likely invented? | A soldier's private talk | Gettysburg | Lincoln | The year 1863 :: No record.
+? Where would you learn what is real in a novel? | Author's note | Cover art | Chapter titles | Last line :: Often at the back.
+! Why might a writer invent an enslaved girl's story? | Few such voices were written down | To lie | To save paper | It is easier than fact :: Fill a silence.
+! Which is an anachronism in ancient Rome? | A potato | Wheat | Olives | A sword :: From the Americas.
+! Best way to check a scene? | Compare with historical sources | Trust it | Ask a friend | Watch the film :: Test it.
+#
+^ I can analyze voice in memoir.
+- **Memoir**: true, by the person, about **part** of a life and what it meant. **Autobiography**: the whole life.
+- **Two selves**: the one **then** and the one **now** who looks back.
+- **Voice**: word choice, rhythm, humor, honesty.
+- Memory is not perfect. Talk is rebuilt.
+> *I thought the whole street was mine. I was six.* => The **adult** gently smiles at the **child**.
+~ memoir = a true story of part of the writer's life
+~ reflection = what the writer now thinks it meant
+? A memoir covers | part of a life | a whole life | someone else's life | an invented life :: With a focus.
+? *I did not know then what that silence meant.* Who speaks? | The writer looking back | The child | A friend | A historian :: Now, about then.
+! Which shows voice? | Grandma's soup could fix anything short of a broken leg. | The soup had carrots. | It was Tuesday. | Soup is food. :: Humor and warmth.
+! Can a memoir have dialogue? | Yes, as remembered | No | Only if recorded | Only in poems :: Rebuilt from memory.
+! What makes it more than a diary entry? | Shaping and meaning | Length | Dates | Spelling :: A focus and a point.
+#
+^ I can use historical context.
+- **Context**: laws, beliefs, technology, events of the time. It explains choices.
+- Judge characters by knowing their world, though wrongs were still wrong.
+- Context of **writing** matters too: a 1950s book on 1692 (*The Crucible*) is also about the **1950s**.
+> A girl in 1910 leaves school at 12. Why? => **Child labor** was common and legal in many states.
+~ context = the conditions surrounding an event or text
+? Why does context matter? | It explains why people acted as they did | It adds pages | It removes conflict | It gives the ending :: Different rules.
+? A 2020 novel about 1918 flu may also speak to | its own time | the 1400s | nobody | the future only :: Written during a pandemic.
+! Which question seeks context? | What rights did women have then? | Is she tall? | How many chapters? | Do I like it? :: Laws of the time.
+! A character hides his faith in 1940s Europe. Context shows | real danger | shyness | bad manners | a plot hole :: Persecution.
+! Which source gives context for a story of the Dust Bowl? | Photos and reports from the 1930s | A sci-fi film | A cookbook of today | A joke book :: From the time.
+#
+^ I can write my own.
+- **Memoir**: pick **one small moment** that mattered. Zoom in. Show then and now.
+- **Historical**: research clothes, food, speech, prices. Choose a real event and a person **near** it.
+- Do not dump facts; let the character **use** them: *She trimmed the lamp wick.*
+- Read aloud for voice.
+> Dump: *In 1850 they used lamps with wicks.* Show: => ***She trimmed the wick until the smoke thinned.***
+~ show, don't tell = let actions and details carry the meaning
+? Which topic suits a short memoir? | The day I let go of the bike | My whole life | Sports | The history of bikes :: One moment.
+? Best way to use research? | Woven into action | A list at the start | Footnotes only | Left out :: Characters use it.
+! Which line feels true to 1900? | She pumped water and set it on the stove. | She turned on the microwave. | She texted him. | She took the freeway. :: Fits the time.
+! A memoir ending should | hint at what it meant | list lessons | stop mid-word | add a new event :: Reflection.
+! Your narrator is a printer's helper in 1775. What do you research first? | A printer's shop and daily life | Star Wars | Modern presses | Your street :: The world around them.
+@g7 Vocabulary | Roots, references and shades of meaning.
+#
+^ I can use roots and affixes.
+- Roots: *duc/duct* lead, *ject* throw, *tract* pull, *vert* turn, *voc* call, *grat* thank, *bell* war, *greg* group, *luc* light.
+- Prefixes: *inter-* between, *intra-* within, *sub-* under, *super-* over, *trans-* across, *circum-* around, *hyper-* over, *hypo-* under.
+- Suffixes: *-ology* study, *-cide* kill, *-phobia* fear, *-ous* full of.
+> *belligerent* => bell (war) + ger (carry): **ready to fight**
+~ affix = a prefix or suffix
+? *Subterranean* means | under the ground | across water | above | between lands :: sub + terra.
+? Which root means *turn*? | vert | ject | duct | voc :: Convert, revert.
+! *Gregarious* people like | groups | war | light | silence :: greg.
+! *Hypothermia* is | too low body heat | too high | a fear of heat | study of heat :: hypo = under.
+! *Circumvent* means to | get around | go under | throw at | lead in :: circum + ven (come).
+#
+^ I can explain allusions.
+- **Allusion**: a brief reference to myth, the Bible, literature or history.
+- To explain one: name the source, recall the story, then say what it adds here.
+- **Achilles' heel**: one weak spot. **Pandora's box**: a source of troubles. **Herculean**: needing great strength. **Good Samaritan**: a helpful stranger. **David and Goliath**: small against giant. **Trojan horse**: a hidden trap. **Scrooge**: a miser. **Waterloo**: a final defeat.
+> *Math is my Achilles' heel.* => My **one weakness**
+~ allusion = a brief reference to something well known
+? *It was a Herculean task* means it was | very hard | quick | funny | secret :: Like the labors of Hercules.
+? Opening *Pandora's box* means | starting many troubles | getting a gift | finding gold | going home :: From Greek myth.
+! A tiny team beats the champions. It is a story of | David and Goliath | Scrooge | Waterloo | Midas :: Small beats huge.
+! The free app hid a virus. It was a | Trojan horse | Good Samaritan | Midas touch | Eden :: Danger inside a gift.
+! *She has the Midas touch* means she | makes money at everything | is cold | is weak | is lost :: All turned to gold.
+#
+^ I can use synonyms, antonyms and analogies.
+- **Synonyms** differ in **degree** and **feeling**: *annoyed < angry < furious*.
+- **Analogy** types: cause–effect, part–whole, function, degree, lack (*arid* lacks *moisture*).
+- Make a bridge sentence, then fit the pair.
+> *Arid is to moisture as silent is to what?* => **sound** (each lacks it)
+~ analogy = a comparison of two relationships
+? Which is strongest? | furious | annoyed | cross | upset :: Degree.
+? *Author is to novel as composer is to ___.* | symphony | piano | singer | book :: Maker and work.
+! *Thermometer is to temperature as clock is to ___.* | time | hands | wall | hour glass :: Tool and what it measures.
+! An antonym of *scarce* is | plentiful | rare | hungry | frightened :: Lots.
+! *Whisper is to shout as drizzle is to ___.* | downpour | cloud | wet | umbrella :: Weak and strong.
+#
+^ I can choose words by connotation.
+- *Thrifty / cheap*, *assertive / bossy*, *youthful / childish*, *curious / nosy*: positive / negative.
+- **Euphemism**: a softer phrase: *passed away*. **Loaded** words push feelings.
+- Fit the word to **audience and tone**.
+> For a friend's reference letter: *stubborn* or *determined*? => ***determined***
+~ euphemism = a mild phrase in place of a harsh one
+? Which is a euphemism for *fired*? | let go | sacked | kicked out | dumped :: Softer.
+? Which is negative? | childish | youthful | childlike | young at heart :: Immature.
+! A writer calls a crowd a *mob*. The effect is | fear | respect | calm | humor :: Dangerous group.
+! Which best praises a leader? | assertive | bossy | pushy | domineering :: Firm but fair.
+! *Vintage* and *old* differ in | connotation | denotation only | spelling only | nothing :: Vintage sounds valued.

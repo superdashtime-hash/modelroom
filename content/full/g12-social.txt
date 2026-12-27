@@ -1,0 +1,516 @@
+@g12 U.S. government | Who may do what, and who can stop them.
+#
+^ I can explain the foundations.
+- **Popular sovereignty, limited government, separation of powers, checks and balances, federalism, judicial review, republicanism**. **Locke**, Montesquieu.
+- **Declaration** (why), **Articles** (weak), **Constitution** (1789). *Federalist 10, 51, 70, 78*; *Brutus 1*.
+- **Federalism**: enumerated, **necessary and proper**, **commerce**, supremacy; reserved (**10th**), concurrent. ***McCulloch* 1819**; ***Lopez* 1995**. **Grants**: categorical, block; mandates.
+- **Amending**: 2/3 + 3/4.
+> Can Maryland tax a national bank? => **No**: *McCulloch*, supremacy
+~ federalism = power divided between national and state governments
+~ enumerated powers = powers listed in the Constitution
+? *Brutus 1* feared | a strong central government | weak courts | small states | free trade :: Antifederalist.
+? The clause that stretches Congress's powers: | necessary and proper | supremacy | full faith | takings :: Elastic.
+! *United States v. Lopez* | limited the commerce power | created a bank | ended slavery | set Miranda :: Guns near schools.
+!n How many of 50 states must ratify an amendment? | 38 | states | 0 :: 37.5 + 0.5 = 38
+! A grant with few strings, for a broad purpose, is a | block grant | categorical grant | mandate | tariff :: States prefer.
+#
+^ I can explain Congress.
+- **House** 435, 2 y, money bills, **Rules Committee**; **Senate** 100, 6 y, confirms, treaties (2/3), **filibuster/cloture 60**. **Leaders**: Speaker, majority/minority, whips.
+- **Bill**: introduce → committee (most die) → floor → other house → **conference** → president: sign, **veto** (2/3 override), pocket.
+- **Oversight**, **power of the purse**. **Reapportionment, redistricting, gerrymandering** (*Baker*, *Shaw*). **Delegate, trustee, politico**. Mandatory vs. discretionary spending; debt.
+- Pork, logrolling.
+> A senator talks to block a vote; to stop it => **60 votes**, cloture
+~ gerrymandering = drawing districts to favor one side
+~ cloture = a 60-vote motion ending debate in the Senate
+? Which body can end a filibuster? | The Senate, by 60 votes | The House | The Court | The president :: Cloture.
+? Most bills die | in committee | on the floor | by veto | in court :: Workload.
+! *Baker v. Carr* led to | one person, one vote | Miranda rights | desegregation | income tax :: Districts.
+! A representative who votes as voters wish, against own judgment, is a | delegate | trustee | whip | lame duck :: Mirror.
+! Social Security is ___ spending. | mandatory | discretionary | pork | emergency :: Law sets it.
+#
+^ I can explain the president and bureaucracy.
+- **Formal**: commander in chief, veto, treaties, appointments, pardons, *take care*. **Informal**: **executive orders/agreements**, signing statements, **bully pulpit**. **22nd** two terms; **25th** disability. **War Powers**. *Federalist 70*.
+- **EOP**, cabinet (15), **independent agencies, regulatory commissions, corporations**. **Merit system** (Pendleton). **Iron triangle, issue networks**. **Rule-making** discretion.
+- Checks: budget, hearings, courts, impeachment.
+- *Chevron* overturned 2024 (*Loper Bright*).
+> EPA sets a limit on lead => **bureaucratic discretion** from Congress's law
+~ executive order = a presidential directive with the force of law
+~ iron triangle = agency, committee and interest group helping one another
+? Executive agreements differ from treaties in needing no | Senate approval | signature | partner | paper :: Easier.
+? The Federal Reserve and FCC are | independent regulatory bodies | cabinet departments | courts | parties :: Insulated.
+! Congress checks agencies mainly through | hearings and budgets | elections of staff | vetoes | pardons :: Oversight.
+! Hiring by exam is the | merit system | spoils system | iron triangle | patronage :: Pendleton.
+! The 25th Amendment covers | presidential disability and succession | terms | votes | taxes :: 1967.
+#
+^ I can explain the courts.
+- **District → Circuit → Supreme** (9; **rule of four**, cert). **Original/appellate**. Life terms. ***Marbury***. *Federalist 78*: *least dangerous*.
+- **Opinions**: majority, concurring, dissenting. **Stare decisis**. **Originalism** vs. living; **activism/restraint**. **Amicus**.
+- Checks: appointment, amendments, new laws, enforcement, jurisdiction.
+- **Civil vs. criminal**; federal vs. state.
+> Court rules against you on the Constitution → people respond by => **amendment**
+~ stare decisis = following precedent
+~ writ of certiorari = the Court's order to review a case
+?n How many justices must agree to hear a case? | 4 | justices | 0 :: 9 − 5 = 4
+? A justice who agrees with the result for other reasons writes a | concurring opinion | dissent | brief | cert :: Different why.
+! Life tenure aims to | keep judges independent | save money | please voters | speed trials :: Fed. 78.
+! Judging by the words' meaning when adopted: | originalism | living constitution | activism | amicus :: Text.
+! The Court cannot by itself | enforce its rulings | write opinions | choose cases | interpret law :: Needs executive.
+@g12 Civil liberties and elections | Your rights, and how you choose who guards them.
+#
+^ I can explain rights.
+- **Liberties** (freedom from government) vs. **civil rights** (equal treatment). **Selective incorporation** (14th due process): *Gitlow, Mapp, Gideon, McDonald*.
+- **1st**: speech (**strict scrutiny**; not: incitement, true threats, obscenity, defamation), press (**prior restraint**), religion (**establishment/free exercise**). **2nd**. **4th** warrants, **exclusionary**. **5th, 6th, 8th**. **Privacy** (*Griswold*).
+- **Equal protection**: strict (race), intermediate (sex), rational basis.
+- Balance: liberty/order.
+> City bans one viewpoint's march => **unconstitutional**: content-based
+~ selective incorporation = applying the Bill of Rights to states case by case
+~ prior restraint = blocking speech before it happens
+? The Bill of Rights applies to states mostly through the | 14th Amendment | 10th | 1st | 27th :: Due process.
+? Which speech is NOT protected? | Inciting immediate violence | Flag burning | Hate speech in general | Criticizing the president :: Brandenburg.
+! Evidence seized without a needed warrant is usually | excluded | doubled | sold | hidden :: Exclusionary.
+! Government classification by race gets | strict scrutiny | rational basis | no review | intermediate :: Highest.
+! School-led prayer is barred by the | establishment clause | free exercise clause | 2nd | 9th :: Engel.
+#
+^ I can use landmark cases.
+- ***Marbury*** review; ***McCulloch*** implied; ***Schenck*** limits; ***Brown*** schools; ***Baker*** districts; ***Engel*** prayer; ***Gideon*** lawyer; ***Tinker*** armbands; ***NYT v. US*** press; ***Yoder*** Amish; ***Shaw*** race districts; ***Lopez***; ***McDonald*** guns; ***Citizens United***.
+- **IRAC**: Issue, Rule, Application, Conclusion.
+- Compare: find the **shared clause**, the different fact.
+- Precedents can fall: *Roe* → *Dobbs*.
+> Student wears a protest shirt quietly => ***Tinker***: allowed unless disruptive
+~ precedent = an earlier decision that guides later ones
+? *Gideon v. Wainwright* gives poor defendants | a lawyer | bail | a jury of friends | money :: 6th.
+? *Wisconsin v. Yoder* rested on | free exercise | establishment | speech | press :: Amish.
+! *New York Times v. United States* made it hard to use | prior restraint | warrants | libel | taxes :: Pentagon Papers.
+! *Citizens United* treated campaign spending by groups as | protected speech | bribery | tax | press :: 1st.
+! *Tinker* and *Schenck* both concern | free speech | religion | guns | search :: Different contexts.
+#
+^ I can explain voting and elections.
+- **Suffrage**: 15, 17, 19, 23, 24, 26. **Turnout** ~60–66% presidential, ~45–50% midterm; higher: older, educated. **Models**: rational choice, retrospective, prospective, **party-line**.
+- **Primaries** (open/closed), caucus, convention. **Electoral College**: **538**, **270**; winner-take-all (not ME, NE). **Critical elections**, realignment. **Third parties**: winner-take-all hurts.
+- **Money**: hard/soft, **PAC, Super PAC**, 501(c)(4) dark; *Buckley*.
+- Socialization, ideology, **polls**.
+> *I'm better off than 4 years ago, so I'll keep them.* => **Retrospective**
+~ suffrage = the right to vote
+~ Super PAC = a group that may spend without limit but not coordinate with a candidate
+?n How many electoral votes win? | 270 | votes | 0 :: 538 ÷ 2 + 1 = 270
+? Only registered party members vote in a ___ primary. | closed | open | blanket | general :: Members.
+! Third parties struggle because of | single-member, winner-take-all districts | laws against them | no ideas | the 26th Amendment :: System.
+! Voting from a promise about the future is | prospective | retrospective | party-line | split-ticket :: Ahead.
+!n A state has 12 House members. How many electoral votes? | 14 | votes | 0 :: 12 + 2 = 14
+#
+^ I can explain interest groups and media.
+- **Interest groups**: **lobby**, donate, sue (**amicus**), rally. Problem: **free rider**. **Pluralism vs. elitism**; revolving door. vs. **parties** (win office) and social movements.
+- **Linkage institutions**: parties, groups, elections, media.
+- **Media**: **gatekeeper, scorekeeper (horse race), watchdog, agenda setting, framing**. Echo chambers, misinformation.
+- **Ideology**: liberal, conservative, libertarian.
+> Non-members enjoy clean air won by a group => **Free riders**
+~ lobbying = trying to influence lawmakers
+~ agenda setting = shaping which issues people think about
+? Parties differ from interest groups in that they | run candidates for office | lobby | raise money | have members :: Win.
+? News covering who is ahead rather than policy is | horse-race journalism | framing | watchdog | gatekeeping :: Scorekeeper.
+! The revolving door is movement between | government and lobbying jobs | parties | states | courts :: Insiders.
+! Calling a tax *relief* or *giveaway* is | framing | polling | lobbying | cloture :: Words.
+! A group files a brief in another's case: | amicus curiae | cert | veto | rider :: Friend of the court.
+@g12 Comparative government | Six countries, six answers to who rules and why people accept it.
+#
+^ I can classify regimes.
+- **State** (institutions, territory) ≠ **nation** (people) ≠ **regime** (rules) ≠ **government** (who now). **Sovereignty**. **Legitimacy**: elections, tradition, religion, performance.
+- **Democratic/authoritarian** (illiberal, one-party, theocracy, military). **Rule of law** vs. by law. **Parliamentary, presidential, semi-presidential**. **Unitary/federal**.
+- **Electoral**: SMD plurality, **PR**, mixed. **Civil society**. Democratization, coup, revolution.
+- Correlation vs. cause; HDI, Gini, Freedom House.
+> Prime minister chosen by the legislature => **Parliamentary**
+~ legitimacy = people's belief that a government has the right to rule
+~ regime = the basic rules and institutions of power
+? PR elections tend to produce | several parties | two parties | one party | none :: Seats by share.
+? Rule *by* law means leaders | use law to control but are above it | obey law | have no law | vote :: Not rule of law.
+! In a presidential system the executive is | separately elected | chosen by parliament | a king | a judge :: Fixed term.
+! Nigeria and Mexico are | federal | unitary | theocracies | one-party :: Power shared with states.
+! A government that delivers growth gains ___ legitimacy. | performance-based | traditional | religious | hereditary :: Results.
+#
+^ I can explain the UK and EU.
+- **UK**: unwritten constitution, **parliamentary sovereignty**; Commons (650, **first past the post**), Lords; PM, cabinet, **collective responsibility**, **Question Time**, vote of no confidence; monarch ceremonial; Supreme Court 2009 (weak review). **Devolution**: Scotland, Wales, N. Ireland. Labour, Conservatives, LibDems, SNP. **Brexit** 2016–20.
+- **EU**: 27: Commission, Council, Parliament, Court of Justice; single market, euro (20+); **supranational**, *democratic deficit*.
+- **Class, region and age** shape UK votes; parties are strict, so the government rarely loses a vote.
+> 35% of votes, 63% of seats (2024) => **FPTP** exaggerates wins
+~ devolution = passing power to regional governments
+~ supranational = above the level of nations
+? The UK prime minister is | leader of the majority in the Commons | elected directly | named by judges | the monarch's heir :: Fused.
+? Devolved Scotland has its own | parliament | army | currency | king :: Holyrood.
+! The EU body that proposes laws: | Commission | Court | Central Bank | Council of Europe :: Executive.
+! *Brexit* voters often cited | sovereignty and immigration | the euro they used | war | language :: 52–48.
+! Weak judicial review in the UK follows from | parliamentary sovereignty | federalism | theocracy | PR :: Parliament supreme.
+#
+^ I can compare China and Russia.
+- **China**: **CCP** one-party; General Secretary **Xi** (term limits removed 2018); **Politburo Standing Committee**; National People's Congress approves. **Great Firewall**, Xinjiang, Hong Kong. Economy: SEZs, state firms, growth legitimacy; one-child → aging.
+- **Russia**: **semi-presidential**, dominant executive **Putin**; Duma, Federation Council; United Russia; managed elections, jailed rivals (Navalny), media control; oil, oligarchs; **Chechnya**; Ukraine 2014, **2022**. Asymmetric federal.
+- Compare them on the same points: who picks leaders, who may run, who controls the media, and where legitimacy comes from.
+> How do their elections differ? => Russia holds **multiparty but unfair** elections; in China only the **CCP** may rule
+~ one-party state = a state where only one party may rule
+~ oligarch = a very rich, politically linked businessperson
+? Real power in China lies with the | Politburo Standing Committee | NPC | Supreme Court | cities :: Party.
+? Russia's constitution sets up a ___ system. | semi-presidential | parliamentary | presidential only | monarchy :: President + PM.
+! China's leaders rely for legitimacy on | growth and nationalism | free elections | religion | monarchy :: Performance.
+! SEZs were created to | attract foreign investment | grow rice | train troops | hold elections :: Shenzhen.
+! Russia depends heavily on exports of | oil and gas | cars | software | textiles :: Rentier traits.
+#
+^ I can compare Mexico, Iran and Nigeria.
+- **Mexico**: PRI ruled to **2000**; presidential, one 6-y term (*sexenio*), federal, mixed electoral, gender quotas; drug cartels; **MORENA**, Sheinbaum 2024; judges elected 2025.
+- **Iran**: **theocracy**: **Supreme Leader**, **Guardian Council** (vets candidates), president, Majlis; 1979; morality police, 2022 protests; oil, sanctions.
+- **Nigeria**: federal presidential (1999), 36 states; Muslim north/Christian south; coups before; oil: **resource curse**, corruption; **Boko Haram**; president needs 25% in 2/3 of states.
+- **Rentier state**.
+> Iran's elected president vs. Leader => **Leader** controls army, courts, media
+~ theocracy = rule by religious leaders
+~ resource curse = when mineral wealth harms politics and growth
+? Iran's Guardian Council can | reject candidates and laws | declare the Leader | sell oil | command Nigeria :: Vet.
+? Mexico's presidents may serve | one six-year term | two four-year terms | life | three terms :: No re-election.
+! Nigeria's 25% rule aims to | ensure support across regions | please oil firms | end parties | copy Iran :: Ethnic balance.
+! States living on oil income may tax little and so | answer less to citizens | listen more | ban exports | hold more votes :: Rentier.
+! Mexico in 2000 is an example of | democratization | a coup | a theocracy | secession :: PRI lost.
+@g12 Macroeconomics | The health of a whole economy in a few numbers.
+#
+^ I can use GDP.
+. Think of real GDP as this line: trend growth with ups and downs around it. | {"params":{"kind":0,"a":1,"h":0,"k":2}}
+- **GDP = C + I + G + (X − M)**: final goods, made inside, in a year. Not: used goods, stocks, home work, transfers, intermediate.
+- **Nominal vs. real**; **deflator** = nominal/real × 100. Per capita. **Business cycle**: peak, recession, trough, expansion. **Circular flow**.
+- **PPF**, comparative advantage. **Output gap**.
+- Limits: inequality, leisure, environment.
+> 2025 output at 2020 prices => **real** GDP
+~ GDP = the value of all final goods and services made in a country in a year
+~ real GDP = GDP adjusted for price changes
+?n C = 700, I = 150, G = 200, X = 80, M = 110. What is GDP? | 1020 |  | 0 :: 700 + 150 + 200 + 80 − 110 = 1020
+? Which counts in this year's GDP? | A new haircut | A used car | A stock purchase | A Social Security check :: Service made.
+!n Nominal GDP is 600, real is 500. What is the deflator? | 120 |  | 0 :: 600 ÷ 500 × 100 = 120
+! A baker's flour is not counted separately because it is | intermediate | foreign | used | free :: Double count.
+!n Real GDP goes from 400 to 412. What is growth in percent? | 3 | % | 0 :: (412 − 400) ÷ 400 × 100 = 3
+#
+^ I can explain unemployment and inflation.
+. Slide along this falling line: in the short run lower unemployment goes with higher inflation. | {"params":{"kind":0,"a":-1,"h":0,"k":6}}
+- **Rate** = unemployed/labor force. **Frictional, structural, cyclical**; **natural** = first two (~4–5%). Discouraged not counted. **LFPR**.
+- **CPI** = basket cost/base × 100. **Inflation** hurts lenders at fixed rates, savers; helps borrowers. **Demand-pull/cost-push**. **Fisher**: nominal = real + expected.
+- **Phillips curve**: SR down; LR vertical.
+- Hyper-, dis-, deflation.
+> Welder replaced by robots => **structural**
+~ labor force = people working or looking for work
+~ natural rate of unemployment = the rate with no cyclical unemployment
+?n 8 million are unemployed and 152 million employed. What is the rate in percent? | 5 | % | 0 :: 8 ÷ (8 + 152) × 100 = 5
+?n CPI goes from 250 to 260. What is inflation in percent? | 4 | % | 0 :: (260 − 250) ÷ 250 × 100 = 4
+!n The nominal rate is 7% and expected inflation is 3%. What is the real rate in percent? | 4 | % | 0 :: 7 − 3 = 4
+! Unexpected inflation helps | borrowers with fixed rates | lenders | savers | retirees on fixed pay :: Cheaper dollars.
+! Unemployment during a recession that ends with it is | cyclical | frictional | structural | natural :: Demand.
+#
+^ I can explain fiscal policy.
+. Where two lines cross, spending meets output; policy shifts one of them. | {"params":{"kind":0,"a":-1,"h":0,"k":5}}
+- **AD–AS**: AD = C + I + G + NX; **SRAS**, **LRAS** at full employment. **Recessionary/inflationary gap**.
+- **Fiscal**: Congress + president: G, T. Expansionary: G↑ T↓. **Multiplier = 1/MPS**; tax multiplier −MPC/MPS; balanced budget 1.
+- **Automatic stabilizers**. **Deficit** (year) vs. **debt** (total). **Crowding out**; lags.
+- Supply shock: stagflation.
+> Gap 200, MPC 0.8 => multiplier 5: G up by **40**
+~ multiplier = how much GDP changes per dollar of new spending
+~ crowding out = when government borrowing raises interest rates and cuts investment
+?n MPC is 0.75. What is the spending multiplier? | 4 |  | 0 :: 1 ÷ (1 − 0.75) = 4
+? In a recession, fiscal policy should | raise spending or cut taxes | raise taxes | raise interest rates | sell bonds :: AD right.
+!n MPC = 0.9 and spending rises by $10 billion. By how much can GDP rise, in billions? | 100 | $ | 0 :: 10 ÷ (1 − 0.9) = 100
+! Unemployment pay that rises by itself in slumps is an | automatic stabilizer | open market sale | tariff | lag :: Built in.
+! An oil price jump shifts | SRAS left | AD right | LRAS right | nothing :: Stagflation.
+#
+^ I can explain monetary policy.
+. On a money-demand line like this, a lower interest rate means people hold more money. | {"params":{"kind":0,"a":-1,"h":0,"k":6}}
+- **Fed**: dual mandate: stable prices (2%), max jobs. **Tools**: **interest on reserves** (ample reserves), open market operations, discount rate, reserve requirement (0 since 2020). **Fed funds rate**.
+- Lower rate → I, C ↑, $ falls → NX ↑ → AD →. Tighten to fight inflation.
+- **Money**: M1, M2; functions. **Money multiplier 1/rr**. **MV = PY**.
+- **Foreign exchange**: higher rates → stronger dollar. Loanable funds.
+> Inflation 8% (2022) => Fed **raises** rates
+~ federal funds rate = the rate banks charge each other overnight
+~ open market operations = the Fed buying or selling bonds
+? To fight a recession the Fed | lowers interest rates | raises them | raises taxes | cuts spending :: Expansion.
+?n With a 10% reserve requirement, what is the largest money multiplier? | 10 |  | 0 :: 1 ÷ 0.1 = 10
+! When the Fed buys bonds, bond prices rise and interest rates | fall | rise | stay | double :: Opposite.
+! Higher US rates tend to make the dollar | stronger | weaker | worthless | fixed :: Capital in.
+!n M = 500, V = 4 and real output is 1,000. What is the price level? | 2 |  | 0 :: 500 × 4 ÷ 1000 = 2
+@g12 Psychology | The science of what we feel, think and do.
+#
+^ I can explain brain and behavior.
+- **Neurons**, action potential, **neurotransmitters**: dopamine (reward), serotonin (mood), ACh, GABA, glutamate, endorphins. **Agonist/antagonist**.
+- **Hindbrain**: medulla, cerebellum; **limbic**: hippocampus, amygdala, hypothalamus; **cortex**: frontal (Broca), parietal, occipital, temporal (Wernicke). **Split brain**. **Plasticity**.
+- **Sleep**: NREM 1–3, REM, 90 min. **Sensation** (threshold, Weber) → **perception** (top-down, Gestalt).
+- **Methods**: experiment, IV/DV, correlation, ethics.
+> Understands speech but cannot speak => **Broca's** area
+~ plasticity = the brain's ability to change
+~ top-down processing = using expectations to interpret what we sense
+? New memories need the | hippocampus | medulla | cerebellum | occipital lobe :: H.M.
+? Fear is linked with the | amygdala | thalamus | pons | parietal lobe :: Almond.
+! In REM sleep | the brain is active and muscles are still | breathing stops | no dreams come | waves are slowest :: Paradoxical.
+! A drug that mimics a neurotransmitter is an | agonist | antagonist | enzyme | axon :: Same effect.
+! Which study design can show cause? | Experiment | Survey | Case study | Correlation :: Random assignment.
+#
+^ I can explain learning and memory.
+- **Classical** (Pavlov): UCS, UCR, CS, CR; extinction, generalization. **Operant** (Skinner): **reinforcement** +/−, **punishment** +/−; schedules: **variable ratio** strongest. **Observational** (Bandura).
+- **Memory**: encode → store → retrieve: sensory, **working (7 ± 2)**, long-term (explicit, implicit). **Chunking, spacing, testing effect**. Forgetting curve; interference; **Loftus** misinformation.
+- **Cognition**: heuristics (**availability, representativeness**), confirmation bias, framing.
+- **Intelligence**: g, Gardner; Flynn; stereotype threat.
+> Seat belt beep stops when you buckle => **negative reinforcement**
+~ negative reinforcement = removing something unpleasant to increase a behavior
+~ spacing effect = learning better by spreading out study
+? In Pavlov's work the bell after training is the | conditioned stimulus | unconditioned stimulus | response | reward :: Learned.
+? Slot machines pay on a ___ schedule. | variable ratio | fixed interval | fixed ratio | continuous :: Hard to quit.
+! Best study plan: | short sessions with self-tests over days | one long night | rereading only | highlighting :: Spacing + testing.
+! Fearing flying more than driving after news of a crash shows the | availability heuristic | spacing effect | chunking | g factor :: Easy to recall.
+! Taking away a phone to stop lying is | negative punishment | negative reinforcement | positive reinforcement | extinction :: Remove, decrease.
+#
+^ I can explain development.
+- **Nature/nurture**, twin studies. **Piaget**: sensorimotor (object permanence), preoperational (egocentric, no conservation), concrete, formal. **Vygotsky**: **ZPD**, scaffolding. **Ainsworth**: secure, avoidant, anxious. Harlow. **Parenting**: **authoritative** best. 
+- **Erikson** 8 stages: trust … **identity vs. role confusion** … integrity. **Kohlberg**: pre-, conventional, post-.
+- **Teen brain**: prefrontal last. Aging: fluid falls, **crystallized** stays.
+- Social: **conformity** (Asch), **obedience** (Milgram), **bystander**, **fundamental attribution error**, cognitive dissonance.
+> Tall glass *has more* => **no conservation**
+~ zone of proximal development = what a learner can do with help
+~ conservation = knowing amount stays the same when shape changes
+? Authoritative parents are | warm with clear rules | strict and cold | warm, no rules | absent :: Balance.
+? Erikson's task for teens is | identity | trust | integrity | industry :: Who am I?
+! More bystanders often means | less help from each | more help | quicker calls | no effect :: Diffusion.
+! *He tripped, he's clumsy* (ignoring the ice) is the | fundamental attribution error | halo effect | dissonance | ZPD :: Trait over situation.
+! In Milgram's study about what share gave the highest shock? | 65% | 5% | 95% | 25% :: Obedience.
+#
+^ I can discuss disorders and treatment.
+- **DSM-5**: distress, dysfunction, deviance. **Biopsychosocial**, **diathesis–stress**. **Anxiety** (GAD, panic, phobia), **OCD**, **PTSD**, **depression**, **bipolar**, **schizophrenia** (positive/negative symptoms), eating, **ADHD, autism**, personality.
+- **Therapy**: psychodynamic, humanistic (Rogers), **behavioral** (exposure), **CBT**, group. **Biomedical**: SSRIs, antipsychotics, lithium, ECT.
+- **Stigma**; people first; never self-diagnose from a list. **988**.
+- Effectiveness: therapy + medicine often best.
+> Spider fear: photo → model → live => **systematic desensitization**
+~ diathesis–stress model = risk plus stress leads to disorder
+~ exposure therapy = facing a fear safely in steps
+? Hallucinations are ___ symptoms of schizophrenia. | positive | negative | normal | mild :: Added.
+? CBT works mainly by | changing thoughts and habits | dream reading | surgery | hypnosis :: Triangle.
+! SSRIs raise available | serotonin | adrenaline only | GABA only | insulin :: Reuptake.
+! Bipolar disorder includes | manic and depressed periods | two personalities | constant fear | memory loss :: Moods.
+! *Person with schizophrenia* instead of *a schizophrenic* helps reduce | stigma | symptoms | cost | sleep :: Words.
+@g12 International relations | How states compete, cooperate and sometimes fail.
+#
+^ I can explain states and power.
+. Find the five permanent Security Council members: US, UK, France, Russia, China. | {}
+- **Realism** (anarchy, power, security dilemma), **liberalism** (institutions, trade, democratic peace), **constructivism** (ideas, identity).
+- **Power**: hard, **soft** (Nye), smart. **Polarity**: bi-, uni-, multi-. **Balance of power**, alliances, **deterrence**, MAD.
+- **Sovereignty** (Westphalia 1648). **National interest**. Levels: individual, state, system.
+- Rising China; middle powers.
+> A arms for defense, B feels threatened and arms => **Security dilemma**
+~ soft power = getting others to want what you want
+~ anarchy = no authority above states
+? K-pop and universities give a country | soft power | hard power | sovereignty | deterrence :: Attraction.
+? Realists expect states mostly to | seek security and power | trust others | obey the UN | share land :: Anarchy.
+! Democracies rarely fight each other: this is | democratic peace theory | realism | containment | MAD :: Liberal.
+! During the Cold War the system was | bipolar | unipolar | multipolar | nonpolar :: Two.
+! Threatening great harm to prevent an attack is | deterrence | diplomacy | soft power | aid :: Nuclear.
+#
+^ I can explain the UN and NGOs.
+. Find New York, Geneva and The Hague's region: homes of world bodies. | {}
+- **UN** (1945; 193): **General Assembly** (one vote each, advisory), **Security Council** (15; 5 with **veto**), Secretariat, **ICJ**, ECOSOC. WHO, UNICEF, UNHCR. **Peacekeeping**; **R2P** 2005. **SDGs**.
+- **ICC**: persons; genocide, war crimes. WTO, IMF, World Bank. Regional: EU, AU, ASEAN, NATO.
+- **NGOs**: Red Cross, MSF, Amnesty. **Treaties**, customary law.
+- Weak: no army, vetoes.
+> Russia votes against a resolution on Ukraine => **veto** kills it
+~ veto = the power to block a decision
+~ NGO = a nonprofit group not run by a government
+? Which court tries individuals? | ICC | ICJ | WTO | GA :: The Hague.
+? General Assembly resolutions are mostly | not binding | law | vetoed | secret :: Opinion.
+!n How many votes, with no veto, pass a Security Council resolution if 9 of 15 are needed and 7 have said yes? | 2 | more | 0 :: 9 − 7 = 2
+! Doctors Without Borders is a/an | NGO | UN agency | government | alliance :: MSF.
+! *Responsibility to protect* applies when a state | fails to protect its people from mass atrocity | is poor | leaves the UN | raises tariffs :: 2005.
+#
+^ I can explain conflict.
+. Find Ukraine, Syria, Sudan, Yemen and Kashmir. | {}
+- **Causes**: territory, resources, identity, ideology, weak states, miscalculation. **Interstate, civil, proxy**, insurgency, **terrorism**, cyber, hybrid.
+- **Bargaining failure**: private information, **commitment problem**. **Just war**: just cause, last resort, proportion, civilians spared. **Geneva Conventions**.
+- **Tools**: diplomacy, sanctions, mediation, peacekeeping, force. **Nonproliferation** NPT.
+- Refugees: 120+ million displaced.
+> Bombing a dam to flood towns => breaks **proportionality/distinction**
+~ sanctions = economic penalties to change behavior
+~ asymmetric warfare = conflict between sides of very unequal strength
+? The Geneva Conventions protect | wounded, prisoners and civilians | borders | trade | spies only :: Humanitarian law.
+? The NPT aims to stop the spread of | nuclear weapons | landmines | viruses | tariffs :: 1968.
+! Sanctions may fail because | other states keep trading | they are violent | they are secret | they are free :: Leaks.
+! *Last resort* is a principle of | just war theory | realism | soft power | the WTO :: Ethics.
+! Someone crossing a border to flee persecution is a | refugee | internally displaced person | tourist | diplomat :: IDP stays inside.
+#
+^ I can discuss global challenges.
+. Trace a problem without borders: carbon, a virus, a cable cut. | {}
+- **Collective action**: climate (Paris), pandemics (WHO, COVAX), migration, **nuclear**, poverty, water, **AI and cyber**, space debris, oceans.
+- **Tragedy of the commons, free riding**; solutions: treaties, monitoring, finance, tech.
+- **Equity**: who caused, who pays? *Common but differentiated responsibilities*.
+- **Policy memo**: problem, options, criteria, recommendation.
+> Ozone success vs. climate struggle => fewer firms, cheap **substitutes**
+~ collective action problem = when all gain by cooperating but each is tempted not to
+~ multilateral = involving many states
+? Why do states free ride on climate? | Benefits are shared but costs are their own | It is illegal | They like heat | No one knows :: Incentive.
+? A policy memo should end with | a clear recommendation | a poem | open questions only | a map :: Act.
+! *Common but differentiated* means | all share duty, richer ones more | only poor pay | none pay | equal cuts :: Fair.
+! Monitoring in treaties matters because it | builds trust that others comply | costs money | ends sovereignty | replaces law :: Verify.
+! Undersea cables carry most | internet traffic | oil | ships | electricity :: 95%+.
+@g12 Philosophy | Careful thinking about the biggest questions.
+#
+^ I can discuss knowledge.
+- **Epistemology**: knowledge = **justified true belief**? **Gettier** cases. **Rationalism** (**Descartes**: *I think, therefore I am*), **empiricism** (Locke, Berkeley, **Hume**: problem of **induction**), **Kant** joins.
+- **Skepticism**: dream, demon, brain in a vat. **A priori/a posteriori**. Plato's **cave**.
+- **Logic**: valid, sound; fallacies. **Science**: Popper falsify; Kuhn paradigms.
+- **Socratic method**.
+> Clock stopped at 3:00; you look at 3:00 => true, justified, but **knowledge**? Gettier
+~ epistemology = the study of knowledge
+~ a priori = known without experience
+? Descartes could not doubt | that he was thinking | the table | his senses | history :: Cogito.
+? Hume asks why we believe the sun will rise: we rely on | habit | proof | God | logic alone :: Induction.
+! In Plato's cave the shadows stand for | mere appearances | truth | the Sun | reason :: Prisoners.
+! *All bachelors are unmarried* is known | a priori | by survey | a posteriori | by faith :: Definition.
+! Popper: a scientific claim must be | falsifiable | certain | popular | old :: Testable.
+#
+^ I can discuss ethics.
+- **Consequentialism**: **utilitarianism** (Bentham, Mill): greatest good. **Deontology**: **Kant**: **categorical imperative**: universal law; never merely as means. **Virtue** (**Aristotle**: golden mean, flourishing). **Care ethics**. **Relativism** vs. realism; divine command (Euthyphro).
+- **Trolley**, experience machine, Singer's pond, abortion, AI, animals.
+- **Metaethics/normative/applied**.
+- Test: apply theory, find a counterexample, respond.
+> May you lie to save a friend from a killer? => Kant **no**, Mill **yes**
+~ categorical imperative = act only on rules you could will for everyone
+~ utilitarianism = the right act brings the most happiness overall
+? *What would a courageous person do?* is a question of | virtue ethics | utilitarianism | Kantian duty | egoism :: Character.
+? Killing one to save five is most easily defended by | utilitarianism | Kant | relativism | care ethics :: Numbers.
+! Kant forbids using people | merely as means | ever | as friends | as teachers :: Dignity.
+! Aristotle's courage lies between | cowardice and recklessness | good and evil | love and hate | life and death :: Mean.
+! *Right and wrong depend on each culture* is | relativism | realism | deontology | hedonism :: Problem: reformers.
+#
+^ I can discuss free will.
+- **Determinism**: every event caused (Laplace's demon). **Hard determinism**: no freedom. **Libertarianism** (metaphysical): real choice. **Compatibilism** (Hume, Dennett): free = acting on your own desires without force.
+- **Consequence argument**. **Frankfurt** cases. **Libet** readiness (disputed). Randomness ≠ freedom.
+- **Mind–body**: dualism, physicalism, functionalism, **qualia** (Mary's room), Chinese room. **Personal identity**: memory (Locke), ship of Theseus.
+- So what: blame, punishment.
+> You are locked in a room but want to stay. Do you stay freely? => Many **compatibilists** say yes: you act on your own wish
+~ compatibilism = free will and determinism can both be true
+~ dualism = mind and body are different kinds of thing
+? A compatibilist says you act freely if | you do what you want, unforced | nothing causes you | you are random | God wills it :: Definition.
+? If quantum events are random, that gives us | chance, not control | free will for sure | fate | dualism :: Not enough.
+! Searle's Chinese room targets the claim that | running a program is understanding | China is large | rooms think | brains compute :: AI.
+! Replacing each plank of a ship asks about | identity over time | free will | ethics | beauty :: Theseus.
+! If no one is truly free, the hardest thing to justify is | punishment as deserved | science | food | logic :: Retribution.
+#
+^ I can discuss political philosophy.
+- Why obey? **Hobbes** (order), **Locke** (rights), **Rousseau** (general will). **Plato**: philosopher-kings. **Mill**: **harm principle**. **Marx**. **Rawls**: **veil of ignorance**, liberty first, **difference principle**. **Nozick**: entitlement, minimal state. **Wollstonecraft**, Mills *Racial Contract*. **Confucius**, Ubuntu.
+- **Equality** of what? Civil disobedience.
+- **Negative/positive liberty** (Berlin).
+> Choose rules not knowing if you'll be rich or ill => **Veil of ignorance**
+~ veil of ignorance = choosing rules without knowing your place in society
+~ harm principle = limit liberty only to prevent harm to others
+? Mill would ban | reckless driving | odd clothes | unpopular opinions | risky hobbies alone :: Harm to others.
+? Rawls allows inequality only if it | helps the least well off | is old | is earned by birth | is small :: Difference.
+! Nozick would object most to | taxing earnings to redistribute | police | contracts | courts :: Rights.
+! Freedom *from* interference is ___ liberty. | negative | positive | moral | civil only :: Berlin.
+! Plato wanted rulers to be | philosophers | generals | the rich | chosen by lot :: Know the good.
+@g12 Law | How rules are made, broken and judged.
+#
+^ I can explain criminal law.
+- State vs. defendant; **beyond a reasonable doubt**. **Actus reus + mens rea** + causation. **Felony, misdemeanor, infraction**. **Homicide**: 1st, 2nd degree, manslaughter. Theft, robbery (force), burglary (entry). Attempt, conspiracy, accomplice.
+- **Defenses**: self-defense, insanity, duress, entrapment, alibi.
+- **Purposes**: deterrence, retribution, rehabilitation, incapacitation, restoration. **Plea bargains ~95%**.
+- **Rights**: Miranda, counsel, jury.
+> Planned poisoning => **first-degree** murder
+~ mens rea = a guilty mind; intent
+~ actus reus = the guilty act
+? Taking a purse by threat is | robbery | burglary | larceny | fraud :: Force.
+? Police pushed an unwilling person to commit a crime: | entrapment | duress | alibi | insanity :: Government idea.
+! Most convictions come from | guilty pleas | jury trials | appeals | juries of 6 :: Bargain.
+! Killing in the heat of sudden passion may be | voluntary manslaughter | first-degree murder | legal | burglary :: Lesser.
+! Job training in prison serves | rehabilitation | retribution | deterrence only | incapacitation :: Change.
+#
+^ I can explain civil law.
+- **Plaintiff v. defendant**; **preponderance** (>50%); money or **injunction**. **Torts**: **negligence** = duty, breach, causation, damages; intentional; **strict liability**. **Contracts**: offer, acceptance, consideration, capacity, legality; breach. **Property**, family, employment, IP (copyright, patent, trademark).
+- **Comparative negligence**. Small claims; **mediation, arbitration**.
+- OJ: acquitted, yet liable.
+> Store leaves a spill for hours, you fall => **negligence**
+~ tort = a civil wrong that causes harm
+~ consideration = something of value each side gives in a contract
+? Which is needed for negligence? | A duty that was breached | Intent to hurt | A crime | A written deal :: Careless.
+? A 14-year-old's contract is usually | voidable for lack of capacity | binding | a crime | a tort :: Minor.
+!n Damages are $50,000 and you are 20% at fault. Under comparative negligence, what do you get? | 40000 | $ | 0 :: 50000 × 0.8 = 40000
+! A logo is protected by | trademark | patent | copyright only | contract :: Brand.
+! In arbitration | a neutral person decides outside court | a jury votes | no one decides | police act :: Private judge.
+#
+^ I can explain constitutional law.
+- **Judicial review**; clauses: commerce, due process (**procedural, substantive**), equal protection. **Levels**: strict (compelling, narrowly tailored), intermediate (important), rational.
+- **State action** needed. **Time, place, manner**. **Standing, ripeness, mootness**. Precedent; originalism/living.
+- Search: **reasonable expectation of privacy** (*Katz*), *Riley* phones, *Carpenter*. School: *TLO*.
+- **Brief a case**: facts, issue, holding, reasoning.
+> Private store bans signs => no **state action**: no 1st Amendment claim
+~ standing = a real injury that lets you sue
+~ holding = the court's answer to the legal question
+? Police need ___ to search your phone after arrest. | a warrant | nothing | a hunch | your friend's OK :: Riley.
+? A law treating men and women differently gets | intermediate scrutiny | strict | none | rational only :: Important interest.
+! *You cannot protest at 3 a.m. with loudspeakers* is allowed as a | time, place, manner rule | content ban | prior restraint | holding :: Neutral.
+! Suing over a law that never affected you fails for lack of | standing | speech | counsel | jury :: Injury.
+! The reasoning of a case matters most because it | guides later cases | is short | names the parties | sets bail :: Precedent.
+#
+^ I can trace the court process.
+- **Criminal**: arrest → booking → **arraignment** (plea, bail) → grand jury/prelim → discovery → **voir dire** → opening → witnesses: **direct, cross** → closing → instructions → **verdict** → sentence → **appeal** (law, not facts).
+- **Civil**: complaint → answer → **discovery** (depositions) → motion → settle ~95% → trial.
+- **Objections**: hearsay, leading, relevance, speculation. **Double jeopardy**.
+- Roles: judge law, jury facts.
+> *Isn't it true that you were asleep?* on direct => **Leading**
+~ voir dire = questioning to choose a jury
+~ hearsay = an out-of-court statement offered to prove its content
+? Leading questions are allowed on | cross-examination | direct | opening | appeal :: Other side's witness.
+? *My neighbor told me he did it* is | hearsay | leading | evidence of sight | voir dire :: Out of court.
+! On appeal, judges mainly review | errors of law | new witnesses | the jury's mood | evidence again :: Record.
+! The jury's job is to decide | facts and verdict | what the law is | bail | appeals :: Judge = law.
+! After a not guilty verdict the state cannot retry because of | double jeopardy | hearsay | standing | discovery :: 5th.
+@g12 Careers and money | Get the job, pay for school, keep the money working.
+#
+^ I can write a résumé.
+- **1 page**: name/contact, summary, education, experience, skills, activities. **Bullets**: **action verb + task + result with number**. Reverse order.
+- **Tailor** to the ad; keywords (**ATS**). Clean font; PDF; no photo (US); proofread ×3.
+- **Cover letter**: why them, proof, ask. **LinkedIn**, references (ask first).
+- No lies.
+> *Worked at a café* → => ***Served 80+ customers a shift and trained 3 new staff***
+~ applicant tracking system = software that scans résumés
+~ action verb = a strong verb such as led or built
+? Best bullet: | Raised club membership from 12 to 40 | Was in charge | Hard worker | Did stuff for club :: Result.
+? Work history is listed | most recent first | oldest first | A–Z | by pay :: Reverse.
+! A cover letter should | link your skills to that job | repeat the résumé | be 3 pages | list hobbies :: Tailor.
+! With no jobs yet, include | volunteering, projects, clubs | nothing | made-up work | parents' jobs :: Skills.
+! Before giving someone's name as a reference, | ask them | pay them | write for them | surprise them :: Courtesy.
+#
+^ I can interview well.
+- **Research** company, role; practice aloud. **STAR**: Situation, Task, Action, Result. *Tell me about yourself*: present–past–future, 60–90 s. Weakness: real + fix.
+- **Your questions**: *What does success look like in 6 months?* On time (10 min early), dress one step up, phone off.
+- **Thank-you** within 24 h. Illegal: age, religion, family.
+- **Offer**: pay, benefits, negotiate politely with data.
+> *A conflict you solved?* => tell one **STAR** story in 2 minutes
+~ STAR = situation, task, action, result
+~ benefits = pay beyond wages, such as insurance
+? Best answer to *greatest weakness*: | I rushed; now I use a checklist and errors dropped | I'm perfect | I hate people | None :: Honest + fix.
+? The *R* in STAR is | Result | Reason | Role | Research :: Proof.
+! A good question to ask is | How will my work be measured? | What do you do here? | Can I leave early? | Did I get it? :: Shows thought.
+! An interviewer in the US should not ask | Are you pregnant? | Can you lift 40 lb for this job? | Why this job? | When can you start? :: Protected.
+! When you receive an offer, | thank them, ask for it in writing, then decide | accept at once always | demand double | ignore :: Calm.
+#
+^ I can plan to pay for college.
+- **Sticker vs. net price** = cost − grants. **FAFSA** (opens Oct 1) → **SAI**. **Grants** (Pell ~$7,395), **scholarships** free; **work-study**; **loans**: **subsidized** (no interest in school) → unsubsidized → PLUS → private last.
+- **Compare offers**; community college transfer, in-state, AP credit, apprenticeships, military.
+- Borrow ≤ first-year pay. Graduation rate matters.
+- Never pay for scholarships.
+> $60,000 cost, $42,000 grants beats $25,000 cost, $3,000 grants => net **$18,000** vs. $22,000
+~ net price = cost after grants and scholarships
+~ subsidized loan = a loan where the government pays interest while you study
+?n Cost is $32,000, grants $14,000, work-study $3,000 and loans $5,500. What is the net price? | 18000 | $ | 0 :: 32000 − 14000 = 18000
+? Which should you use last? | Private loans | Grants | Work-study | Subsidized loans :: Costly.
+! Filling out the FAFSA costs | nothing | $50 | $100 | a fee per school :: Free.
+!n Tuition is $4,000 a year at community college and $24,000 at a university. How much do two years at the first save? | 40000 | $ | 0 :: 2 × (24000 − 4000) = 40000
+! *Pay $99 to claim your scholarship* is | a scam | normal | a tax | a loan :: Never pay.
+#
+^ I can manage credit and invest.
+- **FICO 300–850**: payment history **35%**, use **30%** (<30%, better <10%), length 15, mix 10, new 10. Free reports: annualcreditreport.com.
+- **Order**: small fund → match → high-interest debt → 3–6 months → Roth IRA → index funds.
+- **Budget 50/30/20**. Avoid: BNPL pile-up, payday, minimum payments.
+- **Time**: $100 a month from 18 beats $200 from 38.
+> $1,000 limit, $300 balance => use **30%**
+~ credit utilization = the share of your limit you are using
+~ Roth IRA = a retirement account taxed now and not later
+? The biggest part of a credit score is | payment history | income | age | job :: On time.
+?n Limit is $2,000 and balance $500. What percent is used? | 25 | % | 0 :: 500 ÷ 2000 × 100 = 25
+!n By 50/30/20, how much of $3,200 take-home goes to saving and debt? | 640 | $ | 0 :: 3200 × 0.2 = 640
+! With a 24% card debt and spare cash, first | pay the card | buy stocks | buy bonds | save at 4% :: Sure 24%.
+! Paying only the minimum | stretches debt for years | clears it fast | is free | raises your limit :: Interest.

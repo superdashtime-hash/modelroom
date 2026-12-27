@@ -1,0 +1,235 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "cell",
+ "model": {
+  "type": "cell",
+  "alt": "A cell cut open from the front. Inside are a purple nucleus, blue folded sheets, red bean-shaped mitochondria, a stack of yellow plates and small dots. Switching to the plant cell adds a stiff green wall, green chloroplasts and one large pale water store.",
+  "note": "Colors are chosen to tell parts apart. Most real organelles have no color, except green chloroplasts."
+ },
+ "look": {
+  "backdrop": "#d5dfc6",
+  "tone": "light",
+  "accent": "#7a3f9d",
+  "exposure": 0.95,
+  "environment": 0.75,
+  "keyLight": 2.2
+ },
+ "params": [
+  {
+   "id": "kind",
+   "label": "Cell type",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "discrete": true,
+   "names": [
+    "Animal",
+    "Plant"
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "id": "surface",
+   "label": "Membrane and wall",
+   "default": true
+  },
+  {
+   "id": "inside",
+   "label": "Organelles",
+   "default": true
+  }
+ ],
+ "stage": {
+  "explode": {
+   "label": "Pull apart"
+  },
+  "section": {
+   "label": "Cut open",
+   "default": 0.6
+  }
+ },
+ "timeline": null,
+ "cameras": {
+  "front": {
+   "azimuth": 12,
+   "elevation": 10,
+   "distance": 5.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "near": {
+   "azimuth": -14,
+   "elevation": 8,
+   "distance": 3.6,
+   "target": [
+    -0.3,
+    0,
+    0.1
+   ]
+  },
+  "right": {
+   "azimuth": 28,
+   "elevation": 10,
+   "distance": 3.8,
+   "target": [
+    0.6,
+    0.1,
+    0.1
+   ]
+  },
+  "apart": {
+   "azimuth": 16,
+   "elevation": 14,
+   "distance": 8,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "kind",
+  "extra",
+  "size"
+ ],
+ "hotspots": [
+  {
+   "id": "nucleus",
+   "part": "nucleus",
+   "label": "Nucleus",
+   "alt": "Large purple ball with a darker spot.",
+   "text": {
+    "simple": "The control center. It keeps the DNA, which holds the instructions for making proteins. The dark nucleolus builds ribosomes.",
+    "formal": "The control center. It keeps the DNA, which holds the instructions for making proteins. The dark nucleolus builds ribosomes."
+   },
+   "layer": "inside"
+  },
+  {
+   "id": "membrane",
+   "part": "membrane",
+   "label": "Cell membrane",
+   "alt": "Thin outer layer of the cell.",
+   "text": {
+    "simple": "A thin, flexible gate. It lets some things in and out and blocks others.",
+    "formal": "A thin, flexible gate. It lets some things in and out and blocks others."
+   },
+   "layer": "surface"
+  },
+  {
+   "id": "cytoplasm",
+   "part": "cytoplasm",
+   "label": "Cytoplasm",
+   "alt": "Clear jelly filling the cell.",
+   "text": {
+    "simple": "A watery gel that holds the organelles. Many chemical reactions happen here.",
+    "formal": "A watery gel that holds the organelles. Many chemical reactions happen here."
+   },
+   "layer": "surface"
+  },
+  {
+   "id": "mitochondria",
+   "part": "mitochondria",
+   "label": "Mitochondria",
+   "alt": "Red bean shapes with a folded inner line.",
+   "text": {
+    "simple": "Where cellular respiration releases energy from glucose. The folds give more room for reactions.",
+    "formal": "Where cellular respiration releases energy from glucose. The folds give more room for reactions."
+   },
+   "layer": "inside"
+  },
+  {
+   "id": "er",
+   "part": "er",
+   "label": "Endoplasmic reticulum",
+   "alt": "Blue curved sheets beside the nucleus.",
+   "text": {
+    "simple": "Folded passages that make and move materials. Rough ER is dotted with ribosomes and makes proteins; smooth ER makes lipids.",
+    "formal": "Folded passages that make and move materials. Rough ER is dotted with ribosomes and makes proteins; smooth ER makes lipids."
+   },
+   "layer": "inside"
+  },
+  {
+   "id": "ribosome",
+   "part": "ribosome",
+   "label": "Ribosomes",
+   "alt": "Tiny dark dots on the blue sheets and loose in the cell.",
+   "text": {
+    "simple": "They build proteins by joining amino acids.",
+    "formal": "They build proteins by joining amino acids."
+   },
+   "layer": "inside"
+  },
+  {
+   "id": "golgi",
+   "part": "golgi",
+   "label": "Golgi apparatus",
+   "alt": "Stack of yellow curved plates.",
+   "text": {
+    "simple": "The post office. It sorts, packs and ships proteins.",
+    "formal": "The post office. It sorts, packs and ships proteins."
+   },
+   "layer": "inside"
+  },
+  {
+   "id": "lysosome",
+   "part": "lysosome",
+   "label": "Lysosome",
+   "alt": "Small pink balls, in the animal cell only.",
+   "text": {
+    "simple": "Holds enzymes that break down waste and worn-out parts.",
+    "formal": "Holds enzymes that break down waste and worn-out parts."
+   }
+  },
+  {
+   "id": "wall",
+   "part": "wall",
+   "label": "Cell wall",
+   "alt": "Thick green outer box, in the plant cell only.",
+   "text": {
+    "simple": "A stiff layer of cellulose outside the membrane. It gives support and shape.",
+    "formal": "A stiff layer of cellulose outside the membrane. It gives support and shape."
+   },
+   "layer": "surface"
+  },
+  {
+   "id": "chloroplast",
+   "part": "chloroplast",
+   "label": "Chloroplast",
+   "alt": "Green ovals, in the plant cell only.",
+   "text": {
+    "simple": "Where photosynthesis captures light energy to make glucose.",
+    "formal": "Where photosynthesis captures light energy to make glucose."
+   }
+  },
+  {
+   "id": "vacuole",
+   "part": "vacuole",
+   "label": "Central vacuole",
+   "alt": "Large pale blue space, in the plant cell only.",
+   "text": {
+    "simple": "Stores water. When full it pushes on the wall and keeps the plant firm.",
+    "formal": "Stores water. When full it pushes on the wall and keeps the plant firm."
+   }
+  }
+ ],
+ "tutor": {
+  "focus": "Structure fits function; organelles work as a system.",
+  "misconceptions": [
+   "Plant cells have no mitochondria.",
+   "The cell wall and the membrane are the same.",
+   "Cells are flat."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "surface",
+ "model": {
+  "type": "surface",
+  "alt": "A round, curved sheet floating above a flat grid. Low areas are blue and high areas red, with dark contour lines every equal step in height. A dark ball sits on the sheet with a small flat square resting against it, and a gold arrow points in the steepest uphill direction.",
+  "note": "Heights are drawn at about one third of their true size so steep shapes fit."
+ },
+ "look": {
+  "backdrop": "#d3cedd",
+  "tone": "light",
+  "accent": "#a8321f",
+  "exposure": 0.85,
+  "environment": 0.5,
+  "keyLight": 1.9
+ },
+ "params": [
+  {
+   "id": "a",
+   "label": "a, bend along x",
+   "min": -1,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.6
+  },
+  {
+   "id": "b",
+   "label": "b, bend along y",
+   "min": -1,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.6
+  },
+  {
+   "id": "c",
+   "label": "c, twist",
+   "min": -1.5,
+   "max": 1.5,
+   "step": 0.01,
+   "default": 0
+  },
+  {
+   "id": "x",
+   "label": "Point x",
+   "min": -1.5,
+   "max": 1.5,
+   "step": 0.01,
+   "default": 0.9
+  },
+  {
+   "id": "y",
+   "label": "Point y",
+   "min": -1.5,
+   "max": 1.5,
+   "step": 0.01,
+   "default": -0.6
+  }
+ ],
+ "layers": [
+  {
+   "id": "surface",
+   "label": "Surface",
+   "default": true
+  },
+  {
+   "id": "contours",
+   "label": "Contour lines",
+   "default": true
+  },
+  {
+   "id": "tangent",
+   "label": "Tangent plane",
+   "default": true
+  },
+  {
+   "id": "gradient",
+   "label": "Gradient arrow",
+   "default": true
+  },
+  {
+   "id": "slice",
+   "label": "Slice curve",
+   "default": false
+  },
+  {
+   "id": "floor",
+   "label": "Grid and axes",
+   "default": true
+  }
+ ],
+ "stage": {
+  "section": {
+   "label": "Slice"
+  }
+ },
+ "timeline": null,
+ "cameras": {
+  "three": {
+   "azimuth": 32,
+   "elevation": 24,
+   "distance": 6.4,
+   "target": [
+    0,
+    -0.2,
+    0
+   ]
+  },
+  "top": {
+   "azimuth": 0,
+   "elevation": 84,
+   "distance": 6.4,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "side": {
+   "azimuth": 0,
+   "elevation": 6,
+   "distance": 6.2,
+   "target": [
+    0,
+    -0.1,
+    0
+   ]
+  },
+  "near": {
+   "azimuth": 48,
+   "elevation": 30,
+   "distance": 5.9,
+   "target": [
+    0.1,
+    -0.1,
+    0.1
+   ]
+  },
+  "low": {
+   "azimuth": 35,
+   "elevation": 12,
+   "distance": 6.2,
+   "target": [
+    0,
+    -0.1,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "kind",
+  "height",
+  "fx",
+  "fy",
+  "steep",
+  "disc"
+ ],
+ "hotspots": [
+  {
+   "id": "point",
+   "part": "point",
+   "label": "You are here",
+   "alt": "Dark ball resting on the surface.",
+   "text": {
+    "simple": "Imagine standing on this spot. Which way is uphill?",
+    "formal": "The point (x, y, f(x, y)). Its shadow on the grid is (x, y)."
+   },
+   "measures": [
+    "height"
+   ]
+  },
+  {
+   "id": "tangent",
+   "part": "tangent",
+   "label": "Tangent plane",
+   "alt": "Pale square touching the surface at the ball.",
+   "text": {
+    "simple": "If you zoom in close enough, a curved hill looks flat. This is that flat piece.",
+    "formal": "The best linear approximation of f here. It tilts by the two partial derivatives."
+   },
+   "layer": "tangent",
+   "measures": [
+    "fx",
+    "fy"
+   ]
+  },
+  {
+   "id": "gradient",
+   "part": "gradient",
+   "label": "Gradient",
+   "alt": "Gold arrow starting at the ball.",
+   "text": {
+    "simple": "Points straight uphill, the steepest way. Longer means steeper.",
+    "formal": "∇f = (∂f/∂x, ∂f/∂y). Perpendicular to the contour line through the point. Its shadow on the grid is the true 2D vector."
+   },
+   "layer": "gradient",
+   "measures": [
+    "gradText",
+    "steep"
+   ]
+  },
+  {
+   "id": "surface",
+   "part": "surface",
+   "label": "Surface",
+   "alt": "Curved sheet colored from blue, low, to red, high.",
+   "text": {
+    "simple": "Each spot on the grid below has a height. All the heights together make this sheet.",
+    "formal": "The graph of z = ax² + by² + cxy, a quadratic form."
+   },
+   "layer": "surface",
+   "measures": [
+    "kind"
+   ]
+  },
+  {
+   "id": "slice",
+   "part": "slice",
+   "label": "Slice",
+   "alt": "Dark curve where a vertical cut meets the surface.",
+   "text": {
+    "simple": "Cut the landscape and look at the edge. It is an ordinary curve.",
+    "formal": "The curve z = f(x, y₀). Its slope at any point is ∂f/∂x."
+   },
+   "layer": "slice"
+  }
+ ],
+ "tutor": {
+  "focus": "Partial derivatives are slopes of slices; the gradient is uphill and perpendicular to contours; flat is not the same as extreme.",
+  "misconceptions": [
+   "A zero gradient always means a maximum or minimum.",
+   "The gradient is a slope, a single number.",
+   "The gradient points along the surface rather than in the xy-plane."
+  ],
+  "starters": [
+   "What is the gold arrow telling me?",
+   "Why isn’t a flat spot always a peak?",
+   "How do I read contour lines?"
+  ]
+ }
+}

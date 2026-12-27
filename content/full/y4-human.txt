@@ -1,0 +1,356 @@
+@y4 Metaphysics | What is there, and what is it like at bottom?
+#
+^ I can discuss identity.
+- **Numerical vs. qualitative**; **Leibniz's Law**. **Ship of Theseus**; statue/clay: coincidence, constitution. **Composition**: nihilism, universalism, restricted (van Inwagen). **Personal**: body, brain, **psychological** (Locke, Parfit: not what matters), animalism, narrative; **fission**. Universals vs. nominalism; bundle/substratum.
+- Vagueness, sorites.
+- No-self: Buddhism, Hume.
+- Essence (Kripke).
+> Clay existed Monday, statue Tuesday => by Leibniz's Law **distinct**?
+~ numerical identity = being one and the same thing
+~ sorites paradox = no single grain turns a heap into a non-heap
+? Parfit draws from fission that what matters in survival is | psychological connection, not identity | the soul | the body | names :: Relation R.
+? *Two electrons share one property, negative charge* suggests | universals | nominalism | nihilism | vagueness :: One over many.
+! Mereological universalism says | any things make up a further thing | nothing has parts | only living things exist | wholes are illusions :: Lewis.
+! For an animalist you are | a human organism | a stream of memories | a soul | a story :: Olson.
+! Identity must be transitive; memory links are not. This was | Reid's objection to Locke | Hume's fork | Kripke's proof | Zeno's paradox :: Brave officer.
+#
+^ I can discuss causation.
+- **Hume**: regularity, no necessary connection. **Counterfactual** (Lewis): if not c, not e; **preemption**. **Laws**: Humean best system vs. governing (Armstrong), dispositions. **Interventionist** (Woodward). Omissions; probabilistic; transference.
+- **Free will**: consequence argument (van Inwagen), Frankfurt, compatibilism, libertarian. Reasons vs. causes. Principle of sufficient reason.
+- Backward causation?
+- Overdetermination.
+> Suzy's rock hits first; Billy's would have => simple counterfactual **fails**
+~ preemption = a backup cause that never got its chance
+~ compatibilism = free will can exist even if everything is determined
+? Frankfurt cases attack the idea that responsibility needs | the ability to do otherwise | a soul | reasons | laws :: PAP.
+? Hume said that beyond constant pairing we observe | no necessary connection | force | God | energy :: Impression.
+! *The plant died because I did not water it* raises a puzzle about | omissions as causes | time | identity | universals :: Absence.
+! Lewis's Humean view treats laws as | the best summary of all the facts | commands | powers | habits of mind only :: Simple + strong.
+! *If determinism is true, our acts follow from laws and the far past, which are not up to us* is the | consequence argument | cosmological argument | sorites | knowledge argument :: Incompatibilist.
+#
+^ I can discuss modality.
+- □, ◇: **possible worlds**. **Lewis** real vs. **ersatz**; counterparts. **Kripke**: **rigid designators**; **necessary a posteriori** (water = H₂O), contingent a priori (meter). **Essence** (origin). **De re/de dicto**. Conceivable → possible? Systems S4, S5.
+- Counterfactual semantics.
+- Fictionalism, powers.
+- Existence: Quine *to be is to be the value of a variable*; Meinong.
+> Aristotle might not have taught Alexander => name ≠ **description**
+~ rigid designator = a term that names the same thing in every possible world
+~ possible world = a complete way things could be
+? *Necessarily p* is true if p holds in | all possible worlds | this world | some worlds | most worlds :: □.
+? *Hesperus is Phosphorus* is, for Kripke, | necessary but found by observation | contingent | false | a priori :: Venus.
+! *The number of planets is necessarily greater than 7* is true only read | de re | de dicto | in fiction | backwards :: Of 8 itself.
+! Lewis holds other possible worlds are | as real as ours | stories | thoughts of God | impossible :: Modal realism.
+! Quine's test for what a theory says exists is | what its variables range over | what it names | what we see | what we feel :: On What There Is.
+#
+^ I can discuss time.
+- **McTaggart** A-series/B-series, unreal. **Presentism, eternalism (block), growing block**. **Relativity** of simultaneity vs. presentism. **Persistence**: endure vs. **perdure** (stages), temporary intrinsics. **Direction**: entropy, causation. **Time travel**: grandfather, Lewis (consistent). Zeno. Truthmakers for the past. Substantival vs. relational space (Newton's bucket, Leibniz).
+- Experience of flow.
+- Change without time (Shoemaker).
+- Augustine.
+> Poker hot then cold => perdurantist: different **temporal parts**
+~ presentism = only the present exists
+~ perdurance = lasting by having parts at different times
+? *Past, present, future* form McTaggart's | A-series | B-series | C-only | S5 :: Changing.
+? Special relativity troubles presentism because | there is no absolute *now* | clocks are wrong | light is slow | space is flat :: Simultaneity.
+! Lewis says a time traveler can't kill their young grandfather since | they would, for some ordinary reason, fail | physics stops them | time ends | they vanish :: Consistent.
+! Newton's bucket was meant to show | absolute space | relative space | no motion | time's end :: Water curves.
+! A problem for presentists is what makes true | claims about dinosaurs | claims about now | math | rules :: Truthmaker.
+@y4 Aesthetics | Art, beauty and why they matter.
+#
+^ I can discuss beauty and taste.
+- **Objective**: proportion, Plato Form; **subjective**: Hume *Of the Standard of Taste*: **true judges**; **Kant**: **disinterested**, universal without concept, purposiveness without purpose; free/dependent; **sublime** (Burke, Kant). **Sibley** aesthetic concepts. Everyday, nature (Carlson), environmental. Bourdieu: class; evolution. Non-Western: **wabi-sabi**, rasa.
+- *The Beauty Myth*; politics of beauty.
+- Beauty dropped in modern art (Danto).
+- Disagreement.
+> *I like this* vs. *This is beautiful* => only the second **demands** agreement
+~ disinterested pleasure = enjoyment free from want or use
+~ sublime = delight mixed with awe at something vast or mighty
+? Hume's true judge has practice, delicacy, comparison and | freedom from prejudice | wealth | fame | youth :: Five marks.
+? For Kant judgments of beauty are | subjective yet claim everyone's assent | provable | private only | moral laws :: Common sense.
+! Bourdieu links taste to | social class | genes | weather | logic :: Distinction.
+! Wabi-sabi finds beauty in | imperfection and passing | symmetry | gold | size :: Japan.
+! A storm at sea seen from safety is a classic case of the | sublime | cute | disinterested ugly | kitsch :: Kant.
+#
+^ I can discuss interpretation.
+- **Defining art**: imitation, expression, form (**Bell**), **institutional** (Dickie), historical (Levinson), cluster; **Danto** Brillo: theory, *artworld*. Weitz open. **Interpretation**: **intentional fallacy** (Wimsatt–Beardsley); **actual** (Hirsch, Carroll) vs. **hypothetical** intention; **death of the author** (Barthes); pluralism/monism. Ontology: type/token (music); forgery (Goodman autographic). Performance.
+- Category (Walton).
+- Fiction: make-believe; paradox of fiction.
+- Appropriation art.
+> Does a perfect fake Vermeer have the same worth? => Same look, but a different **achievement** (Dutton)
+~ intentional fallacy = judging a work by the author's private plans
+~ artworld = the practices and theories that let something be art
+? Duchamp's *Fountain* is a hard case for | theories based on looks | the institutional theory | Danto | history :: Readymade.
+? A novel is a type and your copy is a | token | forgery | category | frame :: Ontology.
+! Walton says *Guernica* seen as a flat painting vs. a bas-relief shows the role of | categories of art | color | price | size :: 1970.
+! Barthes's *death of the author* gives meaning to | readers | critics' law | publishers | God :: 1967.
+! We fear a movie monster we know is unreal: the paradox of | fiction | tragedy | forgery | taste :: Radford.
+#
+^ I can discuss expression and emotion.
+- **Tolstoy** infection; **Collingwood** clarifying; **Langer** symbol; **arousal vs. resemblance** (Kivy, Davies) for music; persona. **Hanslick** formalism. **Paradox of tragedy**: Aristotle **catharsis**, Hume, meta-response. Horror (Carroll). **Aristotle** *Poetics*. Film: Eisenstein, cognitive vs. psychoanalytic. Imagination, empathy.
+- Sad music pleases.
+- Moved by abstract.
+- Blues, duende.
+> Music slow, low, falling like a sad walk => **resemblance** theory
+~ catharsis = the clearing or release of pity and fear
+~ formalism = art's value lies in form alone
+? For Collingwood real art | works out an emotion in making it | plans an effect | copies nature | sells :: Not craft.
+? A St. Bernard's face looks sad though the dog isn't. Kivy uses this to explain | expressive music | acting | tragedy | taste :: Contour.
+! Hanslick held music's content is | tonally moving forms | stories | the composer's grief | dance :: 1854.
+! Why do we enjoy sad plays? is the paradox of | tragedy | fiction | the heap | forgery :: Hume.
+! Tolstoy judged art by whether it | infects others with sincere feeling | is beautiful | is hard | follows rules :: What is Art?
+#
+^ I can discuss value and ethics in art.
+- **Intrinsic/instrumental**; cognitive value. **Moralism/autonomism/ethicism** (Gaut), immoralism. **Immoral artists**; monuments, offensive art, **censorship**, public funding. **Cultural appropriation**, repatriation (Benin, Parthenon). Feminist: gaze (Mulvey), Nochlin. **Kitsch**; mass, **AI art**: author, copyright, labor. Museums; curating. Benjamin aura.
+- Adorno culture industry.
+- Craft vs. art line.
+- Aesthetic education (Schiller, Dewey).
+> *Triumph of the Will* => well made, **flawed** by its message (ethicism)
+~ ethicism = a moral flaw expressed in a work is also an aesthetic flaw
+~ aura = the unique presence of an original
+? Autonomism says that moral judgment of art is | separate from its aesthetic value | the only one | the same | banned :: Art for art's sake.
+? Nochlin explained the lack of famous women artists by | institutions that shut them out | talent | time | taste :: 1971.
+! Benjamin thought copying by photo and film | withers the aura but may free art for politics | adds aura | ends art | is theft :: 1936.
+! Returning the Benin Bronzes is argued mainly on grounds of | having been looted | their price | size | fashion :: 1897.
+! Mulvey's *male gaze* describes | camera and story placing women as objects | how men paint | eye tests | color film :: 1975.
+@y4 Historiography | The history of how history is written.
+#
+^ I can compare schools of history.
+- **Ancient**: Herodotus, Thucydides, **Sima Qian**, **Ibn Khaldun**. **Ranke**: *as it actually was*, archives, seminar. Whig (Butterfield). **Marxist**: Thompson, Hobsbawm. **Annales**: Bloch, **Braudel** *longue durée*, mentalités. **Social, cliometrics, cultural/microhistory** (Ginzburg), **linguistic turn** (White), **gender** (Scott), **Subaltern** (Guha), global, environmental, digital.
+- Every school answers its time.
+- Nationalist.
+- Du Bois *Black Reconstruction*.
+> Menocchio the miller => **microhistory**
+~ longue durée = slow structures lasting centuries
+~ Whig history = telling the past as a march toward us
+? E. P. Thompson saw class as | something that happens in human relations | a fixed box | income | a myth :: 1963.
+? Subaltern Studies set out to recover | the agency of ordinary colonized people | kings' diaries | empire's glory | weather :: Guha.
+! Ranke's lasting gift was | critical use of archives | statistics | theory of class | novels :: Seminar.
+! Joan Scott made ___ a useful category of historical analysis. | gender | climate | trade | war :: 1986.
+! Du Bois challenged the Dunning School over | Reconstruction | the Revolution | Rome | the New Deal :: 1935.
+#
+^ I can use archives critically.
+- **Provenance**, original order, finding aids; **external/internal criticism**; Donation of Constantine (Valla). **Silences** (Trouillot): making, archiving, telling, significance. **Against the grain** (Stoler, Hartman *critical fabulation*). **Oral history** (Portelli); material, visual; born-digital, loss. **Ethics**: privacy, descendants, access, colonial archives.
+- Take notes with citation.
+- Sample, context.
+- OCR bias.
+> Plantation ledger lists names and prices => read for **lives** it hides
+~ provenance = the record of where a document came from
+~ reading against the grain = using a source for what it did not mean to tell
+? Valla exposed a forgery by studying its | Latin | ink | paper | signature :: 1440.
+? Trouillot located silence in history at | several moments, from making sources on | the last page | schoolbooks alone | none :: Silencing the Past.
+! Portelli valued wrong dates in oral accounts because they | show meaning | prove lying | are funny | match archives :: Memory.
+! Keyword searching digitized papers risks | missing what was not scanned or misread | too much context | cost | dust :: Bias.
+! A diary's *provenance* tells you | who held it and how it came here | its moral | its style | its length :: Origin.
+#
+^ I can discuss narrative and truth.
+- **White** *Metahistory* 1973: emplotment (romance, tragedy, comedy, satire). **Objectivity**: Novick; Haskell; **constructed yet constrained** (Evans); Holocaust denial: *Irving v. Lipstadt*. **Explain**: covering law (Hempel) vs. **understanding** (Collingwood, Dilthey); contingency, **counterfactual**; periodization; teleology. Public vs. academic.
+- Facts vs. events; Carr *What is History?*
+- Presentism ±.
+- Style matters.
+> French Revolution: tragedy or birth of liberty? => **emplotment**
+~ emplotment = giving events the shape of a story
+~ teleology = treating the past as headed to a set end
+? Carr compared facts to | fish: what you catch depends on where you fish | bricks | stars | coins :: 1961.
+? The Lipstadt trial showed that | evidence can expose false history | all versions are equal | courts write history | archives are closed :: 2000.
+! Collingwood said the historian must | re-think past thoughts | count | predict | judge :: Reenactment.
+! *Renaissance* and *Dark Ages* as labels show that | periods are made by later writers | time has edges | all agree | sources lie :: Periodization.
+! A good counterfactual changes | one small, plausible thing | everything | the laws of nature | the archive :: Minimal rewrite.
+#
+^ I can discuss memory and public history.
+- **Halbwachs** collective memory; **Nora** *lieux de mémoire*; Assmann; **invented tradition** (Hobsbawm–Ranger). **Monuments** debate, museums, **truth commissions**, apology, reparations; **1619**, history wars; textbooks. **Trauma**, postmemory (Hirsch). Heritage, tourism; film, games. Commemoration. Digital publics.
+- History vs. memory.
+- Whose past?
+- Shared authority (Frisch).
+> Most Confederate statues date 1900–1920s => say more of **Jim Crow**
+~ collective memory = a group's shared picture of its past
+~ invented tradition = a new custom made to look old
+? Hobsbawm's example of invented tradition is | much Highland tartan custom | Stonehenge | Latin | farming :: With Trevor-Roper.
+? Nora thought sites of memory arise when | living memory fades | archives open | war ends | kings fall :: Lieux.
+! *Postmemory* describes | children marked by parents' trauma | forgetting | old age | archives :: Hirsch.
+! South Africa's commission offered amnesty in return for | full disclosure | money | exile | silence :: TRC.
+! *Shared authority* in oral history gives a role to | the people interviewed | the state | publishers | machines :: Frisch.
+@y4 International law | Rules between states, and for people everywhere. For study, not legal advice.
+#
+^ I can use the sources of law.
+- **ICJ Statute art. 38**: **treaties, custom** (practice + ***opinio juris***), general principles; subsidiary: cases, scholars. ***Jus cogens*** (no genocide, slavery, torture). **VCLT**: pacta sunt servanda, good faith, reservations, art. 31 ordinary meaning; termination, *rebus*. Persistent objector. Soft law. Monism/dualism.
+- *North Sea*, *Nicaragua*.
+- UNSC resolutions.
+- Fragmentation.
+> States do it out of courtesy only => **no** opinio juris
+~ opinio juris = acting from a sense of legal duty
+~ jus cogens = rules no treaty may set aside
+? Custom needs general practice and | a belief that law requires it | a written text | a UN vote | a court case :: Two elements.
+? A treaty to share captured slaves would be | void | binding | custom | soft law :: Jus cogens.
+! *Pacta sunt servanda* means | agreements must be kept | war is over | states are equal | no one judges itself :: VCLT 26.
+! A UN General Assembly declaration is by itself usually | not binding but may show custom | binding | a treaty | jus cogens :: Soft.
+! Which is a subsidiary means under article 38? | Court decisions | Treaties | Custom | General principles :: 38(1)(d).
+#
+^ I can discuss statehood.
+- **Montevideo**: population, territory, government, **capacity for relations**. **Recognition**: declaratory vs. constitutive; **self-determination**: decolonization; secession rare (*Kosovo* AO, Quebec). **Jurisdiction**: territorial, nationality, protective, **universal**. **Immunity**: state, heads (*Arrest Warrant*); diplomats (Vienna 1961). **Responsibility** (ARSIWA): attribution, reparation. **UNCLOS**: 12, 24, 200 nm. Territory: uti possidetis.
+- Taiwan, Palestine.
+- UN membership.
+- Airspace, outer space.
+> 150 nm offshore, foreign ship fishes => coastal state's **EEZ**
+~ exclusive economic zone = up to 200 nautical miles of resource rights
+~ universal jurisdiction = any state may try certain grave crimes
+?n How many nautical miles wide is the EEZ beyond a 12-mile territorial sea? | 188 |  | 0 :: 200 − 12 = 188
+? The declaratory theory says recognition | only confirms a state exists | creates it | is required by the UN | ends states :: Facts first.
+! A diplomat commits theft. The host may | expel them | jail them | tax them | ignore Vienna :: Persona non grata.
+! *Uti possidetis* made new states' borders follow | old colonial lines | rivers only | ethnic maps | UN votes :: Stability.
+! Acts of a private militia count as the state's if it | directs or controls them | dislikes them | shares a flag | is nearby :: Attribution.
+#
+^ I can discuss the use of force.
+- **UN Charter 2(4)** ban; exceptions: **art. 51 self-defense** (armed attack; **necessary, proportionate**; *Caroline*, imminence), **Chapter VII**. Contested: **humanitarian** (Kosovo), R2P, preemption (2003), non-state, cyber. ***Nicaragua***. **Humanitarian law**: Geneva: **distinction, proportionality, precaution**, POWs; weapons bans. Veto.
+- Jus ad bellum vs. in bello.
+- Aggression.
+- Occupation.
+> Bomb a school with no soldiers => **distinction** broken
+~ jus in bello = rules on how war is fought
+~ proportionality = civilian harm must not be excessive against the military gain
+? Without a Security Council mandate or consent, force is lawful in | self-defense against armed attack | trade disputes | revenge | regime change :: 51.
+? The rules of humane war apply | to both sides, whoever started it | to the victim only | in peace | to winners :: Equal.
+! The *Caroline* test needs a threat that is | instant and overwhelming | possible someday | economic | past :: 1837.
+! Permanent members of the Security Council number | 5 | 15 | 10 | 3 :: P5 veto.
+! Prisoners of war must be | treated humanely | tried for fighting | made to give secrets | sent to third states at once :: GC III.
+#
+^ I can discuss human rights and courts.
+- **UDHR 1948**, **ICCPR, ICESCR**, CAT, CEDAW, CRC, Refugee 1951: **non-refoulement**. Limits, derogation. **Bodies**: treaty committees, UPR; **ECtHR**, Inter-American, African courts. **ICC** (Rome 1998): genocide, crimes against humanity, war crimes, aggression; **complementarity**. ICJ: states, consent. ICTY; Nuremberg. Enforcement: naming, sanctions, courts. Relativism, critique.
+- Business, climate cases.
+- Progressive realization.
+- WTO.
+> Send a refugee back to torture => **refoulement**
+~ non-refoulement = no return to a place of persecution or torture
+~ complementarity = the ICC acts only if states are unwilling or unable
+? The ICC tries | individuals | states | companies | armies as units :: ICJ is for states.
+? Genocide in law requires | intent to destroy a protected group | many deaths only | a war | a dictator :: 1948.
+! Even in an emergency a state may never | torture | set a curfew | limit gatherings | close borders partly :: Non-derogable.
+! Economic and social rights are to be reached | step by step with available resources | at once | never | by courts alone :: ICESCR 2.
+! The ICJ can hear a case only if | the states consent | anyone files | the UN votes | war began :: Jurisdiction.
+@y4 Sociolinguistics | How language and society shape each other.
+#
+^ I can study variation.
+- **Variable, variants**; **Labov**: Martha's Vineyard; **NYC department stores** /r/; **style**: attention; **observer's paradox**. **Class** stratification, hypercorrection; **gender** paradox; age: **apparent time**. Regional: isoglosses, Northern Cities. **Three waves** (Eckert). Quantitative: rates, logistic. **AAE** rules: habitual *be*, copula.
+- All dialects have rules.
+- Social meaning.
+- Corpora, Twitter.
+> *She be working* => **usually** works
+~ variable = a feature people say in more than one way
+~ observer's paradox = wanting to hear how people talk when no one is listening
+?n A speaker uses *-in'* 30 times and *-ing* 20 times. What is the rate of *-in'* in percent? | 60 | % | 0 :: 30 ÷ (30 + 20) × 100 = 60
+? Labov asked clerks for shoes on the *fourth floor* to hear | /r/ | /f/ | /l/ | /o/ :: Rapid survey.
+! Comparing old and young speakers at one time to infer change uses | apparent time | real time | slow time | past tense :: Assume stability.
+! *He go* where another dialect says *he goes* is | rule-governed variation | an error of thinking | slang only | random :: Systematic.
+! On Martha's Vineyard the centralized vowels marked | island identity | class | age 60+ | mishearing :: 1963.
+#
+^ I can link language and identity.
+- **Speech community; communities of practice** (jocks, burnouts); **indexicality** (Silverstein, Ochs), enregisterment; **performance**, style, crossing (Rampton), stance. **Gender**: Lakoff, Tannen, Cameron; Butler; pronouns, singular *they*. **Ethnicity, race**: raciolinguistics; linguistic profiling (Baugh). **Attitudes**: matched guise (Lambert). **Politeness** (Brown–Levinson): face. **Accommodation** (Giles).
+- Creaky voice panic.
+- Youth.
+- Covert prestige (Trudgill).
+> Same speaker, two accents, rated differently => **matched guise**
+~ indexicality = how a form points to a social meaning
+~ face = a person's public self-image in politeness theory
+? Baugh found landlords reacted by phone to a caller's | accent | wealth | age | name only :: Profiling.
+? Shifting your speech toward someone you like is | convergence | divergence | hypercorrection | leveling :: Accommodation.
+! Working-class men overreporting nonstandard speech shows | covert prestige | overt prestige | shame | error :: Trudgill.
+! *Could you possibly pass the salt?* protects the hearer's ___ face. | negative | positive | public | double :: Freedom from imposition.
+! Eckert's jocks and burnouts differ in vowels due to | their social group, more than parents' class | age | hearing | teachers :: Practice.
+#
+^ I can explain language contact.
+- **Bilingualism**; **diglossia** (Ferguson H/L; Fishman); domains; **code-switching** rules (Poplack), motives. **Borrowing** scale; **pidgin → creole** (Haitian, Tok Pisin; continuum; theories), mixed (Michif). **Shift, death**: 3 generations; ~7,000 languages, ~40% endangered; **revitalize**: Hebrew, Māori, Hawaiian: nests. Koiné, **new Englishes** (Kachru circles). Sprachbund.
+- Substrate.
+- Translanguaging.
+- Sign languages: Nicaraguan.
+> Swiss German at home, Standard German in print => **diglossia**
+~ creole = a full language that grew from a pidgin or contact
+~ code-switching = moving between languages in one conversation
+? *Vamos a la store* follows rules and shows | skill in both languages | confusion | a pidgin | loss :: Poplack.
+? In immigrant families the home language is often lost by the ___ generation. | third | first | tenth | second always :: Shift.
+! Language nests bring together elders and | young children | linguists | teachers only | tourists :: Māori.
+! Tok Pisin is spoken in | Papua New Guinea | Haiti | India | Kenya :: Creole.
+! Kachru puts India in the ___ circle of English. | outer | inner | expanding | lost :: Institutional.
+#
+^ I can discuss language policy.
+- **Haugen**: selection, codification, elaboration, acceptance. **Status, corpus, acquisition** planning. **Ideology**: standard language, one nation–one language. **Cases**: French Academy, Quebec 101, India, South Africa 11, Switzerland, Singapore; US: English-only, *Lau* 1974. **Rights**: Skutnabb-Kangas. **Education**: bilingual, dual; Ann Arbor 1979, Oakland. Family policy. Linguistic landscape. Law: interpreters.
+- A language is a dialect with an army…
+- Script reform: Turkey 1928.
+- Prestige.
+> Making a spelling reform => **corpus** planning
+~ status planning = deciding which language is used for what
+~ language ideology = beliefs about language that serve social ends
+? Hindi, Urdu and Serbian, Croatian show that *language* vs. *dialect* is often | political | purely structural | about age | random :: Mutually intelligible.
+? *Lau v. Nichols* required US schools to | help students who do not know English | teach only English | ban Chinese | test speech :: 1974.
+! Studying street signs in several languages is the study of | linguistic landscape | corpus planning | diglossia | phonetics :: Public space.
+! Research on well-run dual-language programs finds students | do as well or better in English over time | fall behind for good | lose math | forget both :: Long-term.
+! South Africa after apartheid named how many official languages in 1996? | 11 | 2 | 1 | 25 :: Sign language added 2023.
+@y4 Thesis and dissertation | Plan, do, write and defend a long piece of research.
+#
+^ I can form a research question.
+- **From topic → problem → question → claim**: *I study X because I want to find out Y so that readers understand Z* (Booth et al.). **FINER**: feasible, interesting, novel, ethical, relevant. **Gap** types. Scope: time, place, group. **Hypothesis** vs. open. Conceptual framework.
+- Advisor fit; early proposal; IRB.
+- *So what?*
+- Pilot.
+> *Social media* → *How did teen volunteers in one town use group chats in the 2024 flood?* => **narrow**
+~ research gap = something important not yet known or settled
+~ scope = the limits you set on a study
+? Which is the best question for a one-year thesis? | How do first-year nurses at two hospitals learn handoffs? | What is health? | Is nursing good? | Why do people exist? :: Feasible.
+? *So what?* asks about | significance | method | grammar | length :: Readers.
+! A question answered by a quick look-up is | not a research question | ideal | a hypothesis | a framework :: Needs analysis.
+! The *N* in FINER stands for | novel | numeric | normal | national :: New.
+! Before collecting data from people you need | ethics approval | a publisher | a defense date | final results :: IRB.
+#
+^ I can write a literature review.
+- **Not a list: an argument**. Search: databases, strings, **snowball**, citation chasing; log. **Read** in layers; **synthesis matrix**; Zotero. Organize: themes, debate, method, time. **Evaluate**, position yourself. Seminal + recent. Systematic vs. narrative.
+- Verbs: *argues, finds, challenges*.
+- Paraphrase; cite; AI: check every reference.
+- Update at end.
+> *A found… B found… C found…* => *Studies **disagree on cause**: A and B… whereas C…*
+~ synthesis = combining sources to say something new about them together
+~ snowballing = following references from paper to paper
+? A synthesis matrix sets sources against | themes | dates only | prices | page counts :: See patterns.
+? The review should end by showing | the gap your study fills | your data | thanks | every source :: Bridge.
+! An AI tool gives you a perfect reference you can't find anywhere. It is probably | made up | rare | secret | new :: Verify.
+! When do you stop searching? | New searches bring the same works | After 5 papers | After a year | Never :: Saturation.
+! A paragraph that begins *Smith (2010) says…* six times needs | organizing by idea | more Smiths | longer quotes | bullets :: Theme.
+#
+^ I can justify a method.
+- **Fit to question**; design, setting, sample, instruments, procedure, analysis plan, **validity/trust**, ethics, limits. **Enough detail to repeat**. Humanities: archive, theory, close reading. **Data plan**: backup 3–2–1, naming, versions, consent. Preregister. Timeline, Gantt; risk plan.
+- Why not another method?
+- Pilot, power.
+- Position.
+> *We interviewed people* => *18 nurses, purposive, 45 min, recorded, coded by two (κ .82)*: **repeatable**
+~ methodology = the reasoning behind your choice of methods
+~ data management plan = how data are stored, named, protected and shared
+? The 3–2–1 rule means 3 copies, 2 kinds of storage and | 1 off site | 1 printed | 1 deleted | 1 year :: Backup.
+? *How do refugees describe home?* best fits | interviews | a t-test | a lab trial | a census :: Meaning.
+! A limitation should be | named with its effect on the claims | hidden | apologized for at length | blamed :: Honest.
+! Writing the analysis plan before seeing data helps avoid | fishing for results | work | ethics review | samples :: Forking paths.
+! Naming files `final_FINAL2` is a failure of | version control | ethics | sampling | theory :: Dates.
+#
+^ I can write up a thesis.
+- **IMRaD** or chapters by argument; 5-chapter. Write **early, daily**; methods first, intro last. **Signpost**; claim → evidence → reason → so what. **Results** without interpretation; **discussion**: answer, compare, explain, limits, implications. Abstract: 5 moves. Figures stand alone. Revise big → small; reverse outline; feedback. Plagiarism, self-citation; style guide.
+- First drafts may be bad; that is what they are for (Lamott).
+- Writing group.
+- Burnout: rest, plan.
+> 80,000 words in 40 weeks, 5 days => **400** a day
+~ signposting = telling readers where the argument is going
+~ reverse outline = listing each paragraph's point after drafting
+?n A 30,000-word thesis needs a draft in 60 writing days. How many words a day? | 500 |  | 0 :: 30000 ÷ 60 = 500
+? In the results chapter you | report what you found | explain why it matters at length | review books | thank people :: Discussion comes next.
+! A good order for revising is | argument, structure, paragraphs, sentences | commas first | title only | fonts first :: Big to small.
+! The abstract should include | the main finding | suspense | all sources | raw data :: No mystery.
+! Stuck for a week? Best is to | write a rough part anyway and talk to your advisor | wait for a muse | start over | buy a thesis :: Momentum.
+#
+^ I can defend and share my work.
+- **Know**: your claim in 1 sentence, 3 contributions, weak points, why this method. **Talk** 20 min: 1 idea a slide; practice **mock**. **Questions**: listen, pause, restate, answer; *I don't know, but I'd test…*; don't fight. Outcomes: pass, minor/major. Corrections.
+- **Share**: article, conference, public, data; authorship; journals (predatory!); career. 
+- Celebrate.
+- Viva differs by country.
+> *Why only 18?* => **saturation**, depth, limits, next study
+~ contribution = what your work adds that was not known before
+~ predatory journal = one that takes fees without real review
+? Asked something you can't answer, say | what you know, and how you'd find out | anything | nothing | that it is a bad question :: Honest.
+? The most common result of a defense is | pass with corrections | fail | no changes at all | a new topic :: Normal.
+! A journal emails praise and promises printing in 3 days for a fee. It is likely | predatory | top-ranked | open access at its best | your library :: Check.
+! Best preparation is | a mock defense with tough questions | memorizing the thesis | no sleep | new data :: Practice.
+! Turning a thesis into an article mostly means | choosing one main claim and cutting hard | pasting it all | adding chapters | changing the title :: Focus.

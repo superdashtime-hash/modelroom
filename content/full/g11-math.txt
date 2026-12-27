@@ -1,0 +1,520 @@
+@g11 Polynomial functions | Read a polynomial's roots, turns and ends.
+#
+^ I can divide polynomials and use the remainder theorem.
+. Set the curve to a parabola and watch its height at different x: f(c) is the remainder on dividing by x − c. | {"params":{"kind":1,"a":1,"h":1,"k":-4}}
+- **Long division**; **synthetic** for x − c: bring down, multiply by c, add. Missing terms → 0.
+- **Remainder theorem**: remainder of f ÷ (x − c) is **f(c)**. **Factor theorem**: f(c) = 0 ⇔ x − c is a factor.
+- f(x) = d(x)·q(x) + r.
+- For x + 3, use c = −3.
+> x³ − 4x² + x + 6 ÷ (x − 2): 1, −2, −3, **0** => **x² − 2x − 3**, so x − 2 is a factor
+~ synthetic division = a short way to divide by x − c
+~ factor theorem = f(c) = 0 exactly when x − c is a factor
+?n What is the remainder of x³ − 2x + 5 divided by x − 2? | 9 |  | 0 :: 8 − 4 + 5 = 9
+? Dividing by x + 4 synthetically uses | −4 | 4 | 1/4 | 0 :: c = −4.
+!n What is the remainder when 2x³ + x² − 3 is divided by x + 1? | -4 |  | 0 :: 0 − 2 + 1 − 3 = -4
+!n For what k is x − 3 a factor of x² + kx − 6? | -1 |  | 0 :: (6 − 9) ÷ 3 = -1
+! (x³ − 8) ÷ (x − 2) = | x² + 2x + 4 | x² − 4 | x² + 4 | x² − 2x + 4 :: Difference of cubes.
+#
+^ I can find zeros.
+. Zeros are where the curve meets the x-axis. | {"params":{"kind":1,"a":1,"h":1,"k":-4}}
+- Degree n → **n complex zeros** with multiplicity. **Rational root theorem**: ±(factor of constant)/(factor of leading).
+- Test, divide, then factor or use the quadratic formula.
+- Real coefficients: complex zeros in **conjugate pairs** a ± bi. Irrational ones too for rational coefficients.
+- Sum of zeros = −b/a.
+> x³ − 6x² + 11x − 6 => **1, 2, 3**
+~ zero = an x with f(x) = 0
+~ rational root theorem = a list of possible fraction roots
+? Possible rational zeros of 2x³ + … + 3 include | 3/2 | 2/3 | 4 | 5 :: p | 3, q | 2.
+? A cubic with real coefficients has zeros 4 and 2 − i. The third is | 2 + i | −4 | −2 + i | i :: Conjugate.
+!n How many complex zeros, counting multiplicity, has x⁵ − 3x + 1? | 5 |  | 0 :: 4 + 1 = 5
+! A polynomial with zeros −2, 0, 5: | x(x + 2)(x − 5) | x(x − 2)(x + 5) | (x + 2)(x − 5) | (x − 2)(x − 5) :: Flip signs.
+!n One zero of x³ − 7x + 6 is 1. The others are 2 and what? | -3 |  | 0 :: 0 − 1 − 2 = -3
+#
+^ I can describe end behavior.
+. Change a from positive to negative and see both ends flip. | {"params":{"kind":1,"a":-1,"h":0,"k":3}}
+- **Leading term** rules. **Even** degree: ends same (+ up, − down). **Odd**: opposite (+: down left, up right).
+- Notation: x → −∞, f(x) → ∞.
+- At most **n − 1** turning points.
+- Even function f(−x) = f(x); odd −f(x).
+> −2x⁵ + … => **up left, down right**
+~ end behavior = what f does as x goes to ±∞
+~ leading coefficient = the number on the highest power
+? 3x⁴ − 100x³ goes, at both ends, | up | down | left up, right down | flat :: Even, +.
+? A degree 5 polynomial has at most how many turning points? | 4 | 5 | 6 | 3 :: n − 1.
+! As x → −∞, f(x) = −x³ → | ∞ | −∞ | 0 | 1 :: −(−).
+! A graph with both ends down and 3 turns could have degree | 4 | 3 | 5 | 2 :: Even, ≥ 4.
+! f(x) = (2 − x)(x + 1)²: the leading term is | −x³ | x³ | 2x² | −x² :: −x·x².
+#
+^ I can graph polynomials.
+. A double root only touches the axis: set k to 0. | {"params":{"kind":1,"a":1,"h":2,"k":0}}
+- **Multiplicity**: odd **crosses**, even **touches and turns**; 3+ flattens.
+- Steps: ends, zeros, multiplicity, y-intercept, test points, max/min.
+- **Intermediate value theorem**: sign change → a zero between.
+- Transformations: a·f(x − h) + k.
+> y = x²(x − 3) => touches at **0**, crosses at **3**, y-int 0
+~ multiplicity = how many times a factor repeats
+~ relative maximum = a point higher than those near it
+? (x + 1)³ at x = −1 | crosses, flattened | touches and turns | has a hole | jumps :: Odd.
+? f(1) = −2 and f(2) = 5, so there is a zero | between 1 and 2 | at 0 | above 5 | nowhere :: IVT.
+!n What is the y-intercept of (x − 2)(x + 3)(x − 1)? | 6 |  | 0 :: 2 × 3 × 1 = 6
+! A graph touching at −1 and crossing at 4, ends down left, up right: | (x + 1)²(x − 4) | (x + 1)(x − 4)² | −(x + 1)²(x − 4) | (x − 1)²(x + 4) :: Degree 3, +.
+!n f(x) = a(x + 1)(x − 2)² and f(0) = 8. What is a? | 2 |  | 0 :: 8 ÷ (1 × 4) = 2
+@g11 Rational functions | Fractions of polynomials, with walls and ceilings.
+#
+^ I can simplify and combine.
+- **Factor**, cancel **factors** (not terms); keep **excluded values**.
+- × : factor, cancel; ÷ : flip. ± : **LCD**.
+- **Complex fraction**: multiply top and bottom by the LCD.
+- (a − b)/(b − a) = −1.
+> 2/x + 3/(x + 1) => **(5x + 2)/(x(x + 1))**
+~ excluded value = an x that makes a denominator 0
+~ LCD = least common denominator
+? (x² − 9)/(x² + 5x + 6) = | (x − 3)/(x + 2) | (x − 3)/(x + 3) | −9/6 | (x + 3)/(x + 2) :: x ≠ −3.
+? (4 − x)/(x − 4) = | −1 | 1 | 0 | x :: Opposite.
+! 1/x − 1/y = | (y − x)/(xy) | 1/(x − y) | 0 | (x − y)/(xy) :: LCD.
+! Which value is excluded from (x − 1)/(x² − 5x)? | 5 | 1 | −5 | −1 :: x(x − 5).
+! (1 + 1/x)/(1 − 1/x) = | (x + 1)/(x − 1) | −1 | (x − 1)/(x + 1) | 1 + x :: Times x.
+#
+^ I can find asymptotes.
+- **Vertical**: denominator 0 after canceling. **Hole**: canceled factor.
+- **Horizontal**: top degree < bottom: **y = 0**; equal: **ratio of leading coefficients**; greater by 1: **slant** (divide).
+- Intercepts: top = 0; f(0).
+- A graph may cross a horizontal, never a vertical, asymptote.
+> (x² − 4)/(x² − x − 2) => = (x + 2)/(x + 1): hole **x = 2**, VA **−1**, HA **1**
+~ asymptote = a line a graph gets closer and closer to
+~ hole = a single missing point
+? (3x + 1)/(x − 5): horizontal asymptote | y = 3 | y = 0 | x = 5 | y = 5 :: 3/1.
+? 5/(x² + 1) has vertical asymptotes: | none | x = 1 | x = −1 | y = 0 :: Never 0.
+! (x² + 1)/x has slant asymptote | y = x | y = 1 | y = 0 | x = 0 :: x + 1/x.
+! (x − 3)/(x² − 9) has at x = 3 | a hole | an asymptote | a zero | a maximum :: Cancels.
+!n What is the y-value of the hole in (x² − 1)/(x − 1)? | 2 |  | 0 :: 1 + 1 = 2
+#
+^ I can solve rational equations.
+- Multiply by the **LCD**; solve; **reject** excluded.
+- Proportion: cross multiply.
+- **Inequalities**: zeros and undefined points split the line; test signs. Undefined never included.
+> 3/(x − 1) = x/(x − 1) => x = **3**
+~ extraneous solution = an answer that fails in the original equation
+?n Solve 12/x = 3. | 4 |  | 0 :: 12 ÷ 3 = 4
+? x/(x − 2) = 2/(x − 2) has | no solution | x = 2 | x = 0 | all x :: Excluded.
+!n Solve 1/x + 1/(2x) = 3/10. | 5 |  | 0 :: (1 + 0.5) × 10 ÷ 3 = 5
+! (x − 1)/(x + 2) > 0 when | x < −2 or x > 1 | −2 < x < 1 | x > 1 only | x > −2 :: Same signs.
+!n What is the positive solution of x + 6/x = 5 greater than 2? | 3 |  | 0 :: 6 ÷ 2 = 3
+#
+^ I can model with rational functions.
+- **Work**: 1/a + 1/b = 1/t. **Rate**: d/r. **Average cost**: (fixed + cx)/x → c. **Concentration**.
+- **Variation**: direct y = kx, inverse y = k/x, joint z = kxy.
+- Check meaning and domain.
+> Alone 3 h and 6 h => 1/3 + 1/6 = 1/2: **2 h** together
+~ inverse variation = when a product stays constant
+~ joint variation = varying with the product of two quantities
+?n One pump takes 4 h, another 12 h. How many hours together? | 3 | h | 0 :: 1 ÷ (0.25 + 1 ÷ 12) = 3
+?n y varies inversely with x; y = 8 when x = 3. What is y when x = 6? | 4 |  | 0 :: 8 × 3 ÷ 6 = 4
+!n Cost is $200 plus $5 an item. What is the average cost for 40 items? | 10 | $ | 0 :: (200 + 5 × 40) ÷ 40 = 10
+! As the number of items grows, that average cost nears | $5 | $0 | $200 | $205 :: Asymptote.
+!n A boat goes 24 mi upstream and back in still water at 10 mph, with a 2 mph current. How many hours in all? | 5 | h | 0 :: 24 ÷ 8 + 24 ÷ 12 = 5
+@g11 Complex numbers | One new number, i, and every quadratic can be solved.
+#
+^ I can use i and its powers.
+. Each multiplication by i is a quarter turn: 90°, 180°, 270°, 360°. | {"params":{"angle":90}}
+- **i = √−1; i² = −1**. Cycle: i, −1, −i, 1. Divide exponent by 4, use the remainder.
+- √−a = i√a. Convert **before** multiplying: √−4·√−9 = 2i·3i = −6.
+- Form **a + bi**: real part a, imaginary part b.
+- Equal if both parts are.
+> i^{27} => remainder 3: **−i**
+~ imaginary unit = i, with i² = −1
+~ complex number = a + bi with a and b real
+? i^{50} = | −1 | 1 | i | −i :: Remainder 2.
+? √−18 = | 3i√2 | −3√2 | 9i√2 | 3√2 :: i√18.
+!n What is √−4 × √−25? | -10 |  | 0 :: 0 − 2 × 5 = -10
+! i^{100} = | 1 | i | −1 | −i :: Remainder 0.
+!n If 2x + 3i = 10 + yi, what is x + y? | 8 |  | 0 :: 10 ÷ 2 + 3 = 8
+#
+^ I can operate with complex numbers.
+. Adding two complex numbers is like putting two arrows end to end. | {"params":{"angle":37}}
+- Add like parts. Multiply with FOIL, i² = −1. **Conjugate** a − bi: (a + bi)(a − bi) = **a² + b²**.
+- **Divide**: multiply top and bottom by the conjugate.
+- (a + bi)² = a² − b² + 2abi.
+> (3 + 2i)/(1 − i) => (3 + 2i)(1 + i)/2 = **(1 + 5i)/2**
+~ complex conjugate = the number with the sign of the imaginary part changed
+? (2 + 3i)(4 − i) = | 11 + 10i | 8 − 3i | 5 + 10i | 11 − 10i :: 8 − 2i + 12i + 3.
+?n What is (5 + 2i)(5 − 2i)? | 29 |  | 0 :: 5 × 5 + 2 × 2 = 29
+! (1 + i)² = | 2i | 2 | 1 + i² | 0 :: 1 + 2i − 1.
+! 1/i = | −i | i | 1 | −1 :: Times −i.
+! (6 − 2i) − (4 − 5i) = | 2 + 3i | 2 − 7i | 10 − 7i | 2 − 3i :: −(−5i).
+#
+^ I can solve any quadratic.
+. A radius at 90° points straight along the imaginary axis: ±i solve x² + 1 = 0. | {"params":{"angle":90}}
+- x = (−b ± √(b² − 4ac))/(2a). Discriminant < 0 → conjugate pair.
+- From roots: x² − (sum)x + (product) = 0.
+- x² + a² = (x + ai)(x − ai).
+- Vertex above axis, opening up → no x-intercepts.
+> x² − 4x + 13 = 0 => (4 ± √−36)/2 = **2 ± 3i**
+~ discriminant = b² − 4ac
+? x² + 9 = 0: x = | ±3i | ±3 | −3 | 9i :: √−9.
+? x² + 2x + 5 = 0: x = | −1 ± 2i | 1 ± 2i | −1 ± 4i | −2 ± i :: √−16 = 4i.
+! The quadratic with roots 3 ± i is | x² − 6x + 10 | x² + 6x + 10 | x² − 6x + 8 | x² − 9 :: Sum 6, product 10.
+!n What is the discriminant of 2x² − 3x + 4? | -23 |  | 0 :: 9 − 32 = -23
+! x² + 16 factors as | (x + 4i)(x − 4i) | (x + 4)² | (x + 4)(x − 4) | prime over i too :: Sum of squares.
+#
+^ I can use the complex plane.
+. Read a point as (cos, sin): this is cos θ + i sin θ. | {"params":{"angle":60},"layers":{"triangle":true}}
+- **a + bi ↔ (a, b)**. **Modulus** |z| = √(a² + b²). **Argument** θ.
+- **Polar**: z = r(cos θ + i sin θ). Multiply: **multiply r, add θ**. **De Moivre**: zⁿ = rⁿ(cos nθ + i sin nθ).
+- Distance: |z − w|. Midpoint: average.
+- n-th roots are evenly spaced on a circle.
+> |3 − 4i| => **5**
+~ modulus = distance from the origin
+~ argument = the angle from the positive real axis
+?n What is |5 + 12i|? | 13 |  | 0 :: (5 × 5 + 12 × 12) ÷ 13 = 13
+? Multiplying by i | turns 90° counterclockwise | doubles | reflects | slides up 1 :: Angle 90°.
+!n z has argument 40° and w 75°. What is the argument of zw in degrees? | 115 | ° | 0 :: 40 + 75 = 115
+! 1 + i in polar form has r and θ | √2, 45° | 2, 45° | 1, 90° | √2, 90° :: Equal legs.
+!n How many degrees separate the 5 fifth roots of 1? | 72 | ° | 0 :: 360 ÷ 5 = 72
+@g11 Radicals and inverse functions | Undo powers and undo functions.
+#
+^ I can use rational exponents.
+. An exponential curve also has values at fractions: drag x to 0.5. | {"params":{"kind":3,"x":0.5}}
+- **a^{m/n} = (ⁿ√a)^{m}**. Root first. a^{−m/n} = 1/a^{m/n}.
+- Rules same as integers: add, subtract, multiply.
+- √(x²) = |x|; ³√(x³) = x.
+- **Like radicals** add; rationalize.
+> 16^{−3/4} => 1/2³ = **1/8**
+~ rational exponent = a fraction power that means a root
+~ index = the small number that shows which root
+?n What is 27^{2/3}? | 9 |  | 0 :: 3 × 3 = 9
+? x^{1/2} · x^{1/3} = | x^{5/6} | x^{1/6} | x^{2/5} | x^{1/5} :: 3/6 + 2/6.
+!n What is 32^{3/5}? | 8 |  | 0 :: 2 × 2 × 2 = 8
+! ³√(54x⁴) = | 3x·³√(2x) | 3x·³√2 | 2x·³√(3x) | 27x·³√2 :: 27·2.
+! 4^{−1/2} = | 1/2 | −2 | −1/2 | 2 :: 1/√4.
+#
+^ I can find inverse functions.
+. Think of this line reflected over y = x. | {"params":{"kind":0,"a":2,"h":0,"k":1}}
+- Swap x and y, solve. **f(f⁻¹(x)) = x**. Graphs reflect over **y = x**. Domain ↔ range.
+- Exists as a function only if **one-to-one** (horizontal line test); else restrict: x², x ≥ 0 → √x.
+- f⁻¹ ≠ 1/f. e^{x} ↔ ln x.
+- **Composition**: f(g(x)): inside first.
+> f(x) = (x − 3)/2 => f⁻¹(x) = **2x + 3**
+~ inverse function = a function that undoes another
+~ one-to-one = each output comes from exactly one input
+? f(x) = 5x − 1: f⁻¹(x) = | (x + 1)/5 | 1/(5x − 1) | 5x + 1 | x/5 + 1 :: Add, divide.
+?n f(4) = 9. What is f⁻¹(9)? | 4 |  | 0 :: 9 − 5 = 4
+! The inverse of x³ + 2 is | ³√(x − 2) | ³√x − 2 | (x − 2)³ | 1/(x³ + 2) :: Undo +2 first.
+!n f(x) = x² + 1, g(x) = 3x. What is f(g(2))? | 37 |  | 0 :: 6 × 6 + 1 = 37
+! Which has an inverse function with no restriction? | x³ | x² | |x| | x⁴ :: One-to-one.
+#
+^ I can graph root functions.
+. A sideways half of this parabola is the square root graph. | {"params":{"kind":1,"a":1,"h":0,"k":0}}
+- **√x**: starts (0, 0), domain x ≥ 0. **a√(x − h) + k**: start (h, k). a < 0 flips.
+- **³√x**: all reals, S-shape, center (h, k).
+- Domain: inside ≥ 0 for even roots.
+- √(4x) = 2√x.
+> y = −√(x + 3) + 2 => starts **(−3, 2)**, goes **down right**
+~ radicand = what is under the root
+? Domain of √(2x − 8): | x ≥ 4 | x ≥ 8 | x ≤ 4 | all reals :: 2x ≥ 8.
+? Range of √x + 5: | y ≥ 5 | y ≥ 0 | y ≤ 5 | all reals :: Lowest 5.
+! ³√(x − 1) + 2 has center | (1, 2) | (−1, 2) | (2, 1) | (1, −2) :: h, k.
+! Domain of √(6 − x): | x ≤ 6 | x ≥ 6 | x ≥ −6 | x < 0 :: 6 − x ≥ 0.
+!n y = 3√(x − 2) − 1. What is y at x = 6? | 5 |  | 0 :: 3 × 2 − 1 = 5
+#
+^ I can solve radical equations.
+. Where does this line meet a root curve? Graphs can show if a solution is false. | {"params":{"kind":0,"a":1,"h":0,"k":-2}}
+- **Isolate**, raise to the power, solve, **check** (extraneous).
+- Two roots: isolate one, square, repeat.
+- x^{m/n} = c → raise to n/m; even m → ±.
+- √ = negative → no solution.
+> √(x + 7) = x − 5 => x = 9 or 2; only **9**
+~ extraneous root = a root made by squaring that fails the check
+?n Solve ³√(x − 1) = 3. | 28 |  | 0 :: 3 × 3 × 3 + 1 = 28
+? √(x + 2) = −4 has | no real solution | x = 14 | x = 2 | x = −6 :: Root ≥ 0.
+!n Solve √(3x + 4) = 7. | 15 |  | 0 :: (49 − 4) ÷ 3 = 15
+!n What is the only solution of √(x + 12) = x? | 4 |  | 0 :: 16 − 12 = 4
+!n What is the positive solution of x^{2/3} = 4? | 8 |  | 0 :: 2 × 2 × 2 = 8
+@g11 Sequences and series | Lists that follow rules, and what they add to.
+#
+^ I can use arithmetic sequences and series.
+- a_n = a_1 + (n − 1)d. **Sum**: S_n = n(a_1 + a_n)/2.
+- Recursive: a_n = a_{n−1} + d. Linear graph.
+- Between two terms: d = difference/steps.
+- **Gauss**: 1 + … + 100 = 5,050.
+> 5, 9, 13, …, 41 => n = 10; S = 10 × 46/2 = **230**
+~ series = the sum of a sequence
+~ common difference = the amount added each time
+?n a₁ = 7 and d = 3. What is a₂₀? | 64 |  | 0 :: 7 + 19 × 3 = 64
+?n What is the sum of the first 20 odd numbers? | 400 |  | 0 :: 20 × (1 + 39) ÷ 2 = 400
+!n a₃ = 11 and a₇ = 27. What is d? | 4 |  | 0 :: (27 − 11) ÷ (7 − 3) = 4
+!n A theater has 15 rows: 20 seats, then 2 more each row. How many seats in all? | 510 | seats | 0 :: 15 × (20 + 48) ÷ 2 = 510
+!n How many terms are in 4, 10, 16, …, 100? | 17 |  | 0 :: (100 − 4) ÷ 6 + 1 = 17
+#
+^ I can use geometric sequences and series.
+- a_n = a_{1}r^{n−1}. **Sum**: S_n = a_1(1 − r^{n})/(1 − r). **Infinite** (|r| < 1): **S = a_1/(1 − r)**; else diverges.
+- 0.777… = 7/9.
+- Uses: loans, bounces, medicine.
+> 8 + 4 + 2 + … => 8/(1 − ½) = **16**
+~ converge = to approach one finite value
+~ common ratio = the number multiplied each time
+?n What is the sum 3 + 6 + 12 + 24 + 48? | 93 |  | 0 :: 3 × (32 − 1) = 93
+?n What is 9 + 3 + 1 + 1/3 + …? | 13.5 |  | 0 :: 9 ÷ (1 − 1 ÷ 3) = 13.5
+!n a₁ = 5 and r = 2. What is a₇? | 320 |  | 0 :: 5 × 2 × 2 × 2 × 2 × 2 × 2 = 320
+! 2 − 4 + 8 − 16 + … | diverges | equals 2/3 | equals 0 | equals 2 :: |r| = 2.
+!n A ball drops 10 m and rises to half each time. What total distance does it travel? | 30 | m | 0 :: 10 + 2 × 5 ÷ (1 − 0.5) = 30
+#
+^ I can use sigma notation.
+- **Σ_{k=1}^{n} a_k**: add for k = 1 … n. Number of terms: top − bottom + 1.
+- Constants factor out; sums split.
+- Σk = n(n + 1)/2; Σk² = n(n + 1)(2n + 1)/6; Σc = cn.
+- Write from a pattern: 2 + 5 + 8 + 11 = Σ_{k=1}^{4}(3k − 1).
+> Σ_{k=1}^{4} k² => 1 + 4 + 9 + 16 = **30**
+~ sigma notation = the Σ shorthand for a sum
+~ index = the counting letter
+?n What is Σ from k = 1 to 5 of (2k + 1)? | 35 |  | 0 :: 3 + 5 + 7 + 9 + 11 = 35
+?n How many terms are in Σ from k = 3 to 12? | 10 |  | 0 :: 12 − 3 + 1 = 10
+!n What is Σ from k = 1 to 30 of k? | 465 |  | 0 :: 30 × 31 ÷ 2 = 465
+!n What is Σ from k = 0 to 3 of 2ᵏ? | 15 |  | 0 :: 1 + 2 + 4 + 8 = 15
+! 4 + 7 + 10 + 13 = | Σ_{k=1}^{4}(3k + 1) | Σ_{k=1}^{4}(4k) | Σ_{k=1}^{4}(k + 3) | Σ_{k=0}^{4}(3k + 1) :: First 4.
+#
+^ I can use the binomial theorem.
+- (a + b)^{n} = Σ C(n, k)a^{n−k}b^{k}. **Pascal's triangle**: 1 4 6 4 1.
+- Powers of a fall, b rise; sum n. n + 1 terms.
+- Term k + 1: C(n, k)a^{n−k}b^{k}. Signs alternate for a − b.
+- Row sum 2^{n}.
+> (x + 2)³ => **x³ + 6x² + 12x + 8**
+~ binomial coefficient = C(n, k), a number in Pascal's triangle
+?n What is C(6, 2)? | 15 |  | 0 :: 6 × 5 ÷ 2 = 15
+?n What is the coefficient of x² in (x + 1)⁵? | 10 |  | 0 :: 5 × 4 ÷ 2 = 10
+!n What is the coefficient of x³ in (x + 2)⁴? | 8 |  | 0 :: 4 × 2 = 8
+! (x − 1)³ = | x³ − 3x² + 3x − 1 | x³ − 1 | x³ − 3x² − 3x − 1 | x³ + 3x² + 3x + 1 :: Alternate.
+!n What is the coefficient of x² in (2x + 3)³? | 36 |  | 0 :: 3 × 4 × 3 = 36
+@g11 Trigonometric identities and equations | Rewrite trig until the answer shows.
+#
+^ I can use Pythagorean identities.
+. The triangle's legs are cos and sin, its hypotenuse 1. | {"params":{"angle":50},"layers":{"triangle":true}}
+- **sin² + cos² = 1; 1 + tan² = sec²; 1 + cot² = csc²**.
+- **Reciprocal**: sec 1/cos, csc 1/sin, cot 1/tan. **Quotient** tan = sin/cos. **Even/odd**: cos(−x) = cos x; sin(−x) = −sin x.
+- **Cofunction**: sin(90° − x) = cos x.
+- Quadrant gives the sign.
+> sin θ = 3/5 in QII => cos θ = **−4/5**, tan = −3/4
+~ identity = an equation true for all allowed values
+~ secant = 1 ÷ cosine
+? 1 − cos²x = | sin²x | tan²x | −sin²x | 1 :: Rearranged.
+? sec²x − 1 = | tan²x | cot²x | cos²x | sin²x :: From 1 + tan².
+! cos θ = 5/13 in QIV. sin θ = | −12/13 | 12/13 | −5/13 | 8/13 :: Negative.
+! sin x · csc x = | 1 | tan x | 0 | sin²x :: Reciprocal.
+! cos(−40°) = | cos 40° | −cos 40° | sin 40° | −sin 40° :: Even.
+#
+^ I can use sum and double angle formulas.
+. Read the cosine at 75°, then compare 45° and 30°: they do not just add. | {"params":{"angle":75},"layers":{"triangle":true}}
+- **sin(A ± B)** = sinA cosB ± cosA sinB. **cos(A ± B)** = cosA cosB ∓ sinA sinB. tan(A + B) = (tanA + tanB)/(1 − tanA tanB).
+- **sin 2x = 2 sin x cos x**; **cos 2x** = cos² − sin² = 2cos² − 1 = 1 − 2sin².
+- **Half**: sin(x/2) = ±√((1 − cos x)/2).
+> sin 75° = sin(45 + 30) => **(√6 + √2)/4**
+~ double-angle formula = trig of 2x in terms of x
+? cos 60° cos 20° + sin 60° sin 20° = | cos 40° | cos 80° | sin 80° | sin 40° :: Difference.
+?n sin x = 0.6 and cos x = 0.8. What is sin 2x? | 0.96 |  | 0 :: 2 × 0.6 × 0.8 = 0.96
+!n cos x = 0.8. What is cos 2x? | 0.28 |  | 0 :: 2 × 0.8 × 0.8 − 1 = 0.28
+! cos 75° = | (√6 − √2)/4 | (√6 + √2)/4 | √3/4 | 1/4 :: cos(45 + 30).
+!n tan A = 1/2 and tan B = 1/3. What is tan(A + B)? | 1 |  | 0 :: (0.5 + 1 ÷ 3) ÷ (1 − 1 ÷ 6) = 1
+#
+^ I can prove identities.
+. Every identity here comes from this one triangle on the unit circle. | {"params":{"angle":35},"layers":{"triangle":true,"sine":true}}
+- Work on **one side**, the messier. Tools: write in **sin and cos**, common denominator, factor, conjugate, Pythagorean.
+- Do not move terms across =.
+- Test a value first to see whether it could be true.
+- Each step needs a reason.
+> (1 − cos²x)/sin x => sin²x/sin x = **sin x**
+~ prove an identity = show both sides are always equal
+? First step for tan x + cot x: | write sin/cos + cos/sin | square both | divide by 2 | set to 0 :: Same functions.
+? sin x/cos x + cos x/sin x = | sec x csc x | 1 | 2 | tan 2x :: 1/(sin cos).
+! (sec x)(cos x) − cos²x = | sin²x | cos²x | tan²x | 0 :: 1 − cos².
+! (1 + cos x)(1 − cos x) = | sin²x | cos²x | 1 | 2 sin x :: Difference of squares.
+! Testing x = 0 shows sin 2x = 2 sin x holds there. So the equation | is not proved | is an identity | is false at 0 | is a definition :: Fails at 90°.
+#
+^ I can solve trig equations.
+. Two angles in one turn share the same sine. Find both for 0.5. | {"params":{"angle":30},"layers":{"triangle":true,"sine":true}}
+- Isolate; reference angle; quadrants; all solutions + 360°k (tan: 180°k).
+- **Quadratic**: 2sin²x − sin x − 1 = 0 → factor. Use identities for one function.
+- **2x**: solve for 2x in [0, 720°), then halve.
+- **Inverse** gives one: sin⁻¹ [−90°, 90°]; cos⁻¹ [0°, 180°].
+> 2 cos x = 1 on [0°, 360°) => **60°, 300°**
+~ general solution = all solutions, written with + 360°k
+~ reference angle = the acute angle to the x-axis
+? sin x = −1/2 on [0°, 360°): | 210°, 330° | 30°, 150° | 150°, 210° | 30°, 330° :: QIII, QIV.
+? tan x = 1 on [0°, 360°): | 45°, 225° | 45°, 135° | 45° only | 45°, 315° :: + 180°.
+!n How many solutions has sin 2x = 1 on [0°, 360°)? | 2 |  | 0 :: 720 ÷ 360 = 2
+! cos²x − cos x = 0 on [0°, 360°): | 0°, 90°, 270° | 0°, 180° | 90° | 45°, 90° :: cos = 0 or 1.
+! sin x = 3 has | no real solution | one | two | x = 71.6° :: Max 1.
+@g11 Normal distribution and sampling | From a bell curve to a trustworthy claim.
+#
+^ I can use z-scores.
+- **z = (x − μ)/σ**: standard deviations from the mean. x = μ + zσ. **Standard normal**: μ = 0, σ = 1.
+- Compare different scales.
+- Table gives area to the **left**; right = 1 − left; between: subtract.
+- |z| > 2 unusual; > 3 very rare.
+> 85 (μ 75, σ 5) vs. 90 (μ 80, σ 10) => z **2** beats 1
+~ z-score = how many standard deviations from the mean
+~ normal distribution = a symmetric bell-shaped distribution
+?n x = 64, μ = 70, σ = 4. What is z? | -1.5 |  | 0 :: (64 − 70) ÷ 4 = -1.5
+?n μ = 100, σ = 15. What score has z = 2? | 130 |  | 0 :: 100 + 2 × 15 = 130
+!n The area left of z = 1.2 is 0.885. What percent lies above? | 11.5 | % | 0.01 :: 100 − 88.5 = 11.5
+! A z-score of 0 means | exactly average | lowest | failed | no data :: At μ.
+!n x = 50 has z = 2.5 with σ = 4. What is the mean? | 40 |  | 0 :: 50 − 2.5 × 4 = 40
+#
+^ I can use the empirical rule.
+- **68–95–99.7** within 1, 2, 3 σ. Bands from center: 34, 13.5, 2.35, 0.15.
+- Only for about **normal** data.
+- Symmetric: mean = median = mode.
+- Percentile: z = 1 → 84th; −1 → 16th; 2 → 97.5th.
+> Heights μ 64, σ 2.5: above 69 => z = 2: **2.5%**
+~ empirical rule = 68–95–99.7 for normal data
+~ percentile = the percent at or below a value
+?n μ = 50, σ = 5. What percent is between 45 and 55? | 68 | % | 0 :: 34 + 34 = 68
+? A score one σ above the mean is at about the | 84th percentile | 68th | 95th | 50th :: 50 + 34.
+!n μ = 500, σ = 100. What percent is between 500 and 700? | 47.5 | % | 0 :: 34 + 13.5 = 47.5
+!n Of 2,000 bulbs (μ 1,000 h, σ 50), about how many last under 900 h? | 50 | bulbs | 1 :: 2000 × 2.5 ÷ 100 = 50
+! The rule is a poor fit for | household incomes | heights | measurement errors | test scores that look like a bell :: Skewed.
+#
+^ I can judge surveys and experiments.
+- **Population/sample**, **parameter/statistic**. **SRS**, **stratified**, **cluster**, **systematic**, convenience, voluntary.
+- **Bias**: undercoverage, nonresponse, wording.
+- **Experiment**: treatments imposed: **control, randomize, replicate**; placebo, **blind/double-blind**, block. **Observational study**: no cause.
+- **Confounding**.
+> Coffee drinkers have more heart disease (observed) => **smoking** may confound
+~ confounding variable = something mixed up with the cause studied
+~ double-blind = neither subjects nor testers know who got what
+? Choosing 20 from each grade at random is | stratified | cluster | convenience | systematic :: Each group.
+? Cause can be shown best by | a randomized experiment | a survey | a census | an online poll :: Random assignment.
+! A placebo is used to | separate the drug's effect from expecting it | cure | save money | bias :: Mind effect.
+! An online poll anyone can answer has | voluntary response bias | no bias | double blinding | blocking :: Strong opinions.
+! Random *selection* lets you | generalize to the population | prove cause | avoid placebo | skip control :: vs. assignment.
+#
+^ I can use margin of error.
+- **Estimate ± margin**. Proportion, 95%: ≈ **1/√n**, or 1.96√(p(1 − p)/n).
+- 4 × sample → **half** the margin. Population size barely matters.
+- **95% confidence**: the method captures the truth 95% of the time.
+- Overlapping intervals → too close to call. **Simulation** tests chance.
+- It does **not** fix bias.
+> n = 400, 52% => ±5%: **47–57%**: cannot call
+~ margin of error = how far an estimate may reasonably be off
+~ confidence interval = estimate ± margin of error
+?n By 1/√n, what is the margin in percent for n = 2,500? | 2 | % | 0 :: 100 ÷ 50 = 2
+? To halve the margin of error, sample size must be | 4 times | 2 times | half | 10 times :: √n.
+!n 45% ± 3%. What is the upper end in percent? | 48 | % | 0 :: 45 + 3 = 48
+! Candidate A 49%, B 46%, margin ±3%. The race is | too close to call | won by A | won by B | invalid :: Overlap.
+! In 1,000 simulated fair flips sets, 60+ heads of 100 came up 3% of the time. A coin giving 62 heads is | suspicious | surely fair | impossible | normal :: Rare by chance.
+@g11 Conic sections | Slice a cone four ways.
+#
+^ I can use circles.
+. A planet at just the right speed keeps one distance: a circle. | {"params":{"speed":29.8},"layers":{"path":true}}
+- **(x − h)² + (y − k)² = r²**. Complete the square.
+- **Slices**: circle (level), ellipse (tilted), parabola (parallel to side), hyperbola (steep).
+- **General**: Ax² + Cy² + …: A = C circle; same sign ellipse; one zero parabola; opposite hyperbola.
+- Eccentricity e: 0 circle; <1 ellipse; 1 parabola; >1 hyperbola.
+> x² + y² + 8x − 6y = 0 => center **(−4, 3)**, r **5**
+~ conic section = a curve made by slicing a cone
+~ eccentricity = a number that tells how stretched a conic is
+? 4x² + 9y² = 36 is | an ellipse | a circle | a hyperbola | a parabola :: Same sign, different.
+?n What is the radius of (x − 1)² + y² = 36? | 6 |  | 0 :: 36 ÷ 6 = 6
+! x² − y² = 9 is | a hyperbola | a circle | an ellipse | a line :: Opposite signs.
+! y² − 4x + 2 = 0 is | a parabola | an ellipse | a circle | a hyperbola :: One square.
+!n x² + y² − 10x + 9 = 0. What is the radius? | 4 |  | 0 :: (25 − 9) ÷ 4 = 4
+#
+^ I can use ellipses.
+. Slow the planet a little: the path becomes an ellipse with the sun at one focus. | {"params":{"speed":25},"layers":{"path":true}}
+- **x²/a² + y²/b² = 1**, a > b. **Vertices** ±a; co-vertices ±b; **foci** ±c, **c² = a² − b²**. e = c/a.
+- Sum of distances to foci = **2a**.
+- Larger number under y² → tall.
+- Planets, whispering galleries.
+> x²/25 + y²/9 = 1 => c = **4**: foci (±4, 0), e = 0.8
+~ focus = one of two special points of an ellipse
+~ major axis = the longest width, 2a
+?n x²/169 + y²/25 = 1. What is c? | 12 |  | 0 :: (169 − 25) ÷ 12 = 12
+? x²/4 + y²/49 = 1 has major axis | vertical | horizontal | none | slanted :: 49 under y.
+!n What is the major axis length of x²/64 + y²/16 = 1? | 16 |  | 0 :: 2 × 8 = 16
+!n a = 10 and c = 6. What is b? | 8 |  | 0 :: (100 − 36) ÷ 8 = 8
+! An ellipse with e near 0 looks | nearly round | very flat | like a line | open :: Small c.
+#
+^ I can use parabolas.
+. Raise the speed to about 42: just enough to escape, on a parabola. | {"params":{"speed":42.1},"layers":{"path":true}}
+- All points **equally far** from the **focus** and **directrix**. **x² = 4py** (focus (0, p), directrix y = −p); **y² = 4px**.
+- Shifted: (x − h)² = 4p(y − k). p > 0 up/right.
+- **Latus rectum** 4p.
+- Dishes, headlights: rays through the focus.
+> y = x²/12 => 4p = 12: focus **(0, 3)**
+~ directrix = the line used to define a parabola
+~ vertex = the turning point
+? y² = −8x opens | left | right | up | down :: p < 0.
+?n x² = 20y. What is the y-coordinate of the focus? | 5 |  | 0 :: 20 ÷ 4 = 5
+!n A dish is y = x²/16 (feet). How many feet above the vertex is the receiver? | 4 | ft | 0 :: 16 ÷ 4 = 4
+! The directrix of x² = 8y is | y = −2 | y = 2 | x = −2 | y = −8 :: p = 2.
+! Focus (0, −1), directrix y = 1: | x² = −4y | x² = 4y | y² = −4x | x² = −y :: Down.
+#
+^ I can use hyperbolas.
+. At top speed the planet flies by and never returns: a hyperbola. | {"params":{"speed":46},"layers":{"path":true}}
+- **x²/a² − y²/b² = 1**: opens left/right; vertices ±a; **c² = a² + b²**; **asymptotes y = ±(b/a)x**. Positive y² → up/down (y = ±(a/b)x).
+- **Difference** of distances = 2a.
+- Draw the box a × b, diagonals, then curves.
+- LORAN, cooling towers' outline.
+> x²/9 − y²/16 = 1 => c = **5**; asymptotes **±(4/3)x**
+~ hyperbola = points whose distances to two foci differ by a constant
+?n x²/64 − y²/36 = 1. What is c? | 10 |  | 0 :: (64 + 36) ÷ 10 = 10
+? y²/4 − x²/9 = 1 opens | up and down | left and right | right only | not at all :: y² first.
+! Asymptotes of x²/25 − y²/4 = 1: | y = ±(2/5)x | y = ±(5/2)x | y = ±(4/25)x | y = ±2 :: b/a.
+!n What is the distance between the vertices of x²/49 − y²/4 = 1? | 14 |  | 0 :: 2 × 7 = 14
+! For a hyperbola, e is | more than 1 | 1 | less than 1 | 0 :: c > a.
+@g11 Matrices | Tables of numbers that act like one number.
+#
+^ I can operate with matrices.
+- **Order** rows × columns. Add/subtract same order; scalar multiplies all.
+- **Multiply**: (m × n)(n × p) → m × p; row · column. **AB ≠ BA** usually.
+- **Identity** I: 1s on the diagonal.
+- Transpose swaps rows and columns.
+- Write rows with `;`: [1 2; 3 4].
+> [1 2; 3 4][5; 6] => [**17; 39**]
+~ matrix = a rectangular table of numbers
+~ identity matrix = the matrix that changes nothing when multiplying
+? A is 2 × 3, B is 3 × 4. AB is | 2 × 4 | 3 × 3 | undefined | 4 × 2 :: Outer.
+?n Row [2 5] times column [3; 4] is | 26 |  | 0 :: 2 × 3 + 5 × 4 = 26
+! [1 2; 0 1][1 0; 3 1] = | [7 2; 3 1] | [1 0; 0 1] | [1 2; 3 7] | [7 3; 2 1] :: 1 + 6.
+! B is 3 × 4, A is 2 × 3. BA is | undefined | 3 × 3 | 4 × 2 | 2 × 4 :: 4 ≠ 2.
+!n 3[2 −1; 0 4]: what is the sum of all entries? | 15 |  | 0 :: 3 × (2 − 1 + 0 + 4) = 15
+#
+^ I can find determinants.
+- **2 × 2**: ad − bc. **3 × 3**: expand along a row with signs + − +.
+- det = 0 → **singular**: no inverse; columns dependent.
+- |det| = area scale; triangle area = ½|det| of edge vectors. Negative: flipped.
+- det(AB) = det A · det B.
+> [3 1; 4 2] => 6 − 4 = **2**
+~ determinant = a number that tells how a square matrix scales area
+~ singular = having determinant 0
+?n What is det [5 2; 3 4]? | 14 |  | 0 :: 5 × 4 − 2 × 3 = 14
+?n For what k is [2 6; 3 k] singular? | 9 |  | 0 :: 6 × 3 ÷ 2 = 9
+!n What is det [1 0 2; 0 3 1; 0 0 4]? | 12 |  | 0 :: 1 × 3 × 4 = 12
+!n A triangle has edge vectors (4, 0) and (1, 5). What is its area? | 10 |  | 0 :: 4 × 5 ÷ 2 = 10
+!n det A = 3 and det B = −2. What is det AB? | -6 |  | 0 :: 0 − 3 × 2 = -6
+#
+^ I can find inverses.
+- **AA⁻¹ = I**. 2 × 2: **(1/det)[d −b; −c a]**.
+- 3 × 3: row-reduce [A | I] or technology.
+- (AB)⁻¹ = B⁻¹A⁻¹.
+- Check by multiplying.
+> [2 1; 5 3] => det 1: **[3 −1; −5 2]**
+~ inverse matrix = the matrix that undoes another
+? The inverse of [4 0; 0 2] is | [1/4 0; 0 1/2] | [−4 0; 0 −2] | [2 0; 0 4] | [0 4; 2 0] :: 1/8 × [2 0; 0 4].
+? Which has no inverse? | [1 2; 2 4] | [1 2; 3 4] | [1 0; 0 1] | [0 1; 1 0] :: det 0.
+! The inverse of [3 2; 1 1] is | [1 −2; −1 3] | [1 2; 1 3] | [−3 −2; −1 −1] | [3 −2; −1 1] :: det 1.
+! If AX = B, then X = | A⁻¹B | BA⁻¹ | B/A | AB⁻¹ :: Left side.
+!n A has determinant 5. What is det of A⁻¹? | 0.2 |  | 0 :: 1 ÷ 5 = 0.2
+#
+^ I can solve systems with matrices.
+- **AX = B → X = A⁻¹B**. **Augmented** [A|B] → **row operations**: swap, scale, add a multiple → **Gaussian elimination** → RREF.
+- Row 0x + 0y = 5: no solution; 0 = 0: infinitely many.
+- **Cramer**: x = D_x/D, y = D_y/D.
+- Three variables: same method.
+> 2x + y = 5, 5x + 3y = 13 => **x = 2, y = 1**
+~ augmented matrix = a matrix with the constants added as a column
+~ row operation = a legal change that keeps the solutions
+? A last row that reads 0x + 0y = 7 means | no solution | infinitely many | x = 7 | y = 0 :: 0 = 7.
+?n Cramer: D = 4 and Dₓ = 20. What is x? | 5 |  | 0 :: 20 ÷ 4 = 5
+!n x + y + z = 9, y + z = 7, z = 4. What is y? | 3 |  | 0 :: 7 − 4 = 3
+!n 3x + 2y = 12 and x − y = −1. What is y? | 3 |  | 0 :: (12 + 3) ÷ 5 = 3
+! Which is NOT a legal row operation? | Multiply a row by 0 | Swap rows | Multiply by 3 | Add twice a row to another :: Loses information.

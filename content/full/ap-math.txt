@@ -1,0 +1,1432 @@
+@ap AP Precalculus > Unit 1, Polynomial and rational functions | How polynomial and rational functions change, and what their graphs must do.
+#
+^ I can describe how a function changes.
+. Move the point. Where the curve bends up, the slope keeps growing. | {"params":{"kind":1,"a":1,"h":0,"k":-2,"x":1},"layers":{"tangent":true}}
+- **Average rate of change** on [a, b] = (f(b) − f(a))/(b − a), the slope of the secant line.
+- **Linear**: constant rate. **Quadratic**: the rates over equal steps change by a constant amount.
+- Rates increasing ⇒ **concave up**; decreasing ⇒ **concave down**. A **point of inflection** is where that switches.
+- A positive rate means increasing; a negative rate means decreasing.
+- Compare rates over equal steps of input: if the average rate itself keeps growing, the graph bends upward, whether the function is rising or falling. If second differences are constant, the function is quadratic.
+> f(x) = x² from 1 to 4 => (16 − 1)/3 = **5**
+~ average rate of change = change in output divided by change in input
+~ concave up = the rate of change is increasing
+?n f(x) = x² + 2x. What is the average rate of change from 0 to 3? | 5 |  | 0 :: (9 + 6 − 0) ÷ 3 = 5
+? Outputs at x = 0, 1, 2, 3 are 1, 4, 9, 16. The function is | increasing and concave up | increasing and concave down | linear | decreasing :: Differences 3, 5, 7 grow.
+! A function is decreasing and its rate of change is increasing. Its graph is | falling, concave up | falling, concave down | rising, concave up | a line :: Rates climb toward 0.
+!n g(2) = 7 and g(6) = −5. What is the average rate of change on [2, 6]? | -3 |  | 0 :: (0 − 5 − 7) ÷ (6 − 2) = -3
+! Second differences of a table with equal steps are all 6. The function is best modeled as | quadratic | linear | exponential | constant :: Constant second differences.
+#
+^ I can use zeros and end behavior.
+. This parabola meets the x-axis twice. Raise k until it no longer does. | {"params":{"kind":1,"a":1,"h":1,"k":-4,"x":3}}
+- **Zero of multiplicity m**: factor (x − a)^{m}. **Even**: touches and turns. **Odd**: crosses.
+- Degree n: n complex zeros counting multiplicity; at most n − 1 turning points. Non-real zeros of real polynomials come in **conjugate pairs**.
+- **End behavior** comes from the leading term: limits as x → ±∞.
+- **Even** function f(−x) = f(x); **odd** f(−x) = −f(x).
+- A factor used once crosses the axis, used twice touches and turns back, and used three times flattens as it crosses. Far from zero only the leading term matters, so its degree and sign decide both ends.
+> −2x³ + … => left end **up**, right end **down**
+~ multiplicity = how many times a factor repeats
+~ end behavior = what outputs do as x grows without bound in either direction
+? p(x) = (x + 1)²(x − 3) at x = −1 | touches the axis and turns | crosses | has a hole | has an asymptote :: Even multiplicity.
+?n A degree 5 real polynomial has zeros 2, 3i and 1 − i. How many real zeros does it have in all, counting multiplicity? | 1 |  | 0 :: 5 − 2 × 2 = 1
+! As x → −∞, 4x⁴ − x³ goes to | ∞ | −∞ | 0 | 4 :: Even degree, positive lead.
+!n At most how many turning points has a polynomial of degree 7? | 6 |  | 0 :: 7 − 1 = 6
+! Which is an odd function? | x³ − 5x | x³ + 1 | x² | x⁴ + x :: Only odd powers.
+#
+^ I can analyze rational functions.
+. Follow the curve far right: rational graphs settle toward a line in the same way. | {"params":{"kind":3,"a":-1,"k":2,"x":4}}
+- r = p/q. **Zeros**: numerator 0, denominator not. **Hole**: a factor cancels fully. **Vertical asymptote**: denominator zero that remains.
+- **End behavior**: compare leading terms. Lower degree on top: y = 0. Same: ratio. One more on top: **slant**.
+- Near an asymptote use one-sided limits.
+- The hole's height = the reduced function there.
+- Factor the top and bottom first. A factor that cancels leaves a hole; one that stays in the bottom gives a vertical asymptote. For the ends, compare degrees: equal degrees give the ratio of leading numbers.
+> (x² − 1)/(x − 1) => hole at **(1, 2)**
+~ vertical asymptote = a line x = a the graph runs along without bound
+~ hole = a single missing point
+?n What is the horizontal asymptote y = ? of (6x² + 1)/(2x² − x)? | 3 |  | 0 :: 6 ÷ 2 = 3
+?n (x² − 9)/(x − 3) has a hole at x = 3. What is its y-value? | 6 |  | 0 :: 3 + 3 = 6
+! (x + 2)/(x² − 4) has a vertical asymptote at | x = 2 only | x = −2 only | both | neither :: x + 2 cancels.
+! (x² + 1)/x has a | slant asymptote y = x | horizontal asymptote y = 1 | hole at 0 | zero at x = 1 :: x + 1/x.
+! As x → 2 from the right, 5/(x − 2) goes to | ∞ | −∞ | 0 | 5 :: Small positive bottom.
+#
+^ I can rewrite and transform functions.
+. Change h and k and see the graph slide. | {"params":{"kind":1,"a":1,"h":2,"k":1,"x":2}}
+- **Factored form** shows zeros; **standard form** shows end behavior. **Long division**: p/q = quotient + remainder/q.
+- **Binomial theorem**: row of Pascal's triangle gives coefficients.
+- a·f(b(x + h)) + k: a stretches up and down, **1/b** across, h moves **left**, k up. Negative a reflects over the x-axis; negative b over the y-axis.
+- Domain and range move too.
+- Changes inside the parentheses act on x and work backward: x − 3 moves right and 2x squeezes. Changes outside act on y as you would expect. Apply stretches before shifts unless the form tells you otherwise.
+> (x + 2)⁴ => 1, 4, 6, 4, 1: x⁴ + **8x³ + 24x²** + 32x + 16
+~ dilation = a stretch or shrink
+~ binomial theorem = the pattern for expanding (a + b)ⁿ
+?n What is the coefficient of x² in (x + 3)³? | 9 |  | 0 :: 3 × 3 = 9
+?n f has a zero at x = 6. Where is the zero of f(2x)? | 3 |  | 0 :: 6 ÷ 2 = 3
+! The graph of f(x + 4) − 1 is f moved | left 4, down 1 | right 4, down 1 | left 4, up 1 | right 1, down 4 :: Inside acts opposite.
+! (2x² + 3x + 5)/(x + 1) has slant asymptote | y = 2x + 1 | y = 2x + 3 | y = 2x | y = 5 :: Quotient 2x + 1, remainder 4.
+!n f has maximum value 5. What is the maximum of 3f(x) − 2? | 13 |  | 0 :: 3 × 5 − 2 = 13
+#
+^ I can choose and use a model.
+. A height thrown upward is a parabola opening down. | {"params":{"kind":1,"a":-1,"h":1,"k":4,"x":1}}
+- **Linear**: roughly constant rate. **Quadratic**: symmetric or constant second differences, area. **Cubic**: volume. **Piecewise**: different rules by interval. **Rational**: inverse relations.
+- State **assumptions**, domain limits and units.
+- **Regression** on a calculator; check residuals.
+- On the exam: justify the choice from the data.
+- Let the situation choose the model: constant rate for linear, constant change in rate for quadratic, volume for cubic. Always state where the model makes sense, because outside that range its predictions may be absurd.
+> Box from 12 × 12 sheet, cut x => V = x(12 − 2x)², domain **0 < x < 6**
+~ domain restriction = limiting inputs to those that make sense
+~ regression = fitting a function to data by calculator
+?n With that box and x = 2, what is the volume? | 128 |  | 0 :: 2 × (12 − 2 × 2) × (12 − 2 × 2) = 128
+? The time to paint a wall falls as 24/n with n painters. This model is | rational | linear | quadratic | cubic :: Inverse variation.
+! Parking costs 5 for the first hour and 3 for each later hour. Best model: | piecewise linear | quadratic | rational | cubic :: Two rates.
+! Which question is a domain issue? | Can x be negative here? | Is the graph blue? | Is a = 2? | Is the fit linear? :: Context.
+! A residual plot with a clear U shape says the linear model is | not appropriate | perfect | exact | causal :: Pattern left.
+@ap AP Precalculus > Unit 2, Exponential and logarithmic functions | Growth by multiplying, and the logs that undo it.
+#
+^ I can use sequences.
+. Equal steps across, equal multiples up: that is geometric growth. | {"params":{"kind":3,"a":1,"k":0,"x":1}}
+- **Arithmetic** aₙ = a₀ + dn: adds. **Geometric** gₙ = g₀rⁿ: multiplies.
+- From any term k: aₙ = a_k + d(n − k); gₙ = g_k r^{n − k}.
+- Graphs are separate points.
+- Arithmetic ↔ linear; geometric ↔ exponential.
+- An arithmetic sequence adds the same amount each time and a geometric one multiplies. You can find either from any two terms: divide the difference by the number of steps, or take the matching root of the ratio.
+> g₂ = 12, g₅ = 96 => r³ = 8, **r = 2**
+~ common difference = what is added each step
+~ common ratio = what is multiplied each step
+?n An arithmetic sequence has a₃ = 10 and a₇ = 22. What is d? | 3 |  | 0 :: (22 − 10) ÷ (7 − 3) = 3
+?n A geometric sequence has g₀ = 5 and r = 3. What is g₃? | 135 |  | 0 :: 5 × 3 × 3 × 3 = 135
+! 80, 40, 20, 10 is | geometric with r = 1/2 | arithmetic with d = −40 | neither | geometric with r = 2 :: Halves.
+!n a₂ = 7 and d = 4. What is a₁₀? | 39 |  | 0 :: 7 + 4 × (10 − 2) = 39
+! Over equal steps, an exponential function's outputs have constant | ratios | differences | second differences | sums :: Multiply.
+#
+^ I can work with exponential functions.
+. Slide k: the flat level the curve hugs moves with it. | {"params":{"kind":3,"a":1,"k":-2,"x":2},"layers":{"tangent":true}}
+- **f = ab^{x}**, b > 0, b ≠ 1. Always increasing or always decreasing; no extrema; asymptote y = 0.
+- b^{m+n} = b^{m}b^{n}; b^{−n} = 1/bⁿ; b^{1/k} = k-th root. b^{x+c} is a vertical stretch; b^{cx} = (b^{c})^{x}.
+- **Growth factor** 1 + r. Change units: yearly 1.08 → monthly 1.08^{1/12}.
+- **e** ≈ 2.718. Data plus a constant may be exponential after shifting.
+- Over equal steps an exponential function always multiplies by the same factor. A percent change becomes a factor: growing by 5 percent means times 1.05, and losing 5 percent means times 0.95.
+> 500 grows 6%/yr => **500(1.06)^{t}**
+~ growth factor = what the amount is multiplied by each unit of time
+~ base = the number raised to a power
+?n f(x) = 3 · 2^{x}. What is f(4)? | 48 |  | 0 :: 3 × 16 = 48
+? 9^{x} equals | 3^{2x} | 3^{x/2} | 3^{x + 2} | 2 · 3^{x} :: 9 = 3².
+! A car loses 15% of its value per year. The factor is | 0.85 | 1.15 | 0.15 | −0.15 :: 1 − 0.15.
+! 2^{x + 3} is the graph of 2^{x} stretched vertically by | 8 | 3 | 6 | 1/8 :: 2³.
+!n A colony triples every 4 hours from 50. How many after 12 hours? | 1350 |  | 0 :: 50 × 3 × 3 × 3 = 1350
+#
+^ I can compose and invert functions.
+. An inverse swaps x and y, so this curve would reflect over the line y = x. | {"params":{"kind":3,"a":1,"k":0,"x":0}}
+- **(f ∘ g)(x) = f(g(x))**: inside first; order matters. Domain: g(x) must be allowed in f.
+- **Inverse**: f⁻¹(f(x)) = x; exists if **one-to-one**; restrict the domain if not.
+- Swap x and y; graph reflects over **y = x**; domain and range swap.
+- Decompose: √(x² + 1) = f(g(x)).
+- In a composition work from the inside out. To find an inverse, swap x and y and solve; the graphs mirror each other across y = x, and the domain and range trade places. Only a one-to-one function has one.
+> f = 2x + 6 => f⁻¹ = **(x − 6)/2**
+~ composition = using one function's output as another's input
+~ one-to-one = each output comes from just one input
+?n f(x) = x² − 1 and g(x) = x + 3. What is f(g(1))? | 15 |  | 0 :: 4 × 4 − 1 = 15
+?n f(3) = 8. What is f⁻¹(8)? | 3 |  | 0 :: 8 − 5 = 3 (the inverse returns the input 3)
+! To give x² an inverse, limit its domain to | x ≥ 0 | all x | x > −5 | −1 ≤ x ≤ 1 :: One-to-one.
+! If f has domain [0, 5] and range [2, 9], f⁻¹ has domain | [2, 9] | [0, 5] | [−9, −2] | [0, 9] :: Swap.
+!n From a table g(4) = 2 and f(2) = 11. What is (f ∘ g)(4)? | 11 |  | 0 :: 9 + 2 = 11 (g(4) is 2, and f(2) is 11)
+#
+^ I can use logarithms.
+. Ask of this curve: what x gives height 4? That is a logarithm. | {"params":{"kind":3,"a":1,"k":0,"x":2}}
+- **log_b c = a ⇔ b^{a} = c**. ln = log base e. Domain x > 0; vertical asymptote x = 0; passes (1, 0).
+- **log xy = log x + log y; log x/y = log x − log y; log x^{n} = n log x**. Change of base: ln x/ln b.
+- Log functions: inputs multiply, outputs add.
+- Increasing and concave down when b > 1, a > 0.
+- A logarithm answers the question *what power?* So log rules are the exponent rules read backward: products become sums and powers come out in front. The input of a log must always be positive.
+> log₂ 40 − log₂ 5 => log₂ 8 = **3**
+~ logarithm = the exponent needed to reach a number
+~ natural logarithm = log with base e
+?n What is log₃ 81? | 4 |  | 0 :: 2 + 2 = 4 (81 is 9 × 9, and each 9 is 3 to the 2)
+? ln(x³y) equals | 3 ln x + ln y | 3 ln(xy) | ln 3x + ln y | (ln x)³ + ln y :: Rules.
+!n log₂ x = 5. What is x? | 32 |  | 0 :: 2 × 2 × 2 × 2 × 2 = 32
+! The graph of log(x − 3) has asymptote | x = 3 | x = −3 | y = 3 | x = 0 :: Inside > 0.
+!n log_b 2 = 0.4 and log_b 5 = 0.9. What is log_b 20? | 1.7 |  | 0 :: 0.4 + 0.4 + 0.9 = 1.7
+#
+^ I can solve equations and read semi-log plots.
+. On a log scale for y, this curve would turn into a straight line. | {"params":{"kind":3,"a":2,"k":0,"x":1}}
+- Solve: isolate, take logs, or match bases. **Check** log solutions: insides must be positive.
+- Inequalities: b > 1 keeps direction.
+- **Semi-log**: log y vs. x; ab^{x} becomes a line with slope **log b**, intercept **log a**.
+- Half-life, doubling: t = ln 2/ln b.
+- Take logs of both sides to bring an unknown down from an exponent, and check every answer in a log equation, since some make an input negative. On a semi-log plot, exponential data form a straight line.
+> log₂ x + log₂(x − 2) = 3 => x² − 2x − 8 = 0: **4** (reject −2)
+~ extraneous solution = an answer from the algebra that fails the original
+~ semi-log plot = one axis logarithmic, one ordinary
+?n Solve 5 · 2^{x} = 80. | 4 |  | 0 :: 80 ÷ 5 ÷ 2 ÷ 2 = 4 (80 ÷ 5 = 16, and 16 is 2 to the 4)
+? On a plot of log₁₀ y against x the line has slope 2. Then y is multiplied, per unit x, by | 100 | 2 | 20 | 10 :: 10².
+! Solve ln(x + 1) = 0. | x = 0 | x = −1 | x = 1 | x = e :: x + 1 = 1.
+!n Semi-log line: log₁₀ y = 0.5x + 3. What is y when x = 0? | 1000 |  | 0 :: 10 × 10 × 10 = 1000
+! e^{2x} = 7 gives x = | (ln 7)/2 | ln 7 − 2 | 2 ln 7 | ln 3.5 :: Take ln.
+@ap AP Precalculus > Unit 3, Trigonometric and polar functions | Functions that repeat, and graphs drawn by angle and distance.
+#
+^ I can use sine, cosine and tangent on the circle.
+. Turn the angle and read the height as sine and the sideways distance as cosine. | {"params":{"angle":150,"amp":1,"freq":1},"layers":{"triangle":true,"sine":true,"cosine":true}}
+- **Radian** = arc ÷ radius; π = 180°. On a circle of radius r: point **(r cos θ, r sin θ)**; tan θ = slope.
+- Exact: sin 30° = ½, 45° √2/2, 60° √3/2. Signs by quadrant.
+- **Periodic**: repeats every period k.
+- On a unit circle, cosine is the x-coordinate, sine is the y-coordinate, and tangent is the slope of the radius. Learn one quarter of the circle and use symmetry and signs for the other three.
+> cos(5π/6) => **−√3/2**
+~ radian = the angle whose arc equals the radius
+~ period = the smallest shift that repeats the function
+?n What is 240° in units of π radians, to 3 decimals? | 1.333 | π | 0.001 :: 240 ÷ 180 = 1.333
+? sin θ < 0 and cos θ > 0 puts θ in quadrant | IV | I | II | III :: Right, below.
+! The terminal ray at θ passes through (3, −4). tan θ is | −4/3 | −3/4 | 4/5 | 3/5 :: y/x.
+!n A point is on a circle of radius 10 at 30°. What is its height? | 5 |  | 0 :: 10 × 0.5 = 5
+! sin(7π/6) is | −1/2 | 1/2 | −√3/2 | √3/2 :: Quadrant III.
+#
+^ I can graph and model with sinusoids.
+. Change amplitude and frequency and watch the wave respond. | {"params":{"angle":90,"amp":1.5,"freq":2},"layers":{"sine":true}}
+- **f(θ) = a sin(b(θ + c)) + d**: amplitude |a| = (max − min)/2; **midline** d = (max + min)/2; period **2π/b**; phase shift −c.
+- cos θ = sin(θ + π/2). Sine is concave down above its midline.
+- Modeling: tides, daylight, wheels.
+- **tan**: period π, asymptotes at π/2 + nπ.
+- Read the midline as the average of the highest and lowest values, the amplitude as half their difference, and the period as the time for one full cycle. Then b is 2π divided by the period.
+> Max 20, min 4, period 12 => **8 sin(π/6 (t + c)) + 12**
+~ amplitude = distance from midline to maximum
+~ midline = the horizontal center line of the wave
+?n A tide has high 11 ft and low 3 ft. What is the amplitude? | 4 | ft | 0 :: (11 − 3) ÷ 2 = 4
+?n f(θ) = sin(4θ). How many full waves fit in 0 to 2π? | 4 |  | 0 :: 2 ÷ 0.5 = 4
+! For 3 cos(2x) + 1 the range is | [−2, 4] | [−3, 3] | [1, 4] | [−1, 3] :: 1 ± 3.
+! A wheel's low point is at t = 0 and it turns every 40 s. Which fits its height? | −cos | cos | sin | tan :: Starts at minimum.
+!n What is the period, in units of π, of 5 sin(x/3)? | 6 | π | 0 :: 2 × 3 = 6
+#
+^ I can use inverse trig and solve equations.
+. Two different angles can give the same height. Find both for height 0.5. | {"params":{"angle":30,"amp":1,"freq":1},"layers":{"triangle":true,"sine":true}}
+- **arcsin**: range [−π/2, π/2]; **arccos** [0, π]; **arctan** (−π/2, π/2).
+- Solve: find the reference angle, all quadrants, add **2πk** (tan: πk).
+- Factor like algebra: 2 sin²x − sin x = 0.
+- Models: solve for time, keep the ones in the domain.
+- A calculator's inverse gives one angle in a limited range. Use symmetry to find the second angle in one turn, then add whole periods. Check which of the answers lie in the interval asked for.
+> sin x = ½ on [0, 2π) => **π/6, 5π/6**
+~ principal value = the single answer an inverse trig function gives
+~ general solution = all solutions, using + 2πk
+? arccos(−1/2) is | 2π/3 | −π/3 | 4π/3 | π/3 :: In [0, π].
+?n How many solutions has cos x = 0.3 on [0, 4π)? | 4 |  | 0 :: 2 × 2 = 4
+! arcsin(sin(5π/6)) equals | π/6 | 5π/6 | −π/6 | 7π/6 :: Range.
+! All solutions of tan x = 1 are | π/4 + πk | π/4 + 2πk | πk | π/2 + πk :: Period π.
+! 2 sin x cos x = cos x on [0, 2π): dividing by cos x would lose | π/2 and 3π/2 | π/6 | 0 and π | nothing :: cos x = 0.
+#
+^ I can use identities.
+. The triangle inside the circle always has legs sine and cosine and longest side 1. | {"params":{"angle":45,"amp":1,"freq":1},"layers":{"triangle":true,"sine":true,"cosine":true}}
+- sec = 1/cos, csc = 1/sin, cot = cos/sin.
+- **sin² + cos² = 1; 1 + tan² = sec²**.
+- **sin(a + b) = sin a cos b + cos a sin b; cos(a + b) = cos a cos b − sin a sin b**. Double: sin 2θ = 2 sin θ cos θ; cos 2θ = 1 − 2 sin²θ.
+- a sin x + b cos x = one sinusoid.
+- When an equation mixes functions, use an identity to write it with only one, then factor. Never divide both sides by a trig expression, because that can lose solutions where it equals zero.
+> cos 75° = cos(45 + 30) => **(√6 − √2)/4**
+~ identity = an equation true for every allowed input
+~ secant = one over cosine
+?n sin θ = 0.6 with θ in quadrant I. What is sin 2θ? | 0.96 |  | 0 :: 2 × 0.6 × 0.8 = 0.96
+? (1 − cos²x)/sin x simplifies to | sin x | cos x | 1 | tan x :: sin²/sin.
+!n cos θ = 0.8. What is cos 2θ? | 0.28 |  | 0 :: 2 × 0.8 × 0.8 − 1 = 0.28
+! tan x · cos x equals | sin x | sec x | 1 | cot x :: Cancel.
+! sec²x − tan²x equals | 1 | 0 | −1 | cos²x :: Pythagorean.
+#
+^ I can graph polar functions.
+. Let the point swing round: distance and angle fix its place. | {"params":{"angle":120,"amp":1.4,"freq":1},"layers":{"triangle":true}}
+- (r, θ) ↔ x = r cos θ, y = r sin θ; r² = x² + y². Complex: r(cos θ + i sin θ).
+- **r = a**: circle; **r = a cos θ**: circle through 0; **rose** a sin nθ: n petals if odd, 2n if even; **limaçon** a + b cos θ; cardioid a = b.
+- r > 0 and increasing, or r < 0 and decreasing ⇒ **moving away** from the origin.
+- Average rate Δr/Δθ.
+- In polar form, r tells how far and θ tells which way. A negative r is drawn in the opposite direction. The distance from the pole grows when r is positive and rising or negative and falling.
+> (−2, π/3) => same as **(2, 4π/3)**
+~ polar coordinates = a point by distance and angle
+~ rose = a petal-shaped polar graph
+?n How many petals has r = 3 sin 4θ? | 8 |  | 0 :: 2 × 4 = 8
+? r is negative and decreasing. The point's distance from the origin is | increasing | decreasing | constant | zero :: |r| grows.
+! The point (4, π) in rectangular form is | (−4, 0) | (4, 0) | (0, 4) | (0, −4) :: Left.
+! r = 2 + 2 cos θ is a | cardioid | rose | circle | line :: a = b.
+!n r goes from 1 to 4 as θ goes from 0 to 1.5. What is the average rate of change? | 2 |  | 0 :: (4 − 1) ÷ 1.5 = 2
+@ap AP Precalculus > Unit 4, Parameters, vectors and matrices | Extra topics some schools teach. They are not on the AP exam but help in calculus and physics.
+#
+^ I can use parametric functions.
+- (x(t), y(t)): position over time; a direction of travel. **Eliminate** t to get x and y together.
+- Line: start + t·direction. Circle: (h + r cos t, k + r sin t).
+- Average rates: Δx/Δt, Δy/Δt; slope = their ratio.
+- Extremes of x and y give the frame.
+- The parameter, often time, tells where the point is and which way it moves, which an ordinary graph cannot show. Eliminate it by solving one equation for t and putting that into the other.
+> x = t + 1, y = t² => **y = (x − 1)²**
+~ parameter = the extra variable, often time, that drives x and y
+~ eliminate the parameter = combine the equations so t is gone
+?n x = 2t + 1, y = t² − 3. What is y when x = 9? | 13 |  | 0 :: 4 × 4 − 3 = 13
+? x = 3 cos t, y = 3 sin t for 0 ≤ t ≤ π traces | the upper half circle | a full circle | the left half | a line :: y ≥ 0.
+! x = 2 cos t, y = 2 sin t moves | counterclockwise | clockwise | in a line | upward only :: From (2, 0) up.
+!n From t = 1 to 3, x goes 2 to 8 and y goes 5 to 8. What is the slope of the path between them? | 0.5 |  | 0 :: (8 − 5) ÷ (8 − 2) = 0.5
+! Eliminating t from x = √t, y = t + 2 gives | y = x² + 2, x ≥ 0 | y = x² + 2, all x | y = x + 2 | y = √x + 2 :: Keep the domain.
+#
+^ I can work with implicit curves and conics.
+- **Implicit** curves mix x and y; may fail the vertical line test.
+- **Parabola** y = ax²; **ellipse** x²/a² + y²/b² = 1; **hyperbola** x²/a² − y²/b² = 1, asymptotes y = ±(b/a)x. Shift by h, k.
+- Parametrize an ellipse: (h + a cos t, k + b sin t).
+- Along a curve, how y changes with x can be read from nearby points.
+- Match the equation to the shape: one squared variable means a parabola, two with the same sign an ellipse, two with opposite signs a hyperbola. Complete the square to find the center.
+> x² + 4y² = 16 => x²/16 + y²/4: a = **4**, b = **2**
+~ ellipse = a stretched circle
+~ hyperbola = a two-branched curve with slanted asymptotes
+? 9x² − 4y² = 36 is a | hyperbola | circle | ellipse | parabola :: Opposite signs.
+?n x²/25 + y²/9 = 1. How wide is it from left to right? | 10 |  | 0 :: 2 × 5 = 10
+! Asymptotes of x²/4 − y²/9 = 1 are | y = ±(3/2)x | y = ±(2/3)x | y = ±(9/4)x | x = ±2 :: b/a.
+! The center of (x − 2)² + (y + 5)² = 9 is | (2, −5) | (−2, 5) | (2, 5) | (3, 3) :: Shift.
+!n What is the positive y-intercept of x² + y² = 49? | 7 |  | 0 :: 49 ÷ 7 = 7
+#
+^ I can use vectors.
+- ⟨a, b⟩: **magnitude** √(a² + b²), direction. Add parts; scale each part. **Unit** vector: divide by magnitude.
+- **Dot product** ac + bd = |u||v| cos θ; **0 ⇒ perpendicular**.
+- Position p(t), velocity v(t), **speed** |v|.
+- Components (|v| cos θ, |v| sin θ).
+- Add vectors part by part and find length with the Pythagorean theorem. The dot product gives the angle between two vectors, and a dot product of zero means they are at right angles.
+> ⟨3, 4⟩ => length 5, unit **⟨0.6, 0.8⟩**
+~ magnitude = the length of a vector
+~ dot product = multiply matching parts and add
+?n What is ⟨2, −1⟩ · ⟨5, 4⟩? | 6 |  | 0 :: 2 × 5 − 1 × 4 = 6
+?n ⟨6, k⟩ is perpendicular to ⟨2, −3⟩. What is k? | 4 |  | 0 :: 12 ÷ 3 = 4
+!n v = ⟨5, 12⟩ m/s. What is the speed? | 13 | m/s | 0 :: 169 ÷ 13 = 13
+! 3⟨1, −2⟩ + ⟨0, 4⟩ is | ⟨3, −2⟩ | ⟨3, 2⟩ | ⟨4, 2⟩ | ⟨3, −10⟩ :: Parts.
+! Two vectors with a negative dot product meet at an angle that is | obtuse | acute | right | 0° :: cos < 0.
+#
+^ I can use matrices as transformations.
+- Multiply **row by column**; order matters. **det** [a b; c d] = **ad − bc**; inverse exists if ≠ 0.
+- **Columns = images of ⟨1, 0⟩ and ⟨0, 1⟩**. Rotation [cos −sin; sin cos]. |det| = area factor. Compose = multiply.
+- **Transition matrices**: states over time; steady state.
+- Inverse = (1/det)[d −b; −c a].
+- The columns of a matrix show where the unit vectors land. The determinant tells how area is scaled, and zero means the plane is flattened, so no inverse exists. Order matters when you multiply matrices.
+> [2 1; 5 3] => det **1**, inverse [3 −1; −5 2]
+~ determinant = ad − bc, the signed area factor
+~ steady state = a mix that no longer changes
+?n What is the determinant of [4 2; 3 5]? | 14 |  | 0 :: 4 × 5 − 2 × 3 = 14
+?n [1 2; 0 3] times ⟨4, 5⟩ gives a vector. What is its first part? | 14 |  | 0 :: 1 × 4 + 2 × 5 = 14
+! [0 −1; 1 0] turns the plane | 90° counterclockwise | 90° clockwise | 180° | not at all :: ⟨1, 0⟩ → ⟨0, 1⟩.
+!n A shape of area 6 is transformed by a matrix with determinant −3. What is its new area? | 18 |  | 0 :: 6 × 3 = 18
+! To apply A first and then B to a vector v, compute | BAv | ABv | A + B | vAB :: Right to left.
+@ap AP Calculus AB and BC > Unit 1, Limits and continuity | The idea under all of calculus: what a function approaches.
+#
+^ I can read limits from graphs and tables.
+. Slide x toward the lowest point: the height you approach is the limit. | {"params":{"kind":1,"a":1,"h":1,"k":2,"x":0.9}}
+- **lim f(x) as x → c = L**: outputs get as close to L as we like; f(c) itself does not matter.
+- Exists only if **left limit = right limit**. Fails by a jump, blow-up or wild swinging.
+- Tables suggest, not prove.
+- Notation: x → c⁻, x → c⁺.
+- A limit describes where the values are heading, not what happens at the point itself. The two-sided limit exists only when the left and right sides agree; the function's own value there may differ or be missing.
+> Left 3, right 5 => limit **does not exist**
+~ limit = the value a function approaches
+~ one-sided limit = approach from only one side
+? f(2) = 7 but nearby values close in on 4 from both sides. The limit as x → 2 is | 4 | 7 | 5.5 | undefined :: Nearby only.
+? sin(1/x) as x → 0 | does not exist: it keeps swinging | is 0 | is 1 | is ∞ :: Oscillates.
+! From a table, f(2.9) = 5.9, f(2.99) = 5.99, f(3.01) = 6.01. The limit at 3 is about | 6 | 3 | 5.9 | none :: Closing in.
+! |x|/x as x → 0 from the left is | −1 | 1 | 0 | ∞ :: Negative ÷.
+! lim f = 2 and lim g = 5 at c. What is the limit of 3f − g? | 1 | 11 | −3 | 7 :: 6 − 5.
+#
+^ I can find limits by algebra.
+. Where the curve has no break, just read the height at x. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":2}}
+- **Substitute** first. If 0/0: **factor and cancel**, **rationalize**, combine fractions.
+- Nonzero/0: one-sided ±∞.
+- Limit laws: sum, product, quotient, composition.
+- Piecewise: check each side.
+- Always try putting the number in first. If you get 0/0, there is more work to do: factor, use a conjugate, or simplify a fraction, then try again. A nonzero number over zero signals a vertical asymptote.
+> (x² − 4)/(x − 2) at 2 => x + 2 → **4**
+~ indeterminate form = 0/0, which says do more work
+~ rationalize = multiply by the conjugate to clear a root
+?n Find the limit of (x² + x − 12)/(x − 3) as x → 3. | 7 |  | 0 :: 3 + 4 = 7
+?n Find the limit of (√(x + 9) − 3)/x as x → 0, to 3 decimals. | 0.167 |  | 0.001 :: 1 ÷ (3 + 3) = 0.167
+!n Find the limit of (x³ − 8)/(x − 2) as x → 2. | 12 |  | 0 :: 4 + 4 + 4 = 12
+! (1/(x + 1) − 1)/x as x → 0 is | −1 | 1 | 0 | does not exist :: −1/(x + 1).
+! 5/(x − 1)² as x → 1 is | ∞ | −∞ | 5 | 0 :: Always positive.
+#
+^ I can use the squeeze theorem.
+. Near x = 0 a curve trapped between two others has nowhere else to go. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":0.1}}
+- If g ≤ f ≤ h near c and g, h → L then **f → L**.
+- **lim sin x/x = 1; lim (1 − cos x)/x = 0** (radians).
+- sin(ax)/(bx) → **a/b**. tan x/x → 1.
+- State the bounds on free response.
+- If a function is trapped between two others that meet at the same value, it must go there too. This handles functions that wiggle endlessly. Learn sin x over x going to 1, with x in radians.
+> x² sin(1/x): −x² ≤ … ≤ x² => **0**
+~ squeeze theorem = a function caught between two with the same limit shares it
+~ bounded = staying between two fixed numbers
+?n Find the limit of sin(6x)/(2x) as x → 0. | 3 |  | 0 :: 6 ÷ 2 = 3
+? 4 − x² ≤ f(x) ≤ 4 + x². The limit of f at 0 is | 4 | 0 | 2 | unknown :: Squeeze.
+!n Find the limit of sin(5x)/sin(2x) as x → 0. | 2.5 |  | 0 :: 5 ÷ 2 = 2.5
+! (1 − cos x)/x as x → 0 is | 0 | 1 | 1/2 | ∞ :: Standard.
+! Why must angles be in radians for sin x/x → 1? | Arc length equals the angle only then | Degrees are illegal | sin is undefined | It need not be :: Unit circle.
+#
+^ I can classify continuity.
+. This curve can be drawn without lifting the pen: continuous everywhere. | {"params":{"kind":1,"a":1,"h":0,"k":-1,"x":1}}
+- **Continuous at c**: f(c) defined, limit exists, **limit = f(c)**.
+- **Removable** (hole), **jump**, **infinite**. Fix a hole by defining f(c) = limit.
+- Polynomials, exponentials, sin, cos: everywhere. Rational: except zeros of the bottom.
+- Piecewise with constant k: set sides equal.
+- To prove continuity at a point show three things: the value exists, the limit exists, and they are equal. A hole can be repaired by defining one point, but a jump or an asymptote cannot.
+> kx + 1 (x < 2), x² (x ≥ 2) => 2k + 1 = 4: **k = 1.5**
+~ removable discontinuity = a hole that one point would fill
+~ jump discontinuity = left and right limits differ
+?n f = 3x + a for x < 1 and 7 − x for x ≥ 1. Which a makes f continuous? | 3 |  | 0 :: 7 − 1 − 3 = 3
+?n What value at x = 4 makes (x² − 16)/(x − 4) continuous? | 8 |  | 0 :: 4 + 4 = 8
+! 1/(x − 3) at x = 3 has a/an | infinite discontinuity | removable one | jump | no break :: Asymptote.
+! On a free response, to show continuity at c you must show | the limit equals f(c) | f(c) > 0 | f' exists only by graph | the graph is smooth :: Definition.
+! The greatest integer function has at each integer a | jump | hole | asymptote | corner :: Steps.
+#
+^ I can use asymptotes and the intermediate value theorem.
+. The curve is below 0 on one side and above on the other, so it must cross. | {"params":{"kind":1,"a":1,"h":0,"k":-3,"x":2}}
+- **Vertical**: limit ±∞. **Horizontal**: limit as x → ±∞; ratio of leading terms; e^{x} beats powers beats ln x.
+- √(x²) = |x|: watch the sign as x → −∞.
+- **IVT**: f continuous on [a, b], N between f(a) and f(b) ⇒ some c with f(c) = N. **State continuity.**
+- IVT gives existence, not location.
+- For limits at infinity compare the fastest-growing terms. To use the intermediate value theorem on the exam you must say that the function is continuous on the closed interval before drawing the conclusion.
+> x³ + x − 1: f(0) = −1, f(1) = 1 => root in **(0, 1)**
+~ intermediate value theorem = a continuous function hits every value between
+~ horizontal asymptote = the height approached far out
+?n Find the limit of (8x³ − x)/(2x³ + 5) as x → ∞. | 4 |  | 0 :: 8 ÷ 2 = 4
+? √(9x² + 1)/x as x → −∞ is | −3 | 3 | 9 | 0 :: |x|/x = −1.
+! f is continuous, f(1) = −2, f(3) = 5, f(4) = −1. The least number of zeros on [1, 4] is | 2 | 1 | 3 | 0 :: Two sign changes.
+! x¹⁰⁰/e^{x} as x → ∞ is | 0 | ∞ | 1 | 100 :: Exponential wins.
+! The IVT can't be used on 1/x over [−1, 1] because it is | not continuous there | always positive | odd | bounded :: Break at 0.
+@ap AP Calculus AB and BC > Unit 2, Derivative basics | The derivative: a rate at one instant.
+#
+^ I can compare average and instantaneous rates.
+. Turn on the tangent and slide: its slope is the instantaneous rate. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":1},"layers":{"tangent":true}}
+- **Average** (f(b) − f(a))/(b − a): secant. **Instantaneous**: limit as b → a: **tangent** slope.
+- Estimate from a table: nearest values on both sides.
+- Units: output per input.
+- Tangent line y = f(a) + f'(a)(x − a).
+- The average rate is the slope between two points; the derivative is what that slope approaches as the points come together. From a table, estimate a derivative using the closest points on each side, with units.
+> v(2) = 10, v(6) = 34 => v'(4) ≈ 24/4 = **6**
+~ secant line = through two points of a curve
+~ tangent line = touches with the curve's slope at a point
+?n W(3) = 20 and W(7) = 32 liters. Estimate W'(5). | 3 | L per unit | 0 :: (32 − 20) ÷ (7 − 3) = 3
+?n f(2) = 5 and f'(2) = −3. What does the tangent line give at x = 4? | -1 |  | 0 :: 5 − 3 × 2 = -1
+! T(m) is temperature at depth m meters. T'(m) is measured in | degrees per meter | meters per degree | degrees | meters :: Output/input.
+! A secant slope becomes the tangent slope as the two points | merge | separate | rise | reach the axis :: Limit.
+!n f(x) = x². What is the average rate from 3 to 3.1? | 6.1 |  | 0 :: (9.61 − 9) ÷ 0.1 = 6.1
+#
+^ I can use the limit definition.
+. The slope here is the limit of slopes between nearby points. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":1.5},"layers":{"tangent":true}}
+- **f'(x) = lim (f(x + h) − f(x))/h** as h → 0; or lim (f(x) − f(a))/(x − a) as x → a.
+- **Recognize** a limit as a derivative, then use rules.
+- Notation f', dy/dx, d/dx.
+- Expand, cancel h, let h → 0.
+- Learn to recognize the definition backward: a limit such as ((3 + h)² − 9)/h as h goes to 0 is simply the derivative of x² at 3. That turns a hard-looking limit into a quick rule.
+> ((2 + h)³ − 8)/h => derivative of x³ at 2 = **12**
+~ difference quotient = (f(x + h) − f(x))/h
+~ derivative = the function giving the slope at each point
+? The limit of (cos(π + h) + 1)/h as h → 0 is | the derivative of cos at π: 0 | 1 | −1 | does not exist :: −sin π.
+?n What is the limit of ((3 + h)² − 9)/h as h → 0? | 6 |  | 0 :: 2 × 3 = 6
+!n Find the limit of (√x − 3)/(x − 9) as x → 9, to 3 decimals. | 0.167 |  | 0.001 :: 1 ÷ (2 × 3) = 0.167
+! In simplifying the difference quotient you should end by | cancelling h | setting h = 1 | dividing by x | adding h :: Then h → 0.
+! lim (e^{h} − 1)/h as h → 0 equals | 1 | 0 | e | ∞ :: Derivative at 0.
+#
+^ I can judge differentiability.
+. No corners here, so a slope exists at every point. | {"params":{"kind":1,"a":-1,"h":0,"k":3,"x":0},"layers":{"tangent":true}}
+- **Differentiable ⇒ continuous**; not the other way.
+- Fails at **corner, cusp, vertical tangent, discontinuity**.
+- Piecewise: match values **and** slopes.
+- Local linearity: zoom in, looks straight.
+- A function that has a derivative must be continuous, but a continuous one may still lack a derivative at a corner, a cusp or a vertical tangent. For piecewise functions, check that values match first and slopes second.
+> |x| at 0 => slopes −1 and 1: **not** differentiable
+~ corner = a point where the slope jumps
+~ local linearity = a smooth curve looks like a line close up
+? x^{1/3} at 0 has a | vertical tangent | corner | hole | jump :: Slope ∞.
+?n f = x² for x ≤ 2 and mx + b for x > 2. Which m makes f differentiable? | 4 |  | 0 :: 2 × 2 = 4
+!n With that m = 4, what must b be? | -4 |  | 0 :: 4 − 4 × 2 = -4
+! f is differentiable at 5. Then lim f(x) as x → 5 is | f(5) | f'(5) | 0 | unknown :: Continuous.
+! Which must be false if f has a jump at c? | f'(c) exists | f(c) exists | f is bounded | f is defined near c :: Not continuous.
+#
+^ I can use the power, product and quotient rules.
+. Slope of a parabola grows steadily: the derivative of x² is 2x. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":2},"layers":{"tangent":true}}
+- **(xⁿ)' = nx^{n−1}**; rewrite roots and 1/x as powers. Constants multiply through; sums split.
+- **(fg)' = f'g + fg'; (f/g)' = (f'g − fg')/g²**.
+- Table problems: plug in values.
+- Horizontal tangent: f' = 0. Normal line slope −1/f'.
+- Rewrite roots and fractions as powers before you differentiate. The derivative of a product is not the product of the derivatives, and in the quotient rule the order of subtraction matters.
+> 3√x − 2/x => **3/(2√x) + 2/x²**
+~ product rule = first' times second plus first times second'
+~ normal line = perpendicular to the tangent
+?n f(x) = 2x³ − 5x. What is f'(2)? | 19 |  | 0 :: 6 × 4 − 5 = 19
+?n f(1) = 3, f'(1) = 2, g(1) = 4, g'(1) = −1. What is (fg)'(1)? | 5 |  | 0 :: 2 × 4 − 3 × 1 = 5
+!n With the same values (f = 3, f' = 2, g = 4, g' = −1), what is (f/g)'(1)? | 0.6875 |  | 0.0005 :: (2 × 4 + 3 × 1) ÷ 16 = 0.6875
+! The derivative of 1/x³ is | −3/x⁴ | 3/x² | −1/x⁴ | 1/(3x²) :: −3x⁻⁴.
+!n At what x does y = x² − 6x + 1 have a horizontal tangent? | 3 |  | 0 :: 6 ÷ 2 = 3
+#
+^ I can differentiate trig, exponential and log functions.
+. On this curve the slope equals the height when the base is e. | {"params":{"kind":3,"a":1,"k":0,"x":1},"layers":{"tangent":true}}
+- sin' = cos; cos' = −sin; **tan' = sec²**; sec' = sec tan; cot' = −csc²; csc' = −csc cot.
+- **(e^{x})' = e^{x}; (ln x)' = 1/x**; (a^{x})' = a^{x} ln a; (log_a x)' = 1/(x ln a).
+- co-functions get the minus sign.
+- The function eˣ is its own derivative, which is why it appears so often. The derivatives of the *co-* functions, cosine, cotangent and cosecant, all carry a minus sign. Angles must be in radians.
+> x² ln x => **2x ln x + x**
+~ sec = one over cosine
+~ e = the base whose exponential is its own derivative
+?n f(x) = 4 sin x − 3 cos x. What is f'(0)? | 4 |  | 0 :: 4 × 1 + 3 × 0 = 4
+? The derivative of e^{x}/x is | e^{x}(x − 1)/x² | e^{x}/1 | e^{x}(1 − x)/x² | xe^{x} :: Quotient.
+! The derivative of 5 ln x + 2^{x} at x = 1 is | 5 + 2 ln 2 | 7 | 5 + ln 2 | 5 + 2 :: 2^{x} ln 2.
+! d/dx (tan x) at 0 is | 1 | 0 | −1 | undefined :: sec² 0.
+! The fourth derivative of sin x is | sin x | cos x | −sin x | −cos x :: Cycle of 4.
+@ap AP Calculus AB and BC > Unit 3, Composite, implicit and inverse functions | Rates through chains, tangles and mirrors.
+#
+^ I can use the chain rule.
+- **(f(g(x)))' = f'(g(x)) · g'(x)**: outside at the inside, times inside'.
+- Repeat for layers. Combine with product and quotient.
+- Table questions: watch where to evaluate f'.
+- dy/dx = dy/du · du/dx.
+- Work from the outside in: differentiate the outer function, leave the inside alone, then multiply by the derivative of the inside. Forgetting that last factor is the most common mistake on the exam.
+> sin(3x²) => **6x cos(3x²)**
+~ chain rule = derivative of outside times derivative of inside
+~ composite function = a function inside a function
+?n f(x) = (2x + 1)³. What is f'(1)? | 54 |  | 0 :: 3 × 3 × 3 × 2 = 54
+?n g(2) = 5, g'(2) = 3, f'(5) = −2, f'(2) = 7. What is (f ∘ g)'(2)? | -6 |  | 0 :: 0 − 2 × 3 = -6
+! The derivative of e^{−x²} is | −2x e^{−x²} | e^{−x²} | −2x e^{−2x} | −x² e^{−x²−1} :: Inside −2x.
+! d/dx ln(cos x) is | −tan x | 1/cos x | tan x | sec x :: −sin/cos.
+!n f(x) = √(x² + 9). What is f'(4)? | 0.8 |  | 0 :: 4 ÷ 5 = 0.8
+#
+^ I can differentiate implicitly.
+- Differentiate both sides in x; every y term gets **dy/dx**. Collect, factor, solve.
+- Product rule for xy.
+- Horizontal tangent: top = 0; vertical: bottom = 0; the point must be **on the curve**.
+- Second derivative: replace y'.
+- Differentiate both sides with respect to x and attach dy/dx each time you differentiate a y. Gather those terms, factor and divide. Terms such as xy need the product rule.
+> x² + y² = 25 => **dy/dx = −x/y**; at (3, 4): −3/4
+~ implicit differentiation = finding y' without solving for y
+~ implicitly defined = given by an equation mixing x and y
+?n x² + y² = 25. What is dy/dx at (4, −3), to 3 decimals? | 1.333 |  | 0.001 :: 4 ÷ 3 = 1.333
+?n xy = 12. What is dy/dx at (3, 4), to 3 decimals? | -1.333 |  | 0.001 :: 0 − 4 ÷ 3 = -1.333
+! d/dx of x²y³ is | 2xy³ + 3x²y² y' | 6xy² y' | 2xy³ | 2x + 3y² y' :: Product + chain.
+! For x² + xy + y² = 7, dy/dx is | −(2x + y)/(x + 2y) | (2x + y)/(x + 2y) | −2x/(2y) | −(x + 2y)/(2x + y) :: Collect y'.
+! A vertical tangent on x² + y² = 25 occurs at | (5, 0) | (0, 5) | (3, 4) | (4, 3) :: y = 0.
+#
+^ I can differentiate inverses.
+- **(f⁻¹)'(b) = 1/f'(a)** where f(a) = b.
+- **arcsin' = 1/√(1 − x²); arctan' = 1/(1 + x²)**; arccos' = −1/√(1 − x²).
+- With chain: arctan(3x)' = 3/(1 + 9x²).
+- Slopes are reciprocals across y = x.
+- The slope of an inverse at a point is one over the slope of the original at the matching point. Find the matching point first, since you must evaluate the derivative at the original's x, not at the given y.
+> f(2) = 5, f'(2) = 4 => (f⁻¹)'(5) = **1/4**
+~ reciprocal slope = one over the slope of the matching point
+~ arctan = the angle whose tangent is x
+?n f(x) = x³ + x, so f(1) = 2. What is (f⁻¹)'(2)? | 0.25 |  | 0 :: 1 ÷ (3 × 1 + 1) = 0.25
+?n What is the derivative of arctan x at x = 2? | 0.2 |  | 0 :: 1 ÷ (1 + 4) = 0.2
+! g = f⁻¹, f(3) = 7, f'(3) = −2, f'(7) = 5. Then g'(7) is | −1/2 | 1/5 | −2 | 5 :: Use a = 3.
+! d/dx arcsin(2x) is | 2/√(1 − 4x²) | 1/√(1 − 4x²) | 2/√(1 − x²) | 2/(1 + 4x²) :: Chain.
+! If f' is never 0 and f is increasing, f⁻¹ is | increasing | decreasing | constant | not a function :: Same direction.
+#
+^ I can find higher-order derivatives and pick rules.
+- **f'', y'', d²y/dx²**: derivative of the derivative. Position → velocity → acceleration.
+- **Choose**: simplify first, spot outer structure (product, quotient, chain).
+- Implicit y'': substitute y'.
+- Patterns: e^{kx} → kⁿe^{kx}.
+- Look at the structure before choosing a rule: is it a product, a quotient or a function inside a function? Simplify first when that makes it easier. A second derivative tells how the rate itself is changing.
+> y = x sin x => y'' = **2 cos x − x sin x**
+~ second derivative = the rate at which the slope changes
+~ d²y/dx² = notation for the second derivative
+?n f(x) = x⁴ − 3x². What is f''(2)? | 42 |  | 0 :: 12 × 4 − 6 = 42
+?n y = e^{3x}. What is y''(0)? | 9 |  | 0 :: 3 × 3 = 9
+! For x² + y² = 1, y'' is | −1/y³ | 1/y³ | −x/y | −x²/y² :: Substitute y'.
+!n f(x) = ln x. What is f''(2)? | -0.25 |  | 0 :: 0 − 1 ÷ 4 = -0.25
+! The 10th derivative of a polynomial of degree 9 is | 0 | 9! | 10! | 1 :: Runs out.
+@ap AP Calculus AB and BC > Unit 4, Contextual applications of derivatives | What derivatives say about real quantities.
+#
+^ I can interpret derivatives in context.
+- A full sentence: **time, quantity, increasing/decreasing, rate, units**.
+- f'(a) = 3: near a, one more unit of input adds about 3.
+- f''(a): how the rate itself is changing.
+- Never say *average* for f'(a).
+- A full interpretation names the quantity, the moment, the rate and its units. For example: at 3 hours, the water level is falling at 2 centimeters per hour. Leave out any of these and you may lose the point.
+> C'(100) = 4 => at 100 items cost is **rising 4 dollars per item**
+~ instantaneous rate = the rate right at one moment
+~ marginal = for one more unit
+? H'(6) = −2 (°F per hour) means that at 6 hours the temperature | is falling at 2 °F per hour | is −2 °F | fell 2 °F in 6 hours | averages −2 :: Rate.
+? P(t) people, P'(5) = 120 and P''(5) < 0 means that population is | growing, but more slowly | falling | growing faster | constant :: Rate drops.
+! G(x) gallons used after x miles. The units of G'(x) are | gallons per mile | miles per gallon | gallons | miles :: Output/input.
+! R'(10) = 0.5 with R in thousands of dollars and x in ads means the next ad adds about | 500 dollars | 0.5 dollars | 5,000 dollars | 10 ads :: 0.5 thousand.
+! Which is complete? | At t = 3 min, water rises at 2 cm/min | It is 2 | Water is 2 cm | The slope :: Time, rate, units.
+#
+^ I can analyze straight-line motion.
+- v = s', a = v' = s''. **At rest** v = 0; right v > 0.
+- **Speeding up: v and a same sign**; slowing: opposite. Speed = |v|.
+- Turns where v changes sign. **Total distance** adds pieces.
+- s = position, not distance.
+- A particle speeds up when velocity and acceleration have the same sign and slows down when they differ. It turns only where velocity changes sign. Total distance uses the size of velocity, not velocity itself.
+> s = t³ − 6t² + 9t => v = 3(t − 1)(t − 3): turns at **1 and 3**
+~ speed = the size of velocity
+~ displacement = change in position
+?n s(t) = t³ − 6t² + 9t. What is a(3)? | 6 |  | 0 :: 6 × 3 − 12 = 6
+?n For that motion, what total distance is covered from t = 0 to 3? | 8 |  | 0 :: 4 + 4 = 8 (s goes 0, 4, 0)
+! v(2) = −5 and a(2) = −1. The particle is | speeding up | slowing down | at rest | turning :: Same sign.
+! At the top of its flight a ball has | v = 0 and a < 0 | v = 0 and a = 0 | a = 0 only | v > 0 :: Gravity stays.
+!n s(t) = 2t² − 8t. When is it at rest? | 2 |  | 0 :: 8 ÷ 4 = 2
+#
+^ I can solve related rates.
+- **Draw, name, equation, d/dt, then substitute**, units.
+- Substitute constants early only if truly constant.
+- Tools: Pythagoras, similar triangles, area, volume, trig.
+- Sign: shrinking = negative.
+- Write an equation joining the quantities, differentiate with respect to time, and only then put in numbers. Putting in a changing value too early makes it a constant and gives a wrong answer.
+> Ladder 10, x = 6, dx/dt = 1 => y = 8: dy/dt = −6/8 = **−0.75**
+~ related rates = linking how fast two changing quantities change
+~ implicit in time = differentiate every variable with respect to t
+?n A square's side grows 2 cm/s. How fast is its area growing when the side is 5 cm? | 20 | cm²/s | 0 :: 2 × 5 × 2 = 20
+?n A circle's radius grows 3 m/s. At r = 4, dA/dt is how many times π? | 24 | π m²/s | 0 :: 2 × 4 × 3 = 24
+! The usual mistake in related rates is | plugging in the moment's values before differentiating | using t | drawing | units :: Freezes them.
+!n Two cars leave a corner, 30 km/h east and 40 km/h north. How fast is the distance between them growing, in km/h? | 50 | km/h | 0 :: 2500 ÷ 50 = 50
+!n V = x³ with dV/dt = 24 and x = 2. What is dx/dt? | 2 |  | 0 :: 24 ÷ (3 × 4) = 2
+#
+^ I can use linear approximation.
+- **L(x) = f(a) + f'(a)(x − a)**. Good close to a.
+- **Concave up ⇒ tangent below ⇒ underestimate**; concave down ⇒ over.
+- Pick an easy a.
+- Same as the tangent line.
+- The tangent line stays close to the curve near the point. If the curve bends upward, the line lies below it and the estimate is too small; if it bends downward, the estimate is too large.
+> Estimate √4.1 from a = 4 => 2 + 0.1/4 = **2.025**, slightly too high
+~ linearization = using the tangent line in place of the curve
+~ underestimate = a value below the true one
+?n f(3) = 10, f'(3) = 4. Estimate f(3.2). | 10.8 |  | 0 :: 10 + 4 × 0.2 = 10.8
+?n Estimate √9.3 with the tangent at 9. | 3.05 |  | 0 :: 3 + 0.3 ÷ 6 = 3.05
+! f'' > 0 near a. The tangent line estimate is | too low | too high | exact | unknown :: Curve above.
+!n Estimate ln(1.05) from a = 1. | 0.05 |  | 0 :: 0 + 1 × 0.05 = 0.05
+! Linear approximation is worse when | x is far from a or the curve bends sharply | a = 0 | f' = 1 | f is a line :: Error.
+#
+^ I can use L'Hospital's rule.
+- For **0/0 or ∞/∞**: lim f/g = lim **f'/g'**. **Show both limits** separately first.
+- Not the quotient rule. May repeat.
+- (BC) Other forms: 0·∞, 1^{∞}: rewrite.
+- Do not use when the form is not indeterminate.
+- Show separately that the top and bottom both go to 0 or both to infinity before using it. Differentiate the top and bottom on their own, not as a quotient. Repeat if the form is still undetermined.
+> (e^{x} − 1)/sin x at 0 => 1/1 = **1**
+~ L'Hospital's rule = compare derivatives when both parts go to 0 or ∞
+~ indeterminate = not settled by the form alone
+?n Find the limit of (e^{2x} − 1)/x as x → 0. | 2 |  | 0 :: 2 × 1 = 2
+?n Find the limit of (x² − 1)/(ln x) as x → 1. | 2 |  | 0 :: 2 × 1 ÷ 1 = 2
+!n Find the limit of (1 − cos x)/x² as x → 0. | 0.5 |  | 0 :: 1 ÷ 2 = 0.5
+! x/cos x as x → 0 is | 0, with no L'Hospital | undefined | −∞ | 1 :: 0/1.
+! ln x/x as x → ∞ is | 0 | 1 | ∞ | e :: (1/x)/1.
+@ap AP Calculus AB and BC > Unit 5, Analytical applications of derivatives | Use f' and f'' to explain everything about a graph.
+#
+^ I can use the mean value and extreme value theorems.
+. Somewhere between two points the tangent runs parallel to the line joining them. | {"params":{"kind":1,"a":1,"h":0,"k":-2,"x":1},"layers":{"tangent":true}}
+- **MVT**: continuous on [a, b], differentiable on (a, b) ⇒ some c with **f'(c) = (f(b) − f(a))/(b − a)**. State both conditions.
+- **Rolle**: equal ends ⇒ f'(c) = 0.
+- **EVT**: continuous on a closed interval ⇒ has a max and a min.
+- **Critical number**: f' = 0 or undefined.
+- State the conditions each time: continuous on the closed interval, and for the mean value theorem also differentiable inside. The theorem promises some point where the instantaneous rate equals the average rate, but not where it is.
+> x² on [1, 5] => slope 6: **c = 3**
+~ mean value theorem = some instant matches the average rate
+~ critical number = where f' is 0 or does not exist, in the domain
+?n f(x) = x³ on [0, 3]. MVT gives c² = 3. What slope does f have there? | 9 |  | 0 :: 27 ÷ 3 = 9
+? A car covers 150 miles in 2 hours. By the MVT at some time its speed was exactly | 75 mph | 60 mph | 150 mph | 0 :: Average.
+! MVT fails for |x| on [−1, 1] since it is | not differentiable at 0 | not continuous | too steep | even :: Corner.
+! EVT may fail on (0, 1) because the interval | is not closed | is short | contains 0 | is bounded :: Ends missing.
+!n What is the positive critical number of x³ − 12x? | 2 |  | 0 :: 12 ÷ 3 ÷ 2 = 2
+#
+^ I can find where a function rises, falls and peaks.
+. Watch the tangent's slope change sign at the turning point. | {"params":{"kind":1,"a":-1,"h":1,"k":3,"x":0},"layers":{"tangent":true}}
+- **f' > 0** increasing; **f' < 0** decreasing.
+- **First derivative test**: + to − local max; − to + local min; no change: neither.
+- **Absolute** on [a, b]: compare critical points **and endpoints** (candidates test).
+- Justify with f' in words, not just a sign chart.
+- Make a sign chart for the first derivative and justify in words: *f has a maximum at 2 because f′ changes from positive to negative there*. For the greatest value on a closed interval, also test the endpoints.
+> f' = (x − 2)(x + 1) => max at **−1**, min at **2**
+~ local maximum = highest nearby
+~ candidates test = compare values at critical points and ends
+? f'(x) = x²(x − 5). At x = 0 f has | neither a max nor a min | a max | a min | a hole :: No sign change.
+?n f(x) = x³ − 3x on [0, 3]. What is the absolute maximum? | 18 |  | 0 :: 27 − 9 = 18
+!n f(x) = x² − 8x + 20. What is the absolute minimum value? | 4 |  | 0 :: 16 − 32 + 20 = 4
+! A correct reason that f has a local minimum at 4 is | f' changes from negative to positive at 4 | f'(4) = 0 | the graph dips | f(4) is small :: Sign change.
+! f' > 0 on (1, 3) means there f is | increasing | positive | concave up | above f' :: Direction.
+#
+^ I can use concavity.
+. Change a from positive to negative: the bend flips. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":0},"layers":{"tangent":true}}
+- **f'' > 0** concave up (f' increasing); **f'' < 0** down. **Inflection**: f'' **changes sign**.
+- **Second derivative test**: f' = 0 and f'' > 0 ⇒ min; < 0 ⇒ max; = 0 ⇒ no news.
+- One critical point that is a local extreme on an interval ⇒ absolute.
+- x⁴: f''(0) = 0 yet no inflection.
+- The second derivative tells which way the curve bends. A point of inflection needs a change of sign, not just a zero. If the slope is zero and the curve bends up, that point is a minimum.
+> x³ − 6x² => f'' = 6x − 12: inflection **x = 2**
+~ point of inflection = where concavity changes
+~ second derivative test = the bend at a flat point tells max or min
+?n What is the x-coordinate of the inflection point of x³ − 9x² + 5? | 3 |  | 0 :: 18 ÷ 6 = 3
+? f'(2) = 0 and f''(2) = −4. At 2 f has | a local maximum | a local minimum | an inflection | nothing known :: Concave down.
+! f' is increasing on (0, 5) so f there is | concave up | increasing | positive | concave down :: f'' > 0.
+! f''(c) = 0 guarantees | nothing by itself | an inflection | a max | a min :: Need sign change.
+! Growth of a rumor is fastest where the total curve has | an inflection point | a maximum | a zero | an asymptote :: f' max.
+#
+^ I can sketch f from f'.
+. Read the slope at each x: that is the height of the derivative's graph. | {"params":{"kind":1,"a":0.5,"h":0,"k":-2,"x":-2},"layers":{"tangent":true}}
+- f' **zero crossing** ⇒ f extreme. f' **max or min** ⇒ f **inflection**. f' above axis ⇒ f rising.
+- Area under f' = change in f.
+- Three graphs: f, f', f''. Corner of f ⇒ jump in f'.
+- Read the label on the graph first!
+- On a graph of f′, height gives the slope of f, and the slope of f′ gives the bending of f. Look for where f′ crosses the axis, not for its own high points, to find the peaks of f.
+> f' peaks at 3 => f has an **inflection** at 3
+~ sign chart = a number line showing where f' is + or −
+~ antiderivative graph = f drawn from f'
+? The graph of f' touches the axis at 4 but stays above it. f at 4 has | a flat spot but no extreme | a max | a min | a corner :: No sign change.
+? The graph of f' crosses from below to above at x = 1. f has at 1 | a minimum | a maximum | an inflection | a zero :: − to +.
+! f' is decreasing and positive. f is | rising, concave down | falling, concave up | rising, concave up | falling, concave down :: Slows.
+! f' is a horizontal line at 3. f is | a line with slope 3 | constant 3 | a parabola | 0 :: Constant slope.
+! The most common error on *graph of f'* questions is | reading it as f | reading units | using area | drawing :: Label.
+#
+^ I can optimize.
+. The best choice sits where the tangent is flat. Find it. | {"params":{"kind":1,"a":-1,"h":2,"k":4,"x":0},"layers":{"tangent":true}}
+- **Write the quantity; use the constraint to get one variable; domain; f' = 0; justify** absolute; answer the question asked.
+- Justify: candidates, or only critical number + sign.
+- Distance: minimize the square.
+- Name the quantity to be largest or smallest, write it with one variable by using the given limit, find where the derivative is zero, and prove that it is the best value. Then answer the question that was asked.
+> Fence 40 m, 3 sides against a wall => A = x(40 − 2x): **x = 10, A = 200**
+~ constraint = the condition that links the variables
+~ objective = the quantity to make largest or smallest
+?n Two positive numbers add to 30. What is their largest product? | 225 |  | 0 :: 15 × 15 = 225
+?n Box with square base and no top uses 108 cm². With base x, V = 27x − x³/4. What x is best? | 6 | cm | 0 :: 108 ÷ 3 ÷ 6 = 6
+!n Profit is P = −2x² + 80x − 300. What x is best? | 20 |  | 0 :: 80 ÷ 4 = 20
+! On a closed interval you must also test | endpoints | inflection points | zeros of f | asymptotes :: Candidates.
+!n What is the least value of x + 16/x for x > 0? | 8 |  | 0 :: 4 + 16 ÷ 4 = 8
+@ap AP Calculus AB and BC > Unit 6, Integration and accumulation | Add up tiny pieces, and discover it undoes derivatives.
+#
+^ I can use Riemann sums.
+. Shade the area under the curve between 0 and x. | {"params":{"kind":1,"a":0.5,"h":0,"k":1,"x":2},"layers":{"area":true}}
+- **Left, right, midpoint, trapezoid**; unequal widths allowed.
+- Increasing: **left under, right over**. **Concave up: trapezoid over**, midpoint under.
+- **Definite integral** = limit: Σf(x_k)Δx → ∫.
+- Δx = (b − a)/n; x_k = a + kΔx.
+- Each rectangle's height comes from the function and its width from the step, which may not be equal in a table. For a rising function, left sums are too small and right sums too large.
+> f: 3, 5, 9 at x = 0, 2, 6; trapezoid => 2·4 + 4·7 = **36**
+~ Riemann sum = area by rectangles
+~ trapezoidal sum = area by slanted-top strips
+?n f(0) = 2, f(3) = 4, f(5) = 7. What is the left Riemann sum with these intervals? | 14 |  | 0 :: 3 × 2 + 2 × 4 = 14
+?n Same data: f(0) = 2, f(3) = 4, f(5) = 7. What is the trapezoidal sum? | 20 |  | 0 :: 3 × (2 + 4) ÷ 2 + 2 × (4 + 7) ÷ 2 = 20
+! For a decreasing function the left sum is | an overestimate | an underestimate | exact | negative :: Tall side.
+! Σ (2 + 3k/n)² · (3/n), n → ∞, is the integral of x² from | 2 to 5 | 0 to 3 | 2 to 3 | 3 to 5 :: Start 2, width 3.
+! Trapezoids on a concave down curve give | an underestimate | an overestimate | exact area | zero :: Chords below.
+#
+^ I can use the fundamental theorem.
+. As x moves right, area piles up at a rate equal to the height. | {"params":{"kind":1,"a":0.4,"h":0,"k":1,"x":1},"layers":{"area":true}}
+- **d/dx ∫_{a}^{x} f(t) dt = f(x)**; with g(x) on top: **f(g(x))g'(x)**.
+- **∫_{a}^{b} f = F(b) − F(a)**.
+- **f(b) = f(a) + ∫_{a}^{b} f'**: start plus change.
+- g(x) = ∫f: g' = f, g'' = f'.
+- Integration and differentiation undo each other. The integral of a rate gives the net change, so a final amount equals the starting amount plus that integral. This idea answers a great many exam questions.
+> d/dx ∫₀^{x²} sin t dt => **2x sin x²**
+~ accumulation function = area so far, as a function of the end point
+~ net change = the integral of a rate
+?n ∫ of (3x² + 2) from 0 to 2 is | 12 |  | 0 :: 8 + 4 = 12
+?n f(1) = 6 and the integral of f' from 1 to 4 is −2. What is f(4)? | 4 |  | 0 :: 6 − 2 = 4
+! g(x) = ∫₀^{x} f(t) dt has a local max where f | changes from + to − | is largest | is 0 only | changes from − to + :: g' = f.
+!n h(x) = ∫₁^{x} (t² + 1) dt. What is h'(3)? | 10 |  | 0 :: 9 + 1 = 10
+! d/dx ∫ from x to 5 of f(t) dt is | −f(x) | f(x) | f(5) − f(x) | f(5) :: Flip.
+#
+^ I can use properties of integrals.
+. Area under the axis counts as negative. | {"params":{"kind":1,"a":1,"h":0,"k":-2,"x":2},"layers":{"area":true}}
+- Reverse limits: sign flips. **Split** at a point. Constants out; add functions.
+- Geometry: triangles, semicircles. Below axis negative.
+- **Even** ∫_{−a}^{a} = 2∫₀^{a}; **odd** 0.
+- Reversing the limits changes the sign, and you may split an interval at any point. Area below the axis counts as negative in an integral, so use geometry carefully when you are given only a graph.
+> ∫₀⁵ f = 8, ∫₃⁵ f = 2 => ∫₀³ f = **6**
+~ definite integral = signed area, a number
+~ indefinite integral = all antiderivatives, with + C
+?n The integral of f from 1 to 6 is 9 and from 1 to 4 is 5. What is it from 4 to 6? | 4 |  | 0 :: 9 − 5 = 4
+?n If ∫₀² f = 3, what is ∫₀² (2f + 5) dx? | 16 |  | 0 :: 2 × 3 + 5 × 2 = 16
+! The integral of x³ from −2 to 2 is | 0 | 8 | 4 | 16 :: Odd.
+! The integral of √(9 − x²) from −3 to 3 is | 9π/2 | 9π | 3π | 6π :: Half circle.
+!n A graph has area 7 above the axis and 3 below. What is the integral? | 4 |  | 0 :: 7 − 3 = 4
+#
+^ I can integrate by substitution.
+. The area stays the same when we stretch x and shrink the height to match. | {"params":{"kind":3,"a":0.5,"k":0,"x":1},"layers":{"area":true}}
+- u = inside; du = u' dx; **change limits** for definite.
+- **∫1/x = ln|x|**; ∫e^{kx} = e^{kx}/k; ∫sec² = tan; ∫1/(1 + x²) = arctan; ∫1/√(1 − x²) = arcsin.
+- Long division, complete the square.
+- ∫tan x = −ln|cos x|.
+- Choose u to be the inside function whose derivative also appears. In a definite integral, change the limits to u values so that you never need to go back to x. Do not forget the constant in an indefinite one.
+> ∫₀² x e^{x²} dx => ½(e⁴ − **1**)
+~ u-substitution = undoing the chain rule
+~ antiderivative = a function whose derivative is the given one
+?n Integrate 2x(x² + 1)² from 0 to 1, to 3 decimals. | 2.333 |  | 0.001 :: (8 − 1) ÷ 3 = 2.333
+? ∫cos(4x) dx is | (1/4) sin 4x + C | 4 sin 4x + C | sin 4x + C | −(1/4) sin 4x + C :: Divide by 4.
+! ∫ x/(x² + 3) dx is | (1/2) ln(x² + 3) + C | ln(x² + 3) + C | arctan x + C | 1/(x² + 3) + C :: du = 2x dx.
+! With u = 3x + 1, the limits x = 0 to 2 become | 1 to 7 | 0 to 2 | 0 to 6 | 1 to 6 :: Plug in.
+! ∫ 1/(x² + 9) dx is | (1/3) arctan(x/3) + C | arctan(x/3) + C | (1/9) arctan x + C | ln(x² + 9) + C :: a = 3.
+#
+^ I can use BC methods: parts, partial fractions and improper integrals.
+. The curve falls forever, yet the total area under it can be finite. | {"params":{"kind":3,"a":2,"k":0,"x":-3},"layers":{"area":true}}
+- **Parts**: ∫u dv = uv − ∫v du; choose u by LIATE; tabular.
+- **Partial fractions**: A/(x − a) + B/(x − b), cover-up.
+- **Improper**: replace ∞ or a blow-up with a **limit**. **∫₁^{∞} 1/x^{p}** converges iff p > 1.
+- Write *lim* on the exam.
+- Use parts when two different kinds of function are multiplied, choosing u to be the one that gets simpler. For an improper integral, write a limit in place of infinity; it converges only if that limit is a finite number.
+> ∫x e^{x} => **xe^{x} − e^{x} + C**
+~ integration by parts = undoing the product rule
+~ converge = approach a finite number
+?n The integral of 1/x² from 1 to ∞ is | 1 |  | 0 :: 1 − 0 = 1
+?n The integral of e^{−2x} from 0 to ∞ is | 0.5 |  | 0 :: 1 ÷ 2 = 0.5
+! 1/((x − 1)(x + 2)) = A/(x − 1) + B/(x + 2) with A = | 1/3 | −1/3 | 1 | 3 :: At x = 1.
+! ∫ x cos x dx is | x sin x + cos x + C | x sin x − cos x + C | −x sin x + C | sin x + C :: Parts.
+! ∫₁^{∞} 1/√x dx | diverges | is 2 | is 1 | is 1/2 :: p = 1/2.
+@ap AP Calculus AB and BC > Unit 7, Differential equations | Equations about rates, and the functions that obey them.
+#
+^ I can model with and verify differential equations.
+- *Rate proportional to amount*: **dy/dt = ky**. Proportional to the product: kxy; to the difference: k(T − A).
+- **Verify**: differentiate and substitute.
+- General (C) vs. particular (initial condition).
+- d²y/dx² from the equation.
+- Turn the sentence into symbols: *the rate of change is proportional to the amount* means dy/dt = ky. To verify a solution, differentiate it and show that both sides of the equation match.
+> Check that y = x² + 3 solves dy/dx = 2x with y(0) = 3 => y' = **2x** and y(0) = 0 + 3 = 3
+~ differential equation = an equation with a derivative in it
+~ particular solution = the one that fits a given point
+? *N grows at a rate proportional to the square root of N* is | dN/dt = k√N | N = k√t | dN/dt = √(kt) | dN/dt = kN² :: Translate.
+?n y = e^{kx} solves y' = 5y. What is k? | 5 |  | 0 :: 5 × 1 = 5
+! Which solves y'' = −y? | sin x | e^{x} | x² | ln x :: Twice gives minus.
+! dy/dx = x + y. At (1, 2) the slope is | 3 | 2 | 1 | 1/2 :: Plug in.
+! For dy/dx = x + y, d²y/dx² equals | 1 + x + y | 1 | x + y | 2 :: 1 + y'.
+#
+^ I can use slope fields.
+- Small lines with slope f(x, y). **Follow** them through the initial point.
+- Same slopes across rows ⇒ depends on **y only**; down columns ⇒ **x only**.
+- Zero slopes: where f = 0; equilibrium lines.
+- Sketch both ways; don't cross.
+- Each small line shows the slope a solution would have at that point. If slopes in a column are the same, the equation depends only on x; if slopes in a row are the same, it depends only on y.
+> dy/dx = x/y => at (1, 1) slope **1**; vertical where y = 0
+~ slope field = a picture of dy/dx at many points
+~ solution curve = a path that follows the slopes
+? In a field, all segments along each horizontal row are parallel. The equation could be | dy/dx = y | dy/dx = x | dy/dx = x + y | dy/dx = xy :: y only.
+? For dy/dx = x − y, segments are flat along | y = x | y = −x | x = 0 | y = 0 :: x − y = 0.
+! Slopes are positive when y > 0 and negative when y < 0, whatever x is. Choose | dy/dx = y | dy/dx = x | dy/dx = −y | dy/dx = x² :: Sign of y.
+! dy/dx = −x/y has solution curves that are | circles | lines | parabolas | exponentials :: x² + y² = C.
+!n At (2, −1), what slope does dy/dx = xy + 5 have? | 3 |  | 0 :: 2 × (0 − 1) + 5 = 3
+#
+^ I can separate variables.
+- **Separate** y with dy, x with dx; **integrate** both; **+ C at once**; use the point; solve for y.
+- ln|y| → y = Ae^{…}; choose the sign by the initial point.
+- No separation ⇒ no points on the exam.
+- Put all the y terms with dy and all the x terms with dx, integrate, add the constant at once, then use the starting condition. Without separating the variables you earn no points, so always show that step.
+> dy/dx = 2xy, y(0) = 3 => **y = 3e^{x²}**
+~ separable = able to put all y on one side, all x on the other
+~ constant of integration = the C fixed by an initial value
+?n dy/dx = x/y, y(0) = 3. What is y at x = 4? | 5 |  | 0 :: 25 ÷ 5 = 5 (y² = x² + 9 = 25)
+? dy/dx = y², y(0) = 1 has solution | 1/(1 − x) | e^{x} | x + 1 | 1/(1 + x) :: −1/y = x − 1.
+! Which can't be separated? | dy/dx = x + y | dy/dx = xy | dy/dx = x/y | dy/dx = e^{x + y} :: Sum.
+!n dy/dx = 3x², y(1) = 4. What is y(2)? | 11 |  | 0 :: 8 + 3 = 11
+! Adding + C only at the very end usually | gives a wrong answer | is fine | is required | saves points :: Inside ln.
+#
+^ I can use exponential models.
+- **dy/dt = ky ⇒ y = y₀e^{kt}**. Doubling ln 2/k; half-life ln 2/|k|.
+- **Cooling**: dT/dt = k(T − A) ⇒ T = A + (T₀ − A)e^{kt}.
+- Find k from a second data point.
+- Units of k: 1/time.
+- The solution of dy/dt = ky is always y = Ce^{kt}, so you may write it straight away. If the rate depends on a difference, as in cooling, let the difference be the new variable.
+> 100 → 300 in 5 h => k = **(ln 3)/5**
+~ proportional growth = the rate is a constant times the amount
+~ half-life = time to fall to half
+?n A sample with a half-life of 8 days starts at 400 g. How much after 24 days? | 50 | g | 0 :: 400 ÷ 2 ÷ 2 ÷ 2 = 50
+? y doubles every 10 years. k is | (ln 2)/10 | 2/10 | 10 ln 2 | ln 20 :: ln 2/k = 10.
+! Coffee at 90° in a 20° room follows T = | 20 + 70e^{kt} | 90e^{kt} | 20 + 90e^{kt} | 90 − 20e^{kt} :: Difference decays.
+!n y' = 0.5y and y = 40 now. How fast is y growing now? | 20 |  | 0 :: 0.5 × 40 = 20
+! In that cooling model the temperature after a long time is | 20° | 0° | 70° | 90° :: Room.
+#
+^ I can use BC Euler's method and logistic growth.
+- **Euler**: y_new = y + f(x, y)·h; repeat. Concave up ⇒ under.
+- **Logistic** dP/dt = kP(1 − P/L): limit **L**; fastest at **P = L/2**; inflection there.
+- Also written dP/dt = (k/L)P(L − P).
+- P = L/(1 + Ce^{−kt}).
+- In Euler's method each new y is the old y plus slope times step, with the slope found at the old point. A logistic population grows fastest at half its limit and levels off at the limit.
+> dy/dx = x + y, (0, 1), h = 0.5 => 1.5, then 1.5 + 0.5·2 = **2.5**
+~ Euler's method = small steps along tangent lines
+~ carrying capacity = the level logistic growth nears
+?n dy/dx = 2y, y(0) = 1, one Euler step h = 0.1. What is y(0.1)? | 1.2 |  | 0 :: 1 + 2 × 0.1 = 1.2
+?n dP/dt = 0.4P(1 − P/500). At what P is growth fastest? | 250 |  | 0 :: 500 ÷ 2 = 250
+!n dP/dt = 0.002P(300 − P). What does P approach? | 300 |  | 0 :: 300 − 0 = 300
+! For a concave down solution, Euler's method gives | overestimates | underestimates | exact values | zeros :: Tangents above.
+! Starting above the carrying capacity, P | falls toward L | rises | stays | goes to 0 :: dP/dt < 0.
+@ap AP Calculus AB and BC > Unit 8, Applications of integration | Averages, totals, areas and volumes.
+#
+^ I can find average value.
+- **f_avg = (1/(b − a))∫_{a}^{b} f**. Rectangle with the same area.
+- **MVT for integrals**: continuous f equals its average somewhere.
+- Different from average rate of change of f: that is (f(b) − f(a))/(b − a).
+- Average of f' = average rate of f.
+- The average value of a function is its integral divided by the length of the interval. Do not confuse it with the average rate of change, which uses only the two end values.
+> x² on [0, 3] => 9/3 = **3**
+~ average value = integral divided by length
+~ mean value theorem for integrals = a continuous f reaches its average
+?n What is the average value of 2x + 1 on [0, 4]? | 5 |  | 0 :: (16 + 4) ÷ 4 = 5
+?n f has average value 6 on [2, 7]. What is its integral there? | 30 |  | 0 :: 6 × 5 = 30
+! Average velocity from position s on [a, b] is | (s(b) − s(a))/(b − a) | the integral of s over b − a | s'(a) | s(b)/b :: Same as mean of v.
+!n The integral of T from 0 to 12 h is 840. What is the average temperature? | 70 | ° | 0 :: 840 ÷ 12 = 70
+! The average value of sin x on [0, 2π] is | 0 | 1 | 1/2 | 2/π :: Cancels.
+#
+^ I can use motion and accumulation.
+- **Displacement** ∫v; **distance** ∫|v|. s(b) = s(a) + ∫v.
+- **Rate in − rate out**: amount = start + ∫(in − out). Max where in = out: check candidates.
+- Interpret ∫ with units and interval.
+- Use the calculator; show the setup.
+- Integrate velocity for displacement and speed for total distance. In rate-in, rate-out problems, the amount is greatest where the two rates are equal or at an endpoint, so compare the amounts at those times.
+> Enter 5 + t, leave 8 people/min => fewest at **t = 3**
+~ accumulation = start plus the integral of the rate
+~ total distance = the integral of speed
+?n v = 2t − 4 from t = 0 to 5, starting at s = 1. Where does it end? | 6 |  | 0 :: 1 + 25 − 20 = 6
+?n For v = 2t − 4 on [0, 5], what total distance is traveled? | 13 |  | 0 :: 4 + 9 = 13
+! ∫₀⁶ R(t) dt with R in liters per minute is | liters added in the first 6 minutes | the rate at 6 | average rate | liters per minute :: Total.
+!n A tank has 50 L; water enters 8 L/min and leaves 5 L/min. How much after 10 min? | 80 | L | 0 :: 50 + (8 − 5) × 10 = 80
+! When inflow is greater than outflow the amount is | increasing | decreasing | at a maximum | constant :: Positive rate.
+#
+^ I can find area between curves.
+- **∫(top − bottom) dx** or **∫(right − left) dy**. Find intersections; **split** if they cross.
+- Choose the variable that avoids splitting.
+- Subtract the lower curve from the upper, and split the integral where they cross. If the region is easier to describe from left to right, integrate with respect to y and subtract the left curve from the right.
+> y = 4 − x², y = 0 => 2(8 − 8/3) = **32/3**
+~ top minus bottom = the height of a thin vertical strip
+~ intersection = where the curves are equal
+?n What is the area between y = 6x and y = 3x² from x = 0 to 2? | 4 |  | 0 :: 12 − 8 = 4
+? Region bounded by x = y² and x = 4 is easiest with | dy | dx only | polar | shells required :: Right − left.
+!n In that region y runs from −2 to what? | 2 |  | 0 :: 4 ÷ 2 = 2
+!n What is the area between y = x + 2 and y = x² (from −1 to 2)? | 4.5 |  | 0 :: 27 ÷ 6 = 4.5
+! If two curves cross at c inside [a, b], the area needs | two integrals or an absolute value | one integral of f − g | no integral | f + g :: Signs.
+#
+^ I can find volumes with cross sections.
+- **V = ∫A(x) dx**; s = top − bottom.
+- Square s²; semicircle **πs²/8**; equilateral triangle **√3 s²/4**; rectangle with height h·s.
+- Perpendicular to x-axis ⇒ dx; to y-axis ⇒ dy.
+- No π for squares!
+- The volume is the integral of the area of one slice. Find the side of the slice first, usually the distance between the curves, then use the area formula for the shape that is named.
+> Base y = √x, 0–4, squares => ∫x dx = **8**
+~ cross section = the shape of a slice
+~ base region = the flat area the solid stands on
+?n Base between y = x and the x-axis, 0 to 3, square slices. What is the volume? | 9 |  | 0 :: 27 ÷ 3 = 9
+? Semicircle slices with diameter s have area | πs²/8 | πs²/4 | πs² | πs²/2 :: r = s/2.
+!n Slices are rectangles of base s = 2x and height 5, x from 0 to 3. What is the volume? | 45 |  | 0 :: 5 × 9 = 45
+! Slices perpendicular to the y-axis need | functions of y and dy | dx | π always | polar :: Direction.
+! The base is the region between two curves f ≥ g. Side s is | f − g | f | f + g | f·g :: Width.
+#
+^ I can use discs and washers.
+- **Disc** π∫R²; **washer** π∫(R² − r²): square each, **then** subtract.
+- About y = k: R = distance to k.
+- About a vertical line: use dy.
+- Shells are not required on the exam but allowed.
+- Use discs when the region touches the axis and washers when there is a gap. Measure each radius from the axis of rotation, and square each radius separately before you subtract.
+> y = √x, 0–4, x-axis => π∫x = **8π**
+~ washer = a disc with a hole
+~ axis of rotation = the line the region spins about
+?n y = 3 from x = 0 to 2 is spun about the x-axis. The volume is what times π? | 18 | π | 0 :: 9 × 2 = 18
+?n The region between y = 4 and y = 2, x from 0 to 5, is spun about the x-axis. Volume is what times π? | 60 | π | 0 :: (16 − 4) × 5 = 60
+! Spinning the region under y = x² about y = −1 gives outer radius | x² + 1 | x² − 1 | x² | 1 − x² :: Distance.
+! (R − r)² instead of R² − r² is | a common error | right | the disc formula | shell method :: Square first.
+! Spinning about the line y = 6 a region below it between f (top) and g: outer radius is | 6 − g | 6 − f | f − 6 | g :: Farther curve.
+#
+^ I can find BC arc length.
+- **L = ∫√(1 + (f'(x))²) dx**.
+- Set up exactly; often calculator only.
+- Comes from Pythagoras on tiny pieces.
+- f must be smooth.
+- The formula comes from adding tiny slanted pieces with the Pythagorean theorem. Most of these integrals cannot be done by hand, so set one up exactly and use a calculator for the value.
+> y = 2x^{3/2}/3, 0–3 => ∫√(1 + x) = **14/3**
+~ arc length = distance along a curve
+~ smooth = with a continuous derivative
+?n What is the length of y = (3/4)x from x = 0 to 8? | 10 |  | 0 :: 8 × 1.25 = 10
+? The length of y = x³ on [0, 1] is the integral of | √(1 + 9x⁴) | √(1 + 3x²) | √(1 + x⁶) | 1 + 9x⁴ :: f' = 3x².
+! ∫₀² √(1 + 4x²) dx is the length of | y = x² | y = 2x | y = 4x² | y = x³ :: f' = 2x.
+!n f'(x) = √(x² + 2x), so 1 + f'² = (x + 1)². What is the length from 0 to 2? | 4 |  | 0 :: 2 + 2 = 4
+! Arc length between two points is always at least | the straight-line distance | the area | the height | π :: Shortest path.
+@ap AP Calculus AB and BC > Unit 9, BC parametric, polar and vector functions | Curves traced over time or by angle.
+#
+^ I can differentiate parametric curves.
+- **dy/dx = (dy/dt)/(dx/dt)**. **d²y/dx² = (d/dt(dy/dx))/(dx/dt)**.
+- Horizontal: dy/dt = 0, dx/dt ≠ 0. Vertical: the reverse.
+- Tangent line at t₀.
+- Don't divide y'' by x''.
+- Slope is dy/dt divided by dx/dt. The curve has a horizontal tangent where only the top is zero, and a vertical one where only the bottom is. For the second derivative, divide by dx/dt again.
+> x = t², y = t³ => dy/dx = **3t/2**, y'' = **3/(4t)**
+~ parametric curve = x and y each given by t
+~ second derivative = derivative of the slope in t, over dx/dt
+?n x = 3t + 1, y = t² + t. What is dy/dx at t = 4? | 3 |  | 0 :: (2 × 4 + 1) ÷ 3 = 3
+?n x = t², y = 4t. At which t is dy/dx = 1? | 2 |  | 0 :: 4 ÷ 2 = 2
+! x = t² − 4t, y = t³. A vertical tangent occurs at t = | 2 | 0 | 4 | 3 :: 2t − 4 = 0.
+!n x = 2t, y = t³. What is d²y/dx² at t = 2? | 3 |  | 0 :: 3 × 2 ÷ 2 = 3
+! Dividing d²y/dt² by d²x/dt² to get the second derivative is | wrong | right | right if t > 0 | the definition :: Common error.
+#
+^ I can find arc length and speed.
+- **L = ∫√((dx/dt)² + (dy/dt)²) dt** = ∫ speed.
+- Speed at t₀ = √(x'² + y'²).
+- Total distance along a path = L.
+- Usually set up, then calculator.
+- Speed is the length of the velocity vector, and distance traveled is the integral of speed. Do not mistake this for displacement, which compares only the first and last positions.
+> x = 3 cos t, y = 3 sin t, 0–2π => **6π**
+~ speed = the size of the velocity vector
+~ path length = the integral of speed
+?n x' = 6 and y' = 8 at a moment. What is the speed? | 10 |  | 0 :: 100 ÷ 10 = 10
+?n x = 3t, y = 4t from t = 0 to 5. How long is the path? | 25 |  | 0 :: 5 × 5 = 25
+! The length of x = t², y = t³ on [0, 1] is ∫ of | √(4t² + 9t⁴) | √(t⁴ + t⁶) | 2t + 3t² | √(1 + 9t²/4) :: Derivatives squared.
+! Going twice around a circle makes the integral of speed | twice the circumference | the circumference | 0 | the area :: Distance.
+!n Speed is constant at 7 for 3 seconds. How far along the path? | 21 |  | 0 :: 7 × 3 = 21
+#
+^ I can use vector-valued motion.
+- r = ⟨x, y⟩, **v = r'**, **a = v'**. Integrate parts, using initial values.
+- **Position** at b = start + ∫v. Displacement vs. distance.
+- At rest: both parts 0.
+- Slope of path y'/x'.
+- Differentiate and integrate each component on its own, and find a separate constant for each. Position at a later time is the starting position plus the integral of velocity, done for x and y separately.
+> v = ⟨2t, 3⟩, r(0) = ⟨1, 0⟩ => r(2) = **⟨5, 6⟩**
+~ velocity vector = ⟨x', y'⟩
+~ acceleration vector = the derivative of velocity
+?n x'(t) = 6t and x(1) = 5. What is x(2)? | 14 |  | 0 :: 5 + 3 × 4 − 3 = 14
+? A particle is at rest when | both x' and y' are 0 | x' = 0 | y' = 0 | x = y :: Speed 0.
+! r = ⟨t³, sin t⟩ has acceleration | ⟨6t, −sin t⟩ | ⟨3t², cos t⟩ | ⟨6t, sin t⟩ | ⟨t⁴/4, −cos t⟩ :: Twice.
+!n v(2) = ⟨−5, 12⟩. What is the speed? | 13 |  | 0 :: 169 ÷ 13 = 13
+! It moves left when | x' < 0 | y' < 0 | x < 0 | a < 0 :: Sign of x'.
+#
+^ I can differentiate polar curves.
+- x = r cos θ, y = r sin θ: **dy/dx = (r' sin θ + r cos θ)/(r' cos θ − r sin θ)**.
+- dr/dθ > 0 with r > 0: moving **away** from the pole.
+- dx/dθ, dy/dθ tell left/right, up/down.
+- Farthest: r' = 0.
+- Turn the curve into parametric form with x = r cos θ and y = r sin θ, then divide dy/dθ by dx/dθ. The derivative of r tells only whether the point moves nearer to or farther from the pole.
+> r = 2, θ = π/4 => slope **−1**
+~ pole = the origin of polar coordinates
+~ dr/dθ = how fast distance changes with angle
+? r = 3 and dr/dθ = −1 at some θ. The curve there is | getting closer to the pole | moving away | at the pole | a circle :: r falls.
+?n r = 4 sin θ. What is the largest r? | 4 |  | 0 :: 4 × 1 = 4
+! At θ = 0 with r = 2 and r' = 5, dy/dx equals | 2/5 | 5/2 | 0 | undefined :: r/r'.
+! For r = 1 + sin θ, dr/dθ at θ = 0 is | 1 | 0 | −1 | 2 :: cos 0.
+! dy/dθ = 0 and dx/dθ ≠ 0 means the tangent is | horizontal | vertical | through the pole | undefined :: Slope 0.
+#
+^ I can find polar area.
+- **A = ½∫r² dθ**. Limits from r = 0 or intersections.
+- **Between**: ½∫(R² − r²). Use symmetry.
+- Common part: split where the smaller changes.
+- The area is one half of the integral of r². For a region between two curves, first find the angles where they meet, then subtract the squares, not the radii. Check that the loop is traced only once.
+> r = 2 cos θ, −π/2 to π/2 => **π**
+~ polar sector = a thin wedge with area ½r²dθ
+~ symmetry = compute part and multiply
+?n r = 3 from θ = 0 to 2 radians. What is the area? | 9 |  | 0 :: 0.5 × 9 × 2 = 9
+? One petal of r = sin 3θ runs from θ = 0 to | π/3 | π | 2π | π/6 :: 3θ = π.
+! Area inside r = 4 and outside r = 2 (full turn) is | 12π | 16π | 4π | 2π :: ½(16 − 4)2π.
+! Forgetting the ½ in polar area makes the answer | twice too big | half | right | negative :: Wedge.
+! Where do r = 1 and r = 2 cos θ meet in quadrant I? | θ = π/3 | π/6 | π/4 | π/2 :: cos θ = ½.
+@ap AP Calculus AB and BC > Unit 10, BC infinite series | Adding forever, and turning functions into endless polynomials.
+#
+^ I can use geometric series and the nth term test.
+- Sum = limit of **partial sums** Sₙ. **Geometric** Σar^{n}: |r| < 1 ⇒ **first/(1 − r)**.
+- **nth term test**: aₙ ↛ 0 ⇒ **diverges**. aₙ → 0 proves nothing.
+- aₙ = Sₙ − S_{n−1}.
+- A geometric series converges only when the ratio's size is less than 1. If the terms do not go to zero, the series diverges; but terms going to zero prove nothing, as the harmonic series shows.
+> 3 + 3/2 + 3/4 + … => 3/(1/2) = **6**
+~ partial sum = the total of the first n terms
+~ converge = partial sums approach a number
+?n What is the sum of 10 + 2 + 0.4 + 0.08 + …? | 12.5 |  | 0 :: 10 ÷ (1 − 0.2) = 12.5
+? Σ n/(2n + 1) | diverges since terms → 1/2 | converges to 1/2 | converges to 0 | is geometric :: nth term.
+!n Σ (2/3)ⁿ from n = 1 to ∞ equals | 2 |  | 0 :: (2 ÷ 3) ÷ (1 − 2 ÷ 3) = 2
+! Sₙ = 5 − 1/n. The series sums to | 5 | 0 | 4 | diverges :: Limit of Sₙ.
+! aₙ → 0. Then Σaₙ | may converge or diverge | converges | diverges | is 0 :: 1/n vs. 1/n².
+#
+^ I can use integral, comparison and p-series tests.
+- **p-series** Σ1/n^{p}: converges iff **p > 1**; harmonic diverges.
+- **Integral test**: f positive, continuous, decreasing.
+- **Direct comparison**: below a convergent ⇒ converges; above a divergent ⇒ diverges. **Limit comparison**: aₙ/bₙ → L > 0 same behavior.
+- Name the test and conditions.
+- Compare a messy series with a simple one that behaves alike for large n, usually by keeping only the strongest terms. A p-series converges when p is greater than 1. Name the test and check its conditions.
+> 1/(n² + 5) < 1/n² => **converges**
+~ p-series = the sum of 1/n^{p}
+~ limit comparison = two positive series with terms in a steady ratio
+? Σ 1/√n | diverges, p = 1/2 | converges | alternates | is geometric :: p ≤ 1.
+? Σ (3n)/(n³ + 1) behaves like | Σ 1/n²: converges | Σ 1/n: diverges | Σ 3 | Σ n :: Leading terms.
+! The integral test may be used on f that is positive, continuous and | decreasing | increasing | odd | bounded below by 1 :: Conditions.
+! 1/(n − 0.5) compared with 1/n shows | divergence | convergence | nothing at all | sum = 2 :: Bigger than harmonic.
+! Σ 1/(n ln n) from 2 | diverges by the integral test | converges by p-series | is geometric | converges by nth term :: ln(ln n).
+#
+^ I can use alternating and ratio tests.
+- **Alternating**: |aₙ| decreasing → 0 ⇒ converges. **Error ≤ next term**.
+- **Absolute** convergence: Σ|aₙ|; **conditional**: only with signs.
+- **Ratio**: L < 1 converges absolutely; > 1 diverges; = 1 no news. Best for n!, powers.
+- Rearrangement matters for conditional.
+- Alternating series converge if the terms shrink to zero, and the error is less than the first term left out. Use the ratio test when you see factorials or powers of n; a result of exactly 1 tells you nothing.
+> Σ(−1)ⁿ/n => converges **conditionally**
+~ absolute convergence = converges even with all signs positive
+~ alternating series error = no more than the first term left out
+? Σ 2ⁿ/n! by the ratio test | converges, limit 0 | diverges | limit 1 | limit 2 :: 2/(n + 1).
+?n Σ (−1)^{n+1}/n² is cut after 4 terms. What is the error bound? | 0.04 |  | 0 :: 1 ÷ 25 = 0.04
+! Σ (−1)ⁿ/√n converges | conditionally | absolutely | never | to 0 :: p = 1/2.
+! The ratio test on Σ 1/n² gives | L = 1: inconclusive | convergence | divergence | L = 0 :: Use p.
+! Σ n!/10ⁿ | diverges | converges | alternates | equals 10 :: Ratio → ∞.
+#
+^ I can build Taylor polynomials and bound the error.
+- **P_n = Σ f^{(k)}(c)(x − c)^{k}/k!**. Match derivatives at c.
+- Read f^{(k)}(c) = coefficient × k!.
+- **Lagrange error** ≤ M|x − c|^{n+1}/(n + 1)!, M bounds the next derivative.
+- Each coefficient is a derivative at the center divided by a factorial. The polynomial matches the function best near its center. The Lagrange bound uses the largest size of the next derivative on the interval.
+> f(0) = 1, f' = 2, f'' = −6 => **1 + 2x − 3x²**
+~ Taylor polynomial = the polynomial matching a function's derivatives at a point
+~ Lagrange error bound = the worst possible error of a Taylor polynomial
+?n The x³ coefficient of a Maclaurin polynomial is 5. What is f'''(0)? | 30 |  | 0 :: 5 × 6 = 30
+?n f(2) = 3, f'(2) = 4, f''(2) = 10. What is P₂(3)? | 12 |  | 0 :: 3 + 4 + 10 ÷ 2 = 12
+!n All 4th derivatives are at most 48. Bound the error of P₃ at distance 0.5 from the center. | 0.125 |  | 0 :: 48 × 0.0625 ÷ 24 = 0.125
+! The 2nd-degree Taylor polynomial for cos x at 0 is | 1 − x²/2 | 1 + x²/2 | x − x³/6 | 1 − x² :: Even.
+! The coefficient of (x − 2)⁴ is f⁗(2) divided by | 24 | 4 | 16 | 12 :: 4!.
+#
+^ I can use power series.
+- **Know**: e^{x} = Σxⁿ/n!; sin x = x − x³/3! + …; cos x = 1 − x²/2! + …; **1/(1 − x) = Σxⁿ, |x| < 1**.
+- **Build** by substitution, multiplying, differentiating, integrating term by term: same radius.
+- **Interval**: ratio test, then **test endpoints**.
+- Center c, radius R.
+- Learn the series for eˣ, sin x, cos x and 1/(1 − x), then build others by substituting, multiplying, differentiating or integrating. Use the ratio test for the radius, then test both endpoints separately.
+> Σ(x − 3)ⁿ/(n·2ⁿ) => |x − 3| < 2: **[1, 5)**
+~ radius of convergence = how far from the center a series works
+~ Maclaurin series = a Taylor series centered at 0
+? The series of e^{−x²} starts | 1 − x² + x⁴/2 | 1 + x² | −x² + x⁴ | 1 − 2x :: Substitute.
+?n What is the radius of convergence of Σ xⁿ/5ⁿ? | 5 |  | 0 :: 1 ÷ 0.2 = 5
+! Σ(−1)ⁿx^{2n+1}/(2n + 1)! is | sin x | cos x | e^{x} | arctan x :: Odd, factorial.
+! 1/(1 + x²) integrated term by term gives | arctan x = x − x³/3 + … | ln(1 + x) | tan x | sin x :: |x| ≤ 1.
+! Series centered at 4 converges at 7. It must converge at | 2 | 0 | 8 | −1 :: Radius ≥ 3.
+@ap AP Statistics > Unit 1, One-variable data and collecting data | Describe data well, and gather it so it can be trusted.
+#
+^ I can choose and read graphs.
+- **Categorical**: bar, table. **Quantitative**: dotplot, stemplot, **histogram, boxplot**. Discrete vs. continuous.
+- Describe **SOCS**: shape, outliers, center, spread, **in context**.
+- Skewed right: long right tail.
+- Two-way tables: joint, marginal, conditional.
+- Let the data choose the graph: bars for categories, dotplots and histograms for numbers. When you describe a distribution, always cover shape, center, spread and unusual features, and say what is being measured.
+> Incomes: few very high => **skewed right**
+~ quantitative variable = numbers you can sensibly average
+~ skewed = with one long tail
+? Zip code is a ___ variable. | categorical | quantitative | continuous | normal :: Average makes no sense.
+?n 24 of 60 juniors and 30 of 50 seniors drive. What percent of juniors drive? | 40 | % | 0 :: 24 ÷ 60 × 100 = 40
+! A histogram's shape can change if you alter the | bin width | color | title | mean :: Choices.
+! Which graph hides whether data have two peaks? | Boxplot | Histogram | Dotplot | Stemplot :: Only 5 numbers.
+! A complete description needs shape, center, spread, unusual features and | context | a formula | the sample size only | color :: Name the variable.
+#
+^ I can use summary statistics.
+- **Mean, median; range, IQR, SD**. Mean and SD not resistant.
+- **Outliers**: below Q1 − 1.5·IQR or above Q3 + 1.5·IQR; or beyond 2 SD.
+- Right skew: **mean > median**.
+- Adding a: shifts center only. Multiplying by b: scales both.
+- The mean and standard deviation are pulled by extreme values, while the median and IQR resist them. So report the median and IQR for a skewed distribution, and the mean and standard deviation for a symmetric one.
+> Q1 10, Q3 18 => fences **−2, 30**
+~ IQR = Q3 minus Q1
+~ standard deviation = typical distance from the mean
+?n Q1 = 20 and Q3 = 32. Above what value is an outlier? | 50 |  | 0 :: 32 + 1.5 × 12 = 50
+?n Data have SD 4. Each value is multiplied by 3 and 5 is added. What is the new SD? | 12 |  | 0 :: 4 × 3 = 12
+! Replacing the top salary with one 10 times as large changes the | mean, not the median | median only | both a lot | neither :: Resistant.
+! s = 0 means | all values are equal | the mean is 0 | n = 1 | data are normal :: No spread.
+! For skewed data report | median and IQR | mean and SD | mode and range | mean only :: Resistant.
+#
+^ I can compare distributions.
+- Compare **with words**: *higher, more spread than*. All of shape, center, spread, outliers.
+- **Percentile** = % at or below. **z = (x − mean)/SD**.
+- Side-by-side boxplots, back-to-back stems.
+- A comparison needs comparing words such as *greater than* for center and spread, not two separate lists. A z-score lets you compare values from different groups by counting standard deviations from each mean.
+> 80 (mean 70, SD 5) vs. 85 (75, 10) => z **2 > 1**
+~ z-score = how many SDs above or below the mean
+~ percentile = percent of data at or below a value
+?n x = 65, mean 50, SD 6. What is z? | 2.5 |  | 0 :: (65 − 50) ÷ 6 = 2.5
+? Which sentence compares? | Class A's median, 78, is higher than B's, 71 | A has 78 and B 71 | A is symmetric | Both are classes :: Comparative word.
+!n A score is at z = −1.5 with mean 100 and SD 20. What is it? | 70 |  | 0 :: 100 − 1.5 × 20 = 70
+! A test score at the 90th percentile is | at or above 90% of the scores | 90 out of 100 | the average | 90% correct :: Position, not percent right.
+! Two boxplots have equal medians, but one box is twice as wide. The groups differ in | variability | center | sample size for sure | outliers only :: IQR.
+#
+^ I can sample and spot bias.
+- **SRS** (label, random numbers, no repeats), **stratified** (some from all; similar within), **cluster** (all from some), **systematic**.
+- **Bias**: undercoverage, nonresponse, response, voluntary, convenience, wording. State **direction**.
+- Bigger n fixes variability, not bias.
+- Generalize only to the population sampled.
+- Random choice of the sample lets you say something about the whole population. Bias comes from the method, so a larger sample does not cure it. State which way the bias probably pushes the result.
+> Online poll of fans => **voluntary response**: strong opinions too many
+~ simple random sample = every group of size n equally likely
+~ undercoverage = part of the population has no or less chance
+? Choosing 10 homerooms at random and asking everyone in them is | cluster sampling | stratified | SRS | systematic :: All of some.
+? Stratified sampling pays off when strata are | different from each other, alike inside | all identical | random | large only :: Lower variability.
+! Calling only during work hours to ask about jobs will likely ___ the unemployment rate. | overestimate | underestimate | match | not affect :: Home more.
+! Doubling the size of a biased sample | keeps the bias | halves it | removes it | doubles it :: Method.
+! *Do you agree this cruel law should end?* causes | response bias | undercoverage | nonresponse | no bias :: Wording.
+#
+^ I can design experiments.
+- **Observational vs. experiment** (treatment imposed). **Confounding**.
+- **Comparison, random assignment, control, replication**. Placebo; single/**double blind**. **Block** by similar; **matched pairs**.
+- **Random selection → generalize; random assignment → cause.**
+- Only random assignment to treatments supports a claim of cause and effect. A good design has comparison, random assignment, enough repeats and control of other variables. Blocking groups similar subjects first to reduce unwanted variation.
+> Volunteers randomly split => cause for **people like them**
+~ confounding variable = tied to both the explanatory and response variables
+~ block = a group of similar units randomized separately
+? Coffee drinkers live longer in a survey. We can't say coffee causes it due to | possible confounding | sample size | blinding | units :: Observational.
+? Each subject tries both shoes in random order: | matched pairs | completely randomized | cluster | stratified :: Own control.
+! Blocking is used to | reduce variability from a known source | remove placebo effect | get more subjects | generalize :: Like strata.
+! Random assignment aims to | make groups alike on average | get a random sample | blind subjects | raise n :: Balance.
+! Neither patients nor those who rate them know who got the drug: | double blind | single blind | block | control :: Both.
+@ap AP Statistics > Unit 2, Probability and distributions | The rules of chance that make inference work.
+#
+^ I can use the rules of probability.
+- 0 to 1; complement 1 − P. **P(A or B) = P(A) + P(B) − P(A and B)**. **Disjoint**: no overlap.
+- **Law of large numbers**: long run, not *due*.
+- **Simulation**: model, trial, repeat, estimate.
+- For *or*, add and take away the overlap; for *at least one*, subtract the chance of none from 1. A simulation must say what each number stands for, when to stop, and how many times it is repeated.
+> .5, .4, both .2 => or **.7**
+~ disjoint = can't both happen
+~ complement = the event not happening
+?n P(A) = 0.6, P(B) = 0.3, P(A and B) = 0.1. What is P(A or B)? | 0.8 |  | 0 :: 0.6 + 0.3 − 0.1 = 0.8
+?n P(at least one six in 2 rolls), to 3 decimals? | 0.306 |  | 0.001 :: 1 − 25 ÷ 36 = 0.3056
+! Using random digits 0–9 with 0–6 as *make* models a shooter who makes | 70% | 60% | 7% | 40% :: 7 of 10.
+! After 6 heads, a fair coin's next flip has P(tails) = | 0.5 | more than 0.5 | less than 0.5 | 1/7 :: No memory.
+! A and B are disjoint with positive chances. They are | not independent | independent | complements | equal :: One rules out the other.
+#
+^ I can use conditional probability and independence.
+- **P(A given B) = P(A and B)/P(B)**. Multiply along a **tree**.
+- **Independent** ⇔ P(A given B) = P(A) ⇔ P(A and B) = P(A)P(B).
+- Reverse conditionals with a tree or table of 1,000.
+- Show the check numbers.
+- In a conditional probability the group after the word *given* is the new total. Two events are independent when knowing one does not change the chance of the other. Events that cannot happen together are not independent.
+> 1% ill, test 95% / 10% false => .0095/(.0095 + .099) = **.088**
+~ conditional probability = chance given that something else happened
+~ independent = knowing one doesn't change the other
+?n P(A and B) = 0.12 and P(B) = 0.4. What is P(A given B)? | 0.3 |  | 0 :: 0.12 ÷ 0.4 = 0.3
+?n Independent with P(A) = 0.5 and P(B) = 0.2. What is P(A and B)? | 0.1 |  | 0 :: 0.5 × 0.2 = 0.1
+!n Two cards without replacement: P(both aces), to 4 decimals? | 0.0045 |  | 0.0001 :: (4 ÷ 52) × (3 ÷ 51) = 0.0045
+! 60 of 100 girls and 30 of 50 boys like math. Gender and liking math are | independent | dependent | disjoint | opposite :: Both 60%.
+!n Machine A makes 70% of parts (2% bad), B makes 30% (6% bad). What is P(bad)? | 0.032 |  | 0 :: 0.7 × 0.02 + 0.3 × 0.06 = 0.032
+#
+^ I can use random variables.
+- **E(X) = Σx·p; Var = Σ(x − μ)²p**. Mean = long-run average.
+- **aX + b**: mean aμ + b, SD |a|σ.
+- **X ± Y**: means add/subtract; **variances add** (independent), never SDs.
+- The expected value is a long-run average and need not be a possible result. Means always add, but only variances add, and only when the variables are independent. Never add standard deviations directly.
+> σ 3 and 4, X − Y => **5**
+~ expected value = the long-run average of a random variable
+~ variance = SD squared
+?n X is 0, 10, 50 with chances 0.5, 0.4, 0.1. What is E(X)? | 9 |  | 0 :: 0 × 0.5 + 10 × 0.4 + 50 × 0.1 = 9
+?n Independent X and Y have SDs 6 and 8. What is the SD of X + Y? | 10 |  | 0 :: 100 ÷ 10 = 10
+! A 5-dollar ticket has an expected prize of 3.20. The mean net gain per ticket is | −1.80 | 3.20 | 1.80 | −5 :: 3.20 − 5.
+!n X has mean 20. What is the mean of 3X − 4? | 56 |  | 0 :: 3 × 20 − 4 = 56
+! Var(X − Y) for independent X, Y is | Var X + Var Y | Var X − Var Y | 0 | (SD X − SD Y)² :: Add.
+#
+^ I can use binomial distributions.
+- **BINS**: binary, independent, number fixed, same p. **P(X = k) = C(n, k)p^{k}(1 − p)^{n−k}**.
+- **μ = np, σ = √(np(1 − p))**. binompdf / binomcdf.
+- **10% condition** when sampling without replacement.
+- P(X ≥ 1) = 1 − (1 − p)ⁿ.
+- Check four things: two outcomes, a fixed number of trials, independent trials and the same chance each time. If you count trials until the first success instead, the distribution is geometric.
+> n 5, p .2, X = 2 => 10·.04·.512 = **.205**
+~ binomial = counting successes in a fixed number of independent trials
+~ 10% condition = sample is less than a tenth of the population
+?n n = 100, p = 0.2. What is the standard deviation? | 4 |  | 0 :: 16 ÷ 4 = 4 (np(1 − p) = 16)
+?n p = 0.5, n = 3. What is P(X = 2)? | 0.375 |  | 0 :: 3 × 0.5 × 0.5 × 0.5 = 0.375
+! Rolling until the first six is not binomial since | the number of trials isn't fixed | p changes | rolls depend | there are 6 outcomes :: Geometric.
+! P(X ≥ 4) on a calculator is 1 − binomcdf up to | 3 | 4 | 5 | 0 :: Complement.
+!n 30% of voters back a plan. In 50 random voters, how many backers are expected? | 15 |  | 0 :: 50 × 0.3 = 15
+#
+^ I can use normal distributions.
+- **68–95–99.7**. Standardize z; normalcdf(low, high, μ, σ); invNorm for a percentile.
+- Show: distribution, boundary, probability.
+- **Combining** independent normals: normal.
+- Assess with histogram or normal plot.
+- Draw the curve, shade what you want, and find how many standard deviations the boundary lies from the mean. To go backward from an area to a value, find z first and then change it into the original units.
+> μ 500, σ 100: above 700 => **2.5%**
+~ density curve = total area 1; area is probability
+~ standard normal = mean 0 and SD 1
+?n About what percent lies within 1 SD of the mean? | 68 | % | 0 :: 34 + 34 = 68
+?n μ = 70, σ = 4. What height is at z = 1.5? | 76 |  | 0 :: 70 + 1.5 × 4 = 76
+! Scores: μ = 50, σ = 10. About what percent are between 40 and 70? | 81.5% | 95% | 68% | 47.5% :: 34 + 47.5.
+! The 90th percentile of any normal curve is near z = | 1.28 | 1.645 | 1.96 | 0.90 :: invNorm(0.9).
+!n X ~ N(10, 3) and Y ~ N(6, 4), independent. What is the mean of X − Y? | 4 |  | 0 :: 10 − 6 = 4
+@ap AP Statistics > Unit 3, Inference for proportions | Learn about percentages in a population from a sample.
+#
+^ I can describe the sampling distribution of a proportion.
+- p̂ varies: **mean p, SD √(p(1 − p)/n)**, about normal if **np ≥ 10 and n(1 − p) ≥ 10**.
+- **Conditions**: random, 10%, large counts.
+- Parameter (p) vs. statistic (p̂). Unbiased.
+- A statistic varies from sample to sample, and the sampling distribution shows how much. It centers on the true proportion if the sample is random, and it narrows as the sample grows: four times the size halves the spread.
+> p .5, n 100 => SD **.05**
+~ sampling distribution = values of a statistic over all possible samples
+~ unbiased estimator = centered on the true value
+?n p = 0.2 and n = 400. What is the SD of p̂? | 0.02 |  | 0 :: 0.4 ÷ 20 = 0.02
+? Quadrupling n makes the SD of p̂ | half as large | a quarter | double | the same :: √4.
+! With p = 0.03 and n = 200, the normal model is | not okay: np = 6 | okay | okay if random | exact :: < 10.
+! 0.47 of 500 people sampled favor a bill. 0.47 is a | statistic | parameter | population | variable :: Sample.
+!n p = 0.5, n = 100. What z has p̂ = 0.60? | 2 |  | 0 :: (0.6 − 0.5) ÷ 0.05 = 2
+#
+^ I can build confidence intervals.
+- **p̂ ± z*√(p̂(1 − p̂)/n)**; z* 1.645, **1.96**, 2.576.
+- **Interval**: *We are 95% confident the interval from … to … captures the true proportion of …*
+- **Level**: in many samples, 95% of such intervals capture p.
+- Margin ↓: n ↑ or confidence ↓. n = z*²p̂(1 − p̂)/ME², use .5.
+- Say that you are 95 percent confident that the interval captures the true proportion, in context. The confidence level describes how often the method works over many samples, not the chance that this one interval is right.
+> .60, n 600 => .60 ± **.039**
+~ margin of error = z* times the standard error
+~ confidence level = how often the method works
+?n An interval is 0.42 to 0.50. What is the margin of error? | 0.04 |  | 0 :: (0.50 − 0.42) ÷ 2 = 0.04
+? Which interprets the level? | About 95% of intervals made this way capture p | 95% of people are in it | p is in it with probability 95% | 95% of samples have p̂ in it :: Method.
+! To cut the margin in half with the same confidence, use | 4 times the sample | 2 times | half | 95% of it :: 1/√n.
+! An interval of 0.48 to 0.56 for support. Is there evidence that more than half support it? | No, 0.5 is plausible | Yes | Yes, as 0.52 > 0.5 | Can't use intervals :: Contains 0.5.
+! A four-step answer has: parameter and level, conditions, calculation and | conclusion in context | graph | formula sheet | p-value :: Interpret.
+#
+^ I can run a significance test.
+- **H₀: p = p₀; Hₐ: <, >, ≠**. z = (p̂ − p₀)/√(p₀(1 − p₀)/n).
+- **p-value**: chance of a result at least this extreme **if H₀ is true**.
+- p ≤ α: reject H₀, convincing evidence for Hₐ. Else **fail to reject**; never *accept*.
+- Conditions use p₀. Context!
+- Write hypotheses about the population, never the sample. The p-value is the chance of a result at least this extreme if the null hypothesis were true. A large p-value means not enough evidence; it never proves the null.
+> p̂ .56, p₀ .5, n 400 => z = .06/.025 = **2.4**, p .008
+~ null hypothesis = the claim of no effect or no difference
+~ p-value = how surprising the data are if the null is true
+?n p₀ = 0.5, n = 100, p̂ = 0.58. What is z? | 1.6 |  | 0 :: (0.58 − 0.5) ÷ 0.05 = 1.6
+? p-value 0.12 with α = 0.05: | fail to reject H₀ | accept H₀ | reject H₀ | Hₐ is false :: Not convincing.
+! Hypotheses are always about | parameters | statistics | samples | p-values :: p, not p̂.
+! p-value = 0.03 means | if H₀ is true, results this extreme occur 3% of the time | H₀ has a 3% chance | 3% error | effect is 3% :: Conditional.
+! A two-sided test has z = 2 with one tail 0.023. The p-value is about | 0.046 | 0.023 | 0.954 | 2 :: Double.
+#
+^ I can explain errors and power.
+- **Type I**: reject a true H₀; chance = **α**. **Type II**: miss a false H₀ (β). **Power = 1 − β**.
+- Raise power: larger n, larger α, bigger effect, less variability.
+- Describe each in context with a **consequence**.
+- Lower α ⇒ higher β.
+- A Type I error is a false alarm and a Type II error is a miss. Describe each with its consequence in the story. Larger samples raise power; a smaller significance level lowers it.
+> H₀: water is safe. Type II => say safe, but it's **not**
+~ Type I error = a false alarm
+~ power = the chance of detecting a real effect
+? H₀: the patient is healthy. A Type I error is | treating a healthy person | missing an illness | a right call | a bad sample :: False alarm.
+?n The chance of a Type II error is 0.25. What is the power? | 0.75 |  | 0 :: 1 − 0.25 = 0.75
+! Which raises power without raising the Type I risk? | A larger sample | A larger α | A smaller effect | A two-sided test :: n.
+! If missing a toxin is very harmful, choose a ___ α. | larger | smaller | zero | negative :: Fewer Type II.
+!n H₀ is true and α = 0.05. In 200 such tests, how many false rejections are expected? | 10 |  | 0 :: 200 × 0.05 = 10
+#
+^ I can compare two proportions.
+- **Interval** (p̂₁ − p̂₂) ± z*√(p̂₁q̂₁/n₁ + p̂₂q̂₂/n₂).
+- **Test** H₀: p₁ = p₂ uses the **pooled** p̂ = total successes/total n.
+- Conditions: two independent random samples **or** random assignment; counts ≥ 10 in all four.
+- 0 inside the interval ⇒ no convincing difference.
+- Combine the two samples into one proportion for the test, since the null says they are equal, but not for the interval. If an interval for the difference contains 0, the two may well be the same.
+> 60/100 vs. 45/100 => pooled **.525**, z 2.12
+~ pooled proportion = both samples combined, as if H₀ were true
+~ two-sample z = compares two proportions
+?n 30 of 200 and 50 of 200. What is the pooled proportion? | 0.2 |  | 0 :: (30 + 50) ÷ (200 + 200) = 0.2
+? A 95% interval for p₁ − p₂ is 0.02 to 0.11. We conclude | p₁ is likely higher by 2 to 11 points | no difference | p₂ is higher | p₁ = 0.11 :: All positive.
+! We pool because | H₀ says both share one p | n is small | samples are paired | it is easier :: Null.
+! In an experiment the independence condition is met by | random assignment | the 10% rule only | big samples | blinding :: No sampling needed.
+! Significant difference in a randomized experiment allows the word | caused | correlated only | maybe never | sampled :: Assignment.
+#
+^ I can use chi-square tests.
+- **χ² = Σ(O − E)²/E**; right tail; all **E ≥ 5**.
+- **Goodness of fit**: 1 variable, df = k − 1. **Homogeneity**: several groups; **independence**: 1 sample, 2 variables; df = (r − 1)(c − 1); **E = row × column/total**.
+- Follow up: largest contribution.
+- Use counts, not percents.
+- Expected counts come from the null hypothesis, and all should be at least 5. Use goodness of fit for one variable, homogeneity for several samples, and independence for one sample with two variables.
+> Is a die fair? 60 rolls: what are E and df? => E = 10 for each face, df = 6 − 1 = **5**
+~ expected count = what H₀ predicts for a cell
+~ degrees of freedom = how many cells are free to vary
+?n Row total 40, column total 30, grand total 120. What is the expected count? | 10 |  | 0 :: 40 × 30 ÷ 120 = 10
+?n A table has 3 rows and 4 columns. What are the degrees of freedom? | 6 |  | 0 :: (3 − 1) × (4 − 1) = 6
+! One random sample of adults sorted by age group and party calls for a test of | independence | homogeneity | fit | paired t :: One sample.
+!n O = 18 and E = 12 in a cell. What does the cell add to χ²? | 3 |  | 0 :: (18 − 12) × (18 − 12) ÷ 12 = 3
+! Checking if candy colors match the company's stated mix uses | goodness of fit | homogeneity | two-sample z | regression :: One variable.
+@ap AP Statistics > Unit 4, Inference for means | Learn about averages from samples.
+#
+^ I can describe the sampling distribution of a mean.
+- x̄: **mean μ, SD σ/√n**. Normal if the population is; else **CLT: n ≥ 30**.
+- Population shape vs. distribution of x̄.
+- Difference of means: variances add.
+- 10% condition.
+- Whatever the shape of the population, the distribution of the sample mean becomes nearly normal as samples grow, and about 30 is usually enough. Means vary less than single values do.
+> σ 12, n 36 => **2**
+~ central limit theorem = means of large samples are about normal
+~ standard error = the SD of a statistic, estimated
+?n σ = 20 and n = 100. What is the SD of x̄? | 2 |  | 0 :: 20 ÷ 10 = 2
+? A strongly skewed population, n = 50. The distribution of x̄ is | about normal | strongly skewed | uniform | the same as the population :: CLT.
+!n μ = 80, σ = 15, n = 25. What z has x̄ = 86? | 2 |  | 0 :: (86 − 80) ÷ (15 ÷ 5) = 2
+! As n grows, the sample's own histogram looks more like | the population | a normal curve always | a line | x̄ :: Not CLT.
+! One person's value vs. a mean of 25 people: which varies less? | The mean | The person | Equal | Neither :: σ/5.
+#
+^ I can use t-intervals.
+- **x̄ ± t* s/√n, df = n − 1**. t: wider tails, → z.
+- Conditions: random, 10%, **normal/large**: n ≥ 30, or graph with no strong skew or outliers.
+- Interpret about the **mean**.
+- s known, σ not ⇒ t.
+- Use t rather than z because you must estimate the population's standard deviation from the sample. The extra uncertainty makes the interval wider, most of all for small samples. Check the data for strong skew or outliers.
+> x̄ 50, s 8, n 16, t* 2.131 => **50 ± 4.26**
+~ t-distribution = like normal, with fatter tails for small samples
+~ standard error of the mean = s/√n
+?n s = 12, n = 36, t* = 2.03. What is the margin of error? | 4.06 |  | 0 :: 2.03 × 12 ÷ 6 = 4.06
+?n n = 22. What are the degrees of freedom? | 21 |  | 0 :: 22 − 1 = 21
+! We use t rather than z because | σ is estimated by s | n is always small | data are skewed | p is unknown :: Extra uncertainty.
+! With n = 12 you must | plot the data and check for skew and outliers | trust the CLT | use z | drop outliers :: Small n.
+! *95% of students sleep between 6.8 and 7.4 h* wrongly describes an interval for | the mean | the median | the range | s :: Not individuals.
+#
+^ I can use t-tests for one mean.
+- **t = (x̄ − μ₀)/(s/√n)**, df = n − 1; tcdf.
+- Two-sided test at α ↔ 1 − α interval.
+- Statistical vs. practical importance.
+- State H in μ, define μ.
+- Follow the same order each time: hypotheses, conditions, calculation, conclusion in context. A tiny p-value shows that a difference is probably real, not that it is large enough to matter in practice.
+> x̄ 52, μ₀ 50, s 6, n 36 => t = **2**
+~ test statistic = how many standard errors from the null value
+~ two-sided = evidence in either direction counts
+?n x̄ = 104, μ₀ = 100, s = 10, n = 25. What is t? | 2 |  | 0 :: (104 − 100) ÷ (10 ÷ 5) = 2
+? A 95% interval for μ is 3.1 to 4.7. Testing H₀: μ = 5 two-sided at 0.05 we | reject | fail to reject | accept | can't say :: 5 is outside.
+! n = 100,000 finds a mean difference of 0.01 cm with p < 0.001. It is | significant but may not matter | important for sure | an error | insignificant :: Practical.
+! Hₐ: μ < 30 and t = 1.8. The p-value is | large, above 0.5 | small | 0.036 | negative :: Wrong side.
+! Quadrupling n with the same x̄ and s makes t | twice as large | 4 times | half | the same :: √n.
+#
+^ I can compare two means and paired data.
+- **Two-sample**: t = (x̄₁ − x̄₂)/√(s₁²/n₁ + s₂²/n₂); don't pool; df by calculator.
+- **Paired**: same subject or matched ⇒ **differences**, one-sample t with n = pairs.
+- Conditions on the **differences**.
+- Order of subtraction stated.
+- If each value in one group is tied to a value in the other, such as before and after, subtract first and use a one-sample method on the differences. Otherwise treat them as two independent samples.
+> Before–after on 20 people => **paired**, df 19
+~ paired data = two linked values per subject or pair
+~ mean difference = the average of the individual differences
+? 30 people randomly given diet A and 30 diet B calls for | a two-sample t | paired t | chi-square | one-sample z :: Separate groups.
+?n Paired differences: mean 3, s = 6, n = 16. What is t for H₀: no difference? | 2 |  | 0 :: 3 ÷ (6 ÷ 4) = 2
+! Twins, one in each program, are | paired | independent samples | clusters | strata :: Matched.
+!n s₁ = 3, n₁ = 9, s₂ = 4, n₂ = 16. What is s₁²/n₁ + s₂²/n₂? | 2 |  | 0 :: 9 ÷ 9 + 16 ÷ 16 = 2
+! Using a two-sample test on paired data usually | loses power | gains power | is the same | is required :: Subject variation stays.
+@ap AP Statistics > Unit 5, Regression analysis | Use one number to predict another, and know the limits.
+#
+^ I can read scatterplots and correlation.
+- Describe **direction, form, strength, unusual points**, in context.
+- **r**: −1 to 1, linear only, no units, same if x and y swap or units change. Not resistant.
+- r = 0 may still be a curve.
+- Describe direction, form, strength and unusual points, in context. Correlation measures only straight-line patterns, has no units, and does not change if you swap the variables. It never proves a cause.
+> r = −.9 => strong, negative, **linear**
+~ correlation = strength and direction of a linear relationship
+~ explanatory variable = the one used to predict
+? Heights are changed from inches to cm. r | stays the same | is multiplied by 2.54 | falls | flips :: No units.
+? A perfect U shape has r near | 0 | 1 | −1 | 0.5 :: Not linear.
+! Towns with more storks have more babies. A likely lurking variable is | town size | storks | luck | r :: Common cause.
+! r = 0.3 compared with r = −0.8: the stronger is | −0.8 | 0.3 | equal | can't say :: Size.
+! Removing one point far from the pattern may | raise |r| a lot | never change r | make r > 1 | change units :: Not resistant.
+#
+^ I can use least-squares lines.
+- **ŷ = a + bx; b = r·s_y/s_x**; passes (x̄, ȳ). Minimizes Σ residual².
+- **Slope**: *for each extra 1 x, predicted y changes by b*. **Intercept**: predicted y at x = 0, if sensible.
+- Computer output: Coef column.
+- The slope is the predicted change in y for each increase of 1 in x, so say *predicted* and give units. Do not trust predictions far outside the data you used, since the pattern may not continue.
+> ŷ = 20 + 3x, x = 5 => **35**
+~ least-squares line = the line with the smallest sum of squared residuals
+~ extrapolation = predicting outside the data's range
+?n r = 0.8, s_y = 10, s_x = 4. What is the slope? | 2 |  | 0 :: 0.8 × 10 ÷ 4 = 2
+?n Slope 2, x̄ = 15, ȳ = 50. What is the intercept? | 20 |  | 0 :: 50 − 2 × 15 = 20
+! ŷ = 5 + 0.7(hours). The right reading of 0.7 is: each extra hour goes with a | predicted increase of 0.7 | sure increase of 0.7 | 70% rise | score of 0.7 :: Predicted.
+! Using a child growth line to predict height at 40 is | extrapolation | interpolation | residual | correlation :: Outside.
+! In output, *Predictor: Age, Coef: −1.4* gives the | slope | intercept | r | s :: Age row.
+#
+^ I can use residuals.
+- **Residual = actual − predicted**. Positive ⇒ line under.
+- **Residual plot**: random scatter ⇒ linear OK; curve ⇒ not; fan ⇒ changing spread.
+- **s**: typical prediction error.
+- Sum of residuals = 0.
+- A residual is actual minus predicted, so a positive one means that the line guessed too low. A curved pattern in the residual plot shows that a line is the wrong model, even if the correlation is strong.
+> actual 42, ŷ 45 => **−3**: overpredicted
+~ residual = actual y minus predicted y
+~ residual plot = residuals against x
+?n ŷ = 10 + 2x. The point (4, 21) has what residual? | 3 |  | 0 :: 21 − (10 + 2 × 4) = 3
+? A residual plot shaped like a smile means | a line is not the right form | a great fit | r = 1 | no association :: Curve.
+! s = 2.3 kg for predicting weight means predictions are typically off by | about 2.3 kg | 2.3% | exactly 2.3 kg | 0 :: Typical.
+! A negative residual means the line predicted | too high | too low | exactly | nothing :: Actual less.
+!n Residuals are 2, −1, 3 and one more. What is the fourth? | -4 |  | 0 :: 0 − 2 + 1 − 3 = -4
+#
+^ I can use r-squared and handle departures from linearity.
+- **r²**: *% of the variation in y explained by the linear relationship with x*.
+- **Outlier** (large residual), **high leverage** (far x), **influential** (changes the line).
+- **Transform**: ln y (exponential), ln–ln (power); choose the most random residual plot; undo to predict.
+- r = ±√r², sign from slope.
+- The value of r-squared is the share of the variation in y that the line with x accounts for. A point with an extreme x can change the slope greatly. If the pattern curves, try logs of one or both variables.
+> r² .81, slope negative => r **−.9**
+~ coefficient of determination = r², the share of variation explained
+~ influential point = one whose removal changes the line a lot
+?n r = 0.7. What percent of the variation in y is explained? | 49 | % | 0 :: 0.7 × 0.7 × 100 = 49
+?n log₁₀ ŷ = 1 + 0.5x. What is ŷ at x = 2? | 100 |  | 0 :: 10 × 10 = 100
+! A point far to the right but on the line's path has | high leverage, small residual | low leverage | large residual | no effect on r :: Follows trend.
+! If (x, ln y) is linear, the original relation is | exponential | power | linear | quadratic :: y = ab^{x}.
+! r² = 0.64 and ŷ = 50 − 3x. r is | −0.8 | 0.8 | 0.64 | −0.64 :: Slope's sign.

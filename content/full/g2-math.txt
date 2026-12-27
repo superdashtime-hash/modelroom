@@ -1,0 +1,517 @@
+@g2 Adding within 100 | Add two-digit numbers with tens, ones and columns.
+#
+^ I can add tens to tens and ones to ones.
+. Make 34. Then slide to 59, which is 25 more. The tens went up by 2 and the ones by 5. | {"params":{"n":34}}
+- Split each number into **tens** and **ones**. 34 is 30 and 4.
+- Add the tens. Add the ones. Then put them together.
+- 34 + 25: 30 + 20 = 50, and 4 + 5 = 9, so the answer is 59.
+- You can also jump on a number line: 34, 44, 54, then 5 more is 59.
+> What is 42 + 36? => 40 + 30 = 70. 2 + 6 = 8. 70 + 8 = **78**.
+~ split = break a number into parts
+~ sum = the answer when you add
+?n What is 23 + 45? | 68 | | 0 :: 23 + 45 = 68
+?n What is 51 + 30? | 81 | | 0 :: 51 + 30 = 81
+!n What is 62 + 17? | 79 | | 0 :: 62 + 17 = 79
+!n A class has 24 red and 33 blue crayons. How many in all? | 57 | crayons | 0 :: 24 + 33 = 57
+! Which is the same as 46 + 23? | 60 + 9 | 60 + 3 | 40 + 9 | 20 + 46 :: 40 + 20 = 60 and 6 + 3 = 9.
+#
+^ I can make a new ten when there are too many ones.
+. Make 28, then slide up to 35. Watch: when the ones pass 9, a new bar of ten appears. | {"params":{"n":28}}
+- If the ones add to **10 or more**, trade ten ones for one ten.
+- 28 + 7: 8 + 7 = 15. That is 1 ten and 5 ones. So 20 + 15 = 35.
+- You can fill up to the next ten: 28 + 2 = 30, then 5 more is 35.
+- This is called **regrouping**.
+> What is 37 + 26? => 7 + 6 = 13. 30 + 20 = 50. 50 + 13 = **63**.
+~ regroup = trade ten ones for one ten
+?n What is 48 + 5? | 53 | | 0 :: 48 + 5 = 53
+?n What is 36 + 27? | 63 | | 0 :: 36 + 27 = 63
+!n What is 59 + 14? | 73 | | 0 :: 59 + 14 = 73
+!n What is 65 + 28? | 93 | | 0 :: 65 + 28 = 93
+! In which sum do you make a new ten? | 27 + 8 | 21 + 8 | 30 + 9 | 42 + 5 :: 7 + 8 = 15, which is more than 9.
+#
+^ I can add in columns.
+. Make 47. Think of the bars as the tens column and the cubes as the ones column. | {"params":{"n":47}}
+- Write one number under the other. Line up tens with tens and ones with ones.
+- Start with the **ones**. If you get 10 or more, write the ones and carry 1 ten to the top of the tens.
+- Then add the tens. Do not forget the ten you carried.
+- You can add three or four numbers the same way.
+> 47 + 38 in columns => Ones: 7 + 8 = 15. Write 5, carry 1. Tens: 4 + 3 + 1 = 8. The answer is **85**.
+~ column = numbers lined up from top to bottom
+~ carry = move a new ten to the tens column
+?n What is 56 + 29? | 85 | | 0 :: 56 + 29 = 85
+? You add 38 + 24 and get 52. What went wrong? | You forgot the carried ten | You added the ones wrong | You took away | Nothing :: 8 + 4 = 12, so there is one more ten. The answer is 62.
+!n What is 44 + 47? | 91 | | 0 :: 44 + 47 = 91
+!n What is 15 + 22 + 31? | 68 | | 0 :: 15 + 22 + 31 = 68
+! Which column do you add first? | Ones | Tens | Hundreds | Any, it never matters :: You may need to carry a ten from the ones.
+#
+^ I can check that my sum is right.
+- **Swap** the numbers and add again. 26 + 47 is the same as 47 + 26.
+- **Estimate** first. 39 + 41 is close to 40 + 40, so the answer should be near 80.
+- **Subtract** to check. If 26 + 47 = 73, then 73 − 47 should be 26.
+- If two ways do not match, look for the mistake.
+> Ali says 58 + 27 = 75. Is he right? => 50 + 20 = 70 and 8 + 7 = 15. 70 + 15 = 85. **No.** He lost a ten.
+~ estimate = a smart guess that is close
+~ check = find out if it is right
+? Which is the best estimate for 49 + 32? | About 80 | About 50 | About 100 | About 20 :: 50 + 30 = 80.
+? How can you check 35 + 18 = 53? | 53 − 18 = 35 | 53 + 18 = 71 | 35 − 18 = 17 | 18 − 5 = 13 :: Subtracting undoes adding.
+! 61 + 28 = 89. What is 28 + 61? | 89 | 33 | 98 | 79 :: The order does not change the sum.
+! Which answer cannot be right for 45 + 45? | 81 | 90 | None of these is wrong | Both 81 and 90 are right :: 40 + 40 = 80 and 5 + 5 = 10, so it is 90.
+!n Ben says 73 − 26 = 47. Add to check. What is 47 + 26? | 73 | | 0 :: 47 + 26 = 73
+@g2 Subtracting within 100 | Take away two-digit numbers and check your work.
+#
+^ I can take away tens and ones.
+. Make 78. Slide down to 53, which is 25 less. Two bars and five cubes are gone. | {"params":{"n":78}}
+- Take away the **tens**, then take away the **ones**.
+- 78 − 25: 78 − 20 = 58. Then 58 − 5 = 53.
+- On a number line, jump back by tens first and then by ones.
+- The answer to a subtraction is called the **difference**.
+> What is 67 − 34? => 67 − 30 = 37. 37 − 4 = **33**.
+~ difference = the answer when you subtract
+?n What is 86 − 40? | 46 | | 0 :: 86 − 40 = 46
+?n What is 59 − 23? | 36 | | 0 :: 59 − 23 = 36
+!n What is 95 − 62? | 33 | | 0 :: 95 − 62 = 33
+!n There are 48 kids. 15 go home. How many are left? | 33 | kids | 0 :: 48 − 15 = 33
+! Which shows how to work out 74 − 31? | 74 − 30, then − 1 | 74 + 30, then − 1 | 74 − 3, then − 1 | 70 − 31, then − 4 :: Take away 3 tens and then 1 one.
+#
+^ I can break a ten when I need more ones.
+. Make 52. You need to take away 8 ones, but there are only 2. Slide down slowly to 44 and see a bar break up. | {"params":{"n":52}}
+- If there are not enough ones, **break one ten** into 10 ones.
+- 52 is 5 tens and 2 ones. It is also 4 tens and **12** ones.
+- 52 − 8: 12 − 8 = 4, and 4 tens are left. The answer is 44.
+- In columns, cross out the 5, write 4, and make the 2 into 12.
+> 63 − 27 => Break a ten: 5 tens and 13 ones. 13 − 7 = 6. 5 − 2 = 3 tens. The answer is **36**.
+~ break a ten = trade one ten for ten ones
+?n What is 41 − 6? | 35 | | 0 :: 41 − 6 = 35
+?n What is 72 − 38? | 34 | | 0 :: 72 − 38 = 34
+!n What is 90 − 47? | 43 | | 0 :: 90 − 47 = 43
+!n What is 81 − 55? | 26 | | 0 :: 81 − 55 = 26
+! Kim says 64 − 28 = 44. She did 8 − 4 in the ones. What should she do? | Break a ten to make 14 ones | Add the ones | Swap the numbers | Nothing, it is right :: 14 − 8 = 6 and 5 − 2 = 3, so the answer is 36.
+#
+^ I can subtract by counting up.
+- When the numbers are close, count **up** from the small one to the big one.
+- 62 − 58: 58, 59, 60, 61, 62. That is 4 steps. The answer is 4.
+- For bigger gaps, jump to the next ten: 45 to 50 is 5. 50 to 80 is 30. 80 to 82 is 2. In all, 37.
+- This works because the difference is the space between two numbers.
+> What is 71 − 46? => 46 to 50 is 4. 50 to 70 is 20. 70 to 71 is 1. 4 + 20 + 1 = **25**.
+~ count up = go from the small number to the big number
+?n What is 83 − 79? | 4 | | 0 :: 83 − 79 = 4
+?n What is 100 − 65? | 35 | | 0 :: 100 − 65 = 35
+!n What is 54 − 37? | 17 | | 0 :: 54 − 37 = 17
+! When is counting up quickest? | 91 − 88 | 91 − 3 | 80 − 10 | 75 − 2 :: The two numbers are close.
+!n A book has 92 pages. Ada is on page 69. How many pages to go? | 23 | pages | 0 :: 92 − 69 = 23
+#
+^ I can check subtraction with addition.
+- Add the answer to the number you took away. You should get the number you started with.
+- 63 − 27 = 36. Check: 36 + 27 = 63. It works.
+- An **estimate** helps too. 81 − 39 is about 80 − 40, so near 40.
+- Three numbers make a fact family: 27, 36 and 63.
+> Is 75 − 29 = 56 right? => 56 + 29 = 85, not 75. **No.** The answer is 46.
+~ fact family = facts made from the same three numbers
+? Which checks 84 − 36 = 48? | 48 + 36 = 84 | 84 + 36 = 120 | 48 − 36 = 12 | 84 + 48 = 132 :: Add back what you took away.
+? About how much is 91 − 48? | 40 | 140 | 10 | 70 :: 90 − 50 = 40.
+!n ? − 25 = 40. What is the missing number? | 65 | | 0 :: 40 + 25 = 65
+!n 70 − ? = 52. What is the missing number? | 18 | | 0 :: 70 − 52 = 18
+! 45 + 38 = 83. Which is also true? | 83 − 38 = 45 | 83 + 45 = 38 | 45 − 38 = 83 | 38 − 45 = 83 :: It is the same fact family.
+@g2 Even, odd and equal groups | Pair things up, line them up in rows and get ready to multiply.
+#
+^ I can tell if a number is even or odd.
+. Set the first number to 8 and the second to 2 with Rows. Every cube has a partner. Now try 7 cubes with Add: one is left over. | {"params":{"a":4,"b":2,"view":2}}
+- An **even** number can be put in pairs with none left over: 2, 4, 6, 8, 10.
+- An **odd** number has one left over: 1, 3, 5, 7, 9.
+- Look at the **ones** digit. If it is 0, 2, 4, 6 or 8, the number is even.
+- 0 is even.
+> Is 37 even or odd? => The ones digit is 7. It is **odd**.
+~ even = can be split into pairs
+~ odd = has one left over
+? Which number is even? | 14 | 7 | 19 | 21 :: It ends in 4.
+? Which number is odd? | 25 | 30 | 12 | 48 :: It ends in 5.
+! 9 kids want to pair up. What happens? | One has no partner | Everyone has a partner | Two have no partner | No one can pair :: 9 is odd.
+! Is 80 even or odd? | Even, it ends in 0 | Odd, 8 is a big number | Odd, it ends in 0 | Neither :: 0 is even.
+! Which list has only odd numbers? | 3, 11, 17 | 2, 11, 17 | 3, 10, 15 | 4, 6, 9 :: Each ends in 1, 3, 5, 7 or 9.
+#
+^ I can use doubles to make even numbers.
+. Set 2 rows with 6 in each. Two equal rows make an even number. | {"params":{"a":2,"b":6,"view":2}}
+- Any number added to itself makes an **even** number: 6 + 6 = 12.
+- So every even number is a **double**. 18 is 9 + 9.
+- Even + even = even. Odd + odd = even. Even + odd = **odd**.
+- To see if a pile is even, make two equal rows.
+> Write 16 as two equal numbers. => **8 + 8**.
+~ pair = two things that go together
+~ double = a number added to itself
+?n 14 is a double. 14 = ? + ? What is the number? | 7 | | 0 :: 14 ÷ 2 = 7
+? 5 + 3 is odd + odd. The answer is | even | odd | 0 | bigger than 10 :: 8 is even.
+!n What is double 10? | 20 | | 0 :: 10 + 10 = 20
+! Which cannot be a double of a whole number? | 13 | 12 | 14 | 20 :: 13 is odd.
+! An even number plus 1 is always | odd | even | 10 | a double :: One is left over.
+#
+^ I can make and count rows and columns.
+. Set 3 rows with 5 in each. Turn your head to the side. Now it looks like 5 rows of 3! | {"params":{"a":3,"b":5,"view":2}}
+- An **array** is things lined up in equal rows and columns.
+- **Rows** go across. **Columns** go up and down.
+- Say it: "3 rows of 5".
+- To count, add the rows: 5 + 5 + 5 = 15. Or add the columns: 3 + 3 + 3 + 3 + 3 = 15.
+> An egg box has 2 rows of 6. How many eggs? => 6 + 6 = **12**.
+~ array = things in equal rows
+~ row = a line that goes across
+~ column = a line that goes up and down
+?n How many are in 4 rows of 3? | 12 | | 0 :: 3 + 3 + 3 + 3 = 12
+? Chairs are in 2 rows of 5. How many columns? | 5 | 2 | 10 | 7 :: Each row has 5, so there are 5 columns.
+!n A garden has 5 rows of 4 plants. How many plants? | 20 | plants | 0 :: 4 + 4 + 4 + 4 + 4 = 20
+! Which one is an array? | 3 rows with 4 in each | A pile of 12 | 2 rows: one of 5, one of 3 | A circle of 8 :: The rows must be equal.
+! 3 rows of 4 has the same number as | 4 rows of 3 | 3 rows of 3 | 4 rows of 4 | 7 rows of 1 :: Turn the array on its side.
+#
+^ I can add equal groups.
+. Set 4 rows of 2. Say 2 + 2 + 2 + 2. Then read the equation. | {"params":{"a":4,"b":2,"view":2}}
+- **Equal groups** have the same number in each.
+- Add the same number again and again: 5 + 5 + 5 is 3 groups of 5.
+- **Skip counting** is quick: 5, 10, 15.
+- Later you will write this as 3 × 5.
+> 4 bags have 10 nuts each. How many nuts? => 10 + 10 + 10 + 10 = **40**.
+~ equal groups = groups with the same number in each
+~ skip count = count by 2s, 5s or 10s
+?n 5 bikes have 2 wheels each. How many wheels? | 10 | wheels | 0 :: 2 + 2 + 2 + 2 + 2 = 10
+? Which means 3 groups of 4? | 4 + 4 + 4 | 3 + 4 | 3 + 3 + 3 | 4 + 3 + 4 :: Add 4 three times.
+!n There are 6 hands with 5 fingers each. How many fingers? | 30 | fingers | 0 :: 5 + 5 + 5 + 5 + 5 + 5 = 30
+! Count by 5s: 20, 25, 30, … What comes next? | 35 | 31 | 40 | 45 :: 30 and 5 more.
+!n 3 tables have 4 legs each. How many legs? | 12 | legs | 0 :: 4 + 4 + 4 = 12
+@g2 Money | Know coins and notes, count them and give change.
+#
+^ I can name coins and tell what they are worth.
+- US coins: a **penny** is 1¢, a **nickel** is 5¢, a **dime** is 10¢ and a **quarter** is 25¢.
+- **¢** means cents. **$** means dollars. 100 cents make 1 dollar.
+- Notes are paper money: $1, $5, $10, $20.
+- A bigger coin is not always worth more. A dime is smaller than a nickel but worth twice as much.
+- Other countries use other money, such as pounds, euros or pesos.
+> Which is worth more, 1 quarter or 2 dimes? => A quarter is 25¢. 2 dimes are 20¢. The **quarter**.
+~ cent = the smallest US money, 1¢
+~ dollar = 100 cents
+? How much is a dime? | 10¢ | 5¢ | 25¢ | 1¢ :: Ten pennies make a dime.
+? Which coin is worth 5¢? | Nickel | Penny | Dime | Quarter :: Five pennies make a nickel.
+!n How many quarters make one dollar? | 4 | quarters | 0 :: 100 ÷ 25 = 4
+!n How many pennies are the same as 3 nickels? | 15 | pennies | 0 :: 5 + 5 + 5 = 15
+! Which is worth the most? | A quarter | 2 dimes | 4 nickels | 20 pennies :: 25¢ is more than 20¢.
+#
+^ I can count coins and notes.
+- Start with the coins worth the **most**. Then count on.
+- Quarters: 25, 50, 75, 100. Dimes: count by 10s. Nickels: by 5s. Pennies: by 1s.
+- Example: quarter, dime, dime, nickel, penny: 25, 35, 45, 50, **51¢**.
+- Count notes the same way, big ones first.
+> Count 2 quarters, 1 dime and 3 pennies. => 25, 50, 60, 61, 62, **63¢**.
+~ count on = keep counting from where you are
+?n How many cents are 1 quarter and 2 nickels? | 35 | ¢ | 0 :: 25 + 5 + 5 = 35
+?n How many dollars are one $10 note, one $5 note and two $1 notes? | 17 | dollars | 0 :: 10 + 5 + 1 + 1 = 17
+!n How many cents are 3 dimes, 1 nickel and 4 pennies? | 39 | ¢ | 0 :: 30 + 5 + 4 = 39
+!n How many cents are 3 quarters and 1 dime? | 85 | ¢ | 0 :: 75 + 10 = 85
+! Which coin should you count first? | The one worth the most | The one worth the least | The shiniest | The oldest :: It makes counting on easier.
+#
+^ I can make the same amount in different ways.
+- You can make 10¢ with 1 dime, 2 nickels, or 10 pennies.
+- Trade coins that are worth the same.
+- To use the **fewest** coins, start with the biggest coin that fits.
+- 30¢ is a quarter and a nickel. It is also 3 dimes.
+> Make 40¢ with the fewest coins. => 25 + 10 + 5: a **quarter, a dime and a nickel**. 3 coins.
+~ amount = how much
+~ fewest = the smallest number of
+? Which makes 25¢? | 2 dimes and 1 nickel | 2 nickels and 1 dime | 3 dimes | 5 pennies and 1 dime :: 10 + 10 + 5 = 25.
+? What is the fewest coins to make 15¢? | 2 | 3 | 1 | 15 :: A dime and a nickel.
+!n How many nickels make 45¢? | 9 | nickels | 0 :: 45 ÷ 5 = 9
+! Which is not worth 50¢? | 4 dimes and 1 nickel | 2 quarters | 5 dimes | 10 nickels :: 40 + 5 = 45.
+! You have 5 dimes. You trade for quarters. How many do you get? | 2 | 5 | 1 | 4 :: 5 dimes are 50¢.
+#
+^ I can work out change.
+- **Change** is the money you get back when you pay too much.
+- Change = what you paid − what it cost.
+- Or count **up** from the cost to what you paid.
+- Check: cost + change = what you paid.
+> A pen costs 65¢. You pay $1, which is 100¢. => 65 to 70 is 5. 70 to 100 is 30. The change is **35¢**.
+~ change = money you get back
+~ cost = how much you must pay
+?n A toy costs $13. You pay $20. How many dollars back? | 7 | dollars | 0 :: 20 − 13 = 7
+?n Gum costs 40¢. You pay 50¢. How many cents back? | 10 | ¢ | 0 :: 50 − 40 = 10
+!n A book costs $8 and a card costs $3. You pay $20. How many dollars back? | 9 | dollars | 0 :: 20 − 8 − 3 = 9
+!n An apple costs 75¢. You pay one dollar. How many cents back? | 25 | ¢ | 0 :: 100 − 75 = 25
+! You have $12. A game costs $15. What is true? | You need $3 more | You get $3 change | You get $27 change | You have just enough :: 15 − 12 = 3.
+@g2 Time to five minutes | Read any clock by counting by fives.
+#
+^ I can tell what the minute hand does.
+- The long **minute hand** goes all the way around in **60 minutes**. That is one hour.
+- The short **hour hand** moves from one number to the next in the same time.
+- As minutes pass, the hour hand moves slowly. At 3:55 it is almost at 4, but the hour is still 3.
+- The hour is the number the short hand has **just passed**.
+> The short hand is between 5 and 6. What is the hour? => It has passed 5 but not reached 6. The hour is **5**.
+~ minute = 60 seconds
+~ hour = 60 minutes
+? How many minutes are in one hour? | 60 | 12 | 24 | 100 :: Once around for the long hand.
+? The short hand is a little past 9. What hour is it? | 9 | 10 | 8 | 12 :: It just passed 9.
+! At 7:50 the hour hand is | almost at 8 | right on 7 | almost at 7 | on 10 :: 8 o'clock is only 10 minutes away.
+!n The minute hand goes around 2 times. How many minutes is that? | 120 | minutes | 0 :: 60 + 60 = 120
+! The minute hand moves from 12 to 6. How much time has passed? | 30 minutes | 6 minutes | 12 minutes | 60 minutes :: Half way around is half an hour.
+#
+^ I can count by fives to read minutes.
+- From one big number to the next is **5 minutes** for the long hand.
+- Start at 12 and count by 5s: 1 is 5, 2 is 10, 3 is 15, 4 is 20, up to 11 is 55.
+- Write hour, two dots, minutes: **4:20**.
+- For 5 minutes, write 4:**05**, not 4:5.
+> The short hand is just past 2. The long hand is on 5. What time is it? => 5, 10, 15, 20, 25. It is **2:25**.
+~ count by fives = 5, 10, 15, 20 …
+?n The long hand is on 8. How many minutes? | 40 | minutes | 0 :: 8 × 5 = 40
+? How do you write five minutes past six? | 6:05 | 6:5 | 5:06 | 6:50 :: Minutes always have two digits.
+!n The long hand is on 11. How many minutes? | 55 | minutes | 0 :: 11 × 5 = 55
+! The short hand is between 10 and 11. The long hand is on 2. What time is it? | 10:10 | 11:10 | 10:02 | 2:50 :: The hour is 10. The 2 means 10 minutes.
+! Where is the long hand at 1:45? | On 9 | On 45 | On 1 | On 4 :: 9 fives make 45.
+#
+^ I can say quarter past and quarter to.
+- A **quarter** of an hour is **15 minutes**.
+- **Quarter past** 4 is 4:15. The long hand is on 3.
+- **Half past** 4 is 4:30. The long hand is on 6.
+- **Quarter to** 5 is 4:45. The long hand is on 9. It is 15 minutes before 5.
+> Write quarter to 8 with numbers. => 15 minutes before 8:00 is **7:45**.
+~ quarter past = 15 minutes after the hour
+~ quarter to = 15 minutes before the hour
+? What is quarter past 9? | 9:15 | 9:45 | 8:45 | 9:25 :: 15 minutes after 9.
+? What is another way to say 2:30? | Half past 2 | Quarter past 2 | Quarter to 2 | Half past 3 :: 30 minutes is half an hour.
+! What is quarter to 12? | 11:45 | 12:45 | 12:15 | 11:15 :: 15 minutes before 12.
+!n How many minutes are in three quarters of an hour? | 45 | minutes | 0 :: 15 + 15 + 15 = 45
+! The long hand is on 3. It is | quarter past | quarter to | half past | o'clock :: 3 fives make 15.
+#
+^ I can use a.m. and p.m.
+- **a.m.** is from midnight to just before noon: the morning.
+- **p.m.** is from noon to just before midnight: afternoon, evening and night.
+- Noon is 12:00 p.m. Midnight is 12:00 a.m.
+- A day has **24 hours**: 12 a.m. hours and 12 p.m. hours.
+> School starts at 8:30 in the morning. Is that a.m. or p.m.? => **a.m.**
+~ a.m. = from midnight to noon
+~ p.m. = from noon to midnight
+? You eat dinner at 6:00. Which is it? | p.m. | a.m. | noon | midnight :: Dinner is in the evening.
+? The Sun rises at 6:30. Which is it? | a.m. | p.m. | noon | half past noon :: Sunrise is in the morning.
+! Which comes first in a day? | 9:00 a.m. | 1:00 p.m. | 9:00 p.m. | 12:00 p.m. :: The morning comes before noon.
+!n How many hours is it from 10:00 a.m. to 2:00 p.m.? | 4 | hours | 0 :: 2 + 2 = 4
+! It is 11:55 a.m. In 10 minutes it will be | 12:05 p.m. | 12:05 a.m. | 11:65 a.m. | 11:05 p.m. :: It passes noon.
+@g2 Measuring in units | Use rulers, choose units and compare lengths.
+#
+^ I can measure in centimeters and meters.
+- A **centimeter** (cm) is about as wide as your little finger.
+- A **meter** (m) is **100 centimeters**. A door is about 2 meters high.
+- Line up the **0** mark with one end. Read the number at the other end.
+- Use cm for small things and m for big things.
+> A stick starts at 0 and ends at 14 on a cm ruler. How long is it? => **14 cm**.
+~ centimeter = a small unit, about a finger wide
+~ meter = 100 centimeters
+? Which unit fits a pencil best? | Centimeters | Meters | Hours | Pounds :: A pencil is small.
+?n How many centimeters are in 2 meters? | 200 | cm | 0 :: 100 + 100 = 200
+!n A crayon starts at 3 cm and ends at 11 cm on a ruler. How long is it? | 8 | cm | 0 :: 11 − 3 = 8
+! Which is about 1 meter? | How wide a door is | A fingernail | A bus | A paper clip :: Doors are a bit less than a meter wide.
+! What mark goes at the end of the thing you measure? | 0 | 1 | 10 | The middle :: If you start at 1, you count one too many.
+#
+^ I can measure in inches and feet.
+- An **inch** (in) is about as long as the top part of your thumb.
+- A **foot** (ft) is **12 inches**. A **yard** is 3 feet.
+- Inches are longer than centimeters. 1 inch is about 2 and a half cm.
+- When the unit is bigger, you need **fewer** of them.
+> A ribbon is 1 foot and 4 inches. How many inches? => 12 + 4 = **16 inches**.
+~ inch = a unit about as long as a thumb tip
+~ foot = 12 inches
+?n How many inches are in 2 feet? | 24 | in | 0 :: 12 + 12 = 24
+? A book is measured in inches and in centimeters. Which number is bigger? | The centimeters | The inches | They are the same | You cannot tell :: Centimeters are smaller, so you need more.
+!n How many feet are in 3 yards? | 9 | ft | 0 :: 3 + 3 + 3 = 9
+! Which unit fits the length of a classroom? | Feet | Inches | Cents | Minutes :: Inches would be too many to count.
+! A desk is 2 feet long. Which is the same? | 24 inches | 12 inches | 20 inches | 2 inches :: 12 inches for each foot.
+#
+^ I can make a good guess about length.
+- To **estimate**, think of something you know. My finger is 1 cm wide. A big step is about 1 m.
+- Picture it again and again along the thing.
+- Then measure to see how close you were.
+- An estimate does not need to be exact. It should make sense.
+> About how long is a real car: 4 cm, 4 m or 40 m? => A car is about 4 big steps. **4 m**.
+~ estimate = a careful guess
+~ exact = just right, not close to
+? About how long is a new pencil? | 19 cm | 19 m | 1 cm | 100 cm :: It is a little longer than your hand.
+? About how tall is a grown-up? | 6 feet or a bit less | 6 inches | 60 feet | 1 foot :: Most are between 5 and 6 feet.
+! Which is about 1 inch long? | A small paper clip | A shoe | A bed | A spoon :: About as long as a thumb tip.
+! Your guess was 30 cm. The real length is 28 cm. Your guess was | close | far off | wrong and no use | exact :: It was only 2 cm off.
+! How tall is a school door? | About 2 m | About 2 cm | About 20 m | About 200 m :: A bit taller than a grown-up.
+#
+^ I can find how much longer one thing is.
+- Measure both things with the **same unit**.
+- **Subtract** the short length from the long one.
+- Add lengths to find how long things are end to end.
+- Write the unit with your answer.
+> A red rope is 45 cm. A blue rope is 28 cm. How much longer is red? => 45 − 28 = **17 cm**.
+~ compare = see how two things are different
+?n One worm is 9 cm. Another is 14 cm. How much longer is the second? | 5 | cm | 0 :: 14 − 9 = 5
+?n Two sticks are 23 cm and 36 cm. How long are they end to end? | 59 | cm | 0 :: 23 + 36 = 59
+!n A string is 60 in long. You cut off 25 in. How much is left? | 35 | in | 0 :: 60 − 25 = 35
+! One pen is 5 inches. One is 12 centimeters. Can you subtract 12 − 5? | No, the units are different | Yes, it is 7 | Yes, but add 1 | Only if they are blue :: Measure both with the same unit first.
+!n Lee jumps 85 cm. Ana jumps 17 cm farther. How far does Ana jump? | 102 | cm | 0 :: 85 + 17 = 102
+@g2 Shapes and equal shares | Count sides, name shapes and share them equally.
+#
+^ I can count sides, corners and faces.
+- Flat shapes have straight **sides** and **corners**. A corner is also called an **angle** or **vertex**.
+- A shape with straight sides has the same number of sides and corners.
+- A **cube** has 6 square **faces**, 12 edges and 8 corners.
+- Size, color and turning do not change the name of a shape.
+> A shape has 5 corners and straight sides. How many sides? => **5**. It is a pentagon.
+~ vertex = a corner
+~ face = a flat part of a solid shape
+~ edge = where two faces meet
+?n How many sides do a triangle and a square have in all? | 7 | sides | 0 :: 3 + 4 = 7
+? How many faces does a cube have? | 6 | 4 | 8 | 12 :: Like a dice.
+! How many corners does a cube have? | 8 | 6 | 4 | 12 :: 4 on top and 4 at the bottom.
+! A shape has 6 sides. How many corners? | 6 | 5 | 7 | 12 :: Sides and corners match.
+! What stays the same when you turn a square? | Its sides and corners | Nothing | It becomes a triangle | Its name changes :: Turning does not change a shape.
+#
+^ I can name shapes with four, five and six sides.
+- **Quadrilateral**: any shape with 4 straight sides. Squares and rectangles are quadrilaterals.
+- **Pentagon**: 5 sides. **Hexagon**: 6 sides. **Octagon**: 8 sides, like a stop sign.
+- The sides do not have to be the same length.
+- A closed shape with straight sides is called a **polygon**.
+> A shape looks like an arrow tip, but it has 4 straight sides and is closed. What is it? => A **quadrilateral**. It only has to have 4 sides.
+~ quadrilateral = a shape with 4 sides
+~ pentagon = a shape with 5 sides
+~ hexagon = a shape with 6 sides
+? Which shape has 6 sides? | Hexagon | Pentagon | Square | Triangle :: Bees build cells with this shape.
+? Which one is a quadrilateral? | Rectangle | Triangle | Circle | Pentagon :: It has 4 sides.
+! How many sides do 2 pentagons have in all? | 10 | 5 | 12 | 8 :: 5 and 5.
+! A shape has 5 sides of different lengths. It is | a pentagon | not a shape | a hexagon | a square :: Only the number of sides matters.
+! Which has the most sides? | Hexagon | Pentagon | Quadrilateral | Triangle :: 6 sides.
+#
+^ I can share a shape in halves, thirds and fourths.
+. Set one circle to 2 parts and the other to 3. Then try 4. More parts are smaller parts. | {"params":{"a":1,"b":2,"c":1,"d":3}}
+- 2 equal parts are **halves**. 3 are **thirds**. 4 are **fourths**.
+- The whole is 2 halves, 3 thirds or 4 fourths.
+- Equal shares do **not** have to look the same. You can cut a square into fourths as 4 small squares or 4 strips.
+- The more parts, the smaller each part.
+> Which is bigger, a third or a fourth of the same pie? => Only 3 people share for thirds. **A third** is bigger.
+~ third = one of 3 equal parts
+~ fourth = one of 4 equal parts
+? What are 3 equal parts called? | Thirds | Halves | Fourths | Threes :: One of three is a third.
+? How many fourths make a whole? | 4 | 3 | 2 | 1 :: Four out of four.
+! A rectangle is cut in 3 parts, but one is bigger. Are they thirds? | No, they are not equal | Yes, there are 3 | Yes, the big one is | Only the small ones are :: Thirds must be the same size.
+! Which piece of the same cake is the smallest? | A fourth | A third | A half | The whole :: It is shared by the most people.
+! You eat 2 thirds of a pizza. How much is left? | One third | Two thirds | One half | None :: 3 thirds make the whole.
+#
+^ I can cut a rectangle into rows and columns of squares.
+- Draw lines across to make **rows**. Draw lines down to make **columns**.
+- All the squares must be the **same size** with no gaps.
+- Count them by adding rows: 3 rows of 4 is 4 + 4 + 4 = 12.
+- This helps you later when you learn about **area**.
+> A rectangle is cut into 2 rows and 5 columns. How many squares? => 5 + 5 = **10**.
+~ row = squares across
+~ column = squares going down
+?n A rectangle has 3 rows of 3 squares. How many squares? | 9 | squares | 0 :: 3 + 3 + 3 = 9
+?n A rectangle has 4 rows and 5 columns. How many squares? | 20 | squares | 0 :: 5 + 5 + 5 + 5 = 20
+!n A window has 2 rows of 4 panes. How many panes? | 8 | panes | 0 :: 4 + 4 = 8
+! A rectangle has 15 squares in 3 rows. How many are in each row? | 5 | 3 | 12 | 15 :: 5 + 5 + 5 = 15.
+! What is wrong if some squares are bigger than others? | You cannot count them as equal squares | Nothing | There are too many rows | It is now a circle :: Squares must be the same size.
+@g2 Bar graphs and line plots | Read graphs, draw them and use them to answer questions.
+#
+^ I can read a bar graph.
+- A **bar graph** uses bars to show how many. A taller or longer bar means more.
+- Read the **title** and the **labels** first.
+- The numbers up the side are the **scale**. Follow the top of the bar across to the number.
+- If a bar stops between 4 and 6, it shows 5.
+> The bar for cats stops at 7 and the bar for dogs at 10. How many more dogs? => 10 − 7 = **3**.
+~ bar graph = a graph with bars
+~ scale = the numbers along the side
+? What does a taller bar mean? | More | Less | Older | Better :: Height shows how many.
+?n Red is 6, blue is 9 and green is 4. How many in all? | 19 | | 0 :: 6 + 9 + 4 = 19
+!n Soccer has 12 votes and tennis has 5. How many fewer for tennis? | 7 | votes | 0 :: 12 − 5 = 7
+! What should you read first? | The title | The tallest bar | The last bar | The color :: It tells what the graph is about.
+! Two bars are the same height. That means | the numbers are equal | one is wrong | both are zero | they are the most :: Same height, same number.
+#
+^ I can draw a bar graph.
+- Count your data first. Tally marks help.
+- Draw two lines: one across for the groups, one up for the numbers.
+- Write the scale with **equal** steps, starting at **0**.
+- Leave the same space between bars. Add labels and a title.
+> You counted 3 bikes, 8 cars and 1 bus. How high must your scale go? => At least to **8**, the biggest number.
+~ data = facts you collected
+~ label = a word that tells what something is
+? Where should the scale start? | 0 | 1 | 10 | The biggest number :: Then the bars show the true size.
+? What must be the same for every bar? | Its width | Its height | Its color | Its label :: Only the height should tell how many.
+! The scale goes 0, 2, 4, 7, 9. What is wrong? | The steps are not equal | It starts at 0 | It goes too high | Nothing :: From 4 to 7 is 3, but the other steps are 2.
+! You forgot the title. Why is that a problem? | People will not know what it shows | The bars will fall | The numbers change | It is not a problem :: Titles explain the graph.
+! Which data fits a bar graph? | How many kids like each fruit | A story about a pear | One kid's name | A map of a farm :: You compare groups.
+#
+^ I can use a line plot.
+- A **line plot** is a number line with an **X** above it for each thing.
+- It is good for showing **measurements**, like lengths.
+- Stacked X's mean that number came up more than once.
+- Count all the X's to find how many things were measured.
+> Lengths in cm: 4, 5, 5, 6, 5. Which number has the most X's? => 5 comes up **three** times, so 5.
+~ line plot = X's above a number line
+~ measurement = a number you get by measuring
+? What does one X stand for? | One thing measured | Ten things | The biggest number | A mistake :: Each thing gets one X.
+?n A plot has 2 X's over 3, 4 X's over 4 and 1 X over 6. How many things in all? | 7 | things | 0 :: 2 + 4 + 1 = 7
+! There are no X's over 5. That means | nothing measured 5 | five things were measured | 5 is the most | the plot is wrong :: No X means none.
+! Lengths: 7, 8, 8, 9, 9, 9. What will be tallest? | The stack over 9 | The stack over 7 | The stack over 8 | They are the same :: 9 comes up three times.
+!n The longest leaf is 12 cm and the shortest is 5 cm. How much longer is the longest? | 7 | cm | 0 :: 12 − 5 = 7
+#
+^ I can answer questions about data.
+- "How many in all?" means **add**. "How many more?" means **subtract**.
+- Some questions need two steps.
+- You can only answer what was asked in the survey.
+- Say your answer in a sentence.
+> Apples 8, pears 5, grapes 11. How many more like grapes than apples and pears together? => 8 + 5 = 13. 13 is more than 11. **None. It is 2 fewer.**
+~ survey = asking many people the same question
+?n Walk 9, bus 14, car 6. How many do not take the bus? | 15 | | 0 :: 9 + 6 = 15
+?n Dogs 13, cats 8. How many more people must choose cats to tie? | 5 | people | 0 :: 13 − 8 = 5
+!n 20 kids voted. 7 chose red, 6 chose blue. The rest chose green. How many chose green? | 7 | kids | 0 :: 20 − 7 − 6 = 7
+! A graph shows favorite pets in one class. What can you not tell? | The favorite pet of the whole country | Which pet is first | How many chose fish | How many voted :: Only one class was asked.
+! Monday 4, Tuesday 9, Wednesday 7. Which day had the most rain? | Tuesday | Monday | Wednesday | They tie :: 9 is the biggest.
+@g2 Two-step word problems | Read carefully, draw it, and take it one step at a time.
+#
+^ I can find what a problem asks.
+- Read the problem **two times**.
+- Find the **question**. It often comes at the end.
+- Find the numbers you need. Some numbers may not matter.
+- Say the problem in your own words.
+> *Sam is 7. He has 12 cards and buys 9 more. How many cards does he have?* Which number is not needed? => **7.** His age does not matter. 12 + 9 = 21.
+~ question = what you need to find
+~ needed = must have it to find the answer
+? *Lily has 3 cats, 15 beads and loses 6 beads. How many beads are left?* Which number is not needed? | 3 | 15 | 6 | All are needed :: The question is about beads.
+? Where is the question most often? | At the end | In the first word | In the title | There is none :: Look for the question mark.
+!n A bus with 4 wheels has 30 people. 12 get off. How many people are left? | 18 | people | 0 :: 30 − 12 = 18
+! What is a good first thing to do? | Read it all | Add every number | Write any answer | Skip it :: You need to know the story.
+! *Tom had some nuts. He ate 5. Now he has 8.* What do you need to find? | How many he had at first | How many he ate | How many he has now | How old he is :: The other two are given.
+#
+^ I can draw a picture to help.
+- You can draw dots, a **bar** or a number line.
+- A bar shows the whole and its parts.
+- If the whole is missing, **add** the parts. If a part is missing, **subtract**.
+- Keep it simple. Do not draw every hair on the dog!
+> There are 34 kids. 19 are girls. How many are boys? => Draw a bar of 34. One part is 19. The other is 34 − 19 = **15**.
+~ whole = all of it
+~ part = some of it
+?n The whole is 52. One part is 30. What is the other part? | 22 | | 0 :: 52 − 30 = 22
+? The two parts are 25 and 16. How do you find the whole? | Add them | Subtract them | Count to 16 | Draw 2 dots :: Parts make the whole.
+!n A box holds 80 pens. 46 are blue and the rest are black. How many are black? | 34 | pens | 0 :: 80 − 46 = 34
+! Which picture fits "3 plates with 5 grapes each"? | 3 circles with 5 dots in each | 5 circles with 3 dots in each | 8 dots | 3 dots and 5 dots :: Each plate gets 5.
+! Why draw a picture? | To see what the numbers mean | To fill time | To hide the answer | To color it :: It shows if you should add or subtract.
+#
+^ I can solve a problem with two steps.
+- Some problems need **two** steps. Ask: What do I need to know first?
+- Do the first step and write the answer. Use it in the second step.
+- Watch each part of the story. Some parts add and some take away.
+- Example: 15 birds, 6 fly off, 4 come back: 15 − 6 = 9, then 9 + 4 = 13.
+> You have $50. You buy a hat for $18 and a ball for $12. How much is left? => 50 − 18 = 32. 32 − 12 = **$20**.
+~ step = one part of the work
+?n There are 27 kids. 9 leave and then 5 come. How many now? | 23 | kids | 0 :: 27 − 9 + 5 = 23
+?n Ana has 14 shells. Ben has 6 more than Ana. How many do they have together? | 34 | shells | 0 :: 14 + 14 + 6 = 34
+!n A shop has 60 pies. It sells 25 in the morning and 18 in the afternoon. How many are left? | 17 | pies | 0 :: 60 − 25 − 18 = 17
+!n 3 boxes have 10 pens each. 4 pens are lost. How many pens are left? | 26 | pens | 0 :: 10 + 10 + 10 − 4 = 26
+! *Kim has 20 cards. She gives 8 to Lee and gets 3 from Jo.* What do you do? | 20 − 8 + 3 | 20 + 8 + 3 | 20 − 8 − 3 | 20 + 8 − 3 :: Gives away is minus. Gets is plus.
+#
+^ I can check that my answer makes sense.
+- Ask: is it too **big** or too **small**?
+- If things were taken away, you should have less than at the start.
+- Put your answer back in the story and see if it works.
+- Write the **unit**: 15 what? Apples? Dollars?
+> *28 ducks. 9 fly away. How many are left?* Max says 37. => 37 is more than 28, but ducks left. He added. The answer is **19**.
+~ makes sense = could be true in the story
+~ unit = what you are counting
+? You had $40 and spent some. Which answer cannot be right for what is left? | $55 | $12 | $30 | $5 :: You cannot have more after spending.
+? 21 kids sit in 2 rows. One row has 10. The other has 11. How do you check? | 10 + 11 = 21 | 21 + 10 = 31 | 11 − 10 = 1 | 2 + 21 = 23 :: The parts should make the whole.
+! The answer is 16. The question was "How long is the rope in feet?" What should you write? | 16 feet | 16 | 16 ropes | feet :: Always add the unit.
+! 48 + 21 is about | 70 | 50 | 30 | 90 :: 50 + 20 = 70.
+! *There are 33 kids and 40 hats. How many hats are left if each kid takes one?* Eva says 73. What did she do wrong? | She added when she should subtract | She counted kids twice | She used the wrong hats | Nothing :: 40 − 33 = 7.

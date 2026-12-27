@@ -1,0 +1,343 @@
+@y1 Differential calculus | The mathematics of instantaneous change, with proofs of why it works.
+#
+^ I can define and compute limits.
+. Move x toward 1 from each side and watch the height settle. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":1}}
+- **Definition**: lim_{x→a} f(x) = L means for every ε > 0 there is a δ > 0 with 0 < |x − a| < δ ⇒ |f(x) − L| < ε.
+- For f(x) = mx + b, δ = ε/|m| works.
+- **Techniques**: factor, rationalize, squeeze; sin x/x → 1; compare growth at infinity.
+- **Continuity** at a: limit equals f(a). On [a, b], continuous functions satisfy the **Intermediate Value** and **Extreme Value** theorems.
+> Prove lim_{x→2} (3x − 1) = 5 => |3x − 1 − 5| = 3|x − 2| < ε when **δ = ε/3**
+~ epsilon–delta definition = the exact meaning of a limit: outputs within ε whenever inputs are within δ
+~ squeeze theorem = a function trapped between two with the same limit has that limit
+?n For f(x) = 5x + 2 at x = 1, what is the largest δ that works for ε = 0.1? | 0.02 |  | 0 :: 0.1 ÷ 5 = 0.02
+? lim_{x→0} (1 − cos x)/x² = | 1/2 | 0 | 1 | does not exist :: Multiply by 1 + cos x.
+! In the limit definition, 0 < |x − a| says that | the value at a itself is ignored | x is positive | a is 0 | δ is small :: x ≠ a.
+! lim_{x→∞} (√(x² + 6x) − x) = | 3 | 0 | 6 | ∞ :: 6x/(√(x² + 6x) + x).
+!n What is lim as x → 0 of sin(6x)/(2x)? | 3 |  | 0 :: 6 ÷ 2 = 3
+! x³ + x − 1 has a root in (0, 1) by | the Intermediate Value Theorem | L'Hôpital's rule | the squeeze theorem | symmetry :: −1 to 1.
+#
+^ I can derive and apply the derivative rules.
+. The tangent line's slope is the limit of secant slopes. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":1},"layers":{"tangent":true}}
+- **Definition** f'(x) = lim_{h→0} (f(x + h) − f(x))/h. Differentiable implies continuous, not the reverse (|x|).
+- **Rules**: power, product fg' + f'g, quotient (f'g − fg')/g², **chain** f'(g)g'.
+- (e^{x})' = e^{x}; (ln x)' = 1/x; (a^{x})' = a^{x} ln a; sin' = cos; tan' = sec²; (tan⁻¹x)' = 1/(1 + x²); (sin⁻¹x)' = 1/√(1 − x²).
+- **Linear approximation** f(x) ≈ f(a) + f'(a)(x − a).
+> d/dx [x² e^{3x}] => 2xe^{3x} + 3x²e^{3x} = **xe^{3x}(2 + 3x)**
+~ derivative = the limit of average rates of change
+~ linear approximation = estimating a function by its tangent line
+? d/dx ln(cos x) = | −tan x | tan x | 1/cos x | −sin x :: Chain rule.
+?n f(x) = x³ − 4x. What is f'(2)? | 8 |  | 0 :: 3 × 4 − 4 = 8
+!n Use a tangent line at 25 to estimate √26. | 5.1 |  | 0 :: 5 + 1 ÷ 10 = 5.1
+! d/dx tan⁻¹(2x) = | 2/(1 + 4x²) | 1/(1 + 4x²) | 2/(1 + 2x²) | sec²(2x) :: Chain.
+! f(x) = |x| at 0 is | continuous, not differentiable | differentiable | discontinuous | undefined :: Corner.
+!n f(1) = 2, f'(1) = 3, g(1) = 4, g'(1) = 5. What is (fg)'(1)? | 22 |  | 0 :: 3 × 4 + 2 × 5 = 22
+#
+^ I can use implicit and logarithmic differentiation.
+. Any smooth curve looks straight up close, even if y is not given alone. | {"params":{"kind":1,"a":-1,"h":0,"k":4,"x":1},"layers":{"tangent":true}}
+- Differentiate both sides in x; each y gives a factor **dy/dx**; then solve.
+- **Inverse functions**: (f⁻¹)'(b) = 1/f'(a) where f(a) = b.
+- **Logarithmic**: for x^{x} or long products take ln first.
+- **Related rates** differentiate a relation in t.
+> x² + xy + y² = 7 at (1, 2) => 2x + y + (x + 2y)y' = 0, so y' = **−4/5**
+~ implicit differentiation = finding dy/dx without solving for y
+~ logarithmic differentiation = taking ln of both sides before differentiating
+? For x² + y² = 25, dy/dx = | −x/y | x/y | −y/x | 2x + 2y :: 2x + 2yy' = 0.
+? (x^{x})' = | x^{x}(ln x + 1) | x·x^{x−1} | x^{x} ln x | x^{x} :: ln y = x ln x.
+!n f(2) = 3 and f'(2) = 5. What is the derivative of f⁻¹ at 3? | 0.2 |  | 0 :: 1 ÷ 5 = 0.2
+!n For x² + y² = 25, what is dy/dx at (3, 4)? | -0.75 |  | 0 :: 0 − 3 ÷ 4 = -0.75
+! If xy = 12, then dy/dx = | −y/x | y/x | −x/y | 12/x :: y + xy' = 0.
+#
+^ I can solve optimization problems and justify the answer.
+. Find the top of the curve and check the slope there. | {"params":{"kind":1,"a":-1,"h":1,"k":5,"x":1},"layers":{"tangent":true}}
+- **Fermat**: an interior extremum has f' = 0 or no derivative.
+- **Closed interval method**: compare critical points and endpoints. On open intervals use the sign of f' or f''.
+- Reduce to one variable by a constraint, state the domain, answer the question asked.
+- **Newton's method** solves f' = 0 numerically: x_{n+1} = x_n − f(x_n)/f'(x_n).
+> Closed can, volume V, least metal => h = **2r**
+~ critical number = a point in the domain where f' is 0 or undefined
+~ Newton's method = following tangent lines to a root
+?n A box with a square base and no top has volume 32. What base side uses the least material? | 4 |  | 0 :: 32 ÷ 8 = 4
+?n Newton's method on x² − 5 starting at 2: what is the next value? | 2.25 |  | 0 :: 2 − (4 − 5) ÷ 4 = 2.25
+!n What is the greatest value of 6x − x² on [0, 2]? | 8 |  | 0 :: 6 × 2 − 2 × 2 = 8
+! f'' > 0 everywhere and f'(3) = 0. Then x = 3 is | the global minimum | a local maximum | an inflection point | nothing :: Convex.
+!n Two positive numbers have product 36. What is their smallest possible sum? | 12 |  | 0 :: 6 + 6 = 12
+#
+^ I can use the Mean Value Theorem.
+. Somewhere the tangent is parallel to the line joining the endpoints. | {"params":{"kind":1,"a":1,"h":0,"k":0,"x":1},"layers":{"tangent":true}}
+- **Rolle**: f(a) = f(b) ⇒ some c has f'(c) = 0. **MVT**: f'(c) = (f(b) − f(a))/(b − a).
+- Needs **continuous on [a, b]**, **differentiable on (a, b)**.
+- **Consequences**: f' = 0 ⇒ constant; f' > 0 ⇒ increasing; equal derivatives differ by a constant; |f'| ≤ M ⇒ |f(b) − f(a)| ≤ M|b − a|.
+- **L'Hôpital** rests on Cauchy's version.
+> Show |sin a − sin b| ≤ |a − b| => |cos c| ≤ 1 in the **MVT**
+~ Mean Value Theorem = some instantaneous rate equals the average rate
+~ Rolle's theorem = equal end values force a flat tangent between
+?n f(x) = x² on [2, 6]. What is c? | 4 |  | 0 :: (36 − 4) ÷ (6 − 2) ÷ 2 = 4
+? Why does the MVT fail for |x| on [−1, 1]? | It is not differentiable at 0 | It is not continuous | It is not defined | It is odd :: Corner.
+!n f(0) = 3 and f'(x) ≤ 4 for all x. What is the largest f(5) can be? | 23 |  | 0 :: 3 + 4 × 5 = 23
+! f' = g' on an interval. Then f − g is | constant | zero | linear | increasing :: Derivative 0.
+! x³ + 3x + 1 has at most one real root because | its derivative is never 0 | it is odd | it is cubic | f(0) = 1 :: Rolle.
+@y1 Sequences and series | When endless sums settle, and what they can represent.
+#
+^ I can decide whether sequences and series converge.
+. Think of terms as heights at whole-number x that approach a level. | {"params":{"kind":3}}
+- a_n → L: for every ε there is an N with |a_n − L| < ε for n > N.
+- **Monotone convergence**: bounded and monotone ⇒ converges.
+- Σa_n converges when **partial sums** do. Geometric: a/(1 − r), |r| < 1. Telescoping.
+- If a_n does not → 0 the series diverges; the converse fails.
+> a_1 = 1, a_{n+1} = √(2 + a_n) => increasing, below 2; limit L = √(2 + L): **2**
+~ monotone = always moving in one direction
+~ partial sum = the sum of the first n terms
+?n What is the limit of (3n² + 1)/(n² − n)? | 3 |  | 0 :: 3 ÷ 1 = 3
+? Σ 1/(n(n + 1)) from n = 1 equals | 1 | ∞ | 1/2 | 2 :: Telescopes.
+!n What is Σ from n = 0 of 3(0.4)ⁿ? | 5 |  | 0 :: 3 ÷ (1 − 0.4) = 5
+! A bounded sequence | need not converge | always converges | is monotone | tends to 0 :: (−1)ⁿ.
+! (1 + 2/n)ⁿ → | e² | 1 | 2 | ∞ :: Standard limit.
+#
+^ I can choose and apply convergence tests.
+. The integral test compares a sum with the area under a falling curve. | {"params":{"kind":3},"layers":{"area":true}}
+- **p-series** converge iff p > 1. **Integral**, **comparison**, **limit comparison** need positive terms.
+- **Alternating**: decreasing to 0 ⇒ converges, error ≤ first omitted term.
+- **Ratio** and **root**: L < 1 converges absolutely; > 1 diverges; 1 inconclusive.
+- **Absolute** convergence ⇒ convergence; conditional sums can be rearranged to any value (Riemann).
+> Σ n²/2ⁿ => ratio → 1/2: **converges**
+~ conditional convergence = converging, but not when all signs are made positive
+~ limit comparison = comparing two series by the limit of the ratio of terms
+? Σ 1/(n ln n) from n = 2 | diverges | converges | is geometric | telescopes :: Integral: ln ln n.
+? Σ (−1)ⁿ/√n is | conditionally convergent | absolutely convergent | divergent | geometric :: p = 1/2.
+! Σ (n + 1)/(n³ + 2) behaves like | Σ 1/n² | Σ 1/n | Σ 1/n³ | Σ n :: Limit comparison.
+! The ratio test gives limit 1. You should | try another test | conclude convergence | conclude divergence | stop :: No information.
+!n For Σ (−1)ⁿ⁺¹/n², stopping after 4 terms gives an error of at most what? | 0.04 |  | 0 :: 1 ÷ 25 = 0.04
+#
+^ I can work with power series.
+. Near its center a power series behaves like a polynomial. | {"params":{"kind":1,"a":1,"h":0,"k":1}}
+- Σc_n(x − a)ⁿ has a **radius R**: absolute convergence inside, divergence outside, endpoints checked separately.
+- R = lim |c_n/c_{n+1}| when it exists.
+- Inside R differentiate and integrate **term by term**; R is unchanged, endpoints may change.
+- From 1/(1 − x): ln(1 + x), tan⁻¹x, 1/(1 − x)².
+> Σ xⁿ/n => R = 1, interval **[−1, 1)**
+~ radius of convergence = distance from the center within which the series converges
+~ term-by-term = operating on each term of a series separately
+?n What is the radius of convergence of Σ (x/7)ⁿ? | 7 |  | 0 :: 7 × 1 = 7
+? Σ n xⁿ⁻¹ for |x| < 1 equals | 1/(1 − x)² | 1/(1 − x) | x/(1 − x) | ln(1 − x) :: Differentiate.
+! Σ n! xⁿ converges | only at x = 0 | everywhere | for |x| < 1 | for x < 0 :: R = 0.
+!n What is Σ from n = 1 of n/2ⁿ? | 2 |  | 0 :: 0.5 ÷ (0.5 × 0.5) = 2
+! 1/(1 + x²) = | Σ (−1)ⁿx²ⁿ | Σ x²ⁿ | Σ (−1)ⁿxⁿ | Σ x²ⁿ/n! :: Substitute −x².
+#
+^ I can use Taylor's theorem.
+. The tangent is the first Taylor polynomial; higher ones bend to match. | {"params":{"kind":3,"x":0},"layers":{"tangent":true}}
+- T_n(x) = Σ f⁽ᵏ⁾(a)(x − a)ᵏ/k!. **Remainder** R_n = f⁽ⁿ⁺¹⁾(c)(x − a)ⁿ⁺¹/(n + 1)! for some c between.
+- e^{x}, sin x, cos x equal their series for **all** x since R_n → 0.
+- Smooth does not imply analytic: e^{−1/x²} has all derivatives 0 at 0.
+- Uses: limits, integrals, error bounds, Euler's e^{ix} = cos x + i sin x.
+> Bound the error of sin x ≈ x on |x| ≤ 0.1 => ≤ 0.1³/6 ≈ **0.00017**
+~ Taylor polynomial = the polynomial that matches f and its derivatives at a point
+~ analytic = equal to its Taylor series near each point
+? The x⁴ coefficient of cos x is | 1/24 | −1/24 | 1/4 | 1/6 :: 1/4!.
+?n f(0) = 1, f'(0) = 0, f''(0) = −4. What does T₂ give at x = 0.5? | 0.5 |  | 0 :: 1 − 4 × 0.25 ÷ 2 = 0.5
+! lim_{x→0} (e^{x} − 1 − x)/x² = | 1/2 | 0 | 1 | ∞ :: Series.
+! The Maclaurin series of x e^{x} is | Σ xⁿ⁺¹/n! | Σ xⁿ/n! | Σ n xⁿ | Σ xⁿ/(n + 1)! :: Multiply.
+!n |f'''| ≤ 6 on [0, 1]. What bounds the error of T₂(1) about 0? | 1 |  | 0 :: 6 ÷ (3 × 2 × 1) = 1
+@y1 Introductory statistics | Learn from a sample, and say how sure you are.
+#
+^ I can describe data.
+. Symmetric mounds like this suit the mean; skewed shapes suit the median. | {"params":{"kind":1,"a":-1,"h":0,"k":5}}
+- **Variables**: categorical (nominal, ordinal), quantitative (discrete, continuous).
+- **Center** mean, median; **spread** s = √(Σ(x − x̄)²/(n − 1)), IQR. n − 1 makes s² unbiased.
+- **Plots**: histogram, boxplot, scatter. Outliers: beyond 1.5 IQR.
+- **Design**: random sampling allows generalizing; **random assignment** allows cause. Confounding, blinding, placebo.
+> 2, 4, 9 => mean 5, s² = (9 + 1 + 16)/2 = 13: s ≈ **3.6**
+~ confounder = a third factor linked to both variables
+~ standard deviation = typical distance from the mean
+?n What is the sample variance of 1, 3, 5? | 4 |  | 0 :: (4 + 0 + 4) ÷ 2 = 4
+? Volunteers in an online poll lead to | selection bias | random error only | blinding | confidence :: Not random.
+! Coffee drinkers get more lung cancer; smoking explains it. Smoking is a | confounder | placebo | response | sample :: Third variable.
+!n Values are 10, 12, 14, 16, 98. What is the median? | 14 |  | 0 :: (12 + 16) ÷ 2 = 14
+! Random assignment mainly protects against | confounding | small samples | outliers | rounding :: Balances groups.
+#
+^ I can use probability models.
+. For continuous variables probability is area under a curve. | {"params":{"kind":1,"a":-1,"h":0,"k":4},"layers":{"area":true}}
+- **Rules**: complement, addition, multiplication, conditional, **Bayes**.
+- **Binomial**(n, p): mean np, var np(1 − p). **Normal**(μ, σ): standardize. **Poisson**(λ): counts, mean = variance = λ.
+- **Sampling distribution** of x̄: mean μ, SE σ/√n, approximately normal by the **CLT**.
+- E(aX + b) = aE(X) + b; Var = a²Var(X).
+> Prevalence 2%, sensitivity 90%, specificity 90% => PPV = .018/.116 = **15.5%**
+~ Poisson distribution = a model for counts of rare events
+~ positive predictive value = chance of disease given a positive test
+?n μ = 100, σ = 15, n = 25. What is the standard error of the mean? | 3 |  | 0 :: 15 ÷ 5 = 3
+?n P(A) = 0.5, P(B|A) = 0.4. What is P(A and B)? | 0.2 |  | 0 :: 0.5 × 0.4 = 0.2
+!n Calls arrive 3 per hour. What is the variance of calls in 2 hours under a Poisson model? | 6 |  | 0 :: 3 × 2 = 6
+! The CLT says that for large n | sample means are about normal | data become normal | σ shrinks to 0 | samples are unbiased :: Of x̄.
+!n X is binomial with n = 50 and p = 0.2. What is its variance? | 8 |  | 0 :: 50 × 0.2 × 0.8 = 8
+#
+^ I can build confidence intervals.
+. The middle 95% of the bell reaches 1.96 standard errors each way. | {"params":{"kind":1,"a":-1,"h":0,"k":4},"layers":{"area":true}}
+- **Estimate ± critical value × SE**. Mean: x̄ ± t*s/√n, df n − 1. Proportion: p̂ ± z*√(p̂(1 − p̂)/n).
+- **Meaning**: 95% of intervals made this way capture the parameter.
+- Narrower: larger n, lower confidence. Halving the margin takes 4n.
+- Sample size for a proportion: n = (z*/m)² × 0.25.
+> x̄ = 50, s = 10, n = 100 => 50 ± 1.98: about **(48, 52)**
+~ margin of error = critical value times standard error
+~ t distribution = like the normal but with heavier tails, used when σ is estimated
+? *95% confident* means | the method captures the truth 95% of the time | 95% of data lie inside | P(μ inside) after seeing data is 0.95 | the sample is 95% right :: Method.
+?n p̂ = 0.5 and n = 400. With z* = 2, what is the margin of error? | 0.05 |  | 0 :: 2 × 0.5 ÷ 20 = 0.05
+!n With z* = 2, what n gives a margin of 0.02 for a proportion near 0.5? | 2500 |  | 0 :: (2 ÷ 0.02) × (2 ÷ 0.02) × 0.25 = 2500
+! Changing from 95% to 99% confidence makes the interval | wider | narrower | the same | centered elsewhere :: Larger critical value.
+! t is used rather than z since | σ is replaced by s | n is large | data are categorical | p is known :: Extra uncertainty.
+#
+^ I can carry out hypothesis tests.
+. The p-value is the tail area beyond your result. | {"params":{"kind":1,"a":-1,"h":0,"k":4},"layers":{"area":true}}
+- H₀ vs. H_a; test statistic = (estimate − null)/SE; **p-value** = P(data this extreme | H₀).
+- **Type I** α: false alarm. **Type II** β: miss. **Power** 1 − β rises with n, effect size, α.
+- **Tests**: one-sample t, two-sample t (Welch), **paired** t, z for proportions, **χ²**, **ANOVA**.
+- Significant ≠ important; report effect sizes. Many tests inflate false positives.
+> x̄ = 103, null 100, SE 1.5 => t = **2**: p ≈ 0.05
+~ p-value = chance of data at least this extreme if the null is true
+~ power = chance of detecting a real effect
+? Before/after weights of the same people need | a paired t test | a two-sample t test | χ² | ANOVA :: Differences.
+?n Twenty independent true nulls are tested at α = 0.05. How many false positives are expected? | 1 |  | 0 :: 20 × 0.05 = 1
+! p = 0.30 means | the data are consistent with H₀ | H₀ is proven | H₀ has a 30% chance | an error :: Fail to reject.
+! To compare means of four groups use | ANOVA | six t tests | a correlation | χ² :: F test.
+!n Estimate 12, null 10, SE 0.8. What is the test statistic? | 2.5 |  | 0 :: (12 − 10) ÷ 0.8 = 2.5
+#
+^ I can fit and interpret simple regression.
+. The line's steepness is the predicted change per unit of x. | {"params":{"kind":0,"a":1,"h":0,"k":1}}
+- ŷ = b₀ + b₁x; b₁ = r s_y/s_x. **R²** = share of variance explained.
+- **Assumptions (LINE)**: linear, independent, normal residuals, equal variance. Check residual plots.
+- Test H₀: β₁ = 0 with t = b₁/SE, df n − 2. **Prediction** intervals are wider than intervals for the mean.
+- Beware extrapolation, influential points, confounding.
+> b₁ = 0.6, SE 0.2 => t = **3**: evidence of a linear relation
+~ homoscedasticity = equal spread of residuals at all x
+~ prediction interval = a range for one new observation
+?n b₁ = 1.5 and SE = 0.5. What is t? | 3 |  | 0 :: 1.5 ÷ 0.5 = 3
+? A fan-shaped residual plot breaks the assumption of | equal variance | linearity | independence | a large n :: Spread.
+!n r = −0.7. What percent of the variance is explained? | 49 | % | 0 :: 0.7 × 0.7 × 100 = 49
+! Which is widest at the same x? | A prediction interval | A confidence interval for the mean | The residual | R² :: One person.
+! A 95% interval for β₁ is (−0.2, 1.4). The slope is | not significant at 5% | significant | negative | zero for sure :: Contains 0.
+@y1 Discrete math and logic | The mathematics of separate things, and of proof.
+#
+^ I can use logic.
+- **Connectives** ¬, ∧, ∨, →, ↔. p → q is false only when p true, q false. **Contrapositive** ¬q → ¬p is equivalent; converse is not.
+- **De Morgan**: ¬(p ∧ q) ≡ ¬p ∨ ¬q. p → q ≡ ¬p ∨ q.
+- **Quantifiers**: ¬∀x P ≡ ∃x ¬P. **Order matters**: ∀x∃y ≠ ∃y∀x.
+- **Sets**: ∪, ∩, complement, power set 2ⁿ, Cartesian product.
+> Negate *every student passed* => *some student **did not** pass*
+~ contrapositive = the statement ¬q → ¬p
+~ quantifier = *for all* or *there exists*
+? The contrapositive of *if it rains, I stay in* is | if I do not stay in, it does not rain | if I stay in, it rains | if it does not rain, I go out | it rains and I go out :: Swap and negate.
+?n How many subsets has a set with 6 elements? | 64 |  | 0 :: 2 × 2 × 2 × 2 × 2 × 2 = 64
+! ¬(p → q) is equivalent to | p ∧ ¬q | ¬p → ¬q | ¬p ∧ q | q → p :: The one false row.
+! ∀x∃y (y > x) over the integers is | true | false | undefined | a contradiction :: y = x + 1.
+! *If 2 + 2 = 5 then I am a bird* is | true | false | unknown | not a statement :: False hypothesis.
+#
+^ I can write proofs.
+- **Direct**: assume p, derive q. **Contrapositive**. **Contradiction**: assume ¬claim. **Cases**. **Counterexample** disproves ∀.
+- *n even* means n = 2k; *odd* n = 2k + 1. Use definitions, name variables, end clearly.
+- Iff needs **both directions**; set equality needs ⊆ both ways.
+- Classic: √2 irrational; infinitely many primes.
+> n² even ⇒ n even => contrapositive: n = 2k + 1 gives n² = 2(2k² + 2k) + 1, **odd**
+~ proof by contradiction = showing the opposite leads to an impossibility
+~ counterexample = one case that disproves a general claim
+? To disprove *all primes are odd* give | 2 | 9 | 3 | 1 :: Even prime.
+? The proof that √2 is irrational assumes | √2 = a/b in lowest terms | √2 is odd | 2 is prime only | a = b :: Then both even.
+! To prove *A if and only if B* you must show | A ⇒ B and B ⇒ A | only A ⇒ B | A or B | an example :: Both.
+! The sum of two odd numbers is even: (2a + 1) + (2b + 1) = | 2(a + b + 1) | 2ab + 1 | 2(a + b) + 1 | 4ab :: Factor.
+! Checking a claim for n = 1 to 1,000 | does not prove it for all n | proves it | disproves it | is induction :: Evidence only.
+#
+^ I can prove by induction.
+- **Base case** P(1); **inductive step** P(k) ⇒ P(k + 1). **Strong** induction assumes all smaller cases.
+- State the hypothesis clearly and **use it**.
+- **Recursion** pairs with induction: Fibonacci, trees, program correctness (**loop invariant**).
+- **Well-ordering**: every nonempty set of naturals has a least element.
+> 1 + 2 + … + n = n(n + 1)/2 => add k + 1: k(k + 1)/2 + (k + 1) = **(k + 1)(k + 2)/2**
+~ inductive hypothesis = the assumption that P(k) holds
+~ loop invariant = a statement true before and after each loop pass
+?n What is 1 + 2 + … + 40? | 820 |  | 0 :: 40 × 41 ÷ 2 = 820
+? Every integer over 1 has a prime factor: the natural method is | strong induction | a table | counterexample | cases on 2 :: Factors are smaller.
+!n What is the sum of the first 12 odd numbers? | 144 |  | 0 :: 12 × 12 = 144
+! A proof with a correct step but no base case | proves nothing | is complete | proves P(1) | is contradiction :: No start.
+! In the step for 2ⁿ > n, we use 2ᵏ⁺¹ = | 2·2ᵏ | 2ᵏ + 1 | 2ᵏ + 2 | k·2ᵏ :: Then > 2k ≥ k + 1.
+#
+^ I can count.
+- **Product, sum** rules; **permutations** n!/(n − r)!; **combinations** C(n, r). **Inclusion–exclusion** |A ∪ B| = |A| + |B| − |A ∩ B|.
+- **Stars and bars**: C(n + k − 1, k − 1) ways to give n alike items to k people.
+- **Pigeonhole**: n + 1 objects in n boxes ⇒ a box with 2.
+- **Binomial theorem**; Pascal: C(n, r) = C(n − 1, r − 1) + C(n − 1, r). Recurrences.
+> 7 cookies to 3 children => C(9, 2) = **36**
+~ pigeonhole principle = more items than boxes forces sharing
+~ inclusion–exclusion = add sizes, subtract overlaps
+?n How many 3-person committees come from 8 people? | 56 |  | 0 :: 8 × 7 × 6 ÷ 6 = 56
+?n How many integers 1 to 100 are divisible by 2 or 5? | 60 |  | 0 :: 50 + 20 − 10 = 60
+!n How many arrangements has LEVEL? | 30 |  | 0 :: 120 ÷ (2 × 2) = 30
+!n How many people guarantee that two share a birth month? | 13 |  | 0 :: 12 + 1 = 13
+!n How many ways can 5 identical coins go into 3 jars? | 21 |  | 0 :: 7 × 6 ÷ 2 = 21
+#
+^ I can reason about graphs and relations.
+- **Graph**: vertices, edges; Σdegrees = 2|E|. **Trees**: connected, no cycles, n − 1 edges. **Bipartite** ⇔ no odd cycle.
+- **Euler circuit** ⇔ connected, all degrees even. **Hamilton** cycle: hard. **Planar**: V − E + F = 2. Four colors.
+- **Relations**: reflexive, symmetric, transitive = **equivalence** → classes. Partial orders.
+- **Functions**: injective, surjective, bijective; countable sets.
+> Königsberg: 4 odd vertices => **no** Euler walk
+~ bijection = one-to-one and onto
+~ equivalence relation = reflexive, symmetric and transitive
+?n A tree has 15 vertices. How many edges? | 14 |  | 0 :: 15 − 1 = 14
+? How many odd-degree vertices can a graph have? | An even number | Any number | Exactly 1 | Always 2 :: Handshake.
+!n A connected planar graph has 8 vertices and 12 edges. How many faces? | 6 |  | 0 :: 2 − 8 + 12 = 6
+!n How many edges has the complete graph on 7 vertices? | 21 |  | 0 :: 7 × 6 ÷ 2 = 21
+! *Has the same remainder mod 5* is | an equivalence relation | a partial order | not transitive | a function :: 5 classes.
+@y1 Elementary number theory | The hidden structure of whole numbers, and the math behind encryption.
+#
+^ I can use divisibility.
+- a | b means b = ak. If d divides a and b, it divides any ma + nb.
+- **Division algorithm**: a = bq + r, 0 ≤ r < b.
+- **Euclidean algorithm**: gcd(a, b) = gcd(b, a mod b). **Bézout**: gcd = ax + by.
+- ax + by = c is solvable in integers iff gcd(a, b) | c. lcm·gcd = ab.
+> gcd(252, 198) => 54, 36, 18, 0: **18**
+~ gcd = the largest common divisor
+~ Bézout's identity = the gcd is a whole-number combination of a and b
+?n What is gcd(84, 60)? | 12 |  | 0 :: 84 ÷ 7 = 12
+? Which has integer solutions? | 6x + 9y = 15 | 6x + 9y = 10 | 4x + 6y = 7 | 10x + 5y = 3 :: gcd 3 divides 15.
+!n What is −17 mod 5? | 3 |  | 0 :: 4 × 5 − 17 = 3
+!n gcd(12, 18) = 6. What is lcm(12, 18)? | 36 |  | 0 :: 12 × 18 ÷ 6 = 36
+! If a divides both b and c, then a must divide | 3b − 2c | b/c | b + 1 | c + a + 1 :: Combination.
+#
+^ I can reason about primes.
+- **Euclid's lemma**: p | ab ⇒ p | a or p | b. **Fundamental theorem of arithmetic**: unique factorization.
+- **Infinitely many**: p₁…p_n + 1 has a new prime factor. **Sieve**; test up to √n.
+- Number of divisors of p^{a}q^{b}: (a + 1)(b + 1). **Prime number theorem**: π(x) ~ x/ln x.
+- Open: twin primes, Goldbach.
+> 360 = 2³·3²·5 => 4·3·2 = **24** divisors
+~ fundamental theorem of arithmetic = each integer over 1 factors into primes in one way
+~ sieve = crossing out multiples to leave primes
+?n How many divisors has 72 = 2³ × 3²? | 12 |  | 0 :: (3 + 1) × (2 + 1) = 12
+? To show 211 is prime, test primes up to | 13 | 211 | 105 | 7 :: √211 ≈ 14.5.
+!n What is the largest power of 2 dividing 10!? Give the exponent. | 8 |  | 0 :: 5 + 2 + 1 = 8
+! In Euclid's proof, p₁p₂…p_n + 1 is | not divisible by any listed prime | always prime | even | a square :: Remainder 1.
+! 6 divides 4 × 3 but neither factor. This shows Euclid's lemma needs | a prime | an even number | a gcd of 6 | large numbers :: 6 composite.
+#
+^ I can solve congruences.
+- a ≡ b (mod n) iff n | a − b. Add, multiply freely; **divide only** by numbers coprime to n.
+- **Inverse** of a exists iff gcd(a, n) = 1. ax ≡ b has solutions iff gcd(a, n) | b.
+- **Chinese Remainder Theorem**: coprime moduli ⇒ one solution mod the product.
+- Tests: digit sum mod 9; alternating mod 11.
+> 3x ≡ 5 (mod 7) => 3⁻¹ = 5: x ≡ 25 ≡ **4**
+~ congruent = having the same remainder
+~ modular inverse = a number that multiplies to 1 mod n
+?n What is the inverse of 2 mod 9? | 5 |  | 0 :: (9 + 1) ÷ 2 = 5
+? 6x ≡ 4 (mod 9) has | no solution | one | three | nine :: 3 does not divide 4.
+!n x ≡ 2 (mod 3) and x ≡ 3 (mod 5). What is the smallest positive x? | 8 |  | 0 :: 3 + 5 = 8
+!n What is 7 × 8 mod 10? | 6 |  | 0 :: 7 × 8 − 50 = 6
+! What day is 100 days after a Monday? | Wednesday | Tuesday | Thursday | Monday :: 100 mod 7 = 2.
+#
+^ I can use Fermat's and Euler's theorems.
+- **Fermat**: a^{p−1} ≡ 1 (mod p), p ∤ a. **Euler**: a^{φ(n)} ≡ 1, gcd(a, n) = 1. φ(p) = p − 1; φ(pq) = (p − 1)(q − 1).
+- Reduce exponents mod φ(n). **Wilson**: (p − 1)! ≡ −1.
+- **RSA**: n = pq; e coprime to φ; d = e⁻¹ mod φ; c = m^{e}; m = c^{d}. Safe since factoring n is hard.
+- **Repeated squaring** computes powers fast.
+> 3^{100} mod 7 => 100 = 6·16 + 4: 3⁴ = 81 ≡ **4**
+~ Euler's φ function = how many numbers up to n are coprime to n
+~ RSA = a public-key code based on factoring
+?n What is φ(35)? | 24 |  | 0 :: 4 × 6 = 24
+?n What is 2¹⁰ mod 11? | 1 |  | 0 :: 1024 − 93 × 11 = 1
+!n RSA with p = 3, q = 11, e = 3. What is the decryption exponent d? | 7 |  | 0 :: (20 + 1) ÷ 3 = 7
+!n What is 5³² mod 31? | 25 |  | 0 :: 5 × 5 = 25
+! RSA would break if someone could quickly | factor large numbers | multiply | add | find primes :: φ(n).

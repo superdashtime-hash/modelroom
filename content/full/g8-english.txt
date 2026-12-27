@@ -1,0 +1,494 @@
+@g8 Verbals, voice and mood | Verb forms that act like nouns, change focus or set a mood.
+#
+^ I can use gerunds, participles and infinitives.
+- **Verbal**: a verb form used as another part of speech. **Gerund** (-ing as a **noun**): *Swimming is fun.* **Participle** (-ing/-ed as an **adjective**): *the **broken** cup*. **Infinitive** (to + verb; noun, adjective or adverb): *I came **to help**.*
+- Test for a gerund: replace it with *it*.
+- **Phrases**: *Running late, Mia called.* (participial)
+> *Baking bread calms me.* => ***Baking bread*** is a **gerund phrase**, the subject
+~ gerund = an -ing form used as a noun
+~ participle = a verb form used as an adjective
+~ infinitive = to plus a verb
+? *The crying baby slept.* *Crying* is a | participle | gerund | infinitive | main verb :: It describes baby.
+? *She loves to paint.* *To paint* is | an infinitive | a gerund | a participle | a preposition phrase :: To + verb.
+! In *Reading at night hurts his eyes*, *Reading at night* is a | gerund phrase | participial phrase | infinitive phrase | clause :: It is the subject.
+! *Exhausted by the climb, we rested.* The opening is a | participial phrase | gerund phrase | infinitive phrase | sentence :: It describes we.
+! Which *to* phrase is not an infinitive? | to the store | to run | to be | to win :: Store is a noun.
+#
+^ I can use active and passive voice.
+- **Active**: subject **does** it: *The cat ate the fish.* **Passive**: subject **receives** it: be + past participle: *The fish was eaten (by the cat).*
+- Active is shorter and stronger. Use passive if the doer is **unknown, unimportant or hidden**: *The bank was robbed.*
+- Test: add *by zombies* after the verb. If it works, it is passive.
+> *Mistakes were made.* => Passive that **hides who** made them
+~ active voice = the subject does the action
+~ passive voice = the subject receives the action
+? Which is passive? | The song was sung by Ana. | Ana sang the song. | Ana was singing. | Ana will sing. :: Song receives.
+? Make active: *The ball was thrown by Leo.* | Leo threw the ball. | The ball threw Leo. | Leo was thrown. | The ball was Leo's throw. :: Doer first.
+! When is passive best? | The window was broken during the night. | I was loved by the cake. | Homework was done by me. | A goal was scored by her in the final. :: Doer unknown.
+! *They were running.* This is | active | passive | subjunctive | a gerund :: Past progressive; they run.
+! Why might a company say *Errors were made*? | To avoid naming who | To be exact | To save words | It is active :: No doer.
+#
+^ I can use verb moods.
+- **Indicative**: facts. **Imperative**: commands. **Interrogative**: questions. **Conditional**: *would, could, might*. **Subjunctive**: wishes, things not true, demands: *If I **were** king … I ask that he **be** quiet.*
+- *I wish I **were** taller* (not was).
+- After *demand, suggest, insist that*: base verb: *that she **go***.
+> *If she ___ here, she would laugh.* => **were**
+~ mood = the verb form that shows the speaker's attitude
+~ subjunctive = the mood for wishes and things that are not so
+? *Close the door.* | Imperative | Indicative | Subjunctive | Conditional :: A command.
+? *I would go if I could.* | Conditional | Imperative | Interrogative | Indicative only :: Would.
+! *The coach insists that he ___ on time.* | be | is | was | being :: Subjunctive.
+! Which is right? | If I were you, I'd rest. | If I was you, I'd rest. | If I am you, I'd rest. | If I be you, I'd rest. :: Not true, so were.
+! *Whales are mammals.* | Indicative | Imperative | Subjunctive | Conditional :: A fact.
+#
+^ I can fix shifts in voice and mood.
+- Stay in one **voice**: *He opened the door, and a noise **was heard*** → *and **heard** a noise*.
+- Stay in one **mood**: *Wash the rice, and then you should boil it* → *Wash the rice, and then **boil** it.*
+- Also avoid shifts in **tense** and **person**.
+> *If I were rich and I was free …* => *If I were rich and **free***
+~ shift = an unneeded change in voice, mood, tense or person
+? Fix: *Sam cooked dinner, and the dishes were washed by him.* | Sam cooked dinner and washed the dishes. | Dinner was cooked, and Sam washed. | Sam was cooked. | Dishes washed Sam. :: Both active.
+? *Turn left, and you should stop at the light.* The shift is in | mood | tense | number | spelling :: Command, then statement.
+! Which has no shift? | Read the page and answer the question. | Read the page, and you must answer. | One should read, and then answer it, you. | The page is read, and answer it. :: Two commands.
+! *She ran home and eats lunch.* The shift is in | tense | voice | mood | person :: Ran, eats.
+! Fix: *When you train hard, a person improves.* | When you train hard, you improve. | When one trains, you improve. | When a person train, you improves. | Train hard, a person improves. :: Same person.
+@g8 Ellipsis, dash and hyphen | Tiny marks with exact jobs.
+#
+^ I can show a pause or break.
+- **Comma**: light pause. **Dash** (—): sudden break or strong stress: *He opened it—empty.* **Ellipsis** (…): trailing off: *I thought maybe …*
+- Colon before a list or explanation after a full sentence. Semicolon joins two full sentences.
+- Do not overuse dashes.
+> *I was going to say never mind.* => *I was going to say**—**never mind.*
+~ ellipsis = three dots for a trailing thought or missing words
+~ em dash = a long dash for a sharp break
+? Which mark shows a voice trailing off? | Ellipsis | Dash | Colon | Hyphen :: …
+? Which shows a sudden break? | Dash | Comma | Hyphen | Period :: Sharp.
+! Best: *She had one fear__heights.* | a colon or dash | a hyphen | an ellipsis only | no mark :: It names the fear.
+! *Wait … did you hear that?* The ellipsis shows | a pause | missing words | a list | a title :: Listening.
+! Which uses a comma rightly for a pause? | After the storm, we slept. | After, the storm we slept. | After the storm we, slept. | After the, storm we slept. :: After the opening phrase.
+#
+^ I can mark words left out of a quote.
+- Use **…** where you leave words out; keep the **meaning**.
+- Usually not at the start or end of a quote. After a full sentence, a period + three dots (four in all).
+- **[Brackets]** for a word you change or add.
+- Cutting *not* is dishonest.
+> *"The plan, which took years, failed."* => *"The plan … failed."*
+~ omit = leave out
+~ brackets = marks for words you add inside a quote
+? Original: *The film, though long, is brilliant.* Fair cut: | "The film … is brilliant." | "The film is … long." | "… though … long" | "The film is brilliant." :: Dots show the gap.
+? What are brackets for? | Your own added or changed words | Missing words | Titles | Lists :: [She] went.
+! Original: *It is hardly a success.* Which is dishonest? | "It is … a success." | "It is hardly a success." | It is "hardly a success." | "hardly a success" :: It turns the meaning around.
+! *"They won"* becomes *"[The twins] won"* to | make clear who | shorten | hide | correct spelling :: Clarity.
+! How many dots after a complete sentence in a quote? | Four, counting the period | Two | Three only | Five :: Period + ellipsis.
+#
+^ I can use hyphens.
+- **Compound adjective before a noun**: *a well-known actor*; after it, none: *the actor is well known*.
+- Not after **-ly** adverbs: *a newly built house*.
+- Numbers *twenty-one*; fractions *two-thirds*; *ex-, self-, all-*: *self-aware*. *re-sign* / *resign*.
+- **Hyphen** (-) joins; **dash** (—) separates.
+> *a ten year old boy* => *a **ten-year-old** boy*
+~ hyphen = a short line that joins words
+~ compound adjective = two or more words acting as one adjective
+? Which is right? | a high-speed train | a highspeed-train | a high speed-train | a high—speed train :: One idea.
+? Which needs no hyphen? | a quickly made meal | a last-minute plan | a blue-green sea | a full-time job :: -ly adverb.
+! *The man eating shark* or *the man-eating shark*? For a dangerous shark, use | man-eating | man eating | maneating shark's | man—eating :: Otherwise a man is eating.
+! *He is well known.* This is | correct | missing a hyphen | missing a dash | missing a comma :: After the noun.
+! *I will re-sign the contract* means | sign it again | quit | read it | tear it up :: Hyphen changes meaning.
+#
+^ I can review capitalization.
+- Proper nouns and adjectives: *Japan, Japanese*. **Regions** (*the South*), not directions (*drive south*). **Courses** (*Biology 1*, *Spanish*), not subjects (*biology*).
+- **Titles** before a name: *Aunt Rosa*; *my aunt*. *Mom* as a name; *my mom*.
+- Not seasons. Yes to days, months, holidays, historical events.
+- First word in a quoted sentence.
+> *my uncle lives in the west and studies french.* => *My uncle lives in the **West** and studies **French**.*
+~ proper adjective = an adjective made from a proper noun
+? Which is right? | We drove north to visit Aunt Kim. | We drove North to visit aunt Kim. | We drove north to visit aunt Kim. | We drove North to visit Aunt kim. :: Direction small, title big.
+? Which needs a capital? | french class | winter | history | my dad :: Languages.
+! Which is right? | I asked Mom and my dad. | I asked mom and my Dad. | I asked Mom and my Dad. | I asked mom and my dad. :: Name vs. my.
+! *the civil war of the U.S.* should be | the Civil War | the civil War | The civil war | the Civil war :: A named event.
+! Which is wrong? | She loves Spring. | She was born in May. | It is Monday. | He is from the Midwest. :: Seasons are lowercase.
+@g8 Analyzing evidence | Choose the proof that does the most work.
+#
+^ I can pick the strongest evidence.
+- **Strongly supports** = directly, clearly, with few other meanings.
+- Rank choices: proves it / fits it / only mentions the topic / against it.
+- Include evidence that shows the text leaves something **uncertain**.
+- For paired questions: answer first, then find the line that made you think so.
+> Claim: *The narrator regrets leaving.* => *"I still set two plates."* beats *"I left in May."*
+~ inference = a conclusion drawn from evidence
+? Claim: *Mr. Ito is respected.* Strongest? | The room rose when he entered | He wore gray | He was sixty | He sat down :: An act of respect.
+? Evidence that fits two opposite claims is | weak | strong | proof | a theme :: It decides nothing.
+! Claim: *The town distrusts strangers.* Weakest? | The inn has twelve rooms | Curtains closed as he passed | No one gave directions | The clerk asked him to leave :: Neutral fact.
+! *The author hints but never says who set the fire.* A good reader | notes that it is uncertain | names one as fact | ignores it | invents proof :: Text leaves it open.
+! After answering an inference question, you should | find the line that supports it | move on | change it | count words :: Prove it.
+#
+^ I can link theme to plot.
+- **Plot events** test the idea; the **turning point** often shows the theme.
+- Follow cause: choice → result → what is learned.
+- **Dialogue** and single incidents move action **and** reveal character.
+- State a theme as a full claim, then prove with 2–3 events.
+> She lies to win; she wins; she eats alone. => ***Winning by a lie costs more than losing.***
+~ turning point = the moment after which things cannot go back
+? What part of the plot most often reveals theme? | Climax and its results | The first line | The setting's name | The chapter list :: The test and its answer.
+? A line of dialogue makes a brother leave home. It | propels the action | is filler | ends the theme | is setting :: It causes an event.
+! Hoarding food, he loses his family. The theme concerns | greed | travel | weather | school :: Choice and cost.
+! *"I was never brave," she said, stepping onto the ice.* This reveals | courage she does not see in herself | cowardice | the season | the climax only :: Action against words.
+! Which is a theme, not plot? | Trust is built slowly. | Ben finds a map. | The boat sinks. | They reach shore. :: A statement of life.
+#
+^ I can trace a central idea.
+- See how it is **introduced**, **developed** by supporting ideas, and **refined** to the end.
+- Watch **shifts**: *but, yet, more recently*.
+- Connections: comparisons, analogies, categories.
+- Ask of each paragraph: adds? limits? gives an example?
+> P1: *Sleep helps memory.* P2: study. P3: *But naps too long can hurt.* => Refined: **the right amount** of sleep helps
+~ refine = make an idea more exact
+? A paragraph starting *Yet this is only part of the story* will | limit or add to the idea | repeat it | end it | define it :: A shift.
+? An analogy between the heart and a pump | explains how it works | argues | tells a story | disproves :: A familiar comparison.
+! A supporting idea is | a point that builds the central idea | a hobby | the title | a counterclaim always :: One step in the case.
+! The last paragraph says *what matters is not speed but care*. It | refines the central idea | lists facts | changes topic | cites :: Sharper statement.
+! A central idea that changes across the text is | developed | broken | false | missing :: Growth.
+#
+^ I can write an objective summary.
+- Central idea + key support + relation of parts; **no** opinion, quotes or small detail.
+- About one-fourth or less. Name title and author.
+- Do not use your own knowledge.
+- Compare: **paraphrase** same length; **analysis** explains how and why.
+> *In "Night Shift," R. Cole argues that late work harms health, citing sleep loss and accidents.*  => Title, author, idea, support: **complete**
+~ analysis = explaining how or why a text works
+? Which is analysis, not summary? | The short sentences create panic. | The boat sinks. | Cole gives three examples. | The town rebuilds. :: Explains effect.
+? What must be left out? | Your judgment | Title | Key ideas | Order :: Objective.
+! *Cole foolishly claims …* breaks which rule? | No opinion | Name the author | Be short | Use present tense :: Foolishly.
+! Adding facts you know from TV is wrong because | the summary covers only this text | they are false | they are long | TV is bad :: Stick to the source.
+! Which is best for a story? | A boy hides a stolen watch, but guilt leads him to return it. | A great story! | The watch is gold with a chain. | He, she, they, it. :: Whole arc.
+@g8 Irony, humor and point of view | The gap between what is known, said and expected.
+#
+^ I can explain dramatic irony.
+- **Dramatic**: audience knows, character does not. Creates **suspense** (danger) or **humor** (comedy).
+- *Romeo and Juliet*: we know she only sleeps.
+- Ask: Who knows what, and how does it make us feel?
+> We see the shark; the swimmer sings. => **Fear**
+~ dramatic irony = the audience knows something a character does not
+? A boy praises his kind neighbor; we know the neighbor stole his bike. | Dramatic irony | Verbal irony | Pun | Hyperbole :: We know more.
+? In a comedy, dramatic irony usually creates | humor | boredom | rhyme | grief only :: We wait for them to find out.
+! It needs | a gap in knowledge | a rhyme | a narrator who lies | a sad end :: Between us and them.
+! We know the bridge is out as the train speeds up. Effect? | Suspense | Calm | Humor | Nostalgia :: Danger ahead.
+! Which is dramatic irony? | We know the gift is empty; he thanks her | He says "great" at bad news | A fire station burns | He is late :: Audience knows.
+#
+^ I can tell verbal from situational irony.
+- **Verbal**: saying the opposite: *Lovely weather* in a storm. **Sarcasm** is verbal irony meant to hurt.
+- **Situational**: result is the opposite of what is expected: a lifeguard who cannot swim.
+- **Not** irony: mere bad luck (rain on your wedding day).
+- **Pun, understatement, hyperbole** also make humor. **Satire** mocks to change things.
+> *"I'm thrilled,"* said Ed, holding the bill. => **Verbal**
+~ verbal irony = saying the opposite of what you mean
+~ situational irony = an outcome opposite to what is expected
+~ satire = humor that criticizes
+? A pilot is afraid of heights. | Situational | Verbal | Dramatic | Pun :: Unexpected.
+? *Nice job,* he said to the boy who broke the vase. | Verbal irony | Situational | Dramatic | Simile :: Opposite.
+! *It's just a scratch,* says a man with a broken arm. | Understatement | Hyperbole | Pun | Satire :: Says far less.
+! *I used to be a baker, but I couldn't make enough dough.* | Pun | Satire | Understatement | Situational irony :: Dough = money.
+! A cartoon showing leaders as babies fighting is | satire | a pun only | dramatic irony | an ode :: Mocks to criticize.
+#
+^ I can compare what characters know.
+- **Differences** in viewpoint between characters, or character and reader, drive tension or humor.
+- **Unreliable narrator**: too young, biased, lying or ill. Watch for clues that do not fit.
+- **Limited** view hides; **omniscient** shows.
+- Track: *A thinks … B knows … we know …*
+> A child narrator: *Dad and his friends talk quietly in the cellar at night.* => We guess **secret, dangerous work**
+~ unreliable narrator = a narrator we cannot fully trust
+? A narrator who insists he is calm while his hands shake is | unreliable | omniscient | objective | a foil :: Clues disagree.
+? Why use a child narrator? | We see more than they do | Easier spelling | It is always funny | Shorter :: A gap.
+! A scene told twice by two characters shows | how viewpoint shapes truth | an error | a flashback only | satire :: Different versions.
+! A clue that a narrator lies: | others react oddly to him | he is tall | he uses *I* | he is old :: Something is off.
+! Third omniscient lets readers | know all minds | know one mind | know nothing | be a character :: All-knowing.
+#
+^ I can explain how suspense is built.
+- **Withhold** information, **foreshadow**, **slow** the pace, a **ticking clock**, isolation, raise **stakes**.
+- Short sentences, sounds, dark places.
+- **Surprise** comes without warning; **suspense** makes you wait.
+- **Cliffhanger**: stop at the peak.
+> *Three minutes. The second key did not fit.* => **clock + obstacle**
+~ suspense = nervous waiting for what will happen
+~ cliffhanger = an ending that leaves you in doubt
+? A bomb with a timer adds | a ticking clock | a pun | a theme | comic relief :: Time runs out.
+? Hitchcock: showing the bomb under the table before it goes off creates | suspense | surprise | humor | boredom :: We wait.
+! Which slows time to build tension? | The handle turned. A little. Then a little more. | He left and lived happily. | Years went by. | It was opened. :: Tiny steps.
+! Raising the stakes means | more to lose | higher walls | a new setting | longer words :: It matters more.
+! Ending a chapter with *Then the lights went out* is | a cliffhanger | exposition | resolution | an allusion :: Read on.
+@g8 Allusion and modern retellings | Old stories wearing new clothes.
+#
+^ I can explain allusions to myth and sacred texts.
+- **Greek/Roman**: Icarus (flew too high; pride), Sisyphus (endless task), Narcissus (self-love), Odyssey (long journey), Prometheus (stole fire).
+- **Bible**: Eden (paradise), Cain and Abel (jealous brothers), Noah (flood), Job (patience in suffering), Judas (betrayal).
+- An allusion brings a **whole story** in a few words.
+> *He flew too close to the sun.* => **Icarus**: ambition led to a fall
+~ allusion = a brief reference to a known story
+~ myth = an old story that explains the world or beliefs
+? A *Sisyphean* task is | endless and useless | quick | heroic | secret :: The rock rolls back.
+? Calling a friend *Judas* means | he betrayed me | he is wise | he is patient | he is rich :: Kiss of betrayal.
+! *Their garden was a small Eden.* | It was a paradise | It was flooded | It was cursed | It was large :: Genesis.
+! *The patience of Job* means | patience in great suffering | patience at work | none | quick anger :: He lost all.
+! Someone always looking at their own photos is a | Narcissus | Prometheus | Noah | Job :: In love with his reflection.
+#
+^ I can use traditional stories.
+- **Myth** (gods), **legend** (maybe a real person: Robin Hood), **fairy tale**, **folktale**, **fable**, **epic** (long hero poem), **trickster** tale (Anansi, Coyote).
+- Shared patterns: rule of three, magic helper, forbidden thing, test, reward.
+- Cultures tell alike stories: hundreds of **Cinderellas**.
+> A clever spider fools a lion. => **Trickster** tale (Anansi)
+~ epic = a long poem about a hero's deeds
+~ trickster = a clever character who breaks rules
+? King Arthur is a | legend | fable | news report | memoir :: Perhaps a grain of truth.
+? Which is an epic? | *The Odyssey* | *The Tortoise and the Hare* | *Cinderella* | *Coyote and the Stars* :: Homer.
+! Three brothers, three wishes, three tries show | the rule of three | satire | irony | rhyme :: A folk pattern.
+! Myths often explain | how things came to be | recipes | news | grammar :: Thunder, seasons.
+! Why do many cultures have flood stories? | Floods struck many river peoples | They copied one book | Chance only | TV :: Shared experience.
+#
+^ I can spot archetypes.
+- **Archetype**: a pattern of character or plot found everywhere: **hero, mentor, shadow (villain), trickster, shapeshifter, innocent, threshold guardian**.
+- **Hero's journey**: ordinary world → call → refusal → mentor → crossing → tests → ordeal → reward → return changed.
+- Symbols: light/dark, water, forest.
+- Good writers **bend** the pattern.
+> Yoda, Gandalf, Dumbledore => **Mentor**
+~ archetype = a pattern of character or story seen across cultures
+~ hero's journey = the common path of a hero who leaves, is tested and returns
+? Who gives the hero advice and tools? | Mentor | Shadow | Innocent | Guardian :: Guide.
+? In the hero's journey, what follows the call? | Often a refusal | The return | The reward | The end :: Doubt.
+! A guard at the gate who tests the hero is a | threshold guardian | mentor | trickster | sidekick :: Before the new world.
+! Entering a dark forest often stands for | the unknown | home | victory | wealth :: Symbol.
+! A story where the princess saves herself | bends an archetype | has none | is a myth | is an error :: New twist.
+#
+^ I can compare versions.
+- What is **kept** (plot bones, conflict), **changed** (setting, gender, ending, narrator), and **why**?
+- *West Side Story* ← *Romeo and Juliet*. *The Lion King* ← *Hamlet*. *Percy Jackson* ← Greek myth.
+- A new version speaks to **its own time**.
+- *The new version **renders the old new** by …*
+> Cinderella as a robot mechanic (*Cinder*). => Kept: stepmother, ball. Changed: **future, plague**. Adds: who counts as human?
+~ retelling = an old story told in a new way
+? *West Side Story* moves *Romeo and Juliet* to | New York gangs | Rome | space | a farm :: 1950s.
+? What is usually kept in a retelling? | The main conflict | The clothes | Every word | The date :: Bones.
+! *Wolf's side of the Three Little Pigs* changes the | narrator | wolf | houses | number three :: Point of view.
+! Why change the ending? | To question the old message | By mistake | To shorten it | To rhyme :: New values.
+! The best comparison sentence is | By setting it in a school, the author shows that rivalry begins early. | Both are good. | One is old. | They differ. :: Change + effect.
+@g8 Rhetoric and persuasion | How words move people, for good or ill.
+#
+^ I can identify ethos, pathos and logos.
+- **Ethos**: trust, character, expertise. **Pathos**: emotion. **Logos**: logic, facts, numbers.
+- (**Kairos**: right time.)
+- Good arguments blend them. **Pathos alone** is weak.
+> *As a nurse for 20 years …* => **ethos**
+~ ethos = appeal to trust and character
+~ pathos = appeal to emotion
+~ logos = appeal to logic
+? *Studies show a 40% drop in accidents.* | Logos | Pathos | Ethos | Kairos :: Data.
+? A picture of a shivering puppy uses | pathos | logos | ethos | none :: Pity.
+! *I've coached this team to three titles.* | Ethos | Pathos | Logos | Fallacy :: Credibility.
+! *Now, while the river is still clean, we must act.* | Kairos | Ethos | Logos | Irony :: Timing.
+! Best mix for a science fair judge: | logos with some ethos | pathos only | jokes | threats :: Evidence.
+#
+^ I can name rhetorical techniques.
+- **Repetition**, **anaphora** (same start: *I have a dream …*), **parallelism**, **rule of three**, **rhetorical question**, **antithesis** (contrast: *not … but …*), **allusion**, **metaphor**, **call to action**.
+- Name the technique **and** its effect.
+- Ask what listeners feel, remember or picture because of it.
+> *"Ask not what your country can do for you—ask what you can do for your country."* => **antithesis**
+~ anaphora = repeating words at the start of sentences
+~ antithesis = opposite ideas in matching form
+~ rhetorical question = one asked for effect, not an answer
+? *We shall fight on the beaches, we shall fight on the landing grounds …* | Anaphora | Antithesis | Pun | Understatement :: Churchill.
+? *Do we want our children to breathe poison?* | Rhetorical question | Anaphora | Allusion | Logos :: No answer needed.
+! *Government of the people, by the people, for the people* shows | parallelism and three | irony | a fallacy | understatement :: Lincoln.
+! *It was the best of times, it was the worst of times* is | antithesis | hyperbole | a call to action | a pun :: Opposites.
+! The best analysis: | Repeating "never again" makes the promise sound firm. | He repeats words. | There is a metaphor. | It is long. :: Effect.
+#
+^ I can catch fallacies.
+- **Ad hominem** (attack person), **bandwagon**, **false cause**, **hasty generalization**, **slippery slope**, **either/or**, **straw man**, **circular**, **red herring**, **false authority** (actor sells medicine).
+- Ask: *Does the reason really support the claim?*
+- A fallacy does not prove the claim false, only badly argued.
+> *Don't listen to her about taxes; she failed gym.* => **ad hominem**
+~ ad hominem = attacking the person, not the argument
+~ false authority = using a famous but unqualified person as proof
+? A singer says this vitamin cures colds. | False authority | Straw man | Either/or | Circular :: Not an expert.
+? *I wore red socks and we won. The socks did it!* | False cause | Bandwagon | Red herring | Ad hominem :: Order is not cause.
+! *Support this bill or admit you hate children.* | Either/or | Slippery slope | Circular | False cause :: Only two choices given.
+! *Nine out of ten people already switched!* | Bandwagon | Ad hominem | Straw man | Red herring :: Popularity.
+! If an argument has a fallacy, its claim is | not proven by it, though it could be true | certainly false | certainly true | proven :: Find better reasons.
+#
+^ I can analyze advertising.
+- Every ad has a **target audience**, **purpose**, **techniques**: celebrity, humor, fear, nostalgia, **glittering generalities** (*natural, premium*), **weasel words** (*helps, up to, may*), **plain folks**, scarcity (*only 2 left*).
+- **Influencers** must disclose paid posts (**#ad**).
+- Look at color, music, size of the fine print.
+> *Helps fight up to 90% of germs.* => *helps* and *up to* promise **little**
+~ target audience = the people an ad is meant to reach
+~ weasel word = a word that makes a claim sound strong but says little
+? *Up to 50% off* means | some items might be 50% off | all are 50% off | half the shop | 50 dollars off :: Weasel words.
+? *Only 3 left!* uses | scarcity | logos | nostalgia | irony :: Hurry.
+! A politician eating a hot dog at a fair is using | plain folks | false cause | antithesis | straw man :: I'm like you.
+! *Pure. Natural. Real.* These are | glittering generalities | data | testimony | fine print :: Nice but vague.
+! Which tells you a post is an ad? | #ad | a nice photo | many likes | a joke :: Disclosure.
+@g8 Argument writing | Precise claims that hold up.
+#
+^ I can write a precise claim.
+- **Precise**: who, what, limits: *Public middle schools in hot regions should ban outdoor practice above 95°F.*
+- **Qualify**: *most, often, in many cases*: easier to defend than *all, always*.
+- Must be **debatable** and provable.
+- Preview reasons if it helps.
+> *Phones are bad.* => ***Middle schools should require phones to be stored during class.***
+~ qualify = limit a claim so that it is accurate
+~ debatable = able to be argued both ways
+? Which is most precise? | Our city should fund night buses on weekends. | Buses are useful. | Cities need things. | Transport matters. :: Specific.
+? Which is easier to defend? | Many teens lack sleep. | All teens lack sleep. | No teen sleeps. | Teens never rest. :: Qualified.
+! Which is not debatable? | The school has 600 students. | The school is too large. | It should be split. | It needs more teachers. :: A fact.
+! A thesis that lists its reasons | gives readers a map | is wrong | is a hook | ends the essay :: Preview.
+! Fix *Everyone hates tests.* | Many students find tests stressful. | Everyone really hates tests. | No one likes tests ever. | Tests hate everyone. :: True and limited.
+#
+^ I can handle counterclaims.
+- **Acknowledge** fairly, then **refute** (wrong, with evidence) or **concede and outweigh** (partly right, but …).
+- Frames: *Admittedly … Nevertheless …; While it is true that … , …*
+- Place: after your reasons, or first.
+- Use **their** best point.
+> Counter: *Storing phones blocks emergencies.* => *True, parents worry. **Yet** office phones reach any room in seconds, and texting can clog lines.*
+~ concede = admit a point is partly true
+~ refute = show that a claim is wrong
+? *Admittedly* begins a | concession | conclusion | hook | citation :: Admits a point.
+? What turns back to your side? | Nevertheless | Moreover | For example | First :: Contrast.
+! Choosing a silly counterclaim to knock down is a | straw man | concession | citation | thesis :: Unfair.
+! Concede and outweigh means | they have a point, but mine matters more | they are fools | I give up | we agree fully :: Weigh.
+! After stating a counterclaim you must | respond to it | leave it | cite yourself | end :: Or it wins.
+#
+^ I can use evidence well.
+- **Introduce** source and credentials, **give** evidence, **explain** link (**warrant**): why it proves the claim.
+- Mix **data, examples, expert views**.
+- **Two sentences** of explaining for each quote.
+- Check date, sample, bias.
+> *A 2021 study found scores rose 6% after a phone ban.* Warrant? => *Fewer distractions **let students hold their attention longer**.*
+~ warrant = the reasoning that links evidence to a claim
+~ credentials = proof that someone is qualified
+? The warrant answers | Why does this prove it? | Who wrote it? | How long is it? | What is the title? :: The link.
+? Best way to introduce a quote? | Dr. Amara Cole, a sleep researcher, explains, … | Someone said | It says | Here is a quote: :: Who and why.
+! A paragraph is three quotes in a row. It needs | explanation | more quotes | a new title | less space :: Your thinking.
+! Which mix is strongest? | A national study, a local example, an expert | Three friends' opinions | One tweet | A slogan :: Variety.
+! *According to a survey of 9 people…* The issue is | sample size | date | tone | grammar :: Too few.
+#
+^ I can keep a formal, clear style.
+- Third person, present tense, precise nouns and verbs, varied sentences.
+- **Transitions** show logic: *consequently, by contrast, in particular*.
+- Cut **clichés**, **redundancy** (*end result*), **filler** (*really*).
+- Read aloud; edit in passes: ideas → order → sentences → mechanics.
+> *In my opinion, I really feel that the end result is bad.* => ***The result is harmful.***
+~ redundancy = saying the same thing twice
+~ cliché = an overused phrase
+? Which phrase is redundant? | past history | recent history | family history | oral history :: History is past.
+? *By contrast* shows | difference | result | example | sequence :: On the other hand.
+! Which is a cliché? | At the end of the day | In 2019 | Researchers found | Three towns :: Worn out.
+! What should you edit first? | Ideas and order | Commas | Spelling | Font :: Big to small.
+! Shorten *due to the fact that*. | because | the fact is | due | fact :: One word.
+@g8 Research writing | Find, weigh, weave in and credit.
+#
+^ I can develop research questions.
+- Start broad → **narrow** by time, place, group, or effect. Add **sub-questions**.
+- Write a **working thesis**; revise it.
+- Good verbs: *how, why, to what extent*.
+- **Keywords**, synonyms, filters, library databases.
+> *Space travel* → => ***To what extent does long spaceflight weaken bones?***
+~ working thesis = a trial thesis you may change
+? Which is best? | How did rail change Chicago from 1850 to 1900? | Tell me about Chicago. | Is Chicago big? | Railroads :: Focused.
+? *To what extent* asks for | a judgment of degree | yes or no | a date | a list :: How much.
+! Too many results? | Add keywords and quotation marks | Use one word | Give up | Take the first :: Narrow.
+! Your evidence contradicts your working thesis. | Change the thesis | Hide it | Change the evidence | Stop :: Follow the facts.
+! Sub-questions help you | organize sections | cite | rhyme | cheat :: One each.
+#
+^ I can find credible sources.
+- **Peer-reviewed** journals: checked by experts. **Databases** (JSTOR, EBSCO), gov sites, books, quality news.
+- **Lateral reading**; check **date, author, purpose, evidence**.
+- Use several **types** and **views**.
+- AI chat: may invent sources. **Verify** every one.
+> An AI gives you a perfect-looking article title. First step? => **Look it up.** It may not exist.
+~ peer review = checking of research by other experts
+~ database = a searchable collection of sources
+? Which is the most reliable on asthma? | A peer-reviewed study | A forum post | A cartoon | An ad :: Experts check it.
+? Lateral reading means | seeing what others say of the source | reading sideways | skimming | reading only the site :: Open new tabs.
+! Which is a warning sign? | No author and no date | A list of references | A university site | A clear method :: Who stands behind it?
+! Two sources both cite the same one study. You have | really one source | two | three | none :: Trace back.
+! Why use sources with different views? | To see the whole issue | To confuse | To add pages | To avoid thinking :: Balance.
+#
+^ I can quote and blend sources.
+- **Signal phrase** + quote + citation: *Lee argues that bats "save farms billions" (12).*
+- Blend so the sentence reads smoothly; **no dropped quotes**.
+- Long quote (over 4 lines): **block**, indented, no quotation marks.
+- **Synthesize**: bring sources together: *While Lee stresses cost, Ruiz points to health.*
+> Dropped: *Bats help. "They save billions."* => *Bats help farmers; **Lee estimates that** "they save billions" (12).*
+~ signal phrase = words that introduce a source
+~ synthesize = combine sources to make your own point
+? A dropped quote lacks | a signal phrase | quotation marks | a page | a period :: No introduction.
+? Which synthesizes? | Both Lee and Ruiz find bats useful, but for different reasons. | Lee says this. Ruiz says that. | Lee is right. | Ruiz (4). :: Links them.
+! Which verb shows a source is making a claim that others doubt? | alleges | proves | shows | confirms :: Not certain.
+! In MLA the period goes | after the parentheses | before the quote | inside the number | nowhere :: "…" (12).
+! Most of a research paper should be | your own words and thinking | quotes | block quotes | lists :: Sources support you.
+#
+^ I can format citations.
+- **MLA** core: *Author. "Title." Container, other contributors, version, number, publisher, date, location.*
+- Example: *Diaz, Rosa. "Night Bats." Science Weekly, 4 May 2022, www….*
+- Alphabetical, hanging indent, double space. No author → start with title.
+- **APA**: (Diaz, 2022). **Two authors**: (Lee and Ruiz 5). **Three+**: (Lee et al. 5).
+> Two works by Lee? => Add a short title: **(Lee, *Night* 12)**
+~ container = the larger work that holds the source
+~ et al. = and others
+? In MLA, a website article's container is | the website's name | the article title | the author | the URL :: Larger whole.
+? Three authors in text: | (Lee et al. 9) | (Lee 9) | (Lee, Ruiz, Cho, 9) | (All 9) :: And others.
+! No author: the Works Cited entry starts with | the title | Anonymous | the date | the URL :: Then alphabetize by it.
+! Which style uses the year in the text? | APA | MLA | Neither | Both the same :: (Diaz, 2022).
+! A hanging indent means | lines after the first are indented | the first is indented | all are | none are :: Names stand out.
+@g8 Novel study skills | Read a whole book like a scholar.
+#
+^ I can annotate well.
+- Mark **less, think more**: a note in the margin with each highlight.
+- Codes: ? confusing, ! surprise, T theme, C character, S symbol.
+- Write a one-line **chapter summary** and a question.
+- **Dialectical journal**: quote on the left, response on the right.
+> *"The gulls had gone."* Note? => ***Why now? Silence before trouble?***
+~ annotate = add notes to a text
+~ dialectical journal = quotes paired with your responses
+? Which is the best annotation? | He lies here, but his hands shake | Highlighted | Nice | page 40 :: A thought.
+? Highlighting whole pages | hides what matters | helps most | saves time | is required :: Nothing stands out.
+! The right side of a dialectical journal holds | your response | the quote | the page | the title :: Thinking.
+! A good end-of-chapter note is | one line and a question | ten pages | nothing | the ISBN :: Quick recall.
+! You see a word repeated five times. You should | note it as a possible motif | ignore it | cross it out | replace it :: Pattern.
+#
+^ I can trace character arcs.
+- **Arc**: start (want, flaw, false belief) → pressure → choice → end (changed or not).
+- **Positive** (grows), **negative** (falls), **flat** (steady, changes others).
+- Track **key quotes** at 3–5 points.
+- Relationships change too.
+> Scrooge: *"Decrease the surplus population"* → *"I am as light as a feather"* => **positive arc**
+~ character arc = how a character changes across a story
+~ flaw = a weakness that causes trouble
+? Macbeth goes from hero to murderer. | Negative arc | Positive | Flat | None :: He falls.
+? A flat arc hero | holds a belief and changes others | dies | has no role | is a villain :: Steady.
+! What usually forces change? | Pressure and choice | The title | Weather only | Page count :: Conflict.
+! Best evidence of an arc: | quotes from the start and end | one quote | the cover | a summary :: Then compare.
+! A false belief at the start is often | corrected or paid for | never met | the setting | a rhyme :: The lesson.
+#
+^ I can follow motifs and symbols.
+- **Symbol**: object with extra meaning. **Motif**: repeated element. **Theme**: the idea they build.
+- Log: page, context, what changed?
+- Meaning comes from the **book**, not a code list: red is not always love.
+- *The conch in* Lord of the Flies: order, until it shatters.
+> A cracked mirror appears when she lies, and is repaired at the end. => **Her honesty with herself**
+~ symbol = a thing that stands for an idea
+~ motif = a repeated image, word or object
+? Broken clocks in every chapter are a | motif | theme | plot | tone :: Repeated.
+? Where does a symbol's meaning come from? | How the book uses it | A list online | Its color | Its price :: Context.
+! *Lord of the Flies*: when the conch breaks, it shows | order is gone | the beach is safe | time has passed | wealth :: Civilization ends.
+! How do motifs relate to theme? | They build it | They replace it | They hide it | No link :: Pattern → idea.
+! A symbol that changes meaning suggests | the character or idea has changed | an error | a typo | nothing :: Track it.
+#
+^ I can write a literary paragraph.
+- **TEAL / CEA**: **claim** (with author, title), **evidence** (quote, cited), **analysis** (2–3 sentences on words, technique), **link**.
+- Present tense, third person, no *This quote shows*.
+- Zoom in on **one word**.
+- Embed short quotes.
+> *Hale's house, "swallowed" by ivy (3), seems eaten alive.* => Zoom: ***swallowed*** makes nature a hunter.
+~ embed = fit a short quote inside your own sentence
+? The most important part is | analysis | length | the quote | the title :: Your thinking.
+? Which is embedded well? | Ona feels "hollow" (12) after the vote. | "Hollow." Ona. (12) | The quote is "hollow." | Ona said that "I am hollow" she (12) felt. :: Smooth.
+! Which avoids *This quote shows*? | The verb "clawed" suggests panic. | This quote shows panic. | In this quote it shows | The quote is about :: Go to the word.
+! A literary claim should be | arguable | a plot fact | a quote | a question :: Needs proof.
+! *In chapter 2, Jon buys a hat.* As a claim it is | plot, not argument | strong | analysis | evidence of theme :: No idea to prove.

@@ -1,0 +1,490 @@
+@g4 Relative clauses and modals | Add detail and show how sure or able someone is.
+#
+^ I can use who, which and that.
+- A **relative clause** adds facts about a noun: *the boy **who won***.
+- **who** is for people, **which** for things, **that** for things or people, **whose** shows owning, **where** for places, **when** for times.
+- If the clause is **needed** to know which one, use no commas: *The book that I lost is red.*
+- If it is only **extra**, use commas and *which* or *who*: *My bike, which is blue, is fast.*
+> Join: *I met a woman. She trains horses.* => *I met a woman **who trains horses**.*
+~ relative clause = a group of words that tells more about a noun
+~ relative pronoun = who, whom, whose, which or that
+? Which word fits? *The man ___ fixed our car is kind.* | who | which | where | when :: A man is a person.
+? Which word fits? *This is the park ___ we met.* | where | who | whose | which one :: A place.
+! Which word fits? *The girl ___ hat blew away laughed.* | whose | who | which | who's :: The hat belongs to her.
+! Which one is written right? | My cat, which is ten, sleeps all day. | My cat which is ten, sleeps all day. | My cat, who is, ten sleeps all day. | My cat, where is ten, sleeps. :: Extra facts go between two commas.
+! In *The cup that broke was mine*, what does *that broke* tell? | Which cup | When | Who owns it | Why :: It picks out one cup.
+#
+^ I can use can, may, must and other helpers.
+- **Modals** go before a verb and change its meaning.
+- **can / could**: able to. **may / might**: allowed, or possible. **must**: have to. **should**: a good idea. **will / would**: future or if.
+- The next verb stays plain: *She **can swim***, not *can swims*.
+- *May I…?* is more polite than *Can I…?*
+> Which is stronger: *You should wear a helmet* or *You must wear a helmet*? => **Must.** It is a rule, not just advice.
+~ modal = a helping verb such as can, may, must or should
+? Which shows that something is possible but not sure? | It might rain. | It will rain. | It must rain. | It rains. :: Might means maybe.
+? Which asks to be allowed? | May I leave? | Must I leave? | Will I leave? | Did I leave? :: May is for permission.
+! Which gives advice? | You should rest. | You can rest. | You rested. | You might rest. :: Should means it is a good idea.
+! Which is right? | He can sing. | He can sings. | He cans sing. | He can to sing. :: The verb stays plain.
+! *Drivers ___ stop at a red light.* | must | might | could | would :: It is the law.
+#
+^ I can put adjectives in order.
+- When you use more than one adjective, English likes this order: **number, opinion, size, age, shape, color, origin, material**, noun.
+- *two lovely little old round brown Italian wooden tables* follows the order. (Three at most is best!)
+- Say it aloud. The wrong order sounds odd.
+- Use a comma between adjectives of the **same** kind: *a kind, funny man*. No comma for *a big red ball*.
+> Fix: *a red big ball* => *a **big red** ball*. Size comes before color.
+~ order = which comes first, next and last
+? Which sounds right? | a small brown dog | a brown small dog | dog small a brown | a dog brown small :: Size, then color.
+? Which sounds right? | three old wooden chairs | wooden three old chairs | old three wooden chairs | three wooden old chairs :: Number, age, material.
+! Which is right? | a beautiful long silk scarf | a silk long beautiful scarf | a long silk beautiful scarf | a silk beautiful long scarf :: Opinion, size, material.
+! Which needs a comma between the adjectives? | a cold windy day | a big green truck | two old cats | a small wooden box :: You could say cold and windy.
+! Put in order: *new, blue, nice* + *bike* | nice new blue bike | blue new nice bike | new nice blue bike | blue nice new bike :: Opinion, age, color.
+#
+^ I can use prepositional phrases.
+- A **preposition** shows place, time or how things are linked: *in, on, under, after, with, from, of*.
+- A **prepositional phrase** starts with a preposition and ends with a noun or pronoun: *under the bridge*.
+- It can tell **where, when, how** or **which one**.
+- Put it close to what it tells about. *I saw a dog with a telescope* sounds as if the dog has it!
+> Find the phrase: *The key fell behind the couch.* => ***behind the couch***. It tells where.
+~ preposition = a word like in, on or after that links a noun
+~ prepositional phrase = a preposition and its noun
+? Which is a prepositional phrase? | after lunch | we ate | very hungry | ran fast :: It starts with after.
+? What is the preposition? *The cat slept on my bed.* | on | cat | slept | my :: It shows where.
+! *We left before sunrise.* The phrase tells | when | where | who | how many :: Before sunrise is a time.
+! Which is the clearest? | With binoculars, Ana watched the whale. | Ana watched the whale with binoculars. | The whale with binoculars was watched. | Ana the whale watched with. :: Now Ana has them, not the whale.
+! *The girl in the green coat waved.* The phrase tells | which girl | when | why | how fast :: It points out one girl.
+@g4 Commonly confused words | Words that sound alike and trip people up.
+#
+^ I can choose their, there or they're.
+- **their** = belonging to them: *their dog*. **there** = a place, or *there is*. **they're** = they are.
+- Tricks: **their** has *heir* (someone who owns). **there** has *here*. **they're** has an apostrophe for a missing letter.
+- Test: can you say *they are*? Then use *they're*.
+> *(Their, There, They're) going to put (their, there, they're) bags over (their, there, they're).* => ***They're** going to put **their** bags over **there**.*
+~ homophones = words that sound the same but have different meanings
+? Which fits? *___ house is big.* | Their | There | They're | Thier :: It belongs to them.
+? Which fits? *___ are six eggs.* | There | Their | They're | Thare :: There are.
+! Which is right? | They're late. | Their late. | There late. | Theyre late. :: They are late.
+! Which is right? | Put it over there. | Put it over their. | Put it over they're. | Put it over thier. :: A place.
+! *The twins lost ___ keys.* | their | there | they're | they :: The keys belong to them.
+#
+^ I can choose to, too or two.
+- **two** = 2. **too** = also, or more than enough: *me too, too hot*. **to** = toward, or with a verb: *to school, to run*.
+- Trick: **too** has one *o* too many.
+- Test: can you say *also* or *very*? Then write **too**. Can you count it? Then write **two**.
+> *I want (to, too, two) go (to, too, two).* => *I want **to** go **too**.*
+~ too = also, or more than is good
+? Which fits? *This soup is ___ salty.* | too | to | two | tow :: More than is good.
+? Which fits? *We walked ___ the lake.* | to | too | two | toe :: Toward.
+! Which is right? | She has two cats. | She has to cats. | She has too cats. | She has tow cats. :: The number 2.
+! *Can Ben come ___?* | too | to | two | tow :: Also.
+! Which is right? | It is too late to go. | It is to late too go. | It is two late to go. | It is too late too go. :: Too late; to go.
+#
+^ I can choose its or it's.
+- **it's** = it is, or it has: *It's cold. It's been fun.*
+- **its** = belonging to it: *The bird hurt its wing.*
+- Test: say *it is*. If it works, use the apostrophe.
+- *His, hers, ours, yours, theirs* have no apostrophe, and neither does **its**.
+- *Its'* is never a word.
+> *The tree lost (its, it's) leaves because (its, it's) fall.* => *The tree lost **its** leaves because **it's** fall.*
+~ possessive = showing who or what owns
+? Which fits? *___ my turn.* | It's | Its | Its' | It :: It is my turn.
+? Which fits? *The car lost ___ wheel.* | its | it's | its' | it is :: The wheel belongs to the car.
+! Which is right? | It's been raining. | Its been raining. | Its' been raining. | It been raining. :: It has been.
+! Which is wrong? | The dog ate it's food. | It's a big dog. | The dog ate its food. | It's hungry. :: It is food makes no sense.
+! Which word needs no apostrophe? | hers | its been | dont | were late :: Possessive pronouns never have one.
+#
+^ I can choose your or you're, and more.
+- **you're** = you are. **your** = belonging to you.
+- **who's** = who is. **whose** = belonging to whom.
+- **then** = next. **than** = compares: *taller than me*.
+- **lose** = not win or not find. **loose** = not tight.
+- **affect** is mostly a verb (*Rain affects the game*). **effect** is mostly a noun (*the effect of rain*).
+> *(Your, You're) taller (then, than) (your, you're) mom.* => ***You're** taller **than** **your** mom.*
+~ than = used to compare
+? Which fits? *___ backpack is this?* | Whose | Who's | Whos | Who is :: Who owns it?
+? Which fits? *Eat first, ___ play.* | then | than | them | that :: Next.
+! Which is right? | You're my friend. | Your my friend. | Youre my friend. | Yours my friend. :: You are.
+! *Do not ___ your ticket.* | lose | loose | loss | lost :: Loose means not tight.
+! Which is right? | He is older than I am. | He is older then I am. | He is older them I am. | He is older that I am. :: It compares.
+@g4 Greek and Latin roots | Unlock long words with a few old parts.
+#
+^ I can use common roots.
+- Many English words are built from **Greek** and **Latin** roots.
+- **graph** write (autograph), **photo** light (photograph), **tele** far (television), **bio** life (biology), **geo** earth (geography), **aud** hear (audio), **port** carry (transport), **dict** say (predict), **vis/vid** see (video), **struct** build (construct).
+- Find the root, then guess the word.
+> What does *telegraph* mean? => far + write: **a machine that sends writing far away**.
+~ root = the part of a word that holds the main meaning
+? What does *aud* mean in *audience*? | hear | see | walk | write :: People who listen.
+? Which word has to do with life? | biology | geology | graphic | audio :: bio means life.
+! *Portable* means | able to be carried | able to be seen | far away | very old :: port means carry.
+! *Photo + graph* means | writing with light | far sound | life study | earth map :: That is what a camera does.
+! Which root means *see*? | vis | port | dict | aud :: As in vision.
+#
+^ I can use prefixes to work out meaning.
+- A **prefix** goes in front.
+- **sub-** under (submarine), **inter-** between (international), **trans-** across (transport), **auto-** self (automatic), **anti-** against, **mid-** middle, **super-** above.
+- Numbers: **uni-** 1, **bi-** 2, **tri-** 3, **quad-** 4, **oct-** 8, **dec-** 10, **cent-** 100.
+> How many legs does an *octopus* have, and how do you know? => **8** arms. *Octo-* means eight.
+~ prefix = a word part added to the front
+? What does *submarine* mean? | under the sea | above the sea | across the land | two seas :: sub is under, marine is sea.
+? How many wheels does a *tricycle* have? | 3 | 2 | 4 | 8 :: tri means three.
+! *International* means | between nations | under nations | against nations | one nation :: inter means between.
+! An *autobiography* is a life story written by | the person it is about | a friend | a robot | a car :: auto means self.
+! *Century* means 100 | years | days | miles | pounds :: cent means 100.
+#
+^ I can use suffixes to change words.
+- A **suffix** goes at the end and often changes the **part of speech**.
+- **-ology** study of, **-ist** person who, **-tion** act or result (noun), **-ment** (noun), **-ness** (noun), **-ous** full of (adjective), **-able/-ible** can be, **-ize** make.
+- Spelling may change: *happy → happiness*, *fame → famous*, *create → creation*.
+> Change *biology* into the word for a person. => Drop -y, add -ist: **biologist**.
+~ suffix = a word part added to the end
+? What is *geology*? | the study of the earth | a person | the study of life | a map :: geo is earth, -ology is study.
+? Which is a person? | artist | artful | artless | artistic :: -ist means person who.
+! What does *dangerous* mean? | full of danger | without danger | person in danger | study of danger :: -ous means full of.
+! Which is spelled right? | happiness | happyness | happines | hapiness :: y changes to i.
+! Turn *invent* into a thing. | invention | inventive | inventing | invented :: -tion makes a noun.
+#
+^ I can build a word family.
+- A **word family** shares a root: *sign, signal, signature, design*.
+- From **tract** (pull): *tractor, attract, subtract, distract*.
+- From **spect** (look): *inspect, spectator, respect*.
+- One root plus many parts gives you dozens of words. The spelling helps even when the sound changes: *sign / signal*.
+> Build three words from *port* (carry). => **import, export, portable** (also transport, support, report).
+~ word family = words that share a root
+? Which word belongs with *inspect, spectator*? | spectacle | special | space | spell :: spect means look.
+? What do *tractor* and *subtract* share? | a root that means pull | a prefix | a suffix | nothing :: tract.
+! Which is not in the family of *act*? | attic | action | react | actor :: It only looks a bit alike.
+! *Export* means to carry | out | in | under | again :: ex means out.
+! How does *sign* help you spell *signal*? | They share letters | They rhyme | They are opposites | It does not :: The g is silent in one but heard in the other.
+@g4 Similes, metaphors and idioms | Say more than the plain words do.
+#
+^ I can explain a simile.
+- A **simile** compares two different things with **like** or **as**.
+- *The lake was as smooth as glass.* What do they share? A flat, shiny surface.
+- Not every *like* is a simile: *I like pizza* compares nothing.
+- Ask: What two things? How are they alike?
+> *Her voice was like velvet.* => Voice and velvet are both **soft and smooth**.
+~ simile = a comparison that uses like or as
+? Which is a simile? | He eats like a bird. | He likes birds. | A bird eats seeds. | He fed the bird. :: It compares how he eats.
+? *As busy as a bee* means | working hard | buzzing | yellow | stinging :: Bees never seem to stop.
+! *The news hit him like a brick.* How did he feel? | Shocked | Happy | Sleepy | Bored :: A brick hits hard.
+! Which is not a simile? | She looks like her mom. | She runs like the wind. | It is as cold as ice. | He slept like a log. :: They are both people and really look alike.
+! Which simile fits *very quiet*? | as quiet as a mouse | as quiet as a drum | like a siren | as quiet as thunder :: Mice hardly make a sound.
+#
+^ I can explain a metaphor.
+- A **metaphor** says one thing **is** another. No *like* or *as*.
+- *The classroom was a zoo.* It was noisy and wild. There were no real animals.
+- It is **figurative**, not **literal**. Literal means the words mean exactly what they say.
+- Metaphors can hide in verbs: *The news **flooded** in.*
+> *Time is a thief.* => Time does not steal, but it **takes moments away** before we notice.
+~ metaphor = saying one thing is another to compare them
+~ literal = meaning exactly what the words say
+~ figurative = meaning something beyond the words
+? Which is a metaphor? | The snow was a white blanket. | The snow was like a blanket. | The snow was white. | I need a blanket. :: It says snow was a blanket.
+? *My room is an oven.* It is | hot | full of bread | metal | small :: Ovens are hot.
+! *Her eyes were two bright stars.* What does it mean? | They shone | They were far away | They were gas | She was asleep :: Both sparkle.
+! Which is literal? | The cake is in the oven. | The car is an oven. | She has a heart of gold. | He is a couch potato. :: It really is.
+! *Dad is a bear before coffee.* Change this into a simile. | Dad is like a bear before coffee. | Dad is a bear. | Dad has a bear. | Dad drinks coffee. :: Add like.
+#
+^ I can explain idioms and proverbs.
+- An **idiom** is a saying that does not mean what its words say.
+- *Hit the hay* = go to bed. *Under the weather* = sick. *A piece of cake* = easy. *Spill the beans* = tell a secret.
+- A **proverb** gives advice: *Look before you leap* = think first. *Don't count your chickens before they hatch* = do not be too sure.
+- An **adage** is a well-known old saying.
+> *The early bird catches the worm.* => **Get started early** and you will do better.
+~ idiom = a saying whose meaning is not in its words
+~ proverb = a short saying that gives advice
+? *It's raining cats and dogs* means it is raining | hard | animals | a little | tomorrow :: No pets are falling.
+? *Let the cat out of the bag* means | tell a secret | free a pet | open a bag | go home :: The secret is out.
+! *Actions speak louder than words* means | what you do matters more | shout | be silent | words are bad :: People watch what you do.
+! *I'm all ears* means | I am listening | I have big ears | I am a rabbit | I cannot hear :: Go on, tell me!
+! *Better late than never* means | doing it late beats not doing it | be late | never be late | time is up :: It gives comfort.
+#
+^ I can use word pictures in my writing.
+- Start with the **feeling** or quality you want to show. Then think of something else that has it.
+- Be **fresh**. *Cold as ice* is worn out. Try *cold as a doorknob in January*.
+- Do not mix pictures: *He was a lion who sailed through the test* is confusing.
+- One strong picture is better than five weak ones.
+> Make it stronger: *The old man walked slowly.* => *The old man walked **like a turtle crossing sand**.*
+~ cliché = a saying used so often that it is worn out
+? Which is the freshest? | as tired as a phone at 1% | as tired as a dog | very tired | tired :: It is new and clear.
+? What should you decide first? | The quality you want to show | The rhyme | The title | How long it is :: Then find a match.
+! Which picture shows *loud*? | Her laugh was a trumpet. | Her laugh was a feather. | Her laugh was fog. | Her laugh was a pillow. :: Trumpets are loud.
+! What is wrong? *He was a rock that flew like a clock.* | The pictures do not fit together | It has no verb | It is too long | Nothing :: Mixed pictures confuse.
+! Which sentence is only literal? | The wind blew at 40 miles an hour. | The wind howled. | The wind was a wolf. | The wind bit my face. :: It is a plain fact.
+@g4 Theme, summary and inference | Read what is there and what is only hinted.
+#
+^ I can use what the text says.
+- When you answer, go **back to the text** and point to it.
+- **Explicit** means the text says it straight out.
+- Start with: *The text says … On page 4 … According to the author …*
+- Retell or quote. Do not guess when the answer is written there.
+> *Lena missed the bus because she stopped to tie her shoe.* Why was she late? => The text says **she stopped to tie her shoe**.
+~ explicit = said straight out
+? *The shop closed at five.* When did it close? | At five | At noon | Late | It does not say :: It is explicit.
+? Which starts a text-based answer? | According to the author | I guess | My brother said | Everyone knows :: It points to the text.
+! *Whales are mammals, so they breathe air.* Why do whales breathe air? | They are mammals | They are big | They like it | They are fish :: The text says so.
+! *Omar packed socks, a map and an apple.* What did he not pack, as far as we know? | A coat | Socks | A map | An apple :: It is not in the list.
+! What is the best thing to do if you forget a detail? | Reread that part | Make it up | Skip it | Ask for the answer key :: The text has it.
+#
+^ I can make an inference.
+- An **inference** is a smart guess: **text clues + what you know**.
+- *He slammed the door and would not speak.* You infer that he is angry.
+- Good inferences can be **backed up** with a detail.
+- Watch what characters **do, say** and **think**.
+> *Maya checked the clock again, tapped her foot and looked down the empty road.* => She is **waiting for someone who is late**.
+~ inference = an idea you work out from clues
+~ clue = a detail that hints at something
+? *Grandpa's cup shook as he read the letter. He wiped his eyes.* The letter was most likely | very moving | boring | about soup | blank :: Shaking and tears show strong feeling.
+? What two things make an inference? | Clues and what you know | Title and cover | Luck and time | Two guesses :: Add them together.
+! *The dog hid under the bed as the sky rumbled.* What is happening? | A storm is coming | It is a party | The dog is playing | It is snowing :: Rumbling sky means thunder.
+! Which detail shows that Eli is shy? | He looked at his shoes when they asked his name | He has red shoes | He is nine | He won the race :: Looking away is a clue.
+! *Tia's trophy shelf had no more room.* We can infer that Tia | has won a lot | is messy | is tall | hates sports :: The shelf is full of trophies.
+#
+^ I can find the theme of a story, play or poem.
+- **Theme** is the message about life. Say it in a sentence.
+- Steps: What was the **problem**? How did the character **handle** it? What did they **learn**?
+- In a poem, look at the **feelings** and at words that repeat.
+- A theme fits many stories: *It takes courage to be different.*
+> A girl trains all year, loses the race, and helps a fallen runner cross the line. => **How you treat others matters more than winning.**
+~ theme = the message about life in a story or poem
+? Which is a theme? | Trust is easy to lose and hard to win back | The lost dog | Summer camp | Jake is 10 :: A full message.
+? A king gives away his gold and finds he is happier. What is the theme? | Giving can bring joy | Gold is heavy | Kings are old | Never give :: He is happier after giving.
+! A poem repeats *and still the small seed grew* after each storm. What is the theme? | Keep going in hard times | Storms are bad | Seeds are small | Rain is wet :: The seed grew anyway.
+! Which question leads to the theme? | What did the character learn? | How many pages? | Who drew the cover? | What color is the hat? :: The lesson shows it.
+! Two friends fight over a boat, and it sinks. Then they build a new one together. What is the theme? | Working together beats fighting | Boats sink | Wood floats | Friends are rude :: The change shows it.
+#
+^ I can write a short summary.
+- Tell the **main events** or **main ideas** and the most important details.
+- Use your **own words**. Keep the **order**.
+- Leave out opinions, small details and talk.
+- For facts: main idea + 2 or 3 key details. For a story: character, problem, main events, ending.
+> Summarize *The Three Little Pigs* in two sentences. => *Three pigs each build a house, and a wolf blows down the straw one and the stick one. **All three are safe in the brick house.***
+~ summary = the main points in a few words
+? Which should you leave out? | "I liked the wolf best." | The problem | The ending | The main character :: That is an opinion.
+? A good summary is | short and in your own words | copied | longer than the story | a list of names :: Main points only.
+! Which sentence belongs in a summary of a text on volcanoes? | Volcanoes form where melted rock rises. | My uncle saw one. | The photo is orange. | Volcano has seven letters. :: It is a main idea.
+! In what order should events go? | As they happen in the text | Best first | Backward | Any order :: It keeps the sense.
+! What is missing? *Ali finds a lost phone. At the end, he gets a reward.* | What he did about it | His name | The phone | The end :: How did he find the owner?
+@g4 Comparing accounts | Two writers, one topic: what each one tells you.
+#
+^ I can tell first-hand from second-hand.
+- **First-hand** (primary): told by someone who **was there**: diaries, letters, interviews, photos. Uses *I* and *we*.
+- **Second-hand** (secondary): told by someone who **was not there**: textbooks, encyclopedias.
+- First-hand gives **feelings** and close details. Second-hand often gives the **big picture**.
+> A sailor's diary and an encyclopedia page describe a storm. Which tells how it felt? => The **diary**.
+~ first-hand account = told by someone who was there
+~ second-hand account = told by someone who learned about it later
+? Which is first-hand? | A letter from a soldier in the war | A history textbook | A movie made last year | A website of facts :: The soldier was there.
+? *The team won in 1998 by two points* in a sports book is | second-hand | first-hand | a diary | fiction :: The writer looked it up.
+! What does a first-hand account often leave out? | The whole picture | The feelings | The writer | The word I :: One person sees only part.
+! Which words hint at a first-hand account? | I saw, we ran | According to experts | In 1850, people | Historians say :: The writer was there.
+! Which is a second-hand account of the Moon landing? | A chapter in a science book | Neil Armstrong's own words | A photo taken there | A radio tape from the ship :: It was written later by others.
+#
+^ I can see how a text is built.
+- Writers arrange facts in a **structure**.
+- **Time order**: first, in 1900, later. **Cause and effect**: because, so, as a result. **Problem and solution**: the trouble was, to fix this. **Compare and contrast**: like, unlike, both. **Description**: for example.
+- Signal words show which one it is.
+> *Bats were dying in the caves. Scientists closed the caves to stop germs from spreading.* => **Problem and solution**.
+~ structure = the way a text is arranged
+~ signal word = a word that shows how ideas connect
+? *Because it had not rained, the crops died.* The structure is | cause and effect | compare | time order | description :: Because gives the cause.
+? *Frogs have smooth skin, but toads have bumpy skin.* The structure is | compare and contrast | problem and solution | time order | cause :: But shows a difference.
+! Which signal words show time order? | first, then, finally | both, unlike | because, so | the trouble was :: They tell when.
+! *The river was dirty. So the town built a plant to clean the water.* | Problem and solution | Description | Comparison | Poem :: Trouble, then a fix.
+! A page that tells about the parts of a castle one by one is | description | time order | cause and effect | problem and solution :: It tells what it is like.
+#
+^ I can find evidence and reasons.
+- Writers make **points** and back them with **reasons** and **evidence**: facts, numbers, examples, what experts say.
+- Ask: *How does the writer show this is true?*
+- Not every sentence is evidence. Some only add interest.
+> Point: *Recess helps kids learn.* Which is evidence? => ***In one study, students paid more attention after recess.***
+~ evidence = facts that show a point is true
+~ reason = why the writer thinks so
+? Point: *Octopuses are smart.* Which is evidence? | They can open jars | They live in the sea | They are cool | I like them :: It shows thinking.
+? Which question should you ask? | How does the writer know? | Is the page pretty? | How old is the paper? | Is it long? :: Look for support.
+! Point: *Plastic hurts sea animals.* Which is the best support? | Turtles eat bags and get sick | Plastic is colorful | The sea is big | Some people swim :: It shows harm.
+! Which is a reason, not evidence? | because it is safer | 9 of 10 riders wore helmets | The study lasted a year | Dr. Lee tested 50 bikes :: It tells why, and still needs proof.
+! A writer gives a point with no facts at all. You should | look for another source | believe it | copy it | print it :: It needs support.
+#
+^ I can put two sources together.
+- Read both. Note what they **share** and what only **one** says.
+- When facts **disagree**, check a third source, and check who wrote it and when.
+- Write by **topic**, not one source after the other.
+- Say where each fact came from.
+> Source A: *Emperor penguins can dive over 1,500 feet.* Source B: *They hold their breath for over 20 minutes.* Join them. => *Emperor penguins **dive over 1,500 feet and can stay under for more than 20 minutes**.*
+~ source = where facts come from
+~ combine = put together
+? Two books agree on a fact. That makes it | more likely true | false | a secret | boring :: They support each other.
+? One site says a tower is 300 m, and another says 330 m. What do you do? | Check a third source | Pick the bigger | Add them | Forget it :: Find out which is right.
+! How should you arrange a report from two sources? | By topic | All of A, then all of B | By page number | By word length :: Facts on one idea go together.
+! Which chart helps you compare two texts? | Venn diagram | Bar graph | Map | Clock :: The middle shows what they share.
+! Why say where a fact came from? | So readers can check it | To fill space | It is pretty | To hide it :: It is honest too.
+@g4 Opinion essays | Say what you think and make it stick.
+#
+^ I can state a clear opinion.
+- An **opinion** is what someone thinks. A **fact** can be checked.
+- Your **opinion statement** goes in the first paragraph. Make it clear and strong: *Our school should start later.*
+- Skip *I think* and *in my opinion* when you can.
+- Start with a hook, tell what the issue is, then give your opinion.
+> Make it stronger: *I kind of think maybe we need a garden.* => ***Our school needs a garden.***
+~ opinion = what someone thinks or feels
+~ issue = the question people disagree on
+? Which is an opinion? | Winter is the best season. | Winter starts in December. | Snow is frozen water. | It is 20°F. :: Others may not agree.
+? Which is the clearest opinion statement? | Kids should have a pet. | Pets. | Some people like pets and some don't. | What is a pet? :: You know where the writer stands.
+! Where does your opinion go? | In the first paragraph | Only at the end | In the title only | Nowhere :: Readers should know it early.
+! Which can be checked? | The park has 12 swings | The park is fun | The park is too small | The park is ugly :: Count them.
+! Which is a good hook for an essay about homework? | What could you do with an extra hour each night? | This is about homework. | Homework is homework. | The end. :: It makes readers care.
+#
+^ I can back it up with reasons and facts.
+- Give at least **three** reasons. Put the **strongest last**.
+- Support each reason with **facts, examples** or a short story.
+- *Because it is fun* is weak. *Because it gives kids 20 minutes of exercise* is strong.
+- Think about what someone who **disagrees** would say.
+> Opinion: *We should walk to school.* Give a reason and a fact. => Reason: it is healthy. Fact: **kids need 60 minutes of movement a day**.
+~ reason = why you think something
+~ support = facts and examples that back up a reason
+? Which reason is the strongest for a longer lunch? | Some students have only 10 minutes to eat | Lunch is nice | I like lunch | Food is yummy :: It gives a real problem.
+? Which is a fact you could use? | A dog needs a walk each day | Dogs are the best | Dogs are cute | I want a dog :: It can be checked.
+! Opinion: *Our town needs a pool.* Which does not support it? | My favorite color is blue | Kids need a safe place to swim | The nearest pool is 20 miles away | Swimming is good exercise :: It has nothing to do with it.
+! Why think about the other side? | To answer it | To change your mind | To make fun of it | To fill the page :: It makes you more convincing.
+! Where should your best reason usually go? | Last | Nowhere | In the title | In the middle, hidden :: Readers remember it.
+#
+^ I can build strong paragraphs.
+- One paragraph for each reason.
+- **Topic sentence** (the reason) → **support** (facts, examples) → **link** back to the opinion.
+- Linking words: *for instance, in order to, in addition, another reason, most important*.
+- Indent, or leave a space, to show a new paragraph.
+> Put in order: A *For instance, kids at Oak School grew 40 pounds of beans.* B *A garden teaches science.* C *That is why we need one too.* => **B, A, C**
+~ topic sentence = the sentence that tells what a paragraph is about
+~ linking word = a word that joins ideas
+? What does a topic sentence in an opinion essay give? | One reason | Every fact | The ending | The title :: One paragraph, one reason.
+? Which phrase gives an example? | For instance | However | At last | Most important :: It means here is one.
+! Which phrase adds another reason? | In addition | For instance | In conclusion | Because :: It means also.
+! A paragraph has two different reasons. You should | split it | delete it | add a third | leave it :: One reason each.
+! Which sentence links back to the opinion? | So a later start would help us learn. | It is 8:00. | For instance, Al is tired. | Next is lunch. :: It ties to the point.
+#
+^ I can write a strong conclusion.
+- Say your opinion again in **new words**.
+- Remind readers of your best reason.
+- End with a **call to action**: what should readers do?
+- Do not add a new reason.
+> Opinion: *We need a crossing guard.* Write a last line. => ***One guard could save a life. Ask the mayor today.***
+~ conclusion = the last part
+~ call to action = telling readers what to do
+? What does a call to action do? | Asks readers to do something | Adds a fact | Starts the essay | Asks for money only :: Write, vote, join, try.
+? Which starts a conclusion? | For all these reasons | First | For instance | Another reason :: It wraps up.
+! What should not be in a conclusion? | A brand-new reason | Your opinion | A last thought | New words :: It belongs in the body.
+! Which is a call to action? | Bring your own bag tomorrow! | Bags are made of plastic. | I like bags. | There are many bags. :: It tells you what to do.
+! Which says the opinion again in new words? *Kids need more art.* | Art time should grow, not shrink. | Kids need more art. | Art is paint. | Kids are small. :: Same idea, different words.
+@g4 Research reports | Ask, search, note and write.
+#
+^ I can ask a question worth answering.
+- A good research question is **not too big**, **not too small**, and cannot be answered with yes or no.
+- Too big: *What are oceans?* Too small: *How deep is the ocean?* Good: *How do animals live in the deep ocean?*
+- Start with *how* or *why*.
+- List smaller questions to guide you.
+> Fix: *Do bees matter?* => ***How do bees help farmers grow food?***
+~ research = finding out about something by looking for facts
+? Which is the best research question? | How do volcanoes help the soil? | Are volcanoes hot? | What is everything about Earth? | Volcanoes? :: It needs facts and explaining.
+? Which is too big? | What is the history of the world? | Why do cats purr? | How is glass made? | How do birds find their way? :: It would take a library.
+! Which can be answered with one word? | Is a whale a fish? | Why do whales sing? | How do whales sleep? | How do whales feed? :: No.
+! Which small question fits *How did the pyramids get built?* | How were the stones moved? | Who is the mayor? | What is a triangle? | What do camels eat? :: It helps answer the big one.
+! Good research questions often start with | how or why | is | did | the :: They need more than yes or no.
+#
+^ I can find sources that I can trust.
+- Use **books, encyclopedias, magazines, museum** and **government** sites, and **people** who know.
+- Ask: **Who** made it? **When**? **Why**? Is it selling something?
+- Sites that end in **.gov** and **.edu** are often useful. Anyone can make a **.com**.
+- Use at least **two or three** sources.
+- Use the **table of contents, index** and **headings** to find facts fast.
+> Which is best for a report on sharks: a toy store page, an aquarium's site, or a friend's blog? => The **aquarium's site**.
+~ source = a place to get facts
+~ reliable = that you can trust
+? Which is the most reliable for facts about Mars? | nasa.gov | A comic book | A candy ad | A movie about aliens :: Scientists run it.
+? Why use more than one source? | To check facts | To use paper | Teachers like piles | One is too short always :: They can back each other up.
+! A computer article is from 1995. For a report on today's phones, it is | too old | perfect | too long | made up :: Look at the date.
+! Which question helps you judge a website? | Who wrote it? | Is it blue? | How long is its name? | Does it have music? :: The writer should know the topic.
+! A page on vitamins wants you to buy some. You should | be careful | trust it fully | buy them | print it :: It wants to sell.
+#
+^ I can take notes in my own words.
+- Read a part, **close the book**, then write what you remember.
+- Write **short phrases**, not sentences.
+- Copying someone's words and saying they are yours is **plagiarism**. It is a kind of cheating.
+- If you use exact words, put them in **"quotation marks"**.
+- Write the source on each note. Sort notes by small question.
+> Source: *Hummingbirds can beat their wings up to 80 times per second.* Write a note. => ***wings: up to 80 beats a second***
+~ plagiarism = using someone's words as your own
+~ paraphrase = say it in your own words
+? What is plagiarism? | Copying without credit | Reading aloud | Taking notes | Asking questions :: It is not honest.
+? Which is the best note for *The Nile is about 4,130 miles long*? | Nile: about 4,130 mi | The Nile is about 4,130 miles long | river | Long :: Short and exact.
+! You want to use the exact words of an expert. You must | use quotation marks and name them | change one word | hide it | say it is yours :: Give credit.
+! Which is a paraphrase of *Camels store fat in their humps*? | A camel's hump holds fat. | "Camels store fat in their humps." | Camels store water. | Camels are tall. :: Same fact, new words.
+! Why close the book before you write a note? | So you use your own words | To rest your eyes | To save light | To forget it :: You will not copy.
+#
+^ I can write my report and list my sources.
+- **Introduction**: hook and topic. **Body**: one paragraph for each small question, with a topic sentence. **Conclusion**: the big answer.
+- Add **headings, pictures** or a chart if they help.
+- End with a list of sources: **author, title, date**, and web address.
+- Put it in **ABC order** by author's last name.
+> Write a source line for a book. => *Lee, Anna. **Deep Sea Life.** Blue Press, 2024.*
+~ bibliography = a list of the sources you used
+? Where does the list of sources go? | At the end | In the middle | On the cover | Nowhere :: After the report.
+? What comes first in a source line? | Author's last name | The price | The page count | Your name :: Then the title.
+! What does each body paragraph do? | Answers one small question | Tells a joke | Lists sources | Repeats the title :: One idea each.
+! Put in order: Baker, Zhou, Adams. | Adams, Baker, Zhou | Zhou, Baker, Adams | Baker, Adams, Zhou | Adams, Zhou, Baker :: ABC order.
+! Your report is about how caves form. Which picture helps the most? | A drawing of water wearing away rock | A bat in a hat | You at the beach | A blank map :: It shows the idea.
+@g4 Myths and legends | Old stories that still show up everywhere.
+#
+^ I can tell about heroes and gods.
+- A **myth** is about gods and heroes, and often explains something. A **legend** is about a hero who **may** have been real, such as King Arthur or Robin Hood. The story has grown.
+- Greek heroes: **Hercules** (strength), **Perseus** (beat Medusa), **Odysseus** (a clever, long trip home).
+- Norse: **Odin**, **Thor** with his hammer, and tricky **Loki**.
+- Heroes have a strength and often a **weakness**: Achilles had his heel.
+> Robin Hood stole from the rich to give to the poor. Myth or legend? => **Legend.** It is set in a real place, and he may have been based on real people.
+~ legend = an old story about a hero who may have been real
+~ hero = the brave main character
+? Who had a magic hammer? | Thor | Zeus | Hercules | Arthur :: He was the Norse god of thunder.
+? What was Achilles' weak spot? | His heel | His hand | His hair | His eye :: His mother held him there when she dipped him in the river.
+! King Arthur's story is a | legend | fable | recipe | news report :: He may have been a real leader.
+! Which Greek hero is known for being clever? | Odysseus | Thor | Robin Hood | Loki :: He thought up the Trojan Horse.
+! Which best fits a myth? | It explains why there is winter | It gives today's scores | It tells how to bake | It is a list of laws :: Gods and nature.
+#
+^ I can find words that come from myths.
+- **Herculean** = needing great strength. **Titanic** = huge. **Panic** comes from the god Pan.
+- **Achilles' heel** = a weak spot. **Pandora's box** = something that brings many problems. **Midas touch** = the gift of making money.
+- An **odyssey** is a long trip. An **atlas** is named for Atlas, who held up the sky.
+- **Thursday** is Thor's day. **Wednesday** is Woden's (Odin's) day.
+> *Math is my Achilles' heel.* => Math is my **weak spot**.
+~ allusion = a hint that points to a well-known story
+? A *herculean* job is | very hard | very small | funny | quick :: It takes the strength of Hercules.
+? Where does *Thursday* come from? | Thor | Thirst | Three | Troy :: Thor's day.
+! *Opening that email was like opening Pandora's box.* It | caused many problems | was a gift | was empty | was heavy :: Pandora let out all troubles.
+! An *odyssey* is a | long journey | short nap | kind of ship | big box :: From Odysseus.
+! *Everything she sells makes money. She has the ___.* | Midas touch | Achilles' heel | Trojan Horse | Titanic :: All turned to gold.
+#
+^ I can see patterns in old tales.
+- Many tales share patterns: **good against evil**, a **quest**, **three** tries or wishes, a **test**, a **helper**, a **trick**.
+- **Trickster** tales have a clever animal: **Anansi** the spider (West Africa), **Coyote** (many Native nations), **Br'er Rabbit** (African American).
+- In a **quest**, the hero leaves home, faces dangers and comes back changed.
+> Three brothers go to seek a cure. The first two are rude to an old woman and fail. The third shares his bread and wins. Which patterns? => **Three, a quest, a test, a helper.** Kindness is rewarded.
+~ quest = a long search for something important
+~ trickster = a clever character who fools others
+? Who is Anansi? | A trickster spider | A Greek god | A knight | A giant :: From West Africa.
+? What number shows up in many tales? | Three | Eleven | Twenty | Zero :: Three wishes, three bears.
+! In a quest, the hero | leaves home to seek something | sleeps | stays home | writes a book :: And comes back changed.
+! A small rabbit fools a strong fox. The pattern is | the trickster | the quest | the wedding | the flood :: Brains beat strength.
+! What often happens to a kind character in a folktale? | They are rewarded | They lose | They vanish | They turn mean :: It teaches a value.
+#
+^ I can compare versions from different cultures.
+- The same story turns up around the world. **Cinderella** has hundreds of versions: *Yeh-Shen* (China), *The Rough-Face Girl* (based on an Algonquin tale), *Adelita* (Mexico).
+- Look at what is the **same** (plot, theme) and what is **different** (setting, magic, clothes, ending).
+- The differences show what each **culture** knows and values.
+- **Flood** stories and tales of how the world began are found on nearly every continent.
+> In *Yeh-Shen* the helper is a **magic fish**, not a fairy godmother. What stays the same? => A mistreated girl gets magic help, loses a shoe, and **goodness wins**.
+~ version = one way of telling a story
+? In the Chinese Cinderella story, who helps? | A magic fish | A fairy | A mouse | A wolf :: Its bones grant wishes.
+? What often stays the same in all versions? | The theme | The clothes | The food | The names :: Kindness wins.
+! Why do versions differ? | Each culture adds its own ways | Printers made mistakes | They are all false | One is right :: Settings and values change.
+! Which would you compare in two versions? | The endings | The number of pages | The paper | The price :: Plot parts show the likeness.
+! Stories about a great flood are found | on many continents | only in Greece | only in books from 1990 | nowhere :: Many peoples tell one.

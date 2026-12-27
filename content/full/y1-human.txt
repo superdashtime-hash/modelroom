@@ -1,0 +1,1067 @@
+@y1 Sociology | See the social forces behind personal lives.
+#
+^ I can use sociological theory.
+- **Sociological imagination** (Mills): personal troubles ↔ public issues.
+- **Functionalism** (**Durkheim**: solidarity, anomie; Merton: manifest/latent). **Conflict** (**Marx**: class, exploitation). **Weber**: rationalization, *Verstehen*, status. **Symbolic interactionism** (Mead, Goffman's stage). **Du Bois**: double consciousness. Feminist, **Bourdieu**: capital, habitus.
+- **Socialization**: agents, roles, looking-glass self. **Culture**: norms (folkways, mores), values. **Deviance**: labeling, strain.
+> School teaches math (manifest) and finds friends (latent) => **functionalism**
+~ sociological imagination = linking personal life to wider society and history
+~ anomie = a breakdown of shared norms
+? One person jobless is a trouble; 20% jobless is | a public issue | a norm | a role | anomie only :: Mills.
+? *Who gains from this rule?* is a question from | conflict theory | functionalism | interactionism | biology :: Power.
+! Goffman compared social life to | theater | a machine | a war | an organism :: Front stage.
+! Knowing which fork to use at a formal dinner is | cultural capital | economic capital | anomie | a more :: Bourdieu.
+! Labeling theory says being called a criminal may | lead to more crime | end crime | change nothing | be legal :: Secondary deviance.
+#
+^ I can use sociological methods.
+- **Quantitative**: surveys, experiments, statistics. **Qualitative**: interviews, **ethnography**, content analysis. Mixed.
+- **Steps**: question → literature → hypothesis → operationalize → sample → collect → analyze.
+- **Validity, reliability**; causation needs correlation, time order, no spurious cause.
+- **Ethics**: consent, IRB, harm (Humphreys, Zimbardo). Reflexivity.
+> Ice cream and crime both rise in summer => **spurious**
+~ operationalize = to define a concept so it can be measured
+~ ethnography = studying a group by living among it
+? To learn how a gang sees itself, best use | ethnography | a census | an experiment | one yes/no poll :: Meaning.
+? A scale always reading 5 lb too heavy is | reliable, not valid | valid, not reliable | both | neither :: Consistent but off.
+! *Do you agree this bad law should end?* is | a leading question | open | neutral | reliable :: Bias.
+! Measuring *religiosity* by services attended is | operationalizing | sampling | coding | theory :: Define.
+! An IRB exists to protect | research participants | funders | journals | universities' money :: Ethics.
+#
+^ I can explain stratification.
+- **Systems**: slavery, caste, class. **Class** (Marx: means of production; Weber: class, status, party). **SES**.
+- **Mobility**: intergenerational, structural. **Meritocracy** debate; Davis–Moore vs. critics.
+- **Income vs. wealth**; Gini. **Poverty**: absolute/relative; feminization. **Global**: world-systems: core, periphery.
+- **Intersectionality** (Crenshaw).
+> About how much of US wealth does the richest 1% hold? => Roughly **30%**, far more than its share of income
+~ social mobility = movement up or down between classes
+~ intersectionality = how race, class, gender and more combine
+? Which is most unequally spread in the US? | Wealth | Income | Height | Years of school :: Stocks, homes.
+? A farmer's child becoming a doctor is | upward intergenerational mobility | horizontal | structural only | caste :: Generations.
+! Davis and Moore argued that inequality | motivates talent to fill key jobs | is always unjust | is random | is new :: Functionalist.
+! In world-systems theory, nations supplying cheap raw materials are | the periphery | the core | semi-core rulers | outside :: Wallerstein.
+! A status fixed at birth is | ascribed | achieved | master only | latent :: Born.
+#
+^ I can explain institutions.
+- **Family** (nuclear, extended, change: later marriage, single parents), **education** (hidden curriculum, tracking), **religion** (Durkheim: sacred/profane; Weber: Protestant ethic; secularization), **economy, politics** (power elite vs. pluralism), **health** (sick role), **media**.
+- **Bureaucracy**; McDonaldization.
+- **Collective behavior**, movements: relative deprivation, resource mobilization, framing.
+- Total institutions.
+> School teaching punctuality and obedience => **hidden curriculum**
+~ institution = a lasting pattern that meets a basic social need
+~ hidden curriculum = lessons taught without being stated
+? Weber linked capitalism's rise with | the Protestant ethic | climate | slavery only | armies :: Work.
+? *McDonaldization* stresses | efficiency, predictability, control | taste | family | charity :: Ritzer.
+! Prisons and boot camps are | total institutions | voluntary groups | families | markets :: Goffman.
+! Movements succeed when they gain money, members and allies: | resource mobilization | anomie | labeling | sick role :: Means.
+! Placing students in ability groups is | tracking | framing | mobility | secularization :: Effects.
+#
+^ I can discuss race and gender.
+- **Race** is **socially constructed** with real effects; ethnicity = shared culture. **Prejudice** (attitude), **discrimination** (act), **institutional racism**. Redlining, incarceration. Assimilation, pluralism. **Omi & Winant**.
+- **Sex/gender**; *doing gender* (West & Zimmerman); **patriarchy**; wage gap (~82–84 cents), second shift, glass ceiling. Sexuality; heteronormativity.
+- Audit studies: same résumé, different names.
+> Same résumé, Black-sounding name gets fewer calls => **discrimination** shown by experiment
+~ social construct = an idea made and kept by society
+~ second shift = unpaid housework after paid work
+? Race as a social construct means | its categories are made by societies | it has no effects | it is genes | it is a myth to ignore :: Consequences.
+? A bank policy that hurts one group without intent is | institutional discrimination | prejudice only | assimilation | pluralism :: Structure.
+! Redlining was | denying loans in Black neighborhoods | a map color hobby | voting | school busing :: 1930s.
+! *Glass ceiling* is an unseen barrier to | top jobs | schools | voting | housing :: Women, minorities.
+! *Doing gender* views gender as | something performed daily | fixed by genes | a law | a job :: Interaction.
+@y1 Cultural anthropology | Make the strange familiar and the familiar strange.
+#
+^ I can explain fieldwork.
+- **Four fields**: cultural, biological, archaeology, linguistic. **Participant observation** (**Malinowski**, Trobriands), **ethnography**, key informants, field notes.
+- **Cultural relativism** (**Boas**) vs. **ethnocentrism**. **Emic** (insider) vs. **etic** (outsider). **Thick description** (Geertz).
+- **Ethics**: do no harm, consent; colonial past; collaboration; positionality.
+- Holism.
+> A wink vs. a twitch => **thick description** gives the meaning
+~ participant observation = living and taking part while studying
+~ emic = from the insider's point of view
+? Judging another culture by your own standards is | ethnocentrism | relativism | holism | emic :: Center.
+? Cultural relativism asks us to | understand before judging | approve everything | ignore harm | convert :: Method.
+! Malinowski is famous for work in the | Trobriand Islands | Arctic | Andes | Sahara :: Kula ring.
+! An analysis using calorie counts the people themselves would not use is | etic | emic | holistic | thick :: Outsider.
+! Writing how your own background shaped the study is | positionality | bias removal | sampling | kinship :: Reflexive.
+#
+^ I can analyze kinship.
+- **Descent**: bilateral, **patrilineal**, **matrilineal** (Navajo, Minangkabau). **Marriage**: monogamy, **polygyny, polyandry** (Tibet); exogamy, endogamy; **bridewealth, dowry**; residence.
+- **Kin diagrams**: △ male, ○ female, = marriage. Terms: Hawaiian, Iroquois, Eskimo systems.
+- **Fictive kin**. **Reciprocity** (Mauss *The Gift*): generalized, balanced, negative; redistribution (**potlatch**); market. Bands, tribes, chiefdoms, states.
+- Family is cultural.
+> In a matrilineal society, which man often has most authority over a boy? => His **mother's brother**, since they share a lineage
+~ matrilineal = tracing descent through mothers
+~ exogamy = marrying outside one's group
+? One woman married to brothers is | polyandry | polygyny | monogamy | endogamy :: Tibet.
+? A gift creates, for Mauss, | an obligation to return | profit | nothing | a crime :: Bond.
+! Wealth passing from groom's family to bride's family is | bridewealth | dowry | potlatch | tribute :: Bride's kin.
+! In a kinship diagram a circle stands for | a female | a male | a marriage | a death :: Triangle male.
+! Parents sharing food with children with no counting is | generalized reciprocity | balanced | negative | market :: No tally.
+#
+^ I can analyze ritual.
+- **Ritual** = patterned symbolic action. **Rites of passage** (van Gennep): separation, **liminality** (Turner: *communitas*), incorporation.
+- **Symbols** condense meaning. **Magic, religion** as making sense (Evans-Pritchard, Azande); functional anxiety (Malinowski). **Taboo**, purity (Douglas: dirt = *matter out of place*). Shamans, priests. Revitalization.
+- Graduations, sports superstitions too.
+- Myth.
+> Boot camp: hair cut, isolation, graduation => **three stages**
+~ liminality = the in-between stage of a ritual
+~ taboo = a strong social ban
+? In graduation, wearing the gown while waiting is | liminal | separation only | incorporation | taboo :: Betwixt.
+? Douglas defined dirt as | matter out of place | germs | sin | soil :: Order.
+! Azande witchcraft explains | why misfortune struck this person now | how termites eat | weather only | nothing :: Particular.
+! *Communitas* is | a feeling of equality and bond | a law | a tax | a dance step :: Turner.
+! Trobrianders used more magic for | deep-sea fishing | lagoon fishing | cooking | sleeping :: Risk.
+#
+^ I can discuss globalization.
+- **Flows** (Appadurai: ethno-, media-, techno-, finance-, ideoscapes). **Glocalization**, hybridity. Critique of *McWorld*.
+- **Colonialism**, dependency, development; NGOs. **Migration, diaspora**, remittances; transnationalism. **Commodity chains** (Mintz *Sweetness and Power*; Tsing *Mushroom*).
+- **Applied**: medicine (Farmer: structural violence), design, business, law.
+- Indigenous rights; language loss.
+> McDonald's Maharaja burger in India => **glocalization**
+~ glocalization = adapting global things to local ways
+~ structural violence = harm built into unequal systems
+? Mintz studied how sugar linked | slavery, industry and daily diet | China and Mars | gods and kings | salt and gold :: History.
+? Remittances are | money migrants send home | taxes | loans to banks | tariffs :: Family.
+! Paul Farmer explained disease in Haiti by | poverty and unequal power | genes only | curses | climate only :: Structural.
+! Appadurai's *mediascape* is the flow of | images and stories | people | cash | machines :: Media.
+! An anthropologist helping design a phone is doing ___ anthropology. | applied | armchair | physical | Victorian :: Use.
+@y1 Political science | Who gets what, when and how.
+#
+^ I can compare ideologies.
+- **Classical liberalism** (Locke, Mill), **modern liberalism/social democracy**, **conservatism** (Burke), **libertarianism**, **socialism** (Marx), **communism**, **fascism**, **anarchism**, **feminism, green, nationalism**, populism.
+- Axes: economic left–right; social liberty–authority.
+- **Power** (Lukes: 3 faces), **authority** (Weber: traditional, charismatic, legal-rational), legitimacy.
+- US labels differ from Europe's.
+> *Change slowly; respect tradition.* => **Burke**, conservatism
+~ ideology = a set of ideas about how society should work
+~ charismatic authority = authority based on personal appeal
+? In Europe *liberal* often means | free-market, small state | socialist | communist | royalist :: Classical.
+? A judge's authority is | legal-rational | charismatic | traditional | coercive :: Office.
+! Populism sets *the pure people* against | a corrupt elite | foreigners always | nature | courts only :: Thin ideology.
+! Keeping an issue off the agenda is Lukes's ___ face of power. | second | first | third | fourth :: Non-decision.
+! Which seeks to abolish the state? | Anarchism | Fascism | Conservatism | Social democracy :: No rulers.
+#
+^ I can explain institutions.
+- **Executives**: presidential, parliamentary, semi. **Legislatures**: uni-/bicameral. **Courts**: review. **Federal/unitary**. **Constitutions**.
+- **Electoral systems**: SMD (**Duverger** → two parties), PR, mixed, ranked. Example: d'Hondt.
+- **Veto players** (Tsebelis): more → stability. **Institutionalism**; path dependence. **Bureaucracy**, principal–agent.
+- **Collective action** (Olson).
+> Change from SMD to PR => **more** parties
+~ Duverger's law = single-winner plurality voting favors two parties
+~ principal–agent problem = when someone acting for you has different aims
+? Ranked-choice voting | drops the last and moves votes | gives two votes | uses lots | bans parties :: Instant runoff.
+? More veto players make policy change | harder | easier | illegal | random :: Agreement.
+! Olson expects large groups with shared goals to | under-organize without incentives | always act | vote | fight :: Free riders.
+! A vote of no confidence belongs to a ___ system. | parliamentary | presidential | military | one-party :: Remove PM.
+!n In PR, a party with 25% of the vote gets about how many of 200 seats? | 50 | seats | 0 :: 200 × 0.25 = 50
+#
+^ I can use comparative politics.
+- **Methods**: most similar, most different; case study vs. large-n; Mill. **Selection bias**.
+- **Democracy**: Dahl polyarchy; **modernization** (Lipset), culture (Putnam: social capital), elites, inequality. **Waves** (Huntington); **backsliding**.
+- **Authoritarian** survival: co-opt, repress, legitimate. **State capacity**; failed states. **Revolution** (Skocpol).
+- **Welfare states** (Esping-Andersen).
+> Study only successful revolutions => **selecting on the dependent variable**
+~ social capital = networks and trust that help people cooperate
+~ democratic backsliding = slow weakening of democracy by elected leaders
+? Lipset linked democracy with | economic development | rainfall | size | age of kings :: Wealth.
+? Comparing two alike countries with different outcomes is | the most similar design | most different | random | a poll :: Isolate cause.
+! Putnam found northern Italy governed better thanks to | civic traditions and trust | oil | a king | snow :: Making Democracy Work.
+! Elected leaders packing courts and muzzling press is | backsliding | polyarchy | federalism | a wave :: Erosion.
+! Skocpol explains revolutions mainly by | state crisis and structures | heroes | songs | weather :: 1979.
+#
+^ I can use international relations theory.
+- **Realism** (Waltz: anarchy; offensive/defensive), **liberalism** (interdependence, institutions, regime type), **constructivism** (Wendt: *anarchy is what states make of it*), Marxist, feminist (Enloe).
+- **War**: bargaining (Fearon): private information, commitment, indivisibility. **Nuclear** deterrence. **IPE**: hegemonic stability, trade politics.
+- **IL, UN, human rights**: enforcement problems. **Prisoner's dilemma** and repeated play.
+- Terror, civil war.
+> Why peace between France and Germany? => liberal: **EU, trade**; realist: US power
+~ interdependence = when states rely on one another
+~ hegemon = one dominant state
+? *States' identities shape their interests* is | constructivist | realist | Marxist | game theory only :: Ideas.
+? A rising power that cannot promise to stay peaceful poses a | commitment problem | trade gain | norm | taboo :: Fearon.
+! Waltz explains war mainly by | the structure of the system | human nature | leaders | diet :: Third image.
+! Repeated prisoner's dilemmas allow | cooperation by tit for tat | only cheating | no trade | war always :: Shadow of future.
+! The nuclear taboo is an example of a | norm | law of physics | tariff | treaty only :: Constructivism.
+@y1 Human geography | Why people are where they are, and what they do there.
+#
+^ I can explain population.
+. Find Asia: about 6 in 10 people live there. | {}
+- **Density**: arithmetic, **physiological** (per arable), agricultural. **CBR, CDR, NIR, TFR, IMR**. **Doubling 70/r**.
+- **DTM** 5 stages; epidemiological transition. **Pyramids**; dependency ratio. **Malthus** vs. **Boserup**.
+- **Policies**: pro-/antinatalist. Aging.
+- **Carrying capacity**; census data.
+> Why does Egypt feel crowded when its overall density is modest? => Nearly all live on the Nile's farmland: huge **physiological** density
+~ physiological density = people per unit of farmland
+~ dependency ratio = young plus old per 100 working-age people
+?n 30 million young and old, 60 million working age. What is the dependency ratio (per 100)? | 50 |  | 0 :: 30 ÷ 60 × 100 = 50
+? Boserup argued that population growth | spurs new farming methods | causes famine always | is constant | ends trade :: Intensify.
+!n 10 million people live on 2,000 km² of farmland. What is the physiological density? | 5000 | per km² | 0 :: 10000000 ÷ 2000 = 5000
+! Stage 5 countries such as Japan face | population decline | baby booms | high deaths of children | no elders :: Aging.
+! A pyramid bulging at men 25–40 may show | labor migration | war deaths | famine | baby boom :: Gulf states.
+#
+^ I can explain migration.
+. Trace moves: Syria to Germany, Mexico to the US, India to the Gulf. | {}
+- **Push/pull**; intervening obstacles. **Ravenstein**: short distance, step, young adults. **Forced** (refugee, IDP) vs. voluntary. **Chain**, circular, guest worker; rural–urban.
+- **Gravity model**: P₁P₂/d². 
+- **Effects**: remittances, brain drain, culture; policy: quotas, points.
+- Diasporas; climate displacement.
+> Doctors leave a poor country => **brain drain**
+~ chain migration = following family or friends who went before
+~ internally displaced person = someone forced to move inside their country
+? War is a ___ factor. | push | pull | step | gravity :: Out.
+? The gravity model predicts more movement between | large, near places | small, far | far, rich | islands :: Size, distance.
+!n Distance between two cities triples. By what factor is predicted interaction divided? | 9 |  | 0 :: 3 × 3 = 9
+! Moving village → town → city is | step migration | chain | forced | circular :: Stages.
+! A refugee differs from an IDP by | crossing a border | being poor | being young | having papers :: Border.
+#
+^ I can explain cities.
+. Many of the largest cities sit by coasts and rivers: find Shanghai, Lagos, Mumbai. | {}
+- **Models**: concentric (Burgess), sector (Hoyt), multiple nuclei, Latin American, galactic. **Central place** (Christaller): threshold, range. **Rank-size**; **primate** city.
+- **Bid-rent**. **Gentrification**, redlining, **informal settlements**; suburbs, sprawl, **new urbanism**, smart growth.
+- **World cities**: London, New York, Tokyo.
+- 57% urban.
+> Largest city 8 million; rank-size 4th => **2 million**
+~ primate city = a city far larger than any other in its country
+~ gentrification = richer newcomers changing a poorer area and raising costs
+?n By the rank-size rule, if the largest city has 12 million, how large is the 3rd, in millions? | 4 |  | 0 :: 12 ÷ 3 = 4
+? Land is most costly, by bid-rent, | in the center | at the edge | in parks | by farms :: Access.
+! Paris is a | primate city | edge city | threshold | sector :: Dominant.
+! The least number of customers a shop needs is its | threshold | range | rank | hinterland :: Christaller.
+! Walkable streets with mixed uses are a goal of | new urbanism | sprawl | redlining | Burgess :: Design.
+#
+^ I can explain development.
+. Compare the Global North and South, then look for exceptions. | {}
+- **Measures**: GNI per capita (PPP), **HDI** (health, school, income), GII, MPI, Gini. **Sectors**: primary → quinary.
+- **Theories**: **Rostow** stages; **dependency/world-systems**; neoliberal; **Sen**: capabilities. **Weber** least cost.
+- **Globalization**: offshoring, SEZs, fair trade, microfinance. **Agriculture**: von Thünen, Green Revolution.
+- **SDGs**.
+> Same GNI, better schools and life spans => higher **HDI**
+~ HDI = a score mixing life span, schooling and income
+~ core–periphery = the pattern of rich centers and dependent edges
+? HDI does not directly measure | inequality | schooling | life expectancy | income :: Average only.
+? Rostow is criticized for | assuming all follow the West's path | using maps | being too new | ignoring money :: Linear.
+! In von Thünen's model dairy is near the city since milk | spoils quickly | is light | is cheap | needs forests :: Transport.
+! Sen defines development as | freedom to live as one values | GDP | roads | exports :: Capabilities.
+! Call centers are ___ sector work. | tertiary | primary | secondary | none :: Service.
+@y1 Education | How people learn, and how schools help or hinder.
+#
+^ I can explain how people learn.
+- **Behaviorism** (reinforce), **cognitivism** (schema, working memory, **cognitive load**), **constructivism** (Piaget; **Vygotsky** ZPD), social (Bandura), situated.
+- **Works**: **retrieval practice, spacing, interleaving, feedback, worked examples**, dual coding. **Learning styles** matching: no good evidence.
+- **Motivation**: autonomy, competence, relatedness; growth mindset (modest effects); **metacognition**.
+- Prior knowledge matters most.
+> New topic for novices => **worked examples** before open problems
+~ cognitive load = how much working memory a task uses
+~ metacognition = thinking about your own thinking
+? Which claim lacks good evidence? | Teaching to learning styles raises results | Testing aids memory | Spacing helps | Feedback helps :: Myth.
+? Scaffolding should | fade as skill grows | never end | come last | be graded :: ZPD.
+! Mixing problem types in practice is | interleaving | blocking | cramming | tracking :: Choose method.
+! Splitting text and diagram on different pages raises | extraneous load | motivation | germane skill | recall :: Design.
+! *What do I still not understand?* shows | metacognition | reinforcement | behaviorism | dual coding :: Monitor.
+#
+^ I can discuss the history of schooling.
+- US: **Horace Mann** common schools (1830s); compulsory by 1918; **Dewey** progressive; **boarding schools** for Native children; ***Brown* 1954**; **Title I/ESEA 1965**; IDEA; *Nation at Risk* 1983; **NCLB 2001**, ESSA 2015; charters.
+- Purposes: citizenship, jobs, equality, culture; **Freire** *banking* vs. problem-posing.
+- World: Finland, Singapore; **PISA**. Funding by property tax → gaps.
+- Curriculum debates.
+> Dewey => learn by **doing**; school as democracy
+~ common school = a free public school for all
+~ progressive education = learning through experience and interest
+? Horace Mann argued for | free public schools | private tutors | no schools | church schools :: Massachusetts.
+? Freire's *banking* model describes | teachers depositing facts | school fees | loans | math class :: Passive.
+! US school funding is uneven largely because of | local property taxes | weather | PISA | teachers' ages :: Local.
+! The No Child Left Behind Act stressed | yearly testing and accountability | art | boarding | home study :: 2001.
+! *Brown v. Board* ruled segregated schools | unequal by nature | legal | cheap | private :: 1954.
+#
+^ I can plan for inclusion.
+- **IDEA**: FAPE, **IEP**, **least restrictive environment**; **504**. **UDL**: multiple means of engagement, representation, expression. **Differentiation**. **MTSS/RTI** tiers.
+- **Culturally relevant/responsive** teaching (Ladson-Billings, Gay); **multilingual learners**: comprehensible input, translanguaging, home language as asset. **Funds of knowledge** (Moll).
+- **Bias**: discipline gaps, expectations (Pygmalion).
+- **Belonging**.
+> Captions help deaf students and many others => **universal design**
+~ IEP = a legal plan of goals and services for a student with a disability
+~ universal design for learning = planning lessons all can use from the start
+? *Least restrictive environment* means learning | with peers as much as suitable | at home | alone | in special schools always :: IDEA.
+? A student's home language should be treated as | an asset | a problem | a secret | a test :: Bilingual.
+! Changing *how* a student shows learning, not *what*, is an | accommodation | modification | expulsion | IEP goal :: Same standard.
+! Funds of knowledge are | skills families and communities hold | school budgets | textbooks | grants :: Moll.
+! The Pygmalion study was about | teacher expectations | art | lunch | grouping :: Rosenthal.
+#
+^ I can design assessment.
+- **Formative** (for learning) vs. **summative** (of). **Backward design**: outcomes → evidence → activities. **Bloom**: remember … create.
+- **Validity, reliability, fairness**. **Rubrics**; feedback: specific, timely, actionable. Item analysis: difficulty p, discrimination.
+- **Norm-** vs. **criterion-referenced**. **Effect size** d; meta-analysis (Hattie, critics).
+- Grading: practice vs. mastery.
+> Exit ticket → reteach tomorrow => **formative**
+~ formative assessment = checking during learning to adjust teaching
+~ backward design = starting from goals and evidence
+? A driving test is | criterion-referenced | norm-referenced | formative only | invalid :: Standard.
+? The highest level in the revised Bloom's taxonomy is | create | remember | apply | analyze :: Top.
+!n 36 of 60 students answer an item correctly. What is its difficulty index? | 0.6 |  | 0 :: 36 ÷ 60 = 0.6
+! Testing essay skill with a spelling quiz lacks | validity | reliability | a rubric | norms :: Measures other.
+! Best feedback: | Your claim is clear; add evidence for point 2 | Good job! | C+ | See me :: Actionable.
+@y1 World history to 1500 | How early societies grew, connected and changed one another.
+#
+^ I can explain early states.
+. Early states grew by rivers and then joined through trade. | {"layers":{"routes":true}}
+- **Agricultural Revolution** ~10,000 BCE, several places → surplus, specialization, patriarchy, disease. **River civilizations**: Mesopotamia (cuneiform, Hammurabi), Egypt, Indus, Yellow (Shang oracle bones); **Olmec, Chavín**.
+- **State** features: cities, writing, taxes, armies, monuments. Bronze Age system; **collapse ~1200 BCE**. **Iron**.
+- Pastoral peoples; **Bantu** migrations.
+- Sources: archaeology limits.
+> Indus script unread => we rely on **material** remains
+~ surplus = more food than producers need
+~ cuneiform = wedge-shaped writing of Mesopotamia
+? Farming began | independently in several regions | only in Egypt | in 1200 BCE | in cities :: Fertile Crescent, China, Mexico…
+? Hammurabi's code shows | justice differed by class | equality | no writing | democracy :: Penalties.
+! The Bantu migrations spread | farming, iron and languages | horses | silk | Islam :: Africa.
+! Many Bronze Age kingdoms fell around | 1200 BCE | 3000 BCE | 200 CE | 1500 BCE exactly :: Sea Peoples, drought.
+! The Olmec influenced later | Mesoamerica | Egypt | India | China :: Mother culture.
+#
+^ I can compare classical empires.
+. Watch how Rome and Han China could be linked without ever meeting. | {"layers":{"empire":true,"routes":true}}
+- **Persia** (satraps, tolerance), **Greece** (polis; Alexander → Hellenism), **Rome** (republic → empire, law, roads), **Maurya** (**Ashoka**), **Gupta** (zero, decimals), **Qin/Han** (legalism → **Confucian** bureaucracy).
+- **Compare**: citizenship vs. civil service; slavery scale. **Fall**: overextension, taxes, epidemics, nomads; Rome W. **476**, Han **220**.
+- **Maya, Teotihuacan**; Kush, Aksum.
+- China reunified; Europe did not.
+> Han exam ideal vs. Roman citizenship => ways to **bind** elites
+~ satrap = a Persian provincial governor
+~ Hellenism = the mix of Greek and eastern cultures after Alexander
+? Ashoka is known for | spreading Buddhist ethics after war | building the Great Wall | conquering Rome | inventing paper :: Edicts.
+? A shared cause of Han and Roman decline was | pressure on borders and high taxes | lack of iron | volcanoes only | too few laws :: Overstretch.
+! The Qin unified China using | Legalism | Buddhism | democracy | Islam :: 221 BCE.
+! Zero as a number was developed in | Gupta India | Rome | Persia | Greece :: Decimal.
+! Persia ruled its many peoples largely through | local customs and governors | forced one religion | no roads | exile of all :: Royal Road.
+#
+^ I can explain world religions.
+. Faiths traveled with merchants along these lines. | {"layers":{"routes":true}}
+- **Hinduism** (dharma, karma, caste), **Buddhism** (Four Noble Truths; Mahayana/Theravada), **Confucianism, Daoism**, **Judaism**, **Christianity** (Constantine 313; 1054 split), **Islam** (622 Hijra; Five Pillars; Sunni/Shia).
+- **Missionary** faiths spread by trade, monks, empire. **Syncretism**: Sufis, Swahili, Virgin of Guadalupe later.
+- **Abbasid** Baghdad: House of Wisdom. **Tang/Song**. **Crusades**.
+- Patronage helps faiths.
+> Buddhism in China borrowed Daoist words => **syncretism**
+~ syncretism = blending of beliefs
+~ Hijra = Muhammad's move to Medina in 622
+? Which are missionary religions? | Buddhism, Christianity, Islam | Judaism, Hinduism | Shinto, Judaism | Confucianism, Daoism :: Convert.
+? The Sunni–Shia split began over | who should lead after Muhammad | food laws | Mecca's walls | language :: Caliph.
+! Scholars at the House of Wisdom | translated and advanced Greek and Indian learning | banned books | made silk | sailed west :: Algebra.
+! Constantine's edict of 313 | tolerated Christianity | made Islam legal | split the church | ended Rome :: Milan.
+! Daoism stresses | harmony with nature | strict law | conquest | one God :: Dao.
+#
+^ I can explain the Mongols and trade.
+. Speed up the caravans: Mongol rule made the Silk Road safer. | {"params":{"pace":120},"layers":{"routes":true,"empire":true}}
+- **Chinggis Khan** 1206; largest land empire; four khanates; **Pax Mongolica**: safe roads, yam, passports; Marco Polo, Rabban Sauma; destruction (Baghdad 1258); technology west: gunpowder, printing.
+- **Indian Ocean**: monsoon, dhow, Swahili cities, Malacca; **Zheng He**. **Trans-Saharan**: gold–salt, **Mali**, **Mansa Musa** 1324; Ibn Battuta.
+- **Black Death** 1340s: −⅓ to ½ of Europe; wages rose.
+- **Aztec, Inca**; Renaissance; 1453.
+> After plague, workers scarce => **wages rose**, serfdom weakened
+~ Pax Mongolica = a time of safer trade under Mongol rule
+~ monsoon = seasonal winds that set the sailing calendar
+? Monsoon winds mattered since they | set when ships could sail | cooled cities | brought plague | grew silk :: Seasons.
+? Mansa Musa's hajj showed Mali's | gold wealth | navy | printing | poverty :: 1324.
+! The plague spread quickly along | trade routes | glaciers | the Nile only | sea floors :: Links.
+! The Mongols governed China as the | Yuan | Ming | Song | Tang :: Kublai.
+! Zheng He's voyages ended because | the Ming court turned inward | ships sank | Portugal won | no winds :: 1433.
+@y1 World history since 1500 | How five centuries made one connected, unequal world.
+#
+^ I can explain the Atlantic world.
+. Trace the routes and imagine them crossing the Atlantic after 1492. | {"layers":{"routes":true}}
+- **Columbian Exchange**: potatoes, maize ↔ wheat, horses, **smallpox** (up to 90% loss). **Silver** (Potosí) → China. **Slave trade**: ~**12.5 million** embarked; Middle Passage; plantations. Mercantilism, **joint-stock** VOC.
+- **Gunpowder empires**: Ottoman, Safavid, Mughal; Qing; Tokugawa. Reformation, Scientific Revolution.
+- Resistance: maroons, Pueblo Revolt.
+- *Great Divergence* debate.
+> Potosí silver ends up in Ming China => first **global** currency
+~ Columbian Exchange = transfer of plants, animals, people and disease between hemispheres
+~ mercantilism = policy of building state wealth through trade surplus
+? The largest cause of Native American deaths after 1492 was | disease | battle | hunger only | exile :: No immunity.
+? About how many Africans were forced onto Atlantic ships? | 12.5 million | 1 million | 100,000 | 50 million :: SlaveVoyages.
+! Most enslaved Africans were taken to | Brazil and the Caribbean | the US | Canada | Europe :: Sugar.
+! A joint-stock company let investors | share risk and profit | avoid ships | own kings | print silver :: VOC.
+! American crops such as potatoes led in Europe and China to | population growth | famine at once | less farming | no change :: Calories.
+#
+^ I can compare revolutions.
+. Ideas crossed oceans as goods did. | {"layers":{"routes":true}}
+- **Political**: American 1776, **French 1789**, **Haitian 1791–1804** (first Black republic), Latin American (Bolívar). Enlightenment; rights limited: women, enslaved. 1848.
+- **Industrial**: Britain first: coal, colonies, capital, institutions. Factory, cities, **class**, unions; Marx. Second: steel, electricity.
+- **Abolition**: 1807, 1833, 1865, Brazil 1888. Serfs 1861. **Nationalism**: Italy, Germany.
+- Meiji.
+> Which revolution was made by the enslaved themselves? => **Haiti**
+~ Enlightenment = a movement stressing reason and rights
+~ nationalism = loyalty to a people who want their own state
+? France forced Haiti to | pay for its freedom | join Spain | end sugar at once | free Brazil :: 1825 debt.
+? Why Britain first? One reason: | coal near water transport | no colonies | large population of China | no banks :: Cheap energy.
+! The last American country to end slavery was | Brazil | the US | Cuba | Haiti :: 1888.
+! Marx expected history to turn on | class struggle | great men | climate | religion :: Industry.
+! The Congress of Vienna (1815) aimed to | restore order and balance | spread revolt | free colonies | unite Germany :: After Napoleon.
+#
+^ I can explain imperialism.
+. Steam and telegraph let a few states control routes like these. | {"params":{"pace":180},"layers":{"routes":true}}
+- **1870–1914**: motives: markets, rivalry, racism (*civilizing mission*), missions. **Tools**: quinine, steam, Maxim gun, telegraph. **Berlin 1884–85**. India: **1857**, Raj. China: **Opium Wars**, unequal treaties, Taiping, Boxer. **Congo** atrocities. Japan becomes imperial.
+- **Resistance**: Menelik (Adwa), Zulu, Samori; Philippines.
+- **Effects**: cash crops, borders, railways, famine, elites.
+- Hobson, Lenin critiques.
+> India's cotton cloth trade destroyed => **deindustrialization**
+~ unequal treaty = a treaty forced on a weaker state
+~ sphere of influence = an area where one power has special rights
+? Britain fought the Opium Wars to | force China to trade | end opium | free slaves | spread tea :: 1839.
+? Quinine mattered since it | fought malaria | killed lions | fed troops | powered ships :: Africa.
+! The Berlin Conference included how many African leaders? | None | Ten | All | One :: Excluded.
+! Leopold II's Congo was notorious for | forced rubber labor | free schools | gold coins | democracy :: Millions died.
+! After 1868, Japan answered the West by | rapid modernization | closing again | joining China | surrender :: Meiji.
+#
+^ I can explain the world wars.
+. Follow the sea lanes: wars were fought to control them. | {"layers":{"routes":true}}
+- **WWI**: MAIN; total war; colonies' troops; **Armenian genocide**; Russian Revolution; Versailles, mandates; flu. **Interwar**: Depression, **fascism**, Stalin, Japan in Manchuria.
+- **WWII**: 1937/39–45: Holocaust (6 million Jews, millions of others), Nanjing, Stalingrad, D-Day, Hiroshima; 70–85 million dead. **UN**, Nuremberg, *genocide*, Universal Declaration 1948.
+- **Total war** mobilizes women, science.
+- Cause debates: Fischer; Taylor.
+> Mandates turned Ottoman lands over to => **Britain and France**
+~ total war = war using all of a society's resources
+~ genocide = acts meant to destroy a people
+? In Asia World War II began with | Japan's invasion of China in 1937 | Pearl Harbor | D-Day | Midway :: Marco Polo Bridge.
+? The word *genocide* was coined by | Raphael Lemkin | Churchill | Wilson | Stalin :: 1944.
+! The Depression helped Hitler by | bringing mass unemployment | enriching Germany | ending debt | uniting the left :: Votes.
+! About what share of WWII dead were civilians? | More than half | A tenth | None | A quarter at most :: Bombing, famine.
+! Colonial troops in both wars later | demanded rights and freedom | vanished from records entirely | ruled Europe | refused pay :: Decolonization.
+#
+^ I can explain decolonization and after.
+. The routes are now container lanes and cables. | {"params":{"pace":200},"layers":{"routes":true}}
+- **1947** India/Pakistan; **1949** China, Indonesia; **1954–62** Algeria; **1957** Ghana; **1960** year of Africa; Vietnam; 1994 South Africa. Paths: talks or war. **Neocolonialism**, borders, debt.
+- **Cold War**: proxies (Korea, Vietnam, Angola, Afghanistan), **Non-Aligned**. 1989–91.
+- **Globalization**: WTO, China's rise, internet; 2008; climate; pandemics. Rights movements.
+- **Middle East**: 1948, 1979, 2003, 2011.
+> Algeria vs. Ghana => **war** (settlers) vs. mostly **peaceful**
+~ neocolonialism = outside control by economic means after independence
+~ Non-Aligned Movement = states refusing to join either Cold War bloc
+? Settler colonies often saw | longer, bloodier struggles | quick handovers | no change | no settlers leave :: Algeria, Kenya.
+? In 1960, seventeen new states emerged mostly in | Africa | Asia | Europe | Oceania :: Year of Africa.
+! China's fast growth began after reforms from | 1978 | 1949 | 1966 | 2001 :: Deng.
+! Partition of India in 1947 led to | mass migration and killing | peaceful union | a monarchy | colonies in Africa :: Millions.
+! Bandung (1955) gathered | newly free Asian and African states | NATO | the G7 | the Axis :: Non-aligned roots.
+@y1 Introduction to philosophy | Questions that never go out of date, tackled with arguments.
+#
+^ I can analyze arguments.
+- **Premises → conclusion**. **Valid**: true premises would guarantee the conclusion. **Sound** = valid + true premises. **Strong/cogent** for induction.
+- **Forms**: modus ponens, modus tollens; invalid: affirming the consequent. **Counterexample** shows invalidity.
+- **Principle of charity**; standard form; hidden premises.
+- Thought experiments.
+> All cats fly; Tom is a cat; so Tom flies => **valid**, not sound
+~ valid = if the premises are true the conclusion must be
+~ principle of charity = reading an argument in its strongest form
+? *If P then Q; Q; so P* is | affirming the consequent, invalid | modus ponens | modus tollens | sound :: Wet street.
+? A sound argument always has | a true conclusion | a famous author | two premises | no premises :: By definition.
+! *If P then Q; not Q; so not P* is | modus tollens | modus ponens | invalid | circular :: Valid.
+! To attack a valid argument you must | deny a premise | attack the person | deny logic | shout :: Soundness.
+! *She's a good judge since she's a mother* hides the premise that | mothers judge well | judges are men | law is good | she is old :: Assumed.
+#
+^ I can discuss epistemology.
+- **JTB** and **Gettier**. **Foundationalism, coherentism, reliabilism**. **Descartes** *Meditations*: doubt, cogito, God, clear and distinct ideas; circle. **Locke** tabula rasa; primary/secondary qualities; **Berkeley** *esse est percipi*; **Hume** relations of ideas/matters of fact; **Kant** synthetic a priori.
+- **Skeptic**: closure argument; Moore's hands; contextualism.
+- **Testimony, epistemic injustice** (Fricker).
+- **Internalism/externalism**.
+> *Know I have hands ⇒ know not a BIV; don't know that; so …* => skeptic uses **closure**
+~ Gettier case = justified true belief by luck
+~ epistemic injustice = being wronged as a knower
+? Reliabilism ties knowledge to | a trustworthy process | certainty | popularity | feelings :: External.
+? Color, for Locke, is a ___ quality. | secondary | primary | false | divine :: In the perceiver.
+! For Hume, *the sun will rise tomorrow* is | a matter of fact | a relation of ideas | a priori | nonsense :: Not certain.
+! Not believing a witness because of her accent is | epistemic injustice | coherentism | closure | doubt method :: Fricker.
+! Kant thought 7 + 5 = 12 is | synthetic a priori | analytic | a posteriori | meaningless :: His claim.
+#
+^ I can discuss metaphysics.
+- **God**: ontological (Anselm), cosmological (Aquinas), design (Paley; Darwin), **problem of evil** (logical, evidential; free will, soul-making), **Pascal's wager**.
+- **Mind**: dualism (interaction problem), identity theory, **functionalism**, eliminativism; **Mary's room**, zombies, Chinese room. **Free will**. **Identity**: body, memory (Locke), Parfit.
+- **Universals**, time (A/B), causation.
+- **Plato's** Forms; **Aristotle's** four causes.
+> Princess Elisabeth asked Descartes how mind moves body => **interaction problem**
+~ functionalism = mental states are defined by what they do
+~ qualia = what experiences feel like
+? Mary leaves her black-and-white room and sees red. She | learns something new, says Jackson | learns nothing by definition | goes blind | becomes a zombie :: Against physicalism.
+? Free will is offered as a reply to | the problem of evil | Paley | Mary | Forms :: Theodicy.
+! Functionalism allows that | a machine could have a mind | only brains think | minds are souls | nothing thinks :: Role.
+! Parfit's fission cases suggest that what matters is | psychological continuity | the soul | names | the body's weight :: Not identity.
+! *What caused the statue? Bronze* is Aristotle's ___ cause. | material | formal | efficient | final :: Stuff.
+#
+^ I can discuss ethics.
+- **Mill**: higher pleasures; act vs. **rule** utilitarianism; objections: justice, demands. **Kant**: good will, universal law, humanity, autonomy. **Aristotle**: eudaimonia, habit, mean. **Contractualism** (Scanlon), **care** (Gilligan), **Ross** prima facie duties.
+- **Metaethics**: realism, relativism, emotivism (Ayer), error theory (Mackie); **is–ought** (Hume).
+- **Applied**: Singer (famine, animals), Thomson (violinist), euthanasia, AI.
+- **Why be moral?** Ring of Gyges.
+> Can I will that all make false promises? => promising **collapses**: Kant forbids
+~ eudaimonia = living and doing well over a whole life
+~ is–ought gap = facts alone do not give values
+? Thomson's violinist is an argument about | abortion | music | tax | war :: Right to body.
+? *Stealing is wrong* = *Boo, stealing!* is | emotivism | realism | relativism | Kantian :: Ayer.
+! Rule utilitarians judge an act by | rules that would bring most good | its motive | God | the agent's virtue :: Policies.
+! Singer argues that failing to give to distant poor people is like | walking past a drowning child | a small tax | art | a promise :: 1972.
+! The Ring of Gyges asks whether we would be just if | unseen | rich | old | kings :: Plato.
+@y1 Critical thinking | Tools to tell a good reason from a bad one.
+#
+^ I can test validity.
+- **Deductive** forms: modus ponens/tollens, disjunctive syllogism, hypothetical syllogism, reductio. **Categorical**: All, No, Some; **Venn** diagrams.
+- **Necessary vs. sufficient**: *only if* marks necessary; *if* marks sufficient. *Unless* = if not.
+- **Truth tables**: valid if no row has true premises and false conclusion.
+- Argument vs. explanation.
+> *You pass only if you attend* => attend is **necessary**, not sufficient
+~ necessary condition = must hold for the result
+~ sufficient condition = enough to bring the result
+? *All A are B; some B are C; so some A are C* is | invalid | valid | sound | circular :: Venn.
+? *P or Q; not P; so* | Q | not Q | P | nothing :: Disjunctive syllogism.
+! Being a square is ___ for being a rectangle. | sufficient | necessary | both | neither :: All squares.
+!n A truth table for 3 letters has how many rows? | 8 |  | 0 :: 2 × 2 × 2 = 8
+! *No unless you pay* means | if you do not pay, no | if you pay, no | always yes | paying is sufficient for sure :: If not.
+#
+^ I can spot fallacies.
+- **Relevance**: ad hominem, straw man, red herring, appeal to emotion, popularity, authority (unfit), tu quoque, genetic. **Presumption**: begging the question, false dilemma, complex question, slippery slope. **Ambiguity**: equivocation, composition/division. **Causal**: post hoc.
+- **Fallacy fallacy**: bad argument ≠ false claim.
+- Explain why, do not just name.
+- Some appeals are fine: real experts.
+> *Evolution is just a theory* => **equivocation** on *theory*
+~ equivocation = changing a word's meaning mid-argument
+~ begging the question = assuming what you set out to prove
+? *Every atom in me is invisible, so I am invisible* : | composition | division | post hoc | red herring :: Parts to whole.
+? *You smoke, so your advice not to is wrong* : | tu quoque | straw man | slippery slope | division :: You too.
+! *Have you stopped cheating?* is a | complex question | red herring | false cause | analogy :: Loaded.
+! Citing a climate scientist on climate is | reasonable | ad verecundiam | ad hominem | a red herring :: Fit expert.
+! *Nature is good, so arsenic is fine* appeals to | nature | authority | force | pity :: Naturalistic.
+#
+^ I can judge induction.
+- **Generalization**: sample size, representative. **Analogy**: relevant likenesses, unlikenesses. **Causal**: Mill's methods; controls; **best explanation** (abduction): scope, simplicity, fit.
+- **Base rates**; conjunction fallacy (**Linda**); regression to the mean; gambler's.
+- **Biases**: confirmation, availability, anchoring, hindsight, survivorship.
+- Probability language.
+> Best rookies do worse next year => **regression to the mean**
+~ abduction = reasoning to the best explanation
+~ survivorship bias = looking only at those that made it
+? *Linda is a teller and active feminist* cannot be ___ than *teller*. | more probable | less probable | odder | truer to type :: Conjunction.
+? Returning WWII planes had holes in wings; armor should go | where they had none | on the wings | nowhere | on seats :: Survivors.
+!n 1% have a disease; a test has 100% sensitivity and 5% false positives. Of 1,000 people, about how many test positive? | 59.5 |  | 0.5 :: 10 + 990 × 0.05 = 59.5
+! An argument from analogy is weaker if | the cases differ in relevant ways | they share many traits | it is short | it has data :: Disanalogy.
+! Seeking only facts that fit your view is | confirmation bias | hindsight | anchoring | abduction :: Test against.
+#
+^ I can evaluate evidence.
+- **Hierarchy**: anecdote < case < observational < RCT < systematic review. **Correlation**, reverse cause, confounder.
+- **Sources**: **lateral reading**, funding, peer review, consensus; **SIFT**. **Replication crisis**; p-hacking; publication bias.
+- **Extraordinary claims**; burden of proof; falsifiable. **Science vs. pseudoscience**.
+- **Calibrate** beliefs; update; say *I don't know*.
+> Horoscope fits everyone => **unfalsifiable**, Barnum effect
+~ lateral reading = checking what others say about a source
+~ burden of proof = the duty of the one who claims to give evidence
+? *You can't prove ghosts do not exist, so they do* wrongly | shifts the burden of proof | uses data | is an analogy | is valid :: Ignorance.
+? Best evidence a drug works: | a systematic review of trials | a star's story | one lab dish | old custom :: Pooled.
+! Trying 20 analyses and reporting the one that worked is | p-hacking | replication | blinding | SIFT :: Chance.
+! The first move on an unknown site: | leave it and search for who runs it | read it all | trust .org | share :: Lateral.
+! Being well calibrated means your 80% claims come true about | 80% of the time | always | half the time | never :: Match.
+@y1 Literary studies | Read slowly, ask better questions, argue with evidence.
+#
+^ I can do close reading.
+- Attend to **diction, syntax, image, figure, sound, tone, structure, voice**; ask *why this, not another?*
+- **Pattern → tension → claim**. Notice repetition, contrast, oddity, silence.
+- **Speaker ≠ author**. Denotation/connotation. **Scansion**.
+- Paraphrase first; then what paraphrase loses.
+> *I heard a fly buzz when I died* => tiny fly vs. huge death: **deflation**
+~ connotation = the feelings a word carries
+~ tension = a pull between opposing elements
+? A good close-reading question: | Why does the verb shift to present here? | Who is the author married to? | Is it good? | How many pages? :: Text.
+? Paraphrase is useful because it shows | what the wording adds | the theme by itself | the author's life | rhyme :: Loss.
+! *Slithered* instead of *walked* works by | connotation | meter | plot | allusion :: Snake.
+! The voice in a poem should be called | the speaker | the poet | the hero | the critic :: Persona.
+! A one-word line in long lines creates | emphasis | rhyme | a chorus | setting :: Structure.
+#
+^ I can work with genre.
+- **Lyric, narrative, drama**; tragedy (Aristotle: hamartia, catharsis), comedy, epic, **novel** (Watt; Bakhtin: many voices), romance, gothic, essay, graphic, digital.
+- **Conventions** set expectations; works **use, bend, break** them. Hybrid. 
+- **Narratology**: story vs. discourse (fabula/syuzhet), focalization, free indirect, unreliable.
+- Genres have histories, politics.
+> Detective who is the murderer => **breaks** the contract
+~ focalization = whose eyes the story is seen through
+~ convention = an expected feature of a genre
+? The order events are told, not happened, is | discourse (syuzhet) | story (fabula) | genre | theme :: Telling.
+? *Catharsis* is | release of pity and fear | a flaw | a chorus | a reversal :: Aristotle.
+! Bakhtin's *heteroglossia* means | many social voices in a novel | one voice | rhyme | silence :: Dialogic.
+! *She would marry him; of course she would!* in third person is | free indirect discourse | direct speech | stage direction | epigraph :: Blend.
+! Parody depends on readers | knowing the original's conventions | not reading | being sad | liking long books :: Expect.
+#
+^ I can use theory.
+- **New Criticism**, **structuralism** (Saussure: signifier/signified; binaries), **post-structuralism** (**Derrida** deconstruction; **Barthes** *Death of the Author*; **Foucault** discourse, power), **psychoanalytic, Marxist, feminist, queer (Butler, Sedgwick), postcolonial (Said, Spivak), critical race, eco, disability, digital**.
+- Theory gives **questions**, not answers; define terms; let the text talk back.
+- Canon debates.
+- Read critics for claims.
+> *West/East: reason/mystery* binary undone => **deconstruction** + Said
+~ deconstruction = showing how a text undoes its own oppositions
+~ discourse = ways of speaking that shape what counts as true
+? Barthes says meaning lies with | the reader | the author | God | the printer :: 1967.
+? In Saussure the word *tree* as sound is the | signifier | signified | referent | binary :: Form.
+! Foucault links knowledge with | power | rhyme | dreams | nature :: Discourse.
+! Judith Butler describes gender as | performative | fixed | a sign only | absent :: Repeated acts.
+! Theory is misused when | the text only illustrates it | terms are defined | it raises questions | it is tested :: Talk back.
+#
+^ I can write about literature.
+- **Claim**: arguable, specific, *so what?* **Evidence**: short quotes, analyzed; literary present. **Structure**: claims build; counter-reading.
+- **Secondary** sources: place your view. **MLA**. Avoid plot summary, *the author uses diction to …*
+- **Title**, intro with problem, not *Since the dawn of time*.
+- Revise for argument, then sentences.
+> *Frankenstein is about science* → => ***The novel blames not making the creature but refusing to name it***
+~ secondary source = a critic's or historian's work about the text
+~ literary present = using present tense for events in a text
+? Strongest thesis: | Hamlet's jokes are his one honest speech. | Hamlet has jokes. | Shakespeare is great. | This essay is about jokes. :: Arguable.
+? After a quotation you should | explain its words and link to the claim | add another | end the paragraph | translate it :: Analyze.
+! *So what?* asks for | why the claim matters | more plot | the date | a page number :: Stakes.
+! Use tense: Hamlet ___ Polonius. | kills | killed | had killed | was killing :: Present.
+! A counter-reading should be | taken seriously and answered | hidden | mocked | put in notes only :: Fair.
+@y1 Academic writing | Think on the page, for readers who want reasons.
+#
+^ I can write a thesis.
+- A **thesis** answers a real question with a claim someone could dispute, and hints at **why**. Although X, Y because Z.
+- From topic → question → working thesis → revise as evidence speaks.
+- Scope to the length. **Stakes**: so what?
+- **Prompt verbs**: analyze, compare, evaluate, argue.
+> *Social media is bad* → => *Although it connects isolated teens, **image-based** feeds harm sleep because …*
+~ thesis = the central, arguable claim of a paper
+~ working thesis = an early claim you expect to change
+? Which is a thesis? | Free buses would raise downtown jobs by widening access. | Buses are vehicles. | What about buses? | This paper is on buses. :: Dispute.
+? If evidence contradicts your thesis, | revise it | hide the evidence | stop | add quotes :: Honest.
+! *Evaluate* asks you to | judge by criteria | list | retell | define only :: Judge.
+! For a 4-page paper *The history of war* is | too broad | too narrow | ideal | a claim :: Scope.
+! *Although …* in a thesis | admits complexity | adds length only | ends debate | cites :: Concede.
+#
+^ I can work with sources.
+- Find: databases, **citation chaining** back and forward, librarians. Evaluate: author, venue, date, method.
+- **Read actively**: main claim, evidence, gaps. **Notes** separate quote/paraphrase/mine.
+- **BEAM**: Background, Exhibit, Argument, Method. **Synthesis matrix**.
+- Primary vs. secondary; scholarly vs. popular.
+> Smith & Lee agree on cause; Ortiz doubts sample => **conversation**, not list
+~ citation chaining = following references to find more sources
+~ synthesis = joining sources around ideas
+? A scholar's theory you apply to your case is a ___ source in BEAM. | Method | Background | Exhibit | Argument :: Tool.
+? Best paragraph opening: | Researchers disagree on whether … | Smith says … | In 2010 … | A quote :: Idea first.
+! Google Scholar's *Cited by* helps you find | newer work | older work | authors' homes | free books :: Forward.
+! Mixing your thoughts with copied text in notes risks | accidental plagiarism | long notes | good memory | bias :: Separate.
+! A diary studied by a historian is | primary | secondary | tertiary | peer-reviewed :: Firsthand.
+#
+^ I can structure a paper.
+- **Intro**: context → problem → thesis. **Body paragraph**: claim, evidence, analysis, link. One idea. **Topic sentences** alone should outline the argument (**reverse outline**).
+- **Order**: general → specific, weak → strong, problem → solution. **Transitions** state relations. **Counterargument**.
+- **Conclusion**: so what, limits, next.
+- Disciplines differ: IMRaD.
+> Reverse outline: ¶3 and ¶6 same point => **merge**
+~ reverse outline = listing each paragraph's point after drafting
+~ topic sentence = the sentence that states a paragraph's claim
+? A paragraph with three claims should be | split | longer | bolded | cut always :: One idea.
+? The conclusion should | show why it matters | repeat the intro word for word | add a new source | apologize :: So what.
+! *Another reason is* as a transition is weak as it | hides how ideas relate | is short | is formal | is a claim :: Relation.
+! In a lab report the procedure belongs in | Methods | Results | Discussion | Abstract only :: IMRaD.
+! Best place for the thesis in most short papers: | end of the introduction | last line | title | middle :: Early.
+#
+^ I can revise.
+- **Order**: argument → structure → paragraphs → sentences → proofreading. **Global before local**. Let it rest; read aloud; readers' questions.
+- **Clarity** (Williams): characters as subjects, actions as verbs; **old → new**; stress at the end; cut.
+- **Peer review**: describe, question, suggest.
+- Drafts are normal.
+> *There was an evaluation of the plan by the team* → => **The team evaluated the plan**
+~ global revision = changing ideas and structure
+~ nominalization = an action turned into a noun
+? First thing to check in revision: | the argument | commas | font | spelling :: Global.
+? Old → new means starting sentences with | known information | surprises | quotes | verbs :: Flow.
+! *The implementation of the policy by the city occurred* → | The city implemented the policy | Policy implementing | It occurred | There was a city :: Actor, action.
+! Helpful peer comment: | I lost the thread at paragraph 4; how does it support your claim? | Nice | Wrong | Too long :: Specific.
+! Reading aloud mainly helps you hear | awkward sentences | missing sources | weak data | fonts :: Ear.
+#
+^ I can cite correctly.
+- **Why**: credit, trace, credibility. Cite quotes, paraphrases, ideas, data, images, AI use; not **common knowledge**.
+- **Paraphrase** = new words **and** structure + citation. **Quote** when wording matters: introduce, integrate, explain.
+- **MLA** (Lee 45); **APA** (Lee, 2020, p. 45); **Chicago** notes.
+- Tools: Zotero; check output. **Patchwriting**.
+> Swapping synonyms in a sentence and citing it => still **patchwriting**
+~ patchwriting = paraphrase too close to the source
+~ common knowledge = facts most educated readers know
+? Which needs no citation? | Water boils at 100°C at sea level | A study's percentage | A critic's idea | A chart :: Common.
+? Quote directly when | the exact words matter | you are tired | it is long | the source is weak :: Wording.
+! A dropped quotation lacks | an introduction | a page | italics | a title :: Lead-in.
+! APA places in the text the author and | year | page only | title | publisher :: Date.
+! When a class allows AI help, you should | disclose how you used it | hide it | cite nothing | let it write all :: Policy.
+@y1 Linguistics | The science of the thing you do without thinking.
+#
+^ I can describe speech sounds.
+- **Phonetics**: **IPA**. Consonants: **voicing, place** (bilabial, alveolar, velar…), **manner** (stop, fricative, nasal…). Vowels: height, backness, rounding.
+- **Phonology**: **phoneme** vs. **allophone**; **minimal pairs** (pat/bat); complementary distribution. Rules: English aspirated p at word start [pʰɪn] vs. [spɪn].
+- Syllables, stress, tone; assimilation (*in-* → *im-*possible).
+> *pin/bin* => /p/ and /b/ are different **phonemes**
+~ phoneme = a sound that can change meaning in a language
+~ minimal pair = two words differing in one sound
+? [z] differs from [s] in | voicing | place | manner | length :: Vocal folds.
+? [pʰ] and [p] in English are | allophones | phonemes | vowels | morphemes :: Never contrast.
+! [m] is a bilabial | nasal | stop | fricative | glide :: Air through nose.
+! *impossible, illegal, irregular* show | assimilation | tone | stress | voicing loss :: in- changes.
+! Which is a minimal pair? | *ship, sheep* | *cat, cats* | *dog, log cabin* | *sing, song bird* :: One vowel.
+#
+^ I can analyze words.
+- **Morpheme**: free/bound; root, **affix** (prefix, suffix, infix); **derivational** (new word: teach-er) vs. **inflectional** (8 in English: -s, -ed, -ing …). **Allomorph**: plural [s, z, əz].
+- **Trees**: un-(lock-able) vs. (un-lock)-able. **Types**: isolating (Mandarin), agglutinative (Turkish), fusional (Latin), polysynthetic (Inuktitut).
+- **Formation**: compound, blend, clip, acronym, conversion.
+- Productivity.
+> *unhappiness* => un + happy + ness: **3** morphemes
+~ morpheme = the smallest unit of meaning
+~ inflection = an ending that shows grammar, not a new word
+? *-er* in *teacher* is | derivational | inflectional | free | a root :: Verb → noun.
+?n How many morphemes has *reopened*? | 3 |  | 0 :: 1 + 1 + 1 = 3
+! *Brunch* is a | blend | compound | clipping | acronym :: Breakfast + lunch.
+! Turkish strings clear suffixes in a row: it is | agglutinative | isolating | fusional | tonal :: Glue.
+! *Unlockable* can mean two things because of | structure | sound | spelling | dialect :: Two trees.
+#
+^ I can analyze sentences.
+- **Constituents**: tests: substitution, movement, question. **Phrase rules**: S → NP VP; NP → (Det)(Adj) N (PP); VP → V (NP)(PP). **X-bar**.
+- **Ambiguity**: *I saw the man with the telescope*: two trees. **Recursion**.
+- **Universal Grammar** (Chomsky): poverty of the stimulus; critics: usage-based. **Descriptive vs. prescriptive**. Word order SVO, SOV.
+- **Acquisition**: stages, critical period.
+> *Colorless green ideas sleep furiously* => **grammatical**, meaningless
+~ constituent = words that act as one unit
+~ recursion = placing a structure inside one of the same kind
+? *The old men and women left* is ambiguous because | *old* may cover both | *left* is a noun | *the* is odd | it is long :: Structure.
+? Linguists are mainly | descriptive | prescriptive | poetic | legal :: How people speak.
+! In *She put it in the box*, *in the box* is a | constituent | morpheme | phoneme | clause :: Replace by *there*.
+! Children say *goed* because they | apply a rule | copy adults | mishear | are lazy :: Overregularize.
+! Japanese order is | SOV | SVO | VSO | OSV :: Verb last.
+#
+^ I can analyze meaning.
+- **Semantics**: sense/reference; synonym, antonym (gradable/complementary), hyponym, polysemy; **entailment** vs. **presupposition**; compositionality; prototypes.
+- **Pragmatics**: **Grice**: quantity, quality, relation, manner → **implicature**. **Speech acts** (Austin, Searle). Deixis: *I, here, now*. Politeness.
+- **Sociolinguistics**: dialect, code-switch, **Labov** (AAE is rule-governed). **Change**: Great Vowel Shift, Grimm's law, families. Weak **Sapir–Whorf**.
+- NLP.
+> *Can you pass the salt?* => **request** by indirect speech act
+~ implicature = meaning suggested but not said
+~ presupposition = something taken for granted by a sentence
+? *Some students passed* implies | not all | none | all | most must :: Quantity.
+? *Her brother left* presupposes | she has a brother | he is young | she is sad | he came back :: Survives *not*.
+! *Rose* is to *flower* as a | hyponym | antonym | synonym | homonym :: Kind of.
+! *I now pronounce you married* is a | performative speech act | presupposition | implicature | question :: Does.
+! Labov showed African American English is | systematic and rule-governed | careless | slang only | new :: Logic.
+@y1 History of art | Fifty centuries of images, and how to look at them.
+#
+^ I can discuss ancient art.
+- **Method**: **formal** analysis, **iconography**, context, patronage, provenance.
+- **Paleolithic** Lascaux; **Egypt**: hierarchical scale, composite view, permanence; **Mesopotamia** ziggurat, lamassu; **Greece**: kouros → **contrapposto** (Doryphoros), orders, Parthenon, Hellenistic emotion; **Rome**: arch, concrete, **Pantheon**, verism.
+- Stolen marbles debate.
+> King shown larger than soldiers => **hierarchical scale**
+~ contrapposto = a relaxed stance with weight on one leg
+~ iconography = the study of subjects and symbols
+? The Pantheon's dome was possible thanks to | concrete | steel | wood | brick arches of Greece :: Coffers, oculus.
+? Egyptian figures mix front and side views to show | the most complete body | motion | depth | humor :: Eternal.
+! The oldest order, plain and sturdy: | Doric | Ionic | Corinthian | Composite :: No base.
+! *Laocoön* is typical of ___ art. | Hellenistic | Archaic | Cycladic | Roman Republican :: Drama.
+! Asking who paid for a statue and why studies | patronage | line | pigment | scale :: Context.
+#
+^ I can discuss medieval art.
+- **Early Christian**: basilica; **Byzantine**: Hagia Sophia, **mosaics**, icons, iconoclasm. **Islamic**: calligraphy, geometry, arabesque; Dome of the Rock, Alhambra, Córdoba. **Insular**: Book of Kells.
+- **Romanesque**: thick walls, round arches, pilgrimage. **Gothic**: pointed arch, rib vault, **flying buttress**, stained glass (Chartres; Abbot Suger: light).
+- **Giotto** toward the Renaissance.
+- Images taught believers.
+> Tall walls of glass possible => **flying buttresses** carry thrust
+~ flying buttress = an outside arch that holds up a wall
+~ iconoclasm = destroying images for religious reasons
+? Thick walls and round arches mark | Romanesque | Gothic | Baroque | Bauhaus :: Rome-like.
+? Mosques avoid figures of people and rely on | writing and geometry | portraits | landscapes | statues :: Aniconism.
+! Gold backgrounds in Byzantine icons suggest | heaven | wealth of sitter | sunset | sand :: Timeless.
+! Suger thought colored light would | lift the mind to God | heat the church | save candles | scare :: Saint-Denis.
+! The Book of Kells is an illuminated | manuscript | mosaic | vault | tapestry :: Ireland/Iona.
+#
+^ I can discuss Renaissance to Baroque art.
+- **Early**: Masaccio, **linear perspective** (Brunelleschi), Donatello, Botticelli. **High**: Leonardo (**sfumato**), Michelangelo, Raphael. **Venice**: Titian color. **North**: van Eyck oil, Dürer prints. **Mannerism**.
+- **Baroque**: **Caravaggio** (tenebrism), **Gentileschi**, Bernini, Rubens, **Rembrandt, Vermeer**, Velázquez *Las Meninas*; Counter-Reformation vs. Dutch market. **Rococo** → **Neoclassicism** (David) → **Romanticism** (Goya, Delacroix, Turner).
+- Women trained at home; academies.
+> *Judith* by Artemisia: women's strength and work => **Gentileschi**
+~ sfumato = soft, smoky blending of edges
+~ tenebrism = strong dark with spotlight
+? Vanishing points belong to | linear perspective | sfumato | impasto | fresco :: Brunelleschi.
+? Dutch painters sold many still lifes because buyers were | middle-class citizens | popes | kings only | monks :: Market.
+! Bernini's *Ecstasy of Saint Teresa* is | Baroque | Gothic | Neoclassical | Rococo :: Theater.
+! *Las Meninas* plays with | who is looking at whom | war | landscape | gods :: Velázquez, mirror.
+! David's *Oath of the Horatii* praised | civic duty | love | luxury | nature :: Neoclassical.
+#
+^ I can discuss modern art.
+- **Realism** (Courbet), Impressionism, Post-, **Expressionism**, **Fauvism**, **Cubism**, Futurism, **Dada**, **Surrealism**, **abstraction**, **AbEx**, **Pop**, Minimalism, Conceptual, performance, feminist (Chicago, Kruger, Guerrilla Girls), postmodern.
+- **Harlem Renaissance**: Douglas, Lawrence, Savage. **Mexican muralists**: Rivera. **Architecture**: Sullivan, Wright, Le Corbusier, Bauhaus.
+- **Greenberg** (medium) vs. social art history (Clark, Nochlin).
+- Primitivism critique.
+> *Why have there been no great women artists?* => **Nochlin** 1971: institutions
+~ avant-garde = artists ahead of accepted taste
+~ readymade = a found object presented as art
+? *The Stone Breakers* shocked by | showing plain laborers at large scale | color dots | nudity | abstraction :: Courbet.
+? Greenberg praised painting that stressed | flatness and its own medium | stories | politics | photos :: Formalist.
+! Jacob Lawrence's series tells of | the Great Migration | the Civil War only | jazz clubs | Paris :: 60 panels.
+! *Form follows function* is linked with | Louis Sullivan | Monet | Rothko | Kruger :: Skyscrapers.
+! Diego Rivera painted | public murals on history | tiny prints | mobiles | dream clocks :: Mexico.
+#
+^ I can discuss global art.
+- **China**: bronzes, terracotta army, **landscape** scrolls (Fan Kuan), porcelain; **Japan**: screens, **ukiyo-e** (Hokusai); **India**: stupa, Shiva Nataraja, **Taj Mahal**, miniatures; **Africa**: Nok, **Benin bronzes**, Great Mosque of Djenné, nkisi, Kente; **Americas**: Teotihuacan, Maya stelae, Inca Machu Picchu, Navajo weaving; **Pacific**: moai, Māori.
+- Museums **remove use**: masks danced. Repatriation. Contemporary: El Anatsui, Ai Weiwei, Shirin Neshat.
+- *Craft* vs. *art* is a Western split.
+> Mask in a glass case => lost: **dance, music, occasion**
+~ stupa = a domed Buddhist shrine walked around
+~ ukiyo-e = Japanese woodblock prints of everyday pleasures
+? A Chinese landscape scroll with tiny people suggests | humans are small in nature | poor skill | war | hurry :: Daoist.
+? Shiva Nataraja's ring of flames shows | cycles of creation and destruction | a war | cooking | the sun only :: Cosmic dance.
+! The Benin bronzes were taken by | British troops in 1897 | Rome | Mali | Spain :: Return debate.
+! The Great Mosque of Djenné is made of | mud brick, renewed each year | marble | steel | wood only :: Community.
+! Ai Weiwei dropped a Han urn to question | value and destruction of culture | gravity | price of clay | dance :: 1995.
+@y1 Music fundamentals | Read it, hear it and know how it is built.
+#
+^ I can read notation.
+- **Staff, clefs** (treble G, bass F, alto C), ledger lines, accidentals; octave names (middle C = C4). **Rhythm**: whole … sixteenth, dots, ties, triplets; rests.
+- **Meter**: simple 2/4, 3/4, 4/4; **compound** 6/8 (two beats of three). Tempo, dynamics, articulation.
+- **Keys**: circle of fifths; sharps F C G D A E B; flats reverse. Relative minor down m3.
+- Major W W H W W W H; minor forms.
+> 3 sharps => **A major** or F♯ minor
+~ compound meter = beats that split into three
+~ relative minor = the minor key with the same signature
+?n How many eighth notes fill one measure of 6/8? | 6 |  | 0 :: 2 × 3 = 6
+? The key with two flats: | B♭ major | D major | F major | E♭ major :: B♭, E♭.
+!n A dotted half plus a quarter equals how many beats in 4/4? | 4 | beats | 0 :: 3 + 1 = 4
+! The relative minor of G major is | E minor | G minor | A minor | B minor :: One sharp.
+! The harmonic minor scale raises the | 7th | 3rd | 6th only | 2nd :: Leading tone.
+#
+^ I can analyze harmony.
+- **Intervals**: number + quality (m3 = 3 half steps, M3 = 4, P5 = 7, tritone 6). **Triads**: major (4+3), minor (3+4), dim, aug; inversions; **sevenths**.
+- **Roman numerals**: I ii iii IV V vi vii°. **Function**: tonic → predominant → dominant → tonic. **Cadences**: PAC, half, plagal, deceptive.
+- **Voice leading**: no parallel 5ths/8ves; resolve leading tone.
+- Pop: I–V–vi–IV; 12-bar blues.
+> C major V7 => **G B D F**
+~ cadence = a harmonic ending
+~ voice leading = moving each line smoothly between chords
+?n How many half steps are in a perfect fifth? | 7 |  | 0 :: 4 + 3 = 7
+? In F major the IV chord is | B♭ D F | C E G | G B D | A C E :: 4th degree.
+! V → vi is a ___ cadence. | deceptive | plagal | half | perfect :: Surprise.
+! E–G–B is a ___ triad. | minor | major | diminished | augmented :: m3 below.
+! C–E–G with E in the bass is | first inversion | root position | second inversion | a seventh :: I6.
+#
+^ I can recognize form.
+- **Motive, phrase, period** (antecedent–consequent). **Binary** AB, **ternary** ABA, **rondo** ABACA, **theme and variations**, **sonata**: exposition (theme 1 tonic, theme 2 new key), development, recapitulation (both tonic), coda. **Fugue**: subject, answer, episode. **Strophic**, verse–chorus, AABA 32-bar, 12-bar blues.
+- Listen for **repetition, contrast, variation**.
+- **Texture**: monophony, homophony, polyphony, heterophony.
+- Ground bass.
+> Second theme in recapitulation => in the **tonic**
+~ development = the section that breaks up and travels with themes
+~ polyphony = several independent melodies at once
+? ABACA is | rondo | sonata | ternary | binary :: Returns.
+? A melody with simple chords is | homophony | monophony | polyphony | heterophony :: Tune + chords.
+! In a fugue the main tune is the | subject | episode | coda | chorus :: Enters in turn.
+!n In a 12-bar blues at 4 beats a bar, how many beats is one chorus? | 48 | beats | 0 :: 12 × 4 = 48
+! *Over the Rainbow* (AABA) has its contrast in | B, the bridge | the first A | the last A | the intro :: Bridge.
+#
+^ I can listen analytically.
+- **Checklist**: timbre, texture, rhythm/meter, melody, harmony, form, dynamics, words. Use a time map.
+- **Eras**: Medieval chant; Renaissance (Josquin); **Baroque** (Bach: continuo, terraced); **Classical** (Mozart: balance); **Romantic** (Chopin, Wagner: chromatic); **20th c.** (Debussy, Stravinsky, Schoenberg); jazz, pop, electronic.
+- **World**: raga/tala, gamelan (cyclic), West African polyrhythm, maqam.
+- Context: who, where, why.
+> Harpsichord, steady pulse, busy lines => **Baroque**
+~ basso continuo = the Baroque bass line with chords
+~ polyrhythm = two or more conflicting rhythms together
+? Gamelan music comes from | Indonesia | Ghana | India | Peru :: Gongs, cycles.
+? Balanced phrases, clear melody, light accompaniment: | Classical | Medieval | Romantic late | serial :: Mozart.
+! Schoenberg's twelve-tone method avoids | a central key | rhythm | instruments | silence :: Atonal.
+! In Indian classical music, *tala* is the | rhythmic cycle | melody mode | drum's name | singer :: Raga = mode.
+! Best listening note: | 1:05 strings drop out; oboe plays the tune in minor | Nice song | It is old | Loud :: Specific.
+@y1 Physical geology | Read the planet's past in stone.
+#
+^ I can identify minerals and rocks.
+. Every plate here is made of the rocks in this chapter. | {"layers":{"plates":true}}
+- **Mineral**: natural, inorganic, solid, crystal, set formula. **Silicates**: tetrahedra: olivine (single), pyroxene, amphibole, mica (sheet), feldspar, quartz. Hardness, cleavage, luster, streak.
+- **Igneous**: **felsic** (granite/rhyolite) to **mafic** (gabbro/basalt); cooling → grain; **Bowen**. **Sedimentary**: clastic (shale, sandstone), chemical (limestone). **Metamorphic**: slate → schist → gneiss; marble, quartzite.
+- **Relative dating**; **radiometric**; unconformity.
+> Coarse, light, quartz + feldspar => **granite**
+~ felsic = rich in silica, light in color
+~ foliation = layers of flat minerals lined up by pressure
+? Basalt has small crystals since it cooled | fast at the surface | slowly at depth | under water only | twice :: Lava.
+? Limestone changes under heat into | marble | slate | quartzite | gneiss :: Calcite.
+!n A rock has 1/8 of its parent isotope left; half-life 700 million years. How old, in millions of years? | 2100 | My | 0 :: 3 × 700 = 2100
+! The first silicate to crystallize in Bowen's series is | olivine | quartz | mica | potassium feldspar :: Hottest.
+! An erosion surface between rock sets is an | unconformity | intrusion | fold | index fossil :: Missing time.
+#
+^ I can explain tectonics.
+. Set the age back and watch the Atlantic close. | {"params":{"age":120,"rate":4},"layers":{"plates":true}}
+- **Evidence**: fit, fossils, paleomagnetic **stripes** (Vine–Matthews), quakes, GPS. **Layers**: crust, mantle, core; lithosphere/asthenosphere.
+- **Boundaries**: divergent (ridge, rift), convergent (O–C arc/trench, O–O islands, C–C Himalaya), transform. **Hot spots**. **Forces**: slab pull > ridge push.
+- **Wilson cycle**; Pangaea. Isostasy.
+- Rates 1–10 cm/y.
+> 2 cm/y for 100 My => **2,000 km**
+~ slab pull = a sinking plate dragging the rest behind it
+~ isostasy = the floating balance of crust on the mantle
+?n A plate moves 5 cm a year. How many km in 10 million years? | 500 | km | 0 :: 5 × 10000000 ÷ 100000 = 500
+? The strongest force moving plates is thought to be | slab pull | wind | tides | ocean currents :: Dense slabs.
+! Mirror-image magnetic stripes prove | sea-floor spreading | hot spots | erosion | isostasy :: Reversals.
+! The Andes formed at a ___ boundary. | ocean–continent convergent | transform | divergent | continent–continent :: Nazca.
+! When ice sheets melt, the land slowly | rises | sinks | splits | melts :: Rebound.
+#
+^ I can explain earthquakes and volcanoes.
+. Most quakes and volcanoes trace these plate edges. | {"params":{"age":0},"layers":{"plates":true}}
+- **Faults**: normal (tension), reverse/thrust (compression), strike-slip. **Elastic rebound**. **P** fastest, **S** solids only, surface worst. 3 stations; **magnitude** (log; ×32 energy) vs. intensity. Hazards: shaking, liquefaction, tsunami.
+- **Magma**: silica → viscosity → style. **Shield, stratovolcano, cinder cone, caldera**. Pyroclastic flows, lahars. **Melting**: decompression, **flux** (water), heat.
+- Prediction vs. forecasting.
+> S waves miss the far side => **liquid** outer core
+~ flux melting = water lowers the melting point of mantle rock
+~ liquefaction = shaken wet ground acting like liquid
+?n An M7 quake releases about how many times the energy of an M6? | 32 | times | 0.5 :: 31.6 + 0 = 31.6
+? Explosive volcanoes have magma that is | high in silica and gas | runny | cool and dry | iron-rich :: Sticky.
+!n P waves arrive at 6 km/s after 20 s. How far away was the quake? | 120 | km | 0 :: 6 × 20 = 120
+! Pressing forces make ___ faults. | reverse | normal | strike-slip | transform only :: Up.
+! Hawaii's volcanoes are | shield | strato- | cinder only | calderas of rhyolite :: Basalt.
+#
+^ I can explain surface processes.
+. Land rises by tectonics and is worn down by water, ice and wind. | {"params":{"rate":3},"layers":{"plates":true}}
+- **Weathering**: physical, chemical (hydrolysis → clay; carbonation). **Soil** horizons. **Mass wasting**: angle of repose, water. 
+- **Streams**: discharge = w × d × v; gradient; meander; floodplain, delta; **recurrence** interval. **Groundwater**: porosity, permeability; **Darcy**; karst, subsidence.
+- **Glaciers** U-valleys, moraines; **coasts** longshore drift; **deserts**.
+- *Uniformitarianism* (Hutton).
+> 100-year flood => **1%** chance each year
+~ discharge = volume of water passing per second
+~ permeability = how easily fluid flows through rock
+?n A stream is 10 m wide, 2 m deep and flows 0.5 m/s. What is its discharge? | 10 | m³/s | 0 :: 10 × 2 × 0.5 = 10
+? Groins on a beach cause | sand to build on one side, erode on the other | no waves | more fish | cliffs :: Drift.
+! Clay has high porosity but low | permeability | mass | color | age :: Tiny pores.
+! U-shaped valleys are cut by | glaciers | rivers | wind | quakes :: Ice.
+! Feldspar weathers mostly into | clay | quartz | gold | salt :: Hydrolysis.
+@y1 Environmental science | Systems thinking for a crowded planet.
+#
+^ I can analyze ecosystems.
+- **Systems**: inputs, stocks, flows, **feedback**, tipping points, residence time = stock/flow.
+- **Energy** 10%; NPP; **cycles** C, N, P, S. **Biodiversity** levels; **ecosystem services** (provisioning, regulating, supporting, cultural). **Conservation**: SLOSS, corridors, **IUCN**.
+- **Population** models; keystone; succession.
+- Planetary boundaries.
+> Lake 1,000 m³, inflow 50 m³/day => residence **20 days**
+~ residence time = average time matter stays in a store
+~ tipping point = a threshold after which change feeds itself
+?n A lake holds 6,000 m³ and drains 200 m³ a day. What is its residence time in days? | 30 | days | 0 :: 6000 ÷ 200 = 30
+? Mangroves lowering storm damage is a ___ service. | regulating | cultural | provisioning | supporting only :: Protect.
+! Less ice → less reflection → more warming is | positive feedback | negative feedback | a flow | a stock :: Amplify.
+! Wildlife corridors help by | joining habitat patches | ending rain | feeding wolves | fencing :: Gene flow.
+! Which cycle is most changed by factory fertilizer? | Nitrogen | Water | Oxygen | Silicon :: Haber.
+#
+^ I can discuss resources.
+- **Energy**: **EROI**, capacity factor, LCOE; transition; storage. **Water**: blue, green, gray; footprint; scarcity <1,000 m³/person. **Food**: yield, waste ~⅓, diet; soil. **Minerals**: reserves vs. resources; critical (Li, Co).
+- **Tragedy of commons** (Hardin) vs. **Ostrom**: local rules work. MSY.
+- **IPAT**; footprint, overshoot. Circular economy.
+- Jevons paradox.
+> 2 MW turbine, 35% => ~**6,100 MWh** a year
+~ capacity factor = actual output over maximum possible output
+~ Jevons paradox = efficiency lowering cost and raising total use
+?n A 3 MW turbine has a capacity factor of 1/3. How many MWh in 24 hours? | 24 | MWh | 0 :: 3 × 24 ÷ 3 = 24
+? Elinor Ostrom showed that commons can be | managed by users' own rules | never saved | saved only by states | sold only :: Nobel 2009.
+!n Reserves are 600 tons and use is 20 tons a year. How many years at this rate? | 30 | y | 0 :: 600 ÷ 20 = 30
+! Cutting food waste mainly saves | land, water and emissions | plastic | sunlight | metals :: Embedded.
+! A resource becomes a reserve when | it can be mined at a profit | it is found on Mars | it is used up | it is rare :: Price.
+#
+^ I can discuss pollution.
+- **Fate and transport**: persistence, solubility; dilution; **bioaccumulation**. **Dose–response**: LD₅₀, NOAEL, threshold; **risk = hazard × exposure**. Endocrine disruptors, **PFAS**.
+- **Air**: PM2.5, O₃, NOₓ; **water**: BOD, nutrients; **solid, e-waste, plastic**.
+- **Control**: prevention > treatment; command vs. market. **Environmental justice** (Warren County 1982; Bullard).
+- Precautionary principle.
+> Toxic but sealed deep => high hazard, **low exposure**
+~ environmental justice = fair treatment in who bears pollution
+~ precautionary principle = acting to prevent harm before full proof
+? PFAS are called forever chemicals as they | barely break down | are natural | are safe | evaporate :: C–F.
+?n Safe dose is 0.02 mg/kg a day. How many mg a day for a 50 kg person? | 1 | mg | 0 :: 0.02 × 50 = 1
+! Risk depends on hazard and | exposure | color | price | age of the law :: Both.
+! The movement began when a toxic dump was placed near | a mostly Black community in North Carolina | a bank | the White House | a park :: 1982.
+! Best strategy in the pollution hierarchy: | do not make the waste | burn it | treat it | bury it :: Prevent.
+#
+^ I can discuss climate.
+- **Energy balance**; greenhouse; **radiative forcing** W/m²: CO₂ 5.35 ln(C/C₀). **Sensitivity** ~3°C (2.5–4) per doubling. Carbon budget; **GWP**. ~40 Gt CO₂ a year.
+- **Evidence**: isotopes (¹³C falling), stratosphere cools, nights warm. **Models**, scenarios.
+- **Impacts**, tipping: AMOC, ice sheets, Amazon. **Mitigate, adapt**, remove (DAC), geoengineer (risk).
+- Net zero.
+> 560 vs. 280 ppm => 5.35 × 0.693 = **3.7 W/m²**
+~ climate sensitivity = warming from doubled CO₂
+~ net zero = removals equal emissions
+?n A budget of 400 Gt and emissions of 40 Gt a year: how many years left? | 10 | y | 0 :: 400 ÷ 40 = 10
+? Which fingerprint points to greenhouse gases rather than the Sun? | The stratosphere is cooling | All layers warm | Days warm most | No change at night :: Trap below.
+!n Methane's GWP is 28. How many tons of CO₂ equal 5 tons of methane? | 140 | t | 0 :: 5 × 28 = 140
+! Even at net zero, sea level will keep rising because | oceans and ice respond slowly | rain grows | rivers stop | land sinks everywhere :: Inertia.
+! Spraying particles to reflect sunlight does not fix | ocean acidification | warming at all | sunshine | clouds :: CO₂ stays.
+#
+^ I can discuss environmental policy.
+- **Tools**: standards, **taxes, cap-and-trade**, subsidies, information, rights. **Cost–benefit**, discount rate; valuation: contingent, travel cost, hedonic.
+- **US**: NEPA (EIS), CAA, CWA, ESA, RCRA, CERCLA. **World**: Montreal, CITES, Paris, CBD.
+- **Actors**: agencies, courts, NGOs, firms. **Ethics**: anthropo-, bio-, ecocentric; **Leopold**.
+- Just transition.
+> Two firms abate at $20 and $50/ton => **trade**: the $20 firm cuts more
+~ cap and trade = a limit on total pollution with permits to buy and sell
+~ discount rate = how much less future benefits count today
+?n A $30-a-ton tax: a firm can cut at $25 a ton. How much does it save per ton by cutting? | 5 | $ | 0 :: 30 − 25 = 5
+? A high discount rate makes future climate damage look | small today | large today | certain | impossible :: Present value.
+! NEPA requires | environmental impact statements | carbon taxes | recycling | parks :: Before big projects.
+! CITES controls trade in | endangered species | oil | waste | water :: Ivory.
+! Leopold's land ethic is | ecocentric | anthropocentric | market-based | legal only :: Community.
+@y1 Introductory astronomy | From your night sky to the edge of time.
+#
+^ I can explain the sky and telescopes.
+. Planets move against the stars because of paths like this. | {"params":{"speed":29.8},"layers":{"path":true}}
+- **Celestial sphere**: RA, dec; altitude of Polaris = latitude. Seasons = tilt 23.5°. Phases, eclipses (5° tilt), precession. **Retrograde**.
+- **Kepler's laws**, P² = a³. Newton's gravity.
+- **Telescopes**: light power ∝ D²; resolution ∝ λ/D; adaptive optics, interferometry, space. **Light**: blackbody (**Wien** λ = 2.9 × 10⁶/T nm; **Stefan–Boltzmann**), spectra, **Doppler**.
+- AU, ly, pc.
+> T 5,800 K => peak **500 nm**
+~ retrograde motion = a planet's apparent backward drift
+~ resolution = the smallest detail that can be seen apart
+?n A telescope of 8 m gathers how many times the light of a 2 m one? | 16 | times | 0 :: 4 × 4 = 16
+?n A star peaks at 290 nm. What is its temperature (2,900,000/λ)? | 10000 | K | 0 :: 2900000 ÷ 290 = 10000
+! At latitude 40° N, Polaris stands how high? | 40° | 90° | 50° | 0° :: Equal.
+!n A body orbits at 9 AU. What is its period in years? | 27 | y | 0 :: 3 × 3 × 3 = 27
+! Space telescopes avoid | air's blur and absorption | gravity | stars | light :: Seeing.
+#
+^ I can compare planets.
+. Speed falls with distance: that is why outer planets take so long. | {"params":{"speed":29.8},"layers":{"path":true,"velocity":true}}
+- **Nebular theory**: disk, **frost line**, planetesimals; **terrestrial** (dense) vs. **jovian** (H/He; ice giants). Giant impact Moon; **late bombardment**; migration.
+- **Processes**: craters date surfaces; volcanism; tectonics; erosion. **Greenhouse**: Venus runaway; Mars lost air. **Moons**: Io, **Europa, Enceladus, Titan**. Rings, Roche. Asteroids, **comets**, Kuiper, Oort; Pluto.
+- **Exoplanets**.
+- Escape speed keeps air.
+> Heavily cratered => **old** surface
+~ frost line = the distance beyond which ices could condense
+~ Roche limit = the distance inside which tides tear a moon apart
+? Venus is hotter than Mercury because of its | CO₂ greenhouse | size | closeness | color :: 465°C.
+? Jupiter could form large since beyond the frost line | ices were solid and plentiful | it was hot | rock was abundant only | the Sun was near :: Cores.
+! Europa excites scientists for its | subsurface ocean | rings | volcanoes of lava | thick air :: Life?
+! Io's heat comes from | tidal flexing | the Sun | radioactivity only | impacts :: Resonance.
+! A comet's ion tail points | away from the Sun | behind its motion | toward the Sun | to Earth :: Solar wind.
+#
+^ I can explain stars.
+. A star's mass is measured by the orbits around it: change the mass. | {"params":{"mass":2},"layers":{"path":true,"gravity":true}}
+- **Parallax** d = 1/p. **L = 4πd²b**; magnitudes (5 = ×100). **L ∝ R²T⁴**; **HR diagram**. **Binaries** give mass; L ∝ M^{3.5}.
+- **Sun**: p–p fusion, radiative, convective zones; spots, 11-y cycle; neutrinos.
+- **Evolution**: low → white dwarf; high → supernova → neutron star/black hole. **Clusters**: turnoff = age.
+- **Black hole** R_s = 3 km × M.
+> Same T, 100× L => R **10×**
+~ main-sequence turnoff = the point on a cluster's HR diagram that shows its age
+~ Schwarzschild radius = the size of a black hole's event horizon
+?n A star is 10 magnitudes fainter than another. By what factor less light arrives? | 10000 | times | 0 :: 100 × 100 = 10000
+?n A 10-solar-mass black hole has what Schwarzschild radius? | 30 | km | 0 :: 3 × 10 = 30
+!n A star is moved 3 times farther. By what factor does its brightness fall? | 9 | times | 0 :: 3 × 3 = 9
+! An older cluster's turnoff is | lower and redder | higher and bluer | absent | the same :: Massive stars gone.
+! Neutrinos from the Sun show us | fusion in its core now | spots | its surface | its mass only :: 8 minutes.
+#
+^ I can explain galaxies.
+. If this orbit's speed stayed flat with distance, hidden mass would be needed. | {"params":{"speed":29.8},"layers":{"velocity":true,"path":true}}
+- **Milky Way**: disk, bulge, halo; Pop I/II; spiral **density waves**; ISM: H II, molecular clouds, 21 cm, dust. **Sgr A***.
+- **Types** E, S, SB, Irr. **Dark matter** from rotation, lensing, clusters (Zwicky). **AGN/quasars**. Mergers, starbursts.
+- **Distance**: Cepheids, Type Ia, Hubble.
+- Large-scale structure: filaments, voids.
+> Blue spiral arms => **young**, massive stars
+~ 21-centimeter line = radio light from neutral hydrogen
+~ density wave = a pattern of crowding that makes spiral arms
+? Halo stars are | old and metal-poor | young and blue | gas | planets :: Pop II.
+? Zwicky found hidden mass in | galaxy clusters | comets | the Sun | Mars :: 1933.
+! Henrietta Leavitt found that Cepheids' period tells | luminosity | age | distance to Earth directly | spin :: Standard candle.
+! Radio astronomers map the galaxy at 21 cm because it | passes through dust | is bright blue | comes from stars | is sound :: Hydrogen.
+! Quasars were most common | billions of years ago | today | in the Milky Way | never :: High z.
+#
+^ I can explain cosmology.
+. Gravity slows things here; dark energy does the reverse on the largest scale. | {"params":{"speed":42},"layers":{"gravity":true,"path":true}}
+- **Olbers' paradox**; **Hubble** v = H₀d; scale factor, 1 + z = a₀/a. **Big Bang**: CMB (2.725 K; 380,000 y), nucleosynthesis (75/25), expansion.
+- **Timeline**: inflation, quarks, nuclei (3 min), atoms, dark ages, first stars (~200 My), now 13.8 Gy.
+- **Flat**; 5/27/68. **Dark energy**; H₀ **tension** 67 vs. 73. Fate: big freeze.
+- **Life**: Drake.
+> z = 1 => universe was **half** its present size
+~ scale factor = the relative size of the universe over time
+~ recombination = when electrons and nuclei first formed atoms
+?n At z = 3, how many times smaller was the universe? | 4 | times | 0 :: 1 + 3 = 4
+? The dark night sky shows the universe is not | infinitely old, static and full of stars | expanding | large | cold :: Olbers.
+!n H₀ = 70 km/s/Mpc. How fast does a galaxy 200 Mpc away recede? | 14000 | km/s | 0 :: 70 × 200 = 14000
+! The CMB was released when | atoms formed and light could travel | stars died | galaxies merged | Earth formed :: Transparent.
+! The Hubble tension is a disagreement between | two ways to measure the expansion rate | stars | planets | telescopes' sizes :: 67 vs. 73.

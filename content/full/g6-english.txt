@@ -1,0 +1,486 @@
+@g6 Pronouns | Pick the right form and make it clear who you mean.
+#
+^ I can choose subject and object pronouns.
+- **Subject** (does the verb): *I, you, he, she, it, we, they, who*. **Object** (gets the action, or follows a preposition): *me, you, him, her, it, us, them, whom*.
+- With pairs, **drop the other person** and listen: *(Sam and) **I** went. She gave it to (Sam and) **me**.*
+- *Between you and me*, never *between you and I*.
+- **Intensive** and **reflexive** pronouns end in -self: *I made it **myself***. Do not use *myself* for *I* or *me*.
+> *Dad drove Lee and (I, me).* => *Dad drove **me**.* So: *Lee and **me**.*
+~ subject pronoun = a pronoun that does the action
+~ object pronoun = a pronoun that receives the action
+? *___ and I are cousins.* | She | Her | Hers | Herself :: She is a cousin.
+? *Give it to Ana or ___.* | me | I | myself | mine :: Give it to me.
+! Which is right? | Between you and me, it's late. | Between you and I, it's late. | Between yourself and I, it's late. | Between we, it's late. :: An object follows a preposition.
+! Which is right? | He and Kim won. | Him and Kim won. | Kim and him won. | Himself and Kim won. :: He won.
+! Which uses *themselves* correctly? | They built it themselves. | Themselves built it. | Give it to Bo and themselves. | Them and themselves came. :: It adds force.
+#
+^ I can use possessive pronouns.
+- **Before** a noun: *my, your, his, her, its, our, their*. **Alone**: *mine, yours, his, hers, ours, theirs*.
+- **No apostrophes**, ever: *its, hers, theirs, yours*.
+- *its* / *it's*, *their* / *they're*, *your* / *you're*, *whose* / *who's*: the ones with apostrophes are two words.
+- Before an *-ing* noun, use a possessive: *I like **his** singing.*
+> *(Whose, Who's) coat is this? Is it (yours, your's)?* => ***Whose** coat is this? Is it **yours**?*
+~ possessive pronoun = a pronoun that shows owning
+? *That bike is ___.* | hers | her's | hers' | her :: It stands alone.
+? *The company lost ___ license.* | its | it's | its' | their's :: Belonging to it.
+! Which is right? | The win is ours. | The win is our's. | The win is ours'. | The win is our. :: No apostrophe.
+! *___ going with us?* | Who's | Whose | Whos | Who :: Who is.
+! Which is right? | The cat hurt its paw, and it's sore. | The cat hurt it's paw, and its sore. | The cat hurt its paw, and its sore. | The cat hurt its' paw, and it's sore. :: Owning, then it is.
+#
+^ I can fix vague pronouns.
+- The **antecedent** is the noun a pronoun stands for. It must be **clear**.
+- Vague: *Mia told Ana that **she** won.* Who won? Fix: *Mia told Ana, "You won."*
+- *They, it, this, which* with nothing to point to: *In the paper, **it** says* → *The paper says*.
+- Fix by repeating the noun or rewriting.
+> *When the plate hit the glass, it broke.* => What broke? *The **glass** broke when the plate hit it.*
+~ antecedent = the noun a pronoun refers to
+~ vague = not clear
+? In *Leo fed the cat because it cried*, *it* means | the cat | Leo | the food | nothing :: The cat cried.
+? Which is vague? | Jo called Pat when she got home. | Jo got home and called Pat. | Pat called Jo. | When Jo got home, Jo called Pat. :: Who got home?
+! Fix: *They say it will rain.* | The forecast says it will rain. | It says they rain. | They say it. | Them say rain. :: Name who they are.
+! *Ty put the book in the bag and then lost it.* The problem is | *it* could be the book or the bag | the verb | the spelling | no subject :: Two antecedents.
+! Which is clear? | Dad told Max that Max's coat was wet. | Dad told Max that his coat was wet. | Dad told him his coat was wet. | He told him. :: Awkward, but no doubt.
+#
+^ I can avoid shifts in number and person.
+- **Number**: a pronoun matches its antecedent. *The **dogs** wagged **their** tails.*
+- *Everyone, each, someone* are singular. Today **singular *they*** is widely accepted: *Everyone brought **their** lunch.* For a strict style, make it plural: *All students brought their lunches.*
+- **Person**: do not jump from *I* or *they* to *you*: *When **I** hike, **I** (not you) get tired.*
+> *If a student studies, you will pass.* => *If **students** study, **they** will pass.*
+~ shift = a change that should not be there
+~ person = first (I), second (you) or third (they)
+? *Each of the boys has ___ own locker.* | his | their's | our | your :: Each is singular.
+? Fix: *We love the lake because you can swim.* | We love the lake because we can swim. | You love the lake because we can swim. | We love the lake because they swims. | It is right. :: Stay in first person.
+! Which has a shift in person? | When one is tired, you should rest. | When you are tired, you should rest. | When we are tired, we rest. | When I am tired, I rest. :: One, then you.
+! Which agrees in number? | The team members packed their bags. | The team members packed his bag. | The girl packed them's bags. | The girls packed her own bag each other. :: Plural with plural.
+! *They* used for one person whose gender you do not know is | widely accepted today | always an error | a verb | used only in poems :: As in *Someone left their coat.*
+@g6 Punctuation and sentence variety | Control rhythm, style and spelling.
+#
+^ I can use commas, dashes and parentheses.
+- All three set off **extra** information that you could take out.
+- **Commas**: normal. **Dashes** (—): strong, dramatic. **Parentheses** ( ): quiet, a side note.
+- **Nonrestrictive** (extra) → set off: *My mom, **who is a nurse**, works nights.* **Restrictive** (needed) → no commas: *Students **who study** do well.*
+- Use a **pair** in the middle of a sentence.
+> *The winner a girl of nine took a bow.* => *The winner**, a girl of nine,** took a bow.*
+~ nonrestrictive = extra; not needed to know which one
+~ appositive = a noun phrase that renames another noun
+? Which is right? | Paris, the capital of France, is old. | Paris the capital, of France is old. | Paris, the capital of France is old. | Paris the capital of France, is old. :: A pair of commas.
+? Which mark makes the extra part stand out most? | Dashes | Parentheses | Commas | Periods :: They create a pause.
+! Which needs no commas? | The book that you lent me is great. | My only brother who is ten sings. | Mars which is red is cold. | Dr. Li a dentist is kind. :: The clause tells which book.
+! *The storm (it lasted a week) flooded the town.* The parentheses hold | a side note | the main idea | the subject | a quote :: You can lift it out.
+! Which is wrong? | Rex, my dog barks. | Rex, my dog, barks. | Rex (my dog) barks. | Rex—my dog—barks. :: The second comma is missing.
+#
+^ I can vary my sentences.
+- Mix **short** and **long**. A short one after long ones hits hard.
+- Change the **beginning**: start with *when, a -ing phrase, an adverb, a prepositional phrase*.
+- **Combine** choppy ones: *The dog was old. It was gray. It slept.* → *The old, gray dog slept.*
+- Mix **simple, compound, complex** and **compound-complex**.
+> Combine: *Eli ran. He was late. He missed the bus.* => ***Although Eli ran, he was late and missed the bus.***
+~ sentence variety = using different lengths and patterns
+? Which starts with a prepositional phrase? | Under the porch, a cat slept. | A cat slept under the porch. | Sleeping, the cat purred. | Slowly, it woke. :: Under the porch.
+? *I ran, and she walked because she was tired.* This is | compound-complex | simple | complex | compound :: Two main clauses and one dependent.
+! Every sentence starts with *She*. How can you fix it? | Change some openings | Use *he* | Add more *She* | Make them shorter :: Vary the start.
+! Which best combines *The lake froze. We skated.*? | When the lake froze, we skated. | The lake froze we skated. | The lake, froze, skated. | Froze the lake and we. :: It shows time.
+! Why put a very short sentence after long ones? | For emphasis | To save paper | It is a rule | To confuse :: It stands out.
+#
+^ I can keep a steady style and tone.
+- **Style** is how you write: word choice, sentence length. **Tone** is your attitude: serious, playful, angry.
+- Match it to **audience** and **purpose**. A letter to the mayor is formal; a text is not.
+- **Formal**: full words, exact terms, no slang. Do not mix: *The experiment failed, which was super lame.*
+- Trim **wordiness**: *due to the fact that* → *because*.
+> Make formal: *Kids gotta sleep more.* => ***Children need more sleep.***
+~ style = the way something is written
+~ tone = the writer's attitude
+~ wordy = using more words than needed
+? Which is formal? | I am writing to request a meeting. | Hey, wanna meet? | Meet me, dude. | u free? :: For someone you do not know.
+? Shorten *at this point in time*. | now | then | at a time | in point :: One word does it.
+! Which sentence breaks a formal tone? | The results were totally awesome. | The results were clear. | The study lasted a month. | Researchers measured growth. :: Slang.
+! *The old house slumped, tired of standing.* The tone is | weary | cheerful | angry | silly :: Slumped and tired.
+! Shorten *In spite of the fact that it rained, we played.* | Although it rained, we played. | It rained in fact we played. | We played the rain. | Spite of rain. :: One word replaces six.
+#
+^ I can spell tricky words.
+- **i before e** except after c, or when it says *ay*: *believe, receive, neighbor*. (Weird is weird.)
+- **Double** the last consonant when the stress is on the last syllable and it ends vowel + consonant: *begin → beginning*, but *open → opening*.
+- **-able** often follows a whole word (*comfortable*), **-ible** a root (*visible*).
+- Often missed: *separate, definitely, necessary, accommodate, rhythm, embarrass, privilege*.
+> *refer + ed* => stress on *fer*: **referred**
+~ syllable = a beat in a word
+? Which is right? | receive | recieve | receve | receeve :: After c, e comes first.
+? Which is right? | separate | seperate | seprate | seperete :: There is *a rat* in separate.
+! Which is right? | beginning | begining | beggining | biginning :: Double the n.
+! Which is right? | definitely | definately | definitly | defiantly :: It has *finite* in it.
+! Which is right? | embarrass | embarass | embarras | embaress :: Two r's and two s's.
+@g6 Citing evidence | Prove it with the text, then tell it fairly.
+#
+^ I can separate what is explicit from what is implied.
+- **Explicit**: stated. **Implicit** (implied): hinted, so you **infer**.
+- Cite for both: *The text states …* and *The text suggests … because …*
+- An inference must come from the text, not from your own life alone.
+> *Nora signed the paper without reading it, and her hand shook.* Explicit: she signed. Implied: => she is **nervous or afraid**.
+~ implicit = hinted at, not said
+~ cite = point to the exact place in a text
+? *The museum opened in 1901.* This is | explicit | implied | an opinion | a theme :: Stated directly.
+? *He left a coin on the empty plate, his last.* It implies that he is | poor but honest | rich | a cook | angry :: His last coin, and still he paid.
+! Which phrase introduces an inference? | This suggests that | The text states that | On page 2 it says | According to the chart :: Suggests means hints.
+! *The dog did not bark at the thief.* What may be implied? | The dog knew the thief | The dog was a cat | It was noon | The thief was tall :: Sherlock Holmes used this clue.
+! A good inference is based on | clues in the text | a wish | the cover | a vote :: Then your knowledge helps.
+#
+^ I can choose the strongest evidence.
+- Strong evidence is **relevant** (on the point), **specific**, and **enough**.
+- Ask: Does it **prove** the claim, or only mention the topic?
+- Pick the line that would still convince someone who disagrees.
+> Claim: Tom is loyal. A *Tom waited in the rain for his friend for three hours.* B *Tom had a friend.* => **A**
+~ relevant = connected to the point
+~ sufficient = enough
+? Claim: *The town feared the river.* Best evidence? | They built every house on the hill | The river was blue | The town was small | Boats came in May :: They stayed away from it.
+? One weak detail is not | sufficient | relevant | a detail | text :: You need enough.
+! Claim: *Ms. Oduya changed the school.* Best evidence? | Attendance rose from 60% to 95% under her | She wore green | The school had two floors | She liked tea :: A clear result.
+! Which only mentions the topic? *Claim: Wolves help forests.* | Wolves have gray fur | Deer numbers fell and trees grew back after wolves returned | Rivers became steadier once wolves came back | Beavers returned :: Fur proves nothing.
+! What should come after a piece of evidence? | How it supports the claim | A new claim | The end | The price :: Explain the link.
+#
+^ I can find the central idea.
+- The **central idea** is the most important point the author makes about the topic. **Details** build it.
+- Look at the title, first and last paragraphs, and what repeats.
+- A long text can have **two** or more.
+- See how it **develops**: introduced, shown with examples, refined.
+> *Octopuses open jars, use shells as armor and find their way through mazes.* => **Octopuses are remarkably intelligent.**
+~ central idea = the main point of a nonfiction text
+? The central idea should be | a full sentence | one word | a detail | a question :: It says something about the topic.
+? *City gardens cool the air. They feed families. They bring neighbors together.* Central idea? | City gardens help in many ways | Gardens are cool | Families eat | Neighbors talk :: It covers all.
+! Where is the central idea often found? | In the opening or closing | In a caption only | In the page number | In the glossary :: But check that the details fit.
+! A detail about one farmer's hat in a text on drought is | minor | the central idea | a claim | a summary :: It does not develop the idea.
+! How do examples relate to the central idea? | They develop it | They replace it | They oppose it always | They end it :: Proof and picture.
+#
+^ I can write an objective summary.
+- **Objective** = no opinions or judgments, not even *amazing* or *sadly*.
+- Include the central idea and key details, in order, in your words. About **a quarter** of the length or less.
+- Start: *In "…", [author] explains that …*
+> *In this terrific article, Lopez says bees are awesome.* => *In "Hive Minds," Lopez explains that **bees share complex information through dance**.*
+~ objective = based on facts, not feelings
+~ subjective = based on opinion
+? Which word shows opinion? | wonderful | explains | three | describes :: It judges.
+? Which is objective? | The author describes three causes. | The author is boring. | Sadly, the author is wrong. | I love this. :: It reports.
+! Which should a summary leave out? | Your view of the writer | The central idea | Key details | The author's name :: Stay neutral.
+! What does a good first line give? | Title, author, central idea | A joke | A small detail | Your name :: The reader is set.
+! Which is a problem? *Lopez explains how bees dance. I saw a bee once.* | The second line is personal | It names the author | It is in present tense | It is short :: It is not in the text.
+@g6 Plot and character | How trouble moves a story and changes people.
+#
+^ I can map a plot.
+- **Exposition** (who, where) → **inciting incident** (trouble starts) → **rising action** → **climax** (peak) → **falling action** → **resolution**.
+- Each scene should **cause** the next.
+- **Flashback** goes to the past. **Foreshadowing** hints at the future.
+- A **subplot** is a smaller story inside.
+> *Cinderella*: the prince fits the shoe. Which part? => The **climax**. The rest is falling action.
+~ exposition = the start, where we meet people and place
+~ climax = the turning point, the highest tension
+~ foreshadowing = hints about what will come
+? What starts the main conflict? | The inciting incident | The resolution | The title | The falling action :: Before it, life is normal.
+? *Little did he know the ice was thin.* This is | foreshadowing | flashback | resolution | exposition only :: A hint of danger.
+! Which order is right? | Exposition, rising action, climax, resolution | Climax, exposition, resolution, rising action | Rising action, climax, exposition, resolution | Resolution, climax, rising action, exposition :: Set, build, peak, settle.
+! A scene that jumps back to a character's childhood is a | flashback | foreshadowing | climax | theme :: It explains the present.
+! What happens in the falling action? | The effects of the climax play out | The problem begins | We meet the hero | Nothing at all :: Tension drops.
+#
+^ I can name types of conflict.
+- **Internal**: person vs. **self**. **External**: vs. **person**, vs. **nature**, vs. **society**, vs. **technology** or **fate**.
+- Most good stories have both. The outer fight tests the inner one.
+- **Protagonist**: main character. **Antagonist**: who or what stands in the way; not always a villain.
+> A girl wants to play on a team that bans girls, and she doubts herself. => vs. **society** and vs. **self**.
+~ protagonist = the main character
+~ antagonist = the person or force against the main character
+? A sailor in a hurricane faces | nature | society | self | a person :: An outside force.
+? Choosing between a friend and the truth is | person vs. self | person vs. nature | person vs. fate | person vs. machine :: Inside the mind.
+! Can a snowstorm be an antagonist? | Yes | No | Only in poems | Only if it talks :: Any force that blocks the hero.
+! A robot takes over a ship and the crew fights back. | Person vs. technology | Person vs. self | Person vs. nature | No conflict :: The machine opposes them.
+! Why combine inner and outer conflict? | It makes characters feel real | It is shorter | It removes the plot | It avoids endings :: One pushes on the other.
+#
+^ I can explain how characters change.
+- **Dynamic** characters change. **Static** ones stay the same. **Round**: many sides. **Flat**: one trait.
+- **Characterization**: **direct** (the author says *she was cruel*) or **indirect**, by **STEAL**: **S**peech, **T**houghts, **E**ffect on others, **A**ctions, **L**ooks.
+- Ask: What did they believe at the start? At the end? What event changed it?
+> *Children hid when Mr. Voss walked by.* What does it show, and how? => He is **feared**; indirect, by **effect on others**.
+~ dynamic character = one who changes
+~ static character = one who stays the same
+~ characterization = how an author shows what someone is like
+? Scrooge is greedy and becomes kind. He is | dynamic | static | flat | minor :: He changes.
+? *Kim was generous.* This is | direct characterization | indirect | a conflict | a setting :: The author just tells us.
+! What does T stand for in STEAL? | Thoughts | Time | Theme | Tone :: What goes on inside.
+! *He counted his change twice and frowned at the tip jar.* This shows he is | stingy | generous | brave | shy :: Through action.
+! A villain who also loves his sick mother is | round | flat | static for sure | missing :: He has more than one side.
+#
+^ I can explain what the setting does.
+- **Setting**: time, place, weather, **society** and its rules.
+- It can **cause** the conflict, shape **mood**, limit **choices**, and even act as a **symbol** (a storm for anger).
+- Test: Would the story work in another place or time? If not, the setting is essential.
+> A survival story on Mars. What does the setting do? => It **creates the conflict**: no air, food or help.
+~ mood = the feeling a reader gets
+~ symbol = a thing that stands for an idea
+? Fog, a creaking gate and an owl create a mood that is | spooky | merry | sleepy | funny :: Details set the feeling.
+? A story in 1850 about an escape from slavery could not be moved to 2020 because | the society and laws cause the conflict | there are no cars | it is long | the names are old :: Setting is essential.
+! Setting includes | time, place and society | only the city | only the weather | the theme :: More than a map.
+! *Spring came the day the brothers made peace.* Spring works as a | symbol of new beginnings | conflict | flashback | villain :: Growth after cold.
+! How can setting limit a character's choices? | No phone in the desert means no call for help | It cannot | It adds rhyme | It names them :: The place decides.
+@g6 Figurative language and tone | Hear what words suggest beyond their meaning.
+#
+^ I can interpret metaphor and personification.
+- **Metaphor**: one thing is another. **Simile**: like/as. **Personification**: human traits for things. **Hyperbole**: huge exaggeration. **Extended metaphor**: runs through many lines.
+- **Personification** makes places and things feel alive, and shows how a character feels about them.
+- Three steps: What is compared? What do they share? What does it add?
+> *Hope is the thing with feathers* (Dickinson). => Hope = a bird: **light, rises, keeps singing in storms**.
+~ hyperbole = exaggeration for effect
+~ extended metaphor = a metaphor carried on through a text
+? *The alarm clock screamed.* This is | personification | simile | hyperbole only | literal :: Clocks do not scream like people.
+? *I've told you a million times.* | Hyperbole | Metaphor | Personification | Simile :: Not really a million.
+! *The city is a sleeping giant.* It suggests the city is | quiet but powerful | tiny | dead | noisy :: It could wake.
+! *The waves clapped at the shore's feet.* What is personified? | The waves and the shore | The sky | The reader | The sand castle :: Clapping and feet.
+! *Life is a highway*, and the poem goes on about exits, tolls and maps. It is an | extended metaphor | idiom only | alliteration | oxymoron :: The comparison keeps going.
+#
+^ I can tell denotation from connotation.
+- **Denotation**: dictionary meaning. **Connotation**: the feeling a word carries.
+- *Slim, thin, skinny, scrawny*: same denotation, but positive → negative.
+- Writers choose connotation on purpose: *home* is not just *house*.
+> *curious* or *nosy* for someone you like? => ***Curious.*** *Nosy* sounds rude.
+~ denotation = the exact meaning of a word
+~ connotation = the feelings a word carries
+? Which has the most negative connotation? | cheap | inexpensive | low-priced | affordable :: It hints at poor quality.
+? *Home* suggests | warmth and family | bricks | an address | a price :: Beyond a building.
+! Which word is most positive? | confident | arrogant | cocky | stuck-up :: Self-belief without pride.
+! *The politician's scheme* instead of *plan* suggests | dishonesty | kindness | speed | nothing :: Scheme sounds sneaky.
+! *Aroma, smell, stench.* Which order goes from positive to negative? | aroma, smell, stench | stench, smell, aroma | smell, aroma, stench | aroma, stench, smell :: Pleasant, neutral, awful.
+#
+^ I can explain the effect of word choice.
+- **Diction** = word choice. Ask why **this** word and not another.
+- Look at **sound** (harsh *crack*, soft *hush*), **repetition**, **verbs**, **imagery** (senses).
+- Say: *The word ___ suggests ___, which makes the reader ___.*
+> *The guard **barked** the order.* => *Barked* suggests he is harsh, **like an angry dog**, so we fear him.
+~ diction = a writer's choice of words
+~ imagery = words that appeal to the senses
+? *The wind knifed through his coat.* *Knifed* suggests the wind is | sharp and painful | gentle | warm | slow :: Like a blade.
+? *Soft, slow, silver snow.* The repeated *s* sounds | calm and quiet | angry | loud | funny :: A hush.
+! *She trudged home.* What does *trudged* tell us? | She is tired or unhappy | She is excited | She is running | She is lost for sure :: Heavy steps.
+! Which verb shows greed best? | grabbed | took | received | held :: Fast and rough.
+! *No one came. No one called. No one cared.* The repetition stresses | loneliness | joy | noise | hunger :: No one, three times.
+#
+^ I can identify tone.
+- **Tone** = the **author's** or speaker's attitude. **Mood** = what the **reader** feels.
+- Find it with **DIDLS**: **D**iction, **I**mages, **D**etails, **L**anguage, **S**entence structure.
+- Words: *ironic, bitter, playful, nostalgic, urgent, formal, admiring*.
+- **Irony**: the opposite of what is said or expected. **Sarcasm**: irony meant to sting.
+> *Oh, wonderful. Another flat tire.* => **Sarcastic**: *wonderful* means the opposite.
+~ tone = the writer's attitude toward the subject
+~ irony = a gap between what is said or expected and what is true
+? *Those golden summers, long gone now.* The tone is | nostalgic | angry | urgent | mocking :: Missing the past.
+? The feeling a reader gets is the | mood | tone | theme | plot :: Tone belongs to the writer.
+! *We must act now, before the last tree falls.* | Urgent | Playful | Bored | Nostalgic :: Must and now.
+! A fire station burns down. This is | ironic | a metaphor | a simile | normal :: The opposite of what you expect.
+! Which detail makes a tone admiring? | She worked by candlelight so others could read | She was there | She had a candle | It was night :: It praises.
+@g6 Argument and claims | Test what writers want you to believe.
+#
+^ I can trace an argument.
+- **Claim** → **reasons** → **evidence** → **counterclaim** answered → **conclusion**.
+- Find the claim: What does the author want me to think or do?
+- Make a map: each reason with its evidence under it.
+- Words that point: *because, therefore, for this reason, critics say*.
+> *School should start later. Teens need sleep; studies show they get two hours too little.* => Claim: later start. Reason: need sleep. Evidence: **studies**.
+~ argument = a claim supported by reasons and evidence
+~ counterclaim = an opposing claim
+? *Because it saves water* is a | reason | claim | title | counterclaim :: It tells why.
+? *Critics say it costs too much.* This is a | counterclaim | reason for | conclusion | hook :: The other side.
+! What do you look for first? | The claim | The last word | The date | The font :: Everything supports it.
+! *In 2020, 300 towns banned plastic bags, and litter fell.* This is | evidence | a claim to prove | a counterclaim | a question :: Facts and numbers.
+! *Therefore, we should act.* Therefore signals | a conclusion | an example | a contrast | a definition :: It follows from what came before.
+#
+^ I can judge whether claims are supported.
+- **Supported**: backed by facts, data, experts, sound reasoning. **Unsupported**: just stated, or backed by feelings.
+- Weak tricks: **bandwagon** (everyone does it), **name-calling**, **hasty generalization** (one case → all), **emotional appeal** alone, **false cause**.
+- Ask: Who says so? How do they know? Is it enough?
+> *My grandpa smoked and lived to 95, so smoking is fine.* => **Hasty generalization**: one case against thousands of studies.
+~ fallacy = a mistake in reasoning
+~ generalization = a statement about a whole group
+? *Everyone has this phone. You should too!* | Bandwagon | Expert evidence | Fair data | False cause :: Popular is not a reason.
+? Which claim is supported? | Seat belts save lives; deaths fell 45% among wearers | Seat belts are great | I love seat belts | Only fools skip them :: It has data.
+! *My opponent is a clown.* | Name-calling | Evidence | A reason | A counterclaim :: It attacks the person.
+! *I met two rude people from there, so they are all rude.* | Hasty generalization | Good sample | Bandwagon | Expert view :: Two are not enough.
+! *The rooster crows, then the Sun rises, so roosters raise the Sun.* | False cause | True cause | Bandwagon | Name-calling :: Order is not cause.
+#
+^ I can find an author's point of view.
+- **Point of view** here means what the author **thinks**. **Purpose** is why they wrote.
+- Clues: loaded words, which facts are chosen or **left out**, who is quoted, who pays.
+- See how they deal with **other views**: fairly, or not at all?
+- **Bias** leans to a side. It does not always mean false, but be careful.
+> A soda company's article says soda is fine for kids. => Purpose: **sell**. Watch for what it leaves out.
+~ point of view = what the author thinks about the topic
+~ loaded word = a word with strong feeling
+? *The mayor's reckless plan* shows the author is | against it | for it | neutral | the mayor :: Reckless is a loaded word.
+? What should you ask about a study? | Who paid for it? | Is it in color? | How heavy is it? | Is it short? :: Money can sway.
+! Which is neutral? | The council voted 5 to 2 for the plan. | The council wisely chose the plan. | The council caved in. | The council's silly vote passed. :: Only facts.
+! An article on a dam quotes only the builders. What is missing? | People who must move | More builders | A photo | A title :: One side only.
+! An author names the other side's best point and answers it. This makes the author seem | fair | weak | confused | lazy :: They are not hiding it.
+#
+^ I can compare two authors.
+- On the same topic, compare **claims, evidence, tone, purpose, facts included or left out**.
+- They may **agree on facts** but differ on **meaning**.
+- Use a chart. Then say **why** they differ.
+> A: *Zoos save rare species.* B: *Zoos are prisons.* They share: zoos hold animals. Differ on? => **Whether that is good.** A stresses species, B stresses single animals.
+~ perspective = the way someone sees an issue
+? Two authors use the same fact but disagree. They differ in | interpretation | spelling | the fact | the topic :: What it means.
+? What is the best way to start comparing? | Find each claim | Count words | Pick a favorite | Check the covers :: Then their evidence.
+! A memoir and a news report on one flood will differ most in | tone and detail | the year | the river's name | the language :: One feels, one reports.
+! Author A cites 12 studies. Author B cites none. On evidence, | A is stronger | B is stronger | They are equal | Neither can be judged :: Though check the studies.
+! A fair comparison should | give both sides the same care | mock one | skip one | choose first :: Then judge.
+@g6 Narrative writing | Shape an experience so that it means something.
+#
+^ I can choose and hold a point of view.
+- **First person** (*I*): close, but limited. **Third limited**: one mind from outside. **Third omniscient**: all minds.
+- Pick the character with the **most at stake**.
+- Do not **head-hop** from one mind to another within a scene.
+- **Voice**: how the narrator sounds. Age, mood and background shape it.
+> *I opened the door. Dad thought I looked pale.* What is wrong? => *I* cannot know Dad's thought. *Dad **frowned. "You're pale."***
+~ point of view = who tells the story
+~ voice = the personality in the writing
+? Which point of view lets you show every character's thoughts? | Third omniscient | First | Third limited | Second :: All-knowing.
+? *Yeah, so Mom says I'm "dramatic." Whatever.* This voice sounds like | a teen | a king | a robot | a judge :: Word choice shows it.
+! Who is usually the best narrator? | The one with the most to lose | The oldest | A passerby | The one with the best name :: High stakes.
+! Head-hopping means | jumping between minds in one scene | dancing | skipping chapters | writing fast :: It confuses readers.
+! A first-person narrator cannot directly tell us | what others think | what they see | what they feel | what they hear :: Only guess it.
+#
+^ I can control pacing.
+- **Scene** (slow, with action and talk) for what matters. **Summary** (fast) for the rest.
+- Slow down with **thoughts, small actions, senses**. Speed up with **short sentences** or a **time jump**.
+- **Transitions**: *meanwhile, by dusk, two winters later*. A line space can show a jump.
+> Turn this into a scene: *They argued.* => ***"You sold it?" Rae's voice cracked. Theo studied his shoes.***
+~ pacing = the speed at which a story moves
+~ scene = a moment shown as it happens
+? What belongs in summary? | A dull bus ride | The final fight | A secret revealed | The first meeting with the villain :: Skip quickly.
+? Which slows time? | He saw the glass tip, tilt, hang in the air. | Years passed. | By morning it was over. | Then we left. :: Small steps.
+! Tension drops when | nothing is at risk | sentences are short | time runs out | a secret is near :: Give readers a worry.
+! *Two winters later* is | a transition | a theme | dialogue | a hook only :: It moves time.
+! Which best shows panic? | Keys. Where were the keys? Not here. Not here. | She calmly looked for her keys for some time. | Her keys were lost. | It was a day of lost keys. :: Broken, quick lines.
+#
+^ I can use sensory detail.
+- Use **sight, sound, smell, taste, touch**. Smell and sound are often forgotten.
+- **Specific** beats general: *a dented blue lunchbox* beats *a box*.
+- Choose details that show **mood** or **character**.
+- Cut adjectives that add nothing: *big huge*.
+> Improve: *The kitchen was nice.* => ***Onions hissed in the pan, and the window fogged with steam.***
+~ sensory detail = a detail for one of the five senses
+? *The rope burned her palms* uses | touch | sight | smell | hearing :: You feel it.
+? Which is most specific? | a chipped yellow mug | a cup | a nice cup | a thing :: You can see it.
+! Which detail fits a frightening mood? | The stairs groaned under no one's weight | The sun warmed the porch | Cookies cooled | A kitten purred :: Who is there?
+! Too many details can | slow the story down | make it true | add plot | fix spelling :: Pick the best two.
+! *Salt dried on her lips* suggests she has been | at the sea or crying | asleep | reading | shopping :: Taste and place.
+#
+^ I can end with reflection.
+- **Reflection** tells what the event **meant** or how it changed you or the character.
+- Show it by a **choice**, an **image** or a quiet line. Do not preach: *And that is why you should never lie.*
+- Compare **then** and **now**.
+- Link back to the beginning.
+> Story: afraid of the high board. End? => *I still hear my heart up there. **Now I jump anyway.***
+~ reflection = thinking about what something means
+? What does reflection add? | Meaning | More action | A new character | A setting :: The *so what*.
+? Which ending preaches? | The moral is to always share. | He slid half the sandwich across the table. | She kept the note. | The seat stayed empty. :: It lectures.
+! *I used to count the days until we left. Now I count the ones we have.* It shows | change | a conflict starting | a flashback | dialogue :: Then and now.
+! A story opened with a locked piano. A good last image? | Its lid, open to the sun | A new car | The writer's desk | A list of keys :: It links back.
+! Where does reflection usually go? | At or near the end | In the title | In the first line only | Nowhere :: After we have lived it.
+@g6 Word roots and context | Handle hard words without a dictionary, then check with one.
+#
+^ I can use Greek and Latin roots.
+- **Latin**: *cred* believe, *rupt* break, *scrib/script* write, *spec* look, *mit/mis* send, *bene* good, *mal* bad, *aqua* water.
+- **Greek**: *chron* time, *phon* sound, *therm* heat, *micro* small, *poly* many, *anti* against, *syn* together, *path* feeling.
+- *audience, auditory, audible* share **aud** (hear).
+> *Incredible* => in (not) + cred (believe) + ible (able): **hard to believe**
+~ root = the core part of a word's meaning
+? What does *chron* mean? | time | sound | color | water :: As in chronological.
+? A *malfunction* is a | bad working | good meal | loud sound | far view :: mal is bad.
+! *Synchronize* means | make happen at the same time | write together | break apart | cool down :: syn + chron.
+! *Interrupt* has the root for | break | write | see | carry :: You break in between.
+! Which word means *does good*? | beneficial | malicious | antipathy | chronic :: bene.
+#
+^ I can use context clues.
+- Kinds: **definition, synonym, antonym** (*unlike, but*), **example** (*such as*), **cause and effect, general sense**.
+- **Signal words** help: *or, that is* (definition), *unlike, however* (antonym), *because, so* (cause).
+- Read the sentence before and after. Guess. **Substitute.** Check a dictionary if it matters.
+> *Unlike his garrulous sister, Pete rarely spoke.* => Opposite of rarely spoke: **talkative**
+~ context = the words around a word
+? *The arid land, where it seldom rained,* … Arid means | dry | wet | green | cold :: Seldom rained.
+? *Such as* signals | an example clue | an antonym | a cause | a title :: Examples follow.
+! *The novice made mistakes, but the expert did not.* A novice is | a beginner | an expert | a teacher | a judge :: Opposite of expert.
+! *Because she was so frugal, she reused every bag.* Frugal means | careful with money | wasteful | tired | rude :: The effect explains it.
+! *He was elated; he jumped and hugged everyone.* Elated means | very happy | very sad | hurt | late :: His actions show it.
+#
+^ I can use word relationships.
+- **Analogies** compare pairs: *puppy is to dog as kitten is to cat* (young and adult). They are often written with colons in place of *is to*.
+- Types: **synonym, antonym, part–whole, cause–effect, item–category, worker–tool, degree**.
+- Make a sentence with the first pair, then use the **same** sentence for the second.
+> *Page is to book as brick is to what?* => A page is part of a book. A brick is part of a **wall**.
+~ analogy = two pairs with the same relationship
+? *Hot is to cold as up is to ___.* | down | high | sky | warm :: Antonyms.
+? *Painter is to brush as writer is to ___.* | pen | book | paint | story :: Worker and tool.
+! *Warm is to hot as damp is to ___.* | soaked | dry | cool | cloud :: Degree.
+! *Drought is to famine as spark is to ___.* | fire | match | water | cold :: Cause and effect.
+! *Oak is to tree as ___ is to metal.* | iron | shiny | hard | leaf :: Item and category.
+#
+^ I can use reference tools.
+- **Dictionary**: meaning, sound, part of speech, **etymology** (origin). **Thesaurus**: synonyms and antonyms. **Glossary**: words in one book.
+- Synonyms are **not** all swappable. Check in a dictionary before you use one from a thesaurus.
+- Pick the meaning that fits the **part of speech** and the sentence.
+> *He will **table** the motion.* Noun or verb? => **Verb**: to put off (in American use).
+~ etymology = where a word comes from
+~ glossary = a list of words with meanings in one book
+? Where would you find a word's origin? | Dictionary | Thesaurus | Atlas | Index :: Look in the brackets.
+? You need a stronger word for *said*. Use a | thesaurus | glossary | map | calendar :: Then check the meaning.
+! *Fine: 1 good. 2 money paid as punishment.* Which fits *She paid a fine*? | 2 | 1 | Both | Neither :: She paid it.
+! Swapping *cheap* for *frugal* from a thesaurus is risky because | they feel different | they are antonyms | one is a noun | both are slang :: Check connotation.
+! *adv.* in an entry means | adverb | advanced | adventure | adjective :: adj. is adjective.
+@g6 Speaking and discussion | Prepare, listen, answer and judge.
+#
+^ I can prepare for a discussion.
+- **Read** first. Mark passages. Write **questions** and **evidence** to bring.
+- Agree on **rules**: one speaks at a time, stay on topic, respect.
+- Have **roles**: leader, timekeeper, note-taker.
+- Set a **goal**: What must we decide?
+> You are asked to discuss a chapter. What should you bring? => **Two open questions and two marked passages.**
+~ open question = one that cannot be answered yes or no
+? Which is an open question? | Why did she lie? | Did she lie? | Is it long? | Was it Monday? :: It needs an explanation.
+? What helps most before a talk? | Reading and notes | A new shirt | Being first | Loud music :: Come with evidence.
+! What does a timekeeper do? | Keeps the group on schedule | Decides who is right | Writes the book | Speaks the most :: So everyone gets a turn.
+! Why set a goal? | To know when you are done | To win | To talk longer | To avoid notes :: It gives direction.
+! Which is a good discussion rule? | One person speaks at a time | The loudest wins | No questions | Leave early :: Then all are heard.
+#
+^ I can ask and answer well.
+- **Build on** others: *I agree with Mei, and I'd add … I see it differently because …*
+- Ask for **more**: *What makes you say that? Can you show me where?*
+- **Paraphrase** first: *So you're saying …*
+- Disagree with **ideas**, not people. Be ready to **change** your mind.
+- Do not interrupt. Invite the quiet ones in.
+> Someone says the hero is a coward. You disagree. => *"**I see why you'd say that. But on page 30 he goes back for her.** What do you make of that?"*
+~ paraphrase = say again in your own words
+? Which response builds on another? | "Adding to Jo's point, …" | "Wrong." | "Can we go?" | "Whatever." :: It links.
+? Why paraphrase someone? | To check you understood | To mock | To take credit | To fill time :: They can correct you.
+! Which is respectful disagreement? | "I read that line differently." | "That's dumb." | "You never get it." | Rolling your eyes :: About the idea.
+! A group member has said nothing. You could | ask what they think | ignore them | tell them off | speak for them :: Invite, do not force.
+! Good evidence in a discussion is | a passage from the text | a loud voice | a vote | a rumor :: Point to the page.
+#
+^ I can give a presentation.
+- **Open** with a hook, give **2–3 main points**, **close** by repeating the big idea.
+- **Eyes** up, **voice** loud and slow, **pause** for effect, stand still or move with purpose.
+- **Slides**: few words, one idea each, big pictures. **Do not read** them.
+- **Practice** aloud and time it. Nerves are normal: breathe out slowly.
+> Your slide has 90 words. What do you do? => Keep **the key phrase and a picture**. Say the rest.
+~ visual aid = a picture, chart or object that helps
+? Where should your eyes be? | On the audience | On the screen | On the floor | On your notes only :: Glance at notes.
+? What is a good slide like? | One idea and few words | A full page of text | Ten pictures | Tiny print :: They should listen to you.
+! Why pause? | It lets a point sink in | You forgot | It is a mistake | To check your phone :: Silence is strong.
+! How many main points fit a short talk? | Two or three | Ten | None | One for each minute :: People remember few.
+! What helps nerves the most? | Practice | Speaking faster | Skipping meals | Reading every word :: Know your first line well.
+#
+^ I can judge a speaker's argument.
+- Listen for the **claim**, the **reasons**, and the **evidence**. Is there a gap?
+- Notice **delivery** (voice, gestures), but do not let it fool you. Smooth is not the same as true.
+- Watch for **loaded words** and **appeals to feeling** with no facts.
+- Take notes: claim on the left, your questions on the right.
+> *"Our plan is the best because people love it!"* What do you ask? => **How do you know? How many people, and what do they say?**
+~ delivery = the way something is spoken
+? A speaker is funny and loud but gives no facts. The argument is | weak | strong | proven | long :: Style is not evidence.
+? What should you write down first? | The claim | The speaker's clothes | The time | A joke :: Then the support.
+! Which question tests evidence? | "Where did that number come from?" | "Where did you buy that tie?" | "Are you done?" | "Can I go?" :: Check the source.
+! *"Think of the poor puppies!"* with no facts is an | appeal to emotion | expert opinion | example of data | analogy :: Feelings alone.
+! A quiet speaker gives three studies and explains each. You should judge | the evidence, which is strong | the voice only | the shoes | nothing :: Substance first.

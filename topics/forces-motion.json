@@ -1,0 +1,309 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "forces-motion",
+ "title": "Forces and motion",
+ "subject": "Science",
+ "grade": "middle",
+ "level": "grade-8",
+ "scene": "page",
+ "summary": "Use speed graphs and Newton's three laws to explain how things move.",
+ "standards": [
+  "NGSS MS-PS2-1",
+  "NGSS MS-PS2-2"
+ ],
+ "chapters": [
+  {
+   "id": "speed-velocity-and-acceleration",
+   "title": "Speed, velocity and acceleration",
+   "goal": "I can calculate speed and read motion graphs.",
+   "activity": {},
+   "notes": [
+    "**Speed** = distance ÷ time. **Velocity** is speed with a direction.",
+    "**Acceleration** = change in velocity ÷ time. Slowing down and turning are accelerations too.",
+    "Distance–time graph: slope is speed. Flat means stopped.",
+    "Speed–time graph: slope is acceleration. Flat means steady speed."
+   ],
+   "example": {
+    "q": "A bike goes from 2 m/s to 8 m/s in 3 s.",
+    "a": "a = (8 − 2) ÷ 3 = **2 m/s²**."
+   },
+   "words": [
+    [
+     "velocity",
+     "speed in a direction"
+    ],
+    [
+     "acceleration",
+     "how quickly velocity changes"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A runner goes 400 m in 80 s. What is the average speed?",
+     "number": 5.0,
+     "unit": "m/s",
+     "tolerance": 0.0,
+     "why": "400 ÷ 80 = 5"
+    },
+    {
+     "q": "What does a flat line on a distance–time graph mean?",
+     "options": [
+      "Not moving",
+      "Steady speed",
+      "Speeding up",
+      "Going downhill"
+     ],
+     "why": "The distance is not changing."
+    }
+   ],
+   "test": [
+    {
+     "q": "A car slows from 20 m/s to 5 m/s in 5 s. What is its acceleration?",
+     "number": -3.0,
+     "unit": "m/s²",
+     "tolerance": 0.0,
+     "why": "(5 − 20) ÷ 5 = −3"
+    },
+    {
+     "q": "How far does a train go in 2.5 hours at 120 km/h?",
+     "number": 300.0,
+     "unit": "km",
+     "tolerance": 0.0,
+     "why": "120 × 2.5 = 300"
+    },
+    {
+     "q": "A car goes around a bend at a steady 30 km/h. Is it accelerating?",
+     "options": [
+      "Yes, its direction changes",
+      "No, its speed is steady",
+      "Only at the end",
+      "Only if it brakes"
+     ],
+     "why": "Velocity includes direction."
+    }
+   ]
+  },
+  {
+   "id": "balanced-forces-and-the-first-law",
+   "title": "Balanced forces and the first law",
+   "goal": "I can predict motion from net force.",
+   "activity": {},
+   "notes": [
+    "A **force** is a push or pull, in **newtons** (N).",
+    "**Net force** is the total with direction. Opposite forces subtract.",
+    "**First law**: with zero net force, a thing at rest stays at rest, and a moving thing keeps its speed and direction.",
+    "**Inertia** is the resistance to a change in motion. More mass, more inertia.",
+    "Things slow down on Earth because of **friction**, not because motion needs a force."
+   ],
+   "example": {
+    "q": "A box is pushed with 30 N right; friction is 30 N left. It is already moving. What happens?",
+    "a": "Net force is 0, so it **keeps moving at a steady speed**."
+   },
+   "words": [
+    [
+     "net force",
+     "the total of all the forces, with direction"
+    ],
+    [
+     "inertia",
+     "how strongly something resists a change in motion"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Two people pull right with 40 N and 25 N. One pulls left with 50 N. What is the net force to the right?",
+     "number": 15.0,
+     "unit": "N",
+     "tolerance": 0.0,
+     "why": "40 + 25 − 50 = 15"
+    },
+    {
+     "q": "A puck slides on perfect ice with no friction. What happens?",
+     "options": [
+      "It keeps going at the same speed",
+      "It slowly stops",
+      "It speeds up",
+      "It stops at once"
+     ],
+     "why": "No net force, no change."
+    }
+   ],
+   "test": [
+    {
+     "q": "Why do you move forward when a bus brakes?",
+     "options": [
+      "Your body keeps its motion",
+      "A force pushes you forward",
+      "The seat pulls you",
+      "Gravity gets stronger"
+     ],
+     "why": "That is inertia."
+    },
+    {
+     "q": "A book rests on a table. What is the net force on it?",
+     "options": [
+      "Zero",
+      "Equal to its weight, down",
+      "Upward",
+      "It has no forces"
+     ],
+     "why": "Weight and the table's push balance."
+    },
+    {
+     "q": "A car moves at a steady 100 km/h on a straight road. The forces on it are…",
+     "options": [
+      "balanced",
+      "larger forward",
+      "larger backward",
+      "absent"
+     ],
+     "why": "Steady velocity means zero net force."
+    }
+   ]
+  },
+  {
+   "id": "the-second-law-f-ma",
+   "title": "The second law: F = ma",
+   "goal": "I can use F = ma.",
+   "activity": {},
+   "notes": [
+    "**Net force = mass × acceleration**. 1 N = 1 kg·m/s².",
+    "Same mass, twice the force: twice the acceleration.",
+    "Same force, twice the mass: half the acceleration.",
+    "**Weight** is a force: W = mg, with g ≈ 9.8 m/s². **Mass** is the amount of matter and does not change on the Moon."
+   ],
+   "example": {
+    "q": "What force gives a 1,200 kg car an acceleration of 2 m/s²?",
+    "a": "F = 1,200 × 2 = **2,400 N**."
+   },
+   "words": [
+    [
+     "mass",
+     "the amount of matter, in kilograms"
+    ],
+    [
+     "weight",
+     "the force of gravity on a thing, in newtons"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A net force of 20 N acts on 4 kg. What is the acceleration?",
+     "number": 5.0,
+     "unit": "m/s²",
+     "tolerance": 0.0,
+     "why": "20 ÷ 4 = 5"
+    },
+    {
+     "q": "What is the weight of a 10 kg dog? Use g = 9.8.",
+     "number": 98.0,
+     "unit": "N",
+     "tolerance": 0.0,
+     "why": "10 × 9.8 = 98"
+    }
+   ],
+   "test": [
+    {
+     "q": "A 3 kg cart is pushed with 18 N against 6 N of friction. What is its acceleration?",
+     "number": 4.0,
+     "unit": "m/s²",
+     "tolerance": 0.0,
+     "why": "(18 − 6) ÷ 3 = 4"
+    },
+    {
+     "q": "A net force of 60 N gives 5 m/s². What is the mass?",
+     "number": 12.0,
+     "unit": "kg",
+     "tolerance": 0.0,
+     "why": "60 ÷ 5 = 12"
+    },
+    {
+     "q": "An astronaut goes to the Moon. What changes?",
+     "options": [
+      "Weight, not mass",
+      "Mass, not weight",
+      "Both",
+      "Neither"
+     ],
+     "why": "Gravity is weaker; the matter is the same."
+    }
+   ]
+  },
+  {
+   "id": "the-third-law-and-momentum",
+   "title": "The third law and momentum",
+   "goal": "I can identify action–reaction pairs and explain collisions.",
+   "activity": {},
+   "notes": [
+    "**Third law**: when A pushes B, B pushes A **equally hard in the opposite direction**.",
+    "The two forces act on **different things**, so they do not cancel.",
+    "A rocket pushes gas down; the gas pushes the rocket up.",
+    "**Momentum** = mass × velocity. In a collision with no outside force, total momentum stays the same.",
+    "Seat belts and air bags spread a stop over **more time**, so the force is smaller."
+   ],
+   "example": {
+    "q": "A 2 kg cart at 3 m/s hits and sticks to a 1 kg cart at rest.",
+    "a": "Momentum 6 = 3 kg × v, so **v = 2 m/s**."
+   },
+   "words": [
+    [
+     "action–reaction pair",
+     "two equal and opposite forces on two different things"
+    ],
+    [
+     "momentum",
+     "mass times velocity"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "You push a wall with 50 N. What does the wall do?",
+     "options": [
+      "Pushes you with 50 N",
+      "Pushes you with less",
+      "Nothing",
+      "Pushes itself"
+     ],
+     "why": "Equal and opposite."
+    },
+    {
+     "q": "What is the momentum of a 5 kg ball at 4 m/s, in kg·m/s?",
+     "number": 20.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "5 × 4 = 20"
+    }
+   ],
+   "test": [
+    {
+     "q": "A truck hits a small car. Which feels the larger force?",
+     "options": [
+      "The forces are equal",
+      "The car",
+      "The truck",
+      "Neither feels any"
+     ],
+     "why": "The car accelerates more because it has less mass."
+    },
+    {
+     "q": "A 60 kg skater pushes off a 40 kg skater, who moves at 3 m/s. How fast does the first one move the other way?",
+     "number": 2.0,
+     "unit": "m/s",
+     "tolerance": 0.0,
+     "why": "40 × 3 ÷ 60 = 2"
+    },
+    {
+     "q": "Why do air bags help?",
+     "options": [
+      "They make the stop take longer",
+      "They reduce your mass",
+      "They increase momentum",
+      "They remove inertia"
+     ],
+     "why": "The same momentum change over more time needs less force."
+    }
+   ]
+  }
+ ]
+}

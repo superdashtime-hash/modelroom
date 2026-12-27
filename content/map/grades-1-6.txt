@@ -1,0 +1,280 @@
+# g1
+## Math
+=add-subtract-20
+Counting to 120: counting on from any number; reading and writing numbers; counting backward; one more and one less
+Tens and ones: bundles of ten; two-digit numbers; comparing with > < =; adding tens | place-value
+Word problems: joining stories; taking-away stories; how many more; choosing + or − | counters
+Measuring length: longer and shorter; measuring with equal units; putting three things in order; lining up the ends
+Telling time: parts of a clock; o'clock; half past; morning and night
+Flat and solid shapes: circles, triangles and rectangles; sides and corners; cubes, cones and spheres; making new shapes | solids
+Halves and quarters: equal parts; halves; quarters; bigger parts and smaller parts | fraction
+Graphs and tallies: sorting things; tally marks; picture graphs; asking how many more
+## English
+=first-sentences
+Letter sounds: consonant sounds; short vowels; blending sounds; breaking words into sounds
+Long vowels and silent e: long and short vowels; silent e; vowel teams; reading new words
+Digraphs and blends: sh, ch and th; wh and ck; beginning blends; ending blends
+Sight words: words you see a lot; tricky spellings; reading them in sentences; spelling them
+Reading a story: characters; where and when; beginning, middle and end; retelling
+Reading for facts: the main topic; key details; pictures and labels; asking questions
+Writing about me: choosing an idea; telling what happened in order; adding details; checking your writing
+Rhymes and poems: words that rhyme; clapping syllables; repeating patterns; saying a poem aloud
+## Science
+Living and nonliving things: what living things do; what living things need; plants and animals; sorting examples
+Parts of plants: roots and stems; leaves; flowers and seeds; how a seed grows
+Parts of animals: body parts and their jobs; how animals move; how animals protect themselves; parents and babies
+Light and shadow: where light comes from; see-through or not; shadows; mirrors
+Sound: things that shake make sound; loud and soft; high and low; sending messages with sound | wave
+Day, night and sky: the Sun by day; the Moon and stars; sunrise and sunset; longer and shorter days | sky
+Weather and seasons: kinds of weather; the four seasons; measuring temperature; dressing for the weather
+## Social studies
+Families and communities: kinds of families; neighborhoods; helpers in the community; working together
+Rules and fairness: why we have rules; rules and laws; making fair choices; voting
+Maps of my world: what a map shows; map symbols; left, right, near and far; home, town, country | globe-world
+Past and present: long ago and now; family stories; old and new tools; timelines
+Needs, wants and money: needs and wants; goods and services; earning; saving and spending
+## Arts and health
+Colors and lines: primary colors; mixing colors; kinds of line; pattern
+Rhythm and singing: steady beat; fast and slow; loud and quiet; high and low notes
+Healthy habits: washing hands; brushing teeth; sleep; foods that help you grow
+Staying safe: crossing the road; fire safety; trusted adults; emergency numbers
+## Computing
+Using a computer: parts of a computer; mouse and keyboard; opening and saving; looking after devices
+Step-by-step instructions: putting steps in order; following an algorithm; finding mistakes; repeating steps
+# g2
+## Math
+=place-value-1000
+Adding within 100: adding tens and ones; making a new ten; adding in columns; checking your answer | place-value
+Subtracting within 100: taking away tens and ones; breaking a ten; counting up; checking with addition | place-value
+Even, odd and equal groups: even and odd; pairs; rows and columns; repeated addition | counters
+Money: coins and notes; counting money; making the same amount; giving change
+Time to five minutes: the minute hand; counting by fives; quarter past and quarter to; a.m. and p.m.
+Measuring in units: centimeters and meters; inches and feet; estimating length; comparing lengths
+Shapes and equal shares: sides and corners; four-, five- and six-sided shapes; halves, thirds and fourths; cutting rectangles into squares | fraction
+Bar graphs and line plots: reading a bar graph; drawing a bar graph; line plots; questions about data
+Two-step word problems: finding what is asked; drawing a picture; doing two steps; checking it makes sense
+## English
+Nouns, verbs and adjectives: naming words; action words; describing words; making sentences better
+Plurals and possessives: adding -s and -es; changing y to ies; unusual plurals; showing who owns it
+Vowel teams and syllables: ai, ay and ee; oa, ow and ou; words with two syllables; reading longer words
+Prefixes and suffixes: un- and re-; -ful and -less; -er and -est; working out meaning
+Fables and folktales: what makes a fable; the lesson of a story; tales from different places; comparing two tales
+Characters and point of view: how characters feel; why characters act; who is telling it; different voices
+Reading information: headings and captions; main idea of a paragraph; finding answers; comparing two texts
+Writing opinions: saying what you think; giving reasons; linking words; an ending
+Writing stories: planning; first, next and last; describing; fixing mistakes
+## Science
+=habitats
+Solids, liquids and gases: solids; liquids; gases; melting and freezing | particles
+Materials and their uses: hard, soft and bendy; waterproof or not; choosing the best material; changes you can and cannot undo
+Plants and pollination: what plants need; pollen; bees and other helpers; how seeds travel
+Life cycles: butterflies; frogs; chickens; plants
+Land and water on Earth: oceans, rivers and lakes; mountains and valleys; ice; maps of land and water | globe-world
+How land changes: fast changes; slow changes; wind and water; slowing erosion down
+Pushes and pulls: pushing and pulling; faster, slower and turning; magnets; friction
+## Social studies
+Continents and oceans: the seven continents; the five oceans; the compass; my place on the globe | globe-world
+Communities then and now: how people lived; travel then and now; schools then and now; finding out about the past
+Government and citizens: what a leader does; making laws; rights and duties; symbols of a country
+Producers and consumers: who makes things; who buys things; from farm to shop; scarcity and choice
+People who made a difference: standing up for others; inventors; explorers; leaders for peace
+Cultures around the world: food and festivals; languages; stories and music; respecting differences
+## Arts and health
+Shape, texture and collage: shapes in art; texture; making a collage; talking about art
+Notes and instruments: families of instruments; long and short notes; repeating patterns; playing together
+Food and exercise: food groups; water; moving every day; how the heart feels when you run | heart
+Feelings and friends: naming feelings; calming down; being a good friend; what to do about bullying
+## Computing
+Algorithms and simple programs: clear instructions; sequences; loops; finding bugs
+Being safe online: private information; kind messages; asking an adult; time away from screens
+# g3
+## Math
+=multiplication-division
+Fractions as numbers: unit fractions; fractions on a number line; equal fractions; comparing fractions | fraction
+Rounding and adding to 1,000: rounding to 10 and 100; adding in columns; subtracting in columns; estimating | place-value
+Area: covering with squares; length times width; splitting shapes; area word problems | solids
+Perimeter: distance around; missing sides; same area, different perimeter; word problems
+Time and elapsed time: time to the minute; how long it took; number line for time; word problems
+Mass and volume: grams and kilograms; liters; reading a scale; word problems
+Quadrilaterals: squares and rectangles; rhombuses and trapezoids; sorting by sides and angles; parallel sides
+Multi-step problems: the unknown number; order of steps; two-step equations; is it reasonable?
+Scaled graphs: scaled picture graphs; scaled bar graphs; line plots with halves and quarters; comparing data
+## English
+=parts-of-speech
+Subject and verb agreement: finding the subject; one or many; tricky subjects; verb tenses
+Compound and complex sentences: simple sentences; and, but and or; because and when; fixing run-ons
+Dialogue and commas: quotation marks; commas in dialogue; commas in lists and dates; apostrophes
+Main idea and details: topic and main idea; key details; summaries; text features
+Theme and lesson: myths and fables; what the character learns; finding the theme; proving it from the text
+Words in context: clues in the sentence; root words; shades of meaning; using a dictionary
+Informative writing: a clear topic; grouping facts; linking ideas; a conclusion
+Narrative writing: setting the scene; events in order; dialogue; a good ending
+Poetry and plays: stanza, line and rhyme; similes; scenes and stage directions; reading aloud
+## Science
+Forces and motion: pushes, pulls and balance; friction; predicting motion; gravity
+Magnets and static electricity: poles; what magnets attract; force at a distance; static charge
+Life cycles and inherited traits: birth to reproduction; traits from parents; traits from surroundings; variation
+Fossils and past environments: how fossils form; what fossils tell us; extinct animals; changing environments
+Animal groups and adaptations: living in groups; body adaptations; behavior adaptations; when habitats change
+Weather and climate: measuring weather; weather through the year; climates of the world; weather hazards | globe-world
+## Social studies
+=maps-and-continents
+Native peoples: many nations; homes and environment; traditions; Native peoples today
+Local government: mayors and councils; public services; taxes; taking part
+Trade and money: goods, services and trade; supply and demand; budgets; saving
+Ancient Greece and Rome: city-states and democracy; Roman roads and law; myths; what we still use
+Landforms and regions: mountains, plains and deserts; rivers; how people change land; natural resources | globe-world
+## Arts and health
+Drawing and perspective: near and far; light and shade; sketching from life; looking at paintings
+Reading simple music: the staff; note lengths; simple time signatures; singing in rounds
+Bones and muscles: the skeleton; joints; how muscles work; keeping bones strong
+Nutrition: what nutrients do; reading food labels; balanced meals; sugar and salt
+## Computing
+Loops and events: repeating; when something happens; sprites and scenes; debugging
+Typing and documents: typing with all fingers; formatting; pictures; saving and sharing
+# g4
+## Math
+=fractions
+=multi-digit-operations
+Factors, multiples and patterns: factor pairs; multiples; prime and composite; number patterns | counters
+Decimals and tenths: tenths and hundredths; decimals and fractions; comparing decimals; money | place-value
+Angles: measuring angles; acute, right and obtuse; adding angles; drawing angles | circle
+Lines and symmetry: points, lines and rays; parallel and perpendicular; sorting triangles; lines of symmetry
+Converting units: metric units; customary units; time; word problems
+Large numbers: place value to a million; comparing; rounding; adding and subtracting | place-value
+Area and perimeter formulas: rectangle area; perimeter; missing sides; combined shapes
+## English
+Relative clauses and modals: who, which and that; can, may and must; order of adjectives; prepositional phrases
+Commonly confused words: their, there and they're; to, too and two; its and it's; your and you're
+Greek and Latin roots: common roots; prefixes; suffixes; building word families
+Similes, metaphors and idioms: similes; metaphors; idioms and proverbs; using them in writing
+Theme, summary and inference: what the text says; what it hints; theme; a short summary
+Comparing accounts: first-hand and second-hand; structure of a text; evidence and reasons; combining two sources
+Opinion essays: a clear opinion; reasons and facts; paragraphs; conclusion
+Research reports: asking a question; finding sources; notes in your own words; listing sources
+Myths and legends: heroes and gods; words from myths; patterns in tales; comparing versions
+## Science
+=heart-body
+Energy and collisions: energy of motion; energy moving from place to place; collisions; changing forms
+Electricity and circuits: complete circuits; conductors and insulators; switches; using electricity safely
+Waves and information: parts of a wave; loud and soft waves; light and seeing; sending codes | wave
+Plant and animal structures: inside a plant; animal organs; senses; how the brain uses signals
+Rocks and erosion: three kinds of rock; layers and fossils; weathering; erosion and deposition
+Earthquakes, volcanoes and maps: where they happen; moving plates; patterns on maps; staying safe | globe-plates
+Renewable and nonrenewable resources: fossil fuels; wind, water and Sun; effects on nature; saving energy
+## Social studies
+Regions of the country: climate and land; jobs and resources; cities and rural areas; comparing regions
+Exploration and first contact: why explorers sailed; routes; effects on Native peoples; the exchange of goods | globe-trade
+Ancient Egypt: the Nile; pharaohs and pyramids; writing and gods; daily life
+Colonies and settlement: why people settled; life in a colony; enslaved people; trade
+How government works: three branches; federal, state and local; rights; how a law is made
+Latitude, longitude and scale: lines on the globe; finding a place; map scale; kinds of map | globe-world
+## Arts and health
+Color theory: warm and cool; complementary colors; tints and shades; mood
+Melody and harmony: scales; melody; chords; music from different cultures
+Digestive system: from mouth to stomach; intestines; nutrients; caring for digestion
+Safety and first aid: cuts and burns; when to call for help; medicines; bike and water safety
+## Computing
+Variables and conditions: storing a value; if and else; making a quiz game; testing
+Searching the web: good search words; checking a source; ads and results; giving credit
+# g5
+## Math
+=decimals
+Adding and subtracting fractions: common denominators; mixed numbers; estimating; word problems | fraction
+Multiplying and dividing fractions: fraction of a number; fraction times fraction; dividing by a unit fraction; word problems | fraction
+Volume: unit cubes; length × width × height; combined solids; word problems | solids
+Coordinate plane: ordered pairs; plotting points; patterns and graphs; reading graphs | graph
+Order of operations: parentheses; multiply and divide first; writing expressions; two patterns together
+Multi-digit multiplication and division: standard multiplication; two-digit divisors; remainders; estimating
+Classifying shapes: triangles; quadrilaterals; properties that pass down; polygons
+Powers of ten and measurement: multiplying by powers of ten; metric conversion; customary conversion; multi-step problems | place-value
+## English
+Verb tenses and correlative conjunctions: perfect tenses; keeping tense steady; either…or; interjections and commas
+Punctuation for meaning: commas after openers; titles; quotation marks; colons in lists
+Quoting and inferring: quoting exactly; explaining a quote; inference; comparing characters
+Theme in stories and poems: how characters face problems; the speaker in a poem; stating a theme; summary
+Point of view: first and third person; how the teller changes the tale; several accounts; author's purpose
+Structure of texts: cause and effect; problem and solution; comparison; chapters and scenes
+Argument writing: making a claim; evidence; linking words; concluding
+Informative essays: introduction; developing paragraphs; precise words; sources
+Story writing: hooks; pacing; dialogue and description; revising
+## Science
+=states-of-matter
+=sun-earth-moon
+=ecosystems-food-webs
+Mixtures and solutions: mixing and dissolving; separating mixtures; conserving weight; new substances | particles
+Earth's four systems: land, water, air and life; how they interact; the water cycle; oceans and climate
+Fresh water and protecting Earth: where water is; clean water; what communities do; reducing waste
+Stars and constellations: why the Sun looks bright; stars by season; planets; gravity points down | sky
+Body systems: breathing; digestion; blood; nerves and brain | heart
+## Social studies
+Native civilizations of the Americas: Maya; Aztec; Inca; peoples of North America
+Colonial life: regions of the colonies; government; trade and slavery; daily life
+The American Revolution: taxes and protest; Declaration of Independence; the war; results
+The Constitution: why it was needed; three branches; checks and balances; Bill of Rights
+Westward expansion: trails and settlers; land and treaties; effects on Native nations; railroads
+Civil War and slavery: slavery and resistance; causes; the war; emancipation and after
+Economics: supply and demand; trade; budgets; entrepreneurs
+## Arts and health
+Elements of art: line, shape and form; space; value; describing an artwork
+Reading music: notes on the treble clef; rests; dynamics; composing a short tune
+Growing up and puberty: how bodies change; feelings; hygiene; trusted sources of help
+Breathing system: airways and lungs; oxygen exchange; exercise; dangers of smoking
+## Computing
+Functions and games: breaking a problem down; functions; variables for score; testing
+Spreadsheets: cells and rows; formulas; charts; asking questions of data
+Internet and networks: how data travels; passwords; digital footprint; being kind online
+# g6
+## Math
+=ratios-percents
+Dividing fractions: models of division; multiplying by the reciprocal; mixed numbers; word problems | fraction
+Factors, multiples and decimals: greatest common factor; least common multiple; decimal operations; long division
+Negative numbers: the number line; opposites and absolute value; ordering; all four quadrants | graph
+Expressions: exponents; writing expressions; distributive property; equivalent expressions
+Equations and inequalities: what a solution is; one-step equations; inequalities; two variables | graph
+Area of polygons: parallelograms; triangles; trapezoids; combined shapes
+Surface area and volume: nets; surface area; fractional edges; word problems | solids
+Statistics: statistical questions; mean and median; spread; dot plots, histograms and box plots
+## English
+=essay-writing
+Pronouns: subject and object pronouns; possessive pronouns; vague pronouns; shifts in number and person
+Punctuation and sentence variety: commas, dashes and parentheses; sentence patterns; style and tone; spelling
+Citing evidence: explicit and implied; choosing strong evidence; central idea; objective summary
+Plot and character: exposition to resolution; conflict; how characters change; setting
+Figurative language and tone: metaphor and personification; connotation; word choice; tone
+Argument and claims: tracing an argument; supported and unsupported claims; author's point of view; comparing authors
+Narrative writing: point of view; pacing; sensory detail; reflection
+Word roots and context: Greek and Latin roots; context clues; word relationships; reference tools
+Speaking and discussion: preparing; asking and answering; presenting; judging a speaker
+## Science
+Cells and body systems: cell theory; cell parts; tissues and organs; systems working together | cell
+Thermal energy: temperature and heat; conduction, convection and radiation; insulators; designing a device | particles
+Weather: air masses and fronts; pressure and wind; humidity and clouds; forecasting
+Climate and climate change: latitude and altitude; oceans; greenhouse effect; evidence and causes | globe-world
+Water cycle: evaporation and transpiration; condensation and precipitation; groundwater; energy that drives it
+Growth and reproduction: sexual and asexual; animal behavior; plant structures; genes and environment
+Scientific method: questions and hypotheses; variables; fair tests; graphs and conclusions
+## Social studies
+=silk-road
+Early humans and farming: hunter-gatherers; the Neolithic revolution; first villages; archaeology
+Mesopotamia: city-states; writing; Hammurabi's laws; empires
+Ancient Egypt and Kush: the Nile; pharaohs and religion; trade; achievements
+Ancient India: Indus cities; Hinduism; Buddhism; the Maurya and Gupta empires
+Ancient China: dynasties; Confucius; the Qin and Han; inventions
+Ancient Greece: polis; Athens and Sparta; Persian and Peloponnesian Wars; philosophy and arts
+Ancient Rome: republic; empire; Christianity; the fall of Rome
+Judaism, Christianity and Islam: origins; beliefs; texts and practices; how they spread
+Geography skills: five themes; climate zones; population maps; human impact | globe-world
+## Arts and health
+Principles of design: balance; contrast; emphasis; unity
+Music theory basics: key and scale; intervals; time signatures; form
+Drama and theater: character; voice and movement; staging; improvising
+Mental and emotional health: stress; coping; healthy relationships; asking for help
+Avoiding drugs, alcohol and vaping: effects on the body; pressure; refusing; getting help
+## Computing
+Programming with blocks and text: sequence, selection and loops; lists; functions; debugging
+Data and binary: bits and bytes; text and images as numbers; storage; compression
+Digital citizenship: privacy; false information; copyright; cyberbullying
+## Languages
+Spanish basics: greetings; numbers and days; ser and estar; family and descriptions
+French basics: greetings; numbers and days; être and avoir; family and descriptions

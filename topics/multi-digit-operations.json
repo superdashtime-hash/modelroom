@@ -1,0 +1,317 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "multi-digit-operations",
+ "title": "Multi-digit multiplying and dividing",
+ "subject": "Math",
+ "grade": "elementary",
+ "level": "grade-4",
+ "scene": "place-value",
+ "summary": "Multiply and divide big numbers by breaking them into places.",
+ "standards": [
+  "CCSS 4.NBT.B.5",
+  "CCSS 4.NBT.B.6",
+  "CCSS 4.OA.A.3"
+ ],
+ "chapters": [
+  {
+   "id": "multiplying-by-one-digit",
+   "title": "Multiplying by one digit",
+   "goal": "I can multiply a big number by a one-digit number.",
+   "activity": {
+    "text": "Build 234. If you made 3 copies, you would have 6 flats, 9 sticks and 12 cubes. Twelve cubes trade for 1 stick and 2 cubes.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "n": 234
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Show 3 × 234.",
+     "goal": {
+      "param": "n",
+      "op": "==",
+      "value": 702.0
+     },
+     "watch": "words",
+     "hold": 0.6,
+     "hints": [
+      "Find 3 × 200, 3 × 30 and 3 × 4.",
+      "Add 600 + 90 + 12."
+     ],
+     "success": "600 + 90 + 12 = 702."
+    }
+   },
+   "notes": [
+    "Break the number into places: 234 = 200 + 30 + 4.",
+    "Multiply each part, then add the **partial products**.",
+    "The short way does the same, starting with the ones and carrying tens.",
+    "Zeros: 6 × 400 is 6 × 4 with two zeros, 2,400."
+   ],
+   "example": {
+    "q": "47 × 6",
+    "a": "40 × 6 = 240. 7 × 6 = 42. 240 + 42 = **282**."
+   },
+   "words": [
+    [
+     "partial product",
+     "the answer for one part of a multiplication"
+    ],
+    [
+     "carry",
+     "move a full ten to the next place"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 53 × 4?",
+     "number": 212.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "50 × 4 + 3 × 4 = 212"
+    },
+    {
+     "q": "What is 7 × 300?",
+     "number": 2100.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "7 × 300 = 2100"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 128 × 7?",
+     "number": 896.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "128 × 7 = 896"
+    },
+    {
+     "q": "What is 1,205 × 3?",
+     "number": 3615.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "1205 × 3 = 3615"
+    },
+    {
+     "q": "Which shows 68 × 5 broken into parts?",
+     "options": [
+      "60 × 5 + 8 × 5",
+      "60 × 5 + 8",
+      "6 × 5 + 8 × 5",
+      "60 + 8 × 5"
+     ],
+     "why": "Each part must be multiplied by 5."
+    }
+   ]
+  },
+  {
+   "id": "multiplying-two-digits-by-two-digits",
+   "title": "Multiplying two digits by two digits",
+   "goal": "I can multiply two two-digit numbers.",
+   "activity": {},
+   "notes": [
+    "Use an **area model**: split both numbers. 23 × 14 = (20 + 3) × (10 + 4).",
+    "That gives four parts: 200 + 80 + 30 + 12 = 322.",
+    "In columns: multiply by the ones, then by the tens. The tens row starts with a **0**.",
+    "**Estimate** to check: 23 × 14 is near 20 × 15 = 300."
+   ],
+   "example": {
+    "q": "36 × 25",
+    "a": "36 × 5 = 180. 36 × 20 = 720. 180 + 720 = **900**. Estimate: 40 × 25 = 1,000, so 900 is sensible."
+   },
+   "words": [
+    [
+     "area model",
+     "a rectangle split into parts to multiply"
+    ],
+    [
+     "estimate",
+     "a sensible, quick, close answer"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 21 × 13?",
+     "number": 273.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "21 × 13 = 273"
+    },
+    {
+     "q": "Why does the second row in column multiplication start with 0?",
+     "options": [
+      "You are multiplying by tens",
+      "To make it longer",
+      "The ones are always 0",
+      "It is a mistake"
+     ],
+     "why": "14 is 10 + 4, and the 1 means 10."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 45 × 32?",
+     "number": 1440.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "45 × 32 = 1440"
+    },
+    {
+     "q": "A hall has 24 rows of 18 seats. How many seats?",
+     "number": 432.0,
+     "unit": "seats",
+     "tolerance": 0.0,
+     "why": "24 × 18 = 432"
+    },
+    {
+     "q": "Which is the best estimate for 58 × 41?",
+     "options": [
+      "2,400",
+      "240",
+      "24,000",
+      "1,000"
+     ],
+     "why": "60 × 40 = 2,400."
+    }
+   ]
+  },
+  {
+   "id": "dividing-with-remainders",
+   "title": "Dividing with remainders",
+   "goal": "I can divide and explain what is left over.",
+   "activity": {},
+   "notes": [
+    "Long division repeats: **divide, multiply, subtract, bring down**.",
+    "What is left is the **remainder**. It is always smaller than the number you divide by.",
+    "Check: quotient × divisor + remainder = the starting number.",
+    "Think about what the remainder means. 25 people in cars of 4 need 7 cars, not 6."
+   ],
+   "example": {
+    "q": "137 ÷ 5",
+    "a": "13 tens ÷ 5 = 2 tens, 3 tens left. 37 ones ÷ 5 = 7, 2 left. **27 remainder 2**. Check: 27 × 5 + 2 = 137."
+   },
+   "words": [
+    [
+     "remainder",
+     "the amount left over after dividing"
+    ],
+    [
+     "divisor",
+     "the number you divide by"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 96 ÷ 4?",
+     "number": 24.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "96 ÷ 4 = 24"
+    },
+    {
+     "q": "What is the remainder of 50 ÷ 7?",
+     "number": 1.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "50 − 7 × 7 = 1"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 852 ÷ 6?",
+     "number": 142.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "852 ÷ 6 = 142"
+    },
+    {
+     "q": "75 people ride in vans of 8. How many vans are needed?",
+     "number": 10.0,
+     "unit": "vans",
+     "tolerance": 0.0,
+     "why": "(75 + 5) ÷ 8 = 10. Nine vans hold only 72, so a tenth is needed."
+    },
+    {
+     "q": "Which remainder is impossible when you divide by 6?",
+     "options": [
+      "6",
+      "5",
+      "1",
+      "0"
+     ],
+     "why": "The remainder must be less than the divisor."
+    }
+   ]
+  },
+  {
+   "id": "multi-step-problems",
+   "title": "Multi-step problems",
+   "goal": "I can solve problems with several steps and a letter for the unknown.",
+   "activity": {},
+   "notes": [
+    "Read twice. What do you know? What do you need?",
+    "Use a **letter** for the unknown: 4 × 15 + n = 100.",
+    "\"Times as many\" means multiply. \"How many more\" means subtract.",
+    "Estimate at the end to check."
+   ],
+   "example": {
+    "q": "A school buys 12 boxes of 24 pencils and gives out 200. How many are left?",
+    "a": "12 × 24 = 288. 288 − 200 = **88 pencils**."
+   },
+   "words": [
+    [
+     "unknown",
+     "the number you are trying to find"
+    ],
+    [
+     "equation",
+     "a number sentence with an equals sign"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A book costs $9. A game costs 4 times as much. How much is the game?",
+     "number": 36.0,
+     "unit": "dollars",
+     "tolerance": 0.0,
+     "why": "9 × 4 = 36"
+    },
+    {
+     "q": "5 × 16 + n = 100. What is n?",
+     "number": 20.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "100 − 5 × 16 = 20"
+    }
+   ],
+   "test": [
+    {
+     "q": "3 crates hold 48 oranges each. They are packed into bags of 6. How many bags?",
+     "number": 24.0,
+     "unit": "bags",
+     "tolerance": 0.0,
+     "why": "3 × 48 ÷ 6 = 24"
+    },
+    {
+     "q": "Tia runs 15 km a week for 8 weeks. Her goal is 150 km. How many km to go?",
+     "number": 30.0,
+     "unit": "km",
+     "tolerance": 0.0,
+     "why": "150 − 15 × 8 = 30"
+    },
+    {
+     "q": "A tree is 5 times as tall as a 3 m bush. Which finds its height?",
+     "options": [
+      "5 × 3",
+      "5 + 3",
+      "5 − 3",
+      "5 ÷ 3"
+     ],
+     "why": "\"Times as tall\" means multiply."
+    }
+   ]
+  }
+ ]
+}

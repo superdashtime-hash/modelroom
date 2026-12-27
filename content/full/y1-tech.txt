@@ -1,0 +1,356 @@
+@y1 Object-oriented design | Organize programs as cooperating objects that are easy to change.
+#
+^ I can design classes.
+- A **class** is a blueprint: **fields** (state) and **methods** (behavior); an **object** is an instance. **Constructor** sets a valid start.
+- **Encapsulation**: private fields, public methods, protected **invariants**.
+- **Static** belongs to the class. References: `a = b` copies the reference, not the object.
+- **Cohesion** high, **coupling** low: one class, one job.
+> `account.balance = -500` allowed => make it **private** with `withdraw()` that checks
+~ encapsulation = hiding state behind methods
+~ invariant = a condition always true for a valid object
+? Making fields private mainly lets a class | protect its rules | run faster | use less memory | inherit :: Control.
+? `Dog a = new Dog(); Dog b = a; b.name = "Rex";` Then `a.name` is | "Rex" | unchanged | null | an error :: Same object.
+! A class that prints reports, sends mail and stores data has | low cohesion | high cohesion | no coupling | an interface :: Too many jobs.
+! A counter shared by all objects of a class should be | static | private to each | local | final :: Class level.
+! The constructor's main duty is to | leave the object in a valid state | print | free memory | test :: Start.
+#
+^ I can use interfaces.
+- An **interface** lists methods without saying how. Classes **implement** it; code depends on the **what**.
+- **Polymorphism**: one call, many behaviors, chosen at run time (dynamic dispatch).
+- *Program to an interface, not an implementation* → swap parts, test with fakes.
+- **Dependency injection**: pass collaborators in.
+> `for (Shape s : shapes) total += s.area();` => each shape uses **its own** area
+~ interface = a contract of methods a class promises to have
+~ polymorphism = one call behaving differently by object type
+? Replacing a database with a fake in tests is easy if code depends on | an interface | a static field | a global | a constant :: Swap.
+? Which method runs is decided by | the object's actual type | the variable's name | the file | the compiler's date :: Dispatch.
+! Passing a `Mailer` into a constructor is | dependency injection | inheritance | overloading | casting :: Supplied.
+! Adding a new `Shape` class should need how many edits to the area loop? | None | One | One per shape | A rewrite :: Open for extension.
+! An interface typically contains | method signatures | private data | a main program | object state :: What, not how.
+#
+^ I can use inheritance wisely.
+- **Subclass** *is a* superclass; **override**; `super`. **Abstract** classes share partial code.
+- **Liskov substitution**: a subclass must work wherever the parent does (square/rectangle trap).
+- **Favor composition** (*has a*) over inheritance.
+- **SOLID**; patterns: **Strategy, Observer, Factory, Decorator**.
+> `Stack extends ArrayList` lets users insert in the middle => use **composition**
+~ composition = building an object from other objects
+~ Liskov substitution = a subtype can replace its parent without surprises
+? A car and an engine are related by | composition | inheritance | overriding | Liskov :: Has a.
+? Notifying many listeners when data changes is the ___ pattern. | Observer | Factory | Strategy | Singleton :: Subscribe.
+! A `Penguin` that throws an error in `fly()` inherited from `Bird` violates | Liskov substitution | encapsulation | cohesion | recursion :: Surprise.
+! Overriding means | redefining an inherited method | same name with different parameters | hiding a file | copying :: Overload differs.
+! Choosing a sorting rule at run time by passing an object is | Strategy | Observer | Factory | Decorator :: Algorithm as object.
+#
+^ I can test object-oriented code.
+- **Unit test**: Arrange, Act, Assert; one behavior; independent; fast. **Edge cases**, equivalence classes, boundaries.
+- **Mocks** stand in for slow parts. **TDD**: red, green, refactor. **Coverage** shows untested lines, not correctness.
+- **Refactor** in small steps under tests. **Code smells**: long method, duplicates.
+- **Exceptions**: test the error path too.
+> `withdraw(50)` from 40 => assert it **throws** and balance stays 40
+~ unit test = a small automatic check of one behavior
+~ refactoring = improving structure without changing behavior
+? In TDD the first step is to | write a failing test | write the class | refactor | deploy :: Red.
+? For ages 18–65 accepted, the best boundary tests are | 17, 18, 65, 66 | 30, 40, 50 | 18 only | 0 and 100 only :: Edges.
+! 100% coverage means | every line ran, not that it is right | no bugs | fast code | good design :: Limits.
+! Tests should not depend on | the order they run in | assertions | inputs | names :: Independent.
+! A mock is used to | replace a real collaborator | speed typing | store data for good | draw :: Fake.
+@y1 Computer organization | What happens between your code and the electrons.
+#
+^ I can work in binary.
+- **Bases** 2, 10, 16: 4 bits = 1 hex digit. n bits: 2ⁿ values; unsigned max 2ⁿ − 1.
+- **Two's complement**: invert, add 1; range −2^{n−1} to 2^{n−1} − 1. **Overflow**: two positives give a negative.
+- **IEEE 754**: sign, exponent, fraction; 0.1 is not exact. **ASCII, UTF-8**.
+- Bitwise: AND masks, OR sets, XOR flips, shifts ×2, ÷2. Endianness.
+> −5 in 8 bits => 00000101 → 11111010 + 1 = **11111011**
+~ two's complement = the usual way to store signed integers
+~ overflow = a result too large for its bits
+?n What is hexadecimal 2F in decimal? | 47 |  | 0 :: 2 × 16 + 15 = 47
+?n What is the largest 8-bit two's complement number? | 127 |  | 0 :: 128 − 1 = 127
+!n What signed value is 8-bit 11111110? | -2 |  | 0 :: 254 − 256 = -2
+! `x & 1` tells you whether x is | odd | zero | negative | a power of 2 :: Lowest bit.
+! `0.1 + 0.2 == 0.3` is false because | 0.1 has no exact binary form | of overflow | of ASCII | + is broken :: Rounding.
+#
+^ I can use logic gates.
+- **AND, OR, NOT, NAND, NOR, XOR**. NAND alone builds everything. **Boolean algebra**, De Morgan, **K-maps**.
+- **Combinational**: half adder (sum XOR, carry AND), full adder, multiplexer, decoder, ALU.
+- **Sequential**: latch, **flip-flop** stores a bit on the clock edge; registers, counters; state machines.
+- **Clock** limited by the longest path.
+> Sum of 1 + 1 in a half adder => sum 0, **carry 1**
+~ flip-flop = a circuit that remembers one bit
+~ multiplexer = a switch choosing one of many inputs
+? XOR outputs 1 when inputs | differ | are both 1 | are both 0 | match :: Exclusive.
+?n How many select lines does an 8-to-1 multiplexer need? | 3 |  | 0 :: 1 + 1 + 1 = 3
+! NOT (A AND B) equals | (NOT A) OR (NOT B) | (NOT A) AND (NOT B) | A OR B | A XOR B :: De Morgan.
+! What makes a circuit *sequential*? | It has memory | It is long | It has XOR | It has no clock :: State.
+!n The longest path takes 2 ns. What is the top clock rate in GHz? | 0.5 | GHz | 0 :: 1 ÷ 2 = 0.5
+#
+^ I can explain a processor.
+- **Fetch–decode–execute**; PC, IR, registers, ALU, control. **ISA**: RISC (ARM, RISC-V) vs. CISC (x86).
+- **Assembly**: `add`, `lw`, `sw`, `beq`. **Calls**: stack, return address.
+- **Pipeline**: overlap stages; **hazards**: data (forwarding, stall), control (**branch prediction**).
+- **Time = instructions × CPI × cycle time**. **Amdahl**: 1/((1 − p) + p/s). Multicore, GPU.
+> 80% parallel, 4 cores => 1/(0.2 + 0.2) = **2.5×**
+~ pipelining = starting the next instruction before the last is finished
+~ CPI = average clock cycles per instruction
+?n A program has 2 billion instructions, CPI 1.5, on a 3 GHz clock. How many seconds? | 1 | s | 0 :: 2 × 1.5 ÷ 3 = 1
+? The program counter holds | the address of the next instruction | a sum | the clock | the stack :: Next.
+!n Half of a program is sped up without limit. What is the greatest total speedup? | 2 |  | 0 :: 1 ÷ 0.5 = 2
+! An instruction needs a result not yet written: | data hazard | control hazard | cache miss | overflow :: Dependency.
+! Branch prediction aims to | keep the pipeline full | save disk | fix bugs | cool the chip :: Guess.
+#
+^ I can explain the memory hierarchy.
+- Registers → **L1, L2, L3** → RAM → SSD: faster, smaller, dearer to slower, larger. Works by **locality**: temporal, spatial.
+- **Cache**: lines, direct-mapped, set-associative; **AMAT = hit time + miss rate × penalty**. Write-back/through.
+- **Virtual memory**: pages, page table, **TLB**, page fault.
+- Loop over rows, not columns (row-major).
+> Hit 1 ns, miss 5%, penalty 100 ns => **6 ns**
+~ locality = programs reuse the same and nearby data
+~ TLB = a small cache of address translations
+?n Hit time 2 ns, miss rate 10%, penalty 50 ns. What is the average access time? | 7 | ns | 0 :: 2 + 0.1 × 50 = 7
+? Reading an array in order is fast thanks to | spatial locality | overflow | recursion | the ALU :: Same line.
+! A page fault occurs when the page is | not in RAM | not in L1 | read-only | empty :: Disk.
+!n Pages are 4,096 bytes. How many bits of an address are the offset? | 12 |  | 0 :: 10 + 2 = 12
+! Which is fastest? | Registers | L1 cache | RAM | SSD :: In CPU.
+@y1 Web programming | How a click becomes a page.
+#
+^ I can explain HTTP.
+- **URL** = scheme, host, path, query. DNS → TCP/TLS → **request** (method, headers, body) → **response** (status, headers, body).
+- **GET** (safe), **POST**, **PUT** (idempotent), **PATCH, DELETE**. **2xx** ok, **3xx** redirect, **4xx** client, **5xx** server.
+- **Stateless**: cookies, sessions, tokens. Caching: `Cache-Control`, `ETag`. **HTTPS**.
+- HTTP/2 multiplexes; HTTP/3 uses QUIC.
+> 401 vs. 403 => not logged in vs. **not allowed**
+~ idempotent = same effect if repeated
+~ stateless = each request carries all needed information
+? A code 503 means | the server is unavailable | not found | moved | bad request :: 5xx.
+? Creating an order should use | POST | GET | DELETE | HEAD :: Changes state.
+! HTTP *remembers* you by | cookies | its memory | DNS | the URL scheme :: Session id.
+! Sending a PUT twice should | leave the same result as once | create two | fail | delete :: Idempotent.
+! HTTPS adds | encryption and server identity | speed only | colors | storage :: TLS.
+#
+^ I can build a front end.
+- **HTML** structure (semantic), **CSS** look (box model, **flexbox, grid**, media queries), **JavaScript** behavior (DOM, events).
+- `fetch()` returns a **promise**; `async/await`. Update the page without reload.
+- **Components** and state (React). Build tools.
+- **Accessibility**: labels, alt text, keyboard, contrast 4.5:1. **XSS**: never insert raw user text; use `textContent`.
+> `await fetch('/api/items')` then `.json()` => **data**, render list
+~ DOM = the page as a tree of objects
+~ promise = a value that will arrive later
+? Which puts user text on a page safely? | `el.textContent = t` | `el.innerHTML = t` | `eval(t)` | `document.write(t)` :: No HTML.
+? One-dimensional rows are easiest with | flexbox | tables | floats | frames :: Line.
+! `@media (max-width: 600px)` is for | small screens | printers only | videos | old browsers :: Responsive.
+! Clicking a `<div>` as a button is bad since | keyboards and screen readers miss it | it is slow | it is blue | CSS fails :: Use button.
+! `async` functions always return | a promise | a string | nothing | an array :: Later.
+#
+^ I can build a server.
+- **Route** → handler → response. **Middleware**: logging, auth, errors. **REST**: nouns + verbs; JSON. MVC.
+- **Validate all input on the server**. Never trust the client.
+- **Auth**: hash passwords (bcrypt/argon2 + salt); sessions vs. JWT; roles. **CSRF** tokens, `SameSite`; CORS; rate limits.
+- **Config** in environment variables; logs without secrets.
+> `GET /users/7` missing => **404** with JSON error
+~ middleware = code that runs between request and handler
+~ salt = random data added before hashing a password
+? Passwords should be stored | as slow salted hashes | in plain text | encrypted with one key in code | in cookies :: bcrypt.
+? Client-side validation is for | user comfort only | security | the database | SEO :: Can be bypassed.
+! A REST URL for one book: | /books/42 | /getBook?do=1 | /book/delete | /42 :: Noun.
+! API keys belong in | environment variables | the repository | the page source | the URL :: Secret.
+! CSRF tricks a user's browser into | sending a request they did not mean | reading code | losing cookies | slowing down :: Forged.
+#
+^ I can use databases from the web.
+- **Relational**: tables, **primary/foreign keys**, `JOIN`. SQL: `SELECT … WHERE … GROUP BY … ORDER BY`. **NoSQL**: documents, key–value.
+- **SQL injection**: use **parameterized** queries. **Indexes** speed reads, slow writes. **Transactions** (ACID). Migrations.
+- **ORM**; **N+1** query problem. Connection pool.
+- **Deploy**: backups, HTTPS, monitoring.
+> `WHERE name = '` + input + `'` => attacker types `' OR 1=1 --`: **injection**
+~ foreign key = a column pointing to another table's key
+~ transaction = a group of changes that all succeed or all fail
+? The right defense against SQL injection is | parameterized queries | longer passwords | HTTPS | hiding errors only :: Data ≠ code.
+? Listing 100 posts, then querying each author separately is | the N+1 problem | a JOIN | a transaction | an index :: 101 queries.
+! Moving money between accounts needs a | transaction | cookie | cache | redirect :: All or none.
+! An index on `email` makes | lookup by email faster | inserts faster | the table smaller | joins impossible :: Tree.
+! Many students take many courses. You need | a join table | one column | two databases | a cookie :: Many-to-many.
+@y1 Engineering design | From a vague need to a tested solution.
+#
+^ I can define a problem.
+- Talk to users; observe. **Need statement**: *[Who] needs a way to … because …* without a solution inside.
+- **Requirements**: measurable: *holds 5 kg for 10 min*; **constraints** (budget, law), **objectives** ranked by pairwise comparison.
+- **Stakeholders**, standards, prior art. **Functional decomposition**.
+- Check: could we test it?
+> *Design a better cane* → => *Users need to **stay steady on wet floors***
+~ requirement = a measurable thing a design must do
+~ stakeholder = anyone affected by the design
+? Best requirement: | Weighs under 2 kg | Is light | Looks good | Is easy :: Testable.
+? A need statement should not include | the solution | the user | the reason | the need :: Keep open.
+! A legal limit on noise is a | constraint | objective | concept | prototype :: Must.
+! Talking to only one user risks | a biased picture | lower cost | faster work | patents :: Sample.
+! Breaking *make coffee* into heat, mix, filter is | functional decomposition | testing | a Gantt chart | CAD :: Functions.
+#
+^ I can generate and choose concepts.
+- **Diverge**: brainstorm (quantity, no judging), sketch, **morphological chart**, biomimicry, SCAMPER. **Then converge**.
+- **Decision matrix** (Pugh; weighted): criteria × weights × scores. Test sensitivity.
+- Feasibility: quick estimates. Combine the best parts.
+- Record why ideas were dropped.
+> Weights 0.6, 0.4; scores 8, 5 => 4.8 + 2 = **6.8**
+~ decision matrix = a table scoring options against weighted criteria
+~ morphological chart = a table of ways to do each function
+? During brainstorming you should | delay judgment | pick at once | vote first | cost each idea :: Quantity.
+?n A design scores 9 on cost (weight 0.5) and 6 on strength (weight 0.5). What is its total? | 7.5 |  | 0 :: 9 × 0.5 + 6 × 0.5 = 7.5
+!n Four functions have 3 options each. How many combinations? | 81 |  | 0 :: 3 × 3 × 3 × 3 = 81
+! If a tiny weight change flips the winner, you should | look closer at both | trust the winner | drop both | hide it :: Sensitive.
+! Studying gecko feet to design tape is | biomimicry | a constraint | testing | decomposition :: Nature.
+#
+^ I can prototype.
+- **Fidelity**: paper → cardboard → 3-D print → functional. Each answers **one question**: looks-like, works-like.
+- *Fail early, cheaply.* Iterate; change one thing; version notes.
+- **Tools**: CAD, laser, Arduino. Safety. **BOM** and cost.
+- **Gantt**, critical path; team roles, contract.
+> Will the hinge hold? => build **only the hinge**
+~ prototype = a model built to learn something
+~ bill of materials = a list of all parts and costs
+? The first prototype should be | quick and cheap | final quality | complete | sold :: Learn.
+? The critical path is | the longest chain of dependent tasks | the cheapest part | the riskiest user | a safety rule :: Sets the end date.
+!n Tasks A 3 days, then B 4 days; C takes 5 days alongside. What is the shortest project time? | 7 | days | 0 :: 3 + 4 = 7
+! A works-like prototype may | look ugly | not function | be only a drawing | need paint :: Function.
+! Two changes at once make it hard to | know which one worked | build | spend | draw :: Control.
+#
+^ I can test and improve.
+- **Plan**: requirement, method, sample, **pass/fail** set before. Repeat; error bars.
+- **FMEA**: severity × occurrence × detection = **RPN**. **Factor of safety** = strength/load.
+- **User testing**: watch, do not help. Root cause: **5 whys**, fishbone.
+- **Report**: results, limits, next steps; **ethics**: public safety first (NSPE).
+> Strength 600 N, load 200 N => factor of safety **3**
+~ factor of safety = strength divided by expected load
+~ FMEA = a study of how a design could fail
+?n Severity 8, occurrence 3, detection 5. What is the RPN? | 120 |  | 0 :: 8 × 3 × 5 = 120
+? In a user test, if the person is stuck, first | watch and note | take over | explain it | stop :: Learn.
+!n A part must carry 500 N with a factor of safety of 4. What strength is needed? | 2000 | N | 0 :: 500 × 4 = 2000
+! An engineer's first duty is to | public safety | profit | the boss | speed :: Code.
+! Pass/fail limits should be set | before testing | after seeing data | by the user later | never :: No bias.
+@y1 Statics | Bodies at rest under many forces.
+#
+^ I can work with forces.
+- A force has size, direction, **line of action**. Components F_x = F cos θ. **3-D**: F = F·û; direction cosines.
+- **Particle equilibrium**: ΣF_x = ΣF_y = ΣF_z = 0.
+- Cables pull; pulleys keep tension (frictionless); springs F = kδ.
+- Distributed load → resultant at the **centroid**.
+> 100 N hangs from two cables at 30° each => T = **100 N** each
+~ resultant = the single force equal to several
+~ centroid = the geometric center of a shape
+?n Forces 6 N east and 8 N north act on a point. What is the resultant's size? | 10 | N | 0 :: (36 + 64) ÷ 10 = 10
+?n A uniform load of 200 N/m covers 6 m. What is its resultant? | 1200 | N | 0 :: 200 × 6 = 1200
+!n A triangular load rises from 0 to 300 N/m over 4 m. What is its resultant? | 600 | N | 0 :: 0.5 × 300 × 4 = 600
+! That triangular load's resultant acts from the tall end at | one third of the length | one half | two thirds | the end :: L/3.
+! As two supporting cables get closer to horizontal, their tension | grows | falls | stays | is zero :: Small sin.
+#
+^ I can draw free-body diagrams.
+- **Isolate** the body; replace each support by its reactions; add weight at G, loads, dimensions, axes.
+- **Supports**: roller 1 (normal), pin 2, fixed 3 (with moment), cable 1, link (two-force) 1.
+- 2-D: **3 equations**. More unknowns → **statically indeterminate**.
+- **Two-force member**: forces along the line joining the pins.
+> Beam, pin + roller => 2 + 1 = **3** unknowns: solvable
+~ statically determinate = solvable with equilibrium alone
+~ two-force member = a body loaded at only two points
+?n How many reaction components has a fixed support in 2-D? | 3 |  | 0 :: 2 + 1 = 3
+? A smooth surface pushes | at right angles to itself | along itself | at 45° | not at all :: Normal.
+! A diagram of a ladder should show | only forces acting on the ladder | forces on the wall | velocity | the wall's weight :: Isolate.
+! A beam fixed at both ends is | indeterminate | determinate | unstable | a truss :: 6 unknowns.
+! Internal forces appear in the diagram only when | you cut the body there | always | never | it moves :: Section.
+#
+^ I can use moments.
+- **M = Fd** = r × F. **Varignon**: sum of component moments. **Couple** M = Fd, the same about any point.
+- **ΣM = 0** about a point that removes unknowns.
+- Force can be moved with an added couple.
+- **Beams**: shear V, bending moment M: dV/dx = −w, dM/dx = V; M max where V = 0. Center: wL²/8, PL/4.
+> 10 m beam, 600 N at 4 m from A => B = **240 N**, A = 360
+~ couple = two equal, opposite, parallel forces
+~ bending moment = the internal moment in a beam
+?n A 50 N force acts 0.4 m from a bolt at 90°. What is the moment? | 20 | N·m | 0 :: 50 × 0.4 = 20
+?n An 8 m simple beam carries 100 N/m along its length. What is the greatest bending moment? | 800 | N·m | 0 :: 100 × 8 × 8 ÷ 8 = 800
+!n A 6 m simple beam has 900 N at 2 m from A. What is the reaction at B? | 300 | N | 0 :: 900 × 2 ÷ 6 = 300
+! A couple's moment is | the same about every point | zero at the center | largest at the edge | a force :: Free vector.
+!n A simple beam of 4 m has 500 N at the middle. What is the greatest moment? | 500 | N·m | 0 :: 500 × 4 ÷ 4 = 500
+#
+^ I can analyze trusses.
+- Pin-joined, two-force members: **tension (+)** or **compression (−)**. Loads at joints.
+- **Joints**: ΣF = 0 at each; start with ≤2 unknowns. **Sections**: cut ≤3 members; ΣM about the crossing point.
+- **m + r = 2j** determinate. **Zero-force** members: unloaded joint, 2 non-collinear members.
+- Triangles are rigid.
+> Joint with no load, two members collinear, third not => third is **zero**
+~ truss = a frame of straight members joined into triangles
+~ zero-force member = one that carries no load in a given case
+?n A truss has 7 joints and 3 reactions. How many members make it determinate? | 11 |  | 0 :: 2 × 7 − 3 = 11
+? To find one middle member quickly use | the method of sections | all joints | a couple | friction :: Cut.
+! A long thin member in compression may fail by | buckling | stretching | rusting | melting :: Euler.
+! In the usual analysis, truss members carry | only axial force | bending | torsion | shear only :: Two-force.
+!n At a joint, one 45° member must balance a 100 N downward load alone vertically. What is its force? | 141.4 | N | 0.1 :: 100 ÷ 0.7071 = 141.42
+#
+^ I can include friction.
+- **F ≤ μ_s N**; impending motion F = μ_s N; sliding μ_k N. **Angle of friction** tan φ = μ.
+- **Tip or slip**: check both; use the smaller load.
+- **Wedges, screws, belts** T₂/T₁ = e^{μβ}. Self-locking.
+- Friction opposes relative motion; do not assume it equals μN.
+> 200 N box, μ 0.4, push 60 N => friction **60 N**, at rest
+~ impending motion = just about to slide
+~ angle of friction = the steepest slope before sliding
+?n A 500 N crate has μₛ = 0.3. What push starts it? | 150 | N | 0 :: 500 × 0.3 = 150
+?n A box 1 m wide and 2 m tall weighs 100 N; you push at the top. What force tips it? | 25 | N | 0 :: 100 × 0.5 ÷ 2 = 25
+!n A block just slides on a slope of tan θ = 0.25. What is μₛ? | 0.25 |  | 0 :: 1 ÷ 4 = 0.25
+! If the tipping force is less than the sliding force, the box | tips first | slides first | does neither | floats :: Smaller.
+! A ladder leaning on a smooth wall needs friction | at the floor | at the wall | nowhere | in the rungs :: Only there.
+@y1 Engineering graphics | The universal language of drawings.
+#
+^ I can read projections.
+- **Orthographic**: front, top, right side aligned (third angle in the US; first angle in Europe). **Isometric** 30°.
+- **Lines**: visible thick, **hidden** dashed, center long–short, section with hatching.
+- **Sections** show the inside; **auxiliary** true shape of slanted faces. Scale.
+- The front view shows the most features.
+> Hole seen from the side => two **hidden** lines + center line
+~ orthographic projection = separate flat views at right angles
+~ section view = a view as if cut open
+? Dashed lines show | hidden edges | cut faces | centers | dimensions :: Behind.
+? In third-angle projection the top view is placed | above the front view | below | left | anywhere :: US.
+! In an isometric drawing the axes are drawn at | 30° to horizontal | 45° | 60° only | 90° :: Equal foreshortening.
+! To see a slanted face in true size draw | an auxiliary view | an isometric | a front view | a section always :: Perpendicular.
+!n At a scale of 1:20, a 3 m wall is how many cm long? | 15 | cm | 0 :: 300 ÷ 20 = 15
+#
+^ I can dimension drawings.
+- Give every size **once**; where the shape shows best; outside the view; no overlap. Ø diameter, R radius.
+- **Baseline** vs. **chain** (tolerances add). Reference in ( ).
+- Locate holes by **centers**. Units in the title block.
+- Dimension for function, not for how you drew it.
+> 4× Ø10 THRU => **four** 10 mm holes all the way through
+~ baseline dimensioning = measuring all sizes from one edge
+~ title block = the box with part name, scale, units, author
+? Repeating a dimension in two views is | poor practice | required | helpful always | a section :: Conflict.
+? A full circle is dimensioned by its | diameter | radius | area | arc :: Ø.
+! Chain dimensions cause | tolerance buildup | clear views | less error | hidden lines :: Add.
+! R5 means | a 5-unit radius | 5 holes | revision 5 | 5 threads :: Arc.
+! Where should a hole be located from? | Its center | Its edge | The title block | A hidden line :: Drill.
+#
+^ I can use tolerances.
+- **Tolerance** = max − min. **Fits**: clearance, transition, **interference**. Allowance = min hole − max shaft. **Basic hole** H7/g6.
+- **GD&T**: datums, position, flatness, concentricity; **MMC**.
+- **Stack-up**: worst case adds; statistical √Σt².
+- Tighter = costlier.
+> Hole 20.00–20.02, shaft 19.96–19.98 => clearance 0.02–**0.06**
+~ interference fit = the shaft is larger than the hole
+~ datum = a reference surface for measuring
+?n A size is 25.0 ± 0.2 mm. What is the tolerance? | 0.4 | mm | 0 :: 25.2 − 24.8 = 0.4
+?n Hole 10.00–10.05, shaft 9.90–9.95. What is the least clearance? | 0.05 | mm | 0 :: 10 − 9.95 = 0.05
+!n Four parts of ± 0.1 mm are stacked. What is the worst-case ± for the total? | 0.4 | mm | 0 :: 4 × 0.1 = 0.4
+! A bearing pressed onto a shaft for good uses | an interference fit | a loose fit | a clearance fit | no fit :: Tight.
+! Specifying tight tolerances everywhere mainly raises | cost | strength | weight | speed :: Function first.
+#
+^ I can model in CAD.
+- **Sketch** (fully constrained) → **extrude, revolve, sweep, loft** → fillet, hole, pattern, shell. **Feature tree**; design intent.
+- **Parametric**: change one size, all updates. **Assembly**: mates, interference check. **Drawings** linked.
+- Export **STEP** (exchange), **STL** (3-D print), **DXF** (laser).
+- Mass, FEA preview.
+> Vase => sketch half profile, **revolve** 360°
+~ parametric model = one driven by changeable dimensions
+~ constraint = a rule tying sketch lines together
+? A bolt pattern around a circle is quickest with | a circular pattern | six sketches | a loft | a sweep :: Repeat.
+? A pipe along a curved path uses | sweep | extrude | shell | fillet :: Path.
+! A sketch turns black/fully defined when | nothing is free to move | it is large | it has color | it is saved :: Constrained.
+! To send a solid model between different CAD programs use | STEP | JPG | STL for editing | TXT :: Neutral.
+! Design intent means the model | changes in the way you expect | looks real | has no name | is final :: Robust.

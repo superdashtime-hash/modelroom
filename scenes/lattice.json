@@ -1,0 +1,214 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "lattice",
+ "model": {
+  "type": "lattice",
+  "alt": "A cubic crystal cell drawn as a wire box with atoms as touching balls. Corner atoms are blue; atoms at the center or on the faces are orange. Rock salt uses green chloride and purple sodium ions. Red lines join one atom to its nearest neighbors."
+ },
+ "look": {
+  "backdrop": "#d3d2dc",
+  "tone": "light",
+  "accent": "#b5341f",
+  "exposure": 0.95,
+  "environment": 0.85,
+  "keyLight": 2.2
+ },
+ "params": [
+  {
+   "id": "type",
+   "label": "Unit cell",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 0,
+   "discrete": true,
+   "names": [
+    "Simple cubic",
+    "Body-centered",
+    "Face-centered",
+    "Rock salt"
+   ]
+  },
+  {
+   "id": "cells",
+   "label": "Cells per side",
+   "min": 1,
+   "max": 3,
+   "step": 1,
+   "default": 1,
+   "discrete": true
+  },
+  {
+   "id": "size",
+   "label": "Atom size",
+   "min": 25,
+   "max": 100,
+   "step": 1,
+   "default": 100,
+   "unit": "%"
+  },
+  {
+   "id": "plane",
+   "label": "Crystal plane",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 0,
+   "discrete": true,
+   "names": [
+    "None",
+    "(100)",
+    "(110)",
+    "(111)"
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "id": "atoms",
+   "label": "Atoms",
+   "default": true
+  },
+  {
+   "id": "cell",
+   "label": "Unit cell edges",
+   "default": true
+  },
+  {
+   "id": "neighbors",
+   "label": "Nearest neighbors",
+   "default": false
+  }
+ ],
+ "stage": {
+  "explode": {
+   "label": "Spread out"
+  }
+ },
+ "timeline": null,
+ "cameras": {
+  "three": {
+   "azimuth": 28,
+   "elevation": 20,
+   "distance": 6.2,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "face": {
+   "azimuth": 0,
+   "elevation": 3,
+   "distance": 6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "diag": {
+   "azimuth": 45,
+   "elevation": 35,
+   "distance": 6.2,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "type",
+  "atoms",
+  "coord",
+  "packing",
+  "edge",
+  "example"
+ ],
+ "hotspots": [
+  {
+   "id": "corner",
+   "part": "corner",
+   "label": "Corner atom",
+   "alt": "Blue ball at a corner of the box.",
+   "text": {
+    "simple": "Shared by eight cells, so each cell owns one eighth of it.",
+    "formal": "Shared by eight cells, so each cell owns one eighth of it."
+   },
+   "layer": "atoms"
+  },
+  {
+   "id": "inner",
+   "part": "inner",
+   "label": "Center or face atom",
+   "alt": "Orange ball.",
+   "text": {
+    "simple": "A body-center atom belongs wholly to its cell. A face atom is shared by two cells, so counts one half.",
+    "formal": "A body-center atom belongs wholly to its cell. A face atom is shared by two cells, so counts one half."
+   },
+   "layer": "atoms"
+  },
+  {
+   "id": "chloride",
+   "part": "chloride",
+   "label": "Chloride ion",
+   "alt": "Green ball, larger.",
+   "text": {
+    "simple": "Cl⁻ ions form a face-centered cubic array.",
+    "formal": "Cl⁻ ions form a face-centered cubic array."
+   },
+   "layer": "atoms"
+  },
+  {
+   "id": "sodium",
+   "part": "sodium",
+   "label": "Sodium ion",
+   "alt": "Purple ball, smaller.",
+   "text": {
+    "simple": "Na⁺ ions fill every octahedral hole between the chlorides.",
+    "formal": "Na⁺ ions fill every octahedral hole between the chlorides."
+   },
+   "layer": "atoms"
+  },
+  {
+   "id": "cell",
+   "part": "cell",
+   "label": "Unit cell",
+   "alt": "Wire box.",
+   "text": {
+    "simple": "The smallest box that repeats to build the whole crystal.",
+    "formal": "The smallest box that repeats to build the whole crystal."
+   },
+   "layer": "cell"
+  },
+  {
+   "id": "neighbors",
+   "part": "neighbors",
+   "label": "Coordination",
+   "alt": "Red lines from one atom.",
+   "text": {
+    "simple": "The number of nearest neighbors is the coordination number.",
+    "formal": "The number of nearest neighbors is the coordination number."
+   },
+   "layer": "neighbors",
+   "measures": [
+    "coord"
+   ]
+  }
+ ],
+ "tutor": {
+  "focus": "Count shares, find which spheres touch, then get density from geometry.",
+  "misconceptions": [
+   "A corner atom counts as a whole atom.",
+   "Atoms touch along the edge in every cubic cell.",
+   "NaCl is simple cubic."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

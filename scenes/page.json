@@ -1,0 +1,40 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "page",
+ "model": {
+  "type": "none",
+  "alt": "This topic has no 3D model. Read the chapter beside the tutor."
+ },
+ "look": {
+  "backdrop": "#dfe0dc",
+  "tone": "light",
+  "accent": "#7a2e1d",
+  "exposure": 1,
+  "environment": 0.8,
+  "keyLight": 2
+ },
+ "params": [],
+ "layers": [],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "front": {
+   "azimuth": 0,
+   "elevation": 0,
+   "distance": 6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [],
+ "hotspots": [],
+ "tutor": {
+  "focus": "Build from the notes in this chapter.",
+  "misconceptions": [],
+  "starters": []
+ }
+}

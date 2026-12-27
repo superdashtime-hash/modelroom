@@ -1,0 +1,498 @@
+@g8 Colonial America | Thirteen colonies, many peoples, different lives.
+#
+^ I can compare the three regions.
+- **New England** (MA, CT, RI, NH): rocky soil; fishing, ships, trade; towns, Puritans. **Middle** (NY, PA, NJ, DE): grain, *breadbasket*, many faiths and peoples. **Southern** (VA, MD, NC, SC, GA): **plantations**: tobacco, rice, indigo; slavery.
+- Geography shaped work.
+- **Jamestown** 1607; **Plymouth** 1620; **Pennsylvania** 1681 by Quaker William Penn.
+> Which region sold wheat? => **Middle**
+~ plantation = a large farm growing one crop to sell
+~ cash crop = a crop grown to sell
+? Which region had rocky soil and shipbuilding? | New England | Middle | Southern | Western :: Fish, timber.
+? Pennsylvania was founded by | Quakers | Puritans | Spain | soldiers :: William Penn.
+! Why did plantations grow in the South? | Long season, fertile soil | Rocky soil | Many towns | Fishing :: Climate.
+! The *breadbasket* colonies were | Middle | Southern | New England | French :: Wheat.
+! The first lasting English settlement was | Jamestown | Plymouth | Boston | New York :: 1607.
+#
+^ I can describe colonial life and work.
+- About 90% **farmed**. **Apprentices** learned trades. **Indentured servants** worked 4–7 years for passage. Towns: Boston, Philadelphia, New York, Charleston.
+- **Women**: could not vote; wives' property went to husbands; ran homes, farms, some shops.
+- **Great Awakening** (1730s–40s): emotional religion; question authority. **Enlightenment**: reason. Schools for reading the Bible.
+> Works 5 years to pay for the voyage => **Indentured servant**
+~ apprentice = a young person learning a trade
+~ indentured servant = a person bound to work for years in return for passage
+? Most colonists worked as | farmers | sailors | lawyers | miners :: About 9 in 10.
+? An apprentice | learned a skill from a master | owned a shop | was a soldier | was a priest :: Trade.
+! Married women's property usually | passed to the husband | stayed theirs | went to the king | was sold :: Coverture.
+! The Great Awakening encouraged people to | question authority | obey bishops | leave farms | stop reading :: Personal faith.
+! How did servants differ from enslaved people? | Their service ended | They were paid well | They could vote | They were English lords :: Contract.
+#
+^ I can explain slavery in the colonies.
+- First Africans to Virginia: **1619**. By **1660s–1705**, **slave codes** made slavery **lifelong, inherited and based on race**.
+- **Middle Passage**: chained below deck; about 1 in 7 died. **Triangular trade**.
+- In **all 13** colonies; most in the South. Work: rice, tobacco, homes, docks.
+- **Resistance**: slowing work, escape, revolts (**Stono**, 1739), keeping music, faith and family.
+> Why race-based laws? => To **secure lifelong labor** and divide poor workers
+~ slave codes = laws that took all rights from enslaved people
+~ Middle Passage = the Atlantic crossing of enslaved Africans
+? The year Africans were first brought to Virginia: | 1619 | 1492 | 1776 | 1865 :: Point Comfort.
+? Slavery existed in | all 13 colonies | only the South | only Virginia | none by 1700 :: North too.
+! Slave codes made slavery | inherited through the mother | end after 7 years | illegal | voluntary :: Child's status.
+! The Stono Rebellion took place in | South Carolina | Massachusetts | New York | Georgia only :: 1739.
+! Keeping songs, stories and faith was a form of | resistance and survival | trade | law | surrender :: Culture.
+#
+^ I can describe colonial self-government.
+- **House of Burgesses** (VA, 1619), first elected assembly. **Mayflower Compact** (1620): agree to laws. **Town meetings**: New England. **Fundamental Orders of Connecticut** (1639).
+- Britain's **salutary neglect**: loose control → habit of self-rule. English roots: **Magna Carta** 1215, **Bill of Rights** 1689.
+- Voting: mostly white men with property.
+- **Mercantilism**: colonies exist to enrich Britain (Navigation Acts). **Zenger** trial 1735: free press.
+> Britain ignores its own trade laws. => **Salutary neglect**
+~ salutary neglect = Britain's loose control of the colonies
+~ mercantilism = the idea that colonies exist to make the home country rich
+? The first elected colonial assembly was | the House of Burgesses | Congress | the Supreme Court | Parliament :: Virginia, 1619.
+? The Mayflower Compact was | an agreement to form a government | a map | a trade law | a ship list :: 1620.
+! Most colonial voters were | white men with property | all adults | women | enslaved people :: Limited.
+! Salutary neglect led colonists to | expect to govern themselves | love taxes | leave | forget England at once :: Habit.
+! The Zenger case supported | freedom of the press | slavery | taxes | the king :: Truth is not libel.
+@g8 Revolution and new nation | From loyal subjects to independent states.
+#
+^ I can explain the causes.
+- **French and Indian War** (1754–63) left debt → **taxes**: Sugar, **Stamp** (1765), Townshend, Tea. **Proclamation of 1763**: no settling past the Appalachians.
+- *No taxation without **representation**.* **Boycotts**, Sons and Daughters of Liberty.
+- **Boston Massacre** 1770; **Tea Party** 1773; **Intolerable Acts** 1774; **First Continental Congress**.
+> Tea dumped → Britain closes the harbor => **Intolerable (Coercive) Acts**
+~ boycott = refuse to buy
+~ Parliament = Britain's lawmaking body
+? Why did Britain tax the colonies? | War debt | Greed for tea only | To free slaves | For schools :: 1763.
+? The Stamp Act taxed | printed paper | tea | sugar | land :: Newspapers, legal papers.
+! Order: | Stamp Act, Massacre, Tea Party, Intolerable Acts | Tea Party, Stamp Act, Massacre, Intolerable Acts | Massacre, Tea Party, Stamp Act, Intolerable Acts | Intolerable Acts, Tea Party, Massacre, Stamp Act :: 1765, 70, 73, 74.
+! Colonists objected mainly that they | had no vote in Parliament | paid the most tax in the world | hated tea | wanted a king :: Representation.
+! The Proclamation of 1763 angered | settlers wanting western land | merchants in London | France | Quakers only :: Line at the Appalachians.
+#
+^ I can analyze the Declaration.
+- **July 4, 1776**; mainly **Thomas Jefferson**. Paine's ***Common Sense*** had pushed independence.
+- Parts: **preamble/ideas**, **grievances** against King George III, **declaration**.
+- **Locke**: natural rights: *life, liberty and the pursuit of happiness*. Government by **consent of the governed**; right to alter or abolish.
+- Contradiction: slavery went on; women left out. **Abigail Adams**: *Remember the ladies.*
+> *Deriving their just powers from the consent of the governed* => **Popular sovereignty**
+~ grievance = a complaint of wrong
+~ natural rights = rights all people are born with
+? Natural rights came from | John Locke | George III | Napoleon | Cornwallis :: English thinker.
+? The longest section is | the list of grievances | the title | the signatures | a map :: Against the king.
+! If a government breaks its duty, people may | change or end it | pay more | leave always | pray only :: Right of revolution.
+! *Common Sense* was written by | Thomas Paine | Jefferson | Washington | Adams :: January 1776.
+! *All men are created equal* was contradicted by | slavery | taxes | trade | weather :: One fifth enslaved.
+#
+^ I can trace the war.
+- **Lexington and Concord**, April 1775. **Bunker Hill**. **Trenton**, Dec 1776. **Saratoga**, 1777: turning point → **France** joins. **Valley Forge**. **Yorktown**, 1781. **Treaty of Paris**, 1783: independence, land to the Mississippi.
+- Why won: home ground, French help, Washington's leadership, British supply lines.
+- **Loyalists** about 20%. Black soldiers on both sides; most Native nations backed Britain.
+> Why was Saratoga key? => **French alliance**
+~ turning point = an event that changes the direction
+~ loyalist = a colonist faithful to Britain
+? The last major battle was | Yorktown | Saratoga | Trenton | Lexington :: 1781.
+? Who helped trap Cornwallis? | The French navy | Spain's army | Russia | Hessians :: Blocked the sea.
+! The Treaty of Paris (1783) set the western border at | the Mississippi | the Pacific | the Appalachians | the Rockies :: Doubled the land.
+! Why did many enslaved people join Britain? | It promised freedom | It paid gold | It was near | They were forced by Washington :: Dunmore.
+! Washington's Trenton attack mattered since it | raised morale | ended the war | took Canada | won France :: After losses.
+#
+^ I can explain the Articles' problems.
+- **Articles of Confederation** (1781–89): one house, **one vote a state**, no president, no courts; **could not tax**, regulate trade, or raise an army; 9 of 13 to pass laws, **all 13** to amend.
+- Success: **Northwest Ordinance** 1787: way to become a state; no slavery there.
+- **Shays' Rebellion** (1786–87): indebted farmers; showed weakness.
+> Congress asks states for money; they refuse. => **No power to tax**
+~ confederation = a loose union of states
+~ ordinance = a law
+? Under the Articles, Congress could not | tax | make treaties | declare war | ask for money :: Fatal flaw.
+? Why so weak? | Fear of a strong central power like the king's | By mistake | Money was plenty | France asked :: Recent memory.
+!n How many of the 13 states had to agree to change the Articles? | 13 | states | 0 :: 9 + 4 = 13
+! Shays' Rebellion convinced many that | the nation needed a stronger government | taxes were low | Britain was back | farmers were rich :: Led to 1787.
+! The Northwest Ordinance | banned slavery in the territory | began slavery | ended the war | sold Texas :: And set rules for states.
+@g8 Constitution and government | The plan that still runs the country.
+#
+^ I can explain the compromises.
+- **Philadelphia, 1787**. **Virginia Plan** (by population) vs. **New Jersey Plan** (equal) → **Great Compromise**: House by population, Senate 2 each.
+- **Three-Fifths**: enslaved people counted as 3/5 for seats and taxes. **Slave trade** could not be banned until **1808**. **Electoral College**.
+- **Federalists** (Hamilton, Madison, Jay: *Federalist Papers*) vs. **Anti-Federalists** (wanted a bill of rights). **Ratified** 1788.
+> Large and small states both content? => **Great Compromise**
+~ compromise = each side gives up something
+~ ratify = approve officially
+? The Great Compromise created | two houses of Congress | the presidency | the courts | the army :: Bicameral.
+? Anti-Federalists feared | too strong a national government | too many states | France | low taxes :: Rights.
+!n A state had 50,000 free and 30,000 enslaved people. What was its count under the three-fifths rule? | 68000 |  | 0 :: 50000 + 30000 × 3 ÷ 5 = 68000
+! The Three-Fifths Compromise gave the South | more seats in the House | fewer slaves | equal rights | no votes :: Power.
+! *The Federalist Papers* argued | for ratifying the Constitution | for a king | against it | for France :: New York papers.
+#
+^ I can explain the three branches.
+- **Legislative** (Art. I): makes laws; House 435 (2 yrs), Senate 100 (6 yrs). **Executive** (II): carries out; president (4 yrs). **Judicial** (III): interprets; Supreme Court 9, for life.
+- **Bill → law**: committee → both houses → president signs; **veto** overridden by ⅔.
+- **Checks**: veto, override, impeach, approve judges and treaties, **judicial review**.
+- **Federalism**: delegated (war, money), **reserved** (schools), **concurrent** (taxes).
+> President names a justice; who approves? => **Senate**
+~ separation of powers = dividing jobs among branches
+~ federalism = sharing power between nation and states
+? Who can declare war? | Congress | President | Supreme Court | Governors :: Article I.
+? Running schools is a | reserved power | delegated power | concurrent power | denied power :: States.
+!n How many of 100 senators make the two-thirds to remove a president? | 67 | senators | 0 :: 66 + 1 = 67
+! Taxing is a | concurrent power | reserved power | denied power | judicial power :: Both levels.
+! The House alone can | impeach | try impeachments | approve treaties | appoint judges :: Senate tries.
+#
+^ I can explain the Bill of Rights.
+- First **10** amendments, **1791**. **1**: religion, speech, press, assembly, petition. **2** arms. **3** no soldiers in homes. **4** searches (warrant). **5** due process, silence, no double jeopardy. **6** speedy trial, lawyer. **7** civil jury. **8** no cruel punishment. **9** other rights. **10** states' powers.
+- Limits: no threats or false *fire!*
+- **Tinker v. Des Moines** (1969): students keep speech rights at school.
+> Police search a bag with no warrant or cause. => **4th**
+~ due process = fair steps the government must follow
+~ double jeopardy = being tried twice for the same crime
+? *I plead the Fifth* means | I will not testify against myself | I am guilty | I want a lawyer | I appeal :: Silence.
+? The right to a lawyer is in the | 6th | 1st | 4th | 10th :: Gideon v. Wainwright.
+! Powers not given to the nation go to the states or people: | 10th | 9th | 2nd | 5th :: Reserved.
+! A protest march is protected by the | 1st | 3rd | 7th | 8th :: Assembly.
+! Bail set absurdly high breaks the | 8th | 6th | 4th | 2nd :: No excessive bail.
+#
+^ I can explain how the Constitution changes.
+- **Propose**: ⅔ of both houses (or convention). **Ratify**: ¾ of states (**38**). **27** amendments.
+- **13** ends slavery (1865), **14** citizenship, equal protection (1868), **15** Black men vote (1870), **19** women vote (1920), **22** two terms, **24** no poll tax, **26** vote at 18 (1971).
+- Also changes by **court decisions**: *Marbury v. Madison* (1803) → judicial review. **Elastic clause**.
+> Women vote => **19th, 1920**
+~ amendment = a change to the Constitution
+~ judicial review = the courts' power to strike down laws
+?n How many of 50 states must ratify an amendment? | 38 | states | 0 :: 37 + 1 = 38
+? Which amendment ended slavery? | 13th | 14th | 15th | 19th :: 1865.
+! *Equal protection of the laws* is in the | 14th | 1st | 10th | 22nd :: 1868.
+! *Marbury v. Madison* gave courts | judicial review | more judges | the veto | taxes :: 1803.
+! Why make amending hard? | So only widely supported changes pass | To stop all change | By error | To help kings :: Stable yet flexible.
+@g8 Early republic | The first presidents set the pattern.
+#
+^ I can describe Washington's and Adams's terms.
+- **Washington** (1789–97): **precedents**: cabinet, *Mr. President*, two terms. **Hamilton's plan**: pay debts, national bank. **Whiskey Rebellion** 1794: laws enforced. **Farewell Address**: avoid parties and lasting foreign alliances.
+- **Parties**: **Federalists** (Hamilton: strong nation, industry, Britain) vs. **Democratic-Republicans** (Jefferson: states, farmers, France).
+- **Adams**: XYZ Affair; **Alien and Sedition Acts** 1798.
+> Favors a bank and factories => **Federalist**
+~ precedent = an example that later people follow
+~ cabinet = the president's advisers
+? Washington warned against | political parties | farming | banks | voting :: Farewell Address.
+? Jefferson's party favored | farmers and states' rights | a king | Britain | factories first :: Democratic-Republican.
+! The Whiskey Rebellion showed that | the new government could enforce its laws | whiskey was banned | farmers won | Britain returned :: Troops sent.
+! The Sedition Act made it a crime to | criticize the government falsely or harshly | vote | trade | move west :: Free speech issue.
+! Washington's two terms set a | precedent | law | treaty | tax :: Until FDR.
+#
+^ I can explain the Louisiana Purchase.
+- **1803**: Jefferson bought from **Napoleon** for **$15 million**: about 828,000 sq mi: **doubled** the country; got **New Orleans** and the Mississippi.
+- Napoleon needed money and had lost **Haiti**, where enslaved people won freedom (1804).
+- Jefferson, a strict reader, had doubts: the Constitution did not mention buying land.
+- **Lewis and Clark** 1804–06, with **Sacagawea**: maps, plants, Native nations.
+> $15,000,000 ÷ 530 million acres => about **3 cents** an acre
+~ strict construction = doing only what the Constitution plainly allows
+~ expedition = a journey with a purpose
+? The land was bought from | France | Spain | Britain | Mexico :: Napoleon.
+? Why was New Orleans vital? | Farm goods shipped down the Mississippi | Gold | It was a fort | It was the capital :: Port.
+! Which event helped convince Napoleon to sell? | The Haitian Revolution | The War of 1812 | Waterloo | The Tea Party :: Lost his Caribbean base.
+! Sacagawea was | a Shoshone woman who helped as interpreter | a general | a French queen | a map :: With a baby.
+! For Native nations the Purchase meant | others claimed their land without asking | full rights | peace | payment :: They were not consulted.
+#
+^ I can explain the War of 1812.
+- Causes: **impressment** (British seizing sailors), trade limits, British aid to Native resistance (**Tecumseh**), **War Hawks**.
+- Events: Washington, D.C. **burned** 1814; Fort McHenry → **"The Star-Spangled Banner"** (Key); **New Orleans** (Jackson, Jan 1815, after the treaty).
+- **Treaty of Ghent**: no land changed. Results: **nationalism**, more industry, Federalists fade, Native nations lose an ally.
+> British navy forces Americans to serve => **Impressment**
+~ impressment = forcing sailors to serve
+~ nationalism = pride in and loyalty to a nation
+? The national anthem's words came from | the attack on Fort McHenry | Yorktown | New Orleans | Trenton :: Baltimore, 1814.
+? Who tried to unite Native nations? | Tecumseh | Sequoyah | Osceola | Pontiac :: Shawnee leader.
+! Jackson's New Orleans victory came | after peace was signed | before the war | in 1812 | in Canada :: News was slow.
+! The war helped factories because | trade with Britain was cut off | Britain gave machines | taxes ended | farms burned :: Made goods at home.
+! Who lost most by the war? | Native nations | Britain | Federalists' foes | France :: No ally left.
+#
+^ I can explain the Monroe Doctrine and nationalism.
+- **Era of Good Feelings** (Monroe, 1817–25): one main party. **American System** (Clay): **tariff**, bank, roads and canals.
+- **Monroe Doctrine**, 1823: Europe, **no new colonies** in the Americas; US stays out of Europe.
+- Courts strengthened the nation: *McCulloch v. Maryland* (1819), *Gibbons v. Ogden* (1824).
+- **Missouri Compromise** 1820: Missouri slave, Maine free, line **36°30′**.
+> Slavery line west? => **36°30′**
+~ tariff = a tax on imports
+~ doctrine = a stated policy
+? The Monroe Doctrine warned | European powers | Mexico | the states | Native nations :: No more colonies.
+? The Missouri Compromise kept balance by adding | Maine as a free state | Texas | Ohio | Florida :: 12 and 12.
+! *McCulloch v. Maryland* said states cannot | tax a national bank | build roads | hold votes | own canals :: Federal supremacy.
+! Clay's tariff aimed to | protect US factories | help Britain | cut prices | free slaves :: Imports cost more.
+! Jefferson called the Missouri debate *a fire bell in the night* because | slavery could split the nation | of real fires | of war with France | of taxes :: Warning.
+@g8 Jackson and westward expansion | A bigger country, at a heavy cost to some.
+#
+^ I can explain Jacksonian democracy.
+- **Andrew Jackson** (1829–37): most **white men** could vote without property. **Spoils system**. *Corrupt Bargain* 1824.
+- **Nullification Crisis** (1832): South Carolina rejects a tariff; Jackson threatens force. **Bank War**: killed the national bank → **Panic of 1837**.
+- Used the **veto** often: *King Andrew*. Whigs opposed him.
+- Women, Black and Native people were left out.
+> Jobs for supporters => **Spoils system**
+~ nullification = the idea that a state may cancel a federal law
+~ spoils system = giving government jobs to supporters
+? Jacksonian democracy grew the vote for | white men without property | women | Black Americans | Native Americans :: Limited.
+? The Nullification Crisis was over | a tariff | slavery directly | gold | Texas :: South Carolina.
+! Enemies called him *King Andrew* because | he used great power | he was British | he wore a crown | he was rich :: Vetoes.
+! Ending the national bank helped cause | the Panic of 1837 | the gold rush | the Civil War at once | the War of 1812 :: Depression.
+! Nullification is linked to | states' rights | natural rights | women's rights | voting age :: State over nation.
+#
+^ I can explain the Trail of Tears.
+- **Indian Removal Act**, 1830. Cherokee had a written constitution, **Sequoyah's** alphabet, farms, a newspaper.
+- ***Worcester v. Georgia*** (1832): the Court sided with the Cherokee; Jackson would not enforce it.
+- **1838–39**: about 16,000 Cherokee forced to **Oklahoma**; around **4,000 died**. Also Choctaw, Creek, Chickasaw, **Seminole** (who fought).
+- Why: land for cotton and **gold** in Georgia.
+> Court says treaties protect them. Then? => The ruling was **ignored**
+~ removal = forcing people off their land
+~ sovereignty = the right to govern oneself
+? The Trail of Tears led to | Oklahoma | Florida | Oregon | Canada :: Indian Territory.
+? *Worcester v. Georgia* ruled that | Georgia's laws had no force on Cherokee land | removal was fine | Cherokee were not people | gold was Georgia's :: Sovereignty.
+!n About what percent of 16,000 is 4,000? | 25 | % | 0 :: 4000 ÷ 16000 × 100 = 25
+! Which people fought long wars in Florida? | Seminole | Cherokee | Lakota | Pueblo :: Osceola.
+! Which claim used to excuse removal was false? | That the Cherokee were not settled farmers | That settlers wanted land | That gold was found | That cotton paid :: They had farms and towns.
+#
+^ I can explain Manifest Destiny.
+- **Manifest Destiny** (1845): belief the US was meant to stretch to the Pacific.
+- **Trails**: Oregon (2,000 miles), Santa Fe, **Mormon** (Utah, 1847). Dangers: **cholera**, accidents.
+- **Gold Rush** 1848–49: *forty-niners*; San Francisco boomed; Chinese miners; California Native people nearly destroyed.
+- **Homestead Act** 1862.
+> Artist shows a glowing woman moving west as Native people flee. => **Propaganda** for Manifest Destiny
+~ Manifest Destiny = the belief that the US was meant to expand to the Pacific
+~ forty-niner = a person who came for gold in 1849
+? The Mormons moved west to | escape persecution | find gold | trade fur | fight Mexico :: Utah.
+? The deadliest danger on the trails was | disease | attacks | bears | snow only :: Cholera.
+! Who often got rich in the Gold Rush? | Merchants selling supplies | Most miners | Farmers in Ohio | Soldiers :: Levi Strauss.
+! Manifest Destiny ignored | Native nations and Mexico | rivers | railroads | gold :: People already there.
+!n A wagon goes 15 miles a day. About how many days for 2,000 miles? | 133 | days | 1 :: 2000 ÷ 15 = 133.33
+#
+^ I can explain Texas and the war with Mexico.
+- Texas: US settlers in Mexico; conflict over slavery and laws → **Alamo** (1836) → **San Jacinto** → independent → **annexed** 1845.
+- **Mexican–American War** 1846–48: border (Rio Grande or Nueces). **Treaty of Guadalupe Hidalgo**: **Mexican Cession**: CA, NV, UT, AZ, parts of NM, CO, WY; $15 million.
+- **Gadsden Purchase** 1853. **Oregon** split at **49°** with Britain, 1846.
+- New land → **should slavery spread?** (Wilmot Proviso.)
+> Mexico lost about => **half** its land (counting Texas)
+~ annex = add land to a country
+~ cession = land given up by treaty
+? The treaty that ended the war: | Guadalupe Hidalgo | Ghent | Paris | Versailles :: 1848.
+? The war began over | the Texas border | gold | tea | Oregon :: Rio Grande.
+! Mexico had banned ___, which angered Texas settlers. | slavery | cotton | farming | horses :: 1829.
+! Oregon's border with Canada was settled by | treaty with Britain | war | purchase from Russia | a vote :: 49th parallel.
+! The new lands raised the question of | slavery's spread | tea taxes | the bank | kings :: Toward the Civil War.
+@g8 Industry and reform | Machines change the North; reformers push for change.
+#
+^ I can explain factories and cotton.
+- **Samuel Slater**: first US textile mill, 1790. **Lowell mills**: young women, long days. **Interchangeable parts** (Whitney).
+- **Cotton gin**, 1793 (Whitney): cleaned cotton 50 times faster → cotton boomed → **slavery grew** from about 700,000 (1790) to **4 million** (1860).
+- North: industry, cities, immigrants. South: **King Cotton**.
+> Why did a labor-saving machine grow slavery? => More cotton could be **sold**, so planters wanted more fields and hands
+~ textile = cloth
+~ interchangeable parts = identical parts that fit any copy
+? The cotton gin removed | seeds | leaves | dye | salt :: From fiber.
+? Workers at Lowell were mostly | young women from farms | enslaved men | soldiers | children under 5 :: Mill girls.
+! Interchangeable parts made goods | faster to make and repair | unique | heavier | handmade :: Mass production.
+!n Enslaved people rose from 0.7 to 4 million. About how many times is that? | 5.7 | times | 0.1 :: 4 ÷ 0.7 = 5.714
+! Northern mills depended on | Southern cotton | Canadian wool only | silk | tea :: Tied to slavery.
+#
+^ I can explain canals and railroads.
+- **Erie Canal**, 1825: Albany to Buffalo, 363 miles; cut freight cost by about **90%**; made **New York City** the top port.
+- **Steamboat** (Fulton, 1807): upstream. **Railroads**: 30,000 miles by 1860, mostly **North**. **Telegraph** (Morse, 1844).
+- **National Road**. Farmers reached markets: **market revolution**.
+> $100 a ton → about $10 => **90%** cheaper
+~ canal = a human-made waterway
+~ telegraph = a device that sent coded messages by wire
+? The Erie Canal joined the Hudson River to | Lake Erie | the Pacific | the Mississippi | Boston :: Great Lakes.
+? Steamboats mattered because they went | upstream | on land | faster than trains | without fuel :: Against the current.
+! More railroads in the North would later | help it in the Civil War | hurt farms | end slavery alone | start tariffs :: Moving troops.
+! The market revolution means people | made goods to sell, not just use | shopped at malls | stopped trading | moved to Europe :: Buying and selling.
+! Morse's telegraph changed | the speed of news | farming | sewing | canals :: Minutes, not days.
+#
+^ I can describe the abolition movement.
+- **Abolition**: end slavery. **William Lloyd Garrison** (*The Liberator*), **Frederick Douglass** (speaker, *North Star*), **Sojourner Truth**, the **Grimké sisters**, **Harriet Beecher Stowe** (*Uncle Tom's Cabin*, 1852).
+- **Harriet Tubman**, **Underground Railroad**: about 70 people in 13 trips.
+- **Nat Turner's** revolt, 1831 → harsher laws.
+- Many Northerners were hostile too.
+> Escaped slavery, wrote his life story, advised Lincoln => **Frederick Douglass**
+~ abolitionist = a person working to end slavery
+~ Underground Railroad = a secret network helping people escape
+? Who wrote *Uncle Tom's Cabin*? | Harriet Beecher Stowe | Harriet Tubman | Sojourner Truth | Abigail Adams :: 1852.
+? The *North Star* was | Douglass's newspaper | a ship | a railroad | a school :: Follow it to freedom.
+! Learning to read was often banned for enslaved people because | owners feared revolt and escape | paper cost much | schools were full | of the church :: Knowledge.
+! After Nat Turner's revolt, Southern states | passed stricter laws | ended slavery | freed him | did nothing :: Fear.
+! Garrison wanted slavery ended | at once | in 100 years | only in the North | by war with France :: Immediate.
+#
+^ I can describe women's rights and other reforms.
+- **Second Great Awakening** inspired reform. **Seneca Falls**, 1848: **Elizabeth Cady Stanton**, **Lucretia Mott**; *Declaration of Sentiments*: *all men **and women** are created equal*.
+- **Susan B. Anthony**; **Sojourner Truth**, *Ain't I a Woman?*
+- **Horace Mann**: public schools. **Dorothea Dix**: mentally ill people. **Temperance**: alcohol. **Labor**: 10-hour day.
+> Modeled on the 1776 Declaration => **Declaration of Sentiments**
+~ suffrage = the right to vote
+~ temperance = the movement against alcohol
+? Seneca Falls was about | women's rights | canals | gold | prisons :: 1848.
+? Horace Mann worked for | public schools | prisons | railroads | abolition of tea :: Education.
+! Who improved care for people with mental illness? | Dorothea Dix | Clara Barton | Susan B. Anthony | Harriet Tubman :: Asylums.
+!n Seneca Falls was in 1848; women's national vote came in 1920. How many years later? | 72 | years | 0 :: 1920 − 1848 = 72
+! Many reformers were moved by | religious revival | gold | war | kings :: Second Great Awakening.
+@g8 Civil War | The nation breaks over slavery and is remade.
+#
+^ I can trace the road to war.
+- **Compromise of 1850** (California free; harsh **Fugitive Slave Act**). **Kansas–Nebraska Act** 1854 (**popular sovereignty**) → **Bleeding Kansas** → **Republican Party**. ***Dred Scott*** 1857: Black people not citizens; Congress cannot ban slavery in territories. **John Brown**, Harpers Ferry 1859.
+- **Lincoln** elected 1860 → **secession**: South Carolina first; 11 states: **Confederacy**, Jefferson Davis.
+- Secession papers name **slavery** as the cause.
+> Settlers vote on slavery => **Popular sovereignty**
+~ secede = leave a union
+~ popular sovereignty = letting settlers decide on slavery
+? *Dred Scott* ruled that Black people | were not citizens | could vote | were free in the North | could be judges :: 1857.
+? The first state to secede was | South Carolina | Virginia | Texas | Georgia :: December 1860.
+! Lincoln in 1860 promised to | stop slavery's spread | end slavery at once | leave the Union | buy Cuba :: Not the territories.
+! The Fugitive Slave Act angered Northerners because | they had to help return people | it raised taxes | it freed slaves | it banned cotton :: Forced part.
+! Southern secession documents mainly defended | slavery | tariffs | railroads | the bank :: Their own words.
+#
+^ I can compare the sides and key battles.
+- **North**: 22 million people, factories, railroads, navy. **South**: 9 million (3.5–4 million enslaved); home ground, strong generals (Lee).
+- **Anaconda Plan**: blockade, take the Mississippi, take Richmond.
+- **Fort Sumter** 1861; **Antietam** 1862; **Gettysburg** and **Vicksburg**, July 1863: **turning points**; **Sherman's March** 1864; **Appomattox**, April 9, 1865 (Lee to **Grant**).
+- About **620,000–750,000** died; disease killed most.
+> Split the Confederacy in two => **Vicksburg**
+~ blockade = closing ports with ships
+~ Confederacy = the 11 states that seceded
+? The war began at | Fort Sumter | Gettysburg | Bull Run | Antietam :: April 1861.
+? Which was a Northern advantage? | More factories and railroads | Home ground | Lee | Cotton :: Industry.
+! Vicksburg gave the Union | control of the Mississippi | Richmond | Texas gold | Florida :: Grant.
+! Gettysburg stopped | Lee's invasion of the North | Sherman | the blockade | the draft :: Pennsylvania.
+! The deadliest cause for soldiers was | disease | bullets | swords | cold only :: Camps.
+#
+^ I can explain the Emancipation Proclamation.
+- **Jan 1, 1863**: freed enslaved people in **rebel** areas; not border states. Made the war about **ending slavery**; kept Britain out; allowed Black soldiers.
+- About **180,000** Black soldiers: **54th Massachusetts**, Fort Wagner. Fought for **equal pay**.
+- **Gettysburg Address**: *new birth of freedom*; *government of the people*.
+- **13th Amendment**, Dec 1865: ended slavery **everywhere**. **Juneteenth**: June 19, 1865.
+> Did it free people in Maryland? => **No**: a border state in the Union
+~ emancipation = being set free
+~ border state = a slave state that stayed in the Union
+? The Proclamation applied to | states in rebellion | all states | border states | the North :: War measure.
+? What ended slavery in the whole nation? | 13th Amendment | The Proclamation | Gettysburg Address | Dred Scott :: 1865.
+! Why did it keep Britain from helping the South? | Britain opposed slavery | Britain was at war | Cotton ended | France said no :: Public opinion.
+! The 54th Massachusetts is known for | the attack on Fort Wagner | burning Atlanta | Appomattox | building rails :: Bravery.
+! Lincoln's phrase *new birth of freedom* means | the nation renewed without slavery | a new king | more land | a new city :: Equality.
+#
+^ I can describe life during the war.
+- **Women**: nurses (**Clara Barton**, Dorothea Dix), farms, factories, spies. **Draft**; New York riots 1863; the rich could pay $300 to avoid it.
+- South: blockade, **inflation**, **bread riots**. North: industry grew.
+- **Photography** (Brady) brought war home. New: rifles, ironclads, trenches.
+- **Lincoln** shot April 14, 1865.
+- Many enslaved people **freed themselves** by fleeing to Union lines.
+> Flour cost $6 → $300 in Richmond => **Inflation**
+~ inflation = rising prices
+~ draft = a law forcing people to serve
+? Clara Barton later founded | the American Red Cross | a bank | a newspaper | a railroad :: Nurse.
+? Why were there bread riots? | Food was scarce and costly | Too much bread | Bad ovens | A holiday :: Blockade and inflation.
+! Mathew Brady's photos | showed the public the reality of war | were paintings | were ads | hid the war :: Antietam.
+! *A rich man's war, a poor man's fight* referred to | paying to avoid the draft | high pay | gold | farms :: $300.
+! The *Monitor* and *Merrimack* were | ironclad ships | trains | generals | forts :: 1862.
+@g8 Reconstruction | A brief, bold try at equality.
+#
+^ I can compare plans for the South.
+- **Lincoln**: 10% oath, *with malice toward none*. **Johnson**: easy terms; let old leaders back. **Radical Republicans** (Stevens, Sumner): protect freed people; troops; new state constitutions (1867).
+- **Johnson impeached** 1868; kept office by **1 vote**.
+- **Freedmen's Bureau**: schools, food, work contracts. *40 acres and a mule* was taken back.
+> Troops and voting rights required => **Radical Reconstruction**
+~ Reconstruction = rebuilding the South and the nation, 1865–77
+~ Freedmen's Bureau = an agency that helped freed people
+? The Freedmen's Bureau's greatest success was | schools | land for all | railroads | banks :: Over 1,000.
+? Johnson was impeached by | the House | the Senate | the Court | voters :: Then saved in the Senate.
+! Lincoln's plan required an oath from | 10 percent of voters | 50 percent | all | none :: Lenient.
+! Radical Republicans wanted | full rights for freed people | slavery back | no change | to sell the South :: Congress.
+! *40 acres and a mule* | was promised, then reversed by Johnson | was given to all | was a law of 1800 | was a farm :: Land returned.
+#
+^ I can explain three amendments.
+- **13** (1865): no slavery, *except as punishment for a crime*. **14** (1868): **citizenship** by birth; due process; **equal protection**. **15** (1870): vote not denied by **race**.
+- Women were left out → split among reformers.
+- Used later: *Brown v. Board* rested on the 14th.
+- Memory: **free, citizens, vote**.
+> Overturned *Dred Scott* => **14th**
+~ equal protection = laws must treat people equally
+~ citizen = a legal member of a nation
+? The 15th Amendment is about | voting | slavery | speech | taxes :: Race.
+? Who was still left without the vote after 1870? | Women | White men | Black men | Soldiers :: Until 1920.
+! Born in the US means citizen, by the | 14th | 13th | 15th | 10th :: Birthright.
+! The exception in the 13th allowed | forced labor of prisoners | slavery in Texas | child kings | taxes :: Convict leasing.
+! Order: free, citizens, vote = | 13, 14, 15 | 15, 14, 13 | 14, 13, 15 | 13, 15, 14 :: 1865, 68, 70.
+#
+^ I can describe Black political life.
+- About **2,000** Black men held office: **Hiram Revels** and **Blanche Bruce** (Senate), 14 in the House, **Robert Smalls**.
+- Built **churches, schools, colleges** (Howard, Fisk), reunited families, legal marriages.
+- **Sharecropping**: farm another's land for a share; debt kept people poor.
+- *Carpetbaggers* (Northerners), *scalawags* (Southern Republicans): insults.
+> Owes the store more than the crop pays => **Debt cycle**
+~ sharecropper = a farmer who pays rent with part of the crop
+~ literacy = being able to read and write
+? The first Black US senator was | Hiram Revels | Frederick Douglass | Robert Smalls | Booker T. Washington :: Mississippi, 1870.
+? Sharecropping kept many people | in debt | rich | in school | in the North :: Little choice.
+! A first act of many freed people was to | search for family | move to Europe | join the army | buy banks :: Torn apart by sale.
+!n A sharecropper grows 40 bales and gives half. The debt takes 15 more. How many bales are left? | 5 | bales | 0 :: 40 ÷ 2 − 15 = 5
+! Howard and Fisk are | colleges founded for Black students | battles | senators | laws :: 1860s.
+#
+^ I can explain how Reconstruction ended.
+- **Black Codes** (1865–66), **Ku Klux Klan** terror, tired North, **Panic of 1873**.
+- **Compromise of 1877**: Hayes becomes president; troops leave.
+- **Jim Crow** laws: segregation; **poll tax, literacy test, grandfather clause**. ***Plessy v. Ferguson*** 1896: *separate but equal*.
+- **Ida B. Wells** exposed lynching. **Great Migration** later.
+> Grandfather could vote before 1867 → you can => **Excludes Black voters**
+~ segregation = separation by race
+~ Jim Crow = laws enforcing segregation
+? Reconstruction ended with | the Compromise of 1877 | the 15th Amendment | Gettysburg | Brown v. Board :: Troops withdrawn.
+? *Plessy v. Ferguson* allowed | separate but equal | full equality | Black senators | slavery :: Until 1954.
+! Poll taxes kept from voting | poor people, mostly Black | rich men | veterans | mayors :: Pay to vote.
+! Ida B. Wells was | a journalist against lynching | a senator | a nurse | a judge :: Facts and names.
+! Was Reconstruction a failure? Best answer: | Mixed: rights won in law, then blocked | A full success | It changed nothing | It never took place :: Amendments remained.
+@g8 Industrial age and immigration | Steel, steam, cities and newcomers, 1870–1914.
+#
+^ I can explain inventions and big business.
+- **Edison** (light bulb 1879), **Bell** (telephone 1876), **Tesla/Westinghouse** (AC), **Bessemer** steel → skyscrapers, rails.
+- **Carnegie** (steel), **Rockefeller** (Standard Oil), **Morgan** (banks), **Vanderbilt** (rails). **Monopoly**, **trust**. **Vertical** (own every step) vs. **horizontal** (buy rivals).
+- *Captains of industry* or *robber barons*? **Sherman Antitrust Act** 1890. **Gilded Age**.
+> Carnegie owns mines, ships and mills => **Vertical integration**
+~ monopoly = one company controlling a market
+~ Gilded Age = the late 1800s: gold on the surface, trouble beneath
+? Rockefeller bought up rival refineries. | Horizontal integration | Vertical | Barter | Union :: Same level.
+? A monopoly can | raise prices | not exist | only sell steel | help rivals :: No competition.
+! *Gilded* suggests | a thin gold cover over problems | solid gold | farming | peace :: Mark Twain.
+! The Sherman Act aimed to | limit monopolies | free slaves | raise tariffs | build canals :: 1890.
+! The Bessemer process made | cheap steel | light bulbs | oil | phones :: Strong and fast.
+#
+^ I can explain the closing of the West.
+- **Transcontinental railroad** 1869. **Buffalo**: 30 million+ → about 1,000. **Reservations**; **Little Bighorn** 1876 (Sitting Bull, Crazy Horse); **Wounded Knee** 1890: about 250–300 Lakota killed.
+- **Dawes Act** 1887: split tribal land; millions of acres lost. **Boarding schools**: *kill the Indian, save the man*.
+- **Homesteaders**, **Exodusters** (Black settlers in Kansas), cowboys (many Mexican and Black). **Populists**.
+> Tribal land cut into family plots => **Dawes Act**
+~ reservation = land set aside for a Native nation
+~ assimilation = being made to take on another culture
+? Killing the buffalo harmed Plains nations because | it was their food, shelter and trade | they feared them | of fences | of trains :: Way of life.
+? Who won at Little Bighorn? | Lakota and allies | Custer | Settlers | No one :: 1876.
+! The aim of boarding schools was | to erase Native culture | to teach Lakota | sports | farming only :: Forced assimilation.
+! Exodusters were | Black Americans moving to Kansas | miners | railroad owners | soldiers :: 1879.
+! Wounded Knee is seen as | a massacre that ended the Plains wars | a treaty | a gold strike | a victory for the Lakota :: 1890.
+#
+^ I can describe immigration.
+- **Old**: northern/western Europe (Irish, German). **New** (1880s on): southern/eastern Europe (Italian, Jewish, Polish). About **20+ million** 1880–1920.
+- **Ellis Island** (NY), **Angel Island** (SF; Asians held longer).
+- **Push**: hunger, pogroms, poverty. **Pull**: jobs, freedom.
+- **Chinese Exclusion Act** 1882: first ban by nationality. **Nativism**. **Enclaves**: Little Italy, Chinatown.
+> Jews fleeing attacks in Russia => **Push factor**
+~ nativism = favoring people born in the country over immigrants
+~ push factor = a reason to leave
+? The 1882 law banned most | Chinese workers | Italians | Irish | Germans :: Until 1943.
+? *Plenty of factory jobs* is a | pull factor | push factor | nativism | quota :: Draws people.
+! Angel Island was in | San Francisco Bay | New York | Boston | Texas :: West Coast.
+! Ethnic neighborhoods helped newcomers with | language, food and jobs | votes for king | gold | farms :: Support.
+! *New* immigrants mostly came from | southern and eastern Europe | Canada | Ireland | Britain :: After 1880.
+#
+^ I can describe cities and workers.
+- **Tenements**: crowded, dark; **Jacob Riis**, *How the Other Half Lives*. **Settlement houses**: **Jane Addams**, Hull House. **Political machines**: Boss Tweed.
+- Work: 10–12 hours, 6 days, unsafe; **child labor**. **Triangle fire** 1911: 146 died.
+- **Unions**: Knights of Labor, **AFL** (Gompers); **strikes**: Haymarket, Homestead, Pullman. **Collective bargaining**.
+- **Progressives** next: food laws, labor laws.
+> Doors locked, 146 dead => **Triangle Shirtwaist Fire** → safety laws
+~ tenement = a crowded, poor apartment building
+~ labor union = workers joined to improve pay and conditions
+~ strike = stopping work to win demands
+? Jane Addams founded | Hull House | Ellis Island | the AFL | a bank :: Chicago.
+? Collective bargaining means | workers negotiate as a group | selling in bulk | a boycott | a tax :: Union.
+! Jacob Riis used ___ to show poverty. | photographs | songs | laws | plays :: Flash photos.
+! Political machines gave help in exchange for | votes | gold | labor | silence only :: Tammany Hall.
+!n A child works 11 hours a day, 6 days a week. How many hours is that? | 66 | h | 0 :: 11 × 6 = 66

@@ -1,0 +1,409 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "add-subtract-20",
+ "title": "Adding and taking away to 20",
+ "subject": "Math",
+ "grade": "elementary",
+ "level": "grade-1",
+ "scene": "counters",
+ "summary": "Join groups, take some away, and learn quick ways to get the answer.",
+ "standards": [
+  "CCSS 1.OA.A.1",
+  "CCSS 1.OA.C.6"
+ ],
+ "chapters": [
+  {
+   "id": "adding",
+   "title": "Adding",
+   "goal": "I can add by putting two groups together.",
+   "activity": {
+    "text": "Orange cubes are the first group. Blue cubes are the second. Slide the numbers and watch the answer change.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "a": 3,
+      "b": 2,
+      "view": 0
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make 6 + 4.",
+     "goal": {
+      "all": [
+       {
+        "param": "a",
+        "op": "==",
+        "value": 6.0
+       },
+       {
+        "param": "b",
+        "op": "==",
+        "value": 4.0
+       }
+      ]
+     },
+     "watch": "equation",
+     "hold": 0.6,
+     "hints": [
+      "The first number is orange.",
+      "Slide the second number to 4."
+     ],
+     "success": "6 and 4 make 10. One full row!"
+    }
+   },
+   "notes": [
+    "**Adding** means putting groups together to find how many in all.",
+    "The sign **+** means add. The sign **=** means \"is the same as\".",
+    "Start at the bigger number and count on. For 8 + 3 say 8, then 9, 10, 11.",
+    "You can swap the numbers. 3 + 8 is the same as 8 + 3."
+   ],
+   "example": {
+    "q": "What is 7 + 5?",
+    "a": "Start at 7. Count on 5 more: 8, 9, 10, 11, 12. So 7 + 5 = **12**."
+   },
+   "words": [
+    [
+     "add",
+     "put groups together"
+    ],
+    [
+     "equals",
+     "is the same as"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 6 + 3?",
+     "number": 9.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "6 + 3 = 9"
+    },
+    {
+     "q": "Which is the same as 4 + 9?",
+     "options": [
+      "9 + 4",
+      "9 − 4",
+      "4 + 4",
+      "9 + 9"
+     ],
+     "why": "You can add in any order."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 8 + 5?",
+     "number": 13.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "8 + 5 = 13"
+    },
+    {
+     "q": "There are 9 birds. 6 more come. How many birds now?",
+     "number": 15.0,
+     "unit": "birds",
+     "tolerance": 0.0,
+     "why": "9 + 6 = 15"
+    },
+    {
+     "q": "What does the sign = mean?",
+     "options": [
+      "Is the same as",
+      "Take away",
+      "Add more",
+      "Is bigger"
+     ],
+     "why": "Both sides of = have the same value."
+    }
+   ]
+  },
+  {
+   "id": "making-ten",
+   "title": "Making ten",
+   "goal": "I can make a ten to add faster.",
+   "activity": {
+    "text": "The first row holds ten cubes. See how some blue cubes fill the row, and the rest start a new row.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "a": 8,
+      "b": 4,
+      "view": 0
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Fill exactly one row of ten with 7 orange cubes.",
+     "goal": {
+      "all": [
+       {
+        "param": "a",
+        "op": "==",
+        "value": 7.0
+       },
+       {
+        "param": "b",
+        "op": "==",
+        "value": 3.0
+       }
+      ]
+     },
+     "watch": "equation",
+     "hold": 0.6,
+     "hints": [
+      "How many empty places after 7?",
+      "7 and what make 10?"
+     ],
+     "success": "7 + 3 = 10."
+    }
+   },
+   "notes": [
+    "Pairs that make 10: 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5.",
+    "To add 8 + 5, take 2 from the 5 to make 10. Then add the 3 that is left. 10 + 3 = 13.",
+    "**Doubles** help too: 6 + 6 = 12, so 6 + 7 is one more, 13."
+   ],
+   "example": {
+    "q": "What is 9 + 6?",
+    "a": "9 needs 1 to make 10. Take 1 from 6 and 5 is left. 10 + 5 = **15**."
+   },
+   "words": [
+    [
+     "double",
+     "a number added to itself"
+    ],
+    [
+     "make ten",
+     "fill up to 10 first, then add the rest"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "4 and what number make 10?",
+     "number": 6.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "10 − 4 = 6"
+    },
+    {
+     "q": "What is 9 + 4?",
+     "number": 13.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "9 + 4 = 13"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 8 + 7?",
+     "number": 15.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "8 + 7 = 15"
+    },
+    {
+     "q": "7 + 7 = 14. What is 7 + 8?",
+     "number": 15.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "14 + 1 = 15"
+    },
+    {
+     "q": "Which pair makes 10?",
+     "options": [
+      "2 and 8",
+      "3 and 6",
+      "5 and 4",
+      "7 and 2"
+     ],
+     "why": "2 + 8 = 10."
+    }
+   ]
+  },
+  {
+   "id": "taking-away",
+   "title": "Taking away",
+   "goal": "I can subtract by taking away.",
+   "activity": {
+    "text": "Now the second number takes cubes away. The pale cubes are gone.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "a": 9,
+      "b": 3,
+      "view": 1
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Start with 12 and take away 5.",
+     "goal": {
+      "all": [
+       {
+        "param": "a",
+        "op": "==",
+        "value": 12.0
+       },
+       {
+        "param": "b",
+        "op": "==",
+        "value": 5.0
+       }
+      ]
+     },
+     "watch": "equation",
+     "hold": 0.6,
+     "hints": [
+      "Set the first number to 12.",
+      "Set the second number to 5."
+     ],
+     "success": "12 take away 5 leaves 7."
+    }
+   },
+   "notes": [
+    "**Subtracting** means taking some away, or finding the difference.",
+    "The sign **−** means take away.",
+    "Count back for small numbers. For 11 − 2 say 11, then 10, 9.",
+    "Go back to ten first: 13 − 5 is 13 − 3 = 10, then 10 − 2 = 8."
+   ],
+   "example": {
+    "q": "What is 14 − 6?",
+    "a": "Take 4 to get to 10. Take 2 more. 10 − 2 = **8**."
+   },
+   "words": [
+    [
+     "subtract",
+     "take away"
+    ],
+    [
+     "difference",
+     "how much bigger one number is than another"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 10 − 7?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "10 − 7 = 3"
+    },
+    {
+     "q": "What is 12 − 4?",
+     "number": 8.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "12 − 4 = 8"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is 15 − 8?",
+     "number": 7.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "15 − 8 = 7"
+    },
+    {
+     "q": "You have 11 grapes and eat 3. How many are left?",
+     "number": 8.0,
+     "unit": "grapes",
+     "tolerance": 0.0,
+     "why": "11 − 3 = 8"
+    },
+    {
+     "q": "Which sign means take away?",
+     "options": [
+      "−",
+      "+",
+      "=",
+      ">"
+     ],
+     "why": "The minus sign means take away."
+    }
+   ]
+  },
+  {
+   "id": "fact-families",
+   "title": "Fact families",
+   "goal": "I can use adding to check taking away.",
+   "activity": {
+    "text": "Make 8 + 3. Then change the view to Take away and make 11 − 3. You are back at 8.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "a": 8,
+      "b": 3,
+      "view": 0
+     }
+    }
+   },
+   "notes": [
+    "Three numbers can make a **fact family**: 3 + 8 = 11, 8 + 3 = 11, 11 − 3 = 8, 11 − 8 = 3.",
+    "Subtraction undoes addition.",
+    "To find a missing number, ask what is needed. 5 + ? = 9 is the same as 9 − 5.",
+    "\"How many more\" means subtract."
+   ],
+   "example": {
+    "q": "6 + ? = 13. What number is missing?",
+    "a": "Think 13 − 6 = **7**. Check: 6 + 7 = 13."
+   },
+   "words": [
+    [
+     "fact family",
+     "adding and taking-away facts that use the same three numbers"
+    ],
+    [
+     "missing number",
+     "the part you need to find"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "8 + ? = 12. What is missing?",
+     "number": 4.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "12 − 8 = 4"
+    },
+    {
+     "q": "Which fact belongs with 4, 5 and 9?",
+     "options": [
+      "9 − 5 = 4",
+      "9 + 4 = 13",
+      "5 − 4 = 1",
+      "9 + 5 = 14"
+     ],
+     "why": "It uses only 4, 5 and 9."
+    }
+   ],
+   "test": [
+    {
+     "q": "? + 6 = 14. What is missing?",
+     "number": 8.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "14 − 6 = 8"
+    },
+    {
+     "q": "Ana has 12 shells. Ben has 9. How many more does Ana have?",
+     "number": 3.0,
+     "unit": "shells",
+     "tolerance": 0.0,
+     "why": "12 − 9 = 3"
+    },
+    {
+     "q": "How can you check 13 − 4 = 9?",
+     "options": [
+      "Add 9 + 4",
+      "Add 13 + 4",
+      "Take 9 from 4",
+      "Add 13 + 9"
+     ],
+     "why": "Adding back should give 13."
+    }
+   ]
+  }
+ ]
+}

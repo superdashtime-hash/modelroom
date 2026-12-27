@@ -1,1 +1,21 @@
-# modelroom
+# Modelroom
+
+A study app for Grades 1 to 12, AP courses and university years 1 to 4+.
+
+- **All 1,001 topics are written in full**: 4,218 chapters and 21,096 questions. `python3 tools/build.py` prints the current counts and any gaps.
+- **AP follows College Board's published outlines** for 2026-27. This project is not connected with College Board. Exam formats change, so check them each year.
+- **A topic added to the map but not yet written** still opens: Claude writes each chapter on demand, then answers its questions again without the key and drops any where the two disagree. This needs the page to run inside Claude, or your own `ask()` in `js/learn/writer.js`.
+
+Every chapter goes **Try it** (when there is a 3D model), **Learn**, **Practice**. A study sheet and a final test (three questions a chapter) close each topic. 90% counts as mastered.
+
+    npm start      # http://localhost:5173
+    npm install && npm test
+
+- `content/map/` every topic by level and subject; `content/*.txt` topics with 3D activities → `topics/*.json`; `content/full/` all others → `topics/pack/*.json`, one file per subject (see `content/README.md`)
+- `tools/build.py` compiles the text files; `tools/enrich.py` adds fuller notes to a file in `content/full/`
+- `tools/scenes.py` → `scenes/*.json`, reusable model scenes; `js/models/` draws them
+- `js/learn/catalog.js` map, search and saved chapters; `js/learn/writer.js` on-demand chapters
+- `js/learn/quiz.js` test building and marking; `js/ui/rail.js` the learning path
+- `schema/` JSON Schemas for scenes and topics; `docs/ARCHITECTURE.md` how it fits together
+
+Numeric answers are recalculated in `test/answers.test.mjs`. Written content has not been reviewed by a teacher: have one check it, and compare it with your own syllabus, before relying on it in class.

@@ -1,0 +1,653 @@
+@ap AP Music Theory > Unit 1, Pitch, major scales and rhythm | Read the staff, count the beat and build major keys.
+#
+^ I can read pitches and accidentals.
+- **Treble clef** lines E G B D F, spaces F A C E. **Bass clef** lines G B D F A, spaces A C E G. **Middle C** sits on the ledger line between them.
+- **Half step**: nearest key on a piano; **whole step** = 2 half steps. Natural half steps: **E–F** and **B–C**.
+- **Sharp** raises a half step, **flat** lowers it, **natural** cancels. **Enharmonic**: same sound, two names (F♯ = G♭).
+- An accidental lasts until the end of its measure and only in that octave. Spelling matters in theory: the same key on the piano may be right as F♯ and wrong as G♭, depending on the scale or chord.
+> What is the half step above B? => **C**, since no black key lies between them
+~ half step = the smallest distance between two notes in Western music
+~ enharmonic = sounding the same but written differently
+? Which note is enharmonic with D♯? | E♭ | D♭ | F | C♯ :: Same key.
+? The second line from the bottom in bass clef is | B | G | D | E :: G B D F A.
+! Between which two notes is there a natural half step? | E and F | A and B | C and D | G and A :: No black key.
+!n How many half steps are in an octave? | 12 | half steps | 0 :: 7 + 5 = 12
+! The top space of the treble clef is | E | F | C | G :: F A C E.
+#
+^ I can read rhythm and meter.
+- **Values**: whole 4 quarters, half 2, quarter 1, eighth ½, sixteenth ¼. A **dot** adds half the value; a **tie** joins.
+- **Simple** meter: beat divides in **2** (2/4, 3/4, 4/4). **Compound**: beat divides in **3** (6/8 = 2 beats, 9/8 = 3, 12/8 = 4).
+- **Duple, triple, quadruple** = beats in a measure. **Syncopation**, **hemiola**, triplet, pickup (anacrusis).
+- In compound meter the top number divided by 3 gives the beats, and the beat is a dotted note. So 6/8 has two beats of a dotted quarter, not six. Write beams so that each beat can be seen.
+> Classify 6/8 => **compound duple**: two beats, each divided in three
+~ compound meter = one whose beat divides into three
+~ syncopation = stress on a weak beat or part of a beat
+?n How many quarter notes equal a dotted half note? | 3 | quarter notes | 0 :: 2 + 1 = 3
+?n How many beats does a measure of 9/8 have? | 3 | beats | 0 :: 9 ÷ 3 = 3
+! 3/4 is called | simple triple | compound triple | simple duple | compound duple :: 3 beats, split in 2.
+! A note tied over the bar line often causes | syncopation | a cadence | a key change | a fermata :: Off the beat.
+!n How many sixteenth notes fill a dotted quarter? | 6 | notes | 0 :: 4 + 2 = 6
+#
+^ I can build major scales and keys.
+- **Pattern**: W W H W W W H. **Degrees**: tonic, supertonic, mediant, subdominant, dominant, submediant, leading tone.
+- **Sharps order**: F C G D A E B; **flats**: B E A D G C F. **Sharp keys**: last sharp + half step = tonic. **Flat keys**: next-to-last flat = tonic.
+- **Circle of fifths**: C, G (1♯), D (2♯), A (3♯)…; F (1♭), B♭ (2♭), E♭ (3♭)….
+- Write one of each letter name, in order, with no letter skipped or repeated. That is why the fourth note of F major is called B♭ and not A♯. Know all 15 key signatures without counting.
+> A signature has four sharps. Name the major key => Last sharp D♯, up a half step: **E major**
+~ key signature = sharps or flats at the start of a staff
+~ leading tone = the seventh degree, a half step below the tonic
+? The major key with three flats is | E♭ | B♭ | A♭ | F :: Next to last: B♭ E♭ A♭.
+? The leading tone of D major is | C♯ | C | A | E♭ :: Half step under D.
+!n How many sharps are in A major? | 3 | sharps | 0 :: 1 + 1 + 1 = 3
+! The fifth degree of a scale is the | dominant | subdominant | mediant | submediant :: 5.
+! In which places do half steps fall in a major scale? | 3–4 and 7–8 | 2–3 and 5–6 | 1–2 and 4–5 | 4–5 and 6–7 :: W W H.
+#
+^ I can use dynamics, tempo and articulation.
+- **Dynamics**: *pp, p, mp, mf, f, ff*; *crescendo, diminuendo*. **Tempo**: *largo, adagio, andante, moderato, allegro, vivace, presto*; *accelerando, ritardando, rubato*.
+- **Articulation**: *legato* (smooth), *staccato* (short), accent, *tenuto*, slur.
+- **Repeats**: *D.C. al Fine, D.S. al Coda*.
+- A slur joins different pitches and changes how you play; a tie joins the same pitch and changes how long. In listening questions first decide the meter and tempo, then notice what changes.
+> Put in order from slow to fast: *allegro, largo, andante* => **largo, andante, allegro**
+~ tempo = the speed of the beat
+~ articulation = how notes are attacked and joined
+? *Diminuendo* means | gradually softer | slower | louder | short :: Opposite of crescendo.
+? A curved line joining two notes of the same pitch is a | tie | slur | beam | fermata :: Hold.
+! Which is the fastest? | Presto | Andante | Adagio | Moderato :: Very fast.
+! *D.C. al Fine* tells you to | go back to the beginning and stop at *Fine* | play softly | go to the coda | slow down :: Da capo.
+! Notes with dots above them are played | staccato | legato | loudly | twice as long :: Short.
+@ap AP Music Theory > Unit 2, Minor scales, intervals and texture | Minor keys, distances between notes, and how lines combine.
+#
+^ I can build minor scales.
+- **Natural**: W H W W H W W. **Harmonic**: raise **7**. **Melodic**: raise **6 and 7 going up**, natural coming down.
+- **Relative** major and minor: same signature, minor a **minor third below**. **Parallel**: same tonic (C major, C minor).
+- Minor signature = that of major three half steps higher.
+- The raised seventh is never in the key signature; you must add it as an accidental. It creates a leading tone, so the V chord in minor becomes major and pulls strongly to the tonic.
+> Relative minor of F major => **D minor**, one flat
+~ relative keys = major and minor keys with the same signature
+~ parallel keys = major and minor keys with the same tonic
+? The harmonic minor scale of A has | G♯ | F♯ | C♯ | B♭ :: Raised 7.
+? The key signature of C minor has | three flats | no flats | two flats | three sharps :: As E♭ major.
+! Going up, E melodic minor raises | C and D | F and G | A and B | D only :: 6 and 7.
+! The parallel minor of G major is | G minor | E minor | D minor | C minor :: Same tonic.
+! Harmonic minor has a wide step between degrees | 6 and 7 | 2 and 3 | 4 and 5 | 1 and 2 :: Augmented second.
+#
+^ I can name other scales.
+- **Chromatic**: 12 half steps. **Whole-tone**: 6 whole steps, no leading tone. **Pentatonic**: 5 notes: major 1 2 3 5 6; minor 1 ♭3 4 5 ♭7.
+- Heard in folk, blues, Debussy.
+- Chromatic usually sharps going up, flats going down.
+- To tell scales apart by ear, listen for half steps. Pentatonic has none and sounds open; whole-tone has none and floats without a home; harmonic minor has a wide, exotic step near the top.
+> Which scale is C D E G A? => **Major pentatonic**
+~ pentatonic scale = a five-note scale without half steps
+~ whole-tone scale = a scale made only of whole steps
+?n How many different pitches are in a whole-tone scale? | 6 | pitches | 0 :: 12 ÷ 2 = 6
+? The black keys of a piano form a ___ scale. | pentatonic | whole-tone | chromatic | harmonic minor :: Five.
+! Which scale gives no clear tonic because all steps are equal and whole? | Whole-tone | Major | Dorian | Pentatonic :: Symmetric.
+! A chromatic scale uses only | half steps | whole steps | thirds | fifths :: 12.
+! The minor pentatonic on A is | A C D E G | A B C E F | A C♯ E F♯ G | A B♭ D E G :: 1 ♭3 4 5 ♭7.
+#
+^ I can name intervals.
+- **Size**: count letters including both. **Quality**: **perfect** (1, 4, 5, 8), **major/minor** (2, 3, 6, 7), **augmented**, **diminished**.
+- **Half steps**: m2 1, M2 2, m3 3, M3 4, P4 5, tritone 6, P5 7, m6 8, M6 9, m7 10, M7 11, P8 12.
+- **Inversion**: sizes add to **9**; major ↔ minor, perfect stays, augmented ↔ diminished.
+- Find the quality by thinking of the major scale on the lower note: notes of that scale give major or perfect intervals. Spelling decides the number, so C–E♭ is a third but C–D♯ is an augmented second.
+> Name D up to B♭ => Letters D to B is 6; 8 half steps: **minor sixth**
+~ interval = the distance between two pitches
+~ tritone = an interval of three whole steps
+? F up to B is a(n) | augmented fourth | perfect fourth | diminished fifth | major third :: 6 half steps, 4 letters.
+? The inversion of a major third is a | minor sixth | major sixth | minor third | perfect fifth :: 9 − 3.
+!n How many half steps are in a perfect fifth? | 7 | half steps | 0 :: 4 + 3 = 7
+! E up to G is a | minor third | major third | perfect fourth | major second :: 3 half steps.
+! The inversion of a perfect fourth is a | perfect fifth | perfect fourth | minor fifth | tritone :: Perfect stays.
+#
+^ I can transpose.
+- **Transpose** = move all notes by the same interval. **Concert pitch** = what sounds.
+- **B♭ instruments** (clarinet, trumpet) sound a **M2 lower** than written; **F horn** a **P5 lower**; **E♭ alto sax** a **M6 lower**.
+- To write a part, go the opposite way: B♭ clarinet up a M2.
+- Remember: the instrument's name is the note that sounds when it reads a written C. So an instrument in F reading C sounds F. Change the key signature first, then move each note, and check the accidentals.
+> A trumpet in B♭ must sound concert F. What is written? => A M2 higher: **G**
+~ concert pitch = the actual sounding pitch
+~ transposing instrument = one whose written notes sound at a different pitch
+? A horn in F plays a written G. It sounds | C | D | G | B♭ :: P5 lower.
+? For music in concert C major, a clarinet in B♭ reads in | D major | B♭ major | C major | F major :: M2 up.
+! An alto sax in E♭ plays a written C. The pitch heard is | E♭ | A | C | G :: Name note.
+! Moving a melody from G major to A major raises each note by a | major second | minor second | major third | perfect fourth :: G to A.
+! Which instrument does not transpose? | Flute | Clarinet | Trumpet | Horn :: Concert C.
+#
+^ I can describe melody, timbre and texture.
+- **Melody**: contour, range, **conjunct** (steps) or **disjunct** (leaps). **Timbre**: tone color. **Register**.
+- **Texture**: **monophonic** (one line), **homophonic** (melody + chords, or chordal), **polyphonic** (independent lines; **imitative**), **heterophonic** (versions of the same tune at once).
+- **Accompaniment**: **Alberti bass**, walking bass, block chords.
+- Ask how many independent melodies you hear, not how many instruments. A hundred people singing one tune is still monophonic, while two flutes playing a canon is polyphonic.
+> A hymn where all four voices move together => **homophonic**, chordal
+~ timbre = the color or quality of a sound
+~ polyphony = two or more independent melodies at once
+? A round such as *Row, Row, Row Your Boat* is | polyphonic | monophonic | homophonic | heterophonic :: Canon.
+? A tune that moves mainly by step is | conjunct | disjunct | chromatic only | modal :: Smooth.
+! Broken chords in the pattern low–high–middle–high are called | Alberti bass | walking bass | ostinato only | drone :: Classical.
+! Solo unaccompanied chant is | monophonic | polyphonic | homophonic | imitative :: One line.
+! What lets you tell an oboe from a violin on the same note? | Timbre | Pitch | Meter | Tempo :: Color.
+@ap AP Music Theory > Unit 3, Triads and seventh chords | Build, name and label the chords of a key.
+#
+^ I can build triads.
+- **Major**: M3 + m3. **Minor**: m3 + M3. **Diminished**: m3 + m3. **Augmented**: M3 + M3.
+- **Root, third, fifth**. Triads always use every other letter: C E G, D F A.
+- Fifth: perfect in major and minor, diminished, augmented.
+- First write the three letters, then adjust with accidentals. Changing only the third switches major and minor, while changing the fifth makes diminished or augmented.
+> Build F♯ diminished => Letters F A C: **F♯ A C**
+~ triad = a chord of three notes built in thirds
+~ root = the note on which a chord is built
+? B♭ D F is a ___ triad. | major | minor | diminished | augmented :: M3 + m3.
+? Which is an augmented triad? | C E G♯ | C E G | C E♭ G | C E♭ G♭ :: Two M3.
+! E minor is spelled | E G B | E G♯ B | E G B♭ | E A B :: m3 + M3.
+! A diminished triad consists of two | minor thirds | major thirds | perfect fourths | whole steps :: 3 + 3.
+! To turn A major into A minor, lower the | third | root | fifth | seventh :: C♯ to C.
+#
+^ I can use Roman numerals.
+- **Major key**: **I ii iii IV V vi vii°**. **Minor**: **i ii° III iv V VI vii°** (V and vii° use the raised 7).
+- Capital = major, small = minor, ° = diminished, + = augmented.
+- Same numeral, new key: chord changes but role remains.
+- To label a chord: find the key, stack the notes in thirds to find the root, count its degree, then check the quality. In minor, always look for the raised leading tone.
+> Label E G B in D major => Root E is 2, minor: **ii**
+~ Roman numeral = a label for a chord by scale degree
+~ diatonic = using only notes of the key
+? In G major, the V chord is | D F♯ A | G B D | C E G | D F A :: 5th degree.
+? The triad on the leading tone of a major key is | diminished | major | minor | augmented :: vii°.
+! In C minor, V is spelled | G B D | G B♭ D | F A♭ C | G B D♭ :: Raised 7.
+! The three major triads in a major key are | I, IV, V | ii, iii, vi | I, ii, V | IV, V, vi :: Primary.
+! In F major, D F A is | vi | ii | iii | IV :: 6th.
+#
+^ I can use inversions and figured bass.
+- **Root position** 5/3 (blank), **first inversion** **6** (third in bass), **second inversion** **6/4** (fifth in bass).
+- **Figured bass**: numbers = intervals above the bass. An accidental alone changes the **third**; a slash or + raises the note.
+- Inversion depends only on the **bass** note.
+- The order of the upper notes makes no difference. To realize a figure, write the bass, count up the intervals in the key, and only then add accidentals. The bass is not always the root.
+> C major chord with E in the bass, in C => **I⁶**
+~ inversion = having a note other than the root in the bass
+~ figured bass = numbers under a bass note showing intervals above it
+? A triad with its fifth in the bass has the figure | 6/4 | 6 | 5/3 | 7 :: Second.
+? Bass note B with a 6 below, in C major, gives | B D G | B D F | B E G | B E♭ G :: 6th above B is G.
+! A sharp sign alone under a bass note means | raise the third above the bass | raise the bass | raise the sixth | play louder :: Third.
+! V⁶ in D major has which bass note? | C♯ | A | E | D :: Third of A C♯ E.
+! The chord F A C with C lowest is | second inversion | first inversion | root position | a seventh chord :: Fifth.
+#
+^ I can use seventh chords.
+- **Qualities**: **MM7** (major-major), **Mm7** (dominant), **mm7**, **ø7** (half-diminished), **°7** (fully diminished).
+- **Major key**: I⁷ IV⁷ = MM; ii⁷ iii⁷ vi⁷ = mm; **V⁷** = Mm; vii**ø⁷**. **Minor**: vii**°⁷**.
+- **Figures**: **7, 6/5, 4/3, 4/2**.
+- Remember the figures as a falling count: 7, 65, 43, 2. Only one major-minor seventh occurs naturally in a major key, on degree 5, so hearing or seeing it tells you the key.
+> G B D F => Major triad + minor seventh: **V⁷ of C**
+~ dominant seventh = a major triad with a minor seventh
+~ half-diminished = a diminished triad with a minor seventh
+? The figure 4/3 shows a seventh chord with its ___ in the bass. | fifth | third | seventh | root :: 2nd inversion.
+? D F A C is a ___ seventh chord. | minor (mm7) | dominant | half-diminished | major :: ii⁷ in C.
+! B D F A♭ is | fully diminished | half-diminished | dominant | minor :: m7 dim.
+! V⁷ in E♭ major is | B♭ D F A♭ | B♭ D♭ F A♭ | E♭ G B♭ D | F A C E♭ :: 5.
+! A seventh chord with the seventh in the bass is figured | 4/2 | 6/5 | 4/3 | 7 :: Third inversion.
+@ap AP Music Theory > Unit 4, Voice leading and cadences | Write four parts in the style of the 1700s.
+#
+^ I can follow the SATB rules.
+- **Ranges**: S C4–G5, A G3–D5, T C3–G4, B E2–C4. No more than an **octave** between S–A or A–T. No **crossing** or **overlap**.
+- **Forbidden**: **parallel fifths and octaves**, unequal fifth d5→P5 in outer voices, augmented seconds, doubled **leading tone**.
+- **Double** the root usually; in 6/4 double the **bass**. Leading tone in an outer voice goes **up to tonic**.
+- Move the bass where the chord needs, keep common tones, and let the upper voices move by the smallest step, usually opposite to the bass. Check every pair of voices, six pairs in all, for parallels.
+> S C→D and B F→G. What is wrong? => Both intervals are fifths moving the same way: **parallel fifths**
+~ voice leading = how each part moves from chord to chord
+~ parallel fifths = two voices a perfect fifth apart moving in the same direction to another perfect fifth
+?n How many pairs of voices must be checked in four-part writing? | 6 | pairs | 0 :: 3 + 2 + 1 = 6
+? Which note should not be doubled? | The leading tone | The tonic | The root | The fifth of I :: Tendency.
+! In a 6/4 chord the best note to double is the | bass (fifth) | root | third | leading tone :: Rule.
+! Voice crossing occurs when | the alto goes above the soprano | voices share a rhythm | the bass leaps | all rise :: Order.
+! The gap between soprano and alto should not exceed | an octave | a fifth | a third | two octaves :: Spacing.
+#
+^ I can write counterpoint for soprano and bass.
+- **Motion**: **contrary** (best), **oblique**, **similar**, **parallel** (thirds, sixths only).
+- **Good intervals** on beats: 3rds, 6ths; 5ths and 8ves with care; begin and end on 1/3/5 over 1.
+- **Avoid hidden (direct)** fifths and octaves: similar motion into them with a soprano **leap**.
+- In the exam's bass-writing task, first mark the cadence, then choose chords backward from the end, and let the bass move mostly against the soprano. A good bass line has its own shape and sings by itself.
+> Soprano 3–2–1 at the end. A strong bass => **1–5–1**, giving I–V–I
+~ counterpoint = combining independent melodies
+~ contrary motion = voices moving in opposite directions
+? One voice holds while the other moves in ___ motion. | oblique | contrary | similar | parallel :: One still.
+? Which parallel motion is allowed? | Sixths | Fifths | Octaves | Unisons :: Imperfect.
+! Similar motion into a perfect fifth with a leap in the soprano is a | direct (hidden) fifth | suspension | pedal | cadence :: Avoid.
+! The best start for the bass under soprano 5 in a major key is | 1 | 2 | 7 | 4 :: Tonic.
+! Contrary motion is preferred since it | keeps voices independent | is louder | uses fewer notes | avoids cadences :: Lines.
+#
+^ I can explain harmonic function.
+- **Tonic** (I, vi): rest. **Predominant** (ii, IV): move away. **Dominant** (V, vii°): tension.
+- **Flow**: **T → PD → D → T**. V should not go back to IV in this style.
+- **Common**: I–IV–V–I, I–ii⁶–V–I, I–vi–ii–V–I.
+- Think of a phrase as a journey: leave home, reach the point of greatest tension, return. If you are unsure of a chord by ear, first decide which of the three roles it plays; that leaves only two choices.
+> Fill in: I – ? – V – I => a predominant such as **ii⁶ or IV**
+~ harmonic function = the role a chord plays in a phrase
+~ predominant = a chord that leads to the dominant
+? Which chord acts as a dominant? | vii°⁶ | ii | IV | vi :: Leading tone.
+? Which progression goes against common practice? | V–IV | IV–V | ii–V | I–IV :: Backward.
+! vi often follows V in place of | I | IV | ii | iii :: Deceptive.
+! ii and IV share how many notes? | Two | One | Three | None :: 4 and 6.
+! In a circle-of-fifths progression after vi comes | ii | V | I | iii :: Down a fifth.
+#
+^ I can name cadences.
+- **PAC**: V–I, both root position, soprano on **1**. **IAC**: V–I but inverted or soprano on 3 or 5. **HC**: ends on **V**. **DC**: V–**vi**. **PC**: **IV–I**. **Phrygian HC**: iv⁶–V in minor.
+- PAC strongest; HC like a comma.
+- Look at two chords **and** the soprano.
+- Before you call something a perfect authentic cadence, check three facts: root-position V, root-position I and the tonic on top. If any one fails, it is imperfect.
+> V–I with the third in the soprano => **IAC**
+~ cadence = a harmonic goal at the end of a phrase
+~ deceptive cadence = V moving to vi instead of I
+? A phrase ending on V has a | half cadence | plagal cadence | perfect authentic cadence | deceptive cadence :: Open.
+? *Amen* at the end of a hymn is | plagal | half | deceptive | authentic :: IV–I.
+! V–vi is a ___ cadence. | deceptive | half | plagal | perfect :: Surprise.
+! iv⁶–V in A minor forms a | Phrygian half cadence | plagal cadence | PAC | IAC :: Bass F–E.
+! V⁶–I with tonic in the soprano is | an IAC | a PAC | a HC | a PC :: Inverted.
+#
+^ I can resolve seventh chords.
+- **V⁷ → I**: **leading tone up** to 1, **seventh down** by step (4 → 3). Tritone resolves by step.
+- Complete V⁷ often → incomplete I (three roots, one third), or leave out the **fifth** of V⁷.
+- **Inversions**: V⁶₅ → I, V⁴₃ → I or I⁶, **V⁴₂ → I⁶**.
+- The seventh of any chord behaves in the same way: it goes down by step. If it is in the bass, as in V4/2, the next bass note must be the third of I, so the tonic chord has to be in first inversion.
+> In C, F in the tenor of V⁷. Where does it go? => Down to **E**
+~ chordal seventh = the note a seventh above the root
+~ resolution = moving from a tense note to a stable one
+? V⁴₂ must go to | I⁶ | I | vi | IV :: Bass 4 to 3.
+? In V⁷–I the leading tone normally moves | up by half step | down by step | by leap | nowhere :: To tonic.
+! Which note may be omitted from V⁷? | The fifth | The third | The seventh | The root :: Not essential.
+! The tritone in V⁷ of G major is | F♯ and C | D and A | G and D | A and E :: 7 and 4.
+! ii⁷ moves to V with its seventh | stepping down | stepping up | leaping | doubled :: Rule.
+@ap AP Music Theory > Unit 5, Chord progressions | Lengthen the phrase with more chords and better motion.
+#
+^ I can use predominant chords.
+- **IV**, **ii**, **ii⁶** (most common before V: bass 4–5), **ii⁷, ii⁶₅**; minor: iv, ii°⁶.
+- **IV → ii** is fine (down a third); **ii → IV** is weak.
+- **IV–V**: both roots step up, so upper voices move **down**, contrary to the bass.
+- The danger spot is IV to V, where all voices want to rise together and make parallels. Write the bass going up and send the other three down to the nearest notes.
+> Best way to connect IV to V in SATB => Bass up, **S A T down**
+~ ii⁶ = supertonic chord in first inversion
+~ predominant area = the part of a phrase before the dominant
+? In A major the bass note of ii⁶ is | D | B | F♯ | E :: Third of B D F♯.
+? Which progression is weakest? | ii–IV | IV–ii | IV–V | ii–V :: Third up.
+! ii°⁶ is found in | minor keys | major keys only | whole-tone music | no key :: Diminished.
+! Contrary motion from IV to V prevents | parallel fifths and octaves | cadences | a tritone | doubling the root :: Steps.
+! ii⁶₅ has the scale degree ___ in the bass. | 4 | 2 | 6 | 1 :: Third of ii.
+#
+^ I can use vi and iii.
+- **vi**: tonic substitute, links I to predominants: I–**vi**–IV or ii; after V → deceptive.
+- **iii**: rare; goes to **vi** or IV: I–iii–vi–ii–V–I.
+- **V–vi**: leading tone up to 1, other voices down: **double the third** of vi.
+- Falling thirds (I–vi–IV–ii) and falling fifths (iii–vi–ii–V–I) are the two great roads through a key. Learn to hear the falling bass of each, because many melodies on the exam use them.
+> Fill in the falling-fifths chain: iii – ? – ii – V – I => **vi**
+~ deceptive progression = V going to vi
+~ circle of fifths progression = roots falling by fifth
+? In V–vi the usual doubled note in vi is the | third | root only | fifth | seventh :: Avoid parallels.
+? iii most often moves to | vi | V | vii° | ii :: Fifth down.
+! In B♭ major, vi is | G B♭ D | F A C | E♭ G B♭ | D F A :: Sixth.
+! Roots moving I–vi–IV fall by | thirds | fifths | seconds | octaves :: 1 6 4.
+! vi can stand in for I since they share | two notes | the root | no notes | the bass always :: 1 and 3.
+#
+^ I can write a cadential six-four.
+- **I⁶₄** on a **strong beat** just before V: bass 5 stays; **6 → 5, 4 → 3**.
+- It is a decoration of **V**, so its function is **dominant**: written V⁶₄–⁵₃ by many.
+- **Double the bass**. Comes after a predominant.
+- Although it holds the notes of the tonic chord, it does not feel at rest. Its upper notes lean down by step into V, so if you see scale degree 5 repeated in the bass before a cadence, expect this pattern.
+> ii⁶ – I⁶₄ – V – I. What is the job of I⁶₄? => To delay and **strengthen V**
+~ cadential six-four = a second-inversion tonic that resolves to V
+~ strong beat = the beat with natural stress, such as beat 1
+? The bass of a cadential six-four is scale degree | 5 | 1 | 3 | 4 :: Same as V.
+? The sixth and fourth above the bass resolve | down by step | up by step | by leap | not at all :: 6–5, 4–3.
+! In triple meter it may fall on beat | 1 or 2 | 3 only | none | the last eighth :: Stronger than V.
+! The best doubling is | the bass | the root of the triad | the third | none :: 5.
+! The cadential six-four acts as part of the ___ area. | dominant | tonic | predominant | subtonic :: V.
+#
+^ I can recognize other six-four chords.
+- **Passing** ⁶₄: bass moves by step through the middle: I–**V⁶₄**–I⁶. **Pedal (neighbor)** ⁶₄: bass stays: I–**IV⁶₄**–I. **Arpeggiated**: bass leaps within one chord.
+- Mostly on **weak** beats, except cadential.
+- Always **double the bass**; upper voices by step.
+- Second-inversion chords are unstable, so each needs one of these four reasons to exist. When you meet one, look at what the bass does before and after it, and the name follows.
+> Bass C–C–C with chords I–IV⁶₄–I => **pedal six-four**
+~ passing six-four = a second-inversion chord over a stepwise bass
+~ pedal six-four = a second-inversion chord over a repeated bass note
+? I–V⁶₄–I⁶ in C has the bass | C D E | C C C | C G E | C F E :: Step.
+? A waltz bass that alternates root and fifth of one chord makes a(n) ___ six-four. | arpeggiated | cadential | passing | pedal :: Same chord.
+! Which six-four appears on a strong beat? | Cadential | Passing | Pedal | None :: Before V.
+! In a passing six-four the soprano often moves | opposite to the bass by step | by leap of a tenth | not at all always | by tritone :: Voice exchange.
+! A second-inversion triad in this style is considered | unstable | fully stable | a cadence | dissonant noise :: Fourth over bass.
+@ap AP Music Theory > Unit 6, Embellishments and motives | Notes that decorate chords, and ideas that grow.
+#
+^ I can name passing and neighbor tones.
+- **Passing tone (PT)**: fills a third by step, same direction. **Neighbor (NT)**: step away and back, upper or lower.
+- **Unaccented** or **accented**. May be chromatic; double passing in thirds.
+- **Nonchord tones** are found after you know the chord.
+- Work in order: name the harmony, circle notes that do not belong, then describe how each is reached and left. Those two facts, by step or by leap, decide the name.
+> Over C major: E–D–C. What is D? => A **passing tone**
+~ nonharmonic tone = a note that does not belong to the chord
+~ neighbor tone = a note a step away that returns
+? G–A–G over a C chord makes A a(n) | upper neighbor | passing tone | suspension | anticipation :: Return.
+? A passing tone is reached and left by | step in one direction | leap | leap then step | repetition :: Fill.
+! C–D–E over a C chord: D is | a passing tone | a neighbor | an escape tone | a pedal :: Third.
+! An accented passing tone falls | on the beat | off the beat | after the bar | in the bass only :: Strong.
+! To find nonchord tones you must first | identify the chord | count sharps | find the tempo | sing the bass :: Harmony.
+#
+^ I can use suspensions.
+- **Preparation** (consonant) → **suspension** (same note held, dissonant on strong beat) → **resolution** down by step.
+- **Types**: **9–8, 7–6, 4–3**, bass **2–3**. **Retardation**: resolves **up** (7–8).
+- **Chain** of suspensions.
+- Numbers measure the interval above the bass: before and after resolving. Do not let another upper voice sound the note of resolution at the same time as the suspension, except in 9–8.
+> Over G in V, C is held then falls to B => **4–3 suspension**
+~ suspension = a held note that becomes dissonant and falls by step
+~ retardation = like a suspension but resolving upward
+? The three stages of a suspension are preparation, suspension and | resolution | repetition | cadence | inversion :: Down.
+? In which suspension is the dissonance in the bass? | 2–3 | 4–3 | 7–6 | 9–8 :: Bass falls.
+! A 7–6 suspension resolves into a chord in | first inversion | root position | second inversion | unison :: 6.
+! The dissonance of a suspension is placed on | a strong beat | a weak beat | the pickup | the last beat :: Stress.
+! A suspension must resolve | down by step | up by leap | down by leap | by repeating :: Step.
+#
+^ I can name other embellishing tones.
+- **Anticipation**: next chord's note early. **Escape tone**: **step** then **leap** opposite. **Appoggiatura**: **leap** then **step** opposite, often accented. **Pedal point**: held or repeated note under changing chords. **Neighbor group (cambiata)**.
+- **Mnemonic**: appoggiatura leaps **in**, escape tone leaps **out**.
+- The pedal starts and ends as a chord tone, but clashes in the middle, usually on 5 or 1 in the bass. An anticipation is often a short note just before a final tonic.
+> V chord, soprano D–C(sixteenth), then I with C => **anticipation**
+~ appoggiatura = a nonchord tone reached by leap and left by step
+~ pedal point = a held note while harmonies change above
+? Reached by step and left by leap: | escape tone | appoggiatura | passing tone | suspension :: Out.
+? A long low G under changing chords is a | pedal point | suspension | neighbor | cadence :: Organ.
+! An appoggiatura is approached by | leap | step | the same note | rest :: In.
+! An anticipation belongs to | the next chord | the last chord | no chord | the bass :: Early.
+! A nonchord tone reached and left by the same pitch class as step away and back is | a neighbor | an escape tone | a pedal | a retardation :: Return.
+#
+^ I can develop motives and sequences.
+- **Motive**: short idea. **Changes**: transposition, **inversion**, **retrograde**, **augmentation** (longer), **diminution** (shorter), fragment, extension, ornament.
+- **Melodic sequence**: pattern repeated at another pitch right away. **Harmonic sequence**: chords too: falling fifths, falling thirds, ascending 5–6.
+- **Tonal** (stays in key) vs. **real** (exact).
+- Find the smallest idea that keeps coming back, then say what is kept and what is altered: rhythm, contour or pitch. In a sequence, parallels between copies are avoided by keeping the same voice leading each time.
+> C D E, then D E F => a **melodic sequence** up a step
+~ motive = a short musical idea that is used again
+~ augmentation = repeating an idea in longer notes
+? Playing a tune upside down is | inversion | retrograde | augmentation | diminution :: Direction.
+? The four-note opening of Beethoven's Fifth is a | motive | phrase group | cadence | mode :: Short.
+! Halving all note values is | diminution | augmentation | inversion | retrograde :: Faster.
+! A sequence repeats a pattern | at a different pitch level | in the same place | backward | after the piece :: Move.
+! Roots D G C F A in a falling pattern mostly move by | fifth | third | second | octave :: Circle.
+@ap AP Music Theory > Unit 7, Secondary function | Borrow the power of the dominant for other chords.
+#
+^ I can use secondary dominants.
+- **V/x**: a major triad or Mm7 built a **fifth above x**, making x sound like a tonic for a moment (**tonicization**).
+- **Common**: V/V, V⁷/IV, V/vi, V/ii. Has at least one **accidental** (except V/IV as a triad).
+- **Raised note** = leading tone of x.
+- To write V⁷/V in C: name the target (G), go up a fifth (D), and build a dominant seventh there (D F♯ A C). Diminished chords cannot be tonicized, so there is no V/vii° in major.
+> V⁷/vi in C major => A minor's dominant: **E G♯ B D**
+~ secondary dominant = the V chord of a chord other than I
+~ tonicization = making a chord sound like the tonic briefly
+? V/V in G major is | A C♯ E | D F♯ A | A C E | E G♯ B :: Fifth above D.
+? The chord C E G B♭ in C major is | V⁷/IV | V⁷/V | V⁷ | I in jazz only :: To F.
+! In F major, D F♯ A is | V/ii | V/V | V/vi | V/IV :: G minor.
+! A raised note in the key often acts as | the leading tone of the next chord | the tonic | a mistake | the seventh :: Up.
+! Which chord in major cannot be tonicized? | vii° | ii | V | vi :: Diminished.
+#
+^ I can resolve secondary dominants.
+- Resolve like V⁷–I: **temporary leading tone up**, **seventh down**, to x. May go **deceptively** to vi/x.
+- **Chromatic line** stays in the same voice; avoid **cross relation** (F in one voice, F♯ in another).
+- **Chain**: V⁷/ii – V⁷/V – V⁷ – I.
+- In a chain of dominant sevenths the leading tone may slide down by half step to become the seventh of the next chord. That falling line is heard in ragtime and Broadway songs.
+> V⁶₅/V in C: bass F♯. Next chord and bass => **V, bass G**
+~ cross relation = a chromatic clash between different voices
+~ temporary leading tone = the raised note that pulls to the tonicized root
+? V⁷/IV normally goes to | IV | V | I | ii :: Target.
+? In D F♯ A C moving to G, F♯ goes to | G | F | E | A :: Up.
+! In that chord the note C resolves to | B | D | C♯ | A :: Seventh down.
+! The best way to write F then F♯ is | in the same voice | in different voices | as a leap of an octave | doubled :: Line.
+! V⁷/V – ? – I. The missing chord is | V⁷ | IV | ii | vi :: Dominant.
+#
+^ I can use secondary leading-tone chords.
+- **vii°⁷/x** or **viiø⁷/x**: root a **half step below x**. °7 for any x; ø7 only before **major** x.
+- Root goes **up**, seventh goes **down**, third and fifth by step.
+- **vii°⁷/V** is most common: in C: **F♯ A C E♭** → G.
+- It shares three notes with V⁷/x, so the function is the same. Watch the double accidentals and spelling: the root must be the leading tone, one letter below the target.
+> vii°⁷/ii in C => Half step below D: **C♯ E G B♭**
+~ secondary leading-tone chord = a diminished chord that leads to a chord other than I
+~ fully diminished seventh = three minor thirds stacked
+? vii°⁷/V in F major has the root | B | C | E | F♯ :: Below C.
+? A half-diminished secondary chord is used before a target that is | major | minor | diminished | augmented :: Mode.
+! G♯ B D F leads to | A | G | F♯ | B :: Up half.
+! vii°⁷/x and V⁷/x have how many notes in common? | Three | One | Two | None :: All but the root.
+! In vii°⁷ the seventh resolves | down | up | by leap | stays :: Step.
+#
+^ I can part-write secondary chords.
+- **Steps**: write Roman numerals → spell chords **with accidentals** → bass → soprano → inner voices → check.
+- **Never double** the altered note or the seventh.
+- Use **inversions** for a stepwise bass: IV–V⁶₅/V–V gives F–F♯–G.
+- Most lost points come from a missing accidental, a doubled leading tone or a seventh left hanging. Check these three first. Then look for parallels between each pair of voices.
+> Bass F–F♯–G in C under a IV–?–V => **V⁶₅/V** or vii°⁷/V
+~ chromatic = using notes outside the key
+~ tendency tone = a note with a strong pull to another
+? Which note in D F♯ A C should not be doubled? | F♯ | D | A in all cases | none :: Leading.
+? A chromatic rising bass 4–♯4–5 usually supports | IV – V⁶₅/V – V | I – IV – I | V – IV – I | ii – iii – vi :: Approach V.
+! The first step in realizing Roman numerals is to | spell each chord correctly | write the alto | add rhythm | choose tempo :: Spell.
+! A seventh left by leap upward is | a voice-leading error | the best choice | a suspension | a cadence :: Down.
+! In a modulation, unlike tonicization, the new key | is confirmed by a cadence and lasts | lasts one chord | has no V | never appears :: Longer.
+@ap AP Music Theory > Unit 8, Modes and form | Old scales, musical sentences and the listening exam.
+#
+^ I can recognize modes.
+- **Ionian** = major; **Aeolian** = natural minor. **Major-like**: **Lydian** (♯4), **Mixolydian** (♭7). **Minor-like**: **Dorian** (raised 6), **Phrygian** (♭2). **Locrian**: ♭2, ♭5.
+- **White keys** from: C Ionian, D Dorian, E Phrygian, F Lydian, G Mixolydian, A Aeolian, B Locrian.
+- Compare with major or minor, one note differs.
+- First hear whether the third is major or minor. Then listen for the special note. Rock songs with a flat seventh are often Mixolydian, and many folk tunes such as *Scarborough Fair* are Dorian.
+> G A B C D E F G => **G Mixolydian**
+~ mode = a scale formed by starting on another degree of a major scale
+~ Dorian = natural minor with a raised sixth
+? Major with a raised fourth is | Lydian | Mixolydian | Dorian | Phrygian :: ♯4.
+? D Dorian has which key signature if written with none? | No sharps or flats | One flat | Two sharps | One sharp :: White keys.
+! A minor-sounding mode with a lowered second is | Phrygian | Lydian | Dorian | Ionian :: ♭2.
+! C D E F G A B♭ C is | C Mixolydian | C Lydian | C Dorian | C Aeolian :: ♭7.
+! Aeolian is the same as | natural minor | major | harmonic minor | melodic minor :: A to A.
+#
+^ I can analyze phrases and periods.
+- **Phrase**: idea ending in a cadence, often 4 measures. **Period**: **antecedent** (weak cadence) + **consequent** (strong).
+- **Parallel** (same beginning: a a′) vs. **contrasting** (a b). **Repeated** phrase is not a period. **Phrase group**: no strong end. **Elision, extension**.
+- **Sentence**: idea, repeat, run to cadence.
+- Label phrases with small letters and note each cadence. If both phrases end with the same cadence, it is a repeated phrase, not a question and answer.
+> a (HC) + a′ (PAC) => **parallel period**
+~ antecedent = the first, less final phrase of a period
+~ consequent = the second phrase that answers with a stronger cadence
+? Second phrase begins with new material: | contrasting period | parallel period | repeated phrase | sentence only :: a b.
+? In a period the second cadence must be | stronger than the first | weaker | the same | deceptive :: Answer.
+! Two identical phrases both ending in a PAC form | a repeated phrase | a period | a phrase group | an elision :: No question.
+! When the end of one phrase is also the start of the next, it is | an elision | an extension | a sequence | a coda :: Overlap.
+! A phrase ends with | a cadence | a rest always | a key change | a double bar always :: Goal.
+#
+^ I can name common sections.
+- **Introduction, verse, chorus, bridge, interlude, coda**. **Binary** (AB), **ternary** (ABA), **rondo** (ABACA), theme and variations, 32-bar **AABA**, 12-bar **blues** (I I I I IV IV I I V IV I I).
+- **Verse**: same tune, new words; **chorus**: same tune and words; **bridge**: contrast.
+- Use capital letters for sections and prime marks for changed returns. Listen for what tells you a new section has begun: key, texture, rhythm, timbre or a strong cadence.
+> Verse, verse, bridge, verse => **AABA**
+~ bridge = a contrasting section that leads back
+~ coda = an ending section
+? Which part of a song keeps the same words each time? | Chorus | Verse | Bridge | Introduction :: Refrain.
+? A form in which A returns after contrast is | ternary | binary | through-composed | strophic :: ABA.
+! ABACA is a | rondo | binary | period | canon :: Return.
+!n How many measures does standard blues have? | 12 | measures | 0 :: 4 + 4 + 4 = 12
+! A hymn with the same music for all stanzas is | strophic | rondo | ternary | through-composed :: Repeat.
+#
+^ I can sight-sing and take dictation.
+- **Sight-singing**: 75 seconds to prepare: find key, starting pitch, meter; sing scale and 1–3–5; tap rhythm; keep **going**. Any system (solfège, numbers).
+- **Melodic dictation**: write **rhythm** and first and last notes, then fill steps and leaps. **Harmonic**: **bass and soprano** first, then numerals.
+- Practice a little daily.
+- Credit is given for each correct segment, so never stop to repair a mistake. In harmonic dictation, use function to guess: before a cadence expect a predominant, then V. Check the College Board page for the current exam format.
+> Hearing the last three bass notes 4–5–1, guess => **ii⁶ or IV, V, I**
+~ dictation = writing down music that you hear
+~ solfège = singing with do, re, mi
+? In a movable-do system *sol* stands for degree | 5 | 4 | 6 | 3 :: Dominant.
+? If you make an error while sight-singing you should | keep the beat and continue | start over | stop | hum :: Segments.
+! In harmonic dictation it helps to write first | the bass and soprano | the alto | the tempo | the title :: Outer.
+! On the first hearing of a melody try to capture | general shape and rhythm | every pitch | accidentals only | dynamics :: Outline.
+! Before singing you should establish | the key and beat | the lyrics | the composer | the harmony of all parts :: Tonic.
+@ap AP Art and Design > Portfolio basics | What the three courses ask you to make and submit.
+#
+^ I can choose among the three portfolios.
+- **2-D Art and Design**: photography, collage, digital, graphic, fashion illustration: design on a flat surface. **3-D**: sculpture, ceramics, architecture models, installation. **Drawing**: mark-making, line, light and shade, surface.
+- No written exam: you submit a **portfolio** in May; two sections, **Selected Works** and **Sustained Investigation**.
+- The media do not decide; the **emphasis** does.
+- A painting can fit 2-D if composition is the main concern or Drawing if marks and rendering are. Choose by what your work shows best, and note that you may submit more than one kind if the works are different.
+> Charcoal figure studies rich in marks => **Drawing**
+~ portfolio = a collection of works that shows skill and thinking
+~ mark-making = the lines, dots and strokes that build an image
+? A series of ceramic forms belongs in | 3-D | 2-D | Drawing | none :: Volume.
+? AP Art and Design is assessed by | a portfolio | a three-hour test | an oral exam | attendance :: Submit.
+! A set of posters about layout and type fits best in | 2-D | 3-D | Drawing | Art History :: Design.
+! The Drawing portfolio stresses | line, mark and surface | weight | sound | motion :: Marks.
+! The portfolio has how many sections? | Two | One | Five | Ten :: Selected, Sustained.
+#
+^ I can plan a sustained investigation.
+- **15 digital images** showing finished works **and process** (sketches, tests, details), guided by **your questions**; counts **60%** of the score.
+- **Written evidence**: what question led you and how the work grew by practice, experimentation and revision.
+- Show **change** over time, not 15 of the same thing.
+- An investigation is not a theme such as *nature*; it needs a question that making art can explore. Plan the year backward from May so that you have time to follow surprises and redo weak pieces.
+> 15 images: finished pieces only, all alike. What is missing? => Evidence of **process and revision**
+~ sustained investigation = a body of work exploring a question over time
+~ process = the steps, tests and changes behind a work
+?n How many images does the Sustained Investigation require? | 15 | images | 0 :: 10 + 5 = 15
+? Which image best shows process? | A test sheet with notes | A frame | A selfie | A blank page :: Steps.
+! The Sustained Investigation counts for about ___ of the score. | 60% | 40% | 10% | 100% :: Larger.
+! What must guide the work? | Student questions | The teacher's theme only | A famous painting | Price :: Inquiry.
+! Fifteen nearly identical works show too little | development | paint | size | color :: Growth.
+#
+^ I can prepare selected works.
+- **5 works** that best show **skillful synthesis of materials, processes and ideas**; counts **40%**. 2-D and Drawing: five works; 3-D: views of five works.
+- For each: write **ideas, materials, processes**.
+- They **may** come from the Sustained Investigation.
+- Choose for quality, not effort or memory of how hard they were. Photograph with even light, straight edges, no clutter, and correct color, since judges can see only what the picture shows. Check the current rules online for size and format.
+> You love a piece, but the edges are unfinished => leave it **out**
+~ selected works = the five pieces that show your best skill
+~ documentation = clear images and notes that record work
+? What matters most in choosing? | Quality of skill and synthesis | Size | Time spent | Subject :: Best.
+? A sculpture should be photographed | from more than one view | in the dark | only from above | with a crowd :: 3-D.
+! May works from the investigation be used again as selected works? | Yes | No | Only two | Only drawings :: Allowed.
+! A good photo of flat art has | even light and square edges | flash glare | a tilted frame | a busy wall :: Clean.
+! For each selected work you must state | ideas, materials and processes | its price | its buyer | a grade :: Text.
+#
+^ I can explain scoring.
+- **Rubrics**: Sustained Investigation is scored on **inquiry; practice, experimentation, revision; synthesis; skills**. Selected Works on **skills and synthesis** with the writing.
+- Judges look for **visual evidence**: say it **and** show it.
+- Writing is not graded for grammar but must match images.
+- Use past sample portfolios and score them yourself before you score your own. If your statement says that you experimented with wax, a reader must be able to find wax experiments in the pictures.
+> Statement claims many experiments, images show none => **low score** for that row
+~ rubric = a list of criteria with levels
+~ visual evidence = what can be seen in the images
+? Judges can give credit only for | what is shown and written | what your teacher says | effort | attendance :: Evidence.
+? Which row asks about your question? | Inquiry | Skills | Framing | Size :: Guide.
+! The best way to use sample portfolios is to | score them with the rubric | copy them | ignore them | print them :: Learn.
+! *Synthesis* refers to | materials, processes and ideas working together | mixing paint only | many works | long titles :: Join.
+! Errors in spelling in your statement | do not lower the score if meaning is clear | fail you | cost half | are banned :: Content.
+@ap AP Art and Design > Inquiry and investigation | Let a real question drive the work.
+#
+^ I can ask a good question.
+- **Good questions**: open, personal, can be explored by **making**: *How can folded paper express the way memory changes?*
+- **Weak**: yes/no, facts, single topics (*flowers*).
+- **Find one**: list what you notice, care about and like to handle; join an **idea** with a **material**.
+- Test your question by sketching ten different answers in ten minutes. If you run out after two, it is too narrow; if you cannot begin, it is too wide. The question may change as the work teaches you.
+> Improve "My theme is the city" => "How can layers of transparent film show the **noise** of my street?"
+~ inquiry = seeking understanding through questions
+~ generative = able to lead to many further ideas
+? Which question best leads to art-making? | How can shadow suggest someone's absence? | Is red a color? | Who painted it? | What is art's date? :: Open.
+? *Do people like dogs?* is weak as it | can be answered yes or no | is long | is personal | uses paint :: Closed.
+! A question may be revised | as the work develops | never | only by judges | after May :: Living.
+! If you cannot think of a second work, the question is probably | too narrow | too open | perfect | too old :: Range.
+! A strong question often links | an idea and a material or process | two dates | a grade and a prize | a frame and a wall :: Join.
+#
+^ I can practice, experiment and revise.
+- **Practice**: repeat to build skill. **Experiment**: try what you do not know. **Revise**: change a work or plan because of what you saw.
+- **Cycle**: make → look → ask → change.
+- Change **one thing at a time**: scale, tool, color, viewpoint.
+- Failure is useful evidence if you record it and respond. Judges want to see that a result in one piece led to a decision in the next, so keep the tests and do not hide the wrong turns.
+> Ink bled through thin paper, so you layer it on purpose => **experiment led to revision**
+~ iteration = repeating with changes
+~ critique = a thoughtful discussion of a work's strengths and problems
+? Trying salt on wet ink to see what happens is | experimentation | practice only | documentation | display :: Unknown.
+? Drawing thirty hands to improve is | practice | revision | critique | synthesis :: Skill.
+! Revision means | changing in response to reflection | erasing all | copying | starting a new class :: Respond.
+! In a critique the most useful comment is | *The dark corner pulls my eye from the face* | *Nice* | *I hate it* | *Cool* :: Specific.
+! Failed tests should be | kept and noted | thrown away | denied | painted over always :: Evidence.
+#
+^ I can document my process.
+- **Record** as you go: dated photos of stages, sketchbook pages, swatches, notes on **why**.
+- **Same light and angle** for stages. **Name files** with date and title.
+- **Process images** in the portfolio may join several steps in one image.
+- Memory rebuilds the story neatly, so notes made on the day are more honest and more useful. Write one line after every session: what I tried, what happened, what next.
+> After each session write => **tried, happened, next**
+~ sketchbook = a place for ideas, tests and notes
+~ swatch = a small sample of color or material
+? The best time to photograph a stage is | before you change it | after a year | only at the end | never :: Gone later.
+? Which note helps most? | Glaze ran at high heat; try thinner coat | Good day | Did art | Blue :: Why, next.
+! Combining four stages in one image is useful to | show development clearly | hide flaws | save paint | enlarge :: Sequence.
+! Dated records help show | growth over time | price | the school year only | owner :: Order.
+! Sources and references used in the work should be | recorded and credited | hidden | sold | erased :: Integrity.
+#
+^ I can write clear evidence.
+- **Sustained Investigation prompts**: 1) your **question(s)**; 2) how the work shows **practice, experimentation, revision**. Each about **600 characters**.
+- **Selected Works**: very short lines for ideas, materials, processes (about 100 characters).
+- Specific nouns and verbs; no filler.
+- Draft long and cut. Replace *I explored emotions through art* with what you did and saw. Name image numbers when it helps, and check that each claim can be found in a picture.
+> Cut: "I have always loved art since I was young" => **Delete**; it gives no evidence
+~ concise = saying much in few words
+~ artist statement = a short text about a work's ideas and making
+? Which sentence is strongest? | I burned holes in maps to test how loss could be shown | I like maps | Art is expression | I worked hard :: Specific.
+? The character limits mean you should | choose details carefully | write poems | leave it blank | use tiny type :: Short.
+! *Materials: ink, tea, rice paper* is | clear and specific | too short | wrong | an idea :: List.
+! A claim in writing must be | visible in the images | funny | about a famous artist | long :: Match.
+! *Processes* asks you to say | how it was made | why you like it | how much it cost | who saw it :: Actions.
+@ap AP Art and Design > Design skills | The visual tools behind strong work.
+#
+^ I can use the elements.
+- **Line, shape, form, space, value, color, texture**. Each has choices: thick or thin, open or closed, positive or negative.
+- **Color**: hue, value, intensity; **warm** comes forward, **cool** goes back; complementary (contrast), analogous (calm).
+- **Space**: overlap, size, height on the page, perspective, atmosphere.
+- If a picture feels flat, check the value range before the color: squint and see whether light and dark shapes read clearly. Value does most of the work in describing form.
+> Make an orange stand out => put it against its complement, **blue**
+~ value = lightness or darkness
+~ negative space = the area around and between objects
+? Red and green are | complementary | analogous | neutral | cool :: Opposite.
+? Which shows distance? | Paler, smaller, higher shapes | Bigger, darker, lower | Brighter color | Thicker lines :: Atmosphere.
+! The dullness or brightness of a hue is its | intensity | value | temperature | form :: Saturation.
+! The space between chair legs is | negative space | texture | value | line :: Around.
+! A form differs from a shape because it | has volume | is flat | has color | is small :: 3-D.
+#
+^ I can use the principles.
+- **Balance** (symmetrical, asymmetrical, radial), **contrast, emphasis, rhythm, movement, unity, variety, proportion, scale, hierarchy**.
+- **Rule of thirds**, leading lines, cropping. **3-D**: weight, balance, connection, viewpoint.
+- **Unity + variety**: enough alike, enough different.
+- Principles are tools for a purpose, not rules to obey. An unbalanced design may suit a work on anxiety. Say what feeling you want first, and then choose which principle to push.
+> One red seat in a gray theater => **emphasis** by contrast
+~ hierarchy = arranging parts by importance
+~ asymmetrical balance = different parts with equal visual weight
+? A large pale shape balanced by a small dark one is | asymmetrical balance | symmetry | radial balance | rhythm :: Weight.
+? Repeating shapes at changing spaces create | rhythm | scale | texture | unity only :: Beat.
+! To fix a picture where nothing stands out, add | contrast at the focal point | more of the same | a frame | gray everywhere :: Emphasis.
+! A statue much larger than life uses ___ for effect. | scale | hue | line | value :: Size.
+! Too much variety with no repeated element leads to a loss of | unity | color | detail | edges :: Chaos.
+#
+^ I can link materials, processes and ideas.
+- **Materials** carry meaning: rust = time, glass = fragile, plastic = waste. **Process** too: stitching repairs, burning destroys.
+- **2-D**: print, collage, digital layers; **3-D**: add, subtract, cast, assemble; **drawing**: wet, dry, erasing.
+- Ask: *Why this material for this idea?*
+- When a material could be swapped with no loss, the link is weak. A portrait of a grandmother made from her own dress patterns says something that the same portrait in acrylic would not.
+> Theme: lost letters. Suitable process => **Erasing** or tearing paper
+~ assemblage = sculpture made by joining found objects
+~ casting = pouring a material into a mold
+? A work on pollution made from beach plastic shows | material supporting the idea | a lack of paint | poor skill | symmetry :: Link.
+? Carving wood is a(n) ___ process. | subtractive | additive | casting | digital :: Remove.
+! Building with clay coils is | additive | subtractive | printing | casting :: Add.
+! The test of a strong choice is whether | another material would weaken the idea | it costs more | it is new | it is heavy :: Need.
+! Sewing torn photographs together may suggest | repair or memory | speed | wealth | noise :: Process means.
+#
+^ I can achieve synthesis.
+- **Synthesis**: materials, processes and ideas so joined that you cannot pull them apart: **the main goal of both sections**.
+- **Self-check**: What is the idea? Where do I **see** it? How does the making **add** to it?
+- Weak: idea only in the title.
+- Show the work to someone without explaining and ask what they notice and feel. If their answer is close to your idea, the visual choices are doing their job. If it is not, revise the image, not the title.
+> Viewer says "it feels crowded and hot" about your work on city summers => **synthesis works**
+~ synthesis = separate parts joined into one meaningful whole
+~ intent = what the artist means to express
+? Synthesis is weak if the idea appears only in | the title or statement | the color | the form | the process :: Not visible.
+? Best test of a work's message: | ask a viewer what they see first | ask its price | measure it | read the label :: Response.
+! A wax portrait that melts during the show joins | material, process and idea | color and frame | size and price | line only :: Time.
+! If viewers miss your idea you should first | revise the visual choices | write a longer title | blame them | stop :: Image.
+! Both sections of the portfolio reward | skillful synthesis | the largest work | the most works | famous subjects :: Core.

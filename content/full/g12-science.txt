@@ -1,0 +1,705 @@
+@g12 Advanced biology: cells and energetics | How cells catalyze, talk and power themselves.
+#
+^ I can explain enzymes.
+. Enzymes work all through this cell. Open it and find where reactions happen. | {"params":{"kind":0},"layers":{"inside":true}}
+- **Enzymes** lower **activation energy**; not ΔG. **Active site**, **induced fit**. Optimum **temperature, pH**; **denature**.
+- Rate vs. [substrate]: rises, then **V_max** (saturated). **K_m**: [S] at ½V_max.
+- **Competitive** inhibitor: blocks site; more substrate wins. **Noncompetitive/allosteric**: V_max falls. **Feedback inhibition**.
+- **Cofactors**. ΔG < 0 exergonic; **ATP** couples.
+> More substrate overcomes the inhibitor => **Competitive**
+~ active site = the part of an enzyme that binds the substrate
+~ allosteric = binding away from the active site to change shape
+? Enzymes speed reactions by | lowering activation energy | adding heat | changing ΔG | raising pH :: Catalyst.
+? The end product shuts off the first enzyme: | feedback inhibition | denaturing | competition for light | induced fit :: Control.
+! At saturation, adding more substrate | does not raise the rate | doubles the rate | denatures it | lowers V_max :: All sites busy.
+! Low temperature slows an enzyme, but boiling | destroys its shape | speeds it | lowers K_m | adds sites :: Denature.
+! A noncompetitive inhibitor | lowers V_max | is beaten by more substrate | binds the active site | is the product always :: Shape.
+#
+^ I can explain cell signaling.
+. Signals arrive at this outer membrane. | {"params":{"kind":0},"layers":{"surface":true}}
+- **Reception → transduction → response**. **Ligand**, receptor: **GPCR**, **receptor tyrosine kinase**, ion channel; **steroids** pass the membrane, act on genes.
+- **Cascade** amplifies: **kinases** add phosphate; phosphatases remove. **Second messengers**: **cAMP, Ca²⁺**.
+- Distance: juxtacrine, **paracrine**, synaptic, **endocrine**. **Quorum sensing**.
+- **Cell cycle**: G1–S–G2–M, checkpoints, **cyclin/CDK**; **apoptosis**; cancer: **proto-oncogene, p53**.
+> Epinephrine → GPCR → cAMP → kinase A → glycogen broken => **glucose** out
+~ signal transduction = relaying and changing a signal inside a cell
+~ second messenger = a small molecule that spreads a signal inside
+? Steroid hormones can enter cells since they are | nonpolar | large | charged | proteins :: Lipids.
+? One ligand causes millions of molecules because of | amplification | diffusion | osmosis | mitosis :: Cascade.
+! A mutant receptor always *on* may cause | nonstop cell division | no signal | cell death at once | osmosis :: Cancer.
+! p53 normally | stops damaged cells from dividing | speeds the cycle | makes ATP | binds oxygen :: Tumor suppressor.
+! Adding a phosphate group is the work of a | kinase | phosphatase | lipase | ligand :: Switch.
+#
+^ I can explain cellular respiration.
+. Find the mitochondria inside: most ATP is made on their inner membrane. | {"params":{"kind":0},"layers":{"inside":true}}
+- C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ~**30–32 ATP**. **Glycolysis** (cytosol): 2 ATP, 2 NADH, 2 pyruvate. **Pyruvate oxidation** → acetyl-CoA. **Krebs** (matrix): CO₂, NADH, FADH₂. **ETC** (cristae): O₂ final acceptor → H₂O; **H⁺ gradient** → **ATP synthase**: **chemiosmosis**.
+- **Fermentation** regenerates **NAD⁺**.
+- Uncouplers → heat (brown fat).
+> Cyanide blocks the ETC => no gradient, **ATP stops**
+~ chemiosmosis = using an ion gradient to make ATP
+~ oxidative phosphorylation = making ATP with the electron transport chain
+? Oxygen's role is to | accept electrons at the end | split glucose | make CO₂ | carry ATP :: Forms water.
+? Where does CO₂ leave? | Pyruvate oxidation and Krebs | Glycolysis | ETC | ATP synthase :: Carbons.
+! Fermentation matters because it | remakes NAD⁺ for glycolysis | makes 30 ATP | uses oxygen | makes glucose :: Keeps going.
+! If the inner membrane leaks H⁺, energy leaves as | heat | ATP | light | glucose :: Uncoupled.
+!n How many turns of the Krebs cycle does one glucose drive? | 2 |  | 0 :: 1 + 1 = 2
+#
+^ I can explain photosynthesis.
+. Switch to the plant cell and find the chloroplasts. | {"params":{"kind":1},"layers":{"inside":true}}
+- **Light reactions** (thylakoid): water split → O₂; **PSII → ETC → PSI** → **NADPH**; H⁺ into lumen → **ATP**. **Calvin** (stroma): **rubisco** fixes CO₂; 3 CO₂ → 1 G3P: 9 ATP, 6 NADPH.
+- **Photorespiration**: rubisco takes O₂ when hot. **C₄** (corn): separate cells; **CAM** (cactus): night.
+- **Limiting factors**: light, CO₂, temperature. Absorption vs. action spectrum.
+- Oxygen comes from **water**.
+> Label ¹⁸O in water => appears in **O₂**
+~ rubisco = the enzyme that fixes CO₂
+~ thylakoid = the membrane sac where light reactions happen
+? The Calvin cycle needs from the light reactions | ATP and NADPH | O₂ and water | glucose | heat :: Energy, electrons.
+? CAM plants open stomata at | night | noon | dawn only | never :: Save water.
+! In the dark with ATP and NADPH supplied, chloroplasts can | make sugar | make O₂ | split water | absorb light :: Calvin.
+! H⁺ builds up in the | thylakoid lumen | stroma | cytosol | nucleus :: Gradient.
+!n How many CO₂ molecules must be fixed for one 6-carbon glucose? | 6 |  | 0 :: 3 × 2 = 6
+@g12 Advanced biology: genetics and evolution | From switch to species.
+#
+^ I can explain gene expression.
+. Open the strands and watch the message being copied. | {"params":{"open":60},"layers":{"rna":true,"protein":true}}
+- **Operons** (prokaryotes): ***lac*** inducible (lactose removes repressor; low glucose → CAP); ***trp*** repressible.
+- **Eukaryotes**: **chromatin**: acetylation opens; methylation of DNA shuts; **transcription factors, enhancers**; **alternative splicing**; miRNA; protein breakdown. **Epigenetics**.
+- Cells differ by **which genes are on**.
+- **Mutations**: frameshift, nonsense, missense, silent.
+> Lactose present, no glucose => *lac* **fully on**
+~ operon = genes controlled together by one switch
+~ epigenetics = heritable changes in gene use without changing DNA sequence
+? A liver cell and a neuron have | the same genes, different expression | different genes | no shared genes | no DNA :: Switches.
+? Adding acetyl groups to histones usually | turns genes on | off | deletes them | copies them :: Loosens.
+! One gene can make several proteins by | alternative splicing | replication | operons | mitosis :: Exons.
+! In the *trp* operon, high tryptophan | switches it off | switches it on | mutates it | does nothing :: Repressible.
+! A nonsense mutation creates | an early stop codon | a new start | no change | an extra chromosome :: Short protein.
+#
+^ I can explain biotechnology.
+. Restriction enzymes cut a ladder like this at exact sequences. | {"params":{"open":0}}
+- **Restriction enzymes** → sticky ends; **ligase**; **plasmid** → **transformation**: insulin. **PCR**: 2ⁿ copies (denature 95, anneal 55, extend 72; *Taq*). **Gel electrophoresis**: − DNA to + end; small goes far. **CRISPR-Cas9**: guide RNA cuts. **Sequencing**, microarrays, GMOs, gene therapy, mRNA vaccines.
+- **Ethics**: privacy, designer babies, access.
+- Marker genes (ampicillin).
+> 5 cycles from 1 => **32** copies
+~ PCR = copying DNA quickly in a tube
+~ plasmid = a small ring of DNA in bacteria
+? On a gel the band that moved farthest is | smallest | largest | most positive | circular :: Pores.
+?n Starting with 10 DNA molecules, how many after 4 PCR cycles? | 160 |  | 0 :: 10 × 2 × 2 × 2 × 2 = 160
+! In CRISPR the guide RNA | finds the target sequence | cuts by itself | makes ATP | seals DNA :: Address.
+!n A linear DNA is cut at 3 sites. How many fragments? | 4 |  | 0 :: 3 + 1 = 4
+! DNA moves to the positive end because its phosphates are | negative | positive | neutral | heavy :: Charge.
+#
+^ I can use Hardy–Weinberg.
+. A change in one letter can make a new allele; now count alleles in a population. | {"params":{"mutation":2},"layers":{"rna":true}}
+- **p + q = 1; p² + 2pq + q² = 1**. Start from the **recessive** share: q² → q.
+- Conditions: no mutation, random mating, no selection, **large**, no gene flow. Break one → **evolution**.
+- **Drift**: bottleneck, founder. **Selection**: directional, stabilizing, disruptive. **Heterozygote advantage** (sickle cell).
+- **Chi-square**: Σ(o − e)²/e.
+> 9% recessive => q = 0.3, p = 0.7; carriers **42%**
+~ allele frequency = the share of one version of a gene
+~ genetic drift = random change in allele frequency
+?n q² = 0.16. What is p? | 0.6 |  | 0 :: 1 − 0.16 ÷ 0.4 = 0.6
+?n With p = 0.6, what share is heterozygous? | 0.48 |  | 0 :: 2 × 0.6 × 0.4 = 0.48
+!n 1 in 100 has a recessive disease. What percent are carriers? | 18 | % | 0 :: 2 × 0.9 × 0.1 × 100 = 18
+! A few birds reach an island and start a population: | founder effect | stabilizing selection | equilibrium | gene flow :: Drift.
+!n Observed 30 and 10; expected 20 and 20. What is chi-square? | 10 |  | 0 :: 10 × 10 ÷ 20 + 10 × 10 ÷ 20 = 10
+#
+^ I can read phylogenies.
+. Species that share more of this sequence share a more recent ancestor. | {"params":{"twist":80}}
+- **Cladogram**: nodes = common ancestors; **clade** = ancestor + all descendants (**monophyletic**). **Shared derived** traits; **outgroup**; **parsimony**. Rotation at nodes changes nothing.
+- **Homology** vs. **analogy** (convergence). **Molecular clock**.
+- **Speciation**: allopatric, sympatric (polyploidy); prezygotic/postzygotic barriers. **Punctuated/gradual**.
+- **Endosymbiosis**; origin of life ~3.5+ bya.
+> Birds nested within reptiles => *reptiles* without birds is **not a clade**
+~ clade = an ancestor and all its descendants
+~ parsimony = choosing the tree with the fewest changes
+? Two species are most closely related if they share | the most recent common ancestor | tips next to each other | size | habitat :: Node.
+? Wings of bats and insects are | analogous | homologous | derived shared | vestigial :: Convergent.
+! Mitochondria having their own circular DNA supports | endosymbiosis | drift | sympatry | parsimony :: Once bacteria.
+! A mountain splits a population: | allopatric speciation | sympatric | polyploidy | bottleneck only :: Barrier.
+! Horse + donkey → sterile mule is a ___ barrier. | postzygotic | prezygotic | habitat | mechanical :: Hybrid.
+@g12 Anatomy and physiology | A tour of the human body, from tissue to heartbeat.
+#
+^ I can describe tissues.
+. The heart wall has muscle, lining and connective tissue all at once. | {"layers":{"muscle":true}}
+- **Epithelial** (covers; simple/stratified; squamous, cuboidal, columnar), **connective** (bone, blood, cartilage, fat, tendons; matrix), **muscle** (skeletal, cardiac, smooth), **nervous**.
+- **Directional terms**: anterior, posterior, superior, inferior, medial, lateral, proximal, distal. Planes: sagittal, frontal, transverse.
+- **Homeostasis**, negative feedback. **Skin**: epidermis, dermis.
+- Organ systems: 11.
+> Elbow vs. wrist => elbow is **proximal**
+~ epithelial tissue = tissue that covers and lines
+~ proximal = nearer the trunk
+? Blood is a type of | connective tissue | muscle | epithelium | nervous tissue :: Matrix = plasma.
+? Tissue suited for diffusion in the lungs: | simple squamous | stratified squamous | cartilage | cardiac :: Thin.
+! The nose is ___ to the ears. | medial | lateral | distal | posterior :: Midline.
+! Voluntary, striped muscle is | skeletal | cardiac | smooth | visceral :: Moves bones.
+! A plane splitting left and right is | sagittal | frontal | transverse | oblique :: Midline.
+#
+^ I can explain skeleton and muscles.
+. Muscle here works by the same sliding filaments as in your arm. | {"params":{"slowmo":0.35},"layers":{"muscle":true}}
+- **206 bones**: axial 80, appendicular 126. Long bone: diaphysis, epiphysis, marrow, **osteoblast** (build)/**osteoclast** (break). Joints: hinge, ball-and-socket, pivot.
+- **Sliding filament**: nerve → **ACh** → Ca²⁺ → troponin moves → **myosin** pulls **actin**; ATP lets go. **Sarcomere** shortens.
+- Antagonists: biceps/triceps. **Tendon** m–b; **ligament** b–b. Slow/fast twitch.
+- Osteoporosis, sprain, tear.
+> After death no ATP => **rigor mortis**
+~ sarcomere = the working unit of a muscle fiber
+~ osteoclast = a cell that breaks down bone
+? What ion exposes actin's binding sites? | Calcium | Sodium | Chloride | Iron :: Troponin.
+?n How many bones are in the appendicular skeleton? | 126 |  | 0 :: 206 − 80 = 126
+! Myosin needs ATP to | release actin | grab actin | make calcium | grow :: Detach.
+! The elbow is mainly a ___ joint. | hinge | pivot | saddle | ball-and-socket :: One plane.
+! When biceps contracts, triceps | relaxes | contracts equally | tears | shortens :: Antagonist.
+#
+^ I can explain the nervous system.
+. Turn on the nerve layer: this signal paces the heart. | {"layers":{"nerve":true}}
+- **CNS** (brain, cord), **PNS**: somatic, **autonomic** (**sympathetic** fight, **parasympathetic** rest). Lobes; cerebellum; brainstem.
+- **Action potential**: rest **−70 mV** (Na⁺/K⁺ pump 3:2) → threshold **−55** → **Na⁺ in** → **K⁺ out** → refractory. All or none. **Myelin**: saltatory.
+- **Synapse**: Ca²⁺ → vesicles → neurotransmitter (ACh, dopamine, serotonin, GABA).
+- **Reflex arc**. MS, Parkinson's.
+> Stronger stimulus => more **frequent** spikes, not bigger
+~ action potential = a quick electrical signal in a neuron
+~ synapse = the gap between neurons
+? Depolarization happens when | sodium rushes in | potassium leaves | calcium leaves | chloride enters :: +.
+? MS damages | myelin | bones | the retina's rods | red cells :: Slows signals.
+!n How much must a neuron at −70 mV change to reach −55 mV? | 15 | mV | 0 :: 70 − 55 = 15
+! The parasympathetic system | slows the heart, aids digestion | widens pupils | frees glucose | raises sweat :: Rest.
+! A drug that blocks reuptake makes neurotransmitter | act longer | vanish | turn to ATP | shrink :: SSRI.
+#
+^ I can explain the cardiovascular system.
+. Raise heart rate and stroke volume; cardiac output is their product. | {"params":{"heartRate":70,"strokeVolume":70},"layers":{"blood":true,"valves":true}}
+- **Path**: vena cava → RA → tricuspid → RV → pulmonary → lungs → LA → mitral → LV → aorta. **CO = HR × SV** ≈ 5 L/min.
+- **ECG**: P (atria), QRS (ventricles), T (reset). **SA node** → AV → bundle → Purkinje. **Lub-dub**: AV, then semilunar valves close.
+- **BP** = CO × resistance; 120/80. **Vessels**; **blood**: RBC, WBC, platelets, plasma; ABO, Rh.
+- Atherosclerosis, stroke.
+> HR 150 × SV 100 mL => **15 L/min**
+~ cardiac output = blood pumped per minute
+~ systole = when the ventricles contract
+?n HR 60 and stroke volume 80 mL. What is cardiac output in L/min? | 4.8 | L/min | 0 :: 60 × 80 ÷ 1000 = 4.8
+? The QRS wave shows | ventricles depolarizing | atria resting | valves | breathing :: Big.
+! The *lub* is made by closing of the | AV valves | semilunar valves | veins | lungs :: Start of systole.
+! Type O negative blood is the universal donor since its cells have | no A, B or Rh antigens | all antigens | no plasma | no iron :: Not attacked.
+! Narrower arterioles make blood pressure | rise | fall | stay | zero :: Resistance.
+@g12 Environmental science | How the planet supports us, and what we ask of it.
+#
+^ I can explain ecosystems.
+- **Energy**: GPP − respiration = **NPP**. **10% rule**. **Biogeochemical cycles**: carbon, **nitrogen** (fixation → nitrification → assimilation → denitrification), phosphorus (no gas), water.
+- **Biomes** by temperature and rain. **Biodiversity**: **keystone**, indicator, niche, **island biogeography** (big + near = more). **Succession**. **Ecosystem services**. **HIPPCO** threats.
+- **Resilience**; tragedy of the commons.
+> Plants make 5,000 kcal, use 2,000 => NPP **3,000**
+~ net primary productivity = energy plants store after their own use
+~ keystone species = one whose loss changes the whole community
+?n Producers hold 40,000 kcal. How much reaches secondary consumers? | 400 | kcal | 0 :: 40000 × 0.1 × 0.1 = 400
+? Which cycle has no large gas stage? | Phosphorus | Carbon | Nitrogen | Water :: Rocks.
+! Bacteria in bean roots do | nitrogen fixation | denitrification | photosynthesis | burning :: N₂ → NH₃.
+! The island with most species is | large and near the mainland | small and far | small and near | large and far :: Theory.
+! Pollination by bees is an | ecosystem service | invasive species | input | externality only :: Benefit.
+#
+^ I can explain population.
+- **Exponential** vs. **logistic**, K. **r-** (many, small) vs. **K-selected** (few, cared for). **Survivorship** I, II, III.
+- **Human**: 8+ billion. **Growth % = (CBR − CDR)/10**. **Doubling = 70/%**. **TFR**; replacement **2.1**. **Age pyramids**. **Demographic transition** 4 stages.
+- Lower TFR: **girls' education**, health care, cities.
+- **IPAT**.
+> 2% a year => doubles in **35 y**
+~ total fertility rate = average children per woman
+~ demographic transition = the fall from high to low birth and death rates
+?n Birth rate is 24 and death rate 10 per 1,000. What is the growth rate in percent? | 1.4 | % | 0 :: (24 − 10) ÷ 10 = 1.4
+?n At 1.4% growth, how many years to double? | 50 | y | 0 :: 70 ÷ 1.4 = 50
+! A pyramid with a wide base means | fast growth ahead | shrinking | stable | old population :: Young.
+! In stage 2 of the transition, | death rates fall while births stay high | both are low | births fall first | both are high :: Boom.
+! Elephants are | K-selected | r-selected | type III | invasive :: Few, long care.
+#
+^ I can explain land and water use.
+- **Soil**: horizons O, A, E, B, C; loam; erosion → contour, terraces, no-till, cover crops. **Green Revolution**; **irrigation** → salinization; **pesticide treadmill** → **IPM**; monoculture; CAFOs. 
+- **Forests**: clear-cut vs. selective. **Fishing**: bycatch, quotas. **Mining**. **Cities**: sprawl, runoff, **heat islands**.
+- **Water**: 2.5% fresh; **aquifers** (Ogallala) overdrawn; dams.
+- **Ecological footprint**.
+> Same spray yearly → resistant bugs => **treadmill**
+~ integrated pest management = using many methods with few chemicals
+~ aquifer = underground rock that holds water
+? The largest use of fresh water worldwide is | farming | homes | industry | cooling :: ~70%.
+? Salty soil builds up from | irrigation water evaporating | rain | compost | terraces :: Salinization.
+! No-till farming mainly reduces | erosion | yield always | rain | seeds :: Cover.
+! Pumping an aquifer near the coast too fast causes | saltwater intrusion | glaciers | acid rain | more springs :: Sea moves in.
+! More pavement in a city leads to | more runoff, less recharge | cooler air | more infiltration | cleaner rivers :: Impermeable.
+#
+^ I can compare energy sources.
+- **Nonrenewable**: coal (lignite → anthracite), oil, gas (**fracking**), **nuclear** (no CO₂ in use; waste). **Renewable**: solar PV/thermal, wind, hydro, geothermal, biomass, tidal; **intermittent** → **storage**, grid.
+- **EROEI**, cost, land, lifecycle CO₂. **Cogeneration**. **Efficiency** first: LED, insulation, transit. **CAFE**.
+- **kWh** math: P × t.
+- Hydrogen carrier.
+> 100 W bulb 10 h a day, 30 d => **30 kWh**
+~ intermittent = not available all the time
+~ cogeneration = using waste heat as well as electricity
+?n A 2,000 W heater runs 6 h a day for 5 days. How many kWh? | 60 | kWh | 0 :: 2 × 6 × 5 = 60
+? Main problem of solar and wind: | intermittency | fuel cost | air pollution | mining uranium :: Storage.
+! Which emits least CO₂ when running? | Nuclear | Coal | Oil | Natural gas :: Fission.
+!n A 40% efficient plant burns 500 MJ of fuel. How much electricity in MJ? | 200 | MJ | 0 :: 500 × 0.4 = 200
+! The cheapest *new energy* is often | using less through efficiency | coal | nuclear | hydrogen :: Negawatts.
+@g12 Pollution and climate change | Where our waste goes, and how to stop making it.
+#
+^ I can explain air pollution.
+- **Criteria pollutants**: CO, Pb, NO₂, O₃, PM, SO₂. **Primary/secondary**. **Photochemical smog**: NOₓ + VOC + sun → **O₃**. **Thermal inversion**. **Acid rain**: SO₂, NOₓ. **Ozone layer**: CFC → **Montreal Protocol** works.
+- Indoor: radon, CO, mold, smoke stoves.
+- Control: **scrubbers**, catalytic converters, electrostatic precipitators. **Clean Air Act**.
+- PM2.5 enters blood.
+> Smog peaks afternoon => needs **sunlight**
+~ secondary pollutant = one formed in the air from others
+~ thermal inversion = warm air trapping cool, dirty air below
+? Ground-level ozone is | a secondary pollutant | primary | good for lungs | a CFC :: Formed.
+? Scrubbers mainly remove | SO₂ | radon | noise | CO₂ only :: Acid rain.
+! The Montreal Protocol is seen as a success because | CFCs fell and the ozone layer is recovering | it ended warming | it banned coal | no one signed :: 1987.
+! Radon enters homes from | rock below | cars | paint | plants :: Lung cancer.
+! *Good up high, bad nearby* describes | ozone | CO₂ | lead | nitrogen :: Layers.
+#
+^ I can explain water pollution.
+- **Point** (pipe) vs. **nonpoint** (runoff). **Eutrophication**: N, P → algae → decomposers → low **DO** → **dead zone**. **BOD**; **oxygen sag**. **Thermal**, pathogens (fecal coliform), heavy metals, oil, plastics.
+- **Bioaccumulation, biomagnification** (Hg, DDT).
+- **Treatment**: primary (settle), secondary (bacteria), tertiary (nutrients), disinfect. **Clean Water Act, SDWA**. Flint.
+- **LD50**, dose–response.
+> Fertilizer in the Mississippi => Gulf **dead zone**
+~ eutrophication = too many nutrients causing algae growth and oxygen loss
+~ biomagnification = toxins rising in concentration up the food chain
+? High BOD means | much organic waste, less oxygen | clean water | cold water | no bacteria :: Microbes use O₂.
+? The highest mercury is found in | top predators | plankton | plants | water :: Magnify.
+! Secondary sewage treatment uses | bacteria | screens | chlorine | sand only :: Break down.
+! Warm water harms fish because it | holds less oxygen | is salty | is acidic | is clear :: DO.
+! Runoff from many farms is ___ pollution. | nonpoint | point | thermal | primary :: Spread.
+#
+^ I can explain waste.
+- **MSW**: US ~4.5–5 lb a person a day. **Sanitary landfill**: clay/plastic liner, **leachate** pipes, methane capture. **Incineration**: less volume, ash, toxins. **Recycling**, **compost**, **reduce** first. **E-waste**: lead, gold. **Hazardous**: **RCRA, CERCLA (Superfund)**; Love Canal; brownfields.
+- **Life-cycle analysis**; circular economy; producer responsibility.
+- **Ocean plastic**: microplastics.
+> Banana peel in landfill, no air => **methane**
+~ leachate = liquid that seeps through a landfill
+~ composting = turning organic waste into soil
+? Best order: | reduce, reuse, recycle | recycle, burn, reduce | bury, burn, reuse | reuse, bury, reduce :: Hierarchy.
+? Superfund (CERCLA) pays to | clean up old toxic sites | build landfills | recycle cans | plant trees :: 1980.
+!n A city of 200,000 makes 4.5 lb each a day. How many tons (2,000 lb) a day? | 450 | tons | 0 :: 200000 × 4.5 ÷ 2000 = 450
+! A drawback of incineration is | toxic ash and air pollution | more volume | leachate only | no energy :: Filters.
+! Recycling aluminum saves about | 95% of the energy | 5% | none | 30% :: Ore is costly.
+#
+^ I can explain global change.
+- **Greenhouse gases**: CO₂ (~425 ppm; 280 before), CH₄ (~28× over 100 y), N₂O, CFCs. +**~1.2–1.5°C**. Evidence: ice cores, isotopes, satellites. **Feedbacks**: ice–albedo, permafrost, water vapor.
+- **Effects**: sea level (thermal expansion + ice), storms, drought, coral, ranges. **Ocean acidification**: pH 8.2 → 8.1.
+- **Mitigation** (cut: renewables, forests, carbon price) vs. **adaptation**. **Kyoto, Paris**. Climate **justice**.
+- Weather ≠ climate.
+> Which melting ice raises the sea most: floating sea ice or ice on land? => Ice on **land**; floating ice already pushes its own weight of water aside
+~ mitigation = cutting the causes of climate change
+~ adaptation = adjusting to its effects
+? Less ice → darker sea → more warming is | positive feedback | negative | adaptation | weather :: Amplifies.
+? CO₂ dissolving in the sea | lowers pH | raises pH | adds oxygen | cools it :: Carbonic acid.
+! Building sea walls is | adaptation | mitigation | feedback | offsetting :: Effects.
+!n CO₂ rose from 280 to 420 ppm. What percent rise is that? | 50 | % | 0 :: (420 − 280) ÷ 280 × 100 = 50
+! One cold day does not disprove warming since | climate is a long-term average | thermometers fail | CO₂ is low | it is night :: 30 years.
+@g12 Astronomy and cosmology | The universe as a history book written in light.
+#
+^ I can explain stellar evolution.
+. A star's mass sets how fast planets must orbit; change the mass here. | {"params":{"mass":2},"layers":{"path":true}}
+- **HR diagram**: luminosity vs. temperature; main sequence. **Hydrostatic equilibrium**: gravity = pressure. **Mass is destiny**: life ∝ M/L ≈ **M^{−2.5}**.
+- **Low**: red giant (He flash) → planetary nebula → **white dwarf** (< **1.4 M☉**, Chandrasekhar). **High**: supergiant → iron core → **supernova II** → **neutron star/pulsar** or **black hole**. **Type Ia**: white dwarf over the limit.
+- Heavy elements: supernovae, neutron-star mergers.
+- **Spectral** O B A F G K M.
+> Why stop at iron? => Fusing iron **takes** energy
+~ white dwarf = the hot, dense core left by a sun-like star
+~ hydrostatic equilibrium = balance of gravity and pressure
+? The Sun will end as a | white dwarf | black hole | neutron star | pulsar :: Low mass.
+? A massive star lives | shorter | longer | the same | forever :: Burns fast.
+! Hot, dim stars at the lower left of the HR diagram are | white dwarfs | red giants | supergiants | main-sequence M :: Small.
+! A pulsar is a spinning | neutron star | white dwarf | planet | galaxy :: Beams.
+! Coolest class: | M | O | G | A :: Red.
+#
+^ I can explain galaxies.
+. Planets farther out move slower. In galaxies the outer stars do not: a clue to dark matter. | {"params":{"speed":29.8},"layers":{"path":true,"velocity":true}}
+- **Types**: spiral (Sa–Sc, barred), elliptical, irregular (**Hubble** fork). **Milky Way**: ~100–400 billion stars, 100,000 ly; Sun 26,000 ly out. **Sgr A***: 4 million M☉.
+- **Flat rotation curves** (Vera **Rubin**) → **dark matter** ~85% of matter. **Lensing**.
+- **AGN, quasars**. Mergers: Andromeda in ~4–5 billion y. Clusters, filaments.
+- Population I/II.
+> Outer stars too fast for visible mass => **dark matter**
+~ dark matter = unseen matter known by its gravity
+~ quasar = a very bright galaxy core fed by a black hole
+? Vera Rubin measured | galaxy rotation | star color | comets | redshift of the Sun :: Flat.
+? Galaxies with little gas and old stars: | ellipticals | spirals | irregulars | nebulae :: Red.
+! The Milky Way is a | barred spiral | elliptical | irregular | quasar :: Disk.
+! At the center of most large galaxies is | a supermassive black hole | a white dwarf | a void | the Sun :: Sgr A*.
+! Light bent by a galaxy cluster shows | its total mass, dark included | its color | its age | its spin :: Lens.
+#
+^ I can explain expansion.
+. Gravity pulls things together here; on the largest scale, space itself stretches. | {"params":{"speed":42},"layers":{"gravity":true}}
+- **Hubble's law v = H₀d**, H₀ ≈ **70 km/s/Mpc**. Redshift z = Δλ/λ. Age ≈ 1/H₀ ≈ **13.8 billion y**. Space expands; no center.
+- **Big Bang** evidence: expansion, **CMB** 2.7 K (1965), H:He 75:25, galaxy evolution. **Inflation**.
+- **Distance ladder**: parallax (d = 1/p pc), **Cepheids** (Leavitt), Type Ia.
+- 1998: **accelerating** → **dark energy** ~68%; dark matter 27; ordinary **5%**.
+> d = 100 Mpc => **7,000 km/s**
+~ cosmic microwave background = leftover glow of the early hot universe
+~ dark energy = whatever drives the faster expansion
+?n With H₀ = 70, how far in Mpc is a galaxy receding at 3,500 km/s? | 50 | Mpc | 0 :: 3500 ÷ 70 = 50
+?n A star's parallax is 0.05 arcseconds. How far is it in parsecs? | 20 | pc | 0 :: 1 ÷ 0.05 = 20
+! The expansion has its center | nowhere: every place sees others move away | at Earth | at the Sun | in Andromeda :: Raisin bread.
+! Type Ia supernovae in 1998 showed expansion is | speeding up | slowing | stopped | reversed :: Dark energy.
+! Ordinary matter makes up about what share of the universe? | 5% | 27% | 68% | 95% :: Small.
+#
+^ I can explain how exoplanets are found.
+. The star is tugged too: a massive planet makes its star wobble. | {"params":{"speed":29.8,"mass":1},"layers":{"path":true,"gravity":true}}
+- **Transit**: dip = (R_p/R_*)²; radius. **Radial velocity**: Doppler wobble; mass. Both → **density**. Direct imaging, microlensing, astrometry. ~6,000+ known. **Kepler, TESS, JWST**.
+- First sun-like: 51 Peg b, 1995: **hot Jupiter**. **Habitable zone**: liquid water. **Biosignatures**: O₂ + CH₄. **Drake equation**; Fermi paradox.
+- Formation: disk, frost line, migration.
+> Planet 0.1 × star's radius => dip **1%**
+~ transit = a planet passing in front of its star
+~ habitable zone = distances where liquid water could last
+?n A planet's radius is 0.05 of its star's. What percent dip does it make? | 0.25 | % | 0 :: 0.05 × 0.05 × 100 = 0.25
+? Radial velocity gives a planet's | mass (minimum) | color | radius | moons :: Tug.
+! The easiest planets to find were | big and close to the star | small and far | rocky and cold | without orbits :: Hot Jupiters.
+! A red dwarf's habitable zone is | closer in | farther out | the same as ours | absent :: Dim.
+! Oxygen together with methane is interesting because | something must keep making them | they are colored | they are heavy | stars make them :: React away.
+@g12 Advanced chemistry: bonding and intermolecular forces | Predict shape, then predict behavior.
+#
+^ I can use Lewis structures.
+. Set 4 bonds and no lone pairs: methane's shape. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true,"lone":true}}
+- Count e⁻; skeleton; octets; multiple bonds; **expanded octet** (P, S, Xe), deficient (B, Be), radicals (NO).
+- **Formal charge** = V − (nonbonding + ½ bonding): near 0, negative on more electronegative.
+- **Resonance**: average; bond order NO₃⁻ = 4/3. **Bond energy/length**.
+- **Lattice energy** ∝ q₁q₂/r.
+> SO₄²⁻ with two S=O: FC on S => **0**
+~ formal charge = a bookkeeping charge for judging structures
+~ bond order = number of bonds between two atoms, averaged
+?n How many valence electrons has XeF₄? | 36 |  | 0 :: 8 + 4 × 7 = 36
+? Best structure has formal charges | closest to zero | all +2 | on H | largest :: Stable.
+!n What is the bond order in O₃? | 1.5 |  | 0 :: 3 ÷ 2 = 1.5
+! Which breaks the octet with too few electrons? | BF₃ | CF₄ | NF₃ | CO₂ :: 6.
+! The carbonate ion's three C–O bonds are | equal in length | one short, two long | all double | ionic :: Resonance.
+#
+^ I can use VSEPR and hybridization.
+. Change bonds and lone pairs and read the angle. | {"params":{"bonds":3,"lone":1},"layers":{"atoms":true,"lone":true,"angle":true}}
+- **Domains**: 2 linear **sp** 180; 3 trigonal **sp²** 120; 4 tetrahedral **sp³** 109.5; 5 bipyramidal; 6 octahedral. Lone pairs squeeze: NH₃ 107, H₂O 104.5; bent, seesaw, T, square planar.
+- **σ** (head-on) 1 per bond; **π** (side) extra. Double = 1σ + 1π. π stops rotation.
+- **Polar** if dipoles do not cancel.
+- Delocalized π.
+> HCN: C has 2 domains => **sp**, linear; 2 σ, 2 π
+~ hybridization = mixing atomic orbitals into equal ones
+~ sigma bond = a bond from head-on overlap
+? SF₄ (4 bonds, 1 lone pair) is | seesaw | tetrahedral | square planar | T-shaped :: 5 domains.
+?n How many sigma bonds has C₂H₄? | 5 |  | 0 :: 4 + 1 = 5
+! The carbon in H₂C=O is | sp² | sp | sp³ | dsp :: 3 domains.
+! XeF₄ is nonpolar since it is | square planar | bent | seesaw | pyramidal :: Cancels.
+! Smallest angle: | H₂O | NH₃ | CH₄ | BF₃ :: Two lone pairs.
+#
+^ I can explain intermolecular forces.
+. Picture many of these molecules together: their shapes and lone pairs decide how they stick. | {"params":{"bonds":2,"lone":2},"layers":{"atoms":true,"lone":true}}
+- **London** (polarizability: more e⁻, surface) < dipole < **H-bond** (N, O, F) < ion–dipole.
+- → boiling point, **vapor pressure** (inverse), viscosity, surface tension, solubility.
+- **Branched** boils lower than straight. Large dispersion can beat dipole.
+- **Chromatography**: R_f = spot/solvent. **Beer–Lambert** A = εbc.
+> Pentane 36°C vs. neopentane 9.5°C => **surface contact**
+~ polarizability = how easily an electron cloud is distorted
+~ vapor pressure = pressure of vapor above its liquid
+? Highest vapor pressure at 25°C: | CH₃OCH₃ | CH₃CH₂OH | H₂O | HOCH₂CH₂OH :: Weakest forces.
+? NaCl in water is held by | ion–dipole forces | London only | covalent bonds | metallic bonds :: Hydration.
+! Why does I₂ (solid) have stronger forces than F₂ (gas)? | More electrons, more polarizable | H-bonds | Dipoles | Ions :: Dispersion.
+!n A dye spot moves 3 cm while solvent moves 7.5 cm. What is R_f? | 0.4 |  | 0 :: 3 ÷ 7.5 = 0.4
+!n Absorbance is 0.30 at 0.10 M. What concentration gives 0.45 in the same cell? | 0.15 | M | 0 :: 0.45 ÷ 0.3 × 0.1 = 0.15
+#
+^ I can compare solids.
+. A tetrahedral center like this, repeated without end, makes diamond. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true,"cage":true}}
+- **Ionic** (high mp, brittle, conducts molten), **molecular** (low), **network** (C, SiO₂, SiC), **metallic**. **Graphite**: sp² layers, slides, conducts.
+- **Unit cells**: SC 1 (52%), BCC 2 (68%), FCC 4 (74%). ρ = nM/(N_A V).
+- **Semiconductor doping**: P in Si **n-type**; B **p-type**. Alloys.
+- **Amorphous**: glass.
+> Al in Si has 3 valence e⁻ => **p-type** holes
+~ unit cell = the smallest repeating part of a crystal
+~ doping = adding impurities to change conductivity
+?n How many atoms are in an FCC cell? | 4 |  | 0 :: 8 ÷ 8 + 6 ÷ 2 = 4
+? Melts at 1,700°C, does not conduct, very hard: | SiO₂ | NaCl | ice | copper :: Network.
+! Graphite conducts because of | delocalized π electrons | ions | water | impurities :: Layers.
+! Arsenic in silicon makes it | n-type | p-type | ionic | metallic :: 5 valence.
+! Which melts lowest? | CO₂ | MgO | Fe | diamond :: Molecular.
+@g12 Advanced chemistry: kinetics and equilibrium | Speed first, then balance.
+#
+^ I can use rate laws.
+- **rate = k[A]^{m}[B]^{n}** from experiments. **Integrated**: **0**: [A] = [A]₀ − kt; **1st**: ln[A] = ln[A]₀ − kt; **t½ = 0.693/k**; **2nd**: 1/[A] = 1/[A]₀ + kt.
+- Straight plot tells order. Units of k: M^{1−n}/s.
+- **Initial rates** method.
+- Sign: rate = −(1/a)Δ[A]/Δt.
+> [A] ×2, rate ×8 => order **3**
+~ rate constant = k; depends on temperature
+~ order = the power of a concentration in the rate law
+? ln[A] vs. t is a straight line. The order is | 1 | 0 | 2 | 3 :: Slope −k.
+?n First-order k = 0.0231 per min. What is the half-life in minutes? | 30 | min | 0.01 :: 0.693 ÷ 0.0231 = 30
+!n [A] doubles: rate × 4. [B] doubles: rate × 2. What is the overall order? | 3 |  | 0 :: 2 + 1 = 3
+! Units of k for a second-order reaction: | 1/(M·s) | 1/s | M/s | M²/s :: Rate ÷ M².
+!n For 2A → B, A is used at 0.06 M/s. What is the rate of B forming? | 0.03 | M/s | 0 :: 0.06 ÷ 2 = 0.03
+#
+^ I can test mechanisms.
+- **Elementary steps** add to the overall; rate law of a step = its **molecularity**. **Slow step** decides. **Intermediate** (made, then used), **catalyst** (used, then remade).
+- Fast equilibrium first: substitute for the intermediate.
+- **Arrhenius** k = Ae^{−E_a/RT}; ln k vs. 1/T slope = **−E_a/R**.
+- **Energy profile**: peaks = transition states.
+> NO₂ + NO₂ → NO₃ + NO (slow) => rate = **k[NO₂]²**
+~ intermediate = a species made in one step and used in a later one
+~ transition state = the highest-energy arrangement in a step
+? Step 1: A + X → AX; step 2: AX + B → AB + X. X is | a catalyst | an intermediate | a product | a reactant only :: Returns.
+? In that mechanism AX is | an intermediate | a catalyst | a product | inert :: Made, used.
+!n An energy diagram has 3 peaks. How many steps? | 3 |  | 0 :: 1 + 1 + 1 = 3
+! A mechanism must match | the overall equation and the rate law | color | ΔH only | mass of catalyst :: Two tests.
+! A large activation energy makes rate | more sensitive to temperature | faster | independent of T | zero order :: Steep.
+#
+^ I can use equilibrium.
+- **K_c, K_p = K_c(RT)^{Δn}**. **Q vs. K**. Reverse 1/K; add → multiply; ×n → power n.
+- **ICE**; small K: x negligible (<5%).
+- **K_sp**: AgCl s²; CaF₂ 4s³. **Common ion** lowers solubility. Q > K_sp → precipitate.
+- **Le Châtelier**; only T changes K.
+> K_sp(AgCl) = 1.8 × 10^{−10} => s = **1.3 × 10^{−5} M**
+~ solubility product = the equilibrium constant for dissolving a solid
+~ common-ion effect = lower solubility when an ion is already present
+? K = 1 × 10⁻²⁰ means at equilibrium | mostly reactants | mostly products | equal | no reaction ever :: Small.
+?n K for A ⇌ B is 4. What is K for 2B ⇌ 2A? | 0.0625 |  | 0 :: 1 ÷ (4 × 4) = 0.0625
+!n H₂ + I₂ ⇌ 2HI, K = 64, start 1 M each. What is [HI] at equilibrium? | 1.6 | M | 0 :: 2 × 0.8 = 1.6
+! K_sp for Ag₂CrO₄ with solubility s is | 4s³ | s² | 2s² | s³ :: (2s)²s.
+! AgCl dissolves least in | 0.1 M NaCl | water | 0.1 M KNO₃ | 0.1 M NaNO₃ :: Common ion.
+#
+^ I can use acid–base equilibria.
+- **K_a·K_b = 1 × 10^{−14}**; weak: [H⁺] ≈ √(K_{a}C). % ionized rises on dilution.
+- **Salts**: NaF basic; NH₄Cl acidic; NaCl neutral. **Buffer**: pH = pK_a + log([A⁻]/[HA]).
+- **Titration**: half-eq. **pH = pK_a**; weak/strong eq. pH > 7; indicator pK near eq. pH. **Polyprotic**: K_a1 ≫ K_a2.
+- Strength: H–X weaker bond; more O; more electronegative.
+> 0.10 M HA, K_a 1.0 × 10^{−5} => [H⁺] = 10^{−3}: pH **3**
+~ percent ionization = the share of a weak acid that gives up H⁺
+~ equivalence point = where moles of acid and base match
+? A solution of KCN (HCN is weak) is | basic | acidic | neutral | inert :: CN⁻ takes H⁺.
+?n pKₐ = 4.7 and the buffer has 0.1 M acid and 0.1 M base. What is its pH? | 4.7 |  | 0 :: 4.7 + 0 = 4.7
+! Strongest acid: | HClO₄ | HClO₃ | HClO₂ | HClO :: More O.
+!n 25 mL of 0.1 M weak acid is titrated with 0.1 M NaOH. At how many mL is pH = pKₐ? | 12.5 | mL | 0 :: 25 ÷ 2 = 12.5
+! Diluting a weak acid makes its percent ionization | rise | fall | stay | zero :: Shift right.
+@g12 Advanced chemistry: thermodynamics and electrochemistry | Will it happen, and can it light a bulb?
+#
+^ I can explain entropy.
+- **S**: ways to spread energy and matter. gas ≫ liquid > solid; more moles of gas, mixing, higher T, larger molecules → up.
+- **ΔS° = ΣnS°(prod) − ΣnS°(react)**. S°(element) ≠ 0. **2nd law**: ΔS_univ > 0.
+- ΔS_surr = −ΔH/T.
+- **3rd**: perfect crystal at 0 K: 0.
+> N₂ + 3H₂ → 2NH₃ => 4 → 2 mol gas: ΔS **negative**
+~ entropy = a measure of how spread out energy and matter are
+~ microstate = one possible arrangement
+? Which has ΔS > 0? | CaCO₃(s) → CaO(s) + CO₂(g) | H₂O(g) → H₂O(l) | 2H₂ + O₂ → 2H₂O(l) | Ag⁺ + Cl⁻ → AgCl(s) :: Gas made.
+?n ΔH = −60,000 J at 300 K. What is ΔS of the surroundings in J/K? | 200 | J/K | 0 :: 60000 ÷ 300 = 200
+! Highest S° per mole at 25°C: | C₃H₈(g) | CH₄(g) | H₂O(l) | C(s) :: Big gas.
+!n S° values: A 50, B 120 J/K. What is ΔS° for 2A → B? | 20 | J/K | 0 :: 120 − 2 × 50 = 20
+! Water freezing below 0°C is spontaneous though its entropy falls, since | the surroundings gain more | ice is hot | S rises | no law applies :: Heat out.
+#
+^ I can use Gibbs energy.
+- **ΔG = ΔH − TΔS** (K; match kJ). **< 0 spontaneous** (thermodynamically favored). −,+: always; +,−: never; −,−: low T; +,+: high T. T = ΔH/ΔS at balance.
+- **ΔG° = −RT ln K**; ΔG = ΔG° + RT ln Q.
+- **Coupling**: ATP drives. Favored ≠ fast (diamond).
+- ΔG = 0 at equilibrium.
+> ΔH 40 kJ, ΔS 100 J/K => above **400 K**
+~ Gibbs free energy = energy available to do work
+~ spontaneous = able to happen without outside energy
+?n ΔH = −100 kJ, ΔS = −0.2 kJ/K, T = 300 K. What is ΔG in kJ? | -40 | kJ | 0 :: 300 × 0.2 − 100 = -40
+? K > 1 means ΔG° is | negative | positive | zero | infinite :: −RT ln K.
+!n ΔH = 30 kJ and ΔS = 0.1 kJ/K. Above what temperature in K is it spontaneous? | 300 | K | 0 :: 30 ÷ 0.1 = 300
+! Diamond → graphite has ΔG < 0 yet is not seen because | activation energy is huge | ΔH is 0 | K < 1 | it is a gas :: Kinetics.
+! ΔH > 0 and ΔS < 0: | never spontaneous | always | high T only | low T only :: Both against.
+#
+^ I can explain galvanic cells.
+- **Anode** oxidation (−), **cathode** reduction (+); e⁻ anode → cathode; **salt bridge** keeps charge even.
+- **E°cell = E°cathode − E°anode**; do **not** multiply E by coefficients. **ΔG° = −nFE°**, F = 96,485. **Nernst**: E = E° − (0.0592/n) log Q.
+- E = 0: dead battery, equilibrium. Concentration cell.
+- Better oxidizer: higher E°_red.
+> Zn (−0.76), Cu (+0.34) => **1.10 V**
+~ galvanic cell = a cell that makes electricity from a spontaneous reaction
+~ salt bridge = a path for ions between half-cells
+?n Ag⁺/Ag is +0.80 V and Ni²⁺/Ni −0.25 V. What is E°cell? | 1.05 | V | 0 :: 0.8 + 0.25 = 1.05
+? During discharge the zinc anode | loses mass | gains mass | is unchanged | melts :: Zn → Zn²⁺.
+! Removing the salt bridge makes the voltage | drop to 0 | double | rise | reverse :: Charge builds.
+! E° > 0 means K is | greater than 1 | less than 1 | 0 | 1 :: Favored.
+! Raising [Cu²⁺] in Zn–Cu makes E | rise a little | fall | 0 | unchanged :: Smaller Q.
+#
+^ I can explain electrolysis.
+- Outside power drives a **nonspontaneous** reaction: plating, Al (Hall–Héroult), Cl₂, charging. Anode is **+**.
+- **q = It; mol e⁻ = q/F; mass = (ItM)/(nF)**.
+- Water competes: aqueous NaCl → H₂ + Cl₂ + NaOH; molten → Na.
+- Protect iron: **sacrificial anode** (Zn, Mg), plating.
+> 2 A for 9,650 s, Cu²⁺ => 0.2 mol e⁻ → 0.1 mol = **6.35 g**
+~ electrolysis = using electricity to force a reaction
+~ faraday = the charge of one mole of electrons
+?n 5 A flows for 1,930 s. How many moles of electrons (F = 96,500)? | 0.1 | mol | 0 :: 5 × 1930 ÷ 96500 = 0.1
+?n With 0.6 mol of electrons, how many moles of Al form from Al³⁺? | 0.2 | mol | 0 :: 0.6 ÷ 3 = 0.2
+! To silver-plate a spoon, make it the | cathode | anode | salt bridge | wire :: Ag⁺ + e⁻.
+! Zinc blocks on a ship's hull | rust in place of the steel | add speed | are for weight | stop barnacles :: Sacrifice.
+! In both kinds of cells, reduction occurs at the | cathode | anode | bridge | battery :: Red cat.
+@g12 Organic chemistry basics | Carbon's endless building set.
+#
+^ I can name hydrocarbons.
+. Each carbon in an alkane looks like this: four bonds, tetrahedral. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true,"angle":true}}
+- **Alkane** C_{n}H_{2n+2}; **alkene** C_{n}H_{2n}; **alkyne** C_{n}H_{2n−2}; cyclo; **aromatic** benzene. meth, eth, prop, but, pent, hex, hept, oct, non, dec.
+- **Naming**: longest chain; lowest numbers; alkyl groups; alphabetical; di, tri.
+- **Skeletal** drawings: corners = C.
+- Boiling rises with length; combustion; saturated.
+> CH₃CH(CH₃)CH₂CH₃ => **2-methylbutane**
+~ saturated = having only single C–C bonds
+~ skeletal formula = a zigzag drawing where corners are carbons
+?n How many hydrogens has an alkane with 8 carbons? | 18 |  | 0 :: 2 × 8 + 2 = 18
+? C₅H₁₀ with a double bond is | a pentene | pentane | pentyne | benzene :: Alkene.
+! CH₃CH=CHCH₃ is | 2-butene | 1-butene | butane | 3-butene :: Lowest number.
+! Highest boiling point: | octane | propane | pentane | methane :: Longest.
+! Benzene's ring is special since its electrons are | shared around the ring | ionic | absent | in lone pairs :: Aromatic.
+#
+^ I can recognize functional groups.
+. An oxygen with two bonds and two lone pairs: the shape inside an alcohol. | {"params":{"bonds":2,"lone":2},"layers":{"atoms":true,"lone":true}}
+- **Alcohol** –OH (-ol); **ether** R–O–R; **aldehyde** –CHO (-al); **ketone** C=O (-one); **carboxylic acid** –COOH (-oic); **ester** –COO– (fruit smells); **amine** –NH₂; **amide** –CONH–; halide.
+- **Reactions**: addition (alkenes), substitution (alkanes), **esterification**, oxidation: primary alcohol → aldehyde → acid; secondary → ketone.
+- –OH, –COOH: H-bond, soluble when small.
+> CH₃COCH₃ => **propanone** (acetone)
+~ functional group = atoms that give a molecule its typical reactions
+~ ester = a compound from an acid and an alcohol
+? CH₃CH₂OH is | ethanol | ethanal | ethanoic acid | ethane :: -ol.
+? Acid + alcohol → ester + | water | CO₂ | H₂ | salt :: Condensation.
+! CH₃COOH contains a | carboxyl group | ketone only | amine | ether :: Acid.
+! Which decolorizes bromine water quickly? | Ethene | Ethane | Propane | Hexane :: Addition.
+! Oxidizing 2-propanol gives | propanone | propanal | propanoic acid | propane :: Secondary.
+#
+^ I can identify isomers.
+. Imagine four different groups on this center: its mirror image will not match it. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true,"cage":true}}
+- **Structural**: different connections. **Geometric** cis/trans (E/Z): needs C=C with two different groups each. **Enantiomers**: mirror images at a **chiral** carbon (4 different groups); R/S; turn polarized light.
+- **Racemic** 50:50. Thalidomide; smell of carvone.
+- Conformers are not isomers.
+- C₄H₁₀ 2; C₅H₁₂ 3; C₆H₁₄ 5.
+> 2-butanol C2: H, OH, CH₃, C₂H₅ => **chiral**
+~ isomers = same formula, different structure
+~ chiral = not the same as its mirror image
+? How many structural isomers has C₅H₁₂? | 3 | 2 | 5 | 1 :: Pentane, isopentane, neopentane.
+? Which shows cis–trans isomers? | CHCl=CHCl | CH₂=CH₂ | CH₃CH₃ | CCl₂=CH₂ :: Two different each.
+! Your hands are like | enantiomers | structural isomers | conformers | polymers :: Mirror.
+! Which has a chiral carbon? | CHBrClF | CH₂Cl₂ | CH₃Cl | CCl₄ :: Four different.
+! Ethanol and dimethyl ether (C₂H₆O) are | structural isomers | enantiomers | the same | cis–trans :: Connections.
+#
+^ I can explain polymers.
+. Each carbon along a plastic chain keeps this shape, thousands of times. | {"params":{"bonds":4,"lone":0},"layers":{"atoms":true}}
+- **Addition**: alkenes open: polyethylene, PVC, polystyrene. **Condensation**: lose water: nylon, polyester (PET), proteins, starch.
+- **LDPE** branched, soft; **HDPE** straight, dense. **Cross-links** (vulcanized rubber). **Thermoplastic** remelts; **thermoset** not.
+- Natural: cellulose, DNA, silk.
+- Waste: recycling codes, biodegradable PLA, microplastics.
+> n CH₂=CHCl => **–(CH₂–CHCl)_n–** PVC
+~ monomer = a small unit that joins into a polymer
+~ cross-link = a bond between polymer chains
+? Nylon forms by | condensation | addition | cracking | hydrolysis :: Amide + water.
+? HDPE is stronger than LDPE because its chains | pack closely | are shorter | are ionic | hold water :: Unbranched.
+! Which cannot be remelted? | A thermoset | A thermoplastic | HDPE | PET :: Cross-linked.
+!n A polyethylene molecule has mass 56,000; the monomer is 28. How many units? | 2000 |  | 0 :: 56000 ÷ 28 = 2000
+! Breaking a polymer by adding water is | hydrolysis | condensation | addition | vulcanizing :: Digestion.
+@g12 Physics with calculus: mechanics | The same physics, with derivatives and integrals.
+#
+^ I can use calculus for motion.
+. Watch the velocity arrow turn: acceleration is its derivative. | {"params":{"speed":29.8},"layers":{"path":true,"velocity":true}}
+- **v = dx/dt, a = dv/dt**; Δx = ∫v dt; Δv = ∫a dt. a = v dv/dx.
+- Constant a gives the usual formulas. Vectors by component.
+- **Drag**: m dv/dt = mg − bv → v = (mg/b)(1 − e^{−bt/m}); τ = m/b.
+- **Uniform circular**: a = v²/r.
+> x = 2t³ − 6t => v = 6t² − 6; rest at **t = 1**; a = 12t
+~ terminal speed = the steady speed where drag balances gravity
+?n x = 4t² + 3t. What is v at t = 2? | 19 | m/s | 0 :: 8 × 2 + 3 = 19
+?n a = 6t, v(0) = 2. What is v at t = 3? | 29 | m/s | 0 :: 3 × 9 + 2 = 29
+!n v = 3t² for 0 ≤ t ≤ 4. What is the displacement? | 64 | m | 0 :: 4 × 4 × 4 = 64
+!n m = 2 kg, b = 4 kg/s, g = 10. With drag bv, what is the terminal speed? | 5 | m/s | 0 :: 2 × 10 ÷ 4 = 5
+! After one time constant from rest, a falling body with linear drag has about | 63% of terminal speed | 37% | 50% | 100% :: 1 − 1/e.
+#
+^ I can use calculus for energy.
+. Show the well: a potential energy curve whose slope is the pull. | {"params":{"speed":29.8},"layers":{"well":true,"path":true}}
+- **W = ∫F·dr**; **F = −dU/dx**; P = dW/dt = F·v. Spring U = ½kx². Gravity **U = −GMm/r**.
+- **Equilibrium**: dU/dx = 0; min stable, max unstable. **Turning points** E = U.
+- **Escape** v = √(2GM/r). Orbit E = −GMm/2r.
+- **Impulse** J = ∫F dt.
+> U = x² − 4x => F = 4 − 2x; equilibrium **x = 2**, stable
+~ turning point = where kinetic energy is zero
+~ stable equilibrium = a minimum of potential energy
+?n F = 6x² N. What work is done from x = 0 to 2 m? | 16 | J | 0 :: 2 × 8 = 16
+?n U = 3x² J. What is F at x = 2? | -12 | N | 0 :: 0 − 6 × 2 = -12
+!n F = 10t N acts from t = 0 to 4 s. What is the impulse? | 80 | N·s | 0 :: 5 × 16 = 80
+! At a maximum of U(x), equilibrium is | unstable | stable | impossible | neutral always :: Rolls off.
+! Escape speed compared with circular orbit speed at the same r is larger by | √2 | 2 | π | 4 :: 2GM vs. GM.
+#
+^ I can use calculus for rotation.
+. The planet sweeps equal areas in equal times: angular momentum stays the same. | {"params":{"speed":26},"layers":{"areas":true,"path":true}}
+- **I = ∫r² dm**; rod center ML²/12, end ML²/3; disk ½MR²; sphere ⅖MR². **Parallel axis** I = I_{cm} + Md².
+- **τ = r × F = Iα = dL/dt**; **L = r × p = Iω**. Rolling: a = g sin θ/(1 + I/MR²).
+- **Center of mass** ∫x dm/M.
+- W = ∫τ dθ.
+> Disk rolling down 30°, g = 10 => 5/1.5 = **3.33 m/s²**
+~ parallel-axis theorem = shifting an axis adds Md²
+~ moment of inertia = rotational inertia
+?n A 6 kg rod is 2 m long. What is I about its end? | 8 | kg·m² | 0 :: 6 × 4 ÷ 3 = 8
+?n A disk has I_cm = 4, M = 2 kg. What is I about a parallel axis 3 m away? | 22 | kg·m² | 0 :: 4 + 2 × 9 = 22
+!n L = 3t² + 2t. What is the torque at t = 2? | 14 | N·m | 0 :: 6 × 2 + 2 = 14
+! Which reaches the bottom last? | Hoop | Disk | Solid sphere | A sliding block without friction :: Largest I.
+! A planet at closest approach moves fastest because | L is conserved | E grows | its mass falls | I rises :: r small.
+#
+^ I can solve oscillation equations.
+. Seen edge-on, a circular orbit is simple harmonic motion. | {"params":{"speed":29.8},"layers":{"path":true}}
+- **d²x/dt² = −ω²x** → x = A cos(ωt + φ); v_max = Aω; a_max = Aω².
+- Spring **ω = √(k/m)**; pendulum √(g/L); **physical** √(mgd/I); torsion √(κ/I).
+- E = ½kA². x and v: (v/ω)² + x² = A².
+- Damped, driven, resonance.
+> x'' = −25x => ω = 5, T = **1.26 s**
+~ phase constant = φ; sets where the motion starts
+~ angular frequency = ω = 2πf
+?n k = 200 N/m and m = 2 kg. What is ω? | 10 | rad/s | 0 :: 200 ÷ 2 ÷ 10 = 10
+?n With A = 0.3 m and ω = 10, what is the maximum speed? | 3 | m/s | 0 :: 0.3 × 10 = 3
+!n For that oscillator, what is the greatest acceleration? | 30 | m/s² | 0 :: 0.3 × 100 = 30
+! At x = A/2 the potential energy is what share of the total? | 1/4 | 1/2 | 3/4 | 1/8 :: x².
+! x'' = −9x + 0 has period | 2π/3 | 2π/9 | 6π | 3 :: ω = 3.
+@g12 Physics with calculus: electricity and magnetism | Four laws that run the modern world.
+#
+^ I can use Gauss's law.
+- **∮E·dA = Q_enc/ε₀**, ε₀ = 8.85 × 10^{−12}. Use symmetry: **sphere** kQ/r²; inside uniform ball ∝ r; **line** λ/2πε₀r; **plane** σ/2ε₀; conductor surface σ/ε₀, inside 0.
+- **E = −dV/dr**; V = −∫E·dr; V = ∫k dq/r.
+- Flux needs only enclosed charge.
+- Superpose shells.
+> Point inside a charged metal shell => E = **0**
+~ electric flux = field times area through a surface
+~ Gaussian surface = an imagined closed surface
+? A cube encloses +q at its center. Flux through one face: | q/6ε₀ | q/ε₀ | 0 | 6q/ε₀ :: Six equal.
+? Doubling the radius of a sphere around a charge makes the flux | stay the same | double | halve | quarter :: Q_enc.
+! E of an infinite sheet with distance | is constant | falls as 1/r | falls as 1/r² | grows :: Plane.
+!n Inside a uniform charged ball E is 100 N/C at r = R/2. What is E at the surface? | 200 | N/C | 0 :: 100 × 2 = 200
+!n V = 5x² volts. What is E at x = 3 m? | -30 | V/m | 0 :: 0 − 10 × 3 = -30
+#
+^ I can analyze circuits.
+- **I = dq/dt**; J = σE; R = ρL/A. **Kirchhoff**: junction, loop. Internal resistance.
+- **RC charging**: q = CE(1 − e^{−t/RC}); I = (E/R)e^{−t/RC}; discharge e^{−t/RC}. t = 0: **wire**; t → ∞: **open**.
+- **LR**: I = (E/R)(1 − e^{−Rt/L}); t = 0 open; ∞ wire. U = ½CV², ½LI². **LC**: ω = 1/√(LC).
+- Power I²R.
+> 12 V, 3 Ω, uncharged C: at t = 0 => I = **4 A**
+~ time constant = RC or L/R; the time to change by 63%
+~ inductor = a coil that resists changes in current
+? A capacitor long after the switch closes acts like | an open circuit | a wire | a battery of 0 | a resistor :: I = 0.
+?n L = 6 H and R = 2 Ω. What is the time constant? | 3 | s | 0 :: 6 ÷ 2 = 3
+!n q = 4t² + t. What is the current at t = 3 s? | 25 | A | 0 :: 8 × 3 + 1 = 25
+!n A 9 V battery with 1 Ω internal resistance drives a 2 Ω load. What is the terminal voltage? | 6 | V | 0 :: 9 ÷ (2 + 1) × 2 = 6
+!n How much energy is in a 4 H inductor carrying 3 A? | 18 | J | 0 :: 0.5 × 4 × 9 = 18
+#
+^ I can find magnetic fields.
+- **F = qv × B; dF = I dl × B**. **Biot–Savart** dB = μ₀I dl × r̂/4πr²; loop center **μ₀I/2R**.
+- **Ampère**: ∮B·dl = μ₀I_enc: wire μ₀I/2πr; inside a thick wire ∝ r; solenoid μ₀nI; toroid.
+- **∮B·dA = 0**: no monopoles.
+- Cyclotron f = qB/2πm. Hall effect.
+> Two loops, same center, opposite equal I => B = **0**
+~ Ampère's law = field around a loop equals μ₀ times the current through it
+~ Biot–Savart law = the field from a small piece of current
+? Halfway inside a uniform wire (r = R/2), B is ___ of its surface value. | 1/2 | 1/4 | 2 times | 0 :: ∝ r.
+? The net magnetic flux out of any closed surface is | 0 | μ₀I | q/ε₀ | infinite :: No monopoles.
+! Doubling both current and radius of a loop makes B at the center | unchanged | double | half | 4 times :: I/R.
+! A charge enters a field at an angle (not 90°). Its path is a | helix | circle | line | parabola :: Two parts.
+!n A wire's field is 6 μT at 2 cm. What is it at 6 cm, in μT? | 2 | μT | 0 :: 6 × 2 ÷ 6 = 2
+#
+^ I can use induction and Maxwell's equations.
+- **EMF = −dΦ_B/dt = ∮E·dl**. Rod: BLv; F needed = B²L²v/R. **Inductance** EMF = −L dI/dt; solenoid μ₀n²Al.
+- **Displacement current** ε₀ dΦ_E/dt: changing E makes B.
+- **Maxwell**: Gauss E, Gauss B, Faraday, Ampère–Maxwell → waves: **c = 1/√(μ₀ε₀)**.
+- Lenz sign.
+> Φ = 3t² − t Wb at t = 2 => |EMF| = **11 V**
+~ displacement current = Maxwell's term: changing electric field acts like a current
+~ self-inductance = L; EMF per rate of current change
+?n Φ = 5t² Wb. How large is the EMF at t = 2 s? | 20 | V | 0 :: 10 × 2 = 20
+?n B = 0.5 T, L = 0.4 m, v = 10 m/s, R = 2 Ω. What current flows? | 1 | A | 0 :: 0.5 × 0.4 × 10 ÷ 2 = 1
+!n With those values, what force keeps the rod moving steadily? | 0.2 | N | 0 :: 1 × 0.4 × 0.5 = 0.2
+! Light is possible since changing E makes B and | changing B makes E | charge makes mass | B makes charge | I makes ε :: Each other.
+! A loop falls out of a field pointing into the page. The induced current is | clockwise, to keep the field in | counterclockwise | zero | alternating :: Lenz.

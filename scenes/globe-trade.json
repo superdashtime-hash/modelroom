@@ -1,0 +1,911 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "globe-trade",
+ "model": {
+  "type": "globe",
+  "alt": "A globe with sand-colored land and deep teal sea. Colored lines trace historical trade routes, with small markers moving along them. A translucent red area shows the approximate extent of the Mongol Empire in the chosen year. Orange lines, when switched on, mark the edges of tectonic plates.",
+  "note": "Routes and the empire’s outline are simplified. Coastlines: Natural Earth. Plate boundaries: Bird (2003), PB2002.",
+  "data": {
+   "routes": [
+    {
+     "id": "silk",
+     "name": "Silk Road",
+     "color": "#b3261e",
+     "from": -130,
+     "to": 1450,
+     "via": [
+      [
+       108.9,
+       34.3
+      ],
+      [
+       94.7,
+       40.1
+      ],
+      [
+       76,
+       39.5
+      ],
+      [
+       67,
+       39.7
+      ],
+      [
+       62.2,
+       37.7
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       36.2,
+       36.2
+      ],
+      [
+       29,
+       41
+      ]
+     ],
+     "stops": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "id": "ocean",
+     "name": "Indian Ocean",
+     "color": "#5a2a83",
+     "from": -50,
+     "to": 1700,
+     "via": [
+      [
+       113.3,
+       22.5
+      ],
+      [
+       110.5,
+       12
+      ],
+      [
+       104.8,
+       2.5
+      ],
+      [
+       101,
+       3
+      ],
+      [
+       95,
+       6.5
+      ],
+      [
+       80.5,
+       5.7
+      ],
+      [
+       75.5,
+       11
+      ],
+      [
+       59.5,
+       22.8
+      ],
+      [
+       52,
+       14.5
+      ],
+      [
+       45,
+       12.3
+      ],
+      [
+       51.8,
+       11.8
+      ],
+      [
+       45.5,
+       1.5
+      ],
+      [
+       39.8,
+       -8.9
+      ]
+     ],
+     "stops": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      9,
+      12
+     ]
+    },
+    {
+     "id": "sahara",
+     "name": "Trans-Saharan",
+     "color": "#a34a00",
+     "from": 750,
+     "to": 1600,
+     "via": [
+      [
+       -7.97,
+       15.8
+      ],
+      [
+       -5,
+       23.6
+      ],
+      [
+       -4.3,
+       31.3
+      ],
+      [
+       -5,
+       34
+      ]
+     ],
+     "stops": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "volga",
+     "name": "Volga",
+     "color": "#1c4f9c",
+     "from": 800,
+     "to": 1050,
+     "via": [
+      [
+       17.6,
+       59.3
+      ],
+      [
+       24,
+       59.6
+      ],
+      [
+       32.3,
+       60
+      ],
+      [
+       40,
+       57.5
+      ],
+      [
+       49,
+       55
+      ],
+      [
+       47.8,
+       46.4
+      ],
+      [
+       50.5,
+       41
+      ],
+      [
+       50,
+       37.4
+      ],
+      [
+       44.4,
+       33.3
+      ]
+     ],
+     "stops": [
+      0,
+      2,
+      4,
+      5,
+      8
+     ]
+    },
+    {
+     "id": "atlantic",
+     "name": "Atlantic triangle",
+     "color": "#26231f",
+     "from": 1520,
+     "to": 1700,
+     "via": [
+      [
+       -6.4,
+       36.5
+      ],
+      [
+       -16,
+       28
+      ],
+      [
+       -18.5,
+       14
+      ],
+      [
+       -8,
+       3.8
+      ],
+      [
+       -1.35,
+       5
+      ],
+      [
+       -20,
+       3
+      ],
+      [
+       -45,
+       10
+      ],
+      [
+       -61,
+       14.5
+      ],
+      [
+       -76.8,
+       17.5
+      ],
+      [
+       -82.4,
+       23.3
+      ],
+      [
+       -79.5,
+       27.5
+      ],
+      [
+       -60,
+       34
+      ],
+      [
+       -28,
+       39
+      ],
+      [
+       -6.4,
+       36.5
+      ]
+     ],
+     "stops": [
+      0,
+      4,
+      7,
+      9
+     ]
+    },
+    {
+     "id": "galleon",
+     "name": "Manila galleon",
+     "color": "#7a1f5c",
+     "from": 1565,
+     "to": 1700,
+     "via": [
+      [
+       -99.9,
+       16.8
+      ],
+      [
+       -140,
+       13
+      ],
+      [
+       -180,
+       13
+      ],
+      [
+       144.8,
+       13.4
+      ],
+      [
+       124.5,
+       12.8
+      ],
+      [
+       121,
+       14.5
+      ]
+     ],
+     "stops": [
+      0,
+      3,
+      5
+     ]
+    }
+   ],
+   "empire": {
+    "fades": [
+     1335,
+     1370
+    ],
+    "frames": [
+     {
+      "year": 1206,
+      "ring": [
+       [
+        88,
+        48
+       ],
+       [
+        90,
+        50
+       ],
+       [
+        94,
+        51
+       ],
+       [
+        100,
+        52
+       ],
+       [
+        108,
+        52.5
+       ],
+       [
+        116,
+        50
+       ],
+       [
+        118,
+        47
+       ],
+       [
+        116,
+        44.5
+       ],
+       [
+        110,
+        42.5
+       ],
+       [
+        105,
+        42
+       ],
+       [
+        100,
+        42.5
+       ],
+       [
+        96,
+        43.5
+       ],
+       [
+        93,
+        44.5
+       ],
+       [
+        91,
+        45.5
+       ],
+       [
+        89,
+        46.5
+       ],
+       [
+        88,
+        47.3
+       ]
+      ]
+     },
+     {
+      "year": 1227,
+      "ring": [
+       [
+        51,
+        45
+       ],
+       [
+        58,
+        50
+       ],
+       [
+        72,
+        53
+       ],
+       [
+        92,
+        54
+       ],
+       [
+        108,
+        55
+       ],
+       [
+        124,
+        52
+       ],
+       [
+        127,
+        44
+       ],
+       [
+        119,
+        39
+       ],
+       [
+        110,
+        37.5
+       ],
+       [
+        101,
+        37
+       ],
+       [
+        90,
+        39
+       ],
+       [
+        76,
+        38
+       ],
+       [
+        66,
+        35
+       ],
+       [
+        57,
+        36.5
+       ],
+       [
+        54,
+        39
+       ],
+       [
+        52,
+        42
+       ]
+      ]
+     },
+     {
+      "year": 1259,
+      "ring": [
+       [
+        30,
+        48
+       ],
+       [
+        45,
+        57
+       ],
+       [
+        70,
+        59
+       ],
+       [
+        95,
+        58
+       ],
+       [
+        112,
+        57
+       ],
+       [
+        132,
+        52
+       ],
+       [
+        128,
+        38
+       ],
+       [
+        119.5,
+        34
+       ],
+       [
+        108,
+        32
+       ],
+       [
+        100,
+        25
+       ],
+       [
+        89,
+        29
+       ],
+       [
+        74,
+        34
+       ],
+       [
+        60,
+        27
+       ],
+       [
+        46,
+        32
+       ],
+       [
+        34,
+        38
+       ],
+       [
+        39,
+        45
+       ]
+      ]
+     },
+     {
+      "year": 1279,
+      "ring": [
+       [
+        29,
+        47.5
+       ],
+       [
+        45,
+        57
+       ],
+       [
+        70,
+        60
+       ],
+       [
+        95,
+        59
+       ],
+       [
+        112,
+        58
+       ],
+       [
+        134,
+        53
+       ],
+       [
+        128.5,
+        37
+       ],
+       [
+        122,
+        29.5
+       ],
+       [
+        110,
+        20.5
+       ],
+       [
+        100,
+        22.5
+       ],
+       [
+        89,
+        28.5
+       ],
+       [
+        74,
+        34
+       ],
+       [
+        59,
+        26.5
+       ],
+       [
+        46,
+        31
+       ],
+       [
+        33,
+        38
+       ],
+       [
+        39,
+        45
+       ]
+      ]
+     }
+    ]
+   },
+   "belongs": {
+    "changan": "silk",
+    "samarkand": "silk",
+    "calicut": "ocean",
+    "ghana": "sahara",
+    "elmina": "atlantic"
+   },
+   "anchors": {
+    "changan": [
+     108.9,
+     34.3
+    ],
+    "samarkand": [
+     67,
+     39.7
+    ],
+    "baghdad": [
+     44.4,
+     33.3
+    ],
+    "calicut": [
+     75.8,
+     11.2
+    ],
+    "ghana": [
+     -7.97,
+     15.8
+    ],
+    "elmina": [
+     -1.35,
+     5.1
+    ],
+    "empire": [
+     100,
+     50
+    ],
+    "ring": [
+     142,
+     38
+    ]
+   }
+  }
+ },
+ "look": {
+  "backdrop": "#12333a",
+  "tone": "dark",
+  "accent": "#ffb48a",
+  "exposure": 1,
+  "environment": 0.55,
+  "keyLight": 2.6
+ },
+ "params": [
+  {
+   "id": "pace",
+   "label": "Travel pace",
+   "min": 10,
+   "max": 200,
+   "step": 1,
+   "default": 30,
+   "unit": "km a day"
+  }
+ ],
+ "layers": [
+  {
+   "id": "routes",
+   "label": "Trade routes",
+   "default": true
+  },
+  {
+   "id": "empire",
+   "label": "Mongol Empire",
+   "default": true
+  },
+  {
+   "id": "plates",
+   "label": "Plate boundaries",
+   "default": false
+  }
+ ],
+ "stage": {
+  "section": {
+   "label": "Cut Earth"
+  }
+ },
+ "timeline": {
+  "label": "Year",
+  "min": -200,
+  "max": 1700,
+  "default": 1000,
+  "rate": 45,
+  "loop": true,
+  "autoplay": false,
+  "readout": "year"
+ },
+ "cameras": {
+  "asia": {
+   "azimuth": 162,
+   "elevation": 28,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "indian": {
+   "azimuth": 158,
+   "elevation": 8,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "africa": {
+   "azimuth": 84,
+   "elevation": 18,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "atlantic": {
+   "azimuth": 48,
+   "elevation": 18,
+   "distance": 4.1,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "steppe": {
+   "azimuth": 172,
+   "elevation": 46,
+   "distance": 3.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "pacific": {
+   "azimuth": 236,
+   "elevation": 14,
+   "distance": 4.4,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "cut": {
+   "azimuth": -8,
+   "elevation": 20,
+   "distance": 4.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "ring": {
+   "azimuth": 232,
+   "elevation": 26,
+   "distance": 4.2,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "year",
+  "routes",
+  "empire",
+  "silkDays"
+ ],
+ "hotspots": [
+  {
+   "id": "changan",
+   "part": "silk",
+   "label": "Chang’an",
+   "alt": "City marker in north-central China, the eastern end of the Silk Road.",
+   "text": {
+    "simple": "A capital of China, now Xi’an. Silk set out from here on camels.",
+    "formal": "Han and Tang capital. Goods usually passed through many merchants; almost nobody traveled the whole way."
+   },
+   "layer": "routes",
+   "measures": [
+    "length",
+    "days"
+   ]
+  },
+  {
+   "id": "samarkand",
+   "part": "silk",
+   "label": "Samarkand",
+   "alt": "City marker in Central Asia, halfway along the Silk Road.",
+   "text": {
+    "simple": "A meeting place in the middle. Paper, melons, music and ideas changed hands here.",
+    "formal": "Sogdian trading hub. Papermaking spread west through here after the 8th century."
+   },
+   "layer": "routes"
+  },
+  {
+   "id": "calicut",
+   "part": "ocean",
+   "label": "Calicut",
+   "alt": "Port marker on the south-west coast of India.",
+   "text": {
+    "simple": "Ships waited here for the wind to change direction.",
+    "formal": "Monsoon winds reverse twice a year, so sailors could go out on one and return on the other."
+   },
+   "layer": "routes"
+  },
+  {
+   "id": "ghana",
+   "part": "sahara",
+   "label": "Koumbi Saleh",
+   "alt": "City marker at the southern edge of the Sahara.",
+   "text": {
+    "simple": "Gold went north from here and salt came south.",
+    "formal": "Widely identified as a capital of the Ghana Empire, which taxed gold and salt crossing the desert."
+   },
+   "layer": "routes"
+  },
+  {
+   "id": "elmina",
+   "part": "atlantic",
+   "label": "Elmina",
+   "alt": "Fort marker on the coast of present-day Ghana.",
+   "text": {
+    "simple": "Built by Portuguese traders for gold. Later, enslaved African people were imprisoned here before being forced across the ocean.",
+    "formal": "Founded in 1482. The Atlantic slave trade forcibly embarked about 12.5 million Africans over four centuries."
+   },
+   "layer": "routes"
+  },
+  {
+   "id": "empire",
+   "part": "empire",
+   "label": "Mongol Empire",
+   "alt": "Translucent red area across Central Asia.",
+   "text": {
+    "simple": "The largest connected land empire ever. For a while, one power ruled most of the Silk Road.",
+    "formal": "By 1260 it was dividing into four khanates, yet trade and travel across it remained unusually open."
+   },
+   "layer": "empire",
+   "measures": [
+    "empire"
+   ]
+  },
+  {
+   "id": "ring",
+   "part": "plates",
+   "label": "Japan Trench",
+   "alt": "Point off the coast of Japan where plate boundary lines meet.",
+   "text": {
+    "simple": "One plate slides under another here. That makes big earthquakes and volcanoes.",
+    "formal": "The Pacific plate subducts westward at roughly 8 to 9 cm a year."
+   },
+   "layer": "plates"
+  },
+  {
+   "id": "outerCore",
+   "part": "outerCore",
+   "label": "Outer core",
+   "alt": "Orange ring on the cut face of the Earth.",
+   "text": {
+    "simple": "Liquid metal. Its swirling makes the magnetic field that turns a compass.",
+    "formal": "Convecting liquid iron and nickel, from about 2,890 to 5,150 km down. Source of the geomagnetic field."
+   }
+  },
+  {
+   "id": "mantle",
+   "part": "mantle",
+   "label": "Mantle",
+   "alt": "Thick red ring on the cut face of the Earth.",
+   "text": {
+    "simple": "Hot rock. It is solid, but it creeps, slower than your fingernails grow.",
+    "formal": "Solid silicate that convects over millions of years. It makes up about 84% of Earth’s volume."
+   }
+  }
+ ],
+ "tutor": {
+  "focus": "Geography shapes connections, connections shape history; routes were networks used by many people for many reasons.",
+  "misconceptions": [
+   "The Silk Road was one road that people traveled end to end.",
+   "Only silk was traded.",
+   "The mantle is liquid.",
+   "The Atlantic trade was only about goods."
+  ],
+  "starters": [
+   "Why did the land route fade?",
+   "Who actually traveled the Silk Road?",
+   "What moved besides goods?"
+  ]
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "data-structures-algorithms",
+ "title": "Data structures and algorithms",
+ "subject": "Computer science",
+ "grade": "university",
+ "level": "year-2",
+ "scene": "page",
+ "summary": "Choose the right structure, and work out what it costs.",
+ "standards": [
+  "CS2"
+ ],
+ "chapters": [
+  {
+   "id": "big-o",
+   "title": "Big O",
+   "goal": "I can find the running time of code.",
+   "activity": {},
+   "notes": [
+    "Big O is an **upper bound on growth**. Drop constants and lower terms: 3n^{2} + 5n is O(n^{2}).",
+    "Order: 1 < log n < n < n log n < n^{2} < 2^{n} < n!",
+    "Loops in sequence add; nested loops multiply. Halving each time is **log n**.",
+    "**Amortized** cost averages over a sequence: appending to a dynamic array is O(1) amortized, though one resize is O(n).",
+    "**Master theorem** case: T(n) = 2T(n/2) + O(n) gives O(n log n)."
+   ],
+   "example": {
+    "q": "for i in range(n): j = 1; while j < n: j *= 2",
+    "a": "n × log n = **O(n log n)**."
+   },
+   "words": [
+    [
+     "Big O",
+     "an upper bound on how cost grows with input size"
+    ],
+    [
+     "amortized",
+     "averaged over many operations"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is 5n log n + 100n in Big O?",
+     "options": [
+      "O(n log n)",
+      "O(n)",
+      "O(n²)",
+      "O(100n)"
+     ],
+     "why": "The fastest-growing term wins."
+    },
+    {
+     "q": "Binary search on 1,024 sorted items needs at most about how many halvings?",
+     "number": 10.0,
+     "unit": "",
+     "tolerance": 1.0,
+     "why": "2¹⁰ is 1,024."
+    }
+   ],
+   "test": [
+    {
+     "q": "T(n) = T(n/2) + O(1) solves to",
+     "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n log n)",
+      "O(1)"
+     ],
+     "why": "One constant step per halving."
+    },
+    {
+     "q": "An O(n²) program takes 2 s for n = 1,000. About how many seconds for n = 5,000?",
+     "number": 50.0,
+     "unit": "s",
+     "tolerance": 0.0,
+     "why": "2 × 5 × 5 = 50"
+    },
+    {
+     "q": "for i in range(n): for j in range(i): … runs in",
+     "options": [
+      "O(n²)",
+      "O(n)",
+      "O(n log n)",
+      "O(2ⁿ)"
+     ],
+     "why": "0 + 1 + … + (n − 1) = n(n − 1)/2."
+    }
+   ]
+  },
+  {
+   "id": "lists-stacks-queues-and-hash-tables",
+   "title": "Lists, stacks, queues and hash tables",
+   "goal": "I can pick a linear structure or hash table.",
+   "activity": {},
+   "notes": [
+    "**Array**: O(1) index, O(n) insert in the middle. **Linked list**: O(1) insert at a known node, O(n) to find.",
+    "**Stack**: last in, first out (undo, calls, DFS). **Queue**: first in, first out (scheduling, BFS).",
+    "**Hash table**: O(1) expected lookup, O(n) worst case. Collisions: **chaining** or open addressing. Resize when the load factor is high.",
+    "Hash tables do not keep sorted order."
+   ],
+   "example": {
+    "q": "Check brackets match in \"([)]\".",
+    "a": "Push openers, pop on closers: \")\" meets \"[\" so it is **not balanced**."
+   },
+   "words": [
+    [
+     "stack",
+     "last in, first out"
+    ],
+    [
+     "load factor",
+     "items divided by buckets"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which structure does breadth-first search use?",
+     "options": [
+      "Queue",
+      "Stack",
+      "Heap",
+      "Hash table only"
+     ],
+     "why": "It visits in order of discovery."
+    },
+    {
+     "q": "Push 1, 2, 3 onto a stack, then pop twice. What was popped last?",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "nothing"
+     ],
+     "why": "3 comes off first, then 2."
+    }
+   ],
+   "test": [
+    {
+     "q": "You need fast lookup by key and do not care about order. Use a",
+     "options": [
+      "hash table",
+      "sorted array",
+      "linked list",
+      "stack"
+     ],
+     "why": "Expected O(1)."
+    },
+    {
+     "q": "What makes hash table operations O(n) in the worst case?",
+     "options": [
+      "All keys fall in one bucket",
+      "The table is empty",
+      "Keys are integers",
+      "The load factor is low"
+     ],
+     "why": "Then it is a linked list."
+    },
+    {
+     "q": "A table has 150 items in 200 buckets. What is the load factor?",
+     "number": 0.75,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "150 ÷ 200 = 0.75"
+    }
+   ]
+  },
+  {
+   "id": "trees-and-heaps",
+   "title": "Trees and heaps",
+   "goal": "I can use search trees and heaps.",
+   "activity": {},
+   "notes": [
+    "**BST**: left < node < right. Search, insert and delete are O(h): log n if balanced, **n if degenerate** (sorted input).",
+    "**AVL** and **red–black** trees rotate to keep h = O(log n).",
+    "**In-order** traversal of a BST gives sorted order.",
+    "**Binary heap**: complete tree, parent ≤ children (min-heap). Peek O(1), insert and extract O(log n), **build O(n)**. In an array, the children of i are 2i + 1 and 2i + 2."
+   ],
+   "example": {
+    "q": "Insert 5, 3, 8, 1, 4 in a BST. In-order?",
+    "a": "**1, 3, 4, 5, 8**."
+   },
+   "words": [
+    [
+     "binary search tree",
+     "a tree with smaller keys left and larger keys right"
+    ],
+    [
+     "heap",
+     "a complete tree whose root is the smallest (or largest) item"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Inserting 1, 2, 3, … n into a plain BST gives height",
+     "options": [
+      "n − 1",
+      "log n",
+      "n/2",
+      "1"
+     ],
+     "why": "It becomes a linked list."
+    },
+    {
+     "q": "In a 0-indexed heap array, what is the index of the left child of node 4?",
+     "number": 9.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × 4 + 1 = 9"
+    }
+   ],
+   "test": [
+    {
+     "q": "Which traversal of a BST visits keys in sorted order?",
+     "options": [
+      "In-order",
+      "Pre-order",
+      "Post-order",
+      "Level-order"
+     ],
+     "why": "Left, node, right."
+    },
+    {
+     "q": "Best structure for repeatedly taking the smallest item while adding new ones?",
+     "options": [
+      "Min-heap",
+      "Sorted array",
+      "Stack",
+      "Hash table"
+     ],
+     "why": "Both operations are O(log n)."
+    },
+    {
+     "q": "How long does it take to build a heap from n items?",
+     "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(log n)",
+      "O(n²)"
+     ],
+     "why": "Most nodes sift down only a little."
+    }
+   ]
+  },
+  {
+   "id": "sorting-and-graphs",
+   "title": "Sorting and graphs",
+   "goal": "I can compare sorts and apply graph algorithms.",
+   "activity": {},
+   "notes": [
+    "**Merge sort**: O(n log n) always, stable, O(n) extra space. **Quicksort**: O(n log n) average, **O(n^{2}) worst**, in place. **Insertion sort**: O(n) when nearly sorted.",
+    "Comparison sorts cannot beat **Ω(n log n)**. Counting sort can, on small integers.",
+    "**BFS**: shortest paths with equal weights. **DFS**: cycles, topological order. Both O(V + E).",
+    "**Dijkstra**: nonnegative weights, O((V + E) log V) with a heap. **Bellman–Ford** handles negative edges. **Kruskal/Prim**: minimum spanning trees."
+   ],
+   "example": {
+    "q": "A→B 4, A→C 1, C→B 2. Shortest A to B?",
+    "a": "Through C: 1 + 2 = **3**."
+   },
+   "words": [
+    [
+     "stable sort",
+     "one that keeps equal items in their original order"
+    ],
+    [
+     "topological order",
+     "an order in which every edge points forward"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which sort is best for a nearly sorted array?",
+     "options": [
+      "Insertion sort",
+      "Selection sort",
+      "Quicksort with first pivot",
+      "Heapsort"
+     ],
+     "why": "It runs in about O(n)."
+    },
+    {
+     "q": "Which finds fewest-edge paths?",
+     "options": [
+      "BFS",
+      "DFS",
+      "Kruskal",
+      "Merge sort"
+     ],
+     "why": "It explores level by level."
+    }
+   ],
+   "test": [
+    {
+     "q": "Dijkstra's algorithm can fail when the graph has",
+     "options": [
+      "negative edges",
+      "cycles",
+      "many vertices",
+      "equal weights"
+     ],
+     "why": "A finished node might still be improved."
+    },
+    {
+     "q": "Quicksort's worst case comes from",
+     "options": [
+      "very unbalanced pivots",
+      "random input",
+      "equal halves",
+      "small arrays"
+     ],
+     "why": "One side has n − 1 items each time."
+    },
+    {
+     "q": "How many edges has a spanning tree of a connected graph with 12 vertices?",
+     "number": 11.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "12 − 1 = 11"
+    }
+   ]
+  }
+ ]
+}

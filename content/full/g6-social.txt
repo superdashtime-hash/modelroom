@@ -1,0 +1,546 @@
+@g6 Early humans and farming | How people went from following herds to building villages.
+#
+^ I can describe the life of hunter-gatherers.
+- Our species, ***Homo sapiens***, began in **Africa** about **300,000 years ago** and later spread across the world.
+- The **Paleolithic** (Old Stone Age) lasted until about 10,000 BCE. People were **nomads** who followed animals and plants.
+- They lived in small bands, made **stone tools**, used **fire** (warmth, cooking, safety) and language.
+- They made art: cave paintings at **Lascaux**, France, about 17,000 years ago.
+- An **ice age** lowered the seas and opened a land bridge to the Americas.
+> Why were bands small? => A place could feed only **so many people** by hunting and gathering.
+~ nomad = a person who moves from place to place
+~ Paleolithic = the Old Stone Age
+? Where did *Homo sapiens* begin? | Africa | Europe | America | Australia :: The oldest bones are there.
+? What did fire give early people? | Warmth, cooked food and safety | Writing | Farms | Metal coins :: It let them live in cold places.
+! Paleolithic people got food by | hunting and gathering | farming | shopping | herding cattle :: They moved with it.
+! How did people first reach the Americas, most likely? | From Asia, by a land bridge or along the coast | From Europe by jet | From Africa by raft last century | They began there :: Low seas in the ice age.
+! Cave paintings suggest early people | had ideas and beliefs to share | could write | had paper | were farmers :: Many show animals.
+#
+^ I can explain the Neolithic revolution.
+- About **10,000 BCE** people began to **farm** and **domesticate** (tame) animals. This is the **Neolithic Revolution**.
+- It began in the **Fertile Crescent** (wheat, barley, sheep), and on its own in China (rice, millet), Mexico (maize) and elsewhere.
+- Likely causes: a warmer climate, more people, and a deep knowledge of plants.
+- Results: **surplus** food → more people, permanent homes, **specialized** jobs, trade.
+- Costs: harder work, disease from animals, poorer diets, and gaps between rich and poor.
+> Why is it called a revolution if it took thousands of years? => Because it **changed how nearly everyone lived**.
+~ domesticate = tame plants or animals for human use
+~ surplus = more than you need
+~ Neolithic = the New Stone Age
+? What was the key change? | Farming | Fire | Writing | Iron :: Growing food instead of finding it.
+? Where was wheat first farmed? | Fertile Crescent | Mexico | China | Peru :: In southwest Asia.
+! What does a food surplus make possible? | People with jobs other than farming | Less trade | Smaller families | No villages :: Potters, priests, soldiers.
+! Which was a cost of farming? | More disease | Fewer people | No homes | Less work :: People lived close to animals and each other.
+! Which plant was domesticated in Mexico? | Maize | Rice | Wheat | Barley :: From a grass called teosinte.
+#
+^ I can describe the first villages.
+- **Çatalhöyük** (Turkey, about 7000 BCE): thousands of people in mud-brick houses joined together, entered from the **roof**.
+- **Jericho**: one of the oldest towns, with a stone wall.
+- **Göbekli Tepe** (about 9500 BCE): stone pillars put up by people who mostly still hunted.
+- Villages had storage, religion, crafts and trade in **obsidian** (volcanic glass).
+- Bigger villages by rivers grew into **cities** and **civilizations**.
+> Why enter by the roof? => Houses touched, with **no streets**; it also kept out animals and enemies.
+~ civilization = a complex society with cities, government, writing and jobs
+~ obsidian = volcanic glass used for sharp tools
+? How did people enter homes at Çatalhöyük? | Through the roof | By boat | Through gates | By stairs from streets :: By ladder.
+? Which is a feature of a civilization? | Cities and government | Only tents | No jobs | No rules :: Also writing and religion.
+! What was obsidian used for? | Blades | Food | Cloth | Money only :: It has a very sharp edge.
+! Why did villages grow near rivers? | Water and rich soil | Views | Gold | To avoid fish :: Good for crops.
+! What is surprising about Göbekli Tepe? | Hunters built it before farming towns | It is a ship | It is new | It is in Peru :: Belief may have brought people together.
+#
+^ I can explain how archaeologists work.
+- **Archaeologists** study things people left. **Artifacts** are made by people; **fossils** are remains of living things.
+- **Dig** in squares, record everything. **Stratigraphy**: lower layers are **older**.
+- **Radiocarbon dating**: measures carbon-14 in once-living things, up to about 50,000 years. Half is gone after about **5,730 years**.
+- **Prehistory** is before writing.
+- **Ötzi the Iceman** (about 3300 BCE) was found frozen with his clothes, tools and last meal.
+> A bone has half its carbon-14 left. How old is it? => About **5,730 years**.
+~ artifact = an object made by people in the past
+~ prehistory = the time before writing
+? In a dig, older things are usually found | lower | higher | on the left | at the edges :: Layers build up.
+? Which is an artifact? | A clay pot | A shell on a beach | A dinosaur bone | A rock :: Made by a person.
+!n A half-life is 5,730 years. A bone has one quarter of its carbon-14 left. About how old is it? | 11460 | years | 0 :: 5730 × 2 = 11460
+! Can radiocarbon date a stone blade directly? | No, stone was never alive | Yes, always | Only if sharp | Only in ice :: Date charcoal beside it.
+! Why draw a map of each object found? | Where it lay tells its story | For decoration | To sell it | Rules of art :: Context is evidence.
+@g6 Mesopotamia | The land between two rivers where cities and writing began.
+#
+^ I can describe the city-states of Sumer.
+- **Mesopotamia** = land between the rivers **Tigris** and **Euphrates**, now mostly **Iraq**.
+- Floods left rich **silt**, but came at the wrong times, so people built **irrigation** canals.
+- By 3500–3000 BCE **Sumer** had **city-states**: **Ur, Uruk**. Each had its own king and god.
+- A **ziggurat** was a stepped temple. They were **polytheistic** (many gods).
+- Classes: king and priests, merchants and craftsmen, farmers, enslaved people.
+> Why did canals lead to government? => Someone had to **organize** the digging and settle who got water.
+~ city-state = a city with its own government and the land around it
+~ ziggurat = a stepped temple
+~ polytheism = belief in many gods
+? What does Mesopotamia mean? | Land between rivers | Land of kings | Red land | City of gold :: The Tigris and Euphrates.
+? A ziggurat was a | temple | boat | farm tool | coin :: At the city's center.
+! Why did Sumerians need irrigation? | Rain was rare and floods came at bad times | They had too many trees | For swimming | To keep out fish :: Canals moved the water.
+! Each Sumerian city-state had its own | king and main god | ocean | language family | president :: They often fought.
+! Which modern country holds most of Mesopotamia? | Iraq | Egypt | India | Greece :: Also parts of Syria and Turkey.
+#
+^ I can explain the importance of writing.
+- **Cuneiform** (about 3400–3200 BCE): wedge marks pressed in **clay** with a reed. It began as **records** of grain and trade.
+- **Scribes** trained for years.
+- The ***Epic of Gilgamesh***: one of the oldest stories, about a king who seeks to live forever.
+- Other Sumerian firsts: the **wheel**, the plow, the sailboat, base-**60** numbers (60 minutes, 360 degrees), bronze.
+- Writing marks the start of **history**.
+> Why did writing start with accounts, not poems? => Cities had too many goods and taxes to **remember**.
+~ cuneiform = wedge-shaped writing on clay
+~ scribe = a person trained to write
+? Why do we have 60 minutes in an hour? | Mesopotamians counted by 60 | Rome chose it | It is random | Egypt's calendar :: Base 60.
+? Cuneiform was written on | clay | paper | silk | stone only :: Then dried or baked.
+! Who was Gilgamesh? | A hero-king in an epic | A river | A law code | A god of Rome :: He seeks eternal life.
+! Writing first served to | keep records | send love letters | write novels | teach math :: Grain, sheep, taxes.
+! What did scribes do? | Read and wrote for others | Built walls | Led armies | Grew barley :: Few people could.
+#
+^ I can explain Hammurabi's laws.
+- **Hammurabi** was king of **Babylon** about 1792–1750 BCE and united much of Mesopotamia.
+- His code: about **282 laws**, carved on a stone (**stele**) for all to see.
+- **"An eye for an eye"**, but punishments depended on **class**: hurting a noble cost more than hurting an enslaved person.
+- It covered trade, wages, family, property.
+- It mattered because laws were **written, public** and came from the state, not personal revenge.
+> A builder's house falls and kills the owner. What did the code say? => The **builder is put to death**.
+~ code = an organized set of laws
+~ stele = a carved upright stone
+? Why put the laws on public stone? | So people could know them | To hide them | For art only | To use up stone :: Written law is harder to change at will.
+? Were all people treated the same by the code? | No, class mattered | Yes | Only at night | Only children :: Fines and punishments differed.
+! Hammurabi ruled | Babylon | Rome | Athens | Memphis :: On the Euphrates.
+! *An eye for an eye* means the punishment | matches the harm | is always a fine | is forgiven | is a secret :: The idea is balance.
+! Which idea of ours is like Hammurabi's? | Laws should be written and public | Nobles deserve better laws | Kings are gods | No courts :: Though we aim for equal treatment.
+#
+^ I can put the empires in order.
+- **Akkadian** (Sargon, about 2334 BCE): the first **empire**. **Babylonian** (Hammurabi). **Assyrian** (about 900–612 BCE): iron weapons, a strong army, a great **library at Nineveh**. **Neo-Babylonian** (Nebuchadnezzar II): said to have built the Hanging Gardens; took Jerusalem in 586 BCE. **Persian** (Cyrus, 539 BCE).
+- An **empire** is many peoples under one ruler.
+- Flat, open land was easy to attack.
+- Persia ruled well with **satraps** (governors), the **Royal Road** and respect for local customs.
+> Why did Cyrus win support after taking Babylon? => He **let people keep their religions** and let the Jewish exiles go home.
+~ empire = many lands and peoples under one ruler
+~ satrap = a governor in the Persian Empire
+? Who built the first empire? | Sargon of Akkad | Hammurabi | Cyrus | Nebuchadnezzar :: About 2334 BCE.
+? What made the Assyrians strong? | Iron weapons and an organized army | A navy | High mountains | Gunpowder :: And fear.
+! Which order is right? | Akkadian, Babylonian, Assyrian, Persian | Persian, Akkadian, Assyrian, Babylonian | Assyrian, Persian, Akkadian, Babylonian | Babylonian, Persian, Akkadian, Assyrian :: From Sargon to Cyrus.
+! Why was Mesopotamia often conquered? | Few natural barriers | Too cold | No food | Too many forests :: Flat and rich.
+! What was the Royal Road for? | Messages and trade across the empire | Races | Only kings' feet | Ships :: It ran about 1,600 miles.
+@g6 Ancient Egypt and Kush | The gift of the Nile, and its neighbor to the south.
+#
+^ I can explain why the Nile mattered.
+- The **Nile** flows **north** for over 4,000 miles to the Mediterranean. **Upper** Egypt is in the south, **Lower** Egypt in the north by the **delta**.
+- It flooded **every summer** on time and left black **silt** for wheat, barley and flax (linen).
+- **Deserts** and **cataracts** (rapids) gave protection.
+- The Greek writer Herodotus called Egypt "the **gift of the Nile**."
+> How was the Nile unlike the Tigris? => Its floods were **predictable**, so life felt more secure.
+~ delta = land built up at a river's mouth
+~ silt = fine, rich soil left by a river
+~ cataract = rapids in a river
+? Which way does the Nile flow? | North | South | East | West :: From high land to the sea.
+? What protected Egypt from attack? | Deserts | Great walls | Snow | Jungle :: On both sides.
+! Why is Upper Egypt in the south? | It is upstream | A map error | It is richer | It is colder :: Up means higher land.
+! What did floods leave? | Fertile silt | Salt | Gold | Sand only :: Good for farming.
+! Flax was grown to make | linen | bread | paper | wine :: Cool cloth.
+#
+^ I can describe pharaohs and religion.
+- About **3100 BCE** **Menes** (Narmer) joined Upper and Lower Egypt. A family line of rulers is a **dynasty**.
+- The **pharaoh** was king and a god on Earth.
+- Gods: **Ra** (sun), **Osiris** (afterlife), **Isis**, **Horus**, **Anubis**. Belief in the **afterlife** led to **mummies** and tombs.
+- **Old Kingdom**: pyramids at **Giza**. **Middle**: trade, art. **New Kingdom**: empire; **Hatshepsut**, **Akhenaten** (one god), **Tutankhamun**, **Ramses II**.
+- Pyramids were built by **paid workers**, mostly farmers, not mainly by enslaved people.
+> What happened when the heart was weighed against a feather? => A **light** heart, free of wrong, went on to the afterlife.
+~ pharaoh = the ruler of Egypt
+~ dynasty = a line of rulers from one family
+~ mummy = a body preserved for the afterlife
+? Who united Egypt? | Menes | Ramses II | Cleopatra | Hammurabi :: About 3100 BCE.
+? The pyramids were | tombs | markets | forts | schools :: For pharaohs.
+! Hatshepsut was a | woman who ruled as pharaoh | goddess | river | scribe only :: Known for trade.
+! Why were bodies preserved? | For life after death | For medicine | To honor Rome | For study :: The soul needed the body.
+! Who tried to make Egypt worship one god? | Akhenaten | Menes | Tut | Khufu :: The Aten; it did not last.
+#
+^ I can explain Egypt's trade and Kush.
+- Egypt traded **grain, gold, linen, papyrus** for **cedar** (Lebanon), **incense** (Punt), **ivory** and **gold** (Nubia).
+- **Kush** (Nubia, now **Sudan**) lay to the south. Capitals: **Kerma, Napata, Meroë**.
+- Around **730 BCE** Kush's king **Piye** conquered Egypt; Kushites ruled as the **25th Dynasty**.
+- Meroë was a center of **iron**. Kush built more **pyramids** than Egypt and had its own writing. **Queens** (kandakes) held power.
+> How do we know the two cultures shared ideas? => Both built **pyramids** and worshiped the god **Amun**.
+~ Kush = a kingdom south of Egypt in Nubia
+~ papyrus = a reed made into paper
+? Where was Kush? | South of Egypt | In Greece | North of Egypt | In Persia :: In today's Sudan.
+? What was Meroë known for? | Iron | Silk | Cedar | Tea :: It had ore and wood for fuel.
+! Who ruled Egypt as the 25th Dynasty? | Kushites | Romans | Greeks | Assyrians :: Beginning with Piye.
+! Why did Egypt trade for cedar? | It had few tall trees | It was tasty | It was a metal | For writing :: For ships and doors.
+! A kandake was a | queen of Kush | boat | god | tax :: Some led armies.
+#
+^ I can name Egypt's achievements.
+- **Hieroglyphics**: picture writing. The **Rosetta Stone** (the same text in three scripts) let **Champollion** read them in **1822**.
+- **Papyrus** paper. **365-day calendar**. **Medicine**: set bones, stitched wounds, wrote it down. **Geometry** for land and building.
+- **Great Pyramid**: 2.3 million blocks; the tallest structure for about 3,800 years.
+- Egypt fell to **Assyria**, then **Persia**, **Alexander** (332 BCE), and **Rome** (30 BCE), after **Cleopatra**.
+> Why was the Rosetta Stone the key? => One of its scripts was **Greek**, which scholars could read.
+~ hieroglyphics = Egyptian picture writing
+~ Rosetta Stone = the stone that helped people read Egyptian writing
+? What helped scholars read hieroglyphics? | The Rosetta Stone | The Sphinx | A mummy | A map :: It had Greek too.
+? How many days did the Egyptian calendar have? | 365 | 300 | 366 | 400 :: 12 months of 30, plus 5.
+! Why did Egyptians need geometry? | To measure fields after floods | For games | To count stars only | To sail :: Markers washed away.
+! Who was the last ruler before Rome took Egypt? | Cleopatra VII | Ramses II | Khufu | Hatshepsut :: 30 BCE.
+! What did papyrus replace? | Heavy clay and stone | Silk | Computers | Leather books :: It was light and rolled up.
+@g6 Ancient India | River cities, great faiths and two empires.
+#
+^ I can describe the Indus cities.
+- **Indus Valley (Harappan)** civilization, about **2600–1900 BCE**, in today's **Pakistan** and India. Cities: **Harappa, Mohenjo-Daro**.
+- **Planned** cities: a grid of streets, baked bricks of one size, **drains** and bathrooms, a Great Bath.
+- Their **writing** has not been read, so much is unknown. No clear signs of kings or great temples.
+- Traded with Mesopotamia. Declined probably because of **climate change** and shifting rivers.
+- **Monsoons**: seasonal winds that bring summer rain. The **Himalaya** guard the north.
+> What do equal-size bricks and drains suggest? => A **strong government** or shared rules and planning.
+~ monsoon = a seasonal wind that brings heavy rain
+~ subcontinent = a large landmass that is part of a continent, such as India
+? What was special about Mohenjo-Daro? | Streets in a grid and good drains | Pyramids | A wall of gold | Skyscrapers :: Very careful planning.
+? Why do we know little of their beliefs? | Their writing is not decoded | They left nothing | They were giants | Books burned in 1900 :: We cannot read it.
+! What do monsoons bring? | Heavy summer rain | Snow | Earthquakes | Drought always :: Farmers rely on them.
+! The Indus civilization was mostly in today's | Pakistan | China | Iran | Sri Lanka :: And northwest India.
+! What probably helped end it? | Rivers shifted and the climate dried | A comet | Rome | Plague from Europe :: People moved east.
+#
+^ I can explain Hinduism.
+- One of the oldest living religions; no single founder. It grew from the **Vedas**, sacred texts in **Sanskrit**, and other traditions.
+- **Brahman**: one spirit in all things. Many gods show its forms: **Brahma, Vishnu, Shiva**, Devi.
+- **Dharma**: duty. **Karma**: actions have results. **Reincarnation**: rebirth. **Moksha**: freedom from rebirth.
+- The ***Mahabharata*** and ***Ramayana*** are great epics.
+- Society was divided into **varnas**, which became the **caste** system: Brahmins (priests), Kshatriyas (warriors), Vaishyas (merchants), Shudras (workers), and Dalits, who were shut out. Caste discrimination is **illegal** in India today.
+> What decides the next life in Hindu belief? => **Karma**: the results of how you acted.
+~ karma = the idea that actions have effects on this life or the next
+~ dharma = one's duty
+~ caste = a social group a person is born into
+? Who founded Hinduism? | No single person | The Buddha | Ashoka | Muhammad :: It developed over time.
+? What are the Vedas? | Sacred texts | Rivers | Kings | Temples :: In Sanskrit.
+! Moksha is | release from the cycle of rebirth | a festival food | a caste | a war :: The final goal.
+! Which group were the priests? | Brahmins | Vaishyas | Shudras | Kshatriyas :: The top varna.
+! Dharma means | duty | rebirth | temple | tax :: It depends on your place in life.
+#
+^ I can explain Buddhism.
+- **Siddhartha Gautama**, a prince (about 563–483 BCE or later), left his palace after seeing old age, sickness and death. He became the **Buddha**, "the Awakened One".
+- **Four Noble Truths**: life has suffering; it comes from desire; it can end; the **Eightfold Path** ends it.
+- Goal: **nirvana**, freedom from suffering. He taught the **Middle Way** and rejected caste as a path to worth.
+- It spread along trade routes to **Sri Lanka, Central Asia, China, Japan, Southeast Asia**.
+> What do Hinduism and Buddhism share? => **Karma** and **rebirth**. They differ on caste and the role of gods.
+~ nirvana = freedom from suffering and rebirth
+~ meditation = quiet, focused thought
+? What does *Buddha* mean? | Awakened One | King | Warrior | Teacher of math :: Or enlightened one.
+? What causes suffering, in the Four Noble Truths? | Desire | Rain | Kings | Karma of others :: Craving.
+! What ends suffering? | The Eightfold Path | Gold | War | Sleep :: Right thought, speech, action and more.
+! How did Buddhism reach China? | Along trade routes | By Rome's army | By ship from Peru | It began there :: Monks went with merchants.
+! Which idea is shared by both faiths? | Rebirth | One founder | Five pillars | The caste order as sacred :: Both teach karma too.
+#
+^ I can compare the Maurya and Gupta empires.
+- **Maurya** (about 321–185 BCE): **Chandragupta**, then **Ashoka**. After the bloody war at **Kalinga**, Ashoka turned to **Buddhism**, peace, hospitals and roads, and carved **edicts** on pillars.
+- **Gupta** (about 320–550 CE): a **golden age**: the decimal system with **zero**, **Aryabhata's** astronomy, steel, plays by Kalidasa, medicine.
+- Gupta rulers backed **Hinduism**.
+- The numerals we use came from India through the Arab world: **Hindu–Arabic**.
+> Why did Ashoka change? => He was **horrified** by about 100,000 deaths at Kalinga.
+~ edict = an official order
+~ golden age = a time of great achievement
+? What did Ashoka do after Kalinga? | Turned to Buddhism and peace | Attacked Rome | Quit writing | Built pyramids :: He put his laws on pillars.
+? Which empire gave us zero as a number in place value? | Gupta | Maurya | Roman | Persian :: Golden age of math.
+! Which came first? | Maurya | Gupta | They were at the same time | Neither is Indian :: By about 500 years.
+! Our digits 0–9 came from | India | Rome | Greece | Egypt :: Through Arab scholars.
+! Ashoka's edicts were carved on | pillars and rocks | paper | silk | coins only :: Across his empire.
+@g6 Ancient China | Dynasties, big ideas and world-changing inventions.
+#
+^ I can explain dynasties and the Mandate of Heaven.
+- Began by the **Huang He** (Yellow River), rich in **loess** soil but with deadly floods: "China's Sorrow".
+- **Shang** (about 1600–1046 BCE): bronze, **oracle bones** (oldest Chinese writing). **Zhou** (1046–256 BCE): longest.
+- **Mandate of Heaven**: heaven lets a good ruler rule. Floods, famine and revolt show he has **lost** it.
+- **Dynastic cycle**: new dynasty → peace → corruption → disaster → revolt → new dynasty.
+- Deserts, mountains and seas kept China apart.
+> A flood ruins crops and people rebel. What would people say of the king? => He **lost the Mandate of Heaven**.
+~ Mandate of Heaven = the idea that heaven gives a just ruler the right to rule
+~ oracle bone = a bone used to ask questions of ancestors
+? Which river is called China's Sorrow? | Huang He | Nile | Indus | Yangtze :: Its floods killed many.
+? What justified the overthrow of a bad king? | The Mandate of Heaven | A vote | A lottery | Rome :: He was no longer worthy.
+! The oldest Chinese writing is on | oracle bones | paper | silk | pots only :: From the Shang.
+! Which dynasty lasted longest? | Zhou | Qin | Shang | Han :: About 800 years.
+! In the dynastic cycle, what follows corruption? | Disaster and revolt | A golden age | Peace | Nothing :: Then a new family rules.
+#
+^ I can compare Confucianism, Daoism and Legalism.
+- They arose in the troubled late Zhou, during the **Warring States**.
+- **Confucius** (551–479 BCE): respect, **filial piety** (honor parents), five relationships, good example, education. *"Do not do to others what you do not want done to yourself."* His words are in the ***Analects***.
+- **Daoism** (Laozi): live simply, in harmony with nature, the **Dao** (the Way), yin and yang.
+- **Legalism** (Han Feizi): people are selfish; need **strict laws and harsh punishment**.
+> A thief is caught. What would each say? => Confucius: **teach and set an example**. Laozi: **live simply, and no one steals**. Legalist: **punish hard**.
+~ filial piety = respect for parents and ancestors
+~ Daoism = the belief in living in harmony with nature
+~ Legalism = the belief in strict laws and punishment
+? Who stressed respect in families? | Confucius | Laozi | Han Feizi | Qin Shi Huang :: Filial piety.
+? Which wants harsh laws? | Legalism | Daoism | Confucianism | Buddhism :: Used by the Qin.
+! *Be like water: soft, yet it wears down stone.* This is | Daoist | Legalist | Roman | Confucian law :: In harmony with nature.
+! The sayings of Confucius are in the | Analects | Vedas | Torah | Iliad :: Written by his students.
+! All three philosophies tried to solve | disorder and war | bad weather | lack of silk | long roads :: How to bring peace.
+#
+^ I can compare the Qin and the Han.
+- **Qin** (221–206 BCE): **Qin Shi Huang**, the first emperor. **Legalist**. One writing, money, weights, roads. Joined walls into an early **Great Wall**. Burned books. **Terracotta Army** in his tomb.
+- **Han** (206 BCE–220 CE): about 400 years. **Confucian** ideas, **civil service** exams began, **Silk Road** opened (Wudi, Zhang Qian). Most Chinese people today call themselves Han.
+- Qin was short because it was **harsh**. Han softened the laws.
+> What did both do? => Ruled a **united** China with a strong central government.
+~ civil service = government workers, chosen for skill
+~ terracotta = baked clay
+? Who was the first emperor of China? | Qin Shi Huang | Wudi | Confucius | Laozi :: He united it in 221 BCE.
+? Why did the Qin fall so fast? | It was too harsh | It had no army | A comet | It moved to Japan :: Heavy work and taxes.
+! Which dynasty opened the Silk Road? | Han | Qin | Shang | Zhou :: Under Emperor Wudi.
+! What guards the first emperor's tomb? | Clay soldiers | Lions | A river | Gold walls :: Thousands, each different.
+! Why did making one writing system matter? | People across China could read the same orders | It looked nice | It ended farming | It was easier than speech :: Speech still differed.
+#
+^ I can name Chinese inventions.
+- **Paper** (Cai Lun, about 105 CE), **silk**, **compass**, **seismograph** (Zhang Heng), **wheelbarrow**, **iron plow**, **rudder**.
+- Later: **printing** (Tang), **gunpowder** (Tang), **porcelain**.
+- **Four Great Inventions**: paper, printing, compass, gunpowder.
+- They traveled west along trade routes and changed the world.
+- Silk making was a **secret** for a very long time; telling could mean death.
+> Which invention most helped learning? => **Paper**: cheaper than silk, lighter than bamboo.
+~ seismograph = a tool that detects earthquakes
+~ porcelain = fine, hard white pottery
+? What are the Four Great Inventions? | Paper, printing, compass, gunpowder | Silk, tea, rice, iron | Wheel, plow, sail, fire | Glass, coins, roads, steel :: All spread west.
+? What did people write on before paper in China? | Bamboo and silk | Clay tablets | Papyrus | Stone only :: One heavy, one costly.
+! What did the compass help? | Sailors find direction | Farmers dig | Doctors | Cooks :: It points north–south.
+! What did Zhang Heng's machine detect? | Earthquakes | Rain | Enemies | Gold :: A ball fell from a dragon's mouth.
+! Why keep silk making secret? | It was worth a fortune | It was dangerous | It was ugly | It was a sin :: Rome paid in gold.
+@g6 Ancient Greece | Small cities with ideas that still shape us.
+#
+^ I can explain the polis.
+- **Mountains and seas** split Greece into separate **city-states**. A **polis** is a city and its land. People took to **sea trade**.
+- **Acropolis**: a hill fort and temples. **Agora**: market and meeting place.
+- Earlier: the **Minoans** (Crete), then **Mycenaeans** (the Trojan War stories). **Homer's** *Iliad* and *Odyssey*.
+- They shared a language, gods (**Zeus, Athena, Apollo**) and the **Olympic Games** (from 776 BCE).
+- Governments: **monarchy** (king), **oligarchy** (few), **tyranny** (one who seized power), **democracy** (people).
+> Why did Greece not become one kingdom early on? => **Mountains** cut the cities off from each other.
+~ polis = a Greek city-state
+~ oligarchy = rule by a few
+~ acropolis = a high, fortified part of a Greek city
+? What does democracy mean? | Rule by the people | Rule by one | Rule by a few | Rule by priests :: *demos* + *kratos*.
+? What split Greece into many city-states? | Mountains and seas | Deserts | Walls | A law :: Geography.
+! The agora was a | marketplace | temple hill | ship | play :: People met and talked there.
+! Who wrote the *Odyssey*, by tradition? | Homer | Plato | Pericles | Sophocles :: About a long trip home.
+! Rule by a few rich families is | oligarchy | democracy | monarchy | anarchy :: *oligos* means few.
+#
+^ I can compare Athens and Sparta.
+- **Athens**: **direct democracy**, trade, navy, art, learning. Only **free adult male citizens** voted: maybe 10–20% of people. Women stayed home; many were enslaved.
+- **Sparta**: two kings and elders; an army state. Boys left home at **7** to train until 30. **Helots** (enslaved farmers) far outnumbered Spartans. Women had more freedom, could own land and trained in sports.
+- **Solon**, **Cleisthenes** and **Pericles** built Athenian democracy.
+> Why was Sparta so military? => It feared a **revolt by the helots**.
+~ direct democracy = citizens vote on laws themselves
+~ helot = an enslaved person owned by the Spartan state
+? In Athens, who could vote? | Free adult male citizens | All adults | Women | Everyone born there :: A minority.
+? At what age did Spartan boys leave for training? | 7 | 18 | 3 | 12 :: They lived in barracks.
+! Which city was best known for art and ideas? | Athens | Sparta | Corinth | Troy :: Under Pericles most of all.
+! Where did women have more freedom? | Sparta | Athens | Equal | Neither had women :: They ran estates.
+! The U.S. is a representative democracy. Athens was | direct | a monarchy | an empire of kings | communist :: Citizens voted on each law.
+#
+^ I can explain the Persian and Peloponnesian Wars.
+- **Persian Wars** (499–449 BCE): **Marathon** (490), Athens wins. **Thermopylae** (480), 300 Spartans and allies hold the pass. **Salamis**, Athens' navy wins. **Plataea** ends the invasion.
+- **Golden Age**: Athens led the **Delian League**, and used its money for the **Parthenon**. Others grew angry.
+- **Peloponnesian War** (431–404 BCE): Sparta vs. Athens. A **plague** hit Athens and killed Pericles. **Sparta won**, but all were weak.
+- **Philip II** of Macedonia then took Greece. His son **Alexander the Great** built an empire to India and spread Greek culture (**Hellenistic**).
+> What was the result of Greeks fighting Greeks? => All were weakened, and **Macedonia** conquered them.
+~ alliance = an agreement to help each other
+~ Hellenistic = the blend of Greek and eastern cultures after Alexander
+? Who won at Salamis? | The Greeks | The Persians | Rome | Egypt :: Small ships in a narrow strait.
+? Who won the Peloponnesian War? | Sparta | Athens | Persia | Troy :: In 404 BCE.
+! Why did other cities resent Athens? | It used their money and ruled them | It was poor | It had no navy | It lost Marathon :: The league became an empire.
+! Who spread Greek culture as far as India? | Alexander the Great | Pericles | Socrates | Homer :: By age 32.
+! What hurt Athens during its war with Sparta? | A plague | An earthquake | Snow | A volcano :: Crowded behind walls.
+#
+^ I can describe Greek ideas and art.
+- **Socrates** taught by questions, and was put to death. **Plato** wrote *The Republic*. **Aristotle** used logic and observation, and taught Alexander.
+- **Drama**: tragedy (Sophocles) and comedy. **History**: Herodotus, Thucydides. **Medicine**: Hippocrates. **Math**: Pythagoras, Euclid. **Archimedes**: levers and buoyancy.
+- **Columns**: Doric, Ionic, Corinthian. The **Parthenon** honors Athena.
+- Their ideas shaped Rome, science, theater and our government.
+> Put in order of teacher and student. => **Socrates → Plato → Aristotle → Alexander.**
+~ philosophy = the study of truth, knowledge and how to live
+~ tragedy = a serious play with a sad end
+? Who taught by asking questions? | Socrates | Euclid | Homer | Alexander :: The Socratic method.
+? Who is called the father of geometry? | Euclid | Hippocrates | Sophocles | Herodotus :: He wrote the *Elements*.
+! Who was Aristotle's famous student? | Alexander | Socrates | Pericles | Solon :: He tutored him in Macedonia.
+! Doctors take an oath named for | Hippocrates | Archimedes | Zeus | Plato :: He looked for natural causes of disease.
+! The Parthenon was built to honor | Athena | Zeus | Rome | Apollo :: In Athens, on the Acropolis.
+@g6 Ancient Rome | From a village on seven hills to a giant empire.
+#
+^ I can explain the Roman Republic.
+- By legend **Romulus** founded Rome in **753 BCE**. In **509 BCE** Romans threw out their king and set up a **republic**: citizens elect leaders.
+- Two **consuls** (one-year terms, each could **veto**), the **Senate**, assemblies, and **tribunes** for the people.
+- **Patricians** (rich) vs. **plebeians** (common). Plebeians won tribunes and written law: the **Twelve Tables** (about 450 BCE).
+- **Punic Wars** (264–146 BCE) against **Carthage**: **Hannibal** crossed the Alps with elephants, but **Rome won**.
+- The U.S. borrowed the Senate, veto, and checks and balances.
+> Why two consuls? => So **neither** could get too much power.
+~ republic = a government of elected leaders
+~ patrician = a member of Rome's upper class
+~ plebeian = a common citizen of Rome
+? What did Rome set up in 509 BCE? | A republic | An empire | A monarchy | A colony :: After the last king.
+? Who led Carthage's army over the Alps? | Hannibal | Caesar | Alexander | Romulus :: With elephants.
+! What did the Twelve Tables do? | Wrote down the laws | Fed the poor | Freed slaves | Named gods :: Public law for all citizens.
+! Tribunes protected the | plebeians | patricians | consuls | Carthaginians :: They could veto.
+! Who fought in the Punic Wars? | Rome and Carthage | Rome and Greece | Athens and Sparta | Rome and Egypt :: For control of the Mediterranean.
+#
+^ I can explain how the empire began.
+- Conquests made some very rich, while small farmers lost land. Generals gained loyal armies. **Civil wars** followed.
+- **Julius Caesar** took power, made reforms, and was killed on the **Ides of March, 44 BCE**.
+- His heir **Octavian** beat **Antony and Cleopatra** at **Actium** (31 BCE), and became **Augustus**, the first emperor (**27 BCE**).
+- **Pax Romana**: about **200 years** of peace. Roads, aqueducts, concrete, the **Colosseum**, one law, trade, Latin.
+- At its peak (**Trajan**, 117 CE) it circled the Mediterranean.
+> Was the Senate gone under Augustus? => It still met, but **he held the real power**.
+~ Pax Romana = about 200 years of peace in the Roman Empire
+~ aqueduct = a channel that carries water to a city
+? Who was the first Roman emperor? | Augustus | Julius Caesar | Nero | Constantine :: Earlier called Octavian.
+? What was the Pax Romana? | A long peace | A war | A law | A road :: From 27 BCE to 180 CE.
+! What did aqueducts carry? | Water | Soldiers | Mail | Grain :: By gravity.
+! Why was Caesar killed? | Senators feared he would be king | He lost a war | He was old | He left Rome :: On March 15, 44 BCE.
+! Which languages grew from Latin? | Spanish, French and Italian | German and English | Greek and Arabic | Russian and Polish :: The Romance languages.
+#
+^ I can explain how Christianity spread in Rome.
+- **Jesus**, a Jewish teacher in Judea, taught love of God and neighbor and forgiveness. He was **crucified** under Pontius Pilate about 30 CE. Followers believe he rose from the dead and is the **Messiah**.
+- **Paul** carried the message to non-Jews.
+- Rome **persecuted** Christians, who would not worship the emperor.
+- It spread through **roads**, common languages, care for the poor and hope of **eternal life**.
+- **Constantine**: **Edict of Milan** (313) made it legal. **Theodosius** (380) made it the official religion.
+> How did Roman peace help the new faith? => **Safe roads** and shared languages let teachers travel.
+~ persecute = treat cruelly because of beliefs
+~ Messiah = the promised savior in Jewish tradition
+? What did the Edict of Milan do? | Made Christianity legal | Banned it | Ended Rome | Built roads :: In 313.
+? Who took Christianity to many non-Jews? | Paul | Nero | Pilate | Augustus :: By travel and letters.
+! Why were early Christians punished? | They refused to worship the emperor | They spoke Latin | They were rich | They built roads :: Seen as disloyal.
+! Which emperor ended the persecution? | Constantine | Nero | Caligula | Trajan :: He later backed the church.
+! What helped Christianity spread? | Roads, peace and care for the poor | A great army | A tax | Low seas :: It also promised eternal life.
+#
+^ I can explain the fall of the western empire.
+- **Weak rulers**: about 26 emperors in 50 years (235–284). **Money**: heavy taxes, less silver in coins, inflation. **Army**: costly, less loyal. **Too large** to defend. **Plague**. **Invasions**: Goths, Vandals, Huns.
+- **Diocletian** split the empire. **Constantine** moved the capital to **Constantinople** (330).
+- **476**: Odoacer removed the last western emperor.
+- The **east** went on as the **Byzantine Empire** until **1453**. **Justinian** collected Roman law.
+- **Legacy**: law ("innocent until proven guilty"), languages, months, concrete, arches, republic.
+> Did Rome fall in one day? => **No.** It weakened for about 200 years. 476 is a marker.
+~ inflation = when prices rise and money buys less
+~ Byzantine Empire = the eastern Roman Empire
+~ legacy = what a culture leaves behind
+? In which year did the western empire end? | 476 | 44 BCE | 313 | 1453 :: The last western emperor was removed.
+? Why did money lose value? | Coins had less and less silver | Too many banks | Gold rained | No one traded :: That caused inflation.
+! What did the eastern part become? | The Byzantine Empire | France | Carthage | Persia :: Capital: Constantinople.
+! Which is a legacy of Rome? | Innocent until proven guilty | Paper | Zero | Silk :: From Roman law.
+! Which was not a cause of the fall? | Too few rules in the Olympics | Invasions | Weak rulers | Heavy taxes :: The others all mattered.
+@g6 Judaism, Christianity and Islam | Three faiths with shared roots.
+#
+^ I can describe how each began.
+- All three are **monotheistic** (one God) and trace back to **Abraham**; they are called **Abrahamic**.
+- **Judaism**: **Abraham** (about 1800 BCE), **Moses** led the Exodus from Egypt and received the law; kings **David** and **Solomon**; Jerusalem and its Temple.
+- **Christianity**: from Judaism in the **1st century CE**, on the life of **Jesus**.
+- **Islam**: **Muhammad** in **Mecca**, about **610 CE**. He moved to **Medina** in **622** (the **Hijra**), year 1 of the Muslim calendar.
+> What do all three share? => **One God, Abraham, prophets, holy books, care for the poor.**
+~ monotheism = belief in one God
+~ prophet = a person believed to bring messages from God
+~ Hijra = Muhammad's move from Mecca to Medina
+? Which began first? | Judaism | Christianity | Islam | All at once :: Over 3,000 years ago.
+? Which figure is shared by all three? | Abraham | Paul | Ashoka | Constantine :: So they are called Abrahamic.
+! Where was Muhammad born? | Mecca | Jerusalem | Rome | Medina :: In Arabia, about 570.
+! The Exodus is the story of | leaving slavery in Egypt | founding Rome | building Mecca | sailing to India :: Led by Moses.
+! Christianity grew out of | Judaism | Islam | Buddhism | Greek myth only :: Jesus was Jewish.
+#
+^ I can compare their main beliefs.
+- **Judaism**: one God, a **covenant** (agreement) with the Jewish people, the **Ten Commandments**, justice, study.
+- **Christianity**: Jesus is the **Son of God** and Messiah; the **Trinity** (Father, Son, Holy Spirit); salvation; love your neighbor.
+- **Islam**: **Allah** (God) is one; Muhammad is the **last prophet**; Jesus and Moses are honored prophets. The word *Islam* means **submission** to God; a **Muslim** is one who submits.
+- Each has **branches**: Orthodox, Conservative, Reform; Catholic, Orthodox, Protestant; **Sunni, Shia**.
+> How does each view Jesus? => Christians: **Son of God**. Muslims: a **prophet**. Jews: **not the Messiah**.
+~ covenant = a sacred agreement
+~ Trinity = the Christian belief in one God in three persons
+? Who do Muslims believe was the last prophet? | Muhammad | Moses | Jesus | Paul :: Others came before.
+? The Ten Commandments were given, by tradition, to | Moses | David | Muhammad | Peter :: On Mount Sinai.
+! What are the two main branches of Islam? | Sunni and Shia | Catholic and Protestant | Reform and Orthodox | Zen and Pure Land :: They split over who should lead.
+! A covenant is | an agreement with God | a building | a prayer rug | a meal :: Central in Judaism.
+! Which faith teaches the Trinity? | Christianity | Judaism | Islam | None :: One God in three persons.
+#
+^ I can name their texts and practices.
+- **Judaism**: **Torah** (first five books), Talmud; **synagogue**; **rabbi**; Sabbath (Friday to Saturday evening); Passover, Yom Kippur; kosher food.
+- **Christianity**: **Bible** (Old and New Testaments); **church**; priest or pastor; Sunday; baptism, communion; Christmas, Easter.
+- **Islam**: **Qur'an**; **mosque**; **imam**; Friday noon prayer; halal food; Ramadan, Eid. **Five Pillars**: faith (*shahada*), prayer 5 times a day, charity (*zakat*), fasting in Ramadan, pilgrimage to Mecca (*hajj*).
+> Match: Torah, New Testament, Qur'an. => **Jewish, Christian, Muslim.**
+~ Torah = the first five books of the Hebrew Bible
+~ Qur'an = the holy book of Islam
+~ hajj = the pilgrimage to Mecca
+? Which is one of the Five Pillars? | Charity | Baptism | Passover | Confession :: Called zakat.
+? Where do Jews worship together? | Synagogue | Mosque | Church | Pagoda :: Led by a rabbi.
+! How many times a day do Muslims pray? | 5 | 1 | 3 | 7 :: Facing Mecca.
+! Which holiday marks the resurrection of Jesus? | Easter | Christmas | Ramadan | Yom Kippur :: In spring.
+! Fasting from dawn to sunset for a month is | Ramadan | Passover | Lent only | Sabbath :: Ends with Eid al-Fitr.
+#
+^ I can explain how the faiths spread.
+- **Judaism**: spread by the **diaspora**, when Jews were scattered after exile in Babylon (586 BCE) and after Rome destroyed the Second Temple (**70 CE**). It does not usually seek converts.
+- **Christianity**: missionaries, Roman roads, support by emperors, later European empires.
+- **Islam**: trade (Sahara, Indian Ocean), conquest, teachers. By 750 it reached from **Spain to India**. Jews and Christians, "People of the Book," could often keep their faith by paying a tax.
+- **Jerusalem** is holy to all three: Western Wall, Church of the Holy Sepulchre, Dome of the Rock and Al-Aqsa.
+- Today: Christianity about 2.3 billion, Islam about 2 billion, Judaism about 15 million.
+> Why has Jerusalem been fought over so long? => It is **sacred to three faiths**.
+~ diaspora = the scattering of a people from their homeland
+~ missionary = a person who travels to spread a religion
+? What does *diaspora* mean? | Scattering of a people | A holy book | A temple | A fast :: Jews lived in many lands.
+? How did Islam reach West Africa? | Through trade | By Roman roads | By Vikings | It began there :: Across the Sahara.
+! Which city is holy to all three? | Jerusalem | Mecca | Rome | Athens :: Each has key sites there.
+! What happened in 70 CE? | Rome destroyed the Second Temple | Islam began | Rome fell | The Bible was printed :: The Western Wall remains.
+! How far did Muslim rule reach by 750? | From Spain to India | Only Mecca | To China's coast | To America :: Within about 120 years.
+@g6 Geography skills | Look at any place like a geographer.
+#
+^ I can use the five themes of geography.
+. Pick a spot on the globe. Say its location, then what makes it a place. | {"layers":{"lines":true}}
+- **MR. HELP**: **M**ovement, **R**egion, **H**uman–**E**nvironment interaction, **L**ocation, **P**lace.
+- **Location**: absolute (coordinates) or relative (near what?). **Place**: physical and human features. **Region**: areas with something in common. **Movement**: people, goods, ideas. **Human–environment**: adapt, depend, change.
+- **Latitude** 0–90° N/S; **longitude** 0–180° E/W.
+> *Farmers build terraces on hills.* Which theme? => **Human–environment interaction**
+~ absolute location = an exact spot, such as coordinates
+~ relative location = where a place is compared with others
+~ region = an area with shared features
+? *Quito is at 0°, 78° W.* Which theme? | Location | Place | Movement | Region :: Exact coordinates.
+? *The Corn Belt* is a | region | movement | latitude | place feature :: Shared by its farming.
+! *K-pop is heard in Brazil.* Which theme? | Movement | Location | Region | Place :: Ideas travel.
+! *The city is hot, with blue-tiled mosques.* | Place | Location | Movement | Region :: What it is like.
+! Which is an absolute location? | 41° N, 74° W | Near the river | South of town | Next to Peru :: Coordinates.
+#
+^ I can describe climate zones.
+. Turn from the equator to a pole and name the zones you cross. | {"layers":{"lines":true}}
+- The **Köppen** system: **A tropical** (hot all year), **B dry** (desert, steppe), **C temperate** (mild), **D continental** (cold winters), **E polar**.
+- **Climate graph**: bars = rain, line = temperature.
+- Deserts are often near **30°** N and S, where dry air sinks.
+- **Vegetation** follows climate: rain forest, savanna, desert, grassland, deciduous forest, **taiga**, tundra.
+> Rain every month, 27°C all year. => **Tropical rain forest**
+~ steppe = a dry, grassy plain
+~ taiga = the cold northern evergreen forest
+? Which zone has cold winters and warm summers? | Continental | Tropical | Polar | Desert :: Far from the sea.
+? On a climate graph the bars show | rainfall | temperature | people | height :: The line is temperature.
+! Many great deserts lie near | 30° N and S | the equator | 60° N | the poles only :: Dry air sinks there.
+! Which plants fit a savanna? | Grass with few trees | Thick rain forest | Moss only | Pines :: Wet and dry seasons.
+! A place averages −10°C with little snow and no trees. It is | tundra | steppe | savanna | temperate :: Polar.
+#
+^ I can read population maps.
+. Coasts and river valleys hold most of the world's people. Find some. | {}
+- **Density** = people ÷ area. **Distribution** = where they live.
+- People cluster near **water, flat land, mild climate, jobs**. Half the world lives in **South and East Asia**.
+- **Population pyramid**: bars by age and sex. Wide base = many children = **growth**. Narrow base = **aging**.
+- **Push** factors make people leave (war, drought). **Pull** factors draw them (jobs, safety).
+- Over half of people now live in **cities** (**urbanization**).
+> 8 million people on 400 km². What is the density? => 8,000,000 ÷ 400 = **20,000 per km²**
+~ population density = people for each unit of area
+~ urbanization = the growth of cities
+?n A country has 60 million people and 200,000 km². What is its density in people per km²? | 300 | people per km² | 0 :: 60000000 ÷ 200000 = 300
+? A pyramid with a wide base shows | many young people | many old people | no growth | few births :: The population will grow.
+! War is a | push factor | pull factor | density | region :: It drives people out.
+!n A town of 4,500 people covers 15 square miles. What is the density? | 300 | people per square mile | 0 :: 4500 ÷ 15 = 300
+! Why is the Sahara nearly empty? | Little water | Too many trees | Too cold | No one found it :: People need water.
+#
+^ I can explain human impact on places.
+. Think about which parts of this globe people have changed most. | {}
+- People **adapt** (stilts, igloos), **depend** (water, soil), and **modify** (dams, roads, cities).
+- Effects can be **intended** or not. The **Aral Sea** shrank by about 90% after its rivers were used for cotton.
+- **Deforestation, desertification, pollution, climate change**.
+- **Sustainable**: meets needs now without harming the future.
+- **GIS** and **satellites** help us see change.
+> A dam gives power and water. Name a cost. => It **floods homes**, blocks fish, and traps silt.
+~ sustainable = able to go on without using up resources
+~ desertification = when land turns into desert
+~ GIS = computer maps with layers of data
+? Building homes on stilts is | adapting | polluting | depending | migrating :: To floods.
+? What shrank the Aral Sea? | Taking its river water for farms | An earthquake | Whales | A meteor :: For cotton.
+! Which is sustainable? | Replanting trees that are cut | Fishing until none are left | Pumping an aquifer dry | Overgrazing :: The resource lasts.
+! Overgrazing dry grassland can cause | desertification | floods of fish | glaciers | taiga :: Bare soil blows away.
+! What does GIS do? | Shows layers of data on a map | Predicts dreams | Makes rain | Builds dams :: Roads, soil, people.

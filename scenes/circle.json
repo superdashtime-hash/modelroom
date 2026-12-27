@@ -1,0 +1,215 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "circle",
+ "model": {
+  "type": "circle",
+  "alt": "A circle of radius 1 with an arrow turning around it. A blue arrow shows the distance across, cosine, and a red arrow the distance up, sine. The red height is carried back onto a wave that stretches away behind the circle."
+ },
+ "look": {
+  "backdrop": "#cdd9ea",
+  "tone": "light",
+  "accent": "#b8321f",
+  "exposure": 0.95,
+  "environment": 0.75,
+  "keyLight": 2.2
+ },
+ "params": [
+  {
+   "id": "angle",
+   "label": "Angle",
+   "min": -360,
+   "max": 720,
+   "step": 1,
+   "default": 30,
+   "unit": "°"
+  },
+  {
+   "id": "amp",
+   "label": "Wave amplitude A",
+   "min": 0.2,
+   "max": 1.8,
+   "step": 0.05,
+   "default": 1
+  },
+  {
+   "id": "freq",
+   "label": "Wave frequency B",
+   "min": 0.5,
+   "max": 3,
+   "step": 0.05,
+   "default": 1
+  },
+  {
+   "id": "shift",
+   "label": "Wave shift C",
+   "min": -180,
+   "max": 180,
+   "step": 5,
+   "default": 0,
+   "unit": "°"
+  }
+ ],
+ "layers": [
+  {
+   "id": "triangle",
+   "label": "Sine and cosine arrows",
+   "default": true
+  },
+  {
+   "id": "sine",
+   "label": "Sine wave",
+   "default": true
+  },
+  {
+   "id": "cosine",
+   "label": "Cosine wave",
+   "default": false
+  },
+  {
+   "id": "helix",
+   "label": "Turning path",
+   "default": false
+  }
+ ],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "front": {
+   "azimuth": 0,
+   "elevation": 3,
+   "distance": 5.2,
+   "target": [
+    0,
+    0,
+    1.1
+   ]
+  },
+  "wave": {
+   "azimuth": 48,
+   "elevation": 16,
+   "distance": 6.8,
+   "target": [
+    0.4,
+    0,
+    -0.2
+   ]
+  },
+  "side": {
+   "azimuth": 88,
+   "elevation": 6,
+   "distance": 6.4,
+   "target": [
+    0,
+    0,
+    -0.35
+   ]
+  }
+ },
+ "readouts": [
+  "deg",
+  "rad",
+  "sin",
+  "cos",
+  "tan",
+  "quad",
+  "period",
+  "wave"
+ ],
+ "hotspots": [
+  {
+   "id": "point",
+   "part": "point",
+   "label": "Point on the circle",
+   "alt": "Dark ball on the circle.",
+   "text": {
+    "simple": "Its coordinates are (cos θ, sin θ).",
+    "formal": "Its coordinates are (cos θ, sin θ)."
+   },
+   "measures": [
+    "cos",
+    "sin"
+   ]
+  },
+  {
+   "id": "cos",
+   "part": "cos",
+   "label": "Cosine",
+   "alt": "Blue arrow across from the center.",
+   "text": {
+    "simple": "How far across the point is. Positive to the right.",
+    "formal": "How far across the point is. Positive to the right."
+   },
+   "layer": "triangle",
+   "measures": [
+    "cos"
+   ]
+  },
+  {
+   "id": "sin",
+   "part": "sin",
+   "label": "Sine",
+   "alt": "Red arrow up to the point.",
+   "text": {
+    "simple": "How far up the point is. Positive above the axis.",
+    "formal": "How far up the point is. Positive above the axis."
+   },
+   "layer": "triangle",
+   "measures": [
+    "sin"
+   ]
+  },
+  {
+   "id": "radius",
+   "part": "radius",
+   "label": "Radius 1",
+   "alt": "Dark arrow from the center to the point.",
+   "text": {
+    "simple": "Always length 1, so sin²θ + cos²θ = 1 by Pythagoras.",
+    "formal": "Always length 1, so sin²θ + cos²θ = 1 by Pythagoras."
+   }
+  },
+  {
+   "id": "angle",
+   "part": "radius",
+   "label": "Angle θ",
+   "alt": "Gold arc at the center.",
+   "text": {
+    "simple": "Measured counterclockwise from the positive x-axis.",
+    "formal": "Measured counterclockwise from the positive x-axis."
+   },
+   "measures": [
+    "deg",
+    "rad"
+   ]
+  },
+  {
+   "id": "wave",
+   "part": "wave",
+   "label": "Sine wave",
+   "alt": "Red curve behind the circle.",
+   "text": {
+    "simple": "The height of the point drawn against its angle.",
+    "formal": "The height of the point drawn against its angle."
+   },
+   "layer": "sine",
+   "measures": [
+    "period",
+    "wave"
+   ]
+  }
+ ],
+ "tutor": {
+  "focus": "Sine and cosine are coordinates of a turning point; graphs are that motion unrolled.",
+  "misconceptions": [
+   "sin(2x) = 2 sin x.",
+   "Radians are a different kind of angle.",
+   "Trig only works for angles under 90°."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

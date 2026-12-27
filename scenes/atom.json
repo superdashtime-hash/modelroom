@@ -1,0 +1,173 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "atom",
+ "model": {
+  "type": "atom",
+  "alt": "An atom with a cluster of red protons and gray neutrons in the middle. Small blue electrons move around it on up to four rings.",
+  "note": "Not to scale, and a simple picture: real electrons do not follow neat rings. If the nucleus were a marble, the atom would be about as wide as a sports stadium."
+ },
+ "look": {
+  "backdrop": "#dcd6cc",
+  "tone": "light",
+  "accent": "#b3301c",
+  "exposure": 0.95,
+  "environment": 0.75,
+  "keyLight": 2.2
+ },
+ "params": [
+  {
+   "id": "protons",
+   "label": "Protons",
+   "min": 1,
+   "max": 20,
+   "step": 1,
+   "default": 6,
+   "discrete": true
+  },
+  {
+   "id": "neutrons",
+   "label": "Neutrons",
+   "min": 0,
+   "max": 22,
+   "step": 1,
+   "default": 6,
+   "discrete": true
+  },
+  {
+   "id": "electrons",
+   "label": "Electrons",
+   "min": 0,
+   "max": 20,
+   "step": 1,
+   "default": 6,
+   "discrete": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "nucleus",
+   "label": "Nucleus",
+   "default": true
+  },
+  {
+   "id": "electrons",
+   "label": "Electrons and shells",
+   "default": true
+  }
+ ],
+ "stage": {},
+ "timeline": null,
+ "cameras": {
+  "all": {
+   "azimuth": 20,
+   "elevation": 16,
+   "distance": 7,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "near": {
+   "azimuth": 20,
+   "elevation": 14,
+   "distance": 3.4,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "mid": {
+   "azimuth": 10,
+   "elevation": 24,
+   "distance": 5.4,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "element",
+  "isotope",
+  "mass",
+  "charge",
+  "shells",
+  "valence",
+  "stable"
+ ],
+ "hotspots": [
+  {
+   "id": "protons",
+   "part": "protons",
+   "label": "Proton",
+   "alt": "Red ball in the nucleus.",
+   "text": {
+    "simple": "Positive charge, mass about 1 unit. The number of protons decides the element.",
+    "formal": "Positive charge, mass about 1 unit. The number of protons decides the element."
+   },
+   "layer": "nucleus",
+   "measures": [
+    "element"
+   ]
+  },
+  {
+   "id": "neutrons",
+   "part": "neutrons",
+   "label": "Neutron",
+   "alt": "Gray ball in the nucleus.",
+   "text": {
+    "simple": "No charge, mass about 1 unit. Changing the number of neutrons makes a different isotope.",
+    "formal": "No charge, mass about 1 unit. Changing the number of neutrons makes a different isotope."
+   },
+   "layer": "nucleus",
+   "measures": [
+    "isotope"
+   ]
+  },
+  {
+   "id": "electrons",
+   "part": "electrons",
+   "label": "Electron",
+   "alt": "Small blue ball on a ring.",
+   "text": {
+    "simple": "Negative charge, almost no mass. Equal numbers of electrons and protons make a neutral atom.",
+    "formal": "Negative charge, almost no mass. Equal numbers of electrons and protons make a neutral atom."
+   },
+   "layer": "electrons",
+   "measures": [
+    "charge"
+   ]
+  },
+  {
+   "id": "valence",
+   "part": "shells",
+   "label": "Outer shell",
+   "alt": "Outermost ring with electrons.",
+   "text": {
+    "simple": "These are valence electrons. They decide how the atom reacts.",
+    "formal": "These are valence electrons. They decide how the atom reacts."
+   },
+   "layer": "electrons",
+   "measures": [
+    "valence"
+   ]
+  }
+ ],
+ "tutor": {
+  "focus": "Protons identify, neutrons change mass, electrons change charge and behavior.",
+  "misconceptions": [
+   "Adding electrons makes a new element.",
+   "Atoms are solid balls.",
+   "The nucleus takes up most of the atom."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}

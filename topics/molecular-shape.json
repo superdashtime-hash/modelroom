@@ -1,0 +1,683 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "molecular-shape",
+ "title": "Bonds and molecular shape",
+ "subject": "Chemistry",
+ "grade": "high",
+ "level": "grade-10",
+ "scene": "molecule",
+ "summary": "Push electron pairs around an atom and predict the shape and polarity of any small molecule.",
+ "standards": [
+  "NGSS HS-PS1-1",
+  "HS-PS1-2",
+  "HS-PS1-3"
+ ],
+ "chapters": [
+  {
+   "id": "ionic-covalent-and-metallic-bonds",
+   "title": "Ionic, covalent and metallic bonds",
+   "goal": "I can predict bond type from electronegativity.",
+   "activity": {
+    "text": "This is one methane-like molecule. Each stick is a shared pair of electrons.",
+    "camera": "three",
+    "set": {
+     "params": {
+      "bonds": 4,
+      "lone": 0,
+      "push": 1.25
+     },
+     "layers": {
+      "atoms": true,
+      "lone": true,
+      "angle": false,
+      "cage": false
+     }
+    }
+   },
+   "notes": [
+    "**Electronegativity** is an atom's pull on shared electrons. It increases **up and to the right**; fluorine is highest (4.0).",
+    "**Ionic**: electrons are transferred, metal + nonmetal, difference greater than about 1.7–2.0. Forms a crystal lattice.",
+    "**Polar covalent**: unequal sharing, about 0.4–1.7. **Nonpolar covalent**: below about 0.4.",
+    "**Metallic**: positive ions in a \"sea\" of delocalized electrons.",
+    "Ionic compounds have high melting points and conduct when **molten or dissolved**. Metals conduct as solids. Most molecular substances do not conduct.",
+    "**Triple bonds** are shorter and stronger than double, and double than single."
+   ],
+   "example": {
+    "q": "Classify the bond in H–Cl (2.1 and 3.0).",
+    "a": "Difference 0.9: **polar covalent**, with Cl partly negative (δ−)."
+   },
+   "words": [
+    [
+     "electronegativity",
+     "the ability of an atom to attract shared electrons"
+    ],
+    [
+     "polar covalent bond",
+     "a bond with unequal sharing of electrons"
+    ],
+    [
+     "metallic bond",
+     "attraction between metal ions and delocalized electrons"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which bond is most polar?",
+     "options": [
+      "H–F",
+      "H–Cl",
+      "H–Br",
+      "H–H"
+     ],
+     "why": "Fluorine has the highest electronegativity."
+    },
+    {
+     "q": "Solid X does not conduct, but molten X does. X is most likely…",
+     "options": [
+      "ionic",
+      "metallic",
+      "molecular",
+      "a noble gas"
+     ],
+     "why": "Its ions can move only when melted."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which bond is shortest?",
+     "options": [
+      "N≡N",
+      "N=N",
+      "N–N",
+      "They are equal"
+     ],
+     "why": "More shared pairs pull the atoms closer."
+    },
+    {
+     "q": "Which pair forms an ionic compound?",
+     "options": [
+      "K and Br",
+      "C and O",
+      "N and H",
+      "S and F"
+     ],
+     "why": "A metal and a nonmetal with a large difference."
+    },
+    {
+     "q": "Why can copper be hammered flat without shattering?",
+     "options": [
+      "Its ions can slide within the electron sea",
+      "Its bonds are ionic",
+      "Its atoms share electron pairs",
+      "It has no bonds"
+     ],
+     "why": "Delocalized electrons keep holding the ions together."
+    }
+   ]
+  },
+  {
+   "id": "lewis-structures",
+   "title": "Lewis structures",
+   "goal": "I can draw Lewis structures with multiple bonds, resonance and formal charge.",
+   "activity": {
+    "text": "You can only predict a shape after you know the electron pairs. Set 3 bonds and 1 lone pair: that is ammonia.",
+    "camera": "above",
+    "set": {
+     "params": {
+      "bonds": 3,
+      "lone": 0,
+      "push": 1.25
+     },
+     "layers": {
+      "atoms": true,
+      "lone": true,
+      "angle": false,
+      "cage": false
+     }
+    }
+   },
+   "notes": [
+    "**Steps**: (1) add valence electrons, adjusting for charge; (2) put the least electronegative atom in the center (never H); (3) connect with single bonds; (4) fill outer octets; (5) put leftovers on the center; (6) make double or triple bonds if the center lacks an octet.",
+    "**Exceptions**: H has 2; B often has 6; period 3 and below can have more than 8 (PCl₅, SF₆).",
+    "**Formal charge** = valence − nonbonding − ½(bonding). The best structure has charges closest to zero.",
+    "**Resonance**: O₃, NO₃⁻ and CO₃²⁻ have more than one valid structure. The real molecule is an **average**, not a flip between them."
+   ],
+   "example": {
+    "q": "Draw CO₂.",
+    "a": "4 + 6 + 6 = 16 electrons. Single bonds leave C short, so use two double bonds: **O=C=O**, with two lone pairs on each O."
+   },
+   "words": [
+    [
+     "Lewis structure",
+     "a diagram of bonds and lone pairs"
+    ],
+    [
+     "lone pair",
+     "a pair of electrons not shared in a bond"
+    ],
+    [
+     "formal charge",
+     "the charge an atom would have if bonds were shared equally"
+    ],
+    [
+     "resonance",
+     "when one Lewis structure is not enough to describe a molecule"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "How many valence electrons are in H₂O?",
+     "number": 8.0,
+     "unit": "electrons",
+     "tolerance": 0.0,
+     "why": "1 + 1 + 6."
+    },
+    {
+     "q": "Which atom is central in NF₃?",
+     "options": [
+      "N",
+      "F",
+      "Any of them",
+      "Neither"
+     ],
+     "why": "The least electronegative atom goes in the center."
+    }
+   ],
+   "test": [
+    {
+     "q": "How many valence electrons are in the nitrate ion, NO₃⁻?",
+     "number": 24.0,
+     "unit": "electrons",
+     "tolerance": 0.0,
+     "why": "5 + 18 + 1."
+    },
+    {
+     "q": "Which molecule contains a triple bond?",
+     "options": [
+      "HCN",
+      "CO₂",
+      "H₂O",
+      "O₂"
+     ],
+     "why": "H–C≡N."
+    },
+    {
+     "q": "In carbonate, CO₃²⁻, the three C–O bonds are…",
+     "options": [
+      "all the same length",
+      "two short and one long",
+      "one short and two long",
+      "constantly flipping"
+     ],
+     "why": "Resonance gives three equal bonds of order 4/3."
+    }
+   ]
+  },
+  {
+   "id": "vsepr-with-no-lone-pairs",
+   "title": "VSEPR with no lone pairs",
+   "goal": "I can predict shape and angle from the number of electron domains.",
+   "activity": {
+    "text": "Four bonds. Press the pairs apart and watch them leave the flat page.",
+    "camera": "above",
+    "highlight": [
+     "angle"
+    ],
+    "set": {
+     "params": {
+      "bonds": 4,
+      "lone": 0
+     },
+     "layers": {
+      "cage": true,
+      "angle": true
+     }
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "Why do four atoms leave the flat page?",
+     "options": [
+      {
+       "text": "Gravity pulls one down",
+       "feedback": "Gravity is far too weak to matter for a single molecule."
+      },
+      {
+       "text": "They can get farther apart using all three dimensions",
+       "feedback": "",
+       "correct": true
+      },
+      {
+       "text": "The atoms are too big to fit flat",
+       "feedback": "They would fit. They would just be closer than they need to be."
+      }
+     ],
+     "hints": [
+      "Compare 90° with the angle shown."
+     ],
+     "success": "In 3D they reach 109.5° instead of 90°. The page was the problem."
+    }
+   },
+   "notes": [
+    "**VSEPR**: electron domains around an atom repel and get as **far apart** as possible.",
+    "A **domain** is a lone pair or a bond. A double or triple bond counts as **one** domain.",
+    "2 domains: **linear, 180°**. 3: **trigonal planar, 120°**. 4: **tetrahedral, 109.5°**.",
+    "5: **trigonal bipyramidal, 90° and 120°**. 6: **octahedral, 90°**.",
+    "Examples: CO₂, BF₃, CH₄, PCl₅, SF₆."
+   ],
+   "example": {
+    "q": "What is the shape of formaldehyde, H₂C=O?",
+    "a": "Carbon has 3 domains (two single bonds and one double) and no lone pairs: **trigonal planar, about 120°**."
+   },
+   "words": [
+    [
+     "VSEPR",
+     "valence shell electron pair repulsion theory"
+    ],
+    [
+     "electron domain",
+     "a lone pair, or a single, double or triple bond"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the shape of CH₄?",
+     "options": [
+      "Tetrahedral",
+      "Square planar",
+      "Trigonal planar",
+      "Pyramidal"
+     ],
+     "why": "Four domains, no lone pairs."
+    },
+    {
+     "q": "How many electron domains are around C in CO₂?",
+     "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+     ],
+     "why": "Each double bond is one domain."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the bond angle in BF₃?",
+     "options": [
+      "120°",
+      "109.5°",
+      "90°",
+      "180°"
+     ],
+     "why": "Three domains lie flat."
+    },
+    {
+     "q": "Which molecule is octahedral?",
+     "options": [
+      "SF₆",
+      "PCl₅",
+      "CCl₄",
+      "CO₂"
+     ],
+     "why": "Six bonding domains."
+    },
+    {
+     "q": "What angles are found in a trigonal bipyramid?",
+     "options": [
+      "90° and 120°",
+      "109.5° only",
+      "90° only",
+      "60° and 120°"
+     ],
+     "why": "120° around the middle and 90° to the ends."
+    }
+   ],
+   "from": "molecule/flat"
+  },
+  {
+   "id": "lone-pairs-change-shapes",
+   "title": "Lone pairs change shapes",
+   "goal": "I can predict molecular geometry when there are lone pairs.",
+   "activity": {
+    "text": "The pale lobes are lone pairs. You can't see them in the name of the shape, but you can see what they do.",
+    "camera": "three",
+    "highlight": [
+     "lone"
+    ],
+    "set": {
+     "params": {
+      "bonds": 3,
+      "lone": 1,
+      "push": 1.25
+     },
+     "layers": {
+      "cage": true,
+      "lone": true,
+      "angle": true
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Build water: an oxygen with two hydrogens and two lone pairs.",
+     "goal": {
+      "all": [
+       {
+        "measure": "bonds",
+        "op": "==",
+        "value": 2
+       },
+       {
+        "measure": "lone",
+        "op": "==",
+        "value": 2
+       }
+      ]
+     },
+     "watch": "shape",
+     "hold": 0.6,
+     "hints": [
+      "Two bonded atoms.",
+      "Then two lone pairs, so there are four groups in all."
+     ],
+     "success": "Water is bent because two of its four corners are taken by electrons you cannot see."
+    }
+   },
+   "notes": [
+    "**Electron geometry** counts all domains. **Molecular geometry** names only where the **atoms** are.",
+    "Lone pairs repel **more** than bonds, so they squeeze bond angles: CH₄ 109.5°, NH₃ about 107°, H₂O 104.5°.",
+    "3 domains, 1 lone pair: **bent** (SO₂). 4 domains: 1 lone pair **trigonal pyramidal** (NH₃), 2 lone pairs **bent** (H₂O).",
+    "5 domains: **seesaw** (SF₄), **T-shaped** (ClF₃), **linear** (XeF₂). Lone pairs go in the **equatorial** positions.",
+    "6 domains: **square pyramidal** (BrF₅), **square planar** (XeF₄)."
+   ],
+   "example": {
+    "q": "Find the shape of PCl₃.",
+    "a": "5 + 21 = 26 electrons. P has 3 bonds and 1 lone pair: 4 domains. Electron geometry tetrahedral, molecular geometry **trigonal pyramidal**."
+   },
+   "words": [
+    [
+     "molecular geometry",
+     "the arrangement of atoms only"
+    ],
+    [
+     "electron geometry",
+     "the arrangement of all electron domains"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the molecular geometry of water?",
+     "options": [
+      "Bent",
+      "Linear",
+      "Tetrahedral",
+      "Trigonal planar"
+     ],
+     "why": "Two bonds and two lone pairs."
+    },
+    {
+     "q": "Which has the smallest bond angle?",
+     "options": [
+      "H₂O",
+      "NH₃",
+      "CH₄",
+      "BF₃"
+     ],
+     "why": "Two lone pairs squeeze the most."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the electron geometry of NH₃?",
+     "options": [
+      "Tetrahedral",
+      "Trigonal pyramidal",
+      "Bent",
+      "Trigonal planar"
+     ],
+     "why": "Four domains in total."
+    },
+    {
+     "q": "What is the shape of XeF₄?",
+     "options": [
+      "Square planar",
+      "Tetrahedral",
+      "Seesaw",
+      "Octahedral"
+     ],
+     "why": "Six domains with two lone pairs opposite each other."
+    },
+    {
+     "q": "SO₂ is bent but CO₂ is linear because…",
+     "options": [
+      "S has a lone pair",
+      "O is larger than C",
+      "S has no double bonds",
+      "CO₂ is ionic"
+     ],
+     "why": "Three domains against two."
+    }
+   ],
+   "from": "molecule/invisible"
+  },
+  {
+   "id": "hybridization-and-bond-types",
+   "title": "Hybridization and bond types",
+   "goal": "I can identify hybridization and count sigma and pi bonds.",
+   "activity": {
+    "text": "Compare 2, 3 and 4 domains. Each needs a different number of equal orbitals.",
+    "camera": "near",
+    "set": {
+     "layers": {
+      "cage": true,
+      "lone": true,
+      "angle": true
+     }
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "Ammonia has 3 bonds and 1 lone pair. Its angle should be…",
+     "options": [
+      {
+       "text": "Larger than 109.5°",
+       "feedback": "A lone pair pushes bonds together, not apart."
+      },
+      {
+       "text": "Between water’s and methane’s",
+       "feedback": "",
+       "correct": true
+      },
+      {
+       "text": "Smaller than water’s",
+       "feedback": "Water has two lone pairs pushing. Ammonia has one."
+      }
+     ],
+     "hints": [
+      "One lone pair squeezes less than two.",
+      "Now build it and check."
+     ],
+     "success": "One squeeze instead of two. Build it to see how close your model comes to 106.7°."
+    }
+   },
+   "notes": [
+    "**Hybridization** matches the number of domains: 2 → **sp**, 3 → **sp²**, 4 → **sp³**.",
+    "A **sigma (σ)** bond overlaps end to end. A **pi (π)** bond overlaps side by side.",
+    "Single = 1σ. Double = 1σ + 1π. Triple = 1σ + 2π.",
+    "Pi bonds prevent rotation, which is why C=C bonds can have cis and trans forms."
+   ],
+   "example": {
+    "q": "Count bonds in ethyne, H–C≡C–H.",
+    "a": "Two C–H (2σ) and one triple (1σ + 2π): **3σ and 2π**. Each carbon has 2 domains: **sp**."
+   },
+   "words": [
+    [
+     "hybridization",
+     "mixing atomic orbitals into equal new ones"
+    ],
+    [
+     "sigma bond",
+     "a bond formed by end-to-end overlap"
+    ],
+    [
+     "pi bond",
+     "a bond formed by side-to-side overlap"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the hybridization of carbon in CH₄?",
+     "options": [
+      "sp³",
+      "sp²",
+      "sp",
+      "s"
+     ],
+     "why": "Four domains."
+    },
+    {
+     "q": "A double bond contains…",
+     "options": [
+      "one σ and one π",
+      "two σ",
+      "two π",
+      "one σ and two π"
+     ],
+     "why": "The first bond is always sigma."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the hybridization of N in NH₃?",
+     "options": [
+      "sp³",
+      "sp²",
+      "sp",
+      "p"
+     ],
+     "why": "Three bonds and a lone pair are four domains."
+    },
+    {
+     "q": "How many sigma bonds are in ethene, C₂H₄?",
+     "number": 5.0,
+     "unit": "bonds",
+     "tolerance": 0.0,
+     "why": "Four C–H and one from the C=C."
+    },
+    {
+     "q": "How many pi bonds are in N₂?",
+     "number": 2.0,
+     "unit": "bonds",
+     "tolerance": 0.0,
+     "why": "A triple bond is one σ and two π."
+    }
+   ],
+   "from": "molecule/predict"
+  },
+  {
+   "id": "polarity-and-intermolecular-forces",
+   "title": "Polarity and intermolecular forces",
+   "goal": "I can decide if a molecule is polar and predict its properties.",
+   "activity": {
+    "text": "This is water. Both bonds pull toward oxygen. Would the pulls cancel if the molecule were straight?",
+    "camera": "front",
+    "set": {
+     "params": {
+      "bonds": 2,
+      "lone": 2,
+      "push": 1.25
+     },
+     "layers": {
+      "atoms": true,
+      "lone": true,
+      "angle": true,
+      "cage": false
+     }
+    }
+   },
+   "notes": [
+    "A molecule is **polar** if its bond dipoles **do not cancel**. Shape decides: CO₂ is nonpolar, H₂O is polar.",
+    "Symmetrical shapes with identical outer atoms are **nonpolar** (CCl₄, BF₃, SF₆).",
+    "**Intermolecular forces**, weak to strong: **London dispersion** (all; larger molecules have more), **dipole–dipole** (polar), **hydrogen bonding** (H on N, O or F).",
+    "Stronger forces mean **higher boiling point**, viscosity and surface tension, and **lower vapor pressure**.",
+    "**Like dissolves like**: polar in polar, nonpolar in nonpolar.",
+    "IMFs are between molecules. Boiling breaks **them**, not covalent bonds."
+   ],
+   "example": {
+    "q": "Rank by boiling point: CH₄, H₂O, H₂S.",
+    "a": "CH₄ has only dispersion, H₂S has dipole–dipole, H₂O has hydrogen bonds: **CH₄ < H₂S < H₂O**."
+   },
+   "words": [
+    [
+     "dipole",
+     "a separation of partial charges"
+    ],
+    [
+     "intermolecular force",
+     "an attraction between molecules"
+    ],
+    [
+     "hydrogen bond",
+     "a strong attraction between H on N, O or F and a lone pair on N, O or F"
+    ],
+    [
+     "London dispersion force",
+     "a weak attraction from temporary dipoles"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which molecule is nonpolar?",
+     "options": [
+      "CCl₄",
+      "CHCl₃",
+      "NH₃",
+      "H₂O"
+     ],
+     "why": "Four equal dipoles cancel in a tetrahedron."
+    },
+    {
+     "q": "Which has hydrogen bonding?",
+     "options": [
+      "CH₃OH",
+      "CH₄",
+      "HCl",
+      "CH₃F"
+     ],
+     "why": "It has H bonded to O."
+    }
+   ],
+   "test": [
+    {
+     "q": "Why does I₂ boil at a higher temperature than F₂?",
+     "options": [
+      "It has more electrons, so stronger dispersion",
+      "Its covalent bond is stronger",
+      "It is polar",
+      "It has hydrogen bonds"
+     ],
+     "why": "Larger electron clouds are easier to distort."
+    },
+    {
+     "q": "Which will dissolve best in hexane, a nonpolar liquid?",
+     "options": [
+      "Oil",
+      "Salt",
+      "Sugar",
+      "Water"
+     ],
+     "why": "Like dissolves like."
+    },
+    {
+     "q": "When water boils, what is overcome?",
+     "options": [
+      "Attractions between molecules",
+      "O–H covalent bonds",
+      "The nuclei",
+      "Ionic bonds"
+     ],
+     "why": "Steam is still H₂O."
+    }
+   ]
+  }
+ ]
+}

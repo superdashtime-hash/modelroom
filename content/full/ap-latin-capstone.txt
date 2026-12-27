@@ -1,0 +1,783 @@
+@ap AP Latin > Reading Latin prose | The grammar that unlocks real Roman sentences.
+#
+^ I can use cases.
+- **Nominative** subject; **genitive** *of*, partitive, objective; **dative** *to, for*, with special verbs (*credo, pareo, noceo*), possession; **accusative** object, extent of time, motion; **ablative** means, manner, time when, separation, comparison, agent (*a/ab*).
+- **Vocative** address; **locative** *Romae, domi*.
+- Endings, not order, show the job.
+- When a form could be two cases, let the verb decide: find it first, ask who does it and to whom, and then fit in the rest. Adjectives agree in gender, number and case, but not always in ending: *puella fortis*.
+> *Tribus diebus urbem gladiis cepit* => **within** three days, **with** swords
+~ ablative of means = the tool by which something is done, without a preposition
+~ dative with special verbs = certain verbs, such as *credo*, take a dative object
+? In *mihi est liber* the dative shows | possession | means | motion | agent :: I have a book.
+? *A militibus captus est.* The ablative phrase shows | agent | means | time | place :: By people.
+! *Multas horas* expresses | how long | when | how | whose :: Extent.
+! *Pars militum* contains a ___ genitive. | partitive | objective | possessive | locative :: Part of.
+! *Romae habitat* means | lives in Rome | goes to Rome | leaves Rome | loves Rome :: Locative.
+#
+^ I can use verb forms.
+- **Six tenses**; **principal parts**: *mitto, mittere, misi, missum*. **Perfect passive**: participle + *sum*. **Personal endings** *-o/m, s, t, mus, tis, nt*; passive *-r, ris, tur, mur, mini, ntur*.
+- **Deponent**: passive look, active meaning: *loquor, sequor, morior*. **Irregular**: *eo, fero, volo, possum, fio*.
+- **Short forms**: *-ere = -erunt*; *amasse = amavisse*; **historical infinitive**.
+- Historians and poets switch to the present to make a scene vivid. In your translation you may keep the present or use the past, but do so with care and stay consistent within the sentence.
+> *Locutus est* => **he spoke** (deponent)
+~ deponent verb = passive in form, active in meaning
+~ principal parts = the four forms from which all others are made
+? *Venere* for *venerunt* means | they came | to come | he comes | come! :: Perfect.
+? *Sequitur* is translated | he follows | he is followed | they follow | to follow :: Deponent.
+! *Missi erant* means | they had been sent | they were sending | they will send | they are sent :: Pluperfect passive.
+! *Fertur* may mean *is carried* or | is said | is wild | is late | goes away :: Report.
+! The fourth principal part gives the | perfect passive participle | infinitive | present stem | future :: Supine.
+#
+^ I can use participles and ablative absolutes.
+- **Present** active: *-ns, -ntis* (*doing*); **perfect** passive: *-us* (*having been done*); **future** active: *-urus* (*about to*); **gerundive**: *-ndus* (*to be done*), with *sum*: must.
+- **Ablative absolute**: noun + participle in the ablative, apart from the main clause: *urbe capta*, when the city had been captured. With no verb: *Caesare duce*.
+- **Gerund**: *ad pugnandum*.
+- Translate an absolute in several ways and choose the one that fits: when, since, although, if. A perfect participle of a deponent is active: *hortatus*, having encouraged.
+> *His rebus cognitis* => **when these things had been learned**
+~ ablative absolute = a phrase in the ablative that is grammatically free of the sentence
+~ passive periphrastic = gerundive + *sum*, showing need
+? *Carthago delenda est* means | Carthage must be destroyed | was destroyed | is destroying | will destroy :: Gerundive.
+? *Moriturus* is | about to die | dead | dying slowly by law | having died :: Future.
+! *Me duce* means | with me as leader | led by hand | I lead them | my lord :: Absolute.
+! *Profectus* from *proficiscor* is translated | having set out | having been set out | setting | about to go :: Deponent.
+! *Cupidus discendi* contains a | gerund | gerundive of need | supine | present participle :: Of learning.
+#
+^ I can use indirect statement.
+- After verbs of **saying, thinking, knowing, seeing**: subject in the **accusative** + **infinitive**: *dicit **eum venire***.
+- **Time is relative**: present inf. = same time; perfect = before; future = after. *Dixit eum venire* he said he **was** coming; *venisse* **had** come; *venturum esse* **would** come.
+- **se** = the speaker. *Negat* = says that…not.
+- Supply *that* in English, which Latin leaves out. When you see an accusative and an infinitive with no clear reason, look back for a verb of the head; Pliny may leave it out if the report goes on.
+> *Putabat se deum fieri* => He thought that **he was becoming a god**
+~ indirect statement = reported speech or thought with accusative and infinitive
+~ relative time = time measured from the main verb
+? *Scio te hoc fecisse* means | I know that you did this | I know you are doing this | I know you will | You know that I did :: Perfect.
+? In *dicit se venturum esse*, *se* is | the speaker | another man | the enemy | nobody :: Reflexive.
+! *Dixit Romanos vincere* is best | He said that the Romans were winning | had won | would win | are won :: Same time.
+! *Negavit se timere* means | He said that he was not afraid | He denied them | He feared | He did not speak :: Negat.
+! The subject of an indirect statement is in the | accusative | nominative | dative | ablative :: Rule.
+#
+^ I can use subjunctive clauses.
+- **Purpose** *ut/ne*; **result** (*tam, ita, tantus*) *ut/ut non*; **indirect command** *ut/ne*; **indirect question**; ***cum*** when, since, although; **fear** (*ne* = that); **relative** of purpose or type; **conditions**.
+- **Sequence**: main present → present/perfect; past → imperfect/pluperfect.
+- **Alone**: wish, *let us*.
+- *Ut* with the indicative means *as* or *when*. In a contrary-to-fact condition, imperfect subjunctive means *were… would* and pluperfect *had… would have*. Spotting the signal word tells you the type at once.
+> *Tam fortis erat ut non timeret* => **result**: so brave that he was not afraid
+~ purpose clause = tells why someone acts
+~ sequence of tenses = rule that links the subjunctive's tense to the main verb
+? *Venit ut videret* contains a clause of | purpose | result | fear | time :: To see.
+? *Timeo ne veniat* means I fear | that he may come | that he won't come | lest I come | nothing :: Ne = that.
+! *Si adesset, gauderem* is translated | If he were here, I would rejoice | If he is here, I rejoice | If he had been here | When he came :: Contrary, now.
+! *Ut vidi* with the indicative means | when I saw | so that I see | that I may see | let me see :: Ut + indic.
+! *Rogavit quid facerem* has a(n) | indirect question | purpose clause | absolute | gerund :: What I was doing.
+@ap AP Latin > Pliny on Vesuvius | Two letters to the historian Tacitus about AD 79.
+#
+^ I can read letter 6.16.
+- **To Tacitus**, who asked about the death of Pliny's uncle, **Pliny the Elder**, commander of the fleet at **Misenum**. A cloud like an **umbrella pine** (*pinus*) appears.
+- He goes to observe, then to **rescue** friends (Rectina, Pomponianus at **Stabiae**): ***fortes fortuna iuvat***. He bathes, dines, sleeps to calm others; dies on the shore from fumes.
+- **Portrait** of a brave scholar.
+- Notice how curiosity turns to courage: *vertit ille consilium*. Pliny chooses details that make his uncle calm among frightened people, so read it as praise shaped for Tacitus's history, not a neutral report.
+> *Quod studioso animo incohaverat obit maximo* => began as a **scholar**, went on as a **hero**
+~ fortes fortuna iuvat = fortune favors the brave
+~ classis = fleet
+? The cloud is compared to a | pine tree | horse | wave | tower :: Trunk and branches.
+? The Elder's first reason for sailing was | scientific interest | fear | trade | orders of Titus :: Studious.
+! He ended his voyage at | Stabiae | Rome | Pompeii's forum | Capua :: Pomponianus.
+! By bathing and sleeping he wished to | lessen others' fear | rest from war | show wealth | disobey :: Calm.
+! The letter's reader is | Tacitus | Trajan | Calpurnia | Vergil :: Historian.
+#
+^ I can read letter 6.20.
+- Pliny, **17**, stays at **Misenum** with his mother; he reads **Livy** as the earth shakes. A Spanish friend scolds them. They flee; **sea sucked back**; black cloud with fire.
+- Mother begs him to leave her; he **refuses**, takes her hand. **Darkness** like a closed room; cries; some pray to die, some think no gods remain. Then pale sun and ash like **snow**.
+- He was *unsure whether to call it courage or foolishness*.
+- The famous dark scene works through sound: wailing women, crying babies, shouting men. Pliny lets us hear because no one could see. Compare his honest humor about himself with the grand tone of 6.16.
+> He asks for a book of Livy during the quakes => *constantia* or ***imprudentia***?
+~ cinis = ash
+~ tenebrae = darkness
+? How old was Pliny during the eruption? | 17 | 7 | 30 | 55 :: Eighteenth year.
+? His mother urged him to | escape without her | read more | find his uncle | pray to Jupiter :: Slow with age.
+! Pliny compares the darkness to | a shut room with the lamp out | a moonless night only | the sea | a forest :: Clausis.
+! The ash-covered land looked as if covered with | snow | gold | blood | leaves :: Nive.
+! After the sea drew back, people saw | sea animals on dry sand | ships | islands of gold | the uncle :: Harenis.
+#
+^ I can explain the context.
+- **Eruption**: AD **79** under Titus; traditional date August 24, though finds suggest **autumn**. Pompeii, Herculaneum, Stabiae buried.
+- **Letters** written about 25 years later (c. 106–107), polished for publication; **Pliny the Younger** (c. 61–113): lawyer, consul 100, governor of Bithynia. The Elder wrote the *Natural History*.
+- *Plinian eruption* is named after him.
+- Time and purpose matter: he writes from memory for a famous friend and for later readers. Scientists still value his account, while historians ask what he left out, for example the names of the ruined towns.
+> Why does he say Tacitus's work will give his uncle *immortal glory*? => Fame through **literature** was a Roman ideal
+~ eruption = the bursting out of a volcano
+~ gloria = fame, lasting honor
+? The letters were composed about how long after the event? | 25 years | 2 days | 100 years | 1 year :: Memory.
+? The *Natural History* was by | Pliny the Elder | Pliny the Younger | Tacitus | Livy :: 37 books.
+! The emperor in AD 79 was | Titus | Trajan | Nero | Augustus :: Flavian.
+! Evidence for an autumn date includes | autumn fruits and a dated note in charcoal | a coin of Nero | snow | Livy's text :: October?
+! Reading critically, we should recall that Pliny | wished to honor his uncle | hated him | was not there at all | wrote in Greek :: Purpose.
+#
+^ I can handle Pliny's style and translation.
+- **Style**: short sharp clauses, **asyndeton** (no *and*), **antithesis**, **tricolon**, **historical present**, balanced words. Omitted *sum*: *missus (est)*.
+- **Translate literally**: every word, correct tense, number, voice; then smooth.
+- *Quisque, quidem, quamquam, iam… iam*.
+- Break long sentences into units before translating: main verb, subject, object, then clauses. Watch small words such as *enim, tamen, autem*, which come second in Latin but first in English.
+> *Iubet, imponit, currit* with no *et* => **asyndeton**, speed
+~ asyndeton = leaving out connecting words
+~ tricolon = a group of three matching parts
+? *Aliis… aliis…* means | to some … to others | to all | to nobody | to another once :: Pair.
+? *Properat illuc unde alii fugiunt* stresses | contrast: he goes where others flee | fear | speed of ships only | a joke :: Antithesis.
+! *Tamen* is best translated | however | then | so great | also :: Second place.
+! In a literal translation *militibus visis* is | when the soldiers had been seen | he sees soldiers | seeing soldiers | for the soldiers :: Absolute.
+! Missing *est* in *profectus* should be | supplied: he set out | ignored | changed to a noun | made future :: Omitted.
+@ap AP Latin > Pliny on ghosts, Trajan and life | A haunted house, an emperor and a loving marriage.
+#
+^ I can read letter 7.27.
+- **To Sura**: *Are ghosts real?* **Three stories**: Curtius Rufus sees a huge woman, Africa, who foretells his career; the **Athens house**: old man in **chains**, the philosopher **Athenodorus** rents it cheaply, keeps writing, follows the ghost, finds bones; **haircuts** at night in Pliny's own home.
+- After proper **burial**, peace.
+- Haircut story: a sign that he escaped trial under **Domitian**.
+- Athenodorus wins because he uses reason: he sets his mind on writing so that empty fear cannot invent pictures. The slow noise of chains builds suspense, and one can trace the sound words line by line.
+> Ghost beckons; Athenodorus signs *wait* and => **goes on writing**
+~ catena = chain
+~ idolon, phantasma = ghost, apparition (Greek words)
+? Why was the house cheap? | It was thought haunted | It was small | It burned | It was far :: Rumor.
+? In the courtyard they dug up | bones in chains | gold | a statue | a book :: Burial.
+! The haunting ended when the bones were | buried publicly with rites | sold | sent to Rome | burned secretly :: Rite.
+! Athenodorus was a | philosopher | soldier | slave | doctor :: Reason.
+! Pliny links the cut hair with escaping an accusation under | Domitian | Trajan | Titus | Nerva :: Files.
+#
+^ I can read letters to Trajan.
+- **Book 10**: Pliny governs **Bithynia-Pontus** (c. 110–112) and asks about **fire brigade** (Trajan refuses: clubs become political), aqueducts, baths, **Christians** (10.96–97).
+- **Trajan's answer**: do not hunt them; punish if proved and stubborn; **no unsigned charges**.
+- Address: *domine*. Style plain, official.
+- These letters show how an empire was run day by day: careful governor, brief and fair emperor. They are also among the earliest Roman views of Christians, whom Pliny calls holders of an excessive superstition.
+> Nicomedia burned; may I form a company of 150 firemen? => **No**: supply equipment instead
+~ provincia = province
+~ libellus sine auctore = anonymous accusation
+? Trajan rejected firemen as such groups | turn into political clubs | cost much | were lazy | were Christian :: Hetaeriae.
+? Pliny's province lay in today's | Turkey | Spain | Egypt | Britain :: Black Sea.
+! Trajan ruled that Christians should | not be sought out | all be freed | be exiled to Rome | be made priests :: Conquirendi non sunt.
+! Anonymous charges, he said, should | have no place | be read aloud | be paid | be secret law :: Bad example.
+! The title *domine* shows | respect to the emperor | friendship of equals | anger | a slave trade :: Sir.
+#
+^ I can read letters to Calpurnia.
+- **6.4, 6.7, 7.5**: to his third wife, much younger, away in Campania for **health**. He misses her: reads her letters again and again, wakes at night, **feet lead him** to her empty room.
+- **Images of love poetry** in prose: longing (*desiderium*), a locked-out lover.
+- She keeps his **books** beside her.
+- Marriage among the rich was usually arranged, so this warmth is notable, yet the letters were also published. Ask what image of a good husband and a learned, devoted wife he wished Romans to see.
+> *Incredibile est quanto desiderio tui tenear* => unbelievable how I am held by **longing for you**
+~ desiderium = longing for someone absent
+~ exclusus amator = shut-out lover in love poetry
+? Calpurnia left Rome because of | her health | a quarrel | war | trade :: Campania.
+? *Tui* in *desiderium tui* is an ___ genitive. | objective | partitive | possessive only | descriptive :: Longing for.
+! Pliny finds relief from longing in | court work | wine | travel | sleep :: Forum.
+! Calpurnia comforts herself with | his writings | jewels | dogs | songs of war :: Libelli.
+! He compares himself to | a lover shut out at the door | a king | a ghost | a sailor :: Limine.
+#
+^ I can discuss Roman values.
+- ***Virtus*** courage, ***pietas*** duty, ***gravitas*** seriousness, ***constantia***, ***humanitas***, ***officium***, ***gloria***, *otium* (free time for study) vs. *negotium*.
+- **Friendship** (*amicitia*) with favors; **patron–client**; slaves and freedmen in the household.
+- *Humanitas* of Pliny: kindness within an unequal system.
+- Use values as tools for essays: the Elder shows *constantia*, Athenodorus reason, Pliny *pietas* to his mother. Add one limit too, for his world took slavery for granted.
+> Pliny won't leave his mother => ***pietas***
+~ pietas = duty to gods, family and country
+~ otium = leisure used for reading and writing
+? *Negotium* means | business | leisure | night | a nephew :: Nec + otium.
+? *Constantia* is best rendered | steadiness | luck | wealth | speed :: Calm.
+! A client owed his patron | support and respect | rent only | nothing | a crown :: Exchange.
+! Roman *virtus* is based on the word for | man | truth | life | green :: Vir.
+! For Pliny good *otium* was used for | study and writing | sleeping only | gladiators | politics :: Learned.
+@ap AP Latin > Reading Latin poetry | Hear the hexameter and see the picture.
+#
+^ I can explain dactylic hexameter.
+- **Six feet**: dactyl **— ∪ ∪** or spondee **— —**; fifth usually dactyl, sixth **— x**.
+- **Long** syllable: long vowel, diphthong, or vowel before **two consonants**. **Caesura**: pause inside a foot, often the third.
+- **Fast** dactyls, **slow** spondees.
+- Verse depends on length, not stress as in English. When a line is full of long syllables, ask what is heavy or sad in it; when it runs in dactyls, look for speed. Sound and sense often move together.
+> *Quadrupedante putrem sonitu quatit ungula campum* => **galloping** dactyls
+~ dactyl = one long and two short syllables
+~ spondee = two long syllables
+?n If all first five feet are dactyls and the last has two syllables, how many syllables has the line? | 17 | syllables | 0 :: 5 × 3 + 2 = 17
+? A slow, heavy line has many | spondees | dactyls | elisions of h | vocatives :: Long.
+! The foot that is almost always a dactyl is the | fifth | first | second | sixth :: Ending.
+! A syllable is long if its vowel comes before | two consonants | one vowel | a comma | *h* :: Position.
+! A caesura is a | word break within a foot | long vowel | last foot | short line :: Pause.
+#
+^ I can scan lines.
+- **Steps**: 1) **elide** (vowel or vowel + *m* before a vowel or *h*); 2) mark sure **longs**; 3) last five syllables usually **— ∪ ∪ — x**; 4) fill in.
+- *qu* = one consonant; ***i*** before a vowel at the start = consonant (*iam*); stop + *l, r* may stay short.
+- **13 to 17** syllables.
+- After marking, count the feet: six, no single short between longs. Only a pair of shorts is allowed. If something fails, look first for a missed elision or a hidden long vowel.
+> *Arma virumque cano, Troiae qui primus ab oris* => **DDSSDS**
+~ elision = dropping a final vowel sound before another vowel
+~ scansion = marking the meter of a line
+? In *multum ille* the elision gives | mult' ille | multum mille | mul tum il | multi le :: -um lost.
+? In a hexameter a single short between two longs is | impossible | common | required | in foot five :: Pairs.
+! The *qu* in *aqua* counts as | one consonant | two | a vowel | nothing :: Qu.
+! The smallest usual number of syllables in a line is | 13 | 10 | 17 | 20 :: One dactyl.
+! In *iam* the letter *i* is | a consonant | a long vowel | silent | elided :: y sound.
+#
+^ I can name figures of speech.
+- **Alliteration, anaphora, asyndeton, polysyndeton, chiasmus (ABBA), synchysis (ABAB), hyperbaton, simile, metaphor, personification, apostrophe, litotes, metonymy** (*Mars* = war), **synecdoche** (*puppis* = ship), **hendiadys, tmesis, praeteritio, zeugma, hysteron proteron**.
+- Quote the Latin, name it, **explain the effect**.
+- A figure without an effect earns little.
+- Choose figures that touch the meaning. *Magnanimum Iovem* is only a phrase, but *me, me, adsum qui feci* shows broken speech and panic by its repeated word and missing verbs.
+> *Ferro et auro* or *vi et armis*: two nouns, one idea => **hendiadys**
+~ chiasmus = words in ABBA order
+~ metonymy = naming a thing by something linked with it
+? *Bacchus* for wine is | metonymy | chiasmus | litotes | simile :: Linked.
+? *Non ignarus* (not unaware) is | litotes | hyperbole | anaphora | tmesis :: Denied opposite.
+! A sentence with *et… et… et… et* shows | polysyndeton | asyndeton | zeugma | apostrophe :: Many ands.
+! Speaking to an absent Dido, the poet uses | apostrophe | synecdoche | elision | litotes :: Turn.
+! *Carina* (keel) for a whole ship is | synecdoche | simile | chiasmus | praeteritio :: Part.
+#
+^ I can read poetic word order.
+- Adjective and noun stand far apart: match **endings**. **Golden line**: a b VERB A B.
+- **Word picture**: order draws the scene: *speluncam Dido dux et Troianus eandem*: both **inside** *the same … cave*.
+- **Poetic forms**: *-um* for *-orum*, *-is* acc. plural, Greek accusative *-a, -n*, dative of agent, no prepositions.
+- Read to the end of a unit before choosing. Keep an unmatched adjective in mind until its noun arrives, just as Roman listeners did; the delay often builds suspense.
+> *Magno cum murmure montis* => *magno* goes with **murmure**
+~ golden line = two adjectives, verb, two nouns in balanced order
+~ word picture = word order that imitates the scene
+? *Deum* in poetry may stand for | deorum | deus | deis | dea :: Genitive plural.
+? *Omnis* may be accusative plural, equal to | omnes | omnium | omnibus | omne :: -is.
+! In *saevae memorem Iunonis ob iram*, *memorem* describes | iram | Iunonis | saevae | the poet :: Acc. fem.
+! To find which noun an adjective fits, compare | case, number and gender | position | length | meter only :: Agree.
+! In *Aenean vidit*, *Aenean* is the | object | subject | genitive | vocative :: Greek acc.
+@ap AP Latin > Vergil's Aeneid, books 1 and 2 | Juno's anger, a storm and the last night of Troy.
+#
+^ I can discuss the proem and Juno.
+- **1.1–33**: *Arma virumque*: **arms** (Iliad) and **man** (Odyssey). Fate drives **Aeneas** from Troy to **Lavinium**; **Juno** angry: Carthage, judgment of Paris, Ganymede, fear of Rome.
+- **Muse** asked for causes: *Tantaene animis caelestibus irae?*
+- *Tantae molis erat Romanam condere gentem*: so great a task to found the Roman people.
+- The hero is defined by *pietas*, not by cleverness or rage. The question about gods' anger is never fully answered and stands behind the whole poem, so refer to it when you write about its end.
+> *Insignem pietate virum* => outstanding for **duty**, yet made to suffer
+~ proem = the opening of an epic that states its subject
+~ fatum = fate, what has been spoken
+? *Arma virumque* recalls works by | Homer | Livy | Plautus | Cicero :: Two epics.
+? Juno favored the city of | Carthage | Rome | Troy | Athens :: Karthago.
+! Paris angered Juno by | giving the prize to Venus | killing Aeneas | burning Carthage | stealing a horse :: Judgment.
+! *Tantaene animis caelestibus irae?* asks if | gods can feel such anger | men are brave | fate is kind | war is just :: Theodicy.
+! *Moles* in *tantae molis* refers to | effort, weight | a mole | milk | a wall only :: Task.
+#
+^ I can discuss the storm.
+- **1.34–209**: Juno bribes **Aeolus** with a nymph; winds burst out; Aeneas's **first words**: *O terque quaterque beati* (happy those who died at Troy). **Neptune** calms the sea like a man of *pietas* who **quiets a mob** (first simile).
+- **Libya**: speech ***O socii***: *forsan et haec olim meminisse iuvabit*; he **hides his grief**: *spem vultu simulat, premit altum corde dolorem*.
+- Order against *furor*.
+- The simile compares nature to politics, the reverse of Homer's habit, and may recall Augustus ending civil war. Aeneas begins in despair, then plays the calm leader, so we see the cost of duty.
+> *Forsan et haec olim meminisse iuvabit* => perhaps one day it will **please us to remember** even this
+~ furor = madness, violent passion
+~ simile = a comparison using *like* or *as* (*ac veluti*)
+? Neptune is compared to | a respected man calming a crowd | a lion | a storm | a shepherd :: Pietate gravem.
+? Aeneas envies those who | died before Troy's walls | reached Italy | stayed in Carthage | sail with Juno :: Ter beati.
+! After the storm Aeneas | hides his worry to give hope | blames his men | leaves them | sleeps :: Vultu.
+! Aeolus is the ruler of the | winds | sea | dead | sun :: Cave.
+! In the poem *furor* is opposed by | pietas and order | love | water | gold :: Theme.
+#
+^ I can discuss Laocoön and the horse.
+- **2.40–56**: Laocoön warns: ***timeo Danaos et dona ferentes***, throws a spear. **2.201–249**: twin **serpents** from **Tenedos** kill his sons and him; people think him punished by **Minerva**; the horse is led in.
+- **Told by Aeneas** to Dido: *infandum, regina, iubes renovare dolorem*.
+- **Bull simile**: priest cries like a wounded bull.
+- Irony is everywhere: the priest who sacrifices becomes the victim, and children gladly touch the rope that brings death. *S* sounds hiss in the snake lines. Note coils and long words that wrap round the bodies.
+> *Quidquid id est, timeo Danaos…* => I fear Greeks **even when they bring gifts**
+~ Danai = the Greeks
+~ dramatic irony = the audience knows what the characters do not
+? Laocoön was a priest of | Neptune | Apollo | Juno | Mars :: Ductus sorte.
+? The Trojans took his death as | punishment for harming the horse | an accident | a Greek trick | a good sign for him :: Minerva.
+! The snakes came from the island | Tenedos | Crete | Sicily | Delos :: Hidden fleet.
+! The one who tells this story is | Aeneas | Vergil's Muse | Dido | Sinon :: Banquet.
+! Comparing Laocoön to a sacrificed bull is | ironic since he was the priest | a mistake | comic | a prophecy of Rome :: Reversal.
+#
+^ I can discuss themes.
+- **Hector's ghost**: *fuge, nate dea*; **Priam's** death by Pyrrhus at the altar; **Creusa** lost; Aeneas carries **Anchises**, leads **Iulus**: past on his back, future by the hand.
+- **Themes**: *pietas* vs. *furor*, fate, loss, exile, cost of empire; **Augustus**.
+- *Sunt lacrimae rerum* (1.462).
+- Vergil praises Rome's mission and still weeps for the losers. Good essays keep both voices in view. For each theme, know three short Latin quotations that you can translate exactly and discuss.
+> Father on shoulders, son by hand, gods held => image of ***pietas***
+~ lacrimae rerum = tears for things, sorrow in human affairs
+~ penates = household gods
+? Hector's ghost gives Aeneas the task of | carrying Troy's gods to a new city | killing Helen | saving Priam | burning ships :: Fuge.
+? Pyrrhus kills Priam | at an altar | at sea | in the horse | in sleep :: Outrage.
+! Creusa's ghost tells Aeneas about | a new kingdom and wife in the west | her anger | hidden gold | Dido :: Hesperia.
+! Which best sums up Vergil's view of Rome's rise? | Great but costly | Purely joyful | A mistake | A joke :: Two voices.
+! Aeneas's first reaction to Troy's fall is to | rush madly to arms | sail | pray | hide :: Arma amens capio.
+@ap AP Latin > Vergil's Aeneid, books 4 to 12 | Love, the dead, war and a troubling end.
+#
+^ I can discuss Dido.
+- **Book 4**: widow of Sychaeus, queen of Carthage; **wounded** by love (*vulnus, ignis*), sister **Anna**; **cave**; **Fama** (Rumor); **Mercury** orders Aeneas to go; quarrel: *perfide*; he answers: ***Italiam non sponte sequor***; curse → **Punic Wars** (Hannibal); suicide on the pyre.
+- **Deer simile**: hit by a careless shepherd.
+- *Pius Aeneas* though he longs to comfort her.
+- She calls it marriage; he says that he never promised one. Vergil gives each a real case, so judge with evidence from both speeches. His short, stiff reply can be read as coldness or as pain held down.
+> *Coniugium vocat; hoc praetexit nomine culpam* => she calls it **marriage** and covers her fault with that name
+~ culpa = fault, blame
+~ Fama = Rumor, a winged monster of eyes and tongues
+? *Italiam non sponte sequor* means | not by my own will do I seek Italy | I love Italy | I follow Dido | Italy is far :: Duty.
+? In the simile Dido is like | a wounded deer | a lion | an oak | a bee :: Cretan woods.
+! Dido's curse foretells | wars between Carthage and Rome | Troy's return | a flood | Juno's death :: Hannibal.
+! Who brings Jupiter's order to leave? | Mercury | Anna | Neptune | Cupid :: Messenger.
+! *Perfide* means | faithless one | perfect man | brave one | father :: Fides.
+#
+^ I can discuss the underworld.
+- **Book 6**: **Sibyl** of Cumae, golden bough, Charon, **Dido turns away in silence**, Elysium: **Anchises** shows future Romans, Augustus, **Marcellus**. Mission: *tu regere imperio populos, Romane, memento… **parcere subiectis et debellare superbos***.
+- **Two gates**: horn (true), **ivory** (false dreams): he leaves by ivory.
+- ***Facilis descensus Averno***.
+- The parade is praise for Augustus, but it closes with the early death of young Marcellus. Why does Aeneas go out through the gate of false dreams? Readers disagree, so offer a view with a reason.
+> *Parcere subiectis et debellare superbos* => **spare the conquered, crush the proud**
+~ Sibylla = prophetess of Apollo
+~ Elysium = home of the blessed dead
+? Dido's answer to Aeneas in the underworld is | silence | forgiveness | a curse aloud | laughter :: Turns to Sychaeus.
+? *Facilis descensus Averno* says that | going down is easy, returning hard | Avernus is pretty | the way is closed | gods are kind :: Hoc opus.
+! Anchises says Rome's art is | ruling with peace and law | bronze statues | astronomy | poetry :: Others do those.
+! Marcellus was Augustus's | nephew and heir who died young | enemy | father | poet :: Tu Marcellus eris.
+! Aeneas leaves by the gate of | ivory | horn | gold | iron :: False dreams.
+#
+^ I can discuss the war in Italy.
+- **Books 7–11**: Latinus offers **Lavinia**; Juno sends **Allecto**; **Turnus** of the Rutulians. **Shield** (8): Actium, Augustus. **Nisus and Euryalus** (9). **Pallas**, son of **Evander**, killed by Turnus, who takes his **belt** (10); **Lausus** and **Mezentius**; **Camilla** (11), warrior leader.
+- *Iliad* half.
+- Young deaths mark each book.
+- Vergil makes enemies noble: Aeneas pities Lausus, who died for his father. So the war is not good against evil but Italians against future Italians, a shadow of Rome's own civil wars.
+> Turnus boasts and puts on Pallas's belt => it will cause **his own death**
+~ balteus = sword belt
+~ Allecto = a Fury who stirs up war
+? On the center of Aeneas's shield is the battle of | Actium | Cannae | Troy | Zama :: Augustus.
+? Pallas's father was | Evander | Latinus | Mezentius | Turnus :: Arcadian.
+! Camilla is a | warrior of the Volsci | Trojan nurse | goddess | queen of Carthage :: Turnus's ally.
+! Aeneas's feelings on killing Lausus are | pity | joy | none | fear :: Pietas.
+! Books 7–12 are often compared to Homer's | *Iliad* | *Odyssey* | hymns | *Works and Days* :: War.
+#
+^ I can discuss Turnus and the ending.
+- **Book 12**: Jupiter and **Juno** agree: Trojans lose their name and language, **Latins** remain. Duel; Turnus wounded, begs: *ulterius ne tende odiis*. Aeneas **hesitates**, sees **Pallas's belt**, ***furiis accensus***, kills him.
+- Last line: *vitaque cum gemitu fugit indignata sub umbras* (same as Camilla).
+- Mercy or revenge? *Parcere subiectis*?
+- The poem stops with a groan, no wedding or feast. Some see justice for Pallas and duty to Evander; others see *furor* winning in the man of *pietas*. Use the belt, the adjective *fervidus* and Anchises' advice as evidence.
+> *Pallas te hoc vulnere, Pallas immolat* => **Pallas** sacrifices you
+~ immolare = to sacrifice
+~ indignatus = resentful, thinking it undeserved
+? What makes Aeneas kill Turnus? | the sight of Pallas's belt | an order | an arrow | Lavinia :: Memory.
+? The word *immolat* presents the killing as | a sacrifice | a game | an accident | mercy :: Religious.
+! Juno yields on condition that | the Latin name and speech survive | Troy is rebuilt | Turnus lives | Carthage wins :: Sit Latium.
+! The ending troubles readers because Aeneas acts in | rage | sleep | love | fear :: Furiis.
+! Anchises' advice that seems broken here is to | spare the conquered | build ships | honor Juno | flee :: Parcere.
+@ap AP Latin > Exam skills for AP Latin | Turn careful reading into points.
+#
+^ I can translate exactly.
+- Scored in **15 segments**: each needs right meaning, **tense, voice, number, case use**. Translate **every word**; choose one meaning; do not summarize.
+- Order: verb → subject → object → modifiers → clauses.
+- Keep participles, *that* clauses, superlatives.
+- Leave no blank: a guess from context may earn the segment. Write ordinary English, but a stiff translation that shows the grammar is safer than a graceful one that hides it. Read it again to see if it makes sense.
+> *Quae cum vidisset, clamavit* => **When she had seen these things**, she shouted
+~ literal translation = one that keeps grammar and each word
+~ segment = a small scored part of the passage
+? *Naves mersae sunt* as *They sank the ships* loses credit for | voice | case | gender only | spelling :: Passive.
+? If you do not know a word you should | make a reasoned guess | leave a gap | stop | write Latin :: Context.
+! Giving two meanings with a slash is | unwise; choose one | best | required | worth double :: Decide.
+! *Celerrime* must be translated | very quickly | quick | more quickly | speed :: Superlative.
+! The safest first step is to find | the main verb | the longest word | the meter | the title :: Anchor.
+#
+^ I can write short answers.
+- Questions on **meaning, grammar, figures, meter, background**. Answer what is asked; **quote the Latin** when told and **translate** it.
+- Give **line numbers**; use only relevant words, not half the passage.
+- Name case **and** reason.
+- If asked *how do you know*, give the form: *ablative, as it is with the participle in an absolute*. One exact sentence is enough. Do not add extra guesses, since a wrong addition may spoil a right answer.
+> Case and use of *manibus* in *manibus tenet* => **ablative of means**
+~ cite = to quote and give the place
+~ syntax = how words work together in a sentence
+? *Identify the figure in line 4* asks for | its name with the Latin words | the plot | a full essay | meter only :: Precise.
+? A quotation with *…* over ten lines is | too vague | perfect | required | extra credit :: Relevant.
+! To support an answer you must give Latin and | its English meaning | its meter always | its author's age | another poem :: Both.
+! *State the tense and mood* requires | two facts | a translation | one word on style | a drawing :: Parts.
+! A background question on the *Aeneid* may ask who | ruled Rome when it was written | won the Olympics | wrote the exam | built London :: Augustus.
+#
+^ I can read at sight.
+- Read the **title and notes** first; read the whole passage once; find **verbs**; group words.
+- **Guess**: English relatives, prefixes (*re-, sub-, in-*), context. **Question stem** may help.
+- Prose: long periods; poetry: match endings.
+- Five minutes of sight-reading each day, with no dictionary, builds more skill than an hour once a week. After each passage check only the words that blocked you and write them down in a list.
+> *Benevolentia* → bene + vol- => **good will**
+~ ad sight = without earlier study
+~ cognate = a word related to one in another language
+? First on a sight passage you should | read the introduction and notes | translate line one fully | scan | skip it :: Help.
+? *Redire* breaks up as *re-* + *ire*: | go back | go under | go in | read :: Return.
+! If a noun may be nominative or accusative neuter, decide by | the verb and other nouns | its length | a guess | the meter :: Sense.
+! Multiple-choice options often paraphrase | the Latin near the cited line | the title | another passage | the notes only :: Near.
+! Frequent small words such as *quidam* and *quisque* should be | learned by heart | ignored | guessed | left in Latin :: Key.
+#
+^ I can write short essays.
+- **Three of five** free-response questions are short essays, each in **two parts**: one on a syllabus passage, one on your **project prose** text, one on your **project poetry** text. Claim, then **Latin cited and translated**, then **how** it proves the point.
+- Answer part A and part B separately.
+- Include style and context if useful.
+- The usual fault is retelling the story. After each quotation write what the choice of word shows: *premit* means that Aeneas *presses down* his grief, as if it were an enemy. Such comments win points.
+> Claim: leaders hide fear. Latin => *spem vultu simulat*, he **feigns hope on his face**
+~ thesis = a claim that answers the prompt
+~ textual evidence = Latin words that support the claim
+? Evidence should come from | the whole passage | the first line only | memory of a film | the notes :: Throughout.
+? The strongest organization is by | ideas | line order only | your feelings | grammar terms :: Analysis.
+! Latin quoted without English | gets little or no credit | is best | is enough | is illegal :: Show.
+! *Aeneas goes to the hill and then speaks* is | summary | analysis | a thesis | evidence in Latin :: Retelling.
+! Commenting on *premit* is good as it | explains a word's effect | fills space | names a tense | is long :: Why.
+#
+^ I can do the course project.
+- Four Latin passages from **outside the syllabus**, prose and poetry, studied in class. **Checkpoint 1**: a written draft summary of one passage. **Checkpoint 2**: a product that interprets one passage with evidence from the Latin.
+- Checkpoints count for **2%** of the score, but the passages return in **two exam essays**.
+- For each passage keep one page: who speaks, what happens, three key phrases with translation, two figures with their effect, and one link to Roman life. Review it like a syllabus text, because the exam essays ask for exact Latin.
+> Which notes help most for a project essay? => Short **Latin phrases with translations** and what each one shows
+~ checkpoint = a step of the project that the teacher scores
+~ syllabus = the set readings of a course
+? The project passages come from | outside the required readings | the *Aeneid* list only | English books | the grammar book :: New texts.
+? Checkpoint 1 asks for a | draft summary of a passage | film | scansion of a book | map :: Written.
+! An interpretation of a passage must rest on | evidence from the Latin | a guess | a modern film | the page number :: Proof.
+! Project passages matter on exam day because | two short essays use them | they replace grammar | they are optional | they are sung :: Prose and poetry.
+! The best way to review them is to keep | a page of key phrases, figures and context for each | no notes | only the titles | an English version alone :: Ready.
+@ap AP Seminar > Research and inquiry | The QUEST way: ask, read, compare and check.
+#
+^ I can question and explore.
+- **QUEST**: **Q**uestion and explore, **U**nderstand and analyze, **E**valuate perspectives, **S**ynthesize, **T**eam, transform, transmit.
+- **Research question**: open, focused, arguable, researchable, matters. Uses *how, to what extent, should*.
+- **Lenses**: cultural, economic, environmental, ethical, political, scientific, artistic, historical.
+- Start wide with background reading, note what people argue about, then narrow by place, group or time. If you can answer your question with one fact or a yes, it is not ready.
+> "Is social media bad?" => **To what extent do daily limits on social media improve teenagers' sleep?**
+~ lens = a filter, such as economic or ethical, for viewing an issue
+~ inquiry = the process of asking and investigating
+? The best research question is | How do bike lanes affect small shops in mid-size cities? | What is a bike? | Are bikes good? | Who invented bikes? :: Focused.
+? Looking at who pays and who gains is the ___ lens. | economic | artistic | scientific | historical :: Money.
+! *To what extent* helps as it | invites a measured answer | is long | avoids sources | gives a date :: Degree.
+! A question answered by one fact is | too narrow | too arguable | ideal | too ethical :: Fact.
+! Asking *is it right?* uses the ___ lens. | ethical | environmental | political | cultural :: Morals.
+#
+^ I can understand and analyze an argument.
+- Find **main claim**, **line of reasoning**, **evidence**, **limits**, **implications**.
+- **Test evidence**: relevant? enough? current? credible? **Fallacies**.
+- **Summary vs. evaluation**.
+- Write the claims in order in the margin and draw arrows showing how each leads to the next. Where an arrow is weak, you have found something to evaluate. This is exactly the skill tested in Part A of the exam.
+> Claim: school gardens cut waste. Evidence: one class's opinion => **insufficient**
+~ line of reasoning = the ordered claims that lead to the conclusion
+~ implication = what follows if the argument is accepted
+? The main claim is the | position the author wants accepted | first sentence | title | longest quotation :: Conclusion.
+? A 1995 survey on phone use is weak now as it is | out of date | too long | biased by law | qualitative :: Current.
+! Saying what an argument would lead to if true is naming its | implication | bias | source | lens :: Result.
+! *Evaluates* asks you to | judge how well it works | retell it | copy it | cite only :: Quality.
+! An argument with claims but no links between them has a weak | line of reasoning | title | length | topic :: Arrows.
+#
+^ I can evaluate multiple perspectives.
+- **Perspective** = viewpoint supported by an argument, shaped by role, culture, interest. **Not** just for/against.
+- **Compare**: agree, disagree, partly, different scale or assumption.
+- Look for **missing** voices: who is affected but not quoted?
+- Two people can use the same facts and disagree because of values. Name the assumption underneath, such as *growth is always good*. Placing sources in conversation is worth far more than listing them.
+> Fisher, tourist board and biologist on a marine park => three **stakeholders**
+~ stakeholder = a person or group affected by an issue
+~ assumption = something taken as true without proof
+? Which adds a new perspective on a factory? | nearby residents' health data | the same owner's second speech | the logo | the address :: Affected.
+? A hidden belief under an argument is its | assumption | conclusion | citation | method :: Unstated.
+! Two sources that share a goal but differ on method | partly agree | fully disagree | are the same | are biased :: Nuance.
+! Leaving out opposing views makes research | one-sided | faster and better | objective | ethical :: Balance.
+! *Both sides* thinking is limited because | most issues have more than two views | sides are illegal | it takes long | it is new :: Many.
+#
+^ I can judge the credibility of sources.
+- **Check**: author's **expertise**, publisher, **peer review**, date, purpose, evidence, links to money. **Read across**: see what others say of the site.
+- **Kinds**: scholarly, government, news, advocacy, popular. Primary vs. secondary.
+- **Bias** is not the same as false.
+- A company study can still be right, but look for independent work that agrees. In your paper show credibility in a few words: *in a peer-reviewed study of 4,000 nurses, Lee found…*.
+> Study on sugar paid for by a soda maker => look for **conflict of interest**
+~ peer review = checking of research by other experts before publication
+~ lateral reading = leaving a site to see what others say about it
+? The strongest source for a medical claim is usually | a peer-reviewed review of many studies | a blog | an advertisement | a post :: Weight.
+? A diary from 1918 is a ___ source. | primary | secondary | peer-reviewed | statistical :: First-hand.
+! Lateral reading means you | open other sites to check the first | read sideways | read twice | trust *.org* :: Across.
+! Advocacy groups' reports are | usable with care and comparison | never usable | always neutral | scholarly :: Purpose.
+! Naming an author's expertise in your text helps to | show credibility | fill space | avoid a citation | end a paragraph :: Attribute.
+@ap AP Seminar > Building arguments | Turn sources into your own reasoned case.
+#
+^ I can build a line of reasoning.
+- **Claim → evidence → commentary → link**, for each step toward the conclusion.
+- **Patterns**: problem–cause–solution; compare options; effects in order; criteria then judgment.
+- **Solution**: feasible, with limits and side effects.
+- Test by reading the topic sentences alone. If they could be moved around freely, you have a list, not an argument. Add words that show logic: *because of this cost, cities have turned to…*.
+> Heat harms poor areas most, and trees lower heat. What conclusion follows? => Cities should plant trees **first in poor areas**
+~ commentary = explanation that ties evidence to the claim
+~ feasible = able to be done with real means
+? After giving evidence you should | explain why it supports the claim | add more at once | change topic | end :: Commentary.
+? A conclusion that follows from the evidence is | plausible | random | a fallacy | a source :: Fits.
+! Judging three plans by cost, speed and fairness uses | criteria | anecdotes | slogans | chance :: Standards.
+! A solution section should also state | limits and possible problems | only praise | the title again | nothing :: Honest.
+! Paragraphs that can be shuffled freely show a lack of | reasoning order | evidence | length | citations :: List.
+#
+^ I can synthesize.
+- **Put sources together** in one paragraph around an idea: agree, extend, limit, explain a difference.
+- Phrases: *Lee's data support Ortiz's claim; however, both studied cities; Chen shows that in villages…*.
+- Your **voice** leads.
+- A useful tool is a grid with sources down the side and themes across the top. Read down each column to find a paragraph. Where a cell is empty, you may have found a gap worth noting.
+> Study A: tutoring helps. Study B: only in small groups => tutoring helps **when groups are small**
+~ synthesis = combining sources to create a new understanding
+~ corroborate = to confirm with other evidence
+? Which paragraph is synthesis? | joins three authors on one idea | one author in each paragraph | a list of quotations | a biography :: Theme.
+? In a synthesis grid you read ___ to plan a paragraph. | down a theme | across an author | the title | the dates :: Columns.
+! When two studies conflict, a good writer | explains why they differ | hides one | picks at random | stops :: Reason.
+! *Extends* means that a source | adds to another's point | rejects it | copies it | dates it :: More.
+! The student's own voice should | guide the paragraph | vanish | come last only | be in quotation marks :: Lead.
+#
+^ I can cite sources and avoid plagiarism.
+- **Cite** words, ideas, data, images. **In text + list** in one style (APA, MLA, Chicago).
+- **Paraphrase**: new words **and** structure + citation. **Patchwriting** (changing a few words) is plagiarism.
+- **AI tools**: follow the College Board's rules: never submit generated text as yours; teachers check your process.
+- Keep notes with page and link from the first day. False or missing credit can bring a score of zero on the performance task, so check that each in-text citation has an entry in the list and the reverse.
+> Changed three words of a sentence, no quotation marks => still **plagiarism**
+~ plagiarism = using others' words or ideas without credit
+~ bibliography = the list of sources used
+? Common knowledge such as *Paris is in France* | needs no citation | needs two | is plagiarism | must be quoted :: Known.
+? A good paraphrase changes | wording and sentence structure | one adjective | only the order of commas | nothing :: Own.
+! Data taken from a chart must be | cited | hidden | rounded | redrawn only :: Credit.
+! Handing in text written by an AI as your own is | not allowed | fine if checked | synthesis | citation :: Integrity.
+! The purpose of citation is to give credit and | let readers check the source | fill pages | show wealth | hide errors :: Trace.
+#
+^ I can answer counterarguments.
+- **Fair statement** of the strongest opposing view → **concede** what is true → **rebut** with evidence → refine your claim.
+- **Limits**: scope, data, side effects.
+- Put it where doubt will arise.
+- You may gain credit by changing your claim in response: *should require* may become *should require in cities with buses*. That shows real thinking. Never answer a weak version of the other side.
+> "Later school start upsets bus plans" => **Granted**, but districts that shared buses solved it in a year
+~ rebuttal = an answer that weakens an objection
+~ concession = admitting a valid point
+? Best objection to include is the | strongest | easiest | oldest | funniest :: Fair.
+? After a concession you must | show why your claim still stands | give up | cite nothing | repeat it :: Turn.
+! Refining a claim after an objection is a sign of | careful reasoning | defeat | plagiarism | bias :: Nuance.
+! Misstating the other view is a | straw man | concession | lens | synthesis :: Fallacy.
+! A limitation is | a boundary on what your argument can claim | a lie | a title | a quotation :: Scope.
+@ap AP Seminar > Performance tasks and exam | Team work, a paper, two talks and a timed test.
+#
+^ I can succeed in the team project.
+- **Performance Task 1 (20%)**: teams of 3–5 find a problem; each writes an **Individual Research Report (about 1,200 words)** on one lens or perspective; team gives an **8–10 minute presentation** with solution, then **defense** question each.
+- **Teamwork**: roles, dates, shared notes, ways to settle conflict.
+- Report = **what the sources say**, not your solution.
+- The team should weigh several solutions and say why one is best. In the oral defense, each member may be asked about another's work, so teach each other what you found.
+> Each member covers a different lens => fuller **team argument**
+~ IRR = Individual Research Report
+~ oral defense = answering questions about your work
+? The IRR should mostly | present and evaluate research on one part | tell the team's story | give the final solution | describe feelings :: Report.
+? A fair way to handle an unhappy teammate is to | review the agreed roles and talk early | ignore it | do all work alone | complain at the end :: Norms.
+! The team presentation lasts about | 8–10 minutes | 2 minutes | 30 minutes | 1 hour :: TMP.
+! A convincing solution compares | other options and their limits | nothing | only costs | team names :: Why this.
+! Each student should be ready to explain | teammates' findings too | only their slide | the title | nothing :: Defense.
+#
+^ I can write the individual essay.
+- **Performance Task 2 (35%)**: College Board gives **stimulus** texts in January; find a **theme** joining at least two; ask your own question; **Individual Written Argument (about 2,000 words)**.
+- Must **use one stimulus source** in a real way, several perspectives, own conclusion.
+- Then a **6–8 minute** presentation and two defense questions.
+- Do not mention the stimulus only in the first line. Let it shape the question or supply a key idea. Plan backward: question by week one, sources by week two, draft by week four, so there is time to revise.
+> Stimuli on memory and on maps => question: **How do street names shape public memory?**
+~ IWA = Individual Written Argument
+~ stimulus = the source texts that start the task
+? The IWA must include | at least one stimulus text used meaningfully | all of Wikipedia | a poem | a team vote :: Rule.
+? The first step after reading the stimuli is to | find a theme that links them | write the ending | count words | pick a font :: Theme.
+! The essay differs from the IRR because it | argues the student's own conclusion | has no sources | is a group work | is a summary :: Argument.
+! Naming the stimulus once in the introduction with no link is | a weak use | the best use | forbidden | enough for full credit :: Integrate.
+! The word limit is about | 2,000 | 500 | 10,000 | 1,200 for the IWA :: Length.
+#
+^ I can give strong presentations.
+- **Clear claim early**, few points, evidence, solution, end. **Slides**: one idea, big image, few words, sources shown.
+- **Delivery**: eyes, pace, pause, gestures, voice; not reading.
+- **Design for audience**: define terms, tell why it matters to them.
+- **Defense**: listen, think, answer directly, give one example, admit limits.
+- Practice aloud with a timer at least three times and film one. A talk is not a paper read out: cut half the detail and explain the rest better. Silence for three seconds before an answer looks thoughtful.
+> A slide with 90 words => cut to a **headline and a chart**
+~ delivery = how a talk is spoken and shown
+~ call to action = what you want the audience to do
+? Which slide is best? | one chart with a clear title | a full paragraph | ten bullets | animated text :: Simple.
+? Asked something you don't know, you should | admit it and say how you would find out | invent an answer | leave | change topic :: Honest.
+! Reading from notes the whole time harms | contact with the audience | the data | the title | citations :: Eyes.
+! The claim of a talk should come | early | only at the end | never | in the questions :: Guide.
+! Practicing with a timer helps you to | fit the limit and cut extras | speak faster only | add slides | memorize names :: Pace.
+#
+^ I can take the end-of-course exam.
+- **2 hours, 45%**. **Part A** (about 30 min): one text: 1) main claim, 2) **line of reasoning**, 3) **effectiveness of evidence**. **Part B** (about 90 min): four sources → **your own argument** using at least **two**.
+- **Part A.2**: name claims **and how they connect**.
+- **Part B**: theme, not summary.
+- In A.3 judge relevance and credibility with details from the text: who is quoted, how old the data are, what is missing. In B choose a theme first, form a thesis, and cite sources by letter or name.
+> A.1 asks for the main claim => one or two sentences with **all its parts**
+~ effectiveness = how well something does its job
+~ EOC = end-of-course exam
+?n The exam counts 45%, Task 1 20% and Task 2 how many percent? | 35 | % | 0 :: 100 − 45 − 20 = 35
+? In Part A question 2 you must explain | how the claims lead to each other | your opinion | the author's life | grammar :: Reasoning.
+! In Part B you must use at least ___ sources. | two | one | all four | none :: Minimum.
+! *The evidence is good* should be followed by | specific reasons from the text | nothing | a new topic | a quotation from memory :: Because.
+! A first move in Part B is to | find a theme shared by the sources | summarize each | copy a title | write the conclusion :: Link.
+@ap AP Research > Designing a study | From a gap in knowledge to a careful plan.
+#
+^ I can find a gap.
+- **Gap**: what research has **not** yet answered: new place, group, time, method, or two fields not joined.
+- Read widely; note *future research should…*, conflicts, small samples.
+- A gap must **matter**.
+- *Nobody has studied my school* is a gap only if your school can tell something of wider use. Finish the sentence: *Scholars know… and …, but we do not know…, which matters because…*.
+> Many studies on homework in cities, none in island schools => **population gap**
+~ gap = an unanswered question in existing research
+~ literature = published scholarly work on a topic
+? The best place to spot gaps is in | the limits and future research sections | the title | the price | the cover :: Hints.
+? A gap is worthwhile if | filling it helps others understand | it is easy | it is funny | nobody cares :: Matters.
+! Testing an old finding with a new age group fills a | population gap | grammar gap | time limit | page gap :: Who.
+! Two trusted studies with opposite results suggest | a need for more research | fraud always | no topic | a vote :: Conflict.
+! *We do not know…* should be followed by | why it matters | thanks | the budget | a joke :: Purpose.
+#
+^ I can write a research question.
+- **Narrow, clear, answerable** with your time and means; names **variables, people, place**. May have a **hypothesis**.
+- **Types**: describe, relate, compare, cause, create.
+- Match: *how much* → numbers; *how do people feel* → interviews.
+- Words such as *best* or *affect society* cannot be measured. Replace them by something that you could see or count. Expect to rewrite the question many times as you read and plan.
+> "Does music help?" => **How does instrumental music affect 10th graders' word recall in a 10-minute task?**
+~ hypothesis = a testable prediction
+~ variable = something that can change and be measured
+? Which question can be answered by a student in a year? | How do seniors at two schools describe college stress? | Why is there war? | What is love? | How will the world end? :: Scope.
+? *What is the relation between sleep and scores?* calls for | correlation | poetry | an experiment only | a biography :: Relate.
+! *Affect* in a question suggests you need to | show cause | describe only | translate | draw :: Experiment.
+! *Better teaching* must be | defined so that it can be measured | left open | quoted | avoided always :: Operational.
+! It is normal for a research question to | change several times | never change | have ten parts | be secret :: Refine.
+#
+^ I can write a literature review.
+- **Purpose**: show what is known, how scholars disagree, and **where your gap is**. Organized by **theme**, not by author.
+- **Funnel**: wide → narrow → gap → question.
+- Sources: mostly **scholarly**, recent and key older ones.
+- It is an argument for your study, not a book report. Each paragraph should end closer to your question. Use an annotated bibliography to collect method, findings and limits of every source.
+> You read about teen stress, then stress in sport, and find nothing on e-sports teams. What comes next in the review? => State this **gap**, then your question
+~ literature review = a synthesis of research that leads to a gap
+~ annotated bibliography = a list of sources with notes on each
+? The best structure for a review is by | theme | author's name | page length | date only :: Synthesis.
+? The review should end with | the gap and your question | thanks | your results | a survey :: Funnel.
+! *Smith says… Jones says… Lee says…* shows | a list, not synthesis | a strong review | a gap | a method :: Join.
+! Older classic studies are included when they | shaped the field | are short | are wrong | have pictures :: Key.
+! An annotated bibliography notes each source's | method, findings and limits | price | color | only title :: Use.
+#
+^ I can choose a method.
+- **Quantitative**: experiment, survey, analysis of data. **Qualitative**: interview, observation, content analysis, case study. **Mixed**. **Arts-based**: make + write.
+- Choose because it **answers the question**; copy or adapt methods from published work; make it **replicable**.
+- **Pilot** test first.
+- Defend your choice: say why this method and not another. Write each step so exactly that a stranger could repeat it: who, how chosen, tools, order, time, and how you will analyze.
+> How do nurses describe burnout? => **interviews**, then find themes
+~ replicable = able to be repeated by others
+~ pilot = a small trial run
+? Counting how often women speak in 20 films is | content analysis | an experiment | an interview | a case study :: Code.
+? To test cause you need | an experiment with controlled conditions | a poll | a diary | one interview :: Manipulate.
+! A pilot survey helps to | find unclear questions | prove the result | skip ethics | save the paper :: Trial.
+! A method section should let readers | repeat the study | guess | skip it | laugh :: Replicate.
+! Combining a survey with follow-up interviews is | mixed methods | plagiarism | arts-based | a pilot :: Both.
+#
+^ I can work ethically.
+- **IRB** approval **before** collecting data from people. **Informed consent**; under 18: parent consent + student **assent**; right to stop; **no harm**; **confidential**.
+- Sensitive topics (health, illegal acts) need more care or should be avoided.
+- **Honest** data; no invention.
+- Approval may take weeks, so submit early. Store names apart from answers, collect no more personal facts than you need, and delete the data when you said you would.
+> Survey classmates about anxiety with names => needs **IRB**, consent, and names removed
+~ IRB = board that reviews studies with people
+~ assent = a minor's own agreement to take part
+? When must approval be given? | before data collection | after | only if results are bad | never :: First.
+? Taking part must be | voluntary | required for a grade | paid highly | secret from parents :: Free.
+! Changing data to fit your hypothesis is | fraud | analysis | a limitation | rounding :: Honest.
+! Analyzing published statistics without people usually | needs little or no IRB review | is illegal | needs parents' consent | is an experiment :: Public.
+! Confidential means that | identities are protected | no one answers | results are hidden | names are printed :: Privacy.
+@ap AP Research > Carrying out research | Gather, analyze and record with care.
+#
+^ I can collect data.
+- **Follow the plan** the same way each time; note any change. **Survey**: clear, one idea per question, neutral, scale. **Interview**: open questions, record with permission.
+- **Sample**: random is best; **convenience** is common: say so. Size: enough for your claim.
+- **Reliability** and **validity**.
+- Keep raw data untouched and work on a copy. Back it up in two places. If only friends answer your survey, your results describe your friends; state this and invite others.
+> "Do you like our clean, modern lunch?" => **leading**; ask "How would you rate the lunch?"
+~ reliability = getting the same result again
+~ validity = measuring what you mean to measure
+? *Are you tired and bored?* is poor as it | asks two things at once | is short | is neutral | is open :: Double.
+? Data from whoever is easy to reach is a ___ sample. | convenience | random | stratified | perfect :: Limit.
+! Raw data should be | saved unchanged | deleted | edited to fit | printed once :: Copy.
+! In interviews the best questions begin with | how or tell me about | is it | don't you think | why not agree :: Open.
+! If you must change your procedure you should | record it and explain | hide it | start lying | stop :: Transparent.
+#
+^ I can analyze data.
+- **Quantitative**: describe (mean, median, SD), graph, test (*t*-test, chi-square, correlation), p-value and size. **Qualitative**: read, **code**, group into **themes**, show quotations; second coder.
+- **Results** say what you found; **discussion** says what it means.
+- Report results that do not fit.
+- Choose the test before you see the data. Ask a teacher of statistics to check. A surprising or null result is still a result and may be more useful than a perfect match with your hypothesis.
+> 40 comments: 18 on time, 12 on cost, 10 on fear => three **themes**
+~ coding = labeling parts of text to find patterns
+~ theme = a pattern of meaning across data
+?n Of 60 answers, 45 agree. What percent is that? | 75 | % | 0 :: 45 ÷ 60 × 100 = 75
+? A p-value of 0.40 suggests | no significant difference | strong proof | an error in typing | 40% are right :: Chance.
+! Having a second person code the same text checks | reliability | grammar | consent | length :: Agree.
+! A result that goes against your hypothesis should be | reported | removed | changed | repeated until it fits :: Honest.
+! For the average income of a group with one millionaire use the | median | mean | range | mode only :: Skew.
+#
+^ I can explain limitations.
+- **Limitations**: what weakens or narrows your claims: sample, time, tools, researcher bias, wording. State **effect** on results.
+- **Generalize** only to people like your sample.
+- **Delimitations**: limits you chose.
+- Do not apologize or list ten faults. Take the two or three that matter, explain how each may have changed the finding, and say what a later study could do. This makes your work more believable, not less.
+> 30 students, all from one club => can't speak for **all teenagers**
+~ limitation = a weakness or boundary that affects conclusions
+~ generalize = to apply findings to a wider group
+? Which is a well-written limitation? | Only volunteers answered, so views may be more positive than usual | The study is bad | I ran out of ink | None :: Effect.
+? Choosing to study only 9th graders is a | delimitation | error | bias of memory | result :: Chosen.
+! Stating limits makes a paper | more credible | worthless | shorter | illegal :: Trust.
+! A correlation study can't claim | cause | a pattern | a link | a strength :: Limit.
+! After a limit, a good writer suggests | how future research could solve it | a new topic | a grade | silence :: Next.
+#
+^ I can keep a process record.
+- **PREP** (Process and Reflection Portfolio): questions, sources, choices, changes, feedback, reflections, dates. Not scored by the College Board but **required** and checked by the teacher.
+- **Work log** protects against claims of copying.
+- Meet your **expert adviser** and note advice.
+- Ten minutes after each session is enough: what I did, what I decided, why, what next. When you write the method section months later, these notes will give details that memory has lost.
+> Changed from survey to interviews on Nov. 3 => write down **why**
+~ PREP = Process and Reflection Portfolio
+~ expert adviser = a person with knowledge who guides your study
+? The PREP mainly shows | how your thinking developed | final scores | other students' work | the budget :: Process.
+? Which entry is most useful? | Dropped question 4; two pilots misread it | Worked today | Good | Tired :: Decision + why.
+! A dated record helps prove that | the work is your own | you type fast | the topic is new | results are true :: Integrity.
+! An adviser may | give guidance but not write the paper | write a section | collect all data | present for you :: Role.
+! The best time to write in it is | after every work session | in May only | before starting only | never :: Regular.
+@ap AP Research > Academic paper and defense | Write it, share it and answer for it.
+#
+^ I can structure the paper.
+- **4,000–5,000 words, 75%** of the score: **Introduction, literature review, method, results, discussion, conclusion, bibliography** (order may follow your field).
+- **New understanding** must come from your **own data or work**.
+- Headings, tables, figures with captions.
+- Write in the order that is easiest: method first, as you have done it, then results, discussion, review and introduction, with the abstract last. Use the terms and style of your field.
+> Where do interview quotations go? => **Results**, with explanation of each theme
+~ abstract = a very short summary of the whole paper
+~ caption = the text that explains a figure or table
+? Which section says exactly what you did? | Method | Results | Conclusion | Introduction :: Steps.
+? The paper is worth what share of the score? | 75% | 25% | 50% | 100% :: Rest: talk.
+! The new knowledge in the paper must come from | your own inquiry | an encyclopedia | a teacher | one article :: Original.
+! A table needs | a number, title and mention in the text | color only | a poem | no labels :: Clear.
+! It is often easiest to write first the | method | abstract | title | acknowledgments :: Done.
+#
+^ I can write the discussion and conclusion.
+- **Discussion**: answer the question; explain **why**; compare with the literature; surprises; limits. **Conclusion**: **new understanding**, **implications** (for whom?), future research.
+- Careful words: *suggests, may, in this sample*.
+- No new data here.
+- Go back to the gap: say what we know now that we did not know before. Make the claim as large as your evidence and no larger. Implications should name real people who could use it.
+> Results differ from Lee (2019) => discuss **why**: age? place? method?
+~ implication = what the findings mean for practice or theory
+~ new understanding = what your study adds to the field
+? Which sentence is properly careful? | These results suggest that… in this school | This proves for all time | Everyone knows | It is a fact worldwide :: Match.
+? Comparing your results with earlier studies belongs in the | discussion | method | title | abstract only :: Meaning.
+! Future research should follow from | your limits and surprises | a list online | your hobbies | the title page :: Next.
+! *So what?* is answered by the | implications | captions | method | bibliography :: Use.
+! In the conclusion one should avoid | new evidence | the main finding | implications | limits :: Close.
+#
+^ I can cite in an academic style.
+- Choose the style of your **field**: **APA** (social science: author, year), **MLA** (humanities: author page), **Chicago** (history: notes), others for science.
+- **Every** in-text citation ↔ list entry. Same format all through.
+- Tools make errors: check.
+- Discipline style also covers headings, numbers and voice. Open an article from a journal in your field and copy its manner. Cite figures, survey tools and pictures as well as words.
+> APA in text => **(Lopez, 2021)**; MLA => **(Lopez 14)**
+~ APA = style used mostly in the social sciences
+~ DOI = a permanent code for an online article
+? A psychology study should most likely use | APA | MLA | Chicago notes | no style :: Field.
+? A list entry never cited in the text should be | removed or cited | moved up | printed in red | doubled :: Match.
+! (Garcia 52) in MLA gives | author and page | author and year | volume | date and month :: MLA.
+! Reusing a survey made by another scholar requires | credit and, if needed, permission | nothing | a new name | hiding it :: Tool.
+! Citations from an automatic tool should be | checked by hand | trusted | left out | shortened :: Errors.
+#
+^ I can present and defend my research.
+- **15–20 minutes, 25%**: presentation **plus** questions from a panel of three. Cover question, gap, method, results, meaning, limits.
+- **Defense**: about your **choices**, **source of understanding**, **reflection**: what would you change?
+- **Audience not expert**: explain terms.
+- Spend most of the time on what you found and why it matters, not on background. For the defense, prepare honest answers to three questions: why this method, what surprised you, how did the work change your thinking?
+> "Why not survey more schools?" => explain the **reason**, the effect, and a next step
+~ panel = the group that listens and asks questions
+~ reflection = thinking about your process and what you learned
+? The talk and defense count for | 25% | 75% | 50% | 10% :: Remainder.
+? Which question is likely in a defense? | Why did you choose this method? | What is your address? | Who is your friend? | What is 2 + 2? :: Choices.
+! If a panel member points out a weakness you should | accept it and explain its effect | argue angrily | deny all | leave :: Reflect.
+! Most presentation time should go to | results and their meaning | your biography | reading the bibliography | thanks :: Findings.
+! Technical words should be | defined simply | avoided in silence | read fast | spelled out only :: Audience.

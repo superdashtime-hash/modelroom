@@ -1,0 +1,262 @@
+# y1
+## Math and statistics
+=integral-calculus
+Differential calculus: limits; derivative rules; implicit differentiation; optimization; Mean Value Theorem | graph
+Sequences and series: convergence; tests; power series; Taylor's theorem | graph
+Introductory statistics: describing data; probability; confidence intervals; hypothesis tests; regression | graph
+Discrete math and logic: logic; proof methods; induction; counting; graphs
+Elementary number theory: divisibility; primes; congruences; Fermat and Euler
+## Physics
+Mechanics: vectors and kinematics; Newton's laws; energy; momentum; rotation | orbit
+Electricity and magnetism: Coulomb and Gauss; potential; circuits; magnetism; induction
+Waves, optics and heat: oscillations; waves; optics; kinetic theory; first law | wave
+## Chemistry
+General chemistry I: atoms and periodicity; bonding; stoichiometry; gases; thermochemistry | atom
+General chemistry II: kinetics; equilibrium; acids and bases; thermodynamics; electrochemistry | molecule
+## Biology and health
+Cell and molecular biology: macromolecules; membranes; metabolism; replication; gene expression | cell
+Evolution and biodiversity: selection; speciation; phylogeny; plants; animals
+Human anatomy: terminology and tissues; skeleton; muscles; nervous system; organs | heart
+Nutrition science: macronutrients; micronutrients; energy; diet and disease
+Public health: determinants; prevention; epidemics; health systems
+## Computer science
+=programming-foundations
+Object-oriented design: classes; interfaces; inheritance; testing
+Computer organization: binary; logic gates; processors; memory
+Web programming: HTTP; front end; servers; databases
+## Engineering
+Engineering design: problem definition; concepts; prototyping; testing
+Statics: forces; free-body diagrams; trusses; moments; friction
+Engineering graphics: projections; dimensioning; tolerances; CAD
+## Economics and business
+Microeconomics: supply and demand; elasticity; costs; market structures; market failure | graph
+Macroeconomics: national income; growth; money; fiscal and monetary policy; trade | graph
+Financial accounting: accounting equation; journal entries; statements; ratios
+Management: planning; organizing; leading; control
+Marketing: segmentation; the four Ps; consumer behavior; branding
+## Psychology and social science
+=intro-psychology
+Sociology: theory; methods; stratification; institutions; race and gender
+Cultural anthropology: fieldwork; kinship; ritual; globalization
+Political science: ideologies; institutions; comparative politics; international relations
+Human geography: population; migration; cities; development | globe-world
+Education: how people learn; history of schooling; inclusion; assessment
+## Humanities
+=global-trade-history
+World history to 1500: early states; classical empires; world religions; Mongols and trade | globe-trade
+World history since 1500: Atlantic world; revolutions; imperialism; world wars; decolonization | globe-trade
+Introduction to philosophy: arguments; epistemology; metaphysics; ethics
+Critical thinking: validity; fallacies; induction; evaluating evidence
+Literary studies: close reading; genre; theory; writing about literature
+Academic writing: thesis; sources; structure; revising; citation
+Linguistics: phonetics; morphology; syntax; semantics
+History of art: ancient; medieval; Renaissance; modern; global
+Music fundamentals: notation; harmony; form; listening
+## Earth and environment
+Physical geology: minerals and rocks; tectonics; earthquakes and volcanoes; surface processes | globe-plates
+Environmental science: ecosystems; resources; pollution; climate; policy
+Introductory astronomy: sky and telescopes; planets; stars; galaxies; cosmology | orbit
+# y2
+## Math and statistics
+=multivariable-calculus
+=linear-algebra
+Vector calculus: line integrals; Green's theorem; surface integrals; Stokes; divergence theorem | surface
+Ordinary differential equations: first order; second order; Laplace transforms; systems; stability | graph
+Probability theory: axioms; random variables; expectation; joint distributions; limit theorems
+Mathematical proof: sets and functions; relations; cardinality; writing proofs
+Statistical methods: estimation; ANOVA; multiple regression; nonparametric tests
+## Physics
+=celestial-mechanics
+Modern physics: relativity; photons; Bohr atom; Schrödinger equation; nuclei | atom
+Classical mechanics: Lagrangians; Hamiltonians; central forces; small oscillations; rigid bodies | orbit
+Mathematical methods: complex numbers; Fourier series; vector calculus; PDEs | wave
+Electronics: diodes; transistors; op-amps; digital logic
+## Chemistry
+=organic-mechanisms
+=crystal-solids
+Organic chemistry I: structure and bonding; stereochemistry; alkanes; alkenes; alcohols | molecule
+Organic chemistry II: aromatics; carbonyls; carboxylic acids; amines; spectroscopy | molecule
+Analytical chemistry: error; titrations; spectroscopy; chromatography
+Inorganic chemistry: symmetry; coordination compounds; crystal field theory; solids | lattice
+## Biology and health
+Genetics: Mendelian; linkage; molecular; population; genomics | dna
+Microbiology: bacteria; viruses; growth and control; infection
+Ecology: populations; communities; ecosystems; conservation
+Human physiology: nerve and muscle; cardiovascular; respiratory; renal; endocrine | heart
+Biostatistics: study design; inference; survival; odds and risk
+## Computer science
+=data-structures-algorithms
+Computer systems: machine representation; assembly; memory; processes
+Databases: relational model; SQL; normalization; transactions
+Software engineering: requirements; version control; testing; design patterns
+Discrete structures: graphs; trees; recurrences; automata
+## Engineering
+Dynamics: kinematics; Newton's laws; work and energy; impulse; vibrations | orbit
+Mechanics of materials: stress and strain; torsion; bending; buckling
+Thermodynamics: properties; first law; second law; cycles | particles
+Circuit analysis: Kirchhoff; Thévenin; transients; AC circuits | wave
+Materials science: structure; defects; phase diagrams; mechanical properties | lattice
+Fluid mechanics: statics; Bernoulli; momentum; pipe flow
+## Economics and business
+Intermediate microeconomics: consumer theory; producer theory; equilibrium; game theory | graph
+Intermediate macroeconomics: IS–LM; growth models; expectations; open economy | graph
+Managerial accounting: costing; break-even; budgeting; variance
+Business law: contracts; torts; agency; companies
+Finance: time value; bonds; stocks; risk and return; capital budgeting
+Organizational behavior: motivation; teams; leadership; culture
+## Psychology and social science
+Research methods: designs; validity; measurement; ethics; analysis
+Developmental psychology: infancy; childhood; adolescence; aging
+Social psychology: attribution; conformity; attitudes; groups; prejudice
+Cognitive psychology: attention; memory; language; decisions
+Sociological theory: Marx; Weber; Durkheim; contemporary theory
+Comparative politics: states; regimes; parties; development
+## Humanities
+Ancient philosophy: Presocratics; Plato; Aristotle; Hellenistic schools
+Ethics: utilitarianism; Kant; virtue ethics; applied problems
+Modern European history: French Revolution; nationalism; world wars; integration
+United States history: colonial; Civil War; industrial age; twentieth century
+Literary theory: formalism; structuralism; postcolonial; feminist
+Phonetics and phonology: articulation; IPA; phonemes; rules
+Logic: propositional; predicate; natural deduction; metatheory
+Creative writing: fiction; poetry; nonfiction; workshop
+## Nursing and allied health
+Fundamentals of nursing: assessment; vital signs; infection control; documentation
+Pharmacology basics: pharmacokinetics; pharmacodynamics; drug classes; safety
+Pathophysiology: cell injury; inflammation; cardiovascular; respiratory | heart
+# y3
+## Math and statistics
+Real analysis: real numbers; sequences; continuity; differentiation; Riemann integral | graph
+Abstract algebra: groups; subgroups and quotients; homomorphisms; rings; fields
+Complex analysis: analytic functions; Cauchy's theorem; series; residues | circle
+Partial differential equations: heat equation; wave equation; Laplace's equation; Fourier methods | wave
+Numerical analysis: error; root finding; interpolation; integration; linear systems | graph
+Mathematical statistics: likelihood; sufficiency; testing theory; Bayesian inference
+Stochastic processes: Markov chains; Poisson process; queues; Brownian motion
+Optimization: linear programming; duality; convexity; gradient methods | surface
+## Physics
+=quantum-mechanics
+Electrodynamics: electrostatics; magnetostatics; Maxwell's equations; waves; radiation | wave
+Statistical mechanics: ensembles; partition function; quantum gases; phase transitions | particles
+Optics: interference; diffraction; polarization; lasers | wave
+Astrophysics: stellar structure; evolution; compact objects; galaxies | orbit
+## Chemistry
+Physical chemistry: thermodynamics: laws; chemical potential; phases; equilibrium | particles
+Physical chemistry: quantum: Schrödinger equation; hydrogen atom; molecular orbitals; spectroscopy | atom
+Biochemistry: proteins; enzyme kinetics; metabolism; bioenergetics; nucleic acids | dna
+Instrumental analysis: NMR; mass spectrometry; IR and UV; chromatography
+## Biology and health
+=cardiac-physiology
+Molecular biology: replication and repair; transcription; translation; regulation; techniques | dna
+Cell biology: membranes; cytoskeleton; signaling; cell cycle; cancer | cell
+Immunology: innate; antibodies; T cells; vaccines; autoimmunity
+Neuroscience: action potentials; synapses; sensory systems; learning
+Developmental biology: fertilization; patterning; organ formation; stem cells
+Evolutionary biology: selection; drift; molecular evolution; phylogenetics
+## Computer science
+Operating systems: processes; scheduling; memory; file systems; concurrency
+Computer networks: layers; TCP and IP; routing; security
+Algorithms: divide and conquer; dynamic programming; greedy; graphs; NP-completeness
+Artificial intelligence: search; knowledge; uncertainty; learning
+Programming languages: syntax; types; functional programming; semantics
+Computer architecture: pipelines; caches; parallelism; performance
+Theory of computation: automata; grammars; Turing machines; undecidability
+## Engineering
+Heat transfer: conduction; convection; radiation; exchangers | particles
+Control systems: modeling; transfer functions; stability; PID control | graph
+Signals and systems: convolution; Fourier; Laplace; sampling | wave
+Structural analysis: determinate structures; influence lines; deflection; indeterminate structures
+Machine design: failure theories; fatigue; shafts; gears
+Chemical reaction engineering: mole balances; rate laws; reactor design; catalysis
+Digital systems: combinational; sequential; state machines; hardware description
+## Economics and business
+Econometrics: least squares; inference; heteroskedasticity; instruments; panel data | graph
+Corporate finance: valuation; capital structure; dividends; mergers
+Operations management: forecasting; inventory; quality; supply chains
+International trade: comparative advantage; Heckscher–Ohlin; policy; agreements | globe-trade
+Investments: portfolio theory; CAPM; derivatives; efficiency
+Marketing research: design; sampling; analysis; reporting
+## Psychology and social science
+Abnormal psychology: classification; anxiety; mood; psychosis; treatment
+Biological psychology: neurons; brain systems; sleep; emotion
+Personality: traits; psychodynamic; humanistic; assessment
+Criminology: theories; measuring crime; policing; punishment
+Public policy: agenda setting; analysis; implementation; evaluation
+International relations theory: realism; liberalism; constructivism; security
+Urban studies: growth; housing; transport; planning
+## Humanities
+Epistemology: justification; skepticism; externalism; testimony
+Philosophy of mind: dualism; physicalism; consciousness; artificial minds
+History of science: ancient; Scientific Revolution; Darwin; modern physics | orbit
+Syntax: constituency; X-bar; movement; binding
+Postcolonial literature: empire; language; identity; key texts
+Medieval history: late antiquity; feudal society; church; crisis | globe-trade
+Religious studies: methods; scripture; ritual; modernity
+Constitutional law: judicial review; powers; equal protection; free speech
+Journalism: reporting; interviewing; ethics; data
+# y4
+## Math and statistics
+Topology: open sets; continuity; compactness; connectedness; fundamental group | surface
+Measure theory: sigma-algebras; Lebesgue measure; integration; convergence theorems
+Functional analysis: Banach spaces; Hilbert spaces; operators; spectral theory
+Differential geometry: curves; surfaces; curvature; Gauss–Bonnet | surface
+Galois theory: field extensions; automorphisms; fundamental theorem; unsolvability of the quintic
+Bayesian statistics: priors; conjugacy; MCMC; hierarchical models
+Time series: stationarity; ARIMA; forecasting; volatility | graph
+## Physics
+=special-relativity
+General relativity: equivalence principle; curved spacetime; Einstein equations; Schwarzschild solution; cosmology | orbit
+Advanced quantum mechanics: perturbation theory; scattering; identical particles; second quantization
+Particle physics: Standard Model; symmetries; Feynman diagrams; detectors
+Condensed matter: crystals; phonons; band theory; superconductivity | lattice
+Plasma physics: Debye shielding; particle motion; MHD; fusion
+Cosmology: Friedmann equations; early universe; dark matter; inflation
+## Chemistry
+Advanced organic synthesis: retrosynthesis; organometallics; pericyclic reactions; asymmetric synthesis | molecule
+Computational chemistry: Hartree–Fock; density functional theory; molecular dynamics; applications | molecule
+Polymer and materials chemistry: polymerization; characterization; nanomaterials; applications | lattice
+Medicinal chemistry: targets; structure–activity; pharmacokinetics; development | molecule
+## Biology and health
+=epidemiology
+Genomics and bioinformatics: sequencing; alignment; expression; association studies | dna
+Cancer biology: oncogenes; tumor suppressors; metastasis; therapies | cell
+Advanced pharmacology: receptor theory; autonomic; cardiovascular; central nervous system | heart
+Pathology: inflammation; neoplasia; hemodynamics; organ systems | heart
+Clinical medicine: history taking; examination; diagnosis; evidence-based care
+Conservation biology: extinction; genetics; reserves; policy
+## Computer science
+=machine-learning
+Deep learning: networks; backpropagation; convolution; attention; generative models
+Distributed systems: consensus; replication; consistency; fault tolerance
+Cryptography: symmetric ciphers; public keys; hashing; protocols
+Compilers: lexing; parsing; type checking; code generation
+Computer graphics: transformations; rasterization; shading; ray tracing
+Natural language processing: language models; tagging; parsing; transformers
+Robotics: kinematics; perception; planning; control
+## Engineering
+Finite element analysis: weak forms; elements; assembly; validation
+Aerospace engineering: aerodynamics; propulsion; stability; orbits | orbit
+Power systems: generation; transmission; load flow; protection
+Geotechnical engineering: soil properties; seepage; bearing capacity; slopes
+Biomedical engineering: biomechanics; imaging; devices; regulation | heart
+Process design: flowsheets; economics; safety; optimization
+Engineering ethics and project management: codes; risk; scheduling; cost
+## Economics and business
+Game theory: Nash equilibrium; extensive form; repeated games; incomplete information
+Strategy: industry analysis; advantage; diversification; execution
+Behavioral economics: biases; prospect theory; time preferences; nudges
+Development economics: poverty; health and education; institutions; trials | globe-world
+Financial derivatives: futures; options; Black–Scholes; hedging
+Entrepreneurship: opportunity; business models; funding; scaling
+## Psychology and social science
+Clinical psychology: assessment; cognitive behavioral therapy; evidence; ethics
+Advanced research design: causal inference; mixed methods; meta-analysis; open science
+Political theory: Hobbes to Rousseau; Mill; Rawls; critics
+Social network analysis: graphs; centrality; communities; diffusion
+## Humanities
+Metaphysics: identity; causation; modality; time
+Aesthetics: beauty; interpretation; expression; value
+Historiography: schools; archives; narrative; memory
+International law: sources; statehood; use of force; human rights
+Sociolinguistics: variation; identity; contact; policy
+Thesis and dissertation: research question; literature review; method; writing up; defense

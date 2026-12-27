@@ -1,0 +1,394 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "linear-functions",
+ "title": "Slope and linear functions",
+ "subject": "Math",
+ "grade": "middle",
+ "level": "grade-8",
+ "scene": "graph",
+ "summary": "See slope and intercept on a graph, write equations of lines and use them.",
+ "standards": [
+  "CCSS 8.EE.B.6",
+  "CCSS 8.F.B.4"
+ ],
+ "chapters": [
+  {
+   "id": "slope",
+   "title": "Slope",
+   "goal": "I can find the slope of a line.",
+   "activity": {
+    "text": "Slide \"Stretch\" to tilt the line. Slope is how far it climbs for each step to the right.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "kind": 0,
+      "a": 1,
+      "h": 0,
+      "k": 0,
+      "x": 2
+     },
+     "layers": {
+      "tangent": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make a line that falls 2 for every step right.",
+     "goal": {
+      "all": [
+       {
+        "param": "kind",
+        "op": "==",
+        "value": 0.0
+       },
+       {
+        "param": "a",
+        "op": "==",
+        "value": -2.0
+       }
+      ]
+     },
+     "watch": "slope",
+     "hold": 0.6,
+     "hints": [
+      "Falling means negative.",
+      "Set the stretch to −2."
+     ],
+     "success": "A slope of −2 goes down 2 for each 1 across."
+    }
+   },
+   "notes": [
+    "**Slope** = rise ÷ run = (y_2 − y_1) ÷ (x_2 − x_1).",
+    "Positive climbs, negative falls, zero is flat. A vertical line has **undefined** slope.",
+    "The slope is the same between **any two points** on a line.",
+    "In a real situation the slope is the **rate of change**."
+   ],
+   "example": {
+    "q": "Find the slope through (1, 2) and (4, 11).",
+    "a": "(11 − 2) ÷ (4 − 1) = 9 ÷ 3 = **3**."
+   },
+   "words": [
+    [
+     "slope",
+     "how steep a line is: rise over run"
+    ],
+    [
+     "rate of change",
+     "how much y changes when x goes up by 1"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Find the slope through (0, 5) and (2, 9).",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(9 − 5) ÷ (2 − 0) = 2"
+    },
+    {
+     "q": "What is the slope of a horizontal line?",
+     "options": [
+      "0",
+      "1",
+      "undefined",
+      "−1"
+     ],
+     "why": "The rise is zero."
+    }
+   ],
+   "test": [
+    {
+     "q": "Find the slope through (−1, 4) and (3, −4).",
+     "number": -2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(−4 − 4) ÷ (3 − (−1)) = −2"
+    },
+    {
+     "q": "A pool drops from 90 cm to 60 cm in 5 hours at a steady rate. What is the slope in cm per hour?",
+     "number": -6.0,
+     "unit": "cm/h",
+     "tolerance": 0.0,
+     "why": "(60 − 90) ÷ 5 = −6"
+    },
+    {
+     "q": "Which line is steepest?",
+     "options": [
+      "slope −5",
+      "slope 3",
+      "slope 1/2",
+      "slope 4"
+     ],
+     "why": "Steepness is the size of the slope, ignoring sign."
+    }
+   ]
+  },
+  {
+   "id": "y-mx-b",
+   "title": "y = mx + b",
+   "goal": "I can read slope and intercept from an equation and graph it.",
+   "activity": {
+    "text": "Here y = 2x − 1. \"Up or down\" moves where the line crosses the y-axis.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "kind": 0,
+      "a": 2,
+      "h": 0,
+      "k": -1,
+      "x": 0
+     },
+     "layers": {
+      "tangent": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Graph y = 3x − 2.",
+     "goal": {
+      "all": [
+       {
+        "param": "kind",
+        "op": "==",
+        "value": 0.0
+       },
+       {
+        "param": "a",
+        "op": "==",
+        "value": 3.0
+       },
+       {
+        "param": "k",
+        "op": "==",
+        "value": -2.0
+       },
+       {
+        "param": "h",
+        "op": "==",
+        "value": 0.0
+       }
+      ]
+     },
+     "watch": "equation",
+     "hold": 0.6,
+     "hints": [
+      "The number with x is the slope.",
+      "Slide up or down to −2."
+     ],
+     "success": "Slope 3, crossing at −2."
+    }
+   },
+   "notes": [
+    "In **y = mx + b**, m is the slope and b is the **y-intercept**, the value of y when x = 0.",
+    "To graph: mark b on the y-axis, then go across 1 and up m.",
+    "Rearrange first if needed: 2x + y = 5 becomes y = −2x + 5.",
+    "If b = 0 the line passes through the origin and y is **proportional** to x."
+   ],
+   "example": {
+    "q": "Give the slope and intercept of 3x − y = 6.",
+    "a": "y = 3x − 6. **Slope 3, y-intercept −6**."
+   },
+   "words": [
+    [
+     "y-intercept",
+     "where a graph crosses the y-axis"
+    ],
+    [
+     "proportional",
+     "y is always the same multiple of x"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is the slope of y = 7 − 2x?",
+     "options": [
+      "−2",
+      "7",
+      "2",
+      "−7"
+     ],
+     "why": "The slope is the number multiplying x."
+    },
+    {
+     "q": "What is the y-intercept of y = 4x + 9?",
+     "number": 9.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "4 × 0 + 9 = 9"
+    }
+   ],
+   "test": [
+    {
+     "q": "Rewrite 4x + 2y = 10 as y = mx + b. What is m?",
+     "number": -2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "−4 ÷ 2 = −2"
+    },
+    {
+     "q": "Which equation is proportional?",
+     "options": [
+      "y = 5x",
+      "y = x + 5",
+      "y = 5",
+      "y = 5x − 1"
+     ],
+     "why": "It passes through the origin."
+    },
+    {
+     "q": "For y = −3x + 8, what is y when x = 5?",
+     "number": -7.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "−3 × 5 + 8 = −7"
+    }
+   ]
+  },
+  {
+   "id": "writing-equations-of-lines",
+   "title": "Writing equations of lines",
+   "goal": "I can write the equation of a line from points, a graph or a table.",
+   "activity": {},
+   "notes": [
+    "Find the slope first. Then put one point into y = mx + b and solve for b.",
+    "From a table: the slope is the change in y ÷ the change in x.",
+    "**Parallel** lines have the same slope.",
+    "A function gives **exactly one output** for each input. All lines except vertical ones are functions."
+   ],
+   "example": {
+    "q": "Line through (2, 7) with slope 3.",
+    "a": "7 = 3 × 2 + b, so b = 1. **y = 3x + 1**."
+   },
+   "words": [
+    [
+     "function",
+     "a rule with exactly one output for each input"
+    ],
+    [
+     "parallel",
+     "never meeting; same slope"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A line has slope 4 and passes through (1, 9). What is b?",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "9 − 4 × 1 = 5"
+    },
+    {
+     "q": "Which is parallel to y = 3x + 1?",
+     "options": [
+      "y = 3x − 8",
+      "y = −3x + 1",
+      "y = x + 3",
+      "y = 1/3 x + 1"
+     ],
+     "why": "Same slope, 3."
+    }
+   ],
+   "test": [
+    {
+     "q": "A line passes through (2, 3) and (5, 12). What is b?",
+     "number": -3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3 − 9 ÷ 3 × 2 = −3"
+    },
+    {
+     "q": "A table shows x: 0, 2, 4 and y: 6, 10, 14. Which equation fits?",
+     "options": [
+      "y = 2x + 6",
+      "y = 4x + 6",
+      "y = 2x",
+      "y = 6x + 2"
+     ],
+     "why": "y goes up 4 for every 2, and starts at 6."
+    },
+    {
+     "q": "Which set of points is NOT a function?",
+     "options": [
+      "(1, 2), (1, 5), (3, 4)",
+      "(1, 2), (2, 2), (3, 2)",
+      "(0, 0), (1, 1)",
+      "(4, 5), (5, 4)"
+     ],
+     "why": "The input 1 has two outputs."
+    }
+   ]
+  },
+  {
+   "id": "using-linear-models",
+   "title": "Using linear models",
+   "goal": "I can explain slope and intercept in a real situation.",
+   "activity": {},
+   "notes": [
+    "The **y-intercept** is the starting amount. The **slope** is the change per unit.",
+    "Cost C = 40 + 15h: $40 to start, then $15 per hour.",
+    "To find when two plans cost the same, set the expressions equal.",
+    "Check that your answer is sensible: time and cost are not negative here."
+   ],
+   "example": {
+    "q": "A candle is 20 cm and burns 2.5 cm per hour. When is it gone?",
+    "a": "20 − 2.5t = 0, so t = **8 hours**."
+   },
+   "words": [
+    [
+     "model",
+     "an equation that describes a real situation"
+    ],
+    [
+     "initial value",
+     "the amount at the start"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "In C = 12 + 0.5t, what does 0.5 mean?",
+     "options": [
+      "The cost for each extra t",
+      "The starting cost",
+      "The total cost",
+      "The time"
+     ],
+     "why": "It multiplies t, so it is the rate."
+    },
+    {
+     "q": "A plant is 15 cm and grows 3 cm a week. How tall is it after 6 weeks?",
+     "number": 33.0,
+     "unit": "cm",
+     "tolerance": 0.0,
+     "why": "15 + 3 × 6 = 33"
+    }
+   ],
+   "test": [
+    {
+     "q": "Plan A costs $20 plus $5 a class. Plan B costs $10 a class. For how many classes are they equal?",
+     "number": 4.0,
+     "unit": "classes",
+     "tolerance": 0.0,
+     "why": "20 ÷ (10 − 5) = 4"
+    },
+    {
+     "q": "A tank has 500 L and loses 20 L a minute. When does it hold 140 L?",
+     "number": 18.0,
+     "unit": "minutes",
+     "tolerance": 0.0,
+     "why": "(500 − 140) ÷ 20 = 18"
+    },
+    {
+     "q": "Two points show $50 at 0 visits and $80 at 6 visits. What does each visit cost?",
+     "options": [
+      "$5",
+      "$30",
+      "$13.33",
+      "$50"
+     ],
+     "why": "(80 − 50) ÷ 6 = 5."
+    }
+   ]
+  }
+ ]
+}

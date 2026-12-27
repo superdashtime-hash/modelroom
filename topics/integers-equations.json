@@ -1,0 +1,339 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "integers-equations",
+ "title": "Integers and equations",
+ "subject": "Math",
+ "grade": "middle",
+ "level": "grade-7",
+ "scene": "graph",
+ "summary": "Calculate with negative numbers and solve two-step equations.",
+ "standards": [
+  "CCSS 7.NS.A.1",
+  "CCSS 7.NS.A.2",
+  "CCSS 7.EE.B.4"
+ ],
+ "chapters": [
+  {
+   "id": "adding-and-subtracting-integers",
+   "title": "Adding and subtracting integers",
+   "goal": "I can add and subtract negative numbers.",
+   "activity": {},
+   "notes": [
+    "**Integers** are … −3, −2, −1, 0, 1, 2, 3 …",
+    "Adding a negative moves **left** on the number line: 5 + (−8) = −3.",
+    "**Subtracting is adding the opposite**: 4 − (−6) = 4 + 6 = 10.",
+    "Same signs: add and keep the sign. Different signs: subtract, and keep the sign of the number farther from 0."
+   ],
+   "example": {
+    "q": "−7 − 5",
+    "a": "−7 + (−5) = **−12**."
+   },
+   "words": [
+    [
+     "integer",
+     "a whole number, its opposite, or zero"
+    ],
+    [
+     "absolute value",
+     "distance from zero"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is −9 + 4?",
+     "number": -5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "−9 + 4 = −5"
+    },
+    {
+     "q": "What is 3 − (−8)?",
+     "number": 11.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3 + 8 = 11"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is −6 − 7?",
+     "number": -13.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "−6 − 7 = −13"
+    },
+    {
+     "q": "The temperature is −4 °C and rises 11 degrees. What is it now?",
+     "number": 7.0,
+     "unit": "°C",
+     "tolerance": 0.0,
+     "why": "−4 + 11 = 7"
+    },
+    {
+     "q": "How many units apart are −5 and 8?",
+     "number": 13.0,
+     "unit": "units",
+     "tolerance": 0.0,
+     "why": "8 − (−5) = 13"
+    }
+   ]
+  },
+  {
+   "id": "multiplying-and-dividing-integers",
+   "title": "Multiplying and dividing integers",
+   "goal": "I can find the sign of a product or quotient.",
+   "activity": {},
+   "notes": [
+    "**Same signs give a positive**. **Different signs give a negative**.",
+    "(−4) × (−6) = 24. (−4) × 6 = −24. Division works the same.",
+    "An even number of negative factors gives a positive.",
+    "(−3)^{2} = 9, but −3^{2} = −9, because the power comes first."
+   ],
+   "example": {
+    "q": "(−2) × 5 × (−3)",
+    "a": "−10 × −3 = **30**."
+   },
+   "words": [
+    [
+     "quotient",
+     "the answer to a division"
+    ],
+    [
+     "factor",
+     "a number being multiplied"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What is −8 × 7?",
+     "number": -56.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "−8 × 7 = −56"
+    },
+    {
+     "q": "What is −45 ÷ (−9)?",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "−45 ÷ (−9) = 5"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is (−2) × (−3) × (−4)?",
+     "number": -24.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(−2) × (−3) × (−4) = −24"
+    },
+    {
+     "q": "What is 12 − 3 × (−5)?",
+     "number": 27.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "12 − 3 × (−5) = 27"
+    },
+    {
+     "q": "Which is positive?",
+     "options": [
+      "(−5)²",
+      "−5²",
+      "5 × (−1)",
+      "−10 ÷ 2"
+     ],
+     "why": "Two negative factors make a positive."
+    }
+   ]
+  },
+  {
+   "id": "two-step-equations",
+   "title": "Two-step equations",
+   "goal": "I can solve equations like 3x + 5 = 20.",
+   "activity": {
+    "text": "The line shows y = 2x + 3. Slide the marker until the height is 7. You have solved 2x + 3 = 7.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "kind": 0,
+      "a": 2,
+      "h": 0,
+      "k": 3,
+      "x": 1
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find the x where the line has height 7.",
+     "goal": {
+      "all": [
+       {
+        "measure": "height",
+        "op": "between",
+        "value": [
+         6.99,
+         7.01
+        ]
+       },
+       {
+        "param": "kind",
+        "op": "==",
+        "value": 0.0
+       },
+       {
+        "param": "a",
+        "op": "==",
+        "value": 2.0
+       },
+       {
+        "param": "k",
+        "op": "==",
+        "value": 3.0
+       },
+       {
+        "param": "h",
+        "op": "==",
+        "value": 0.0
+       }
+      ]
+     },
+     "watch": "height",
+     "hold": 0.6,
+     "hints": [
+      "The line climbs 2 for every step right.",
+      "Undo it: 7 − 3 = 4, then halve."
+     ],
+     "success": "x = 2, because 2 × 2 + 3 = 7."
+    }
+   },
+   "notes": [
+    "Undo steps in **reverse order**: adding and subtracting first, then multiplying and dividing.",
+    "Do the **same thing to both sides**.",
+    "3(x + 2) = 21: divide by 3 first, or distribute first. Both work.",
+    "Always check by putting your answer back in."
+   ],
+   "example": {
+    "q": "4x − 7 = 13",
+    "a": "Add 7: 4x = 20. Divide by 4: **x = 5**. Check: 4 × 5 − 7 = 13."
+   },
+   "words": [
+    [
+     "solution",
+     "the value that makes an equation true"
+    ],
+    [
+     "inverse operation",
+     "an operation that undoes another"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Solve 5x + 2 = 37.",
+     "number": 7.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(37 − 2) ÷ 5 = 7"
+    },
+    {
+     "q": "Solve x/3 − 4 = 2.",
+     "number": 18.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(2 + 4) × 3 = 18"
+    }
+   ],
+   "test": [
+    {
+     "q": "Solve −2x + 9 = 1.",
+     "number": 4.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(1 − 9) ÷ (−2) = 4"
+    },
+    {
+     "q": "Solve 3(x + 2) = 21.",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "21 ÷ 3 − 2 = 5"
+    },
+    {
+     "q": "Solve 0.5x − 6 = −1.",
+     "number": 10.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(−1 + 6) ÷ 0.5 = 10"
+    }
+   ]
+  },
+  {
+   "id": "equations-from-words",
+   "title": "Equations from words",
+   "goal": "I can turn a problem into an equation.",
+   "activity": {},
+   "notes": [
+    "Choose a letter for the unknown and say what it stands for.",
+    "A one-time amount stands alone. An amount \"per\" or \"each\" multiplies the unknown.",
+    "$25 to join plus $10 a month, total $95: 25 + 10m = 95.",
+    "Answer the question that was asked, with units."
+   ],
+   "example": {
+    "q": "A taxi costs $4 plus $3 per mile. A ride costs $22. How far?",
+    "a": "4 + 3m = 22, 3m = 18, **m = 6 miles**."
+   },
+   "words": [
+    [
+     "variable",
+     "a letter that stands for a number"
+    ],
+    [
+     "constant",
+     "a number that does not change"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A gym costs $30 plus $15 a month. Which gives the cost of m months?",
+     "options": [
+      "30 + 15m",
+      "45m",
+      "30m + 15",
+      "15 + 30 + m"
+     ],
+     "why": "Only the $15 repeats."
+    },
+    {
+     "q": "Two more than 4 times a number is 30. What is the number?",
+     "number": 7.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "(30 − 2) ÷ 4 = 7"
+    }
+   ],
+   "test": [
+    {
+     "q": "Mia has $60 and spends $8 a week. After how many weeks does she have $12?",
+     "number": 6.0,
+     "unit": "weeks",
+     "tolerance": 0.0,
+     "why": "(60 − 12) ÷ 8 = 6"
+    },
+    {
+     "q": "A rectangle has a perimeter of 34 and a width of 5. What is its length?",
+     "number": 12.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "34 ÷ 2 − 5 = 12"
+    },
+    {
+     "q": "Three equal boxes and a 2 kg bag weigh 23 kg. What does each box weigh?",
+     "number": 7.0,
+     "unit": "kg",
+     "tolerance": 0.0,
+     "why": "(23 − 2) ÷ 3 = 7"
+    }
+   ]
+  }
+ ]
+}

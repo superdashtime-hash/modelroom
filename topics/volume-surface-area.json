@@ -1,0 +1,676 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "volume-surface-area",
+ "title": "Volume and surface area",
+ "subject": "Math",
+ "grade": "middle",
+ "level": "grade-7",
+ "scene": "solids",
+ "summary": "Fill, wrap and unfold solid shapes until the formulas make sense.",
+ "standards": [
+  "CCSS 6.G.A.2",
+  "6.G.A.4",
+  "7.G.B.6",
+  "8.G.C.9"
+ ],
+ "chapters": [
+  {
+   "id": "volume-of-a-box",
+   "title": "Volume of a box",
+   "goal": "I can find the volume of a rectangular prism.",
+   "activity": {
+    "text": "Count the cubes in the bottom layer. Now raise the height by 1. How many cubes did you add?",
+    "camera": "three",
+    "set": {
+     "params": {
+      "shape": 0,
+      "width": 4,
+      "depth": 3,
+      "height": 2
+     },
+     "explode": 0,
+     "layers": {
+      "cubes": true,
+      "ghost": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Build a box with a volume of exactly 60 cubic units.",
+     "goal": {
+      "all": [
+       {
+        "param": "shape",
+        "op": "==",
+        "value": 0.0
+       },
+       {
+        "measure": "volume",
+        "op": "between",
+        "value": [
+         59.99,
+         60.01
+        ]
+       }
+      ]
+     },
+     "watch": "volume",
+     "hold": 0.6,
+     "hints": [
+      "Think of three numbers that multiply to 60.",
+      "Try 5 × 4 × 3."
+     ],
+     "success": "The bottom layer times the number of layers."
+    }
+   },
+   "notes": [
+    "**Volume** is the space inside a solid, in **cubic units** (cm³, m³).",
+    "One layer holds **length × width** cubes. The height is the number of layers.",
+    "**V = l × w × h**, or **V = B × h**, where B is the area of the base.",
+    "This works with fractions too: ½ × 2 × 3 = 3.",
+    "To find a missing side, divide: h = V ÷ (l × w)."
+   ],
+   "example": {
+    "q": "A fish tank is 50 cm long, 30 cm wide and holds 45,000 cm³. How tall is it?",
+    "a": "45,000 ÷ (50 × 30) = 45,000 ÷ 1,500 = **30 cm**."
+   },
+   "words": [
+    [
+     "volume",
+     "the amount of space inside a solid"
+    ],
+    [
+     "base",
+     "the face the height is measured from"
+    ],
+    [
+     "prism",
+     "a solid with two matching parallel bases joined by rectangles"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A box is 5 by 4 by 3. What is its volume?",
+     "number": 60.0,
+     "unit": "cubic units",
+     "tolerance": 0.0,
+     "why": "5 × 4 × 3."
+    },
+    {
+     "q": "Volume is measured in…",
+     "options": [
+      "cubic units",
+      "square units",
+      "units",
+      "degrees"
+     ],
+     "why": "It counts cubes."
+    }
+   ],
+   "test": [
+    {
+     "q": "A box has a volume of 96, a length of 8 and a width of 3. What is its height?",
+     "number": 4.0,
+     "unit": "units",
+     "tolerance": 0.0,
+     "why": "96 ÷ 24."
+    },
+    {
+     "q": "A box measures 2½ by 4 by 6. What is its volume?",
+     "number": 60.0,
+     "unit": "cubic units",
+     "tolerance": 0.0,
+     "why": "2.5 × 4 = 10, and 10 × 6 = 60."
+    },
+    {
+     "q": "The base of a prism has an area of 15 cm² and its height is 6 cm. Its volume is…",
+     "options": [
+      "90 cm³",
+      "21 cm³",
+      "90 cm²",
+      "45 cm³"
+     ],
+     "why": "V = B × h."
+    }
+   ]
+  },
+  {
+   "id": "surface-area-of-a-box",
+   "title": "Surface area of a box",
+   "goal": "I can use a net to find surface area.",
+   "activity": {
+    "text": "Pull the faces apart. They come in matching pairs. How many different sizes are there?",
+    "camera": "above",
+    "set": {
+     "params": {
+      "shape": 0,
+      "width": 4,
+      "depth": 3,
+      "height": 2
+     },
+     "explode": 0.7,
+     "layers": {
+      "cubes": false,
+      "ghost": false
+     }
+    }
+   },
+   "notes": [
+    "**Surface area** is the total area of all the faces, in **square units**.",
+    "A **net** is a solid unfolded flat.",
+    "A box has 3 pairs of faces: **SA = 2lw + 2lh + 2wh**.",
+    "A cube with side s: **SA = 6s²**.",
+    "Use surface area for wrapping or painting. Use volume for filling."
+   ],
+   "example": {
+    "q": "Find the surface area of a 4 × 3 × 2 box.",
+    "a": "2(4×3) + 2(4×2) + 2(3×2) = 24 + 16 + 12 = **52 square units**."
+   },
+   "words": [
+    [
+     "surface area",
+     "the total area of all the outside faces"
+    ],
+    [
+     "net",
+     "a flat pattern that folds into a solid"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A cube has sides of 5. What is its surface area?",
+     "number": 150.0,
+     "unit": "square units",
+     "tolerance": 0.0,
+     "why": "6 × 25."
+    },
+    {
+     "q": "You want to paint a box. You need its…",
+     "options": [
+      "surface area",
+      "volume",
+      "height",
+      "perimeter"
+     ],
+     "why": "Paint covers the outside."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the surface area of a 6 × 2 × 3 box?",
+     "number": 72.0,
+     "unit": "square units",
+     "tolerance": 0.0,
+     "why": "2(12) + 2(18) + 2(6) = 24 + 36 + 12."
+    },
+    {
+     "q": "A cube has a surface area of 54. How long is each side?",
+     "number": 3.0,
+     "unit": "units",
+     "tolerance": 0.0,
+     "why": "54 ÷ 6 = 9, and √9 = 3."
+    },
+    {
+     "q": "How many faces are on the net of a rectangular prism?",
+     "options": [
+      "6",
+      "4",
+      "8",
+      "5"
+     ],
+     "why": "Three matching pairs."
+    }
+   ]
+  },
+  {
+   "id": "triangular-prisms-and-combined-solids",
+   "title": "Triangular prisms and combined solids",
+   "goal": "I can find volumes of other prisms and combined solids.",
+   "activity": {
+    "text": "Imagine slicing this box in half from corner to corner. Each half is a triangular prism with half the volume.",
+    "camera": "three",
+    "set": {
+     "params": {
+      "shape": 0,
+      "width": 6,
+      "depth": 4,
+      "height": 4
+     },
+     "explode": 0,
+     "layers": {
+      "cubes": true,
+      "ghost": false
+     }
+    }
+   },
+   "notes": [
+    "For **any prism**, V = B × h. For a triangular prism, B = ½ × base × height of the triangle.",
+    "The \"height\" of a prism is the distance **between the two bases**, even if the prism is lying down.",
+    "**Combined solids**: split into simple parts and add. For a hole, subtract.",
+    "Surface area of a triangular prism: 2 triangles + 3 rectangles.",
+    "When two solids are joined, do not count the faces that touch."
+   ],
+   "example": {
+    "q": "A tent has a triangular end 2 m wide and 1.5 m high, and is 3 m long. Find its volume.",
+    "a": "B = ½ × 2 × 1.5 = 1.5 m². V = 1.5 × 3 = **4.5 m³**."
+   },
+   "words": [
+    [
+     "triangular prism",
+     "a prism whose bases are triangles"
+    ],
+    [
+     "composite solid",
+     "a solid made of two or more simpler solids"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A triangular prism has a base area of 12 and a length of 5. What is its volume?",
+     "number": 60.0,
+     "unit": "cubic units",
+     "tolerance": 0.0,
+     "why": "B × h."
+    },
+    {
+     "q": "How many faces does a triangular prism have?",
+     "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+     ],
+     "why": "Two triangles and three rectangles."
+    }
+   ],
+   "test": [
+    {
+     "q": "A triangle has a base of 6 and a height of 4. It is the base of a prism 10 long. Find the volume.",
+     "number": 120.0,
+     "unit": "cubic units",
+     "tolerance": 0.0,
+     "why": "½ × 6 × 4 = 12, and 12 × 10 = 120."
+    },
+    {
+     "q": "A 4 × 4 × 4 cube has a 1 × 1 × 4 hole through it. What volume is left?",
+     "number": 60.0,
+     "unit": "cubic units",
+     "tolerance": 0.0,
+     "why": "64 − 4."
+    },
+    {
+     "q": "Two cubes with sides of 1 are glued face to face. The surface area is…",
+     "options": [
+      "10",
+      "12",
+      "11",
+      "6"
+     ],
+     "why": "12 faces, minus the 2 that touch."
+    }
+   ]
+  },
+  {
+   "id": "cylinders",
+   "title": "Cylinders",
+   "goal": "I can find the volume and surface area of a cylinder.",
+   "activity": {
+    "text": "The base is a circle now. Pull it apart: two circles and one side. Unroll the side in your mind. What shape is it?",
+    "camera": "three",
+    "set": {
+     "params": {
+      "shape": 1,
+      "width": 4,
+      "depth": 3,
+      "height": 5
+     },
+     "explode": 0,
+     "layers": {
+      "cubes": false,
+      "ghost": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Build a cylinder with a radius of 3 and a volume between 225 and 230.",
+     "goal": {
+      "all": [
+       {
+        "param": "shape",
+        "op": "==",
+        "value": 1.0
+       },
+       {
+        "measure": "radius",
+        "op": "==",
+        "value": 3.0
+       },
+       {
+        "measure": "volume",
+        "op": "between",
+        "value": [
+         225.0,
+         230.0
+        ]
+       }
+      ]
+     },
+     "watch": "volume",
+     "hold": 0.6,
+     "hints": [
+      "The width is the diameter, twice the radius.",
+      "Divide 226 by the area of the base, about 28.3."
+     ],
+     "success": "π × 3² × 8 is about 226."
+    }
+   },
+   "notes": [
+    "A cylinder is like a prism with a **circle** for a base: **V = πr²h**.",
+    "The **radius** is half the diameter. Check which one you are given.",
+    "The side unrolls into a **rectangle**: its width is the circumference 2πr and its height is h.",
+    "**SA = 2πr² + 2πrh**.",
+    "Use π ≈ 3.14, or leave π in the answer for an exact value."
+   ],
+   "example": {
+    "q": "Find the volume of a can with diameter 6 cm and height 10 cm.",
+    "a": "r = 3. V = π × 3² × 10 = **90π ≈ 283 cm³**."
+   },
+   "words": [
+    [
+     "cylinder",
+     "a solid with two parallel circular bases"
+    ],
+    [
+     "radius",
+     "the distance from the center of a circle to its edge"
+    ],
+    [
+     "lateral area",
+     "the area of the sides, without the bases"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The formula for the volume of a cylinder is…",
+     "options": [
+      "πr²h",
+      "2πrh",
+      "⅓πr²h",
+      "πdh"
+     ],
+     "why": "Area of the base times height."
+    },
+    {
+     "q": "A cylinder's side unrolls into a…",
+     "options": [
+      "rectangle",
+      "circle",
+      "triangle",
+      "sector"
+     ],
+     "why": "Its length is the circumference."
+    }
+   ],
+   "test": [
+    {
+     "q": "A cylinder has a radius of 2 and a height of 7. Its volume is how many times π?",
+     "number": 28.0,
+     "unit": "π",
+     "tolerance": 0.0,
+     "why": "π × 4 × 7."
+    },
+    {
+     "q": "A cylinder has a diameter of 10 and a height of 4. Find its volume. Use π = 3.14.",
+     "number": 314.0,
+     "unit": "cubic units",
+     "tolerance": 1.5,
+     "why": "r = 5, so 3.14 × 25 × 4 = 314."
+    },
+    {
+     "q": "What is the total surface area of a cylinder with r = 3 and h = 5?",
+     "options": [
+      "48π",
+      "45π",
+      "30π",
+      "39π"
+     ],
+     "why": "2π(9) + 2π(15) = 18π + 30π."
+    }
+   ]
+  },
+  {
+   "id": "cones-pyramids-and-spheres",
+   "title": "Cones, pyramids and spheres",
+   "goal": "I can find the volume of cones, pyramids and spheres.",
+   "activity": {
+    "text": "The cone sits inside a clear cylinder of the same size. Guess how much of it the cone fills. Then read \"Share\".",
+    "camera": "three",
+    "set": {
+     "params": {
+      "shape": 2,
+      "width": 4,
+      "depth": 3,
+      "height": 5
+     },
+     "explode": 0,
+     "layers": {
+      "cubes": false,
+      "ghost": true
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Find a shape that fills exactly two thirds of its clear cylinder.",
+     "goal": {
+      "measure": "share",
+      "op": "between",
+      "value": [
+       66.0,
+       67.0
+      ]
+     },
+     "watch": "share",
+     "hold": 0.6,
+     "hints": [
+      "Try each shape with the Shape slider.",
+      "It has no flat faces."
+     ],
+     "success": "A sphere fills two thirds of the cylinder around it. Archimedes was proud of this one."
+    }
+   },
+   "notes": [
+    "A **cone** is ⅓ of the matching cylinder: **V = ⅓πr²h**.",
+    "A **pyramid** is ⅓ of the matching prism: **V = ⅓Bh**.",
+    "A **sphere**: **V = (4/3)πr³**. Its surface area is **4πr²**.",
+    "For cones and pyramids, use the **vertical height**, not the slant height.",
+    "**Slant height** is used for surface area. Find it with the Pythagorean theorem."
+   ],
+   "example": {
+    "q": "Find the volume of a sphere with radius 3.",
+    "a": "(4/3) × π × 27 = **36π ≈ 113**."
+   },
+   "words": [
+    [
+     "cone",
+     "a solid with one circular base and one point"
+    ],
+    [
+     "pyramid",
+     "a solid with a polygon base and triangles meeting at a point"
+    ],
+    [
+     "sphere",
+     "a perfectly round solid"
+    ],
+    [
+     "slant height",
+     "the distance down the side of a cone or pyramid"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A cone and a cylinder have the same base and height. The cone holds…",
+     "options": [
+      "one third as much",
+      "one half as much",
+      "the same",
+      "two thirds as much"
+     ],
+     "why": "Three cones fill the cylinder."
+    },
+    {
+     "q": "A pyramid has a base area of 36 and a height of 5. What is its volume?",
+     "number": 60.0,
+     "unit": "cubic units",
+     "tolerance": 0.0,
+     "why": "⅓ × 36 × 5."
+    }
+   ],
+   "test": [
+    {
+     "q": "A cone has a radius of 3 and a height of 4. Its volume is how many times π?",
+     "number": 12.0,
+     "unit": "π",
+     "tolerance": 0.0,
+     "why": "⅓ × 9 × 4."
+    },
+    {
+     "q": "A sphere has a radius of 6. Its volume is how many times π?",
+     "number": 288.0,
+     "unit": "π",
+     "tolerance": 0.0,
+     "why": "4/3 × 216."
+    },
+    {
+     "q": "A cone has a radius of 5 and a vertical height of 12. What is its slant height?",
+     "number": 13.0,
+     "unit": "units",
+     "tolerance": 0.0,
+     "why": "√(25 + 144) = √169."
+    }
+   ]
+  },
+  {
+   "id": "scaling",
+   "title": "Scaling",
+   "goal": "I can predict how area and volume change when a shape grows.",
+   "activity": {
+    "text": "This cube has sides of 2. Make every side 4. What happens to the volume?",
+    "camera": "three",
+    "set": {
+     "params": {
+      "shape": 0,
+      "width": 2,
+      "depth": 2,
+      "height": 2
+     },
+     "explode": 0,
+     "layers": {
+      "cubes": true,
+      "ghost": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make a cube with 8 times the volume of a 2 × 2 × 2 cube.",
+     "goal": {
+      "all": [
+       {
+        "param": "shape",
+        "op": "==",
+        "value": 0.0
+       },
+       {
+        "param": "width",
+        "op": "==",
+        "value": 4.0
+       },
+       {
+        "param": "depth",
+        "op": "==",
+        "value": 4.0
+       },
+       {
+        "param": "height",
+        "op": "==",
+        "value": 4.0
+       }
+      ]
+     },
+     "watch": "volume",
+     "hold": 0.6,
+     "hints": [
+      "2 × 2 × 2 is 8, so you need 64.",
+      "What number times itself three times is 64?"
+     ],
+     "success": "Doubling every side makes 2 × 2 × 2 = 8 times the volume."
+    }
+   },
+   "notes": [
+    "If every length is multiplied by **k**, then **area** is multiplied by **k²** and **volume** by **k³**.",
+    "Doubling only **one** side of a box doubles its volume.",
+    "Doubling the **radius** of a cylinder makes its volume **4 times** bigger, because r is squared.",
+    "Units: 1 m = 100 cm, so 1 m² = 10,000 cm² and 1 m³ = 1,000,000 cm³. Also 1 cm³ = 1 mL."
+   ],
+   "example": {
+    "q": "A model car is 1/10 the size of the real one. The model needs 5 mL of paint. How much for the real car, with the same thickness?",
+    "a": "Area scales by 10² = 100. So 5 × 100 = **500 mL**."
+   },
+   "words": [
+    [
+     "scale factor",
+     "the number every length is multiplied by"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A cube's sides are tripled. Its volume becomes…",
+     "options": [
+      "27 times bigger",
+      "3 times bigger",
+      "9 times bigger",
+      "6 times bigger"
+     ],
+     "why": "3³ = 27."
+    },
+    {
+     "q": "A shape's lengths are doubled. Its surface area becomes…",
+     "options": [
+      "4 times bigger",
+      "2 times bigger",
+      "8 times bigger",
+      "6 times bigger"
+     ],
+     "why": "2² = 4."
+    }
+   ],
+   "test": [
+    {
+     "q": "A solid has a volume of 5 cm³. Every length is multiplied by 4. What is the new volume in cm³?",
+     "number": 320.0,
+     "unit": "cm³",
+     "tolerance": 0.0,
+     "why": "5 × 64."
+    },
+    {
+     "q": "A cylinder's radius doubles and its height stays the same. The volume is…",
+     "options": [
+      "4 times bigger",
+      "2 times bigger",
+      "8 times bigger",
+      "the same"
+     ],
+     "why": "r is squared."
+    },
+    {
+     "q": "How many cubic centimeters are in 2 liters?",
+     "number": 2000.0,
+     "unit": "cm³",
+     "tolerance": 0.0,
+     "why": "1 L = 1,000 mL = 1,000 cm³."
+    }
+   ]
+  }
+ ]
+}

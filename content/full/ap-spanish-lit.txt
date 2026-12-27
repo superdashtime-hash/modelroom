@@ -1,0 +1,428 @@
+@ap AP Spanish Literature and Culture > La época medieval | Stories that teach and ballads that were sung.
+#
+^ I can explain *Conde Lucanor*, ejemplo XXXV.
+- **Don Juan Manuel**, 1335. Marco: el conde pide consejo; **Patronio** cuenta un cuento; al final, unos **versos** con la moraleja.
+- **Ejemplo XXXV**, *De lo que aconteció a un mozo que casó con una mujer muy fuerte y muy brava*: el mozo mata al perro, al gato y al caballo por no darle agua, y su mujer, asustada, obedece. El suegro lo imita **demasiado tarde**.
+- **Moraleja**: muestra desde el principio quién eres.
+- The story has a clear teaching purpose, so it belongs to **didactic** literature. Today we read it critically as evidence of medieval ideas of marriage and power, and it compares well with *Las medias rojas* and *Tú me quieres blanca*.
+> ¿Por qué fracasa el suegro cuando mata al gallo? => Su mujer ya lo conoce: es **demasiado tarde**
+~ didáctico = que quiere enseñar
+~ el marco narrativo = la historia que contiene otra historia
+? ¿Quién da los consejos en la obra? | Patronio | el suegro | el mozo | don Juan :: Consejero.
+? El cuento dentro de la conversación es un ejemplo de | marco narrativo | soneto | monólogo | hipérbaton :: Frame.
+! La obra es didáctica porque | termina con una enseñanza | es muy larga | rima toda | trata de guerras :: Moraleja.
+! ¿A qué animal mata primero el mozo? | al perro | al caballo | al gallo | al gato :: Orden.
+! Un tema central del cuento es | las relaciones de poder en el matrimonio | la conquista | la muerte del rey | el mar :: Género.
+#
+^ I can analyze the romances.
+- **Romance**: versos de **ocho sílabas**, rima **asonante en los pares**; anónimo, oral; empieza **in medias res**, diálogo, final abierto.
+- ***Romance de la pérdida de Alhama***: el rey moro de Granada pierde Alhama (1482); estribillo ***¡Ay de mi Alhama!***; un **alfaquí** lo culpa por matar a los Bencerrajes.
+- El romance muestra la voz del **vencido**.
+- The refrain works like a cry of mourning and breaks the story again and again. Notice that a Christian ballad gives feeling to the Moorish king, which lets you write about **el otro** and the meeting of cultures in medieval Spain.
+> Rima de *Granada, Vivarrambla, dadas* => asonante **a-a**
+~ el estribillo = verso que se repite
+~ la rima asonante = coinciden solo las vocales
+? ¿Cuántas sílabas tiene cada verso de un romance? | ocho | once | siete | catorce :: Octosílabo.
+? *¡Ay de mi Alhama!* es un | estribillo | título | hipérbaton | epíteto :: Repeat.
+! El alfaquí dice que la pérdida es un castigo por | la muerte de los Bencerrajes | el hambre | un amor | la lluvia :: Culpa.
+! *In medias res* significa que la historia | empieza en medio de la acción | termina bien | tiene rima | es larga :: Inicio.
+! Los romances se conservaron primero por | la tradición oral | el cine | la imprenta de 1900 | cartas :: Juglares.
+#
+^ I can connect themes and context.
+- **Edad Media**: convivencia y conflicto de cristianos, musulmanes y judíos; **Reconquista** hasta **1492**. Sociedad de **estamentos**: nobles, clero, pueblo.
+- **Temas**: relaciones de poder, género, honor, sociedades en contacto.
+- **Mester de juglaría** (popular) y **de clerecía** (culto).
+- When you connect a work with its context, do not just list dates. Say how the time explains the text: a society that prized obedience produced a tale praising it, and the war of Granada produced a lament for a lost town.
+> Año en que cae Granada => **1492**
+~ la Reconquista = lucha cristiana por los territorios musulmanes de la Península
+~ el juglar = artista que recitaba y cantaba
+? El *mester de juglaría* se dirigía a | el pueblo que escuchaba | los monjes solos | los reyes de Francia | nadie :: Oral.
+? El tema común de los dos textos medievales es | el poder | la ciencia | el viaje espacial | la risa :: Autoridad.
+! Las tres culturas de la España medieval fueron | cristiana, musulmana y judía | inca, maya y azteca | griega, romana y celta | francesa, inglesa y vasca :: Convivencia.
+! Un estamento era un | grupo social fijo | poema | castillo | impuesto :: Orden social.
+! Una buena frase de contexto | explica el texto con su época | da una fecha sola | cuenta la trama | copia un verso :: Relacionar.
+@ap AP Spanish Literature and Culture > El siglo XVI | A hungry boy, love that fades and voices of the conquest.
+#
+^ I can analyze *Lazarillo de Tormes*.
+- **Anónimo, 1554**. **Novela picaresca**: primera persona, **pícaro** pobre que sirve a varios amos; crítica social, humor, realismo.
+- **Tratados 1, 2, 3 y 7**: el **ciego** (el toro de piedra, el vino, la longaniza), el **clérigo** avaro, el **escudero** pobre y orgulloso, y el final: pregonero, casado con la criada del arcipreste.
+- Escribe a **Vuestra Merced** para explicar *el caso*.
+- Lázaro tells his whole life to justify a doubtful marriage, so the narrator is **not reliable** and full of irony. The steps rise and fall: he eats better at the end but has lost his honor. The squire shows that honor can be only an appearance.
+> El toro de piedra enseña al niño que => debe **estar atento**, porque está solo
+~ el pícaro = joven pobre que vive de su ingenio
+~ el escudero = noble bajo, sin dinero, preocupado por la honra
+? La novela está escrita como una | carta a Vuestra Merced | obra de teatro | canción | crónica real :: Epistolar.
+? El escudero representa | la falsa honra | la riqueza | la ciencia | la bondad del clero :: Apariencias.
+! La obra salió sin nombre de autor quizá porque | criticaba a la Iglesia y la sociedad | era mala | era un poema | se perdió :: Anónimo.
+! ¿Qué siente Lázaro por el escudero? | compasión | odio | miedo | envidia :: Le da pan.
+! *El caso* se refiere a | los rumores sobre su mujer y el arcipreste | un robo de pan | una batalla | la muerte del ciego :: Tratado 7.
+#
+^ I can analyze Garcilaso.
+- **Soneto XXIII**, *En tanto que de rosa y azucena*: tema ***carpe diem***: goza la juventud antes de que el tiempo la cambie.
+- **Soneto**: 14 versos **endecasílabos**, dos cuartetos y dos tercetos (ABBA ABBA CDE DCE). **Renacimiento** italiano: Petrarca; naturaleza, mujer rubia ideal.
+- **Metáforas**: oro = pelo; nieve = canas; *viento helado* = tiempo.
+- Follow the logic of the poem: *en tanto que* (while) in the quartets, then the command *coged* in the tercets. Compare it with Góngora's sonnet on the same idea: Garcilaso ends with gentle change, Góngora with nothingness.
+> *Coged de vuestra alegre primavera el dulce fruto* => **disfrutad la juventud**
+~ carpe diem = aprovecha el momento
+~ endecasílabo = verso de once sílabas
+? *Cubra de nieve la hermosa cumbre* significa que | el pelo se vuelve blanco | nieva en la montaña | hace frío | la mujer viaja :: Metáfora.
+? Un soneto tiene | 14 versos | 8 versos | 20 versos | 10 versos :: Forma.
+! La forma del soneto llegó a España desde | Italia | Francia | Arabia | México :: Petrarca.
+! El verbo *coged* expresa | un mandato | una duda | un pasado | un deseo irreal :: Imperativo.
+! *Todo lo mudará la edad ligera* habla de | el paso del tiempo | un viaje | la guerra | la fe :: Tempus fugit.
+#
+^ I can compare chronicles and Indigenous voices.
+- **Hernán Cortés**, *Segunda carta de relación* (1520): describe **Tenochtitlan** al rey con asombro y para **justificarse**. **Miguel León-Portilla**, *Visión de los vencidos*: textos **náhuatl**: los **presagios** y *Se ha perdido el pueblo mexica*.
+- **Perspectiva**: vencedor y vencido. Bernal Díaz, otra voz.
+- **Presagios**: fuego en el cielo, mujer que llora, ave con espejo.
+- Ask of each text: who writes, for whom, with what aim? Cortés compares markets and temples to Spain, since his reader has never seen them, while the Nahuatl poem uses broken spears and red water to express grief.
+> *Rojas están las aguas* => dolor por la **matanza** en la ciudad
+~ el presagio = señal de algo que va a pasar
+~ la crónica = relato histórico de hechos
+? Cortés escribe su carta a | Carlos V | Moctezuma | el papa | León-Portilla :: Rey.
+? *Visión de los vencidos* presenta la conquista desde la voz | indígena | española | francesa | de la Iglesia :: Mexica.
+! Cortés compara la ciudad con lugares de España para | que el rey la imagine | burlarse | mentir siempre | cantar :: Lector.
+! La mujer que grita *¡Hijitos míos!* es un | presagio | soldado | verso de Góngora | mercado :: Llorona.
+! Los dos textos juntos permiten estudiar | la construcción de la historia según el punto de vista | la rima | el teatro | la picaresca :: Perspectiva.
+@ap AP Spanish Literature and Culture > El siglo XVII | The Golden Age: a mad knight, a trickster and brilliant poets.
+#
+^ I can analyze *Don Quijote*.
+- **Miguel de Cervantes**, 1605 y 1615. Cap. **1–5, 8, 9** (I) y **74** (II). Un hidalgo lee tantos **libros de caballerías** que pierde el juicio; **Sancho**, **Dulcinea**, Rocinante; **molinos = gigantes**.
+- **Parodia**; **metaficción**: el autor árabe **Cide Hamete Benengeli** y un traductor. Realidad e ilusión.
+- Muere cuerdo: **Alonso Quijano el Bueno**.
+- Don Quijote is mad and wise at once: he acts for justice even if he sees wrongly. At the end Sancho begs him to go on, so the realist has become the dreamer. That exchange is called *quijotización de Sancho*.
+> Sancho ve molinos; don Quijote ve => **gigantes** cambiados por un encantador
+~ la parodia = imitación burlesca
+~ la metaficción = ficción que habla de sí misma
+? ¿Por qué se vuelve loco el hidalgo? | por leer libros de caballerías | por amor a una reina | por un golpe | por hambre :: Cap. 1.
+? Cide Hamete Benengeli es | el supuesto autor árabe | el escudero | un gigante | el cura :: Cap. 9.
+! El capítulo 8 se interrumpe en medio de una batalla con | el vizcaíno | un león | Dulcinea | el barbero :: Manuscrito.
+! Dulcinea es en realidad | Aldonza Lorenzo, una labradora | una princesa | la sobrina | una actriz :: Ideal.
+! En su muerte, don Quijote | recupera la razón | gana una isla | se casa | vuelve a salir :: Cap. 74.
+#
+^ I can analyze *El burlador de Sevilla*.
+- **Tirso de Molina**, hacia 1630. **Don Juan Tenorio** engaña a **Isabela, Tisbea, Ana, Aminta**; ***¡Qué largo me lo fiáis!*** (hay tiempo para arrepentirse). Mata a **don Gonzalo**; su **estatua** lo invita a cenar y lo lleva al infierno.
+- **Comedia**: tres jornadas, mezcla tragedia y comedia; **Catalinón**, el gracioso, le advierte.
+- **Honor**, justicia divina.
+- The play condemns not just one man but a society in which powerful relatives protect him. *Quien tal hace, que tal pague* sums up divine justice after the king's justice failed. It is the origin of the Don Juan figure.
+> *¡Tan largo me lo fiáis!* muestra que don Juan => cree tener **mucho tiempo** antes del castigo
+~ el burlador = hombre que engaña, sobre todo a mujeres
+~ el gracioso = criado cómico del teatro del Siglo de Oro
+? ¿Quién castiga a don Juan? | la estatua de don Gonzalo | el rey | Tisbea | su padre :: Convidado de piedra.
+? Catalinón es | el criado gracioso | el rey | un pescador rico | el duque :: Advierte.
+! Una *jornada* es | un acto | un día de fiesta | un verso | un camino :: Teatro.
+! La obra critica también | los privilegios de los nobles | a los campesinos solo | la ciencia | la pintura :: Protección.
+! El tema *el tiempo* aparece en | la frase repetida sobre el plazo | el mar solo | los trajes | la música :: Plazo.
+#
+^ I can compare Góngora and Quevedo.
+- **Góngora**, *Mientras por competir con tu cabello* (soneto CLXVI): ***carpe diem***; **culteranismo**: forma bella, metáforas; final: *en tierra, en humo, en polvo, en sombra, en nada* (**gradación**).
+- **Quevedo**, *Miré los muros de la patria mía*: **conceptismo**: ideas densas; decadencia de España, casa y espada → muerte: ***memento mori***.
+- **Barroco**: desengaño.
+- In Quevedo the view moves from outside to inside: walls, field, house, staff, sword. Each ruined thing stands for the nation and for the speaker's old age, so one reading is political and the other personal. A strong answer mentions both.
+> *En tierra, en humo, en polvo, en sombra, en nada* => **gradación** descendente hacia la muerte
+~ el desengaño = descubrimiento de la verdad amarga
+~ memento mori = recuerda que morirás
+? El verso final de Góngora termina con la palabra | nada | oro | sol | amor :: Vacío.
+? En Quevedo los *muros* pueden representar | España y el cuerpo | una cárcel real | el amor | la riqueza :: Símbolo.
+! El conceptismo prefiere | ideas ingeniosas y densas | versos sin sentido | solo adornos | canciones :: Quevedo.
+! Los dos poemas tratan | el paso del tiempo y la muerte | la amistad | un viaje | la infancia :: Barroco.
+! Frente a Garcilaso, el final de Góngora es más | pesimista | alegre | cómico | religioso :: Nada.
+#
+^ I can analyze Sor Juana.
+- **Sor Juana Inés de la Cruz** (México, 1648–1695), monja y sabia. ***Hombres necios que acusáis***: **redondillas** (abba, ocho sílabas): los hombres culpan a las mujeres de lo que ellos mismos causan.
+- **Recursos**: **antítesis, paradoja**, preguntas retóricas: *¿Cuál mayor culpa ha tenido…?*
+- Defendió el derecho de la mujer a estudiar.
+- Her method is that of a lawyer: accusation, examples, questions and verdict. Comparing the man to a child who is afraid of the monster he made is both funny and logical. Pair her with Storni for an essay on gender.
+> *La que cae de rogada o el que ruega de caído* => ambos, pero **más el hombre**
+~ la redondilla = estrofa de cuatro versos octosílabos con rima abba
+~ la antítesis = unión de ideas opuestas
+? *Necios* quiere decir | tontos | nobles | nuevos | tristes :: Fools.
+? La voz del poema acusa a los hombres de | hipocresía | pobreza | cobardía en la guerra | pereza :: Doble moral.
+! El esquema de la redondilla es | abba | abab cc | aabb | libre :: Forma.
+! Sor Juana vivió en | la Nueva España | Cuba | Sevilla | Lima :: México.
+! Se considera a Sor Juana una voz temprana del | feminismo | realismo | Boom | romanticismo :: Derechos.
+@ap AP Spanish Literature and Culture > La literatura romántica, realista y naturalista | Feeling first, then the hard facts of life.
+#
+^ I can analyze Bécquer and Espronceda.
+- **Romanticismo**: yo, sentimiento, naturaleza, libertad, noche. **Bécquer**, **Rima LIII**, *Volverán las oscuras golondrinas*: la naturaleza vuelve, **ese amor no**. ***Pero aquellas… no volverán***: **anáfora**, paralelismo.
+- **Espronceda**, *Canción del pirata*: libertad, rebeldía: *Que es mi barco mi tesoro, que es mi dios la libertad*.
+- Voz íntima frente a voz heroica.
+- The list that this exam prescribes centers on Bécquer's Rima LIII, and Espronceda helps to show the louder side of the movement. In Bécquer observe how *volverán* fills us with hope and *no volverán* takes it away, three times.
+> *Como yo te he querido… así no te querrán* => amor **único** e irrepetible
+~ la golondrina = pájaro que vuelve cada primavera
+~ el paralelismo = repetición de una misma estructura
+? En la Rima LIII lo que no vuelve es | el amor vivido | la primavera | el sol | el barco :: Único.
+? El pirata de Espronceda es símbolo de | la libertad | la ley | la riqueza del rey | la vejez :: Romántico.
+! La repetición de *volverán* es | una anáfora | un símil | una sinestesia | un diálogo :: Inicio.
+! Un rasgo romántico es | la expresión de sentimientos personales | la observación científica | la burla de todo | la rima prohibida :: Yo.
+! Las *tupidas madreselvas* son | plantas | mujeres | olas | aves :: Naturaleza.
+#
+^ I can analyze Heredia.
+- **José María Heredia** (Cuba, 1803–1839), ***En una tempestad***: el **huracán** = poder de Dios y de la naturaleza: lo **sublime**.
+- **Apóstrofe**: *Huracán, huracán, venir te siento*; **personificación**, exclamaciones, silencio antes de la tormenta, el toro que escarba.
+- El hablante se siente pequeño y a la vez elevado a Dios.
+- Exile and love of Cuban nature mark his work, so American landscape becomes a hero in its own right. Follow the movement: waiting, arrival, fury, prayer. The storm outside lets the soul rise above *el mundo vil*.
+> *Al fin, mundo fatal, nos separamos: el huracán y yo solos estamos* => **unión** con la naturaleza
+~ el apóstrofe = hablar directamente a algo ausente o no humano
+~ lo sublime = grandeza que causa asombro y miedo
+? El poeta habla directamente al | huracán | rey | lector solo | toro :: Apóstrofe.
+? Ante la tormenta el hablante siente | temor y admiración | aburrimiento | hambre | risa :: Sublime.
+! Heredia nació en | Cuba | Chile | España | Argentina :: Santiago.
+! El huracán lleva al poeta a pensar en | Dios | el dinero | la política solo | la infancia :: Espiritual.
+! El poema pertenece al | Romanticismo | Barroco | Realismo | Boom :: Naturaleza.
+#
+^ I can analyze *Las medias rojas*.
+- **Emilia Pardo Bazán**, 1914 (según ediciones). **Ildara**, joven gallega, quiere **emigrar**; su padre, **tío Clodio**, ve las medias rojas, sospecha y la **golpea**: pierde un ojo y un diente, y el viaje.
+- **Naturalismo**: ambiente y pobreza determinan la vida; detalles crudos. **Medias rojas** = sueño, vanidad, libertad.
+- *El gancho* promete el viaje; ¿era también un peligro?
+- The irony is double: her father destroys the beauty that was her only means of escape, and perhaps saves her from being exploited. The final line, that the ship left without her, is short and cold, in the naturalist manner.
+> Las medias rojas simbolizan => el deseo de **una vida mejor**
+~ el determinismo = idea de que el ambiente y la herencia deciden la vida
+~ la emigración = salida del propio país
+? ¿Qué quiere hacer Ildara? | irse en barco a América | casarse en la aldea | estudiar | ser monja :: Emigrar.
+? El padre la golpea sobre todo en | la cara | las manos | la espalda | los pies :: Belleza.
+! La obra es naturalista por | mostrar violencia y pobreza sin adornos | hablar de hadas | usar versos | ser cómica :: Crudo.
+! El cuento denuncia | la violencia contra la mujer | la guerra | el teatro | la lluvia :: Género.
+! La historia ocurre en | Galicia | Andalucía | Cuba | México :: Norte.
+#
+^ I can analyze the form of poems.
+- **Contar sílabas**: **sinalefa** une vocales entre palabras; aguda **+1**, esdrújula **−1**. **Rima**: consonante (todo igual), asonante (vocales).
+- **Versos**: 8 octosílabo, 11 endecasílabo, 14 alejandrino. **Estrofas**: cuarteto, terceto, redondilla, lira.
+- **Encabalgamiento**; **hipérbaton**.
+- Form is not decoration: explain what it does. Bécquer mixes eleven-syllable lines with a shorter fourth line, which falls like a sigh. Learn to count one model line for each kind and you will identify the rest.
+> *Volverán las oscuras golondrinas* => vol-ve-rán-las-os-cu-ras-go-lon-dri-nas: **11**
+~ la sinalefa = unión de la vocal final con la inicial siguiente
+~ el hipérbaton = cambio del orden normal de las palabras
+?n Un verso tiene 7 sílabas y termina en palabra aguda. ¿Cuántas sílabas métricas cuenta? | 8 | sílabas | 0 :: 7 + 1 = 8
+? *Del salón en el ángulo oscuro* muestra | hipérbaton | símil | anáfora | antítesis :: Orden.
+! *Cantaba / llegada* riman en | asonante a-a | consonante | nada | asonante e-a :: Vocales.
+! Cuando la frase sigue en el verso siguiente hay | encabalgamiento | sinalefa | estribillo | redondilla :: Run on.
+!n Un verso de 12 sílabas termina en palabra esdrújula. ¿Cuántas sílabas métricas cuenta? | 11 | sílabas | 0 :: 12 − 1 = 11
+@ap AP Spanish Literature and Culture > La Generación del 98 y el Modernismo | Beauty, America and a Spain in doubt.
+#
+^ I can analyze Martí and Darío.
+- **José Martí**, ***Nuestra América*** (1891): ensayo: unidad, conocer lo propio, no copiar a Europa; el peligro del *vecino formidable*; *no hay odio de razas*; metáforas del **árbol** y el *gigante de siete leguas*.
+- **Rubén Darío**, ***A Roosevelt*** (1904): apóstrofe a Theodore Roosevelt: EE. UU. poderoso y cazador frente a la América *que aún reza a Jesucristo y aún habla en español*; *¡Y, pues contáis con todo, falta una cosa: Dios!*
+- **Modernismo**: musicalidad, símbolos.
+- Both answer the same fear, North American power, after 1848 and before or after 1898. Martí persuades with ideas about good government; Darío with sound, history and pride. That makes them an easy pair for an essay on imperialism.
+> *Falta una cosa: Dios* => a EE. UU. le falta **espíritu**
+~ el modernismo = movimiento que renueva la lengua con belleza y música
+~ el imperialismo = dominio de un país sobre otros
+? Martí pide que los gobiernos de América | nazcan del propio país | copien a París | tengan reyes | olviden a los indios :: Conocer.
+? Darío llama a Roosevelt | cazador | poeta | hermano | pastor :: Poder.
+! Martí murió luchando por la independencia de | Cuba | Chile | México | España :: 1895.
+! *Los Estados Unidos son potentes y grandes* expresa | reconocimiento y advertencia | burla sin respeto | amor | indiferencia :: Doble.
+! El tema común es | la identidad de América Latina | el carpe diem | la picaresca | la vejez :: Nosotros.
+#
+^ I can analyze Machado and the Generation of 98.
+- **1898**: España pierde Cuba, Puerto Rico y Filipinas → crisis. **Generación del 98**: Unamuno, Machado, Azorín, Baroja: el alma de España, Castilla, estilo sencillo.
+- **Antonio Machado**, ***He andado muchos caminos*** (*Soledades*, 1903): soberbios y melancólicos frente a **buenas gentes** que *viven, laboran, pasan y sueñan* y un día *descansan bajo la tierra*.
+- **Camino** = vida; muerte que iguala.
+- The poem has short lines and assonance like a ballad, so its form suits its praise of humble people. The verbs of the last stanzas are plain and equal, and death comes without fear. Compare with the pessimism of Quevedo.
+> Los *pedantones al paño* representan a => gente **orgullosa** y falsa
+~ el Desastre del 98 = derrota ante EE. UU. y pérdida de las últimas colonias
+~ el camino = símbolo de la vida
+? En 1898 España perdió la guerra contra | Estados Unidos | Francia | México | Inglaterra :: Desastre.
+? Machado admira a | la gente sencilla y trabajadora | los ricos | los pedantes | los reyes :: Buenas gentes.
+! La actitud de las buenas gentes ante la muerte es de | aceptación | terror | furia | burla :: Un día como tantos.
+! Los escritores del 98 se preocupan por | el futuro y el ser de España | la moda | el espacio | el cine :: Identidad.
+! *Caminos* y *veredas* son | símbolos de experiencias | calles de Madrid | nombres de personas | barcos :: Vida.
+#
+^ I can analyze *San Manuel Bueno, mártir*.
+- **Miguel de Unamuno**, 1931: **nivola**. **Ángela Carballino** escribe la memoria de **don Manuel**, cura de Valverde de Lucerna que **no cree en la vida eterna** y lo oculta para que el pueblo sea feliz. **Lázaro**, su hermano, aprende el secreto.
+- **Símbolos**: **lago** (duda, pueblo hundido), **montaña** (fe), **nieve**; **Blasillo** repite *¡Dios mío, por qué me has abandonado!*
+- *La verdad… es acaso algo terrible*.
+- Is he a saint or a liar? Unamuno leaves it open, and even Ángela is unsure what she knows. Names speak: Manuel means *God with us*, Lázaro is raised to a new life, Ángela is a messenger. Use them in your analysis.
+> En el credo, don Manuel calla al llegar a => *creo en **la resurrección de la carne y la vida perdurable***
+~ la intrahistoria = la vida callada de la gente común
+~ el mártir = quien sufre o muere por una causa
+? ¿Quién narra la novela? | Ángela | Lázaro | don Manuel | Blasillo :: Memoria.
+? El secreto del cura es que | no puede creer en la vida después de la muerte | es rico | mató a alguien | ama a Ángela :: Duda.
+! El lago simboliza sobre todo | la duda y lo oculto | la riqueza | la guerra | la ciudad :: Fondo.
+! Don Manuel oculta su duda para | dar paz a su pueblo | ganar dinero | ser obispo | huir :: Consuelo.
+! El nombre *Lázaro* recuerda | la resurrección bíblica | a un rey | a un poeta | un río :: Símbolo.
+@ap AP Spanish Literature and Culture > Teatro y poesía del siglo XX | Closed houses, strong voices and a man turned dog.
+#
+^ I can analyze Lorca.
+- ***La casa de Bernarda Alba*** (1936): ocho años de **luto**; cinco hijas; **Adela** (vestido verde, rebeldía) ama a **Pepe el Romano**, novio de Angustias; se suicida; Bernarda: ***¡Silencio!*** *Ha muerto virgen*. **Símbolos**: bastón = poder, blanco/negro, calor, caballo, agua. **La Poncia, María Josefa**.
+- ***Prendimiento de Antoñito el Camborio*** (*Romancero gitano*): el gitano orgulloso, preso por la Guardia Civil; pierde su honor.
+- Libertad contra autoridad.
+- The play begins and ends with the word *silencio*, so its shape is a circle with no way out. The house, white at first and bluish later, works like a prison. Lorca himself was killed in 1936, two months after finishing it.
+> Adela rompe el bastón => rompe la **autoridad** de su madre
+~ el luto = señales de dolor por una muerte
+~ el qué dirán = miedo a la opinión de los demás
+? ¿Quién aparece como personaje invisible? | Pepe el Romano | La Poncia | Adela | María Josefa :: Fuera de escena.
+? El color verde de Adela sugiere | rebeldía y vida | luto | dinero | frío :: Contraste.
+! A Bernarda le importa más que nada | la reputación | el amor | la libertad | el arte :: Qué dirán.
+! Antoñito es detenido por | la Guardia Civil | su primo | un torero | el rey :: Tricornio.
+! María Josefa, la abuela loca, dice | verdades que otros callan | chistes solo | nada | mentiras de Pepe :: Libertad.
+#
+^ I can analyze Neruda and Guillén.
+- **Pablo Neruda** (Chile), ***Walking around*** (*Residencia en la tierra*): *Sucede que me canso de ser hombre*; ciudad gris, objetos rotos: **surrealismo**, alienación.
+- **Nicolás Guillén** (Cuba), ***Balada de los dos abuelos***: abuelo **negro** (selva, látigo, barco de esclavos) y **blanco** (armadura, oro); los dos *del mismo tamaño*: gritan, sueñan, lloran, **cantan**: **mestizaje**.
+- Ritmo de tambor, repetición.
+- In Neruda strange images (*pájaros de color de azufre*, underwear that cries slow dirty tears) make us feel disgust rather than explain it. In Guillén opposites join in the last verbs. One poem separates man from the world, the other unites a divided self.
+> *Yo los junto* => el nieto **une** sus dos herencias
+~ la enajenación = sentirse extraño en el mundo
+~ el surrealismo = arte de sueños e imágenes ilógicas
+? El hablante de *Walking around* está cansado de | ser hombre en la ciudad moderna | viajar en barco | sus abuelos | cantar :: Alienación.
+? Los dos abuelos representan | África y Europa | Chile y Cuba | el norte y el sur de España | dos reyes :: Mestizo.
+! La poesía de Guillén usa el ritmo de | la música afrocubana | el vals | el soneto solo | la misa :: Son.
+! El final de la *Balada* muestra | igualdad y unión | venganza | silencio | una muerte :: Cantan.
+! Las imágenes de Neruda son sobre todo | oníricas y desagradables | alegres | clásicas | infantiles :: Sueño.
+#
+^ I can analyze Storni, Burgos and Morejón.
+- **Alfonsina Storni** (Argentina), ***Tú me quieres blanca***: el hombre exige **pureza** que él no tiene; blanco (*alba, nácar, azucena*) frente a rojo y negro (*frutos, vino, Baco*); mandatos: *huye hacia los bosques*.
+- **Julia de Burgos** (Puerto Rico), ***A Julia de Burgos***: el **yo** libre contra la Julia social: *tú eres la fría muñeca de mentira social*. **Desdoblamiento**.
+- **Nancy Morejón** (Cuba), ***Mujer negra***: historia: barco, esclavitud, rebeldía, **Revolución**; *yo* → **nosotros**.
+- Study them as three steps: Storni accuses the man, Burgos frees the inner self, Morejón joins the struggle of a people. Sor Juana is their ancestor. This is one of the richest themes for the comparison essays.
+> *Me quieres alba, me quieres de espumas* => crítica de la **doble moral**
+~ el desdoblamiento = división del yo en dos
+~ la voz poética = quien habla en el poema
+? El color blanco en el poema de Storni representa | la pureza exigida | la paz | la nieve real | la vejez :: Doble norma.
+? En Burgos, la segunda Julia es | la imagen social | su hermana | una amiga | su madre :: Yo doble.
+! En *Mujer negra* el hablante pasa de *yo* a | nosotros | tú | ellos | nadie :: Colectivo.
+! Storni le dice al hombre que primero | se limpie él mismo | se case | cante | viaje a Cuba :: Condición.
+! Los tres poemas comparten el tema de | la identidad de la mujer | el mar | la guerra civil | el tiempo :: Género.
+#
+^ I can analyze *El hombre que se convirtió en perro*.
+- **Osvaldo Dragún** (Argentina, 1957), *Historias para ser contadas*. Un obrero sin trabajo acepta el puesto del **perro del sereno**; vive en la casilla, ladra, anda a cuatro patas; su esposa espera un hijo y teme que sea perro.
+- **Teatro del absurdo y épico** (Brecht): actores cambian de papel, hablan al público, pocos objetos.
+- **Deshumanización** por el sistema económico.
+- The comic tone makes the message sharper: he takes one small step at a time until he cannot go back. Compare it with *Walking around*, where modern life also empties people, and note that direct speech to the audience stops us from only feeling pity.
+> *Bajé la cabeza y… ¡guau!* => el trabajo le quita su **dignidad**
+~ la deshumanización = pérdida de lo humano
+~ el teatro del absurdo = teatro de situaciones ilógicas que critican la vida
+? ¿Por qué acepta el trabajo? | por necesidad económica | por amor a los perros | por una broma | por castigo :: Desempleo.
+? Los actores hablan al público para | hacerlo pensar | dormirlo | vender | ahorrar :: Distancia.
+! La esposa teme que el niño | sea un perro | sea rico | se vaya | no hable español :: Consecuencia.
+! La obra critica | la explotación laboral | la religión | la escuela | el campo :: Sistema.
+! La transformación es una | metáfora de la pérdida de dignidad | enfermedad real | leyenda maya | broma del rey :: Símbolo.
+@ap AP Spanish Literature and Culture > El Boom latinoamericano | Dreams, doubles, ghosts and a flood of invention.
+#
+^ I can analyze Borges.
+- **Jorge Luis Borges** (Argentina). ***El Sur*** (1953): **Juan Dahlmann**, bibliotecario, se hiere con una ventana, casi muere; viaja al Sur; un duelo a cuchillo: ¿**sueño** en el hospital o realidad? Dos linajes: alemán y criollo.
+- ***Borges y yo***: el hombre privado y el escritor famoso: *No sé cuál de los dos escribe esta página*.
+- Tiempo, doble, laberinto.
+- Collect the hints for the dream reading: the clinic manager look-alike in the store, *Las mil y una noches*, the timeless gaucho, the cat *in eternity*. Say *puede ser* since the story supports both, and the doubt is its meaning.
+> Dahlmann elige morir peleando a cielo abierto => muerte **romántica**, soñada o real
+~ el doble = otro yo
+~ la ambigüedad = posibilidad de varios sentidos
+? El libro que lleva Dahlmann es | *Las mil y una noches* | *Don Quijote* | la Biblia | *Martín Fierro* :: Weil.
+? El gaucho viejo le da | una daga | un caballo | un libro | dinero :: Sur.
+! *Borges y yo* trata sobre | la identidad dividida | un viaje al mar | la política | una boda :: Doble.
+! El Sur representa para Dahlmann | un pasado heroico | la ciencia | Europa | la escuela :: Criollo.
+! Los indicios extraños del cuento permiten pensar que el viaje es | un sueño | una película | una carta | una broma :: Hospital.
+#
+^ I can analyze Cortázar.
+- **Julio Cortázar** (Argentina). ***La noche boca arriba*** (1956): un motociclista herido en el hospital sueña que es un **moteca** perseguido en la **guerra florida**; al final, el **moteca** es real y la moto, el sueño.
+- **Paralelismos**: boca arriba en la camilla / en la piedra; cuchillo del cirujano / del sacerdote; olor.
+- **Lo fantástico**: la duda entra en lo cotidiano.
+- Make a two-column list of matching details from each world. The reversal in the last lines makes you reread everything: the *insecto de metal* that buzzed between his legs was the motorcycle seen by an ancient dreamer. Link it to Borges through dream and time.
+> El *enorme insecto de metal* es => la **moto** vista desde el otro mundo
+~ la guerra florida = guerra azteca para conseguir prisioneros
+~ lo fantástico = lo imposible que entra en un mundo normal
+? El protagonista de la selva huye de | los aztecas | los españoles | médicos | animales :: Sacrificio.
+? ¿Qué sentido anuncia primero el peligro en el sueño? | el olfato | el gusto | la vista | el tacto :: Olor.
+! Al final descubrimos que lo soñado era | la vida moderna | la selva | el sacrificio | el amuleto :: Inversión.
+! La postura *boca arriba* une | el hospital y el altar | la moto y el mar | dos hermanos | el día y la noche solo :: Paralelo.
+! El tema del tiempo en el cuento es | circular, dos épocas unidas | lineal | sin importancia | histórico y exacto :: Simultáneo.
+#
+^ I can analyze Rulfo and Fuentes.
+- **Juan Rulfo**, ***No oyes ladrar los perros*** (1953): un padre lleva a cuestas a su hijo **Ignacio**, herido y bandido, a **Tonaya**; habla de *usted* cuando se enoja; al llegar oye los perros: *no me ayudaste ni siquiera con esta esperanza*. Campo pobre tras la Revolución.
+- **Carlos Fuentes**, ***Chac Mool*** (1954): **Filiberto** compra la estatua del dios maya de la **lluvia**; esta cobra vida y lo domina; un amigo lee su **diario**.
+- Pasado indígena vivo.
+- In Rulfo two bodies make one shadow under the moon, an image of a bond that anger can't cut. In Fuentes the slave becomes master, and the end, a yellow Indian with cheap make-up, shows an old god spoiled by modern life.
+> ¿Por qué lleva el padre a su hijo? => Por la **memoria de la madre**
+~ a cuestas = sobre los hombros
+~ el realismo mágico = lo extraordinario contado como normal
+? ¿Qué oye el padre al final? | los perros | la lluvia | música | un disparo :: Tonaya.
+? Chac Mool está asociado con | el agua y la lluvia | el fuego | la guerra moderna | el viento seco :: Dios.
+! El cambio de *tú* a *usted* en Rulfo expresa | distancia y enojo | cariño | miedo | burla :: Tono.
+! La muerte de Filiberto ocurre en | Acapulco, ahogado | la capital, de un tiro | la selva | un hospital :: Mar.
+! *Chac Mool* sugiere que el pasado indígena | sigue presente | desapareció | era falso | es europeo :: Vivo.
+#
+^ I can analyze García Márquez.
+- **Gabriel García Márquez** (Colombia), Nobel 1982. ***El ahogado más hermoso del mundo***: **Esteban**, enorme y bello, **transforma** a un pueblo seco: se unen, sueñan flores y casas grandes. ***La siesta del martes***: la madre de **Carlos Centeno**, supuesto ladrón muerto, pide con **dignidad** la llave del cementerio al cura.
+- **Realismo mágico** en el primero; realismo en el segundo.
+- Tono de leyenda; **hipérbole**.
+- The drowned man does nothing, yet his size makes people see how small their lives are: a work about imagination and community. The mother says her son was *un hombre muy bueno*, which overturns the town's judgment and asks who is really poor in spirit.
+> El pueblo decide pintar las casas de colores => la belleza trae **cambio y esperanza**
+~ la hipérbole = exageración
+~ la dignidad = respeto por uno mismo
+? El nombre que dan al ahogado es | Esteban | Lautaro | Carlos | Ignacio :: Mujeres.
+? La madre de *La siesta del martes* quiere | visitar la tumba de su hijo | vengarse | vender flores | comprar casa :: Llave.
+! La hora de la siesta en el cuento crea un ambiente de | calor y silencio | fiesta | frío | guerra :: Tensión.
+! La actitud de la madre ante el cura es | firme y serena | avergonzada | violenta | alegre :: Dignidad.
+! El ahogado cambia al pueblo pues | les hace imaginar una vida mejor | les da oro | habla | los castiga :: Imaginación.
+#
+^ I can analyze Allende.
+- **Isabel Allende** (Chile), ***Dos palabras*** (*Cuentos de Eva Luna*, 1989): **Belisa Crepusculario** se da su nombre, aprende a leer y **vende palabras**. El **Coronel** quiere ser presidente; ella le escribe un discurso y le regala **dos palabras secretas** que lo hechizan. **El Mulato**.
+- **Poder de la palabra**; mujer que decide su vida.
+- Guerra y miedo frente a amor.
+- Words change everyone here: they free Belisa from hunger, win crowds for the Colonel and in the end make him gentle. We never learn the two words, and that open space keeps the magic. She reverses Ildara's story in *Las medias rojas*.
+> El Coronel no quiere ser temido sino => **amado** y elegido por voto
+~ el hechizo = efecto mágico
+~ el poder de la palabra = capacidad del lenguaje para cambiar la vida
+? ¿Qué vende Belisa? | palabras | flores | caballos | libros viejos :: Oficio.
+? Belisa sale de la pobreza gracias a | aprender a leer | un matrimonio | un robo | la guerra :: Diccionario.
+! El Coronel cambia a causa de | las dos palabras | una herida | un viaje | el Mulato solo :: Embrujo.
+! El cuento presenta a una mujer | independiente y creadora | pasiva | vencida | noble :: Autonomía.
+! Las dos palabras secretas | no se revelan al lector | son *te amo* según el texto | aparecen al inicio | las dice el Mulato :: Abierto.
+@ap AP Spanish Literature and Culture > Escritores contemporáneos | Borders, pride, dreams and the exam itself.
+#
+^ I can analyze *…y no se lo tragó la tierra*.
+- **Tomás Rivera** (Texas, 1971), literatura **chicana**. Un niño de familia de **trabajadores migrantes**; padres y hermano enfermos por el **sol**; maldice a **Dios** y la tierra **no se lo traga**. ***La noche buena***: doña María, con miedo, sale a comprar juguetes, se pierde y la acusan de robar.
+- **Fragmentos, voces anónimas**, habla popular.
+- Explotación, fe, identidad.
+- The boy's curse is a moment of freedom: he loses fear and gains a sense of himself. The unnamed characters stand for a whole people. Compare the mother's faith with his doubt, and both with the troubled priest of Unamuno.
+> Después de maldecir, el niño siente => **paz** y fuerza, no castigo
+~ chicano = persona de origen mexicano en EE. UU.
+~ el trabajador migrante = quien viaja para trabajar en las cosechas
+? El niño se enoja con Dios a causa de | el sufrimiento de su familia | una mala nota | un juguete | la escuela :: Injusticia.
+? En *La noche buena* doña María sufre | un ataque de ansiedad | hambre | una caída | un robo :: Miedo.
+! La técnica de Rivera usa | episodios y voces fragmentadas | sonetos | tres jornadas | cartas al rey :: Forma.
+! El hecho de que la tierra no lo trague significa que | pierde el miedo y se libera | Dios no existe para todos | muere | es rico :: Cambio.
+! La obra denuncia | la explotación de los migrantes | la conquista | la dictadura argentina | la emigración gallega :: Campo.
+#
+^ I can analyze *Mi caballo mago*.
+- **Sabine Ulibarrí** (Nuevo México, 1964). Un joven de **15 años** sueña con el **caballo blanco**, leyenda libre; lo captura; el caballo **escapa**: el chico llora de alegría por su libertad. Orgullo del padre: *Esos son hombres*.
+- **Rito de paso**: de niño a hombre. **Prosa poética**: metáforas, frases cortas, contrastes.
+- **Símbolo**: ideal, libertad.
+- He becomes a man not when he ties the horse but when he accepts that beauty can't be owned. Mark the changes in his feelings: desire, triumph, worry, loss, joy. The white horse is like the drowned man, a perfect being who changes those who see him.
+> *Lloraba de alegría* al perder al caballo => entiende el valor de la **libertad**
+~ el rito de paso = experiencia que marca la entrada a la madurez
+~ la prosa poética = prosa con recursos de la poesía
+? El caballo simboliza | la libertad y lo ideal | la guerra | el dinero | la muerte :: Mago.
+? ¿Quién muestra orgullo por el joven? | su padre | su maestro | un rival | el cura :: Hombre.
+! El narrador tiene | quince años | treinta años | siete años | ochenta años :: Edad.
+! Al final el caballo | escapa | muere | es vendido | gana una carrera :: Libre.
+! *Blancura* y repeticiones en el cuento son rasgos de | la prosa poética | el teatro | la crónica | la picaresca :: Estilo.
+#
+^ I can analyze *Como la vida misma*.
+- **Rosa Montero** (España, 1982). Atasco de tráfico en una mañana de Madrid; segunda y primera persona mezcladas, insultos, prisa; busca **aparcamiento**; al fin quiere dar las gracias a alguien, pero el otro huye **asustado**.
+- **Sátira** de la vida urbana: agresividad, soledad, **enajenación**. **Lenguaje coloquial**, frases cortas.
+- *Tú* incluye al lector.
+- The second person pulls you into the car, so you laugh and then recognize yourself. The irony of the end is that kindness has become suspicious. It joins Neruda and Dragún in a group on man in the modern world.
+> El otro conductor huye del agradecimiento => nadie **confía** en nadie
+~ el atasco = embotellamiento de tráfico
+~ la sátira = crítica con humor
+? La historia ocurre en | un coche en la ciudad | un barco | la selva | una iglesia :: Tráfico.
+? El uso de *tú* sirve para | implicar al lector | hablar con Dios | describir un río | rimar :: Segunda persona.
+! El tono del texto es | irónico | solemne | religioso | infantil :: Humor.
+! El tema principal es | la incomunicación en la vida moderna | el amor eterno | la conquista | la vejez :: Soledad.
+! Un texto con tema parecido es | *Walking around* | *Romance de Alhama* | *Mi caballo mago* | Soneto XXIII :: Ciudad.
+#
+^ I can write the exam essays.
+- **Examen**: 65 preguntas (80 min, 50%) y **4 respuestas escritas** (100 min, 50%): 1) explicación de texto; 2) texto y arte; 3) análisis de un texto; 4) comparación de textos.
+- **Ensayo**: **tesis**, evidencia con **citas**, recursos literarios **y su efecto**, contexto, conclusión. En español.
+- **Seis temas**: sociedades en contacto, género, tiempo y espacio, relaciones, dualidad del ser, creación literaria.
+- Do not tell the plot. A good sentence names the device, quotes it and explains it: *La gradación «en tierra, en humo…» lleva al lector hacia la nada*. Make a card for each required work with theme, period, devices and one quotation. Check the current format online.
+> Tesis débil: *El poema tiene metáforas.* => Mejor: *Mediante metáforas del invierno, el poeta **urge** a gozar la juventud*
+~ la cita = palabras exactas del texto
+~ el recurso literario = técnica con un efecto
+? ¿Qué falta en *Hay una anáfora en el verso 1*? | explicar su efecto | contar versos | una fecha | el título :: Análisis.
+? En la comparación de texto y arte hay que | relacionar el tema de ambos | dibujar | elegir uno | contar la vida del pintor :: Conectar.
+! *La dualidad del ser* se ve muy bien en | *Borges y yo* | *Las medias rojas* | la carta de Cortés | la *Balada* de un rey :: Doble.
+! El mejor orden para un ensayo comparativo es | por temas, con los dos textos en cada párrafo | un resumen de cada uno | por fechas | al azar :: Integrar.
+! El tema *las sociedades en contacto* conviene a | *Visión de los vencidos* | *Como la vida misma* | Rima LIII | *Mi caballo mago* solo :: Conquista.

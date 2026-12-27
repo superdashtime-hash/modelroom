@@ -1,0 +1,639 @@
+@g11 Kinematics | Describe any motion with four equations.
+#
+^ I can use displacement and velocity.
+. Read the line as position over time: its slope is velocity. | {"params":{"kind":0,"a":2,"h":0,"k":0}}
+- **Scalar** (distance, speed) vs. **vector** (displacement, velocity). v_{avg} = Δx/Δt. **Instantaneous**: slope of tangent on x–t.
+- Slope up = +, flat = rest, curve = accelerating.
+- **Relative velocity**: v_{AC} = v_{AB} + v_{BC}. Vectors: components, tip-to-tail.
+- Units: m/s; km/h ÷ 3.6.
+> 3 km E, 4 km N in 1 h => distance 7; displacement **5 km**; v = 5 km/h at 53° N of E
+~ vector = a quantity with size and direction
+~ displacement = change in position
+?n A runner goes +100 m then −40 m in 20 s. What is the average velocity in m/s? | 3 | m/s | 0 :: (100 − 40) ÷ 20 = 3
+? A horizontal line on a position–time graph means | at rest | constant speed | speeding up | slowing :: Slope 0.
+!n Convert 90 km/h to m/s. | 25 | m/s | 0 :: 90 ÷ 3.6 = 25
+!n A boat heads north at 8 m/s across a river flowing east at 6 m/s. What is its speed over ground? | 10 | m/s | 0 :: (64 + 36) ÷ 10 = 10
+!n You walk 2 m/s toward the back of a train moving 15 m/s. What is your velocity over the ground? | 13 | m/s | 0 :: 15 − 2 = 13
+#
+^ I can use acceleration.
+. Now read this as velocity over time: slope is acceleration, area is displacement. | {"params":{"kind":0,"a":1,"h":0,"k":2}}
+- **a = Δv/Δt** (m/s²). **v–t graph**: slope = a; **area = Δx**. a–t: area = Δv.
+- **Free fall**: a = −g = **−9.8 m/s²** (≈10), all masses. At the top v = 0 but a = −9.8.
+- Slowing: a opposite to v.
+> 20 m/s to rest in 4 s => **−5 m/s²**
+~ acceleration = the rate of change of velocity
+~ free fall = motion under gravity alone
+?n A car goes from 5 to 25 m/s in 8 s. What is its acceleration? | 2.5 | m/s² | 0 :: (25 − 5) ÷ 8 = 2.5
+? At the top of a toss, a ball's acceleration is | 9.8 m/s² down | 0 | 9.8 up | changing :: v = 0 only.
+!n A v–t graph rises from 0 to 12 m/s in 6 s. What is the displacement? | 36 | m | 0 :: 0.5 × 6 × 12 = 36
+! v is negative and a is negative. The object is | speeding up in the negative direction | slowing | at rest | turning :: Same sign.
+!n With g = 10, how fast is a dropped stone after 3 s? | 30 | m/s | 0 :: 10 × 3 = 30
+#
+^ I can use the equations of motion.
+. A position curve under steady acceleration is a parabola. | {"params":{"kind":1,"a":1,"h":0,"k":0}}
+- **v = v₀ + at; Δx = v₀t + ½at²; v² = v₀² + 2aΔx; Δx = ½(v₀ + v)t**. Only for **constant a**.
+- List knowns; choose the equation lacking the unwanted one.
+- Choose + direction; keep signs.
+- Stopping distance ∝ **v²**.
+> v₀ = 0, a = 3, t = 4 => Δx = **24 m**, v = 12
+~ kinematics = describing motion without its causes
+?n A car at 10 m/s speeds up at 2 m/s² for 5 s. How far does it go? | 75 | m | 0 :: 10 × 5 + 0.5 × 2 × 25 = 75
+?n A plane from rest needs 60 m/s and has 3 m/s². How long is the runway? | 600 | m | 0 :: 60 × 60 ÷ (2 × 3) = 600
+!n With g = 10, how long does a drop of 45 m take? | 3 | s | 0 :: 2 × 45 ÷ 10 ÷ 3 = 3
+!n A ball is thrown up at 20 m/s (g = 10). How high does it rise? | 20 | m | 0 :: 20 × 20 ÷ 20 = 20
+! Doubling speed makes braking distance | 4 times | 2 times | the same | 8 times :: v².
+#
+^ I can solve projectile problems.
+. A thrown ball follows this shape. | {"params":{"kind":1,"a":-1,"h":0,"k":6}}
+- x and y are **independent**: v_x constant; a_y = −g. v_x = v cos θ; v_y = v sin θ.
+- **Horizontal launch**: t from height: t = √(2h/g); range = v_{x}t.
+- Level ground: time = 2v_y/g; max range at **45°**; 30° and 60° equal range.
+- At top v_y = 0, v_x not.
+> 15 m/s off a 20 m cliff (g = 10) => t = 2 s; **30 m**
+~ projectile = an object moving under gravity only
+~ range = horizontal distance traveled
+? A bullet fired level and one dropped at the same height land | together | fired first | dropped first | never :: Same y.
+?n A ball rolls off a 5 m ledge at 4 m/s (g = 10). How far out does it land? | 4 | m | 0 :: 4 × 1 = 4
+!n A ball leaves at v_x = 12 and v_y = 15 m/s (g = 10) over level ground. What is its range? | 36 | m | 0 :: 12 × 2 × 15 ÷ 10 = 36
+!n Launch at 40 m/s and 30° (sin 30° = 0.5). What is v_y? | 20 | m/s | 0 :: 40 × 0.5 = 20
+! At the top of its path a projectile's velocity is | horizontal | zero | vertical | downward :: v_x stays.
+@g11 Newton's laws | Force is the reason motion changes.
+#
+^ I can use inertia and free-body diagrams.
+- **1st law**: no net force → constant velocity. **Inertia** ∝ mass. **Inertial frame**.
+- **Free-body diagram**: weight mg, normal N, tension T, friction f, applied, drag. Only forces **on** the object.
+- **Equilibrium**: ΣF_x = 0, ΣF_y = 0.
+- Mass (kg) ≠ weight (N).
+> Lamp 20 N on two equal cables at 30° above level => 2T sin 30° = 20: T = **20 N**
+~ inertia = resistance to change in motion
+~ free-body diagram = a sketch of all forces on one object
+? A car at a steady 60 mph on a straight road has net force | zero | forward | backward | down :: Balanced.
+?n What is the weight of 5 kg? (g = 9.8) | 49 | N | 0 :: 5 × 9.8 = 49
+! Your body moves *forward* when a bus brakes because of | inertia | a forward force | gravity | friction pushing you :: Keeps going.
+!n A 10 kg box hangs still. What is the tension with g = 10? | 100 | N | 0 :: 10 × 10 = 100
+! Which does NOT belong on a book's free-body diagram? | The force of the book on the table | Weight | Normal force | Friction :: Acts on table.
+#
+^ I can use F = ma.
+- **ΣF = ma**, vector, each axis. 1 N = 1 kg·m/s².
+- **Elevator**: N = m(g + a) going up faster. Free fall: N = 0.
+- **Connected objects**: whole system first: a = F/(total m). **Atwood**: a = (m₂ − m₁)g/(m₁ + m₂).
+- Steps: draw, axes, ΣF, solve.
+> 60 kg in lift, a = 2 up, g = 10 => N = **720 N**
+~ net force = the vector sum of all forces
+~ apparent weight = the normal force you feel
+?n A net force of 24 N acts on 6 kg. What is the acceleration? | 4 | m/s² | 0 :: 24 ÷ 6 = 4
+?n A 3 kg and a 5 kg cart are pulled by 16 N with no friction. What is their acceleration? | 2 | m/s² | 0 :: 16 ÷ (3 + 5) = 2
+!n In that pair, the 16 N pulls the 5 kg cart, which tows the 3 kg cart. What is the tension between them? | 6 | N | 0 :: 3 × 2 = 6
+!n Atwood masses are 6 and 4 kg with g = 10. What is the acceleration? | 2 | m/s² | 0 :: (6 − 4) × 10 ÷ 10 = 2
+!n A 1,000 kg car stops from 20 m/s in 5 s. How large is the braking force? | 4000 | N | 0 :: 1000 × 20 ÷ 5 = 4000
+#
+^ I can use action and reaction.
+- **3rd law**: F_{AB} = −F_{BA}: same size, opposite, **different objects**; never cancel.
+- Weight's partner: you pull **Earth** up. Normal's partner: you push the floor.
+- Truck hits fly: equal forces, different accelerations.
+- Rockets push gas back.
+> Horse pulls cart, cart pulls horse. Why move? => Ground pushes **horse** harder than cart holds back
+~ action–reaction pair = two equal, opposite forces on two objects
+? The partner of Earth's pull on a book is | the book's pull on Earth | the table's push | friction | the book's weight :: Same type.
+? A bug hits a windshield. The force on the bug is | equal to the force on the car | larger | smaller | zero :: Third law.
+!n A 50 kg skater and a 75 kg skater push apart. The lighter accelerates at 3 m/s². What is the other's acceleration? | 2 | m/s² | 0 :: 50 × 3 ÷ 75 = 2
+! A rocket works in space because | gas is pushed back and pushes it forward | it pushes on air | gravity helps | it is light :: Pair.
+! Action and reaction do not cancel since they | act on different objects | differ in size | act at different times | are friction :: Two bodies.
+#
+^ I can use friction and inclines.
+- **f_k = μ_{k}N; f_s ≤ μ_{s}N**; μ_s > μ_k. Opposes sliding.
+- **Incline**: along: **mg sin θ**; into: **mg cos θ** = N. Slides if tan θ > μ_s. a = g(sin θ − μ_k cos θ).
+- **Drag** grows with speed → **terminal velocity**.
+- **Centripetal**: ΣF = mv²/r toward center.
+> 10 kg, 30°, smooth, g = 10 => a = **5 m/s²**
+~ coefficient of friction = a number for how strongly surfaces grip
+~ terminal velocity = steady speed when drag equals weight
+?n A 20 kg crate has μₖ = 0.3, g = 10. What is the friction force? | 60 | N | 0 :: 0.3 × 20 × 10 = 60
+?n That crate is pushed with 100 N. What is its acceleration? | 2 | m/s² | 0 :: (100 − 60) ÷ 20 = 2
+!n A 2 kg ball goes at 3 m/s in a circle of radius 1.5 m. What is the net force on it? | 12 | N | 0 :: 2 × 9 ÷ 1.5 = 12
+! As an incline gets steeper, the normal force | shrinks | grows | stays | is zero at once :: cos θ.
+! At terminal velocity | acceleration is 0 | speed is 0 | weight is 0 | drag is 0 :: Balanced.
+@g11 Work, energy and power | Keep the books on energy.
+#
+^ I can calculate work.
+- **W = Fd cos θ** (J). Perpendicular → 0. Friction: negative. Area under F–x.
+- **Work–energy theorem**: W_{net} = ΔKE.
+- **Spring**: F = −kx; W = ½kx².
+- Carrying a bag level: no work by the lift force.
+> 50 N at 60° for 10 m => 50 × 10 × 0.5 = **250 J**
+~ work = force times distance along the force
+~ joule = one newton-meter
+?n A 40 N push moves a box 5 m. How much work is done? | 200 | J | 0 :: 40 × 5 = 200
+? The work done by the pull of a string on a ball in a circle is | 0 | positive | negative | mgh :: 90°.
+!n A 2 kg cart speeds from 3 to 5 m/s. What net work was done? | 16 | J | 0 :: 0.5 × 2 × (25 − 9) = 16
+!n A spring has k = 200 N/m. What force stretches it 0.15 m? | 30 | N | 0 :: 200 × 0.15 = 30
+!n Friction of 6 N acts over 4 m. What work does it do? | -24 | J | 0 :: 0 − 6 × 4 = -24
+#
+^ I can use kinetic and potential energy.
+- **KE = ½mv²**; **PE_g = mgh** (choose zero); **PE_s = ½kx²**.
+- Double v → **4 ×** KE.
+- **Conservative** forces (gravity, spring) store; friction does not.
+- F = −slope of PE graph.
+> 1,000 kg at 20 m/s => **200,000 J**
+~ kinetic energy = energy of motion
+~ potential energy = stored energy of position or shape
+?n What is the kinetic energy of 4 kg at 6 m/s? | 72 | J | 0 :: 0.5 × 4 × 36 = 72
+?n What is the potential energy of 3 kg at 8 m with g = 10? | 240 | J | 0 :: 3 × 10 × 8 = 240
+!n A spring with k = 400 N/m is squeezed 0.2 m. What energy is stored? | 8 | J | 0 :: 0.5 × 400 × 0.04 = 8
+! Speed triples. Kinetic energy becomes | 9 times | 3 times | 6 times | the same :: v².
+! Which force is not conservative? | Friction | Gravity | Spring | Electric :: Depends on path.
+#
+^ I can use conservation of energy.
+- **KE₁ + PE₁ + W_{other} = KE₂ + PE₂**. No friction → mechanical energy constant.
+- Drop: v = √(2gh): no mass, no path.
+- Friction: loss = fd → thermal.
+- **Bar charts** help.
+> Slide 5 m high, g = 10 => v = **10 m/s**
+~ mechanical energy = kinetic plus potential energy
+?n A coaster starts at rest 20 m up (g = 10, no friction). How fast is it at the bottom? | 20 | m/s | 0 :: 2 × 10 × 20 ÷ 20 = 20
+?n A 2 kg block slides from 3 m and reaches the floor with 45 J (g = 10). How much energy went to friction? | 15 | J | 0 :: 2 × 10 × 3 − 45 = 15
+!n A ball is thrown up with 50 J of kinetic energy; at some height it has 18 J. How much potential energy has it gained? | 32 | J | 0 :: 50 − 18 = 32
+! Two slides have the same height, one steep and one gentle, no friction. The bottom speeds are | equal | faster on steep | faster on gentle | zero :: h only.
+!n A 0.5 kg ball leaves a spring that stored 9 J. How fast does it go? | 6 | m/s | 0 :: 2 × 9 ÷ 0.5 ÷ 6 = 6
+#
+^ I can use power.
+- **P = W/t = Fv** (W = J/s). 1 hp = 746 W. **kWh** = 3.6 MJ energy.
+- **Efficiency** = useful out/in × 100%.
+- Climb: mgh/t.
+- Cost = kW × h × price.
+> 60 kg up 5 m in 6 s, g = 10 => **500 W**
+~ power = the rate of doing work
+~ efficiency = the useful share of energy
+?n 1,200 J of work takes 4 s. What is the power? | 300 | W | 0 :: 1200 ÷ 4 = 300
+?n A car moves at 25 m/s against 800 N of drag. What power is needed? | 20000 | W | 0 :: 800 × 25 = 20000
+!n A motor takes 500 J and does 350 J of useful work. What is its efficiency? | 70 | % | 0 :: 350 ÷ 500 × 100 = 70
+!n A 1.5 kW heater runs 4 h at $0.20 per kWh. What is the cost? | 1.2 | $ | 0 :: 1.5 × 4 × 0.2 = 1.2
+! A kilowatt-hour measures | energy | power | force | time :: kW × h.
+@g11 Momentum | What a moving mass carries, and how it is shared.
+#
+^ I can use impulse.
+- **p = mv** (kg·m/s), vector. **Impulse J = FΔt = Δp**. Area under F–t.
+- **Longer time → smaller force**: airbags, bending knees.
+- Bounce: Δp bigger than stopping (sign flips).
+- ΣF = Δp/Δt.
+> 0.15 kg ball, −40 → +50 m/s in 0.01 s => Δp = 13.5; F = **1,350 N**
+~ momentum = mass times velocity
+~ impulse = force times time; change in momentum
+?n What is the momentum of 70 kg at 6 m/s? | 420 | kg·m/s | 0 :: 70 × 6 = 420
+?n A 20 N force acts for 3 s on 5 kg at rest. What is the final speed? | 12 | m/s | 0 :: 20 × 3 ÷ 5 = 12
+! Airbags reduce injury by | lengthening the stopping time | reducing Δp | adding mass | raising force :: Same Δp.
+!n A 0.5 kg ball hits a wall at 8 m/s and returns at 6 m/s. How large is its change in momentum? | 7 | kg·m/s | 0 :: 0.5 × (8 + 6) = 7
+!n A 1,200 kg car goes from 15 m/s to 0 in 3 s. How large is the average force? | 6000 | N | 0 :: 1200 × 15 ÷ 3 = 6000
+#
+^ I can use conservation of momentum.
+- **Isolated system** (no net outside force): Σp before = Σp after. Follows from the 3rd law.
+- **Recoil/explosion**: start 0: m₁v₁ = −m₂v₂.
+- 2-D: x and y separately.
+- Choose the system well.
+> 60 kg skater throws 3 kg at 10 m/s => recoil **0.5 m/s**
+~ isolated system = one with no net outside force
+~ recoil = the backward motion after a push
+?n A 4 kg rifle fires a 0.01 kg bullet at 400 m/s. What is the recoil speed? | 1 | m/s | 0 :: 0.01 × 400 ÷ 4 = 1
+?n A 50 kg girl at 4 m/s jumps on a 30 kg sled at rest. What is their speed? | 2.5 | m/s | 0 :: 50 × 4 ÷ (50 + 30) = 2.5
+!n A 6 kg shell at rest splits into 2 kg at 9 m/s and 4 kg. How fast is the 4 kg piece? | 4.5 | m/s | 0 :: 2 × 9 ÷ 4 = 4.5
+! Momentum of a falling ball alone is not conserved because | gravity acts from outside | it is small | energy is lost | it is round :: Include Earth.
+!n Carts of 2 kg (+5 m/s) and 3 kg (−2 m/s) are a system. What is the total momentum? | 4 | kg·m/s | 0 :: 2 × 5 − 3 × 2 = 4
+#
+^ I can analyze collisions.
+- **Elastic**: p and KE kept. **Inelastic**: KE lost. **Perfectly inelastic**: stick; most KE lost.
+- Elastic, 1-D: **relative speed reverses**; equal masses swap velocities.
+- **Ballistic pendulum**: momentum for the hit, energy for the swing.
+- KE lost → heat, sound, bending.
+> 2 kg at 6 hits 1 kg at rest, stick => v = 4; KE 36 → 24: lost **12 J**
+~ elastic collision = one that keeps kinetic energy
+~ inelastic collision = one that loses kinetic energy
+? Equal billiard balls, head-on elastic: the moving ball | stops and the other goes on | bounces back | sticks | slows a little :: Swap.
+?n A 3 kg cart at 4 m/s sticks to a 1 kg cart at rest. What is their speed? | 3 | m/s | 0 :: 3 × 4 ÷ 4 = 3
+!n In that crash, how much kinetic energy is lost? | 6 | J | 0 :: 0.5 × 3 × 16 − 0.5 × 4 × 9 = 6
+! In every collision of an isolated system, what is conserved? | Momentum | Kinetic energy | Speed | Force :: Always.
+!n Pucks approach at 3 and 2 m/s in an elastic hit. What is their relative speed after? | 5 | m/s | 0 :: 3 + 2 = 5
+#
+^ I can use center of mass.
+- **x_{cm} = Σmx/Σm**. Moves as if all mass and outside force were there.
+- Inside forces cannot move it: exploding shell's cm keeps the parabola.
+- Stable if cm is **over the base**; low cm + wide base.
+- High jumper's cm may pass **under** the bar.
+> 2 kg at 0, 6 kg at 4 m => **3 m**
+~ center of mass = the average position of mass
+?n Masses of 1 kg at x = 2 and 3 kg at x = 6. Where is the center of mass? | 5 | m | 0 :: (1 × 2 + 3 × 6) ÷ 4 = 5
+? A box tips over when its center of mass | passes beyond its base | is low | is centered | is heavy :: Torque.
+! A person walks along a floating raft. The center of mass of both | stays put | follows the person | moves back | sinks :: No outside force.
+!n A 40 kg child sits 3 m from a seesaw's pivot. How far must a 60 kg child sit to balance it? | 2 | m | 0 :: 40 × 3 ÷ 60 = 2
+! A firework bursts in flight. Its center of mass | keeps its path | stops | rises | splits :: Inside forces.
+@g11 Rotation | The same laws, turning.
+#
+^ I can use torque.
+- **τ = rF sin θ** (N·m): force × lever arm. + counterclockwise.
+- **Rotational equilibrium**: Στ = 0. Choose pivot at an unknown force.
+- Long wrench, push at 90°, at the edge of a door.
+- Beam weight acts at its center.
+> 20 N at 0.3 m, 90° => **6 N·m**
+~ torque = the turning effect of a force
+~ lever arm = perpendicular distance from the axis to the force line
+?n A 50 N push at 90° acts 0.8 m from a hinge. What is the torque? | 40 | N·m | 0 :: 50 × 0.8 = 40
+? Pushing a door at its hinge gives torque | 0 | maximum | negative | 1 :: r = 0.
+!n A 300 N child sits 2 m left of a pivot. How far right must a 400 N child sit? | 1.5 | m | 0 :: 300 × 2 ÷ 400 = 1.5
+!n A uniform 6 m, 100 N beam is held level by a hinge at one end and a cable straight up at the other. What is the cable's tension? | 50 | N | 0 :: 100 × 3 ÷ 6 = 50
+! A force pointed straight at the axis makes | no torque | most torque | half | friction :: sin 0.
+#
+^ I can use angular motion.
+- **θ, ω, α** ↔ x, v, a. ω = ω₀ + αt; Δθ = ω₀t + ½αt²; ω² = ω₀² + 2αΔθ.
+- **v = rω; a_t = rα; a_c = rω²**. 1 rev = 2π rad. T = 2π/ω.
+- All points share ω; outer ones have larger v.
+- rpm × 2π/60 = rad/s.
+> From rest α = 2 for 5 s => ω = 10; θ = **25 rad**
+~ angular velocity = how fast an angle changes, in rad/s
+~ radian = the angle whose arc equals the radius
+?n A wheel of radius 0.4 m spins at 10 rad/s. How fast is its rim? | 4 | m/s | 0 :: 0.4 × 10 = 4
+? On a merry-go-round the outer horse, compared with the inner one, has | same ω, larger v | larger ω | same v | smaller v :: v = rω.
+!n A fan slows from 30 rad/s to 0 in 6 s. How large is its angular acceleration? | 5 | rad/s² | 0 :: 30 ÷ 6 = 5
+!n What angle in radians does that fan turn while stopping? | 90 | rad | 0 :: 0.5 × 30 × 6 = 90
+!n How many m/s² is the centripetal acceleration at r = 2 m and ω = 3 rad/s? | 18 | m/s² | 0 :: 2 × 3 × 3 = 18
+#
+^ I can use rotational inertia.
+- **I = Σmr²**: mass **and where** it is. Hoop MR², disk ½MR², solid sphere ⅖MR², rod (center) 1/12 ML².
+- **Στ = Iα**. **KE_{rot} = ½Iω²**.
+- **Rolling**: v = Rω; KE = ½mv² + ½Iω². Race downhill: sphere > disk > hoop, any mass.
+- Tightrope pole: large I.
+> Why does the hoop lose the race? => More energy goes into **spinning**
+~ rotational inertia = resistance to change in spin
+?n A 3 kg mass is 2 m from an axis. What is its rotational inertia? | 12 | kg·m² | 0 :: 3 × 2 × 2 = 12
+?n A 10 N·m torque acts on I = 2.5 kg·m². What is α? | 4 | rad/s² | 0 :: 10 ÷ 2.5 = 4
+! Two equal masses: moving them twice as far from the axis makes I | 4 times | 2 times | the same | half :: r².
+! First to the bottom of a ramp: | solid sphere | disk | hoop | tie :: Smallest I/mR².
+!n What is the spin energy of a disk with I = 0.5 at 6 rad/s? | 9 | J | 0 :: 0.5 × 0.5 × 36 = 9
+#
+^ I can use angular momentum.
+- **L = Iω**; point: L = mvr sin θ. **τΔt = ΔL**.
+- No outside torque → **L constant**: skater pulls arms in: I down, ω **up**; KE rises (muscles do work).
+- Planets faster near the sun (Kepler 2).
+- Gyroscopes keep direction; bike wheels, neutron stars.
+> I 4 → 1, ω 2 => **8 rad/s**
+~ angular momentum = rotational inertia times angular velocity
+?n A skater with I = 6 at 2 rad/s pulls in to I = 2. What is the new ω? | 6 | rad/s | 0 :: 6 × 2 ÷ 2 = 6
+? When arms go in, L | stays the same | doubles | halves | is zero :: No torque.
+! In that skater, kinetic energy | rises | falls | stays | vanishes :: ½Lω.
+!n A child of 30 kg runs at 4 m/s tangent to a 2 m radius ride. What is the child's angular momentum about the center? | 240 | kg·m²/s | 0 :: 30 × 4 × 2 = 240
+! A helicopter needs a tail rotor to | stop its body from spinning | lift | brake | steer only :: Conserve L.
+@g11 Oscillations and waves | Things that repeat, in place or in space.
+#
+^ I can explain simple harmonic motion.
+. Watch one mark on the rope: up and down, over and over. | {"params":{"amp":0.35,"freq":0.8},"layers":{"rope":true,"marks":true}}
+- **SHM**: restoring force ∝ −x. **Spring T = 2π√(m/k)**; **pendulum T = 2π√(L/g)** (small angle; mass does not matter). f = 1/T.
+- x = A cos(ωt). **Ends**: v = 0, max a; **middle**: max v, a = 0.
+- Energy ½kA². **Damping**; **resonance**.
+> 4× mass on a spring => T **doubles**
+~ period = the time for one full cycle
+~ resonance = large motion when pushed at the natural frequency
+? Making a pendulum 4 times as long makes its period | 2 times | 4 times | half | the same :: √L.
+?n A swing makes 15 cycles in 30 s. What is its frequency in Hz? | 0.5 | Hz | 0 :: 15 ÷ 30 = 0.5
+! At the middle of its path a mass on a spring has greatest | speed | acceleration | force | potential energy :: Balanced point.
+!n A spring with k = 100 N/m swings with amplitude 0.2 m. What is its total energy? | 2 | J | 0 :: 0.5 × 100 × 0.04 = 2
+! A pendulum's bob is replaced by one twice as heavy. T | stays the same | doubles | halves | is 1.4 times :: No m.
+#
+^ I can use wave speed.
+. Double the frequency and see how the wavelength relates on the same rope. | {"params":{"length":1,"freq":1},"layers":{"rope":true,"marks":true}}
+- **v = fλ**. The **medium** sets v; the **source** sets f. **Transverse** vs. **longitudinal**.
+- **String**: v = √(T/μ). Sound in air ~343 m/s; faster in water, steel.
+- Entering a new medium: f same, λ changes.
+- Fixed end reflects **inverted**. Intensity ∝ A².
+> f = 500 Hz, v = 340 => λ = **0.68 m**
+~ wavelength = distance between matching points on a wave
+~ medium = the material a wave moves through
+?n A wave has frequency 4 Hz and wavelength 1.5 m. What is its speed? | 6 | m/s | 0 :: 4 × 1.5 = 6
+? When a wave enters a slower medium, its frequency | stays the same | falls | rises | is zero :: λ shrinks.
+!n Thunder arrives 6 s after the flash. At 340 m/s, how far away in m was it? | 2040 | m | 0 :: 340 × 6 = 2040
+! Tightening a string 4 times makes the wave speed | 2 times | 4 times | half | the same :: √T.
+!n An echo returns in 0.8 s in water where sound goes 1,500 m/s. How deep is the bottom? | 600 | m | 0 :: 1500 × 0.8 ÷ 2 = 600
+#
+^ I can explain interference and standing waves.
+. Turn on the second wave and change its phase: they build up or cancel. | {"params":{"amp":0.3,"amp2":0.3,"phase":180},"layers":{"rope":true,"second":true}}
+- **Superposition**: add heights. **Constructive**: path difference nλ; **destructive**: (n + ½)λ.
+- **Standing waves**: nodes, antinodes. String fixed/open pipe: **f_n = nv/2L**. Closed pipe: **f_n = nv/4L**, odd n.
+- **Beats**: |f₁ − f₂|.
+- Noise-canceling headphones.
+> L = 0.5 m, v = 200 => f₁ = **200 Hz**; f₂ = 400
+~ node = a point that never moves
+~ beats = a loud–soft pulsing from two close frequencies
+?n Forks of 440 Hz and 444 Hz sound together. How many beats per second? | 4 | Hz | 0 :: 444 − 440 = 4
+? Path difference of 1.5λ gives | destructive | constructive | beats | no wave :: Half.
+!n A 1.7 m pipe open at both ends (v = 340 m/s). What is the lowest frequency? | 100 | Hz | 0 :: 340 ÷ (2 × 1.7) = 100
+!n A 0.85 m pipe closed at one end (v = 340 m/s). What is the lowest frequency? | 100 | Hz | 0 :: 340 ÷ (4 × 0.85) = 100
+! The third harmonic of a string has how many loops? | 3 | 2 | 4 | 6 :: n.
+#
+^ I can explain sound.
+. Show the air: sound is a wave of squeezes and stretches. | {"params":{"amp":0.3,"freq":1.5},"layers":{"air":true}}
+- **Pitch** = f; **loudness** ~ amplitude; **timbre** = harmonics. Hearing 20–20,000 Hz.
+- **Decibels**: +10 dB = **10×** intensity. I = P/4πr²: double r → ¼.
+- **Doppler**: approaching → higher: f' = f·v/(v − v_s). **Mach** 1: sonic boom.
+- Ultrasound, sonar.
+> 60 → 90 dB => **1,000×** intensity
+~ Doppler effect = change in heard frequency from motion
+~ intensity = power per area
+? A siren coming toward you sounds | higher | lower | louder only | the same :: Squeezed waves.
+?n How many times more intense is 80 dB than 60 dB? | 100 | times | 0 :: 10 × 10 = 100
+!n A source of 600 Hz comes at 40 m/s; sound goes 340 m/s. What frequency do you hear? | 680 | Hz | 0 :: 600 × 340 ÷ (340 − 40) = 680
+! Three times farther from a small speaker, the intensity is | 1/9 | 1/3 | 1/6 | the same :: Inverse square.
+! A flute and a violin on the same note differ in | timbre | pitch | speed | frequency :: Harmonics.
+@g11 Light and optics | Bend it, bounce it, spread it.
+#
+^ I can use reflection and mirrors.
+. Think of light as a transverse wave like this one, only far faster. | {"params":{"amp":0.3,"length":1.2}}
+- **θ_i = θ_r** from the normal. **Plane mirror**: virtual, upright, same size, same distance behind.
+- **Concave** f > 0, f = R/2; **convex** f < 0: always virtual, small. **1/f = 1/d_o + 1/d_i; M = −d_i/d_o**. + d_i = real, inverted.
+- Rays: parallel → F; through F → parallel; center.
+- Specular vs. diffuse.
+> f = 10, d_o = 30 => d_i = **15 cm**, M = −0.5
+~ focal point = where parallel rays meet
+~ virtual image = one where rays only seem to come from
+?n A concave mirror has f = 12 cm; an object is at 36 cm. Where is the image? | 18 | cm | 0 :: 1 ÷ (1 ÷ 12 − 1 ÷ 36) = 18
+? Store security mirrors are | convex | concave | plane | lenses :: Wide view.
+!n What is the focal length of a concave mirror with radius 40 cm? | 20 | cm | 0 :: 40 ÷ 2 = 20
+! An object inside the focal length of a concave mirror has an image | virtual, upright, larger | real, inverted | none | smaller :: Makeup mirror.
+!n You stand 2 m in front of a plane mirror. How far are you from your image? | 4 | m | 0 :: 2 + 2 = 4
+#
+^ I can use refraction.
+. Shorten the wavelength: that is what happens to light in glass. Frequency stays. | {"params":{"length":0.8,"freq":1}}
+- **n = c/v**. **Snell**: n₁ sin θ₁ = n₂ sin θ₂. Into denser → toward normal.
+- **Total internal reflection**: from dense to less, θ > **θ_c**, sin θ_c = n₂/n₁: fiber optics, diamonds.
+- **Dispersion**: violet bends most: rainbow.
+- λ_n = λ/n. Water 1.33, glass 1.5.
+> Air → glass, 30° => sin θ = 0.5/1.5: **19.5°**
+~ index of refraction = how much light slows in a material
+~ critical angle = the angle past which all light reflects
+?n Light goes 2 × 10⁸ m/s in glass. What is n? | 1.5 |  | 0 :: 3 ÷ 2 = 1.5
+? Fiber optics use | total internal reflection | dispersion | diffraction | polarization :: Trapped.
+! A fish looks shallower than it is because light | bends away from the normal leaving water | speeds in water | reflects | is absorbed :: Refraction.
+!n Light of 600 nm enters glass with n = 1.5. What is its wavelength there? | 400 | nm | 0 :: 600 ÷ 1.5 = 400
+! Which color bends most in a prism? | Violet | Red | Green | Yellow :: Shortest.
+#
+^ I can use lenses.
+. A lens slows the middle or the edges of each wave to bend it. | {"params":{"length":1.5}}
+- **Converging** (convex) f > 0; **diverging** f < 0. Same equation 1/f = 1/d_o + 1/d_i; M = −d_i/d_o.
+- d_o > 2f: real, small (camera, eye); f–2f: real, large (projector); < f: virtual, large (**magnifier**).
+- **Power** P = 1/f(m) in **diopters**.
+- **Nearsighted**: diverging; **farsighted**: converging.
+> f = 20, d_o = 60 => d_i = **30 cm**; M = −½
+~ converging lens = a lens that brings parallel rays together
+~ diopter = the unit of lens power, 1/m
+?n A lens has f = 15 cm and an object at 30 cm. Where is the image? | 30 | cm | 0 :: 1 ÷ (1 ÷ 15 − 1 ÷ 30) = 30
+? A magnifying glass makes an image that is | virtual, upright, large | real, inverted | smaller | upside down :: Inside f.
+!n What is the power of a lens with f = 0.25 m? | 4 | D | 0 :: 1 ÷ 0.25 = 4
+! Nearsighted eyes need | diverging lenses | converging lenses | prisms | mirrors :: Focus too soon.
+!n An object at 10 cm gives a real image at 40 cm. How large is M (size only)? | 4 | times | 0 :: 40 ÷ 10 = 4
+#
+^ I can explain diffraction and interference.
+. Two waves with a path difference of one wavelength meet in step: a bright spot. | {"params":{"amp":0.3,"amp2":0.3,"phase":0},"layers":{"second":true}}
+- **Diffraction**: spreading at an opening ~λ. **Young's double slit** (1801): bright: **d sin θ = mλ**; spacing **Δy = λL/d**.
+- **Grating**: sharp lines. **Single slit**: dark a sin θ = mλ. **Thin film**: soap, oil.
+- **Polarization**: only transverse waves; crossed = dark.
+- Shows light is a **wave**.
+> λ = 500 nm, L = 2 m, d = 0.1 mm => Δy = **1 cm**
+~ diffraction = bending of waves around edges
+~ polarization = limiting light to one direction of vibration
+? Moving slits closer together makes the pattern | wider | narrower | vanish | dimmer only :: 1/d.
+?n λ = 600 nm, L = 1 m, d = 0.2 mm. What is the fringe spacing in mm? | 3 | mm | 0 :: 0.6 ÷ 0.2 = 3
+! Polarization proves that light is | transverse | longitudinal | a particle | slow :: Direction.
+! Which spreads most through a given slit? | Red | Blue | Violet | Green :: Longest λ.
+! Colors in a soap bubble come from | thin-film interference | pigment | dispersion in a prism | heat :: Two surfaces.
+@g11 Electrostatics | Charges, and the fields around them.
+#
+^ I can use Coulomb's law.
+- Like repel, unlike attract. e = 1.6 × 10^{−19} C. **Conserved, quantized**.
+- **F = kq₁q₂/r²**, k = 9 × 10^{9}. Double r → **¼**. Add as vectors.
+- Charge by **friction, conduction, induction**. **Conductors/insulators**. **Polarization**: balloon on wall.
+- 1 μC = 10^{−6} C.
+> 2 μC, 3 μC, 0.3 m => 9e9 × 6e−12 ÷ 0.09 = **0.6 N**
+~ coulomb = the unit of charge
+~ induction = charging without touching
+? Distance is tripled. The force is | 1/9 | 1/3 | 3 times | 9 times :: r².
+?n Two charges push with 8 N. One charge is doubled and distance doubled. What is the force? | 4 | N | 0 :: 8 × 2 ÷ 4 = 4
+!n Two 1 μC charges are 0.1 m apart. What is the force? (k = 9 × 10⁹) | 0.9 | N | 0 :: 0.009 ÷ 0.01 = 0.9
+! Identical metal balls of +6 and −2 μC touch and separate. Each has | +2 μC | +4 μC | +3 μC | 0 :: Share 4.
+! A charged rod attracts neutral paper by | polarization | friction | magnetism | gravity :: Shifted charges.
+#
+^ I can use electric fields.
+- **E = F/q** (N/C); point: **E = kQ/r²**. Away from +, toward −.
+- **Lines**: closer = stronger; never cross; ⟂ to conductors. **Parallel plates**: uniform.
+- Inside a conductor E = 0 (**shielding**: Faraday cage).
+- Force on − charge is **opposite** to E.
+> Q = 4 nC at 0.2 m => 9e9 × 4e−9 ÷ 0.04 = **900 N/C**
+~ electric field = force per unit of positive charge
+~ Faraday cage = a conductor that blocks outside fields
+?n A 2 C charge feels 10 N. What is the field strength? | 5 | N/C | 0 :: 10 ÷ 2 = 5
+? Field lines point | away from + and toward − | away from − | in circles | nowhere :: Test charge +.
+! An electron in a field pointing right is pushed | left | right | up | not at all :: Negative.
+! In a car hit by lightning you are safest because | the metal shell shields the inside | tires insulate | you are low | gas helps :: Cage.
+! Halfway between two equal + charges the field is | 0 | double | up | infinite :: Cancel.
+#
+^ I can use electric potential.
+- **V = PE/q** (volts = J/C). Point: **V = kQ/r** (scalar!). **ΔV = −W/q**. Uniform: **E = V/d**.
+- PE = kq₁q₂/r. + charges roll **down** V; electrons go up.
+- **Equipotentials** ⟂ field lines; no work along them.
+- **eV** = 1.6 × 10^{−19} J.
+> Electron through 100 V => **100 eV**
+~ voltage = energy difference per charge
+~ equipotential = a line where the potential is the same
+?n Moving 3 C takes 36 J. What is the potential difference? | 12 | V | 0 :: 36 ÷ 3 = 12
+?n Plates 0.02 m apart have 100 V. What is the field? | 5000 | V/m | 0 :: 100 ÷ 0.02 = 5000
+! Work to move a charge along an equipotential is | 0 | qV | positive | infinite :: No ΔV.
+! Potential from several charges adds as | plain numbers with sign | vectors | squares | products :: Scalar.
+!n A charge of 2 C falls through 9 V. How much kinetic energy does it gain? | 18 | J | 0 :: 2 × 9 = 18
+#
+^ I can use capacitors.
+- **C = Q/V** (farads). Plates: **C = κε₀A/d**. **Energy ½CV²**.
+- **Parallel**: add. **Series**: 1/C = Σ1/C.
+- **Dielectric** raises C. **RC** time constant τ = RC: 63% charged.
+- Flash, defibrillator, touch screens.
+> 10 μF at 12 V => **120 μC**, 720 μJ
+~ capacitor = a device that stores charge and energy
+~ dielectric = an insulator between the plates
+?n A 5 μF capacitor is at 20 V. What is its charge in μC? | 100 | μC | 0 :: 5 × 20 = 100
+? Moving the plates closer | raises C | lowers C | has no effect | empties it :: 1/d.
+!n What is 6 μF in series with 3 μF? | 2 | μF | 0 :: 6 × 3 ÷ (6 + 3) = 2
+!n R = 2,000 Ω and C = 0.001 F. What is the time constant? | 2 | s | 0 :: 2000 × 0.001 = 2
+! Doubling the voltage on a capacitor makes its energy | 4 times | 2 times | half | the same :: V².
+@g11 Magnetism and induction | Moving charges make magnetism, and moving magnets make current.
+#
+^ I can use magnetic force.
+- **F = qvB sin θ**; wire: **F = ILB sin θ**. Tesla. **Right-hand rule**: fingers v then curl to B, thumb F (+); − opposite.
+- Force ⟂ v: **no work**, circles: **r = mv/qB**.
+- Poles come in pairs. **Motors**: torque on a loop.
+- **Mass spectrometer**, aurora.
+> 2 A, 0.5 m, 0.3 T, ⟂ => **0.3 N**
+~ tesla = the unit of magnetic field
+~ right-hand rule = a hand trick for the direction of magnetic force
+?n A 4 A wire 0.25 m long is at right angles to 0.6 T. What is the force? | 0.6 | N | 0 :: 4 × 0.25 × 0.6 = 0.6
+? A charge moving along the field lines feels | no force | maximum | a push back | gravity :: sin 0.
+! A magnetic force changes a charge's | direction, not speed | speed | charge | mass :: ⟂.
+! In the same field, a faster proton moves in a circle that is | larger | smaller | the same | square :: r = mv/qB.
+! v points right, B into the page, charge +. F points | up | down | left | out of the page :: Right-hand rule.
+#
+^ I can find fields from currents.
+- **Oersted** 1820. **Long wire: B = μ₀I/2πr**, circles; thumb along I, fingers curl. **Solenoid**: B = μ₀nI, uniform inside. Loop: like a bar magnet.
+- Parallel wires, **same** direction: **attract**; opposite: repel.
+- μ₀ = 4π × 10^{−7}. Iron core strengthens: **electromagnet**.
+- **Domains**: ferromagnets.
+> 5 A at 0.1 m => 2e−7 × 5 ÷ 0.1 = **1 × 10^{−5} T**
+~ solenoid = a long coil that acts like a bar magnet
+~ domain = a region of atoms with lined-up magnetism
+? Doubling the distance from a long wire makes B | half | a quarter | double | the same :: 1/r.
+? An electromagnet gets stronger with | more turns per length and current | less current | plastic core | a longer wire away :: nI.
+! Two wires carry current the same way. They | attract | repel | ignore each other | spin :: Rule.
+! Heating a magnet weakens it by | mixing up its domains | melting poles | adding charge | cooling :: Random.
+! Current flows up a vertical wire. Seen from above, the field circles | counterclockwise | clockwise | outward | up :: Right hand.
+#
+^ I can use Faraday's law.
+- **Flux Φ = BA cos θ** (Wb). **EMF = −N ΔΦ/Δt**. **Lenz**: induced current **opposes the change**.
+- Change B, A or angle. **Moving rod**: EMF = BLv.
+- Induction cooktops, card readers, microphones, **eddy current** brakes.
+- Lenz = conservation of energy.
+> 0.4 → 0 Wb in 0.1 s, N = 5 => **20 V**
+~ magnetic flux = the amount of field through an area
+~ Lenz's law = induced current opposes the change that made it
+?n Flux through one loop changes by 0.06 Wb in 0.02 s. What is the EMF size? | 3 | V | 0 :: 0.06 ÷ 0.02 = 3
+? A magnet held still in a coil gives | no current | a steady current | AC | sparks :: No change.
+!n A 0.5 m rod moves at 8 m/s across 0.25 T. What is the EMF? | 1 | V | 0 :: 0.25 × 0.5 × 8 = 1
+! Pushing a north pole into a coil makes its near end | north | south | neutral | hot :: Repels.
+! A magnet falls slowly in a copper pipe because of | eddy currents | friction with air | copper being magnetic | static :: Lenz.
+#
+^ I can explain generators and transformers.
+- **Generator**: turning coil → **AC**: EMF = NBAω sin ωt. Motor in reverse. Turbines: steam, water, wind.
+- **Transformer**: **V_s/V_p = N_s/N_p; V_{p}I_{p} = V_{s}I_{s}** (ideal). Needs AC.
+- **High voltage** lines: less current → less I²R loss.
+- **RMS** = peak/√2: 120 V rms = 170 peak.
+> 120 V, 100 → 1,000 turns => **1,200 V**, current ÷ 10
+~ generator = turns motion into electric energy
+~ transformer = changes AC voltage using two coils
+? Transformers do not work on steady DC since | flux must change | DC is weak | wires melt | it has no charge :: Faraday.
+?n A transformer has 500 primary and 50 secondary turns on 120 V. What is the output voltage? | 12 | V | 0 :: 120 × 50 ÷ 500 = 12
+!n Its secondary gives 5 A. What is the primary current (ideal)? | 0.5 | A | 0 :: 12 × 5 ÷ 120 = 0.5
+! Power is sent at high voltage to | cut heating losses | make it faster | scare birds | make DC :: I²R.
+! A generator spins twice as fast. Peak EMF | doubles | halves | stays | is 4 times :: ω.
+@g11 Modern physics | Where everyday rules break down.
+#
+^ I can explain photons.
+. An electron can be knocked off only if one photon brings enough energy. | {"params":{"protons":11,"neutrons":12,"electrons":11},"layers":{"electrons":true}}
+- **E = hf = hc/λ**; hc = **1,240 eV·nm**. **Photoelectric effect** (Einstein 1905): KE_{max} = hf − φ (**work function**). Below threshold f: none, however bright. Brighter → more electrons, not faster.
+- p = h/λ. **Compton**.
+- **de Broglie**: λ = h/mv: matter waves.
+- Wave–particle duality.
+> 400 nm => 1240/400 = **3.1 eV**; φ = 2.1 → KE **1.0 eV**
+~ photon = a particle of light
+~ work function = the least energy to free an electron from a metal
+?n What is the energy in eV of a 620 nm photon? | 2 | eV | 0 :: 1240 ÷ 620 = 2
+?n Light of 5 eV hits a metal with φ = 3.2 eV. What is the greatest kinetic energy in eV? | 1.8 | eV | 0 :: 5 − 3.2 = 1.8
+! Dim blue light frees electrons but bright red does not because | each blue photon has more energy | blue is brighter | red is slow | metal likes blue :: hf.
+! Electrons making a diffraction pattern show that matter | has wave properties | is light | has no mass | is hot :: de Broglie.
+! A faster electron has a wavelength that is | shorter | longer | the same | zero :: h/mv.
+#
+^ I can explain atomic spectra.
+. Picture hydrogen's one electron jumping between rings. | {"params":{"protons":1,"neutrons":0,"electrons":1},"layers":{"electrons":true}}
+- **Bohr**: E_n = **−13.6/n² eV**. Photon = E_high − E_low. **Emission** lines, **absorption** dark lines.
+- **Lyman** (to 1, UV), **Balmer** (to 2, visible), Paschen (IR).
+- Ionize ground H: 13.6 eV.
+- Star composition; **redshift**; lasers (stimulated emission).
+> n 3 → 2: −1.51 − (−3.40) = 1.89 eV => 1240/1.89 = **656 nm** red
+~ ground state = the lowest energy level
+~ absorption spectrum = dark lines where light was taken away
+?n What is hydrogen's energy at n = 2 in eV? | -3.4 | eV | 0 :: 0 − 13.6 ÷ 4 = -3.4
+?n An electron falls from −2 eV to −5 eV. What is the photon's energy? | 3 | eV | 0 :: 5 − 2 = 3
+! From n = 3, how many different photon energies can come out on the way to n = 1? | 3 | 1 | 2 | 6 :: 3→2, 3→1, 2→1.
+! A star's dark lines tell us | which elements are in its outer gas | its age exactly | its planets | its distance alone :: Fingerprint.
+! A 5 eV photon meets an atom with levels at −9, −6 and −2 eV in its ground state. It | passes through | lifts it to −6 | lifts it to −2 | ionizes it :: Needs 3 or 7.
+#
+^ I can use nuclear physics.
+. Compare protons and neutrons here: the strong force must beat the protons' repulsion. | {"params":{"protons":8,"neutrons":8,"electrons":8},"layers":{"nucleus":true}}
+- **Strong force**: short range. **Mass defect** Δm: **E = Δmc²**: 1 u = **931.5 MeV**. **Binding energy per nucleon** peaks at Fe.
+- Decays α, β⁻, β⁺, γ; conserve A, Z. **Half-life** N = N₀(½)^{t/T}.
+- **Fission, fusion**.
+- **Standard Model**: quarks (p = uud, n = udd), leptons, bosons; Higgs 2012.
+> Δm = 0.030 u => **27.9 MeV**
+~ binding energy = the energy needed to pull a nucleus apart
+~ quark = a particle that makes up protons and neutrons
+?n A mass defect of 0.02 u equals how many MeV? | 18.63 | MeV | 0.01 :: 0.02 × 931.5 = 18.63
+? Most tightly bound nuclei are near | iron | uranium | hydrogen | radon :: Peak.
+!n A sample has 1,600 nuclei; after 40 min there are 100. What is the half-life in minutes? | 10 | min | 0 :: 40 ÷ 4 = 10
+! A proton is made of | two up quarks and a down | two down and an up | three electrons | a neutron and positron :: uud.
+! In β⁻ decay a neutron becomes a proton, an electron and | an antineutrino | a photon only | an alpha | a quark :: Carries energy.
+#
+^ I can explain relativity.
+. Atoms like this one run the clocks that proved time slows at high speed. | {"params":{"protons":20,"neutrons":20,"electrons":20}}
+- **Postulates** (1905): laws the same in all inertial frames; **c** the same for all. **γ = 1/√(1 − v²/c²)**.
+- **Time dilation** Δt = γΔt₀; **length contraction** L = L₀/γ; simultaneity is relative. **E = γmc²**; rest mc².
+- **General** (1915): gravity curves spacetime: lensing, **GPS** correction, black holes, waves (2015).
+- Muons reach the ground.
+> v = 0.8c => γ = **5/3**; 3 y aboard = 5 y on Earth
+~ time dilation = moving clocks run slow
+~ spacetime = space and time as one whole
+?n v = 0.6c gives γ = 1.25. A trip takes 8 years on the ship. How long on Earth? | 10 | y | 0 :: 8 × 1.25 = 10
+?n With γ = 2, how long does a 100 m ship look to Earth? | 50 | m | 0 :: 100 ÷ 2 = 50
+! A ship at 0.5c turns on its headlight. You on Earth measure the light at | c | 1.5c | 0.5c | 2c :: Postulate.
+! GPS must correct for relativity or its errors would | grow by kilometers a day | be zero | be 1 mm | cancel :: Clocks.
+! No object with mass can reach c since | the energy needed is infinite | it is illegal | light blocks | time ends at 0.5c :: γ → ∞.
+@g11 Heat and thermodynamics | Energy in the jiggle of atoms.
+#
+^ I can explain temperature.
+. Heat the box and watch average speed rise. | {"params":{"temp":100,"space":80}}
+- **Temperature** ∝ average KE: **KE = 3/2 k_{B}T**. K = °C + 273. **Zeroth law**: thermal equilibrium.
+- **Internal energy** U: total. **Expansion**: ΔL = αL₀ΔT; bridges' joints; water densest at **4°C**.
+- **Q = mcΔT**; phase Q = mL.
+- Triple point; absolute zero.
+> 100 m steel (α = 1.2 × 10^{−5}), ΔT = 40 => **4.8 cm**
+~ thermal equilibrium = same temperature, no net heat flow
+~ internal energy = total energy of a substance's particles
+?n To double a gas's average kinetic energy from 300 K, what temperature is needed? | 600 | K | 0 :: 300 × 2 = 600
+? A cup and a lake at the same temperature: the lake has more | internal energy | temperature | average KE | specific heat :: More particles.
+!n How many joules warm 2 kg of water by 5°C? (c = 4,186) | 41860 | J | 0 :: 2 × 4186 × 5 = 41860
+! Ice floats because water is densest at | 4°C | 0°C | 100°C | −4°C :: Lakes freeze on top.
+!n A 50 m rail with α = 0.000012 warms 30°C. How many mm longer is it? | 18 | mm | 0 :: 0.000012 × 50 × 30 × 1000 = 18
+#
+^ I can explain heat transfer.
+. Fast particles pass energy to slow ones by hitting them: conduction. | {"params":{"temp":60,"space":45}}
+- **Conduction**: P = kAΔT/d. **Convection**: fluid moves. **Radiation**: **P = eσAT⁴**, no medium.
+- Hot → cold always. **R-value** insulation; double glass.
+- Dark, dull surfaces emit and absorb best.
+- **Greenhouse effect**; **Wien**: hotter = bluer.
+> How does a thermos keep soup hot? => Vacuum stops conduction and convection; a mirror coat cuts **radiation**
+~ conduction = heat by touching
+~ radiation = heat by electromagnetic waves
+? The sun warms Earth by | radiation | conduction | convection | wind :: Vacuum.
+? Doubling wall thickness makes heat loss | half | double | a quarter | the same :: 1/d.
+! A body's kelvin temperature doubles. Its radiated power is | 16 times | 2 times | 4 times | 8 times :: T⁴.
+! Metal feels colder than wood at the same temperature because it | conducts heat from your hand faster | is colder | has no heat | reflects cold :: k.
+! Sea breezes by day come from | convection: land warms faster | the moon | conduction in rock | radiation at night :: Air rises over land.
+#
+^ I can use gas laws.
+. Shrink the space at a steady temperature and pressure climbs. | {"params":{"temp":25,"space":60},"layers":{"lid":true}}
+- **PV = nRT = Nk_{B}T**; R = 8.31. Combined law.
+- **Kinetic theory**: P from hits; v_{rms} = √(3k_{B}T/m).
+- **PV diagram**: work = area. **Isothermal, isobaric, isochoric, adiabatic**.
+- Use K and Pa, m³.
+> 1 mol, 300 K, 0.02 m³ => 8.31 × 300 ÷ 0.02 = **1.25 × 10^{5} Pa**
+~ isothermal = at constant temperature
+~ adiabatic = with no heat exchanged
+?n A gas at 100 kPa and 6 L is squeezed to 2 L at constant T. What is the pressure in kPa? | 300 | kPa | 0 :: 100 × 6 ÷ 2 = 300
+? Constant volume is called | isochoric | isobaric | adiabatic | isothermal :: W = 0.
+!n A gas pushes a piston at 200,000 Pa from 0.01 to 0.03 m³. How much work does it do? | 4000 | J | 0 :: 200000 × (0.03 − 0.01) = 4000
+! At the same temperature, helium atoms compared with argon atoms move | faster | slower | the same speed | not at all :: Lighter.
+!n Absolute temperature becomes 4 times. By what factor does v_rms grow? | 2 | times | 0 :: 4 ÷ 2 = 2
+#
+^ I can use the laws of thermodynamics.
+. Push the lid down quickly in your mind: you do work and the gas warms. | {"params":{"temp":80,"space":50},"layers":{"lid":true}}
+- **1st**: **ΔU = Q − W** (W by gas). **2nd**: total **entropy** never falls; no engine 100% efficient. **3rd**: 0 K unreachable.
+- **Engine**: e = W/Q_H = 1 − Q_C/Q_H. **Carnot max**: **1 − T_C/T_H** (K). **Refrigerator**: work moves heat cold → hot.
+- Isothermal ΔU = 0; adiabatic Q = 0.
+- Entropy: number of arrangements; arrow of time.
+> T_H 600, T_C 300 => max **50%**
+~ entropy = a measure of disorder, or number of arrangements
+~ heat engine = a device turning heat into work
+?n A gas takes in 500 J and does 200 J of work. What is ΔU? | 300 | J | 0 :: 500 − 200 = 300
+?n An engine takes 800 J and gives off 600 J of waste heat. What is its efficiency in percent? | 25 | % | 0 :: (800 − 600) ÷ 800 × 100 = 25
+!n What is the Carnot limit in percent between 500 K and 300 K? | 40 | % | 0 :: (1 − 300 ÷ 500) × 100 = 40
+! An open refrigerator in a closed room makes the room | warmer | cooler | the same | dry :: Motor work.
+! Ice melting in a warm room: total entropy | rises | falls | stays | is zero :: 2nd law.

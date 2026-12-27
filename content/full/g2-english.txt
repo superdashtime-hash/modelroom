@@ -1,0 +1,509 @@
+@g2 Nouns, verbs and adjectives | Name things, show action and describe.
+#
+^ I can find the nouns in a sentence.
+- A **noun** names a person, place, animal or thing: *teacher, park, dog, cup*.
+- A **proper noun** is the name of one special person or place: *Maria, Texas, Monday*. It starts with a **capital letter**.
+- A **collective noun** names a group: a *flock* of birds, a *team* of players.
+- A quick test: can you put *a* or *the* in front of it?
+> Find the nouns: *The boy flew a kite in Boston.* => **boy, kite, Boston**. Boston is a proper noun.
+~ noun = a word that names a person, place, animal or thing
+~ proper noun = the special name of one person, place or thing
+? Which word is a noun? | table | jump | happy | slowly :: You can say "the table".
+? Which is a proper noun? | Friday | school | city | friend :: It is the name of one day.
+! Which sentence is right? | We saw Mr. Lee in Ohio. | We saw mr. lee in Ohio. | We saw Mr. Lee in ohio. | we saw Mr. Lee in Ohio. :: Names of people and places need capitals.
+! Which word names a group? | flock | bird | wing | fly :: A flock is many birds.
+! How many nouns are in *My sister ate the soup*? | 2 | 1 | 3 | 5 :: Sister and soup.
+#
+^ I can find the verbs in a sentence.
+- A **verb** tells what someone or something **does**: *run, eat, think*.
+- Some verbs tell what something **is**: *am, is, are, was, were*.
+- Verbs can show time. *I walk* is now. *I walked* is the past. *I will walk* is the future.
+- Some past verbs do not use -ed: *go → went, eat → ate, sit → sat, tell → told*.
+> Change to the past: *We run to the bus.* => *We **ran** to the bus.*
+~ verb = a word for doing or being
+~ past tense = the form that shows it already happened
+? Which word is a verb? | sing | song | loud | singer :: It is something you do.
+? What is the past of *go*? | went | goed | gone to | going :: It is an unusual one.
+! Which sentence tells about the past? | She ate a pear. | She eats a pear. | She will eat a pear. | She is eating a pear. :: Ate is the past of eat.
+! Find the verb: *The frogs are green.* | are | frogs | green | the :: It tells what they are.
+! Which is right? | He told me a joke. | He telled me a joke. | He tolded me a joke. | He tell me a joke yesterday. :: The past of tell is told.
+#
+^ I can use adjectives and adverbs.
+- An **adjective** tells more about a noun: *a **tall** tree, **three** eggs, a **red** bike*.
+- It can tell what kind, how many or what color.
+- An **adverb** tells more about a verb, often **how**: *She ran **quickly***. Many end in **-ly**.
+- Ask: does it describe a thing or an action?
+> *The old dog walked slowly.* Which is the adjective and which is the adverb? => **Old** tells about the dog, so it is an adjective. **Slowly** tells how it walked, so it is an adverb.
+~ adjective = a word that describes a noun
+~ adverb = a word that tells how, when or where something is done
+? Which word is an adjective? | soft | pillow | sleep | softly :: A soft pillow.
+? Which word is an adverb? | loudly | loud | noise | shout :: It tells how someone shouts.
+! Which word fits? The snail moved ___. | slowly | slow | slower | slowness :: It tells how it moved, so use the adverb.
+! Find the adjective: *We found a tiny shell.* | tiny | found | shell | we :: It tells what kind of shell.
+! Which word fits? She has a ___ voice. | quiet | quietly | sing | voice :: It tells about the noun voice.
+#
+^ I can make a sentence better.
+- Use a more **exact** noun: *dog* → *poodle*.
+- Use a stronger verb: *went* → *raced*.
+- Add one or two adjectives. Do not add ten!
+- Add where or when: *in the dark yard*, *after lunch*.
+> Make this better: *The cat went.* => *The **striped** cat **crept** **under the fence**.*
+~ exact = just the right one
+~ strong verb = a verb that shows clearly what happened
+? Which is the strongest verb for moving fast? | dashed | went | was | did :: You can see it happen.
+? Which sentence tells you the most? | A muddy puppy raced down the hall. | A dog went. | It ran. | There was a puppy. :: You can picture it.
+! *We ate food.* What makes it better? | We gobbled hot pizza. | We ate food food. | Food was ate. | We did eat. :: Strong verb and exact noun.
+! Which has too many adjectives? | The big huge large giant fat red ball | The red ball | The huge red ball | The ball on the grass :: Big, huge, large and giant mean the same.
+! Add *when* to *We swam.* | We swam after school. | We swam fast. | We swam in the lake. | We all swam. :: After school tells when.
+@g2 Plurals and possessives | Write more than one, and show who owns what.
+#
+^ I can add -s or -es.
+- **Plural** means more than one. Most nouns add **-s**: *cats, trees*.
+- Add **-es** after **s, x, z, ch** and **sh**: *buses, foxes, lunches, dishes*.
+- You can hear it: -es adds an extra beat. *Fox* has 1 beat. *Fox-es* has 2.
+- **Singular** means just one.
+> Make plural: *brush*. => It ends in sh, so add -es: **brushes**.
+~ plural = more than one
+~ singular = just one
+? What is the plural of *box*? | boxes | boxs | boxies | boxen :: It ends in x.
+? What is the plural of *lamp*? | lamps | lampes | lampies | lamp :: Just add -s.
+! Which is spelled right? | benches | benchs | benchies | bench's :: It ends in ch.
+! Which word needs -es? | glass | book | hat | tree :: It ends in s.
+! Which sentence is right? | I have two watches. | I have two watchs. | I have two watch. | I have two watchies. :: watch ends in ch.
+#
+^ I can change y to ies.
+- If a word ends in a **consonant + y**, change y to **i** and add **-es**: *baby → babies*.
+- If it ends in a **vowel + y**, just add **-s**: *day → days, key → keys*.
+- Look at the letter just before the y.
+- It works for verbs too: *I cry, she cries*.
+> Make plural: *puppy* and *toy*. => p comes before y: **puppies**. o comes before y: **toys**.
+~ consonant = a letter that is not a vowel
+~ ending = the letters at the end of a word
+? What is the plural of *berry*? | berries | berrys | berryes | berris :: r comes before y.
+? What is the plural of *monkey*? | monkeys | monkies | monkeyes | monkeis :: e is a vowel, so just add -s.
+! Which is spelled right? | stories | storys | storyes | storeys and tales :: r comes before y in story.
+! Which word only adds -s? | boy | city | lady | fly :: o is a vowel.
+! *The bird ___ away.* Which fits? | flies | flys | flyes | fly's :: Change y to ies.
+#
+^ I can write unusual plurals.
+- Some nouns change in the middle: *man → men, foot → feet, tooth → teeth, mouse → mice*.
+- *Child → children. Person → people.*
+- Some stay the same: *one fish, two fish; one sheep, two sheep*.
+- Some words with f change to **ves**: *leaf → leaves, wolf → wolves*.
+> Fix this: *Three childs lost their tooths.* => *Three **children** lost their **teeth**.*
+~ irregular = does not follow the usual rule
+? What is the plural of *mouse* (the animal)? | mice | mouses | mices | mouse :: It changes inside.
+? What is the plural of *sheep*? | sheep | sheeps | sheepes | sheepen :: It stays the same.
+! What is the plural of *foot*? | feet | foots | feets | footes :: oo changes to ee.
+! Which is right? | two leaves | two leafs | two leave | two leafes :: f changes to ves.
+! Which sentence is right? | Many people came. | Many persons came's. | Many peoples came. | Many person came. :: People is the plural of person.
+#
+^ I can show who owns something.
+- Add **'s** to show that one person or thing owns something: *the dog's bone*.
+- If a plural already ends in s, add only **'**: *the dogs' bones* (many dogs).
+- If a plural does not end in s, add **'s**: *the children's books*.
+- Do not use an apostrophe just to make a plural. *Apples for sale*, not *apple's*.
+> Say it shorter: *the hat that belongs to Ben*. => **Ben's hat**
+~ apostrophe = the mark '
+~ possessive = shows who owns something
+? The bike belongs to Mia. It is | Mia's bike | Mias bike | Mias' bike | Mia bike's :: One owner, add 's.
+? Which one means one cat? | the cat's bowl | the cats' bowl | the cats bowls | cats bowl :: The mark comes before the s.
+! Which means more than one girl owns the team? | the girls' team | the girl's team | the girls team's | the girl team :: The mark comes after the s.
+! Which is right? | I ate two pears. | I ate two pear's. | I ate two pears'. | I ate two pear. :: It is only a plural, with no owner.
+! Which is right? | the children's room | the childrens room | the childrens' room | the childs' room :: Children does not end in s.
+@g2 Vowel teams and syllables | Read and spell longer words, one beat at a time.
+#
+^ I can read ai, ay, ee, ea and igh.
+- Long a: **ai** in the middle (*train*), **ay** at the end (*play*).
+- Long e: **ee** (*green*) and **ea** (*beach*). Often **y** at the end too (*happy*).
+- **ea** can also be short e: *bread, head*.
+- Long i: **igh** (*night, high*).
+> Read *daylight*. => day + light. ay says long a and igh says long i: **daylight**.
+~ vowel team = letters that work together to make one vowel sound
+? Which word has long a? | sail | sell | sat | seal :: ai says long a.
+? In which word does ea say short e? | bread | beach | team | leaf :: It sounds like bred.
+! Which is spelled right? | night | nite time only | nihgt | nigt :: igh says long i.
+! Which word fits? We went to the ___ to swim. | beach | beech | bech | bach :: A beech is a kind of tree.
+! Which spelling is right for something you do with toys? | play | plai | pley | plae :: Long a at the end is ay.
+#
+^ I can read oa, ow, ou, oi and oo.
+- Long o: **oa** (*road*), **ow** (*snow*).
+- **ow** can also say "ow!" as in *cow*. **ou** says it too: *house, loud*.
+- **oi** and **oy** make the sound in *coin* and *toy*. oi is in the middle, oy at the end.
+- **oo** has two sounds: *moon* and *book*.
+> Does ow sound the same in *grow* and *brown*? => **No.** Grow has long o. Brown says "ow!"
+~ sound = what you hear
+? Which word rhymes with *cow*? | how | low | snow | crow :: It says "ow!"
+? Which is spelled right? | coin | coyn | coen | cion :: oi goes in the middle.
+! Which word has the same vowel sound as *moon*? | spoon | book | foot | look :: The long oo sound.
+! Which word has long o? | toast | town | took | toy :: oa says long o.
+! Which word fits? The music is too ___. | loud | lowd | load | lud :: ou says "ow!"
+#
+^ I can break a word into two syllables.
+- Every syllable has **one** vowel sound.
+- Two consonants in the middle? Split between them: *rab-bit, bas-ket*.
+- One consonant in the middle? Try the long vowel first: *ti-ger, ro-bot*. If it sounds wrong, try short: *cab-in*.
+- A word ending in consonant + **le** keeps those three letters together: *ta-ble, can-dle*.
+- **Compound words** split between the two words: *sun-set*.
+> Split *napkin*. => p and k are in the middle: **nap-kin**.
+~ syllable = a beat in a word, with one vowel sound
+~ compound word = a word made of two smaller words
+? Where do you split *pencil*? | pen-cil | pe-ncil | penc-il | p-encil :: Between n and c.
+? Which is a compound word? | rainbow | rabbit | tiger | paper :: rain + bow.
+! Where do you split *music*? | mu-sic | mus-ic | m-usic | musi-c :: The u is long.
+! How many syllables are in *turtle*? | 2 | 1 | 3 | 6 :: tur-tle.
+! Where do you split *hundred*? | hun-dred | hu-ndred | hundr-ed | h-undred :: Between n and d. dr stays together.
+#
+^ I can read a long word.
+- Look for parts you know: *un, re, ing, ed, ful*.
+- Split the rest into syllables. Read each part, then blend.
+- Ask if it makes sense in the sentence.
+- You can bend a sound a little if the word is close but not right.
+> Read *unhelpful*. => un + help + ful. **unhelpful**: not giving help.
+~ base word = the main word without extra parts
+? What is the base word in *replaying*? | play | re | ing | laying :: re + play + ing.
+? How many syllables are in *fantastic*? | 3 | 2 | 4 | 1 :: fan-tas-tic.
+! Which parts make *careless*? | care + less | car + eless | ca + reless | carel + ess :: Without care.
+! You read *cabin* as "cay-bin". What should you try? | A short a | A silent c | A long i | Skip it :: cab-in is a real word.
+! What is the first syllable of *remember*? | re | rem | remem | r :: re-mem-ber.
+@g2 Prefixes and suffixes | Use word parts to unlock new words.
+#
+^ I can use the prefixes un- and re-.
+- A **prefix** goes at the **front** of a word and changes its meaning.
+- **un-** means *not*, or the opposite: *unhappy, untie*.
+- **re-** means *again* or *back*: *redo, return*.
+- Two more: **pre-** means before (*preheat*), and **dis-** means not (*dislike*).
+- Not every un or re is a prefix. In *uncle*, un is just part of the word.
+> What does *rewrite* mean? => re means again: **write again**.
+~ prefix = a word part added to the front
+? What does *unlock* mean? | Open a lock | Lock again | Lock before | Break a lock :: It is the opposite of lock.
+? Which word means *not kind*? | unkind | rekind | kindless | kindun :: un means not.
+! What does *refill* mean? | Fill again | Not fill | Fill before | Fill halfway :: re means again.
+! In which word is *re* a prefix? | reread | red | ready | rest :: read again.
+! *I need to* ___ *my shoes before I take them off.* | untie | retie | tie | pretie :: Untie is the opposite of tie.
+#
+^ I can use the suffixes -ful and -less.
+- A **suffix** goes at the **end** of a word.
+- **-ful** means *full of*: *joyful, colorful*. It has only one l.
+- **-less** means *without*: *endless, fearless*.
+- They are often opposites: *careful* and *careless*.
+> What is a *cloudless* sky? => A sky **without clouds**.
+~ suffix = a word part added to the end
+? What does *hopeful* mean? | Full of hope | Without hope | Hope again | Not hope :: -ful means full of.
+? Which word means *without fear*? | fearless | fearful | refear | unfear :: -less means without.
+! Which is spelled right? | helpful | helpfull | helfull | helpfel :: Only one l.
+! A joke that hurts someone is | thoughtless | thoughtful | rethought | thinkful :: It was told without thinking of others.
+! What is the opposite of *painless*? | painful | unpain | repain | painly :: With pain and without pain.
+#
+^ I can compare with -er and -est.
+- Add **-er** to compare **two** things: *taller*.
+- Add **-est** to compare **three or more**: *tallest*.
+- Short vowel and one consonant at the end? **Double** it: *big, bigger, biggest*.
+- Ends in y? Change y to i: *happy, happier, happiest*. Ends in e? Just add r or st: *nicer, nicest*.
+- Some are unusual: *good, better, best* and *bad, worse, worst*.
+> An ant, a mouse and a dog. Use *small*. => The mouse is **smaller** than the dog. The ant is the **smallest**.
+~ compare = tell how things are alike or different
+? Which word fits? A car is ___ than a bike. | faster | fastest | fast | more faster :: Two things, so -er.
+? Which is spelled right? | hottest | hotest | hottist | hotist :: Double the t.
+! Which fits? This is the ___ day of the year. | coldest | colder | cold | most coldest :: One out of all the days.
+! Which is right? | My soup is better than yours. | My soup is gooder than yours. | My soup is best than yours. | My soup is more better. :: good, better, best.
+! What is *funny* + -er? | funnier | funnyer | funner | funnyier :: Change y to i.
+#
+^ I can use word parts to work out a new word.
+- Cover the prefix and suffix. Find the **base word** first.
+- Then add the meaning of each part.
+- Check it with the sentence.
+- More endings: **-er** can mean *a person who* (*teacher*), and **-ly** often means *in that way* (*softly*).
+> *The baker was unhurried.* What does *unhurried* mean? => un = not, hurry = rush. **Not rushing.**
+~ meaning = what a word tells you
+? What is a *painter*? | A person who paints | More paint | Paint again | Without paint :: Here -er means a person who.
+? What does *unbreakable* mean? | Cannot be broken | Broken again | Easy to break | Broken before :: un means not, able means can be.
+! *The puppy was restless all night.* It | could not rest | rested well | rested again | was full of rest :: Without rest.
+! Which word means *in a brave way*? | bravely | braver | bravest | unbrave :: -ly tells how.
+! Which part of *disagreement* is the base word? | agree | dis | ment | agreement :: dis + agree + ment.
+@g2 Fables and folktales | Read old stories that teach and entertain.
+#
+^ I can tell what makes a story a fable.
+- A **fable** is a short story that teaches a lesson.
+- The characters are often **animals that talk** and act like people.
+- The lesson at the end is called the **moral**.
+- Many famous fables are said to come from **Aesop**, a storyteller in ancient Greece.
+> A fox cannot reach some grapes. He walks off and says, "They are sour anyway." Why is this a fable? => It is short, the fox **talks**, and it teaches that people may **pretend to dislike what they cannot have**.
+~ fable = a short story with a lesson, often with animals
+~ moral = the lesson
+? Who are often the characters in fables? | Animals that talk | Real presidents | Robots | Only children :: They act like people.
+? What does a fable always teach? | A lesson | A song | A number | A recipe :: It is called the moral.
+! Which is most likely a fable? | The Ant and the Grasshopper | How to Build a Kite | All About Ants | My Trip to Rome :: Animals and a lesson.
+! Who is famous for telling fables? | Aesop | A fox | George Washington | Dr. Moon :: He is said to have lived in ancient Greece.
+! In a fable, a lion is usually shown as | strong and proud | tiny | a plant | asleep in every story :: Animals stand for kinds of people.
+#
+^ I can find the lesson of a story.
+- Ask: What went **wrong**? What did the character **learn**?
+- The lesson is something you can use in **your** life, not just in the story.
+- Sometimes the lesson is written at the end. Sometimes you must work it out.
+- Find words in the story that show it.
+> A dog with a bone sees his reflection in water. He snaps at the "other" bone and drops his own. What is the lesson? => **If you are greedy, you may lose what you have.**
+~ lesson = something you learn
+~ greedy = wanting more than you need
+? An ant stores food all summer. A grasshopper plays and is hungry in winter. What is the lesson? | Get ready ahead of time | Never play | Ants are mean | Winter is fun :: The ant planned ahead.
+? A crow drops stones in a jug to raise the water so she can drink. What is the lesson? | Think hard and you can solve a problem | Stones taste good | Never drink from a jug | Crows are weak :: She used her brain.
+! Which is a lesson, not just a thing that happened? | Little friends can be a big help. | The mouse chewed the net. | The lion was caught. | It was a hot day. :: It is true outside the story too.
+! A tortoise beats a hare who stops to nap. Which sentence shows the lesson? | The tortoise kept going, step by step. | The hare had long ears. | The road was dusty. | They met at noon. :: Steady work wins.
+! What do you ask to find the lesson? | What did the character learn? | How many pages are there? | Who drew the pictures? | What color is the cover? :: The lesson comes from what happens.
+#
+^ I can enjoy stories from different places.
+- A **folktale** is an old story that people told out loud and passed down for many years.
+- No one knows who told it first.
+- **Anansi** the clever spider comes from the Akan people of Ghana, in West Africa.
+- **Fairy tales** have magic. **Tall tales** stretch the truth, like the giant Paul Bunyan from North America.
+- Stories can show what people cared about and how they lived.
+> Why do folktales have more than one version? => People told them **out loud**, and each teller changed a little.
+~ folktale = an old story passed down by telling
+~ version = one way of telling a story
+? How were folktales first shared? | By telling them | On TV | By email | In comic books :: They were passed down out loud.
+? Which kind of story has magic, like a fairy godmother? | Fairy tale | Fact book | Recipe | Map :: Magic is a clue.
+! Who is Anansi? | A clever spider | A brave king | A giant with an ox | A fox and some grapes :: Stories about him come from West Africa.
+! A story says a man's sneeze blew down a forest. What kind is it? | A tall tale | A fact book | A news story | A poem about sneezing :: It stretches the truth.
+! What can a folktale show you? | What people cared about | Today's weather | The answers to a test | How to code :: Stories carry ideas from the past.
+#
+^ I can compare two tales.
+- **Compare** means tell how things are alike and different.
+- Look at the characters, the setting, the problem, the ending and the lesson.
+- The Cinderella story is told in many lands. In a Chinese version, *Yeh-Shen*, a magic **fish** helps the girl.
+- Use words like *both, but, same* and *different*.
+> Compare *Cinderella* and *Yeh-Shen*. => **Both** have a kind girl who is treated badly and loses a slipper. **But** one is helped by a fairy godmother and the other by a magic fish.
+~ alike = the same in some way
+~ different = not the same
+? Which word shows that two things are alike? | both | but | different | not :: Both means the two of them.
+? Two stories have a wolf. In one he is mean. In the other he is kind. What is different? | What the wolf is like | The animal | Nothing | The title only :: Same animal, different character.
+! Which sentence compares? | Both girls are kind, but only one has a magic fish. | The girl is kind. | I like fish. | The end. :: It tells what is alike and different.
+! What could you compare in two tales? | The lessons | The page numbers | The price | The weight of the books :: Good things to compare come from the story.
+! Two tales from far apart lands have the same lesson. What does that tell you? | People everywhere share some ideas | One was copied last week | They are the same book | Lessons do not matter :: People care about the same things in many places.
+@g2 Characters and point of view | Think about what characters feel and who tells the story.
+#
+^ I can tell how a character feels.
+- Look at what the character **says**, **does** and **thinks**.
+- The writer may not say *sad*. You see clues: *Her lip shook.*
+- Working it out from clues is called **inferring**.
+- Feelings can **change** in a story.
+> *Dev kicked a stone and did not wave back.* How does Dev feel? => **Upset** or angry. Kicking and not waving are clues.
+~ clue = something that helps you work it out
+~ infer = use clues to work out what is not said
+? *Ella's knees shook as she walked on stage.* Ella feels | nervous | sleepy | bored | proud :: Shaking knees are a clue.
+? *Omar grinned and held up his ribbon.* Omar feels | proud | scared | lonely | cold :: He shows off his ribbon with a grin.
+! *Pat stared at the clock and yawned.* Pat feels | bored | thrilled | angry | afraid :: Yawning and watching the clock are clues.
+! At first Zed hid behind his mom. Later he laughed with the other kids. How did he change? | From shy to happy | From happy to sad | From brave to shy | He did not change :: Hiding, then laughing.
+! What is the best proof of a feeling? | Words from the story | A guess | The cover | What you had for lunch :: Point to what the character said or did.
+#
+^ I can tell why a character does something.
+- Characters do things for a **reason**. They want something or feel something.
+- Ask: What does the character **want**? What is in the way?
+- Characters **respond** to a problem in different ways.
+- The word *because* helps you explain.
+> *Rosa saved every coin in a jar. She looked at the red bike in the shop window each day.* Why does she save? => **Because** she wants to buy the bike.
+~ reason = why something is done
+~ respond = do something because of what happened
+? *Finn took off his coat and put it on the shivering kitten.* Why? | He wants to keep it warm | He is too hot | He does not like the coat | He is going to sleep :: Shivering means cold.
+? *Mei practiced her song until her voice was tired.* Why? | She wants to sing well | She hates singing | She is lost | She is hungry :: Practice shows she cares.
+! *Jack did not tell anyone he broke the vase.* What is the most likely reason? | He was afraid of getting in trouble | He forgot his name | He was proud | He was asleep :: People hide what they fear to tell.
+! Two brothers lose a game. Ed cries. Sam says, "Let's play again!" What does this show? | They respond in different ways | They won | They are the same | They are not brothers :: Same problem, different response.
+! Which word helps you give a reason? | because | and | the | once :: He ran because it rained.
+#
+^ I can tell who is telling the story.
+- The one who tells the story is the **narrator**.
+- If the narrator says **I** and **my**, a character is telling it. This is **first person**.
+- If the narrator says **he, she, they**, someone outside is telling it. This is **third person**.
+- Do not count words inside speech marks. Anyone can say "I" when talking.
+> *Tim said, "I am cold." He shut the window.* Who tells the story? => Someone **outside** the story. It says *He*. The "I" is only in the speech.
+~ narrator = the one who tells the story
+~ point of view = how someone sees and thinks about things
+? *I found my shoe in the soup!* Who is telling this? | A character in the story | Someone outside the story | The shoe | The reader :: It says I and my.
+? *She climbed the hill and saw the sea.* This is | third person | first person | a poem | a label :: It says She.
+! Which sentence is first person? | We hid in my room. | They hid in a room. | He hid under the bed. | "I see you!" said the cat. :: We and my outside of speech marks.
+! *"I won!" yelled Bo. He jumped high.* Who tells the story? | Someone outside | Bo | The crowd | No one :: Outside the speech it says He.
+! How would *Goldilocks* change if Baby Bear told it? | It would tell how he felt when his chair broke | It would be the same | It would have no chair | Goldilocks would be a bear :: A new narrator gives a new point of view.
+#
+^ I can read characters in different voices.
+- Speech marks **" "** show what a character says out loud.
+- Change your voice for each one: a deep voice for a giant, a tiny one for a mouse.
+- Words like *whispered* and *shouted* tell you **how** to say it.
+- Marks help too: **?** goes up at the end, and **!** is strong.
+> *"Who is in my bed?" growled Papa Bear.* How do you read it? => In a **deep, cross** voice, going up at the end.
+~ speech marks = the marks around words that are spoken
+~ expression = feeling in your voice
+? *"Shh," whispered Nan.* How do you read it? | Very softly | Very loudly | Like a robot | Fast and high :: Whispered is the clue.
+? What do speech marks show? | Words someone says | The title | A question | The end :: They go around the spoken words.
+! *"Stop!" yelled the guard.* Which words did the guard say? | Stop! | yelled | the guard | Stop! yelled the guard :: Only the words inside the marks.
+! Why use a new voice for each character? | So people know who is talking | To be louder | To read faster | To hide mistakes :: It helps listeners follow.
+! *"Is it time to go?"* Your voice should | go up at the end | stop in the middle | be angry | get slower each word :: Questions like this rise.
+@g2 Reading information | Find facts fast and understand them.
+#
+^ I can use headings, captions and other text features.
+- A **heading** tells what a part of the page is about.
+- A **table of contents** is at the front. It lists the parts and pages.
+- An **index** is at the back. It lists topics in ABC order.
+- A **glossary** tells what special words mean. **Bold** words are often in it.
+- A **caption** tells about a picture.
+> You want to know if a book on whales tells what they eat. Where do you look first? => In the **index** or **table of contents**, for "food".
+~ heading = a title for one part
+~ index = a list of topics and pages at the back
+~ glossary = a list of words and what they mean
+? Where can you find what a bold word means? | The glossary | The cover | The page number | The caption :: It is like a small dictionary.
+? Where is the table of contents? | At the front | At the back | In the middle | On the cover :: It shows what is in the book.
+! A heading says *Where Bears Sleep*. What will you read about? | Bears' dens | What bears eat | Baby birds | Pet beds :: Headings tell the topic of the part.
+! Which lists topics in ABC order? | Index | Table of contents | Caption | Heading :: Apples, bees, corn.
+! What do the words under a photo tell you? | More about the photo | The price | The next chapter | Who owns the book :: That is a caption.
+#
+^ I can find the main idea of a paragraph.
+- A **paragraph** is a group of sentences about one idea.
+- The **main idea** is what the paragraph mostly says about its topic.
+- It is often in the **first** sentence. The other sentences give details.
+- Topic: bats. Main idea: *Bats help people.*
+> *Bats help farmers. They eat bugs that harm crops. Some bats also spread seeds.* What is the main idea? => **Bats help farmers.** The rest tells how.
+~ paragraph = sentences about one idea
+~ main idea = the most important thing it says
+? *Dogs can do many jobs. Some herd sheep. Some help blind people.* What is the main idea? | Dogs can do many jobs | Dogs herd sheep | Some people are blind | Sheep need help :: The other sentences are examples.
+? What do the other sentences in a paragraph do? | Give details | Change the topic | End the book | Name the writer :: They tell more.
+! *Deserts are hard places to live. There is little water. Days can be very hot.* What is the main idea? | Deserts are hard places to live | Days are hot | There is little water | Water is wet :: The details show why.
+! *Ice keeps food cold. It cools drinks. It helps a sore knee.* No sentence says the main idea. What is it? | Ice is useful | Food gets cold | Knees hurt | Drinks are good :: All three show how ice is used.
+! Which sentence does not belong in a paragraph about how to care for a fish? | Birds can sing. | Feed it once a day. | Keep the water clean. | Keep the tank out of the sun. :: It is not about fish.
+#
+^ I can find answers in a text.
+- Read the question first. Pick out the **key word**.
+- Look for that word, or one that means the same, in the text.
+- Read the whole sentence, and the ones near it.
+- Answer in your own words and point to your **proof**.
+> *Camels store fat in their humps. They use it when there is no food.* What is in a camel's hump? => The key word is *hump*. The text says **fat**, not water.
+~ key word = the most important word in a question
+~ proof = the words that show you are right
+? *Emperor penguin fathers keep the egg warm on their feet.* Who keeps the egg warm? | The father | The mother | The chick | A seal :: It says fathers.
+? Question: *When do owls hunt?* Which word is a good key word? | hunt | when | do | the :: Look for hunt in the text.
+! *Sloths move slowly. They come down from their tree about once a week.* How often do they come down? | About once a week | Every hour | Never | Every day :: It is in the second sentence.
+! *Some frogs freeze in winter. In spring they thaw and hop away.* What does *thaw* mean? | Get warm and soft again | Get colder | Go to sleep | Hop :: They were frozen, then it was spring.
+! The answer is not on the page. What should you do? | Look in another part or another book | Make it up | Pick the first word | Say there is no answer anywhere :: Check the index too.
+#
+^ I can compare two texts about the same thing.
+- Two books on one topic may tell **different** facts.
+- Ask: What is in **both**? What is only in **one**?
+- One may use photos and the other a chart.
+- Reading more than one helps you learn more and **check** facts.
+> Text A: *Bees make honey.* Text B: *Bees help plants make seeds.* What is the same? => **Both** tell what bees do. A is about honey and B is about plants.
+~ both = the two together
+~ topic = what it is about
+? Text A tells what sharks eat. Text B tells where sharks live. What is the same? | Both are about sharks | Both tell where they live | Both tell what they eat | Nothing :: The topic is the same.
+? Why read two books on one topic? | To learn more | To read slower | To forget the first | To mix them up :: Each may have new facts.
+! Book 1 says a blue whale is the biggest animal. Book 2 says so too. What does that tell you? | The fact is likely true | Book 2 is wrong | Whales can read | One is a story :: Two sources agree.
+! Text A says trees give shade. Text B says trees give fruit and shade. What is only in B? | Fruit | Shade | Trees | Nothing :: A does not say fruit.
+! Which sentence compares two texts? | Both tell about volcanoes, but only one has a map. | Volcanoes are hot. | I read a book. | The map is red. :: Both and but are clues.
+@g2 Writing opinions | Say what you think and tell why.
+#
+^ I can say my opinion.
+- An **opinion** is what you think or feel. A **fact** can be proved true.
+- *Dogs have four legs* is a fact. *Dogs are the best pets* is an opinion.
+- Words like *best, should, I think* and *favorite* are clues.
+- Start your writing by telling the topic and your opinion.
+> Fact or opinion? *Recess should be longer.* => **Opinion.** *Should* is a clue. Someone may not agree.
+~ opinion = what you think
+~ fact = something you can prove
+? Which one is an opinion? | Summer is the best season. | Summer comes after spring. | June is a month. | Ice is cold. :: Best tells what someone thinks.
+? Which one is a fact? | A week has seven days. | Mondays are boring. | Pizza tastes great. | Blue is the prettiest color. :: You can check it.
+! Which is a good first sentence for an opinion? | I think every class should have a pet. | Pets. | My cat is four. | The end. :: It says the topic and what you think.
+! Which word is a clue for an opinion? | should | four | Tuesday | under :: It says what someone wants.
+! *Our school has 200 students.* This is | a fact | an opinion | a question | a story :: You can count them.
+#
+^ I can give good reasons.
+- A **reason** tells **why** you think so.
+- Give at least **two** reasons.
+- A strong reason would make sense to other people. "Because I said so" is weak.
+- Add an **example** to help: *Reading is fun because you go new places. Last week I went to Mars in a book!*
+> Opinion: *We should plant trees at school.* Give a reason. => **Trees give shade on hot days**, so we can play outside.
+~ reason = why you think something
+~ example = one thing that shows what you mean
+? Opinion: *Kids should drink water.* Which is the best reason? | Your body needs it | It is a word | I said so | Water is blue :: It tells why it matters.
+? Opinion: *Cats are good pets.* Which reason fits? | They are quiet and clean | Dogs bark | I have a bike | Fish swim :: It is about cats.
+! Which is a weak reason? | Because I want it | Because it saves money | Because it keeps us safe | Because it helps us learn :: It does not help others agree.
+! Opinion: *We should read each day.* Which does not support it? | My book is red. | You learn new words. | It helps you relax. | You get better with practice. :: The color does not matter.
+! *Parks are great because you can run and climb. Last week I climbed to the top of the net!* The last sentence is | an example | the opinion | a question | the topic :: It shows what the writer means.
+#
+^ I can link my ideas.
+- **Linking words** join your opinion to your reasons.
+- *because, so, and, also, another reason, for example*.
+- *Because* comes before the reason. *So* comes before what happens.
+- Do not use *and* over and over.
+> Join: *I like winter. I can sled.* => *I like winter **because** I can sled.*
+~ linking word = a word that joins ideas
+? Which word fits? I like soup ___ it warms me up. | because | so | but | or :: The reason comes next.
+? Which phrase starts your second reason? | Another reason is | The end | Once upon a time | Dear Sir :: It tells the reader more is coming.
+! Which word fits? It was raining, ___ we stayed in. | so | because | or | also :: Staying in is what happened.
+! Which is joined best? | Bikes are great because they are fun and good for you. | Bikes and are and fun and good. | Bikes because. | Fun so bikes because great. :: It has one clear link.
+! *Snakes make good pets. ___, they do not need walks.* | For example | Because | But | Or :: It gives an example.
+#
+^ I can write an ending.
+- An ending tells the reader you are **done**.
+- Say your opinion **again** in new words.
+- You can ask the reader to do something: *Try it today!*
+- Do not start a new topic at the end.
+> Opinion: *Libraries are the best place in town.* Write an ending. => *That is why I love the library. **Come and get a book today!***
+~ ending = the last part
+~ persuade = try to get someone to agree
+? What should an ending do? | Say your opinion again | Start a new topic | Add a joke about cows | Leave out your opinion :: It wraps things up.
+? Which one sounds like an ending? | That is why we need a new slide. | First, I will tell you about slides. | One reason is safety. | Slides are tall. :: That is why looks back.
+! *I think lunch should be longer.* Which ending fits? | For these reasons, we need more time to eat. | My dog is brown. | One reason is that we eat slowly. | What is lunch? :: It says the opinion again.
+! Which order is right? | Opinion, reasons, ending | Ending, reasons, opinion | Reasons, ending, opinion | Reasons, opinion, title :: Tell it, prove it, wrap it up.
+! What is wrong with this ending? *So dogs are the best. Also, I like trains.* | It starts a new topic | It is too short | It has no letters | It says the opinion again :: Trains do not belong.
+@g2 Writing stories | Plan, write and polish a story of your own.
+#
+^ I can plan a story.
+- Decide **who** it is about, **where** it happens and what the **problem** is.
+- Plan three boxes: beginning, middle, end.
+- Know how it will end before you start.
+- A small problem is enough: a lost shoe can make a great story.
+> Plan: a snail wants to win a race. => **Beginning**: Snail enters. **Middle**: everyone laughs, and it rains. **End**: the others slip, and Snail slides across the line.
+~ plan = think out before you start
+~ problem = what goes wrong
+? What should you decide first? | Who the story is about | How many pages | The color of the pen | The last word :: You need a character.
+? Which is a problem for a story? | The bridge is broken and Goat must cross | Goat is brown | It is a sunny day | Goat has four legs :: Something is in the way.
+! Which part of the plan tells how the problem is fixed? | The end | The beginning | The title | The setting :: The end solves it.
+! Which idea is easiest to turn into a short story? | My tooth got stuck in an apple | Everything about the world | All the days of my life | A list of colors :: It is one small event.
+! What goes in the middle? | What the character tries | The title | Who wrote it | The moral only :: The middle is about trying to fix it.
+#
+^ I can use order words.
+- *First, next, then, after that, finally* help the reader follow.
+- You can also use time: *that night, the next morning, at noon, ten minutes later*.
+- Do not start every sentence with *then*.
+- Leave a small space or start a new paragraph when the time or place changes.
+> Fix: *Then I got up. Then I ate. Then I ran.* => ***When** the sun came up, I got out of bed. **After breakfast**, I ran.*
+~ order words = words that show when things happen
+? Which word tells that something is last? | finally | first | next | before :: Finally means at the end.
+? Which shows that time has passed? | The next morning | Under the table | Very red | With a smile :: It is a new day.
+! *___ we mixed the paint. After that, we painted the fence.* | First | Finally | Last | Later :: It comes before the other.
+! Which order is right? | Next, after that, finally | Finally, next, first | Last, first, next | Finally, first, then :: Finally always ends.
+! Why not write *then* every time? | It gets boring | It is spelled wrong | It is not a word | It is too long :: Use different words.
+#
+^ I can describe so the reader can see it.
+- Use your **senses**: see, hear, smell, taste, feel.
+- **Show** how someone feels: *Her hands shook* is better than *She was scared*.
+- Let characters **talk**.
+- Pick the best details. You do not need them all.
+> Show, do not tell: *It was cold.* => *My breath made little clouds, and my **toes went numb**.*
+~ senses = seeing, hearing, smelling, tasting and feeling
+~ describe = tell what something is like
+? Which uses the sense of smell? | The bread smelled warm and sweet. | The bread was brown. | The oven beeped. | The crust felt hard. :: Smelled is the clue.
+? Which shows that Kai is tired? | Kai's eyes kept closing. | Kai was tired. | Kai has eyes. | Kai is seven. :: You can see it.
+! Which sentence helps you hear? | The gate creaked open. | The gate was old. | The gate was red. | I saw a gate. :: Creaked is a sound.
+! How could you show someone is angry? | He slammed the door. | He was angry. | He had a door. | He was a man. :: The action shows it.
+! Which is the best detail for a spooky house? | A curtain moved, but no one was there | It had a kitchen | It was on Elm Street | It was built of wood :: It makes you feel afraid.
+#
+^ I can fix my mistakes.
+- **Revise** first: make the ideas better. Add, cut or move parts.
+- Then **edit**: fix spelling, capitals and marks.
+- Read it out loud, or to a friend.
+- Check: capital at the start, mark at the end, names with capitals.
+> Edit: *on monday me and sam goed to the zoo* => ***O**n **M**onday, **Sam and I went** to the zoo**.***
+~ revise = make the ideas better
+~ edit = fix spelling and marks
+? Which is revising? | Adding a better ending | Fixing a capital letter | Adding a period | Fixing the spelling of dog :: It changes the ideas.
+? Which is editing? | Changing *dawg* to *dog* | Adding a new character | Taking out a boring part | Moving the ending :: It fixes spelling.
+! Which sentence is right? | Ana and I went to the pool. | Me and Ana went to the pool. | Ana and me goed to the pool. | ana and i went to the pool. :: You would say "I went", not "me went".
+! What does a friend do well when you share your story? | Tell you which part is not clear | Rewrite it all | Laugh at spelling | Take it home :: They can see what you missed.
+! *We ran home it was late* What is missing? | A period and a capital between home and it | A question mark after we | Speech marks | Nothing :: There are two sentences.

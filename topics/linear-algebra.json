@@ -1,0 +1,306 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "linear-algebra",
+ "title": "Linear algebra",
+ "subject": "Math and statistics",
+ "grade": "university",
+ "level": "year-2",
+ "scene": "page",
+ "summary": "Solve systems, and understand spaces, eigenvalues and orthogonality.",
+ "standards": [
+  "Second-year linear algebra"
+ ],
+ "chapters": [
+  {
+   "id": "systems-and-row-reduction",
+   "title": "Systems and row reduction",
+   "goal": "I can solve Ax = b and describe all solutions.",
+   "activity": {},
+   "notes": [
+    "Row operations: swap, scale by a nonzero number, add a multiple of one row to another. They keep the solution set.",
+    "**Pivots** mark leading entries. Columns without pivots give **free variables**.",
+    "No solution if a row reads 0 = nonzero. A unique solution needs a pivot in every column.",
+    "General solution = one particular solution + all solutions of **Ax = 0**."
+   ],
+   "example": {
+    "q": "x + y = 3, 2x + 2y = 7",
+    "a": "Row 2 − 2·Row 1 gives 0 = 1: **no solution**."
+   },
+   "words": [
+    [
+     "pivot",
+     "the first nonzero entry in a row of echelon form"
+    ],
+    [
+     "free variable",
+     "a variable that can take any value"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A 3×5 matrix has 3 pivots. How many free variables does Ax = 0 have?",
+     "options": [
+      "2",
+      "3",
+      "5",
+      "0"
+     ],
+     "why": "5 columns − 3 pivots."
+    },
+    {
+     "q": "Solve x + 2y = 7, 3x − y = 0. What is x?",
+     "number": 1.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "y is 3x, so 7x is 7."
+    }
+   ],
+   "test": [
+    {
+     "q": "A homogeneous system with more unknowns than equations has…",
+     "options": [
+      "infinitely many solutions",
+      "no solution",
+      "exactly one",
+      "only zero"
+     ],
+     "why": "There is always a free variable."
+    },
+    {
+     "q": "Which is NOT an elementary row operation?",
+     "options": [
+      "Multiplying a row by 0",
+      "Swapping rows",
+      "Scaling a row by −3",
+      "Adding twice one row to another"
+     ],
+     "why": "It destroys information."
+    },
+    {
+     "q": "For which k is x + 2y = 1, 3x + ky = 5 inconsistent?",
+     "number": 6.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3 × 2 = 6"
+    }
+   ]
+  },
+  {
+   "id": "matrices-and-determinants",
+   "title": "Matrices and determinants",
+   "goal": "I can multiply and invert matrices and use determinants.",
+   "activity": {},
+   "notes": [
+    "(AB)_{ij} = row i of A · column j of B. In general **AB ≠ BA**. (AB)^{−1} = B^{−1}A^{−1}, (AB)^{T} = B^{T}A^{T}.",
+    "2×2: det = ad − bc, and A^{−1} = (1/det)[d −b; −c a].",
+    "**det ≠ 0 ⇔ invertible ⇔ independent columns ⇔ only x = 0 solves Ax = 0**.",
+    "det(AB) = det A det B; det(cA) = c^{n} det A; a swap flips the sign. |det| is a volume scale factor."
+   ],
+   "example": {
+    "q": "det [3 1; 4 2]",
+    "a": "6 − 4 = **2**, so it is invertible."
+   },
+   "words": [
+    [
+     "determinant",
+     "the signed volume scale factor of a matrix"
+    ],
+    [
+     "invertible",
+     "having a matrix that undoes it"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Find det [2 5; 1 4].",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2 × 4 − 5 × 1 = 3"
+    },
+    {
+     "q": "(AB)⁻¹ equals…",
+     "options": [
+      "B⁻¹A⁻¹",
+      "A⁻¹B⁻¹",
+      "AB⁻¹",
+      "(BA)⁻¹ always"
+     ],
+     "why": "Undo the last step first."
+    }
+   ],
+   "test": [
+    {
+     "q": "A is 3×3 with det A = 2. What is det(3A)?",
+     "number": 54.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3 × 3 × 3 × 2 = 54"
+    },
+    {
+     "q": "det A = 0 means…",
+     "options": [
+      "the columns are dependent",
+      "A = 0",
+      "A is invertible",
+      "Ax = b always has a solution"
+     ],
+     "why": "The volume collapses."
+    },
+    {
+     "q": "det A = 4 and det B = −3. What is det(AB⁻¹) to 2 decimals?",
+     "number": -1.33,
+     "unit": "",
+     "tolerance": 0.01,
+     "why": "4 ÷ (−3) = −1.33"
+    }
+   ]
+  },
+  {
+   "id": "vector-spaces-basis-and-rank",
+   "title": "Vector spaces, basis and rank",
+   "goal": "I can test for subspaces and find bases and dimensions.",
+   "activity": {},
+   "notes": [
+    "A **subspace** contains 0 and is closed under addition and scaling.",
+    "A **basis** is independent and spans. Every basis has the same size: the **dimension**.",
+    "**Column space**: pivot columns of the original A. **Null space**: solutions of Ax = 0.",
+    "**Rank–nullity**: rank + nullity = number of columns. Row rank = column rank."
+   ],
+   "example": {
+    "q": "A is 4×6 with rank 3. Nullity?",
+    "a": "6 − 3 = **3**."
+   },
+   "words": [
+    [
+     "span",
+     "all linear combinations of a set of vectors"
+    ],
+    [
+     "rank",
+     "the dimension of the column space"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which is a subspace of R²?",
+     "options": [
+      "the line y = 3x",
+      "the line y = 3x + 1",
+      "the first quadrant",
+      "the unit circle"
+     ],
+     "why": "It passes through 0 and is closed."
+    },
+    {
+     "q": "A 5×8 matrix has rank 5. What is its nullity?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "8 − 5 = 3"
+    }
+   ],
+   "test": [
+    {
+     "q": "What is the dimension of the space of 2×2 symmetric matrices?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "The entries a, b = c and d are free: three of them."
+    },
+    {
+     "q": "Four vectors in R³ are always…",
+     "options": [
+      "dependent",
+      "independent",
+      "a basis",
+      "orthogonal"
+     ],
+     "why": "At most 3 can be independent."
+    },
+    {
+     "q": "For which b can Ax = b be solved?",
+     "options": [
+      "b in the column space of A",
+      "b in the null space",
+      "every b",
+      "only b = 0"
+     ],
+     "why": "Ax is a combination of the columns."
+    }
+   ]
+  },
+  {
+   "id": "eigenvalues-and-orthogonality",
+   "title": "Eigenvalues and orthogonality",
+   "goal": "I can diagonalize a matrix and project onto a subspace.",
+   "activity": {},
+   "notes": [
+    "**Av = λv**, v ≠ 0. Solve **det(A − λI) = 0**. Trace = sum and det = product of eigenvalues.",
+    "A is **diagonalizable** (A = PDP^{−1}) iff it has n independent eigenvectors. n distinct eigenvalues are enough. Then A^{k} = PD^{k}P^{−1}.",
+    "**Spectral theorem**: a real symmetric matrix has real eigenvalues and an orthonormal eigenbasis.",
+    "Projection of b on a: (a·b / a·a) a. **Least squares**: A^{T}Ax̂ = A^{T}b."
+   ],
+   "example": {
+    "q": "[2 1; 1 2]",
+    "a": "λ^{2} − 4λ + 3 = 0, **λ = 1, 3** with eigenvectors (1, −1), (1, 1)."
+   },
+   "words": [
+    [
+     "eigenvector",
+     "a nonzero vector that a matrix only stretches"
+    ],
+    [
+     "orthogonal",
+     "at right angles; dot product zero"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A 2×2 matrix has trace 7 and one eigenvalue 2. What is the other?",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "7 − 2 = 5"
+    },
+    {
+     "q": "0 is an eigenvalue of A exactly when…",
+     "options": [
+      "A is not invertible",
+      "A = 0",
+      "A is symmetric",
+      "A is diagonal"
+     ],
+     "why": "det A is the product of the eigenvalues."
+    }
+   ],
+   "test": [
+    {
+     "q": "Which matrix is NOT diagonalizable?",
+     "options": [
+      "[1 1; 0 1]",
+      "[1 0; 0 1]",
+      "[2 1; 1 2]",
+      "[1 0; 0 3]"
+     ],
+     "why": "λ = 1 twice, but only one eigenvector."
+    },
+    {
+     "q": "Project b = (3, 4) onto a = (1, 0). What is the first component?",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3 × 1 + 4 × 0 = 3"
+    },
+    {
+     "q": "A has eigenvalues 2 and 5. What is the largest eigenvalue of A³?",
+     "number": 125.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "5 × 5 × 5 = 125"
+    }
+   ]
+  }
+ ]
+}

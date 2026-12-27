@@ -1,0 +1,713 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "waves",
+ "title": "Waves, sound and light",
+ "subject": "Science",
+ "grade": "middle",
+ "level": "grade-8",
+ "scene": "wave",
+ "summary": "Shake a rope, squeeze some air, and learn the rules every wave follows.",
+ "standards": [
+  "NGSS MS-PS4-1",
+  "MS-PS4-2",
+  "MS-PS4-3"
+ ],
+ "chapters": [
+  {
+   "id": "what-a-wave-carries",
+   "title": "What a wave carries",
+   "goal": "I can explain that waves transfer energy, not matter.",
+   "activity": {
+    "text": "Watch only the yellow bead. The wave runs to the right. Does the bead go with it?",
+    "camera": "rope",
+    "set": {
+     "params": {
+      "amp": 0.35,
+      "length": 1.2,
+      "freq": 0.8
+     },
+     "layers": {
+      "rope": true,
+      "air": false,
+      "marks": false,
+      "second": false
+     },
+     "playing": true
+    }
+   },
+   "notes": [
+    "A **wave** is a disturbance that carries **energy** from place to place.",
+    "The material a wave moves through is its **medium**. The medium moves back and forth but does **not** travel along.",
+    "**Mechanical waves** (sound, water, rope, earthquake) need a medium.",
+    "**Electromagnetic waves** (light, radio, X-rays) do not. They can cross empty space."
+   ],
+   "example": {
+    "q": "A duck sits on a pond as waves pass. Does it get carried to the shore?",
+    "a": "No. It mostly **bobs up and down**. The energy moves to the shore, not the water."
+   },
+   "words": [
+    [
+     "wave",
+     "a disturbance that transfers energy"
+    ],
+    [
+     "medium",
+     "the material a mechanical wave travels through"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "What does a wave transfer?",
+     "options": [
+      "Energy",
+      "Matter",
+      "Water",
+      "Particles"
+     ],
+     "why": "The medium returns to where it was."
+    },
+    {
+     "q": "Which wave can travel through empty space?",
+     "options": [
+      "Light",
+      "Sound",
+      "A water wave",
+      "A rope wave"
+     ],
+     "why": "Light is electromagnetic."
+    }
+   ],
+   "test": [
+    {
+     "q": "An explosion on the Moon could be seen but not heard by an astronaut. Why?",
+     "options": [
+      "Sound needs a medium",
+      "Light is louder",
+      "The Moon has no gravity",
+      "Sound is slower than light"
+     ],
+     "why": "There is no air to carry sound."
+    },
+    {
+     "q": "As a wave passes along a rope, one point on the rope…",
+     "options": [
+      "moves up and down",
+      "travels to the end",
+      "stays completely still",
+      "spins around"
+     ],
+     "why": "It returns to its starting place."
+    },
+    {
+     "q": "Which of these is a mechanical wave?",
+     "options": [
+      "Sound",
+      "Radio",
+      "X-ray",
+      "Sunlight"
+     ],
+     "why": "Sound needs matter to travel through."
+    }
+   ]
+  },
+  {
+   "id": "two-kinds-of-motion",
+   "title": "Two kinds of motion",
+   "goal": "I can compare transverse and longitudinal waves.",
+   "activity": {
+    "text": "The rope moves up and down. The air particles below move left and right. Both waves travel to the right.",
+    "camera": "both",
+    "set": {
+     "params": {
+      "amp": 0.35,
+      "length": 1.2,
+      "freq": 0.8
+     },
+     "layers": {
+      "rope": true,
+      "air": true,
+      "marks": false,
+      "second": false
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "pick",
+     "prompt": "Click the wave that is like sound.",
+     "accept": [
+      "air"
+     ],
+     "wrong": {
+      "rope": "This one moves up and down, across the direction of travel."
+     },
+     "hints": [
+      "Sound moves through air.",
+      "Look for bunching up and spreading out."
+     ],
+     "success": "In sound, particles move back and forth along the direction of travel."
+    }
+   },
+   "notes": [
+    "**Transverse**: the medium moves **at right angles** to the direction of travel. Examples: light, a shaken rope. It has **crests** and **troughs**.",
+    "**Longitudinal**: the medium moves **parallel** to the direction of travel. Example: sound. It has **compressions** and **rarefactions**.",
+    "Earthquakes make both: P waves are longitudinal and arrive first; S waves are transverse."
+   ],
+   "example": {
+    "q": "A spring toy is pushed and pulled along its length. Which kind of wave is it?",
+    "a": "The coils move in the same direction as the wave, so it is **longitudinal**."
+   },
+   "words": [
+    [
+     "transverse wave",
+     "a wave whose medium moves across the direction of travel"
+    ],
+    [
+     "longitudinal wave",
+     "a wave whose medium moves along the direction of travel"
+    ],
+    [
+     "compression",
+     "a place where particles are crowded together"
+    ],
+    [
+     "rarefaction",
+     "a place where particles are spread apart"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Sound is which kind of wave?",
+     "options": [
+      "Longitudinal",
+      "Transverse",
+      "Electromagnetic",
+      "Surface"
+     ],
+     "why": "Air particles move back and forth along its path."
+    },
+    {
+     "q": "The top of a transverse wave is the…",
+     "options": [
+      "crest",
+      "trough",
+      "compression",
+      "node"
+     ],
+     "why": "The bottom is the trough."
+    }
+   ],
+   "test": [
+    {
+     "q": "In a compression, particles are…",
+     "options": [
+      "close together",
+      "far apart",
+      "standing still",
+      "missing"
+     ],
+     "why": "High pressure."
+    },
+    {
+     "q": "In which wave do particles move at right angles to the wave's direction?",
+     "options": [
+      "Transverse",
+      "Longitudinal",
+      "Sound",
+      "P wave"
+     ],
+     "why": "Like a rope shaken up and down."
+    },
+    {
+     "q": "Which part of a sound wave has the lowest pressure?",
+     "options": [
+      "Rarefaction",
+      "Compression",
+      "Crest",
+      "Amplitude"
+     ],
+     "why": "Particles are spread out there."
+    }
+   ]
+  },
+  {
+   "id": "measuring-waves",
+   "title": "Measuring waves",
+   "goal": "I can identify amplitude, wavelength, frequency and period.",
+   "activity": {
+    "text": "Two arrows measure the wave. Change one slider at a time and see which arrow changes.",
+    "camera": "rope",
+    "set": {
+     "params": {
+      "amp": 0.35,
+      "length": 1.2,
+      "freq": 0.8
+     },
+     "layers": {
+      "rope": true,
+      "air": false,
+      "marks": true,
+      "second": false
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make a wave with a period of 0.5 seconds.",
+     "goal": {
+      "measure": "period",
+      "op": "between",
+      "value": [
+       0.49,
+       0.51
+      ]
+     },
+     "watch": "period",
+     "hold": 0.6,
+     "hints": [
+      "The period is the time for one wave.",
+      "How many waves fit in one second?"
+     ],
+     "success": "Two waves a second means half a second each."
+    }
+   },
+   "notes": [
+    "**Amplitude**: from rest to crest. It shows how much **energy** the wave has.",
+    "**Wavelength** (λ): from one crest to the next, in meters.",
+    "**Frequency** (f): waves per second, in **hertz (Hz)**.",
+    "**Period** (T): the time for one wave. **T = 1 ÷ f**.",
+    "Doubling the amplitude gives **four times** the energy."
+   ],
+   "example": {
+    "q": "12 waves pass a dock in 4 seconds. Find the frequency and period.",
+    "a": "f = 12 ÷ 4 = **3 Hz**. T = 1 ÷ 3 = about **0.33 s**."
+   },
+   "words": [
+    [
+     "amplitude",
+     "the distance from rest to a crest"
+    ],
+    [
+     "wavelength",
+     "the distance from one crest to the next"
+    ],
+    [
+     "frequency",
+     "the number of waves each second, in hertz"
+    ],
+    [
+     "period",
+     "the time for one full wave"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Frequency is measured in…",
+     "options": [
+      "hertz",
+      "meters",
+      "seconds",
+      "joules"
+     ],
+     "why": "One hertz is one wave each second."
+    },
+    {
+     "q": "Which property shows a wave's energy?",
+     "options": [
+      "Amplitude",
+      "Period",
+      "Color",
+      "Medium"
+     ],
+     "why": "Bigger amplitude, more energy."
+    }
+   ],
+   "test": [
+    {
+     "q": "20 waves pass in 5 seconds. What is the frequency?",
+     "number": 4.0,
+     "unit": "Hz",
+     "tolerance": 0.0,
+     "why": "20 ÷ 5."
+    },
+    {
+     "q": "A wave has a frequency of 10 Hz. What is its period?",
+     "number": 0.1,
+     "unit": "s",
+     "tolerance": 0.001,
+     "why": "1 ÷ 10."
+    },
+    {
+     "q": "A wave measures 6 cm from its lowest point to its highest. What is its amplitude?",
+     "options": [
+      "3 cm",
+      "6 cm",
+      "12 cm",
+      "1.5 cm"
+     ],
+     "why": "Amplitude is from rest to crest, half of the total height."
+    }
+   ]
+  },
+  {
+   "id": "wave-speed",
+   "title": "Wave speed",
+   "goal": "I can use speed = frequency × wavelength.",
+   "activity": {
+    "text": "Raise the frequency, then the wavelength. Watch the wave speed reading.",
+    "camera": "rope",
+    "set": {
+     "params": {
+      "amp": 0.35,
+      "length": 1.2,
+      "freq": 0.8
+     },
+     "layers": {
+      "rope": true,
+      "air": false,
+      "marks": true,
+      "second": false
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make a wave that moves at 3 m/s with a wavelength of 1.5 m.",
+     "goal": {
+      "all": [
+       {
+        "measure": "speed",
+        "op": "between",
+        "value": [
+         2.95,
+         3.05
+        ]
+       },
+       {
+        "measure": "wavelength",
+        "op": "between",
+        "value": [
+         1.47,
+         1.53
+        ]
+       }
+      ]
+     },
+     "watch": "speed",
+     "hold": 0.6,
+     "hints": [
+      "Set the wavelength first.",
+      "What times 1.5 makes 3?"
+     ],
+     "success": "Speed is frequency times wavelength: 2 × 1.5 = 3."
+    }
+   },
+   "notes": [
+    "**v = f × λ**: speed = frequency × wavelength.",
+    "Speed depends on the **medium**. Sound: about 343 m/s in air, 1,480 in water, 5,000 or more in steel. It is usually fastest in **solids**.",
+    "Light travels at **300,000 km/s** in empty space and slows down in water or glass.",
+    "In the same medium, higher frequency means **shorter** wavelength, because the speed stays the same."
+   ],
+   "example": {
+    "q": "A sound in air has a frequency of 686 Hz. Speed is 343 m/s. Find the wavelength.",
+    "a": "λ = v ÷ f = 343 ÷ 686 = **0.5 m**."
+   },
+   "words": [
+    [
+     "wave speed",
+     "how fast a wave travels: frequency × wavelength"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A wave has f = 5 Hz and λ = 2 m. What is its speed?",
+     "options": [
+      "10 m/s",
+      "2.5 m/s",
+      "7 m/s",
+      "0.4 m/s"
+     ],
+     "why": "5 × 2."
+    },
+    {
+     "q": "Sound usually travels fastest through…",
+     "options": [
+      "solids",
+      "gases",
+      "liquids",
+      "empty space"
+     ],
+     "why": "Particles are close and tightly linked."
+    }
+   ],
+   "test": [
+    {
+     "q": "A wave travels at 24 m/s with a wavelength of 3 m. What is its frequency?",
+     "number": 8.0,
+     "unit": "Hz",
+     "tolerance": 0.0,
+     "why": "24 ÷ 3."
+    },
+    {
+     "q": "In the same medium, the frequency doubles. The wavelength…",
+     "options": [
+      "halves",
+      "doubles",
+      "stays the same",
+      "becomes four times longer"
+     ],
+     "why": "The speed stays the same."
+    },
+    {
+     "q": "You see lightning and hear thunder 6 seconds later. Sound travels 340 m/s. How many meters away was it?",
+     "number": 2040.0,
+     "unit": "m",
+     "tolerance": 10.0,
+     "why": "340 × 6 = 2,040 m."
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "title": "Sound",
+   "goal": "I can connect pitch and loudness to frequency and amplitude.",
+   "activity": {
+    "text": "Change frequency, then amplitude. One would change the note you hear. The other would change how loud it is.",
+    "camera": "air",
+    "set": {
+     "params": {
+      "amp": 0.35,
+      "length": 0.8,
+      "freq": 1.5
+     },
+     "layers": {
+      "rope": false,
+      "air": true,
+      "marks": false,
+      "second": false
+     },
+     "playing": true
+    }
+   },
+   "notes": [
+    "Sound begins with a **vibration**.",
+    "**Pitch** is how high or low a sound is. Higher **frequency** means higher pitch.",
+    "**Loudness** depends on **amplitude**. It is measured in **decibels (dB)**. Above about 85 dB, sound can harm hearing over time.",
+    "Humans hear about **20 to 20,000 Hz**. Above that is **ultrasound**.",
+    "**Echoes** are reflected sound. Bats and sonar use them to find things.",
+    "The **Doppler effect**: a siren sounds higher as it comes toward you and lower as it goes away."
+   ],
+   "example": {
+    "q": "A boat's sonar pulse returns after 0.4 s. Sound in water travels 1,500 m/s. How deep is it?",
+    "a": "The sound goes down **and** back: 1,500 × 0.4 = 600 m, so the depth is 600 ÷ 2 = **300 m**."
+   },
+   "words": [
+    [
+     "pitch",
+     "how high or low a sound seems"
+    ],
+    [
+     "decibel",
+     "the unit for sound level"
+    ],
+    [
+     "echo",
+     "a reflected sound"
+    ],
+    [
+     "Doppler effect",
+     "the change in pitch when a sound source moves"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A higher-pitched sound has a higher…",
+     "options": [
+      "frequency",
+      "amplitude",
+      "speed",
+      "wavelength"
+     ],
+     "why": "Pitch goes with frequency."
+    },
+    {
+     "q": "You turn up the volume. What increases?",
+     "options": [
+      "Amplitude",
+      "Frequency",
+      "Pitch",
+      "Speed"
+     ],
+     "why": "Louder sounds carry more energy."
+    }
+   ],
+   "test": [
+    {
+     "q": "A guitar string is made shorter. It vibrates faster, so the pitch…",
+     "options": [
+      "goes up",
+      "goes down",
+      "stays the same",
+      "disappears"
+     ],
+     "why": "Faster vibration means higher frequency."
+    },
+    {
+     "q": "A sonar echo returns in 2 s. Sound travels at 1,500 m/s in water. How deep is the water in meters?",
+     "number": 1500.0,
+     "unit": "m",
+     "tolerance": 0.0,
+     "why": "1,500 × 2 ÷ 2, because it goes down and back."
+    },
+    {
+     "q": "As an ambulance drives away, its siren sounds…",
+     "options": [
+      "lower",
+      "higher",
+      "the same",
+      "silent"
+     ],
+     "why": "The waves reaching you are stretched out."
+    }
+   ]
+  },
+  {
+   "id": "light-and-what-waves-do",
+   "title": "Light and what waves do",
+   "goal": "I can describe reflection, refraction, diffraction, interference and the EM spectrum.",
+   "activity": {
+    "text": "A second, blue wave has joined. The white beads show the two added together. Shift the second wave.",
+    "camera": "front",
+    "set": {
+     "params": {
+      "amp": 0.35,
+      "length": 1.2,
+      "freq": 0.8,
+      "amp2": 0.35,
+      "phase": 0
+     },
+     "layers": {
+      "rope": true,
+      "air": false,
+      "marks": false,
+      "second": true
+     },
+     "playing": true
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Make the two waves cancel out.",
+     "goal": {
+      "all": [
+       {
+        "measure": "total",
+        "op": "<",
+        "value": 0.03
+       },
+       {
+        "param": "amp",
+        "op": ">=",
+        "value": 0.1
+       }
+      ]
+     },
+     "watch": "total",
+     "hold": 0.6,
+     "hints": [
+      "Crests must meet troughs.",
+      "Shift by half a wave: 180°."
+     ],
+     "success": "Two waves can add up to nothing. That is destructive interference."
+    }
+   },
+   "notes": [
+    "**Reflection**: bouncing off. The angle in equals the angle out.",
+    "**Refraction**: bending when a wave changes speed in a new medium. This is why a straw looks bent in water.",
+    "**Diffraction**: spreading around edges and through gaps.",
+    "**Interference**: waves adding. **Constructive** makes a bigger wave; **destructive** makes a smaller one.",
+    "**Electromagnetic spectrum**, from long wavelength to short: **radio, microwave, infrared, visible, ultraviolet, X-ray, gamma**. Shorter waves carry more energy.",
+    "Visible colors run red (longest) to violet (shortest). An object's color is the light it **reflects**."
+   ],
+   "example": {
+    "q": "A red apple is in pure blue light. What color does it look?",
+    "a": "It reflects red and absorbs blue. There is no red light to reflect, so it looks **black**."
+   },
+   "words": [
+    [
+     "reflection",
+     "a wave bouncing off a surface"
+    ],
+    [
+     "refraction",
+     "a wave bending as its speed changes"
+    ],
+    [
+     "diffraction",
+     "a wave spreading around an edge or through a gap"
+    ],
+    [
+     "interference",
+     "waves combining when they meet"
+    ],
+    [
+     "electromagnetic spectrum",
+     "all the kinds of light, from radio to gamma"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "A straw looks bent in a glass of water because of…",
+     "options": [
+      "refraction",
+      "reflection",
+      "diffraction",
+      "absorption"
+     ],
+     "why": "Light changes speed as it leaves the water."
+    },
+    {
+     "q": "Which has the longest wavelength?",
+     "options": [
+      "Radio waves",
+      "Visible light",
+      "X-rays",
+      "Gamma rays"
+     ],
+     "why": "Radio waves can be many meters long."
+    }
+   ],
+   "test": [
+    {
+     "q": "Two crests meet. What happens?",
+     "options": [
+      "They add to make a bigger crest",
+      "They cancel",
+      "They bounce back",
+      "They stop"
+     ],
+     "why": "Constructive interference."
+    },
+    {
+     "q": "Light hits a mirror at 35° from the normal. It leaves at…",
+     "options": [
+      "35°",
+      "55°",
+      "70°",
+      "90°"
+     ],
+     "why": "The angles are equal."
+    },
+    {
+     "q": "A leaf looks green because it…",
+     "options": [
+      "reflects green light",
+      "absorbs green light",
+      "makes green light",
+      "bends green light"
+     ],
+     "why": "The other colors are mostly absorbed."
+    }
+   ]
+  }
+ ]
+}

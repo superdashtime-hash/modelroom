@@ -1,0 +1,412 @@
+@g9 Human geography | Why people live, move and build where they do.
+#
+^ I can analyze population.
+. Turn the globe. Most people live between 20° and 60° north. | {}
+- **Density**: arithmetic (people ÷ land), physiological (÷ farmland). **CBR, CDR**, **natural increase** = (CBR − CDR)/10 %. **TFR 2.1** = replacement.
+- **Demographic transition**: 1 high/high → 2 death falls → 3 birth falls → 4 low/low → 5 decline.
+- **Population pyramid**: wide base = young; narrow = aging (Japan).
+- **Dependency ratio**. **Malthus** vs. **Boserup**.
+> CBR 30, CDR 10 => **2%** a year; doubles in about 35 years
+~ natural increase = births minus deaths
+~ total fertility rate = average children per woman
+?n CBR is 24 and CDR is 8 per 1,000. What is the natural increase in percent? | 1.6 | % | 0 :: (24 − 8) ÷ 10 = 1.6
+? A pyramid with a wide base shows | fast growth | decline | aging | no births :: Many children.
+! Death rates fall but births stay high in stage | 2 | 1 | 4 | 5 :: Boom.
+!n A growth rate of 2% doubles a population in about how many years (rule of 70)? | 35 | years | 0 :: 70 ÷ 2 = 35
+! Malthus feared that population would outgrow | food | land for cities | gold | water only :: Arithmetic vs. geometric.
+#
+^ I can explain migration.
+. Trace a route from Syria to Germany, then from Mexico to the US. | {}
+- **Push/pull**: economic, political, environmental, social. **Voluntary** vs. **forced**. **Refugee** (crossed a border), **IDP** (did not), **asylum seeker**.
+- **Ravenstein**: most go short distances, in steps. **Chain migration**. **Intervening obstacles**.
+- **Remittances**: money sent home. **Brain drain**.
+- **Guest workers**.
+> Doctors leave Ghana for the UK => **Brain drain**
+~ refugee = a person forced to flee to another country
+~ remittance = money migrants send home
+? A person who flees war but stays in the country is | an internally displaced person | a refugee | a tourist | a guest worker :: IDP.
+? Following relatives who moved earlier is | chain migration | brain drain | forced | step only :: Links.
+! *Good jobs* is a | pull factor | push factor | obstacle | remittance :: Attracts.
+! A mountain range on the way is an | intervening obstacle | intervening opportunity | pull | origin :: Barrier.
+! For sending countries, a benefit is | remittances | loss of doctors | fewer farmers | higher rent :: Income.
+#
+^ I can explain urbanization.
+. Find megacities: Tokyo, Delhi, Shanghai, São Paulo, Lagos. | {}
+- Over **56%** of people are urban. **Megacity**: 10 million+.
+- **Models**: **concentric** (Burgess), **sector** (Hoyt), **multiple nuclei**. **CBD**.
+- **Suburbanization**, sprawl, **gentrification**, informal settlements (favelas).
+- **Rank-size** rule; **primate city** (Paris, Bangkok). **Central place** theory.
+- **Smart growth**, transit, green space.
+> Old cheap area gets cafes and rising rent => **Gentrification**
+~ urbanization = growth in the share of people in cities
+~ primate city = a city far larger than any other in its country
+? A primate city is | much larger than the second city | full of apes | a capital always | the oldest :: At least twice.
+? Rings around a center are the | concentric zone model | sector model | multiple nuclei | grid :: Burgess.
+! A drawback of gentrification is | poorer residents pushed out | more trees | better roads | less crime :: Rent.
+! Urban sprawl increases | car use | farmland | density | walking :: Spread out.
+!n Rank-size rule: the largest city has 9 million. How many million should the 3rd have? | 3 | million | 0 :: 9 ÷ 3 = 3
+#
+^ I can analyze culture.
+. Follow English from Britain to its colonies: relocation diffusion. | {}
+- **Diffusion**: **relocation** (people carry), **expansion**: contagious, **hierarchical** (big cities first), stimulus.
+- **Folk** vs. **popular** culture. **Acculturation, assimilation, syncretism**. **Cultural landscape** (Sauer).
+- **Language families**: Indo-European largest. **Lingua franca**. **Religion**: universalizing (Christianity, Islam, Buddhism) vs. ethnic (Hinduism, Judaism).
+- **Ethnocentrism** vs. **cultural relativism**. Globalization.
+> A style starts in Paris, then big cities, then towns => **Hierarchical**
+~ cultural diffusion = the spread of ideas and customs
+~ lingua franca = a shared language between speakers of different ones
+? McDonald's sells the McAloo Tikki in India. This is | stimulus diffusion | relocation | assimilation | folk culture :: Idea adapted.
+? Judging others by your own culture is | ethnocentrism | relativism | syncretism | diffusion :: Unfair.
+! Which is a universalizing religion? | Islam | Judaism | Hinduism | Shinto :: Seeks converts.
+! Vodou blends African and Catholic ideas: | syncretism | isolation | contagious diffusion | folk music :: Mix.
+! Swahili in East Africa works as a | lingua franca | dialect of English | dead language | language family :: Trade.
+@g9 Ancient civilizations | Rivers, empires and the ideas they left us.
+#
+^ I can compare river valley civilizations.
+- **Mesopotamia** (Tigris–Euphrates, ~3500 BCE): city-states, **cuneiform**, ziggurats, **Hammurabi**; unpredictable floods. **Egypt** (Nile): **pharaoh**, hieroglyphs, regular floods, safe deserts. **Indus**: planned **Mohenjo-Daro**, drains; script unread. **China** (Huang He): **Shang**, oracle bones; **Mandate of Heaven** (Zhou).
+- Civilization: cities, government, religion, social classes, writing, specialized jobs.
+- Neolithic Revolution → surplus.
+> Dark view of gods, open plain, sudden floods => **Mesopotamia**
+~ surplus = more than is needed
+~ city-state = a city that rules itself and nearby land
+? Which had grid streets and drains? | Indus Valley | Egypt | Mesopotamia | Shang :: Mohenjo-Daro.
+? The Mandate of Heaven explained | why dynasties rise and fall | floods | writing | trade :: Loss of virtue.
+! What made specialized jobs possible? | Food surplus | War | Writing | Metal :: Not all must farm.
+! Hammurabi's Code set punishment by | social class | age only | chance | wealth in gold :: Unequal.
+! Why was Egypt more stable than Mesopotamia? | Deserts protected it and floods were regular | It had no king | It was larger | It had no religion :: Geography.
+#
+^ I can explain classical Greece.
+- **Polis**: **Athens** (direct democracy; Solon, Cleisthenes, **Pericles**), **Sparta** (military, helots). **Persian Wars** (Marathon 490, Salamis 480) → **Golden Age** → **Peloponnesian War** 431–404.
+- **Socrates → Plato → Aristotle**. Drama, Parthenon, history (Herodotus, Thucydides).
+- **Alexander** (336–323): **Hellenistic** mix; Alexandria: Euclid, Archimedes, Eratosthenes.
+- Limits: no women, slaves, foreigners vote.
+> Mixed Greek, Egyptian, Persian and Indian culture => **Hellenistic**
+~ polis = a Greek city-state
+~ direct democracy = citizens vote on laws themselves
+? Asking questions to test ideas is the method of | Socrates | Pericles | Alexander | Homer :: Socratic.
+? Athenian democracy was direct since | citizens voted on laws | they elected a king | all adults voted | senators ruled :: Assembly.
+! Order: | Persian Wars, Golden Age, Peloponnesian War, Alexander | Alexander, Persian Wars, Golden Age, Peloponnesian War | Golden Age, Alexander, Persian Wars, Peloponnesian War | Peloponnesian War, Persian Wars, Alexander, Golden Age :: 490, 460, 431, 336.
+! Why did Greece form many small states? | Mountains and sea | Flat plains | One river | A king's law :: Geography.
+! Helots were | Sparta's enslaved farmers | Athenian judges | priests | sailors :: Fear of revolt.
+#
+^ I can explain Rome.
+- **Republic** (509 BCE): consuls, **Senate**, **plebeians'** tribunes, **Twelve Tables**. **Punic Wars** (Hannibal). Slaves, land gap → Gracchi → **Caesar** (44 BCE) → **Augustus** 27 BCE: Empire, **Pax Romana**.
+- Roads, **aqueducts**, concrete, law (*innocent until proven guilty*), Latin.
+- **Christianity**: Constantine 313; official 380.
+- **Fall of the West 476**: invasions, inflation, civil war, division. **East**: Byzantium to 1453.
+> US Senate, veto, republic => from **Rome**
+~ republic = a state ruled by elected representatives
+~ Pax Romana = about 200 years of Roman peace
+? The Punic Wars were against | Carthage | Greece | Persia | Gaul :: Hannibal.
+? Who made Christianity legal? | Constantine | Nero | Augustus | Trajan :: Edict of Milan.
+! Which best describes the fall of Rome? | Many causes over time | One battle | A volcano | A flood :: Complex.
+! Pax Romana helped trade because | roads were safe and laws shared | tax ended | ships were banned | all spoke Greek only :: Unity.
+! Caesar was killed because senators feared | he would be king | he was weak | Carthage | plague :: Ides of March.
+#
+^ I can explain Han China and Gupta India.
+- **Qin** (221 BCE): Shi Huangdi, Legalism, wall, standard writing. **Han** (206 BCE–220 CE): Confucian **civil service**, paper, seismograph, **Silk Road**.
+- **Philosophies**: **Confucianism** (roles, respect), **Daoism** (nature, *wu wei*), **Legalism** (strict law).
+- India: **Maurya**: **Ashoka** (Buddhism after Kalinga). **Gupta** (320–550): **zero, decimal**, pi, medicine, Sanskrit drama (Kalidasa). **Caste**.
+- Han and Rome compared: roads, bureaucracy, similar size.
+> *Rule by harsh laws and rewards* => **Legalism**
+~ bureaucracy = government run by trained officials
+~ civil service = government jobs earned by exam
+? Han officials were chosen more and more by | exams on Confucius | lottery | gold | war :: Merit.
+? Gupta mathematicians gave the world | zero as a number | geometry | Roman numerals | paper :: Decimal system.
+! Ashoka turned to Buddhism after | the bloody war at Kalinga | a dream of silk | Alexander's visit | a flood :: Pillars.
+! *Go with the flow of nature* fits | Daoism | Legalism | Confucianism | Judaism :: Wu wei.
+! Rome and Han both fell partly due to | invasions and weak central rule | volcanoes | no roads | zero :: Shared pattern.
+@g9 World religions | Learn what billions believe, with respect and care.
+#
+^ I can explain Hinduism and Buddhism.
+- **Hinduism** (India, ~1500 BCE+; no single founder): **Vedas, Upanishads, Bhagavad Gita**; **Brahman**; Vishnu, Shiva, Devi; **dharma** (duty), **karma, samsara** (rebirth), **moksha** (release). ~1.2 billion.
+- **Buddhism**: **Siddhartha Gautama** (~5th c. BCE). **Four Noble Truths**: suffering; craving; it can end; **Eightfold Path**. **Nirvana**. **Theravada**, **Mahayana**, Vajrayana.
+- Differ: Buddha rejected the Vedas' authority and caste.
+- Shared: karma, rebirth.
+> *Suffering comes from craving* => **Second** Noble Truth
+~ dharma = duty and right order (Hinduism); the Buddha's teaching (Buddhism)
+~ nirvana = release from suffering and rebirth
+? Release from rebirth in Hinduism is | moksha | karma | dharma | caste :: Goal.
+? The Eightfold Path is | the way to end suffering | a road in India | eight gods | a caste list :: Fourth Truth.
+! Both religions share the idea of | karma and rebirth | one creator God | the Vedas | a prophet :: India.
+! Buddhism spread to China mainly by | the Silk Road | conquest | the Nile | radio :: Trade.
+! Who has no single founder? | Hinduism | Buddhism | Islam | Christianity :: Grew over time.
+#
+^ I can explain Judaism.
+- First lasting **monotheism**: one God, **covenant** with **Abraham**; **Moses**, Exodus, **Ten Commandments**. **Torah**; Tanakh; **Talmud**.
+- **Sabbath** (Friday sunset–Saturday), **kosher**, synagogue, rabbi. **Passover, Rosh Hashanah, Yom Kippur**, Hanukkah.
+- **Diaspora**: after Babylon (586 BCE) and Rome (70 CE). **Antisemitism**; Holocaust; Israel 1948.
+- **Orthodox, Conservative, Reform**. ~15 million.
+> Meal recalling escape from Egypt => **Passover**
+~ covenant = a sacred agreement
+~ diaspora = the scattering of a people
+~ monotheism = belief in one God
+? The Torah is | the first five books of Moses | a prayer hall | a holiday | a city :: Genesis to Deuteronomy.
+? The Day of Atonement is | Yom Kippur | Passover | Hanukkah | Purim :: Fasting.
+! Rome destroyed the Second Temple in | 70 CE | 586 BCE | 1948 | 313 CE :: Diaspora grew.
+! Which idea did Judaism pass to Christianity and Islam? | One God | Karma | Caste | Nirvana :: Abrahamic.
+! The Sabbath is a day of | rest | feasting for war | taxes | trade :: Seventh day.
+#
+^ I can explain Christianity.
+- **Jesus** of Nazareth, Jewish teacher; Christians believe he is the **Son of God**, crucified and **risen**; **salvation**, love your neighbor. **Trinity**. **Bible**: Old + New Testament. **Paul** spread it.
+- Branches: **Catholic** (pope), **Orthodox** (1054 split), **Protestant** (1517).
+- **Baptism, communion; Christmas, Easter**. ~2.4 billion: largest.
+- Grew through roads, letters, care of the poor, Constantine.
+> 1054 => **Great Schism**: Catholic and Orthodox
+~ gospel = good news; one of four accounts of Jesus
+~ Trinity = Father, Son and Holy Spirit as one God
+? Easter celebrates | the resurrection | Jesus' birth | Moses | Pentecost only :: Risen.
+? Who carried the message to non-Jews? | Paul | Pilate | Nero | Abraham :: Letters.
+! The Protestant branch began in | 1517 | 1054 | 313 | 70 :: Luther.
+! What helped it spread in Rome? | Roads and hope for the poor | Army orders at first | Gold | Senate votes :: Peace.
+! Christianity's roots lie in | Judaism | Buddhism | Hinduism | Islam :: Jesus was Jewish.
+#
+^ I can explain Islam.
+- **Muhammad** (c. 570–632), Mecca; revelations from God (**Allah**) → **Qur'an**. **Hijra** 622 to Medina: year 1. Last in a line of prophets (Abraham, Moses, Jesus).
+- **Five Pillars**: **shahada** (faith), **salat** (prayer ×5), **zakat** (charity), **sawm** (Ramadan fast), **hajj** (Mecca).
+- **Sunni** (~85–90%) / **Shia**. **Hadith, sharia**, mosque.
+- ~1.9–2 billion; most in **Asia** (Indonesia).
+> No food in daylight for a month => **Ramadan**
+~ hijra = Muhammad's move from Mecca to Medina in 622
+~ caliph = a leader of the Muslim community
+? The country with the most Muslims is | Indonesia | Saudi Arabia | Egypt | Iran :: Over 230 million.
+? The Sunni–Shia split began over | who should lead after Muhammad | the Qur'an | prayer times | language :: Ali.
+! Zakat is | giving to those in need | pilgrimage | fasting | prayer :: About 2.5%.
+! *People of the Book* refers to | Jews and Christians | Hindus | librarians | Mongols :: Shared scripture.
+! Year 1 of the Islamic calendar marks | the move to Medina | Muhammad's birth | his death | the hajj :: 622.
+@g9 Middle Ages | A thousand years, many centers.
+#
+^ I can explain Byzantium.
+. Find Constantinople, where Europe meets Asia. | {"params":{"pace":60},"layers":{"routes":true}}
+- **Constantinople**: trade crossroads. **Justinian** (527–565) and **Theodora**: **Justinian's Code**, **Hagia Sophia**, won back Italy.
+- **Eastern Orthodox**; **icons** dispute; **1054** schism. **Cyril and Methodius** → Cyrillic → Russia (**Kiev**, Vladimir 988).
+- Saved Greek and Roman learning. **Greek fire**.
+- Fell to **Ottomans 1453**.
+> Basis of much European law => **Justinian's Code**
+~ icon = a holy image
+~ schism = a split
+? Hagia Sophia was built by | Justinian | Constantine | Vladimir | Charlemagne :: 537.
+? The empire ended when the ___ took Constantinople. | Ottomans | Mongols | Vikings | Persians :: Mehmed II.
+! Russia took its religion from | Byzantium | Rome | China | Baghdad :: Orthodox.
+! Constantinople's wealth came from | its position between two seas | gold mines | coal | rice :: Trade.
+! Iconoclasts wanted to | destroy holy images | paint more | crown a pope | sail west :: Icon breakers.
+#
+^ I can explain the Islamic world.
+. Follow the routes through Baghdad and across the Indian Ocean. | {"params":{"pace":80},"layers":{"routes":true}}
+- **Umayyads** (Damascus; Spain) → **Abbasids** (**Baghdad**, 762): **House of Wisdom**: **al-Khwarizmi** (algebra), **Ibn Sina** (medicine), **al-Haytham** (optics); translated Greek texts.
+- **Al-Andalus**: Córdoba: Muslims, Jews, Christians; **Ibn Rushd**.
+- Trade: checks, astrolabe, paper. **Mongols** sacked Baghdad **1258**.
+- **Crusades** 1095–1291.
+> Word *algebra* => from **al-jabr**
+~ caliphate = land ruled by a caliph
+~ House of Wisdom = Baghdad's center of learning
+? The Abbasid capital was | Baghdad | Mecca | Cairo | Damascus :: 762.
+? Ibn Sina's *Canon* was used for centuries in | medicine | law | music | war :: Europe too.
+! Baghdad was destroyed in 1258 by | the Mongols | Crusaders | Vikings | Ottomans :: Hulagu.
+! Greek works reached western Europe largely through | Muslim Spain and Sicily | Iceland | China | Russia :: Toledo.
+! A lasting effect of the Crusades was | more trade with the East | Christian rule of Jerusalem to today | end of Islam | no contact :: Spices, ideas.
+#
+^ I can explain feudal Europe.
+. Western Europe is a small, poor edge of this trade map in 900. | {"params":{"pace":30}}
+- **Charlemagne** 800. **Viking** raids → **feudalism**: king–lord–knight; **manor**: serfs. **Church**: pope, monasteries, tax (tithe), excommunication.
+- **Magna Carta** 1215; **Parliament**. **Towns, guilds**, Gothic cathedrals, universities.
+- **Black Death** 1347–51: ⅓–½ died → wages up, serfdom fades. **Hundred Years' War**: longbow, **Joan of Arc**; national feeling.
+- Women: abbesses, brewers, few rights.
+> After the plague, a worker asks double pay => **Labor shortage**
+~ feudalism = land in return for loyalty and service
+~ serf = a peasant bound to the land
+? What did a lord give a vassal? | Land | Money only | Titles in church | Ships :: Fief.
+? The Black Death helped end | serfdom | the Church | trade forever | farming :: Labor scarce.
+! Magna Carta said that | the king is under the law | all are equal | the pope rules | serfs are free :: 1215.
+! Guilds controlled | quality, price and training | armies | churches | farms :: Craft.
+! Feudalism grew because | people needed protection from raids | trade boomed | kings were strong | cities were large :: Disorder.
+#
+^ I can explain the Mongols.
+. Set the pace high and watch traffic along the Silk Road under one power. | {"params":{"pace":150},"layers":{"routes":true,"empire":true}}
+- **Genghis Khan** united tribes **1206**; largest **land** empire. Horse archers, speed, terror, spies, use of foreign experts.
+- **Pax Mongolica**: safe trade, **Marco Polo**, spread of gunpowder, paper, **plague**. **Religious tolerance**.
+- **Kublai Khan**: **Yuan** (1271–1368); failed in Japan (*kamikaze*). **Golden Horde** ruled Russia → rise of **Moscow**.
+- Costs: millions killed; cities ruined.
+> A merchant crosses Asia with one pass => **Pax Mongolica**
+~ Pax Mongolica = Mongol peace that made trade safe
+~ khanate = a part of the Mongol empire
+? The Mongol army's key advantage was | horse archers and speed | ships | castles | numbers :: Mobility.
+? In China the Mongols set up the | Yuan | Ming | Tang | Song :: Kublai.
+! Mongol invasion of Japan failed partly due to | typhoons | snow | plague | rivers :: Kamikaze.
+! Which disease likely moved along Mongol routes? | Plague | Smallpox to America | Polio | AIDS :: To the Black Sea.
+! A fair judgment: the Mongols were | both destroyers and connectors | only cruel | only peaceful | unimportant :: Two sides.
+@g9 Renaissance, Reformation and exploration | Europe reopens old books and new oceans.
+#
+^ I can explain humanism.
+. Find the Italian cities at the end of the eastern routes. That trade paid for art. | {"params":{"pace":70},"layers":{"routes":true}}
+- **Renaissance** (1300s–1600), Florence: wealth, **patrons** (**Medici**), Roman ruins, Greek scholars after 1453.
+- **Humanism** (**Petrarch**): human ability, classics, **secular**. **Machiavelli**, *The Prince*.
+- Art: **perspective**, realism, anatomy: **Leonardo, Michelangelo, Raphael**. North: **Erasmus**, More, van Eyck, **Shakespeare**.
+- **Gutenberg**, ~1450.
+> *Better to be feared than loved* => **Machiavelli**
+~ humanism = focus on human worth and classical learning
+~ secular = not religious
+? The father of humanism is | Petrarch | Luther | Columbus | Medici :: Letters.
+? Lines meeting at one point create | perspective | chiaroscuro | fresco | mosaic :: Depth.
+! Why Italy first? | Trade wealth and Roman heritage | It was united | It had no church | It was isolated :: Cities.
+! The press mattered because | ideas spread cheaply and fast | it ended Latin at once | books were banned | it was silent :: Literacy.
+! Northern humanists such as Erasmus wanted | church reform | war | new gods | no reading :: Christian humanism.
+#
+^ I can explain the Reformation.
+. Printing houses stood on the same trade roads as this map shows. | {"params":{"pace":70}}
+- **Luther 1517**, *95 Theses* vs. **indulgences**: **faith alone, Bible alone**. **Calvin**: **predestination**, Geneva. **Henry VIII** 1534: Church of England.
+- **Peace of Augsburg** 1555: prince chooses. **Thirty Years' War** 1618–48 → **Westphalia**: sovereign states.
+- **Catholic Reformation**: **Council of Trent, Jesuits** (Loyola).
+- Causes: abuses, printing, princes' interests.
+> Princes gain church land by turning Lutheran => **political** motive
+~ indulgence = a church pardon sold to reduce punishment for sin
+~ predestination = the belief that God has already chosen who is saved
+? Luther taught salvation by | faith alone | paying | the pope | good works only :: Sola fide.
+? The Jesuits were known for | schools and missions | selling indulgences | war on Rome | painting :: Loyola.
+! Henry VIII broke with Rome mainly to | end his marriage | follow Luther | please Spain | save money only :: Heir.
+! The Peace of Westphalia strengthened | state sovereignty | the pope | the emperor | feudalism :: 1648.
+! Anabaptists believed in baptism for | adults | babies only | kings | none :: Choice.
+#
+^ I can explain the voyages.
+. Watch ships leave Iberia, some around Africa, some west. | {"params":{"pace":100},"layers":{"routes":true}}
+- **God, gold, glory**; Ottoman control of routes; tech: **caravel, lateen sail, compass, astrolabe**.
+- **Portugal**: **Henry**, **Dias** 1488, **da Gama** 1498. **Spain**: **Columbus** 1492, **Magellan–Elcano** 1519–22. **Tordesillas** 1494.
+- **Zheng He** (1405–33) earlier, larger; China stopped.
+- **Cortés** (Aztec 1521), **Pizarro** (Inca 1533): disease, allies, steel.
+> Line dividing the non-European world => **Treaty of Tordesillas**
+~ caravel = a small, fast ship able to sail into the wind
+~ conquistador = a Spanish conqueror
+? Who first sailed from Europe around Africa to India? | da Gama | Columbus | Dias | Magellan :: 1498.
+? The deadliest factor in conquest was | disease | horses | gold | guns :: Smallpox.
+! Why did China end its voyages? | Cost and focus on northern defense | Ships sank | Europe forbade it | No sailors :: Ming choice.
+! Cortés was helped by | Indigenous enemies of the Aztecs | the Inca | the Dutch | Zheng He :: Tlaxcalans.
+! Magellan's voyage proved | the world can be circled by sea | India is near | Earth is flat | Africa ends north :: Elcano finished.
+#
+^ I can explain the Atlantic world.
+. Turn on the routes: silver east, people from Africa west, sugar back. | {"params":{"pace":140},"layers":{"routes":true}}
+- **Columbian Exchange**: potatoes, maize → Old World population up; horses, wheat, **disease** → Americas: population fell up to **90%**.
+- **Slave trade**: 12.5 million taken; ~2 million died at sea; **sugar** plantations. **Encomienda**; **Las Casas**.
+- **Mercantilism**; **joint-stock** companies; **silver** (Potosí) → China; **price revolution**.
+- Effects on Africa: lost people, wars, guns.
+> Potato to Ireland => food for more people, later **risk** of depending on it
+~ Columbian Exchange = the transfer of life and disease between hemispheres
+~ mercantilism = wealth measured in gold and exports, with colonies serving the home country
+? From the Americas came | potatoes | horses | wheat | sugar cane :: And maize.
+? Most enslaved Africans were sent to | Brazil and the Caribbean | New England | Spain | Mexico :: Sugar.
+!n Of 12.5 million taken, about 10.7 million lived through the voyage. How many million died? | 1.8 | million | 0.05 :: 12.5 − 10.7 = 1.8
+! Las Casas is known for | criticizing cruelty to Indigenous people | finding Brazil | leading Aztecs | selling silver :: New Laws.
+! A joint-stock company let people | share cost and risk | avoid the sea | rule kings | print money :: Investors.
+@g9 Civics | How power works, and your part in it.
+#
+^ I can explain citizenship.
+- By **birth** (14th Amendment, or parent) or **naturalization**: 18+, 5 years, English, civics test, oath.
+- **Resident** vs. **citizen**: only citizens vote in federal elections, serve on juries.
+- **E pluribus unum**; common good; **civic virtue**.
+- Global: passports, dual citizenship.
+> Green card holder can work and pays tax, but => cannot **vote** in federal elections
+~ naturalization = the process of becoming a citizen
+~ civic virtue = acting for the common good
+? Birthright citizenship comes from the | 14th Amendment | 1st | 19th | 26th :: 1868.
+? Which is only for citizens? | Voting for president | Free speech | Going to school | Paying tax :: Franchise.
+! The usual residence needed for naturalization is | 5 years | 1 year | 20 years | none :: 3 if married to a citizen.
+! Helping at a food bank is | civic virtue | a legal duty | naturalization | a right :: Common good.
+! The oath asks new citizens to | support the Constitution | join a party | own land | change names :: Allegiance.
+#
+^ I can compare types of government.
+- **Who rules**: **autocracy** (dictator, absolute monarch), **oligarchy**, **democracy** (direct, representative), **theocracy**. **Constitutional monarchy**: UK.
+- **Presidential** (separate) vs. **parliamentary** (PM from legislature; no-confidence vote).
+- **Unitary** (France), **federal** (US, Germany), **confederal** (EU-like).
+- **Totalitarian**: controls all of life. **Rule of law**.
+> King is symbol; elected PM runs things => **Constitutional monarchy**
+~ oligarchy = rule by a few
+~ rule of law = everyone, leaders too, must obey the law
+? North Korea is best called | totalitarian | a direct democracy | a theocracy | federal :: Total control.
+? In a parliamentary system the head of government is chosen by | the legislature | the voters directly | a king alone | courts :: Majority.
+! Power split between national and state governments: | federal | unitary | autocratic | oligarchic :: US.
+! Rule by religious leaders is | theocracy | monarchy | oligarchy only | anarchy :: Iran in part.
+! A key test of democracy is | free elections and protected rights | a flag | a large army | one party :: Choice.
+#
+^ I can explain elections.
+- **Primary** → convention → **general** (first Tuesday after first Monday in Nov). **Electoral College**: **538**; **270** wins; most states winner-take-all; House decides if none.
+- **Congress**: House every 2 yrs; ⅓ of Senate. **Midterms**.
+- **Gerrymandering**, redistricting after **census**. **PACs**, *Citizens United* (2010).
+- **Parties**, **interest groups**, media, turnout: ~66% in 2020.
+> Win more votes but lose? => Yes: **2000, 2016**
+~ gerrymandering = drawing districts to favor one side
+~ primary = an election to choose a party's candidate
+?n How many electoral votes has a state with 12 House members? | 14 |  | 0 :: 12 + 2 = 14
+? If no one gets 270, who picks the president? | The House | The Senate | The Court | Governors :: One vote a state.
+! Packing one party's voters into few districts is | gerrymandering | a primary | a recall | a census :: Lines.
+! The census is taken every | 10 years | 4 years | 2 years | year :: Seats change.
+! Which election usually has the lowest turnout? | Local | Presidential | Midterm | All same :: Yet closest to you.
+#
+^ I can explain rights and responsibilities.
+- **Civil liberties** (freedom **from** government) vs. **civil rights** (equal treatment). *Brown* 1954, **Civil Rights Act** 1964, **Voting Rights Act** 1965, ADA 1990.
+- **Due process**: *Miranda*, *Gideon*, *Mapp*. **Limits**: time, place, manner; safety.
+- **Duties** (must): obey laws, taxes, jury, Selective Service. **Responsibilities** (should): vote, be informed, volunteer.
+- Act: petition, contact officials, testify, protest, run.
+> *You have the right to remain silent* => **Miranda**
+~ civil liberties = freedoms the government may not take away
+~ due process = fair legal steps
+? Which is a legal duty? | Jury service | Voting | Volunteering | Reading news :: Must.
+? *Gideon v. Wainwright* guarantees | a lawyer | silence | a jury of 12 | privacy :: 1963.
+! A city requires permits for all marches, the same for everyone. This is | an allowed time-place-manner rule | always illegal | censorship | a bill of attainder :: Neutral.
+! *Brown v. Board* overturned | Plessy | Dred Scott | Miranda | Roe :: Separate but equal.
+! Best first step to change a school rule: | present a proposal to the board | sue the president | move | nothing :: Local power.
+@g9 Personal finance | Make your money work for you.
+#
+^ I can build a budget.
+- **Gross** − taxes = **net** pay. **Fixed** (rent) vs. **variable** (food). **50/30/20**: needs, wants, saving.
+- **Emergency fund**: 3–6 months. **Pay yourself first**. **Opportunity cost**.
+- **SMART** goals. Track for a month.
+- Income − expenses: + surplus, − deficit.
+> Net $2,400 => needs **$1,200**, wants $720, save $480
+~ net income = pay after taxes and deductions
+~ opportunity cost = what you give up when you choose
+?n Net pay is $1,800. How many dollars does the 20% rule save? | 360 | dollars | 0 :: 1800 × 0.2 = 360
+? Rent is a | fixed expense | variable want | surplus | tax :: Same monthly.
+!n Expenses are $1,500 a month. How many dollars are in a 4-month emergency fund? | 6000 | dollars | 0 :: 1500 × 4 = 6000
+! Gross pay is $3,000 and 22% is taken out. Net pay is | $2,340 | $2,780 | $660 | $3,660 :: 78%.
+! Buying shoes means skipping a concert. The concert is the | opportunity cost | budget | deficit | fixed cost :: Next best.
+#
+^ I can use banks.
+- **Checking** (daily use), **savings** (interest), **CD** (locked, higher). **FDIC** (banks) / **NCUA** (credit unions): **$250,000** a depositor.
+- **APY**; **compound interest**; **inflation** eats value: **real** = nominal − inflation.
+- Avoid **overdraft**, check cashers, **payday loans** (~400% APR).
+- **Fraud**: never share codes; **phishing**.
+> Savings 4%, inflation 3% => real gain **1%**
+~ APY = yearly return including compounding
+~ FDIC = the agency that insures bank deposits
+? Money you will need in 5 years and not touch: | CD | checking | wallet | payday loan :: Higher rate.
+?n $2,000 at 4% APY. How many dollars of interest in one year? | 80 | dollars | 0 :: 2000 × 0.04 = 80
+! A bank fails. You had $90,000. You lose | nothing | all | half | $10,000 :: Under the limit.
+! *Your account is locked. Send your PIN.* This is | phishing | normal | FDIC | an overdraft :: Banks never ask.
+! If inflation is 5% and savings pay 2%, buying power | falls | rises | stays | doubles :: −3%.
+#
+^ I can use credit wisely.
+- **Credit score** 300–850: **payment history 35%**, amounts owed 30% (use < 30%), length 15%, new 10%, mix 10%.
+- **APR**; pay the **full balance**; **minimum payment** trap. **Good** debt (home, school) vs. bad.
+- **Loan**: principal, rate, term: longer term = lower payment, **more interest**. **Cosigner**.
+- Free reports: annualcreditreport.com. **Identity theft**: freeze.
+> $1,000 at 24% APR, one month => 1000 × 0.02 = **$20**
+~ APR = the yearly cost of borrowing
+~ credit score = a number showing how likely you are to repay
+? The biggest part of a score is | paying on time | income | age | bank size :: 35%.
+?n A card has an $1,500 balance at 18% APR. About how many dollars of interest in a month? | 22.5 | dollars | 0 :: 1500 × 0.18 ÷ 12 = 22.5
+!n The limit is $4,000. To stay at 30%, what is the most you should owe in dollars? | 1200 | dollars | 0 :: 4000 × 0.3 = 1200
+! A 6-year car loan compared with 3 years has | lower payments, more total interest | less of both | more of both | no interest :: Time.
+! Which raises your score? | On-time payments | Many new cards | Maxing out | Missing one bill :: Habit.
+#
+^ I can explain taxes.
+- **Income** (progressive **brackets**, marginal), **payroll** (**FICA**: Social Security 6.2%, Medicare 1.45%), **sales** (regressive), **property**, excise.
+- **W-4** (start), **W-2** (year end), **1040** by April 15. **Deduction** lowers taxable income; **credit** lowers tax **dollar for dollar**.
+- Refund = you overpaid.
+- Pays for: defense, health, roads, schools.
+> Brackets 10% to $10,000, 12% above; income $15,000 => 1,000 + 600 = **$1,600**
+~ marginal tax rate = the rate on your next dollar
+~ tax credit = an amount taken straight off your tax
+?n FICA is 7.65%. How many dollars on $1,000 of pay? | 76.5 | dollars | 0 :: 1000 × 0.0765 = 76.5
+? Which saves more for someone in the 12% bracket? | A $1,000 credit | A $1,000 deduction | Equal | Neither :: $1,000 vs. $120.
+!n Rates: 10% on the first $12,000 and 12% above. What is the tax in dollars on $20,000? | 2160 | dollars | 0 :: 12000 × 0.1 + (20000 − 12000) × 0.12 = 2160
+! Moving to a higher bracket means | only the extra income is taxed more | all income is taxed more | no tax | a fine :: Marginal.
+! Sales tax is called regressive because | it takes a larger share from the poor | rates rise with income | it is old | it is hidden :: Share.

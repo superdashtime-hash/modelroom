@@ -1,0 +1,730 @@
+{
+ "$schema": "../schema/topic.schema.json",
+ "schemaVersion": "2.0",
+ "id": "multivariable-calculus",
+ "title": "Multivariable differential calculus",
+ "subject": "Math and statistics",
+ "grade": "university",
+ "level": "year-2",
+ "scene": "surface",
+ "summary": "See partial derivatives, gradients and constrained optima on a surface you can bend.",
+ "standards": [
+  "Calculus III (Stewart ch. 14)"
+ ],
+ "chapters": [
+  {
+   "id": "functions-of-two-variables",
+   "title": "Functions of two variables",
+   "goal": "I can describe surfaces, level curves, limits and continuity.",
+   "activity": {
+    "text": "Bend the surface with a, b and c. On this surface z = ax² + by² + cxy. The rings below are its level curves.",
+    "camera": "three",
+    "set": {
+     "params": {
+      "a": 0.6,
+      "b": 0.6,
+      "c": 0,
+      "x": 0.9,
+      "y": -0.6
+     },
+     "section": 0,
+     "layers": {
+      "surface": true,
+      "contours": true,
+      "tangent": false,
+      "gradient": false,
+      "slice": false,
+      "floor": true
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Turn this bowl into a saddle: up one way, down the other.",
+     "goal": {
+      "measure": "disc",
+      "op": "<",
+      "value": -0.3
+     },
+     "watch": "kind",
+     "hold": 0.6,
+     "hints": [
+      "A saddle curves up along one direction and down along the other.",
+      "Give a and b opposite signs."
+     ],
+     "success": "Two curves disagreeing at one point: that is a saddle."
+    }
+   },
+   "notes": [
+    "A **level curve** is f(x, y) = k. Close curves mean steep ground.",
+    "**Quadrics**: z = x² + y² paraboloid; z = x² − y² saddle; x² + y² + z² = r² sphere; z² = x² + y² cone.",
+    "**Limit**: lim f = L must hold along **every** path. Two paths with different values prove it does **not exist**.",
+    "To prove a limit exists, use the squeeze theorem or polar coordinates, where the bound must not depend on θ.",
+    "**Continuous** at (a, b): the limit equals f(a, b)."
+   ],
+   "example": {
+    "q": "Does xy/(x² + y²) have a limit at the origin?",
+    "a": "Along y = 0 it is 0. Along y = x it is x²/2x² = ½. Different values, so **the limit does not exist**."
+   },
+   "words": [
+    [
+     "level curve",
+     "the set where f(x, y) equals a constant"
+    ],
+    [
+     "hyperbolic paraboloid",
+     "the saddle surface z = x²/a² − y²/b²"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "The level curves of z = x² + 4y² are…",
+     "options": [
+      "ellipses",
+      "circles",
+      "hyperbolas",
+      "parabolas"
+     ],
+     "why": "x² + 4y² = k."
+    },
+    {
+     "q": "To show a limit does not exist, you can…",
+     "options": [
+      "find two paths with different values",
+      "show one path works",
+      "show f is continuous",
+      "evaluate f at the point"
+     ],
+     "why": "One agreeing path never proves existence."
+    }
+   ],
+   "test": [
+    {
+     "q": "What is lim (x,y)→(0,0) of x²y/(x² + y²)?",
+     "options": [
+      "0",
+      "½",
+      "1",
+      "Does not exist"
+     ],
+     "why": "|x²y/(x²+y²)| ≤ |y| → 0."
+    },
+    {
+     "q": "Along y = mx, xy²/(x² + y⁴) → 0 for all m, but along x = y² it is ½. The limit…",
+     "options": [
+      "does not exist",
+      "is 0",
+      "is ½",
+      "is m"
+     ],
+     "why": "Every line is not every path."
+    },
+    {
+     "q": "The domain of ln(9 − x² − y²) is…",
+     "options": [
+      "the open disk of radius 3",
+      "the closed disk of radius 3",
+      "all of ℝ²",
+      "the outside of the disk"
+     ],
+     "why": "The argument must be positive."
+    }
+   ],
+   "from": "surface/bend"
+  },
+  {
+   "id": "partial-derivatives",
+   "title": "Partial derivatives",
+   "goal": "I can compute and interpret partial derivatives.",
+   "activity": {
+    "text": "The slice holds one variable still. The slope of that cut is a partial derivative.",
+    "camera": "side",
+    "highlight": [
+     "slice"
+    ],
+    "set": {
+     "params": {
+      "a": 0.7,
+      "b": -0.5,
+      "c": 0.4
+     },
+     "section": 0.5,
+     "layers": {
+      "slice": true,
+      "tangent": false,
+      "gradient": false,
+      "contours": false,
+      "surface": true
+     }
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "Slide the cut from front to back. What stays the same about the curve?",
+     "options": [
+      {
+       "text": "Its height",
+       "feedback": "Watch the lowest point as you slide."
+      },
+      {
+       "text": "How sharply it bends",
+       "feedback": "",
+       "correct": true
+      },
+      {
+       "text": "Where its lowest point is",
+       "feedback": "That moves sideways. Set c to 0 and see what happens."
+      }
+     ],
+     "hints": [
+      "Compare the shape of the curve, not its position."
+     ],
+     "success": "The bend along x is always 2a. Slicing turns a hard 3D problem into easy 2D ones."
+    }
+   },
+   "notes": [
+    "**f_x** = lim (f(x+h, y) − f(x, y))/h: hold y constant.",
+    "**Clairaut**: if f_xy and f_yx are continuous, **f_xy = f_yx**.",
+    "**Implicit**: for F(x, y, z) = 0, ∂z/∂x = −F_x/F_z.",
+    "Partial derivatives can exist at a point where f is **not even continuous**.",
+    "**PDEs**: Laplace u_xx + u_yy = 0; heat u_t = k u_xx; wave u_tt = c²u_xx."
+   ],
+   "example": {
+    "q": "f = x²y³ + e^{xy}. Find f_x and f_xy.",
+    "a": "f_x = **2xy³ + ye^{xy}**. f_xy = **6xy² + e^{xy} + xye^{xy}**."
+   },
+   "words": [
+    [
+     "partial derivative",
+     "the derivative with respect to one variable, others held fixed"
+    ],
+    [
+     "Clairaut's theorem",
+     "continuous mixed partials are equal"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "f = x³y − 2y². Find f_x at (1, 2).",
+     "number": 6.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "3x²y = 6."
+    },
+    {
+     "q": "If f_xy and f_yx are continuous, then…",
+     "options": [
+      "they are equal",
+      "they are opposite",
+      "both are zero",
+      "f is linear"
+     ],
+     "why": "Clairaut's theorem."
+    }
+   ],
+   "test": [
+    {
+     "q": "f = x²y + sin(xy). Find f_y at (2, 0).",
+     "number": 6.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "x² + x cos(xy) = 4 + 2."
+    },
+    {
+     "q": "x² + y² + z² = 9. ∂z/∂x is…",
+     "options": [
+      "−x/z",
+      "x/z",
+      "−z/x",
+      "−x/y"
+     ],
+     "why": "−F_x/F_z = −2x/2z."
+    },
+    {
+     "q": "Which function satisfies Laplace's equation?",
+     "options": [
+      "x² − y²",
+      "x² + y²",
+      "x²y²",
+      "eˣ"
+     ],
+     "why": "2 − 2 = 0."
+    }
+   ],
+   "from": "surface/slice"
+  },
+  {
+   "id": "linearization-and-the-chain-rule",
+   "title": "Linearization and the chain rule",
+   "goal": "I can find tangent planes, estimate change and use the multivariable chain rule.",
+   "activity": {
+    "text": "The plane touches at your point and matches both slopes there. Zoom in and the surface looks flat.",
+    "camera": "near",
+    "highlight": [
+     "tangent"
+    ],
+    "set": {
+     "params": {
+      "a": 0.6,
+      "b": -0.5,
+      "c": 0.5,
+      "x": 0.9,
+      "y": -0.6
+     },
+     "section": 0,
+     "layers": {
+      "surface": true,
+      "contours": true,
+      "tangent": true,
+      "gradient": true,
+      "slice": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "Move the point to where the tangent plane is perfectly level.",
+     "goal": {
+      "measure": "steep",
+      "op": "<",
+      "value": 0.05
+     },
+     "watch": "steep",
+     "hold": 0.6,
+     "hints": [
+      "Watch both slopes. You want both at zero.",
+      "Move x until one slope reaches zero, then y, then x again."
+     ],
+     "success": "Level in every direction, yet neither a top nor a bottom. Flat does not always mean highest or lowest."
+    }
+   },
+   "notes": [
+    "**Tangent plane**: z = f(a,b) + f_x(a,b)(x − a) + f_y(a,b)(y − b).",
+    "**Differential**: dz = f_x dx + f_y dy.",
+    "f is **differentiable** if this linear approximation has error o(|h|). Continuous partials are sufficient.",
+    "**Chain rule**: dz/dt = f_x x′ + f_y y′. For x(s,t), y(s,t): z_s = f_x x_s + f_y y_s. In general, multiply **Jacobian matrices**.",
+    "Implication order: C¹ ⇒ differentiable ⇒ continuous, and partials exist. The reverses fail."
+   ],
+   "example": {
+    "q": "Find the tangent plane to z = x² + 3xy at (1, 2).",
+    "a": "z = 7; f_x = 2x + 3y = 8; f_y = 3x = 3. **z = 7 + 8(x − 1) + 3(y − 2)**."
+   },
+   "words": [
+    [
+     "differentiable",
+     "well approximated by a linear map near the point"
+    ],
+    [
+     "Jacobian matrix",
+     "the matrix of first partial derivatives"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "Which condition guarantees differentiability?",
+     "options": [
+      "Continuous partial derivatives",
+      "Existing partial derivatives",
+      "Continuity",
+      "Existing directional derivatives"
+     ],
+     "why": "C¹ is sufficient."
+    },
+    {
+     "q": "z = x²y with x = t and y = t². Find dz/dt at t = 1.",
+     "number": 4.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "z = t⁴."
+    }
+   ],
+   "test": [
+    {
+     "q": "Use linearization of √(x² + y²) at (3, 4) to estimate its value at (3.1, 3.9).",
+     "number": 4.98,
+     "unit": "",
+     "tolerance": 0.001,
+     "why": "5 + 0.6(0.1) + 0.8(−0.1)."
+    },
+    {
+     "q": "The tangent plane to z = xy at (2, 3) is…",
+     "options": [
+      "z = 3x + 2y − 6",
+      "z = 2x + 3y − 6",
+      "z = 3x + 2y",
+      "z = 6"
+     ],
+     "why": "6 + 3(x − 2) + 2(y − 3)."
+    },
+    {
+     "q": "w = f(x, y), f_x = 2, f_y = −1, x_s = 3 and y_s = 4 at a point. What is w_s?",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "6 − 4."
+    }
+   ],
+   "from": "surface/flat"
+  },
+  {
+   "id": "gradient-and-directional-derivatives",
+   "title": "Gradient and directional derivatives",
+   "goal": "I can use the gradient for direction, rate and normals.",
+   "activity": {
+    "text": "Look from the top. The arrow crosses the level curves at right angles every time.",
+    "camera": "top",
+    "highlight": [
+     "gradient"
+    ],
+    "set": {
+     "params": {
+      "a": 0.6,
+      "b": 0.3,
+      "c": 0,
+      "x": 0.9,
+      "y": 0.8
+     },
+     "section": 0,
+     "layers": {
+      "surface": true,
+      "contours": true,
+      "tangent": false,
+      "gradient": true,
+      "slice": false
+     }
+    },
+    "challenge": {
+     "type": "choice",
+     "prompt": "From above, how does the arrow meet the contour lines?",
+     "options": [
+      {
+       "text": "It runs along them",
+       "feedback": "Walking along a contour keeps you at the same height. The arrow climbs."
+      },
+      {
+       "text": "It crosses them at a right angle",
+       "feedback": "",
+       "correct": true
+      },
+      {
+       "text": "It depends on where you stand",
+       "feedback": "Move the point and check a few places."
+      }
+     ],
+     "hints": [
+      "Look at the arrow’s shadow against the dark line it starts on."
+     ],
+     "success": "The quickest way to change height is straight across the lines of equal height."
+    }
+   },
+   "notes": [
+    "**∇f = ⟨f_x, f_y⟩**. For a **unit** vector u, **D_u f = ∇f · u = |∇f| cos θ**.",
+    "Steepest increase is along ∇f at rate |∇f|. Steepest decrease is along −∇f. Zero change is perpendicular to ∇f.",
+    "**∇f is normal to level curves**; ∇F is normal to level surfaces F = k.",
+    "The tangent plane to F = k at P: ∇F(P) · (r − P) = 0.",
+    "**Gradient descent** steps along −η∇f."
+   ],
+   "example": {
+    "q": "f = x²y at (1, 2). Find the rate of change toward (4, 6).",
+    "a": "∇f = ⟨2xy, x²⟩ = ⟨4, 1⟩. u = ⟨3, 4⟩/5. D_u f = (12 + 4)/5 = **3.2**."
+   },
+   "words": [
+    [
+     "gradient",
+     "the vector of partial derivatives"
+    ],
+    [
+     "directional derivative",
+     "the rate of change of f in a unit direction"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "∇f is perpendicular to…",
+     "options": [
+      "level curves",
+      "the z-axis only",
+      "the tangent line of steepest ascent",
+      "itself"
+     ],
+     "why": "f is constant along a level curve."
+    },
+    {
+     "q": "∇f = ⟨3, −4⟩. What is the maximum rate of increase?",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "|∇f|."
+    }
+   ],
+   "test": [
+    {
+     "q": "f = xy. Find D_u f at (1, 2) in the direction ⟨3, 4⟩.",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "⟨2, 1⟩ · ⟨0.6, 0.8⟩ = 1.2 + 0.8."
+    },
+    {
+     "q": "A normal to x² + 2y² + z² = 7 at (2, 1, 1) is…",
+     "options": [
+      "⟨2, 2, 1⟩",
+      "⟨2, 1, 1⟩",
+      "⟨4, 2, 2⟩",
+      "⟨1, 2, 1⟩"
+     ],
+     "why": "∇F = ⟨4, 4, 2⟩, parallel to ⟨2, 2, 1⟩."
+    },
+    {
+     "q": "You forget to normalize u in ∇f · u. Your answer is off by a factor of…",
+     "options": [
+      "|u|",
+      "1/|∇f|",
+      "cos θ",
+      "2"
+     ],
+     "why": "The dot product scales with |u|."
+    }
+   ],
+   "from": "surface/uphill"
+  },
+  {
+   "id": "unconstrained-optimization",
+   "title": "Unconstrained optimization",
+   "goal": "I can find and classify critical points and absolute extrema.",
+   "activity": {
+    "text": "Add twist until the bowl is about to tip into a saddle. The discriminant reads zero at that moment.",
+    "camera": "low",
+    "highlight": [
+     "surface"
+    ],
+    "set": {
+     "params": {
+      "a": 0.5,
+      "b": 0.5,
+      "c": 0,
+      "x": 0,
+      "y": 0
+     },
+     "section": 0,
+     "layers": {
+      "surface": true,
+      "contours": true,
+      "tangent": false,
+      "gradient": false,
+      "slice": false
+     }
+    },
+    "challenge": {
+     "type": "reach",
+     "prompt": "With a and b at 0.5, use only the twist to reach the exact edge between bowl and saddle.",
+     "goal": {
+      "all": [
+       {
+        "measure": "disc",
+        "op": "between",
+        "value": [
+         -0.045,
+         0.045
+        ]
+       },
+       {
+        "param": "a",
+        "op": "between",
+        "value": [
+         0.48,
+         0.52
+        ]
+       },
+       {
+        "param": "b",
+        "op": "between",
+        "value": [
+         0.48,
+         0.52
+        ]
+       }
+      ]
+     },
+     "watch": "disc",
+     "hold": 0.6,
+     "hints": [
+      "Watch 4ab − c² as you twist.",
+      "You want it to be zero. With a and b at 0.5, 4ab is 1."
+     ],
+     "success": "At c = ±1 the bowl opens into a trough. Positive means bowl or dome, negative means saddle."
+    },
+    "formula": "D = 4ab − c^{2}"
+   },
+   "notes": [
+    "**Critical point**: ∇f = 0 or undefined.",
+    "**Second derivative test**: D = f_xx f_yy − f_xy². **D > 0, f_xx > 0**: minimum. **D > 0, f_xx < 0**: maximum. **D < 0**: saddle. **D = 0**: no information.",
+    "For z = ax² + by² + cxy, D = 4ab − c².",
+    "In n dimensions, use the **Hessian's eigenvalues**: all positive min, all negative max, mixed saddle.",
+    "**Absolute extrema** on a closed bounded set: compare critical points and the boundary (extreme value theorem)."
+   ],
+   "example": {
+    "q": "Classify the critical points of f = x³ − 3x + y².",
+    "a": "f_x = 3x² − 3 = 0, so x = ±1; y = 0. D = 12x. At (1, 0): D > 0 and f_xx = 6 > 0: **minimum**. At (−1, 0): D < 0: **saddle**."
+   },
+   "words": [
+    [
+     "critical point",
+     "where ∇f is zero or undefined"
+    ],
+    [
+     "Hessian",
+     "the matrix of second partial derivatives"
+    ],
+    [
+     "saddle point",
+     "a critical point that is neither a max nor a min"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "D < 0 at a critical point means…",
+     "options": [
+      "saddle point",
+      "minimum",
+      "maximum",
+      "inconclusive"
+     ],
+     "why": "The Hessian has eigenvalues of both signs."
+    },
+    {
+     "q": "At a critical point f_xx = −3, f_yy = −4 and f_xy = 2. It is a…",
+     "options": [
+      "maximum",
+      "minimum",
+      "saddle",
+      "degenerate point"
+     ],
+     "why": "D = 8 > 0 and f_xx < 0."
+    }
+   ],
+   "test": [
+    {
+     "q": "f = x² + xy + y² − 3x. Find the x-coordinate of the critical point.",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "2x + y = 3 and x + 2y = 0."
+    },
+    {
+     "q": "At the origin, f = x⁴ + y⁴ has D = 0. The origin is…",
+     "options": [
+      "a minimum",
+      "a saddle",
+      "a maximum",
+      "not critical"
+     ],
+     "why": "The test fails, but f ≥ 0 with equality only there."
+    },
+    {
+     "q": "What is the maximum of f = x² + 2y² on the closed unit disk?",
+     "number": 2.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "On the boundary f = 1 + y²."
+    }
+   ],
+   "from": "surface/test"
+  },
+  {
+   "id": "lagrange-multipliers",
+   "title": "Lagrange multipliers",
+   "goal": "I can solve constrained optimization and interpret the multiplier.",
+   "activity": {
+    "text": "Imagine walking a fixed path on this map. You are highest where your path just touches a level curve without crossing it.",
+    "camera": "top",
+    "set": {
+     "params": {
+      "a": 0.6,
+      "b": 0.3,
+      "c": 0,
+      "x": 1,
+      "y": 0.6
+     },
+     "section": 0,
+     "layers": {
+      "surface": true,
+      "contours": true,
+      "tangent": false,
+      "gradient": true,
+      "slice": false,
+      "floor": true
+     }
+    }
+   },
+   "notes": [
+    "At a constrained extremum with ∇g ≠ 0: **∇f = λ∇g**, together with g = k.",
+    "Geometrically, the level curve of f is **tangent** to the constraint.",
+    "**Two constraints**: ∇f = λ∇g + μ∇h.",
+    "**λ = df*/dk**: the change in the optimal value per unit of constraint (a shadow price).",
+    "Compare values at **all** solutions; check that a max or min exists (closed, bounded set).",
+    "**Taylor, second order**: f(a + h) ≈ f(a) + ∇f·h + ½hᵀHh."
+   ],
+   "example": {
+    "q": "Maximize xy subject to x + 2y = 8.",
+    "a": "y = λ, x = 2λ. Then 2λ + 2λ = 8, so λ = 2: x = 4, y = 2. Maximum **8**. Check λ: f* = k²/8, and df*/dk = k/4 = 2 ✓."
+   },
+   "words": [
+    [
+     "Lagrange multiplier",
+     "the scalar λ in ∇f = λ∇g"
+    ],
+    [
+     "constraint",
+     "a condition the variables must satisfy"
+    ],
+    [
+     "shadow price",
+     "λ, the marginal value of relaxing the constraint"
+    ]
+   ],
+   "practice": [
+    {
+     "q": "At a constrained maximum, ∇f and ∇g are…",
+     "options": [
+      "parallel",
+      "perpendicular",
+      "equal",
+      "both zero"
+     ],
+     "why": "∇f = λ∇g."
+    },
+    {
+     "q": "Maximize xy subject to x + y = 10. What is the maximum?",
+     "number": 25.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "x = y = 5."
+    }
+   ],
+   "test": [
+    {
+     "q": "Find the maximum of 3x + 4y on x² + y² = 1.",
+     "number": 5.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "It equals |⟨3, 4⟩|."
+    },
+    {
+     "q": "Find the least distance from the origin to the plane x + 2y + 2z = 9.",
+     "number": 3.0,
+     "unit": "",
+     "tolerance": 0.0,
+     "why": "9/√(1 + 4 + 4)."
+    },
+    {
+     "q": "λ = 5 for a budget constraint of $100. If the budget rises to $101, the optimum rises by about…",
+     "options": [
+      "5",
+      "0.05",
+      "1",
+      "505"
+     ],
+     "why": "λ = df*/dk."
+    }
+   ]
+  }
+ ]
+}

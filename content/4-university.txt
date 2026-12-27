@@ -1,0 +1,537 @@
+@ cardiac-physiology | biology | y3 | heart | Cardiac physiology | Connect the electrical, mechanical and pressure events of one heartbeat, then regulate it.
+@std Vision & Change: Structure & Function, Systems; AAMC Foundational Concept 3
+## Pump design and circulation | =heart/apart
+^ I can relate chamber structure to pressure, resistance and flow.
+. Pull the heart apart and compare the two ventricular walls. Same flow, very different pressure.
+- The circuits are in **series**, so left and right cardiac outputs are equal over time.
+- **Flow**: Q = ΔP/R. Systemic resistance is about 5–6 times pulmonary, so the LV generates ~120 mmHg and the RV ~25 mmHg.
+- **Poiseuille**: R = 8ηL/(πr⁴). Halving the radius raises resistance **16-fold**; arterioles are the main site of control.
+- **Laplace**: wall stress σ = Pr/(2h). Chronic pressure overload causes **concentric** hypertrophy (h rises); volume overload causes **eccentric** (r rises).
+- MAP ≈ DBP + ⅓(SBP − DBP), and MAP − CVP = CO × TPR.
+- **Coronary flow** to the LV occurs mostly in **diastole**, when wall compression is lowest.
+> BP is 130/70 mmHg, CO is 5 L/min and CVP is 5 mmHg. Find TPR. => MAP = 70 + 60/3 = 90. TPR = (90 − 5)/5 = **17 mmHg·min/L**.
+~ total peripheral resistance = the resistance of the whole systemic circuit
+~ afterload = the wall stress the ventricle must develop to eject
+~ preload = end-diastolic stretch of the myocardium
+? An arteriole's radius falls by half. Its resistance is multiplied by… | 16 | 2 | 4 | 8 :: R ∝ 1/r⁴.
+?n BP is 120/75 mmHg. What is the mean arterial pressure? | 90 | mmHg | 0 :: 75 + 45/3.
+!n CO is 6 L/min, MAP is 95 and CVP is 5 mmHg. Find TPR in mmHg·min/L. | 15 | mmHg·min/L | 0 :: 90/6.
+! Chronic aortic stenosis most directly leads to… | concentric LV hypertrophy | eccentric LV dilation | RV hypertrophy | LV atrophy :: Pressure overload adds sarcomeres in parallel, increasing h.
+! Why does tachycardia threaten LV perfusion? | It shortens diastole more than systole | It lowers viscosity | It raises coronary radius | It stops ventricular systole :: Left coronary flow depends on diastolic time.
+## Cardiac electrophysiology | =heart/spark
+^ I can explain pacemaker and ventricular action potentials and the ECG.
+. Follow the impulse. It stalls at the AV node, then races through the ventricles.
+- **SA node** phase 4: funny current **I_f** (Na⁺ in), then T-type Ca²⁺. Phase 0 is **L-type Ca²⁺**, so the upstroke is slow. Phase 3 is K⁺ out.
+- **Ventricular myocyte**: 0 fast Na⁺ in; 1 transient K⁺ out; **2 plateau**, Ca²⁺ in balancing K⁺ out; 3 K⁺ out; 4 rest near −90 mV (I_K1).
+- The long **refractory period** prevents tetanus.
+- Conduction: SA → atria → **AV node (~100 ms delay)** → His → bundle branches → **Purkinje** (fastest). Ventricles activate endocardium to epicardium and repolarize in reverse, so the **T wave is upright**.
+- **ECG**: P atrial depolarization; PR 120–200 ms; QRS < 120 ms ventricular depolarization; T repolarization. Rate = 300 ÷ large boxes between R waves.
+- **AV block**: first degree, long PR; Mobitz I, PR lengthens then drops; Mobitz II, sudden drops; third degree, dissociation.
+> RR is 4 large boxes and PR is 0.28 s, constant, with every P followed by QRS. Interpret. => Rate = 300/4 = **75 bpm**. PR > 0.20 s with 1:1 conduction: **first-degree AV block**.
+~ funny current = the hyperpolarization-activated inward current that drives pacemaking
+~ refractory period = the time when a cell cannot fire again
+~ Nernst potential = the voltage at which net flux of an ion is zero
+? Phase 0 in SA node cells is mainly carried by… | L-type Ca²⁺ | Fast Na⁺ | K⁺ | Cl⁻ :: Fast Na⁺ channels are largely inactivated at nodal voltages.
+? The plateau of the ventricular action potential reflects… | Ca²⁺ entry balanced by K⁺ exit | Na⁺ entry alone | a closed K⁺ channel only | the Na⁺/K⁺ pump stopping :: It couples excitation to contraction.
+!n R waves are 5 large boxes apart in a regular rhythm. What is the rate? | 60 | bpm | 0 :: 300/5.
+! P waves march through at 80/min and QRS complexes at 35/min with no relationship. This is… | third-degree AV block | first-degree block | Mobitz I | atrial fibrillation :: Atria and ventricles are dissociated.
+! Why is the T wave normally upright in leads where QRS is upright? | Repolarization runs epicardium to endocardium | Repolarization runs the same way as depolarization | The atria repolarize then | K⁺ enters the cell :: Opposite direction and opposite polarity give the same sign.
+## The cardiac cycle | =heart/doors
+^ I can align valve events, pressures, volumes and heart sounds.
+. Scrub through the beat slowly. The valves respond only to pressure differences.
+- **Isovolumetric contraction**: mitral closes (**S1**); all valves shut; pressure rises.
+- **Ejection**: the aortic valve opens when LV pressure > aortic pressure.
+- **Isovolumetric relaxation**: the aortic valve closes (**S2**, dicrotic notch); all valves shut.
+- **Filling**: the mitral valve opens when LV < LA pressure. Rapid filling, diastasis, then atrial kick (~20%).
+- **S3**: rapid filling of a volume-loaded ventricle. **S4**: atrial kick into a stiff one.
+- **JVP**: a (atrial contraction), c, x descent, v (venous filling), y descent.
+- **Murmurs**: aortic stenosis, systolic crescendo–decrescendo; mitral regurgitation, holosystolic; aortic regurgitation, early diastolic; mitral stenosis, diastolic rumble with opening snap.
+> LV is 100 mmHg, aorta 85, LA 10. Which valves are open, and in which phase? => LV > aorta: aortic **open**. LV > LA: mitral **closed**. This is **ejection**.
+~ isovolumetric = with no change in volume because all valves are closed
+~ dicrotic notch = the dip in aortic pressure at aortic valve closure
+? S1 is produced by closure of the… | AV valves | semilunar valves | aortic valve only | atrial septum :: S2 is the semilunar valves.
+? During isovolumetric relaxation the LV volume equals… | ESV | EDV | SV | zero :: Ejection is over and filling has not begun.
+! LV pressure 40, aortic 80, LA 8 mmHg, with LV pressure rising. The phase is… | isovolumetric contraction | ejection | rapid filling | isovolumetric relaxation :: Above LA, below aorta, and rising.
+! A holosystolic murmur loudest at the apex, radiating to the axilla, suggests… | mitral regurgitation | aortic stenosis | mitral stenosis | aortic regurgitation :: Flow from LV to LA lasts all systole.
+! An S4 implies… | a stiff ventricle | a dilated compliant ventricle | an open ductus | atrial fibrillation :: It needs an effective atrial contraction.
+## Pressure–volume loops | left | {"section":0.56,"explode":0,"playing":true,"params":{"heartRate":70,"strokeVolume":70,"slowmo":0.35},"layers":{"muscle":true,"vessels":true,"valves":true,"blood":true,"nerve":false}}
+^ I can compute stroke volume, EF and work and predict loop shifts.
+. Watch ventricular volume. Picture plotting it against pressure: up on the right, across the top, down on the left, back along the bottom.
+- **SV = EDV − ESV**. **EF = SV/EDV**, normally 55–70%. **CO = HR × SV**.
+- **Stroke work** ≈ loop area ≈ MAP × SV.
+- **Preload up**: EDV rises, SV rises, same ESPVR.
+- **Afterload up**: ESV rises, SV falls, taller narrow loop.
+- **Contractility up**: ESPVR is steeper, ESV falls, SV and EF rise.
+- **Compliance down** (diastolic dysfunction): the EDPVR shifts up; high filling pressure with preserved EF.
+- **Fick**: CO = V̇O₂/(CaO₂ − CvO₂).
+> EDV 140 mL, ESV 60 mL, HR 75. Find SV, EF and CO. => SV = **80 mL**. EF = 80/140 = **57%**. CO = 6,000 mL/min = **6.0 L/min**.
+~ ejection fraction = stroke volume ÷ end-diastolic volume
+~ ESPVR = the end-systolic pressure–volume relationship, whose slope indexes contractility
+~ Fick principle = flow equals uptake divided by the arteriovenous difference
+? Increased afterload alone first causes… | ESV up, SV down | ESV down, SV up | EDV down, SV up | no change :: The ventricle stops ejecting earlier on the ESPVR.
+?n EDV is 120 mL and ESV is 50 mL. What is the EF in percent? | 58.3 | % | 0.5 :: 70/120.
+!n V̇O₂ is 250 mL/min, arterial O₂ is 200 mL/L and mixed venous is 150 mL/L. What is CO in L/min? | 5 | L/min | 0 :: 250/50.
+! A drug steepens the ESPVR without changing EDV or afterload. It is a… | positive inotrope | venodilator | volume expander | pure vasoconstrictor :: Greater contractility lowers ESV.
+! A patient has an EF of 62%, high filling pressures and dyspnea. This suggests… | HFpEF, with reduced compliance | HFrEF | normal physiology | reduced contractility :: Systolic emptying is preserved.
+## Regulation of output | =heart/output
+^ I can explain Frank–Starling, autonomic control and the Guyton analysis.
+. Find the stroke volume an athlete needs. Then ask what physiological change could produce it.
+- **Frank–Starling**: greater EDV gives greater SV, through length-dependent Ca²⁺ sensitivity and overlap. It matches the two ventricles beat by beat.
+- **E–C coupling**: Ca²⁺ enters through L-type channels and triggers **RyR2** release (CICR); Ca²⁺ binds troponin C; **SERCA** and **NCX** remove it.
+- **Sympathetic (β₁, Gs, cAMP, PKA)**: raises I_f and Ca²⁺ current; phosphorylates **phospholamban**, so relaxation also speeds up (lusitropy).
+- **Parasympathetic (M₂, Gi)**: opens I_{K,ACh}; slows SA and AV nodes, with little effect on ventricular contractility.
+- **Baroreflex**: carotid sinus (IX) and aortic arch (X) → NTS. Falling pressure lowers firing, raising sympathetic and lowering vagal tone. **RAAS**, ADH and ANP act over hours to days.
+- **Guyton**: venous return = (P_msf − RAP)/RVR. Steady state is where cardiac function and venous return curves cross.
+> P_msf is 8 mmHg, RAP is 1 and RVR is 1.4 mmHg·min/L. Find venous return. => 7/1.4 = **5 L/min**.
+~ inotropy = the strength of contraction at a given preload and afterload
+~ lusitropy = the rate of relaxation
+~ mean systemic filling pressure = the pressure everywhere if flow stopped
+? Phosphorylating phospholamban… | relieves inhibition of SERCA | blocks RyR2 | opens Na⁺ channels | inhibits troponin C :: Faster uptake gives faster relaxation and larger stores.
+? Standing up suddenly lowers MAP. Baroreceptor firing… | decreases | increases | is unchanged | becomes irregular only :: Less stretch, less firing, more sympathetic drive.
+! Atropine raises heart rate by… | blocking M₂ receptors | activating β₁ receptors | blocking α₁ receptors | opening I_{K,ACh} :: It removes vagal tone.
+!n P_msf is 7 mmHg, RAP is 2 and RVR is 1.0 mmHg·min/L. What is venous return in L/min? | 5 | L/min | 0 :: (7 − 2)/1.0.
+! Hemorrhage shifts the venous return curve… | down and to the left | up and to the right | not at all | only in slope :: Lower blood volume lowers P_msf.
+## Failure, shock and pharmacology | valves | {"section":0.6,"explode":0,"playing":true,"params":{"heartRate":110,"strokeVolume":45},"layers":{"muscle":true,"vessels":true,"valves":true,"blood":true,"nerve":false}}
+^ I can predict hemodynamics in disease and the effect of major drugs.
+. This heart is fast with a small stroke volume. Read the output. Is the compensation enough?
+- **HFrEF**: low contractility → low CO → RAAS and sympathetic activation → Na⁺ and water retention and **remodeling**. Backward failure: LV → pulmonary edema; RV → peripheral edema, high JVP.
+- **Starling forces**: J_v = K_f[(P_c − P_i) − σ(π_c − π_i)]. High P_c or low π_c causes edema.
+- **Shock** (CO, PCWP, SVR): hypovolemic ↓↓↑; cardiogenic ↓↑↑; distributive (early septic) ↑ ↓/normal ↓; obstructive ↓, variable, ↑.
+- **Drugs**: β-blockers lower HR, contractility and renin; ACE inhibitors lower afterload and remodeling; loop diuretics lower preload; nitrates mainly venodilate; **digoxin** inhibits Na⁺/K⁺-ATPase, slowing NCX and raising Ca²⁺.
+- **Ischemia**: O₂ demand rises with HR, contractility and wall stress. Extraction is already near maximal, so supply rises only through **flow**.
+> CO is 2.5 L/min, PCWP 28 mmHg, SVR high, skin cold. Which kind of shock? => Low output with **high** left-sided filling pressure: **cardiogenic**.
+~ pulmonary capillary wedge pressure = an estimate of left atrial pressure
+~ remodeling = maladaptive change in ventricular size, shape and structure
+? Which profile fits early septic shock? | High CO, low SVR | Low CO, high SVR | Low CO, high PCWP | High SVR, high PCWP :: Vasodilation is the primary problem.
+? Digoxin raises contractility by first inhibiting… | Na⁺/K⁺-ATPase | SERCA | the L-type channel | β₁ receptors :: Higher Na⁺ inside slows Ca²⁺ extrusion.
+! Which lowers myocardial O₂ demand most directly by reducing preload? | Nitrates | Digoxin | Phenylephrine | Dobutamine :: Venodilation reduces EDV and wall stress.
+! Low CO, low PCWP and high SVR after trauma suggest… | hypovolemic shock | cardiogenic shock | septic shock | anaphylaxis :: Filling is inadequate.
+! Nephrotic syndrome causes edema mainly by lowering… | plasma oncotic pressure | capillary hydrostatic pressure | K_f | interstitial oncotic pressure :: Albumin is lost in urine.
+
+@ celestial-mechanics | physics | y2 | orbit | Central forces and celestial mechanics | Derive orbits from conservation laws and use them for transfers and real systems.
+@std Junior-level classical mechanics (Taylor ch. 8, Goldstein ch. 3)
+## Reducing the two-body problem | =orbit/throw
+^ I can reduce two bodies to one and identify conserved quantities.
+. The star stays put here because its mass dominates. In general both bodies move around the center of mass.
+- With no external force, separate the motion: R_cm moves uniformly, and **r = r₁ − r₂** obeys μr̈ = F(r)r̂, with **μ = m₁m₂/(m₁ + m₂)**.
+- For a central force, τ = 0, so **L is conserved**: motion lies in a plane, and ℓ = μr²φ̇.
+- If F is also conservative, **E** is conserved: E = ½μṙ² + ℓ²/(2μr²) + U(r).
+- Areal velocity dA/dt = ℓ/(2μ) is constant. **Kepler's second law holds for every central force**, not only gravity.
+> Two equal masses m attract. What is μ, and where is the center of mass? => μ = m·m/(2m) = **m/2**; the center of mass is at the midpoint, so each has an orbit half the size of the relative orbit.
+~ reduced mass = m₁m₂/(m₁ + m₂)
+~ areal velocity = the rate at which the radius vector sweeps area, ℓ/2μ
+? For which forces is Kepler's second law true? | All central forces | Inverse-square only | Conservative only | Linear only :: It follows from zero torque.
+? When m₁ ≫ m₂, μ approaches… | m₂ | m₁ | (m₁ + m₂)/2 | 0 :: m₁m₂/m₁.
+!n Masses of 3 kg and 6 kg interact. What is the reduced mass in kg? | 2 | kg | 0 :: 18/9.
+! Conservation of angular momentum implies the motion is… | planar | circular | periodic | bound :: r is always perpendicular to the fixed L.
+! A particle in a central potential has r halved while ℓ is constant. φ̇ becomes… | 4 times larger | 2 times larger | half | unchanged :: φ̇ = ℓ/(μr²).
+## Effective potential | side | {"params":{"speed":33,"mass":1},"layers":{"areas":false,"well":true,"path":true,"velocity":true,"gravity":true},"playing":true}
+^ I can use U_eff to classify orbits and find turning points and stability.
+. The planet moves in and out between two radii, like a ball rolling in a one-dimensional valley.
+- **U_eff(r) = U(r) + ℓ²/(2μr²)**, with ½μṙ² = E − U_eff.
+- **Turning points**: E = U_eff. **Circular orbit**: U′_eff(r₀) = 0. **Stable** if U″_eff(r₀) > 0.
+- For U = −k/r: r₀ = ℓ²/(μk) and E_min = −μk²/(2ℓ²).
+- Small radial oscillations: ω_r = √(U″_eff(r₀)/μ). For F ∝ −rⁿ, circular orbits are stable if **n > −3**, and ω_r = √(n + 3) ω_φ.
+- **Bertrand**: only n = −2 and n = 1 give closed orbits for all bound motion.
+> For F = −kr (n = 1), compare radial and angular frequencies. => ω_r = √4 ω_φ = **2ω_φ**: r oscillates twice per revolution, an ellipse **centered** on the force center.
+~ effective potential = U(r) plus the centrifugal term ℓ²/2μr²
+~ centrifugal barrier = the ℓ²/2μr² term that keeps r > 0
+~ apsis = a turning point of the radial motion
+? At a turning point… | ṙ = 0 | φ̇ = 0 | the total speed is 0 | U = 0 :: The angular motion continues.
+? For n = −2, ω_r/ω_φ is… | 1 | 2 | √2 | 0 :: √(−2 + 3) = 1, so orbits close after one revolution.
+! Circular orbits in an attractive F ∝ −r⁻⁴ force are… | unstable | stable | impossible | neutrally stable :: n = −4 < −3.
+!n For F ∝ −r⁶, what is ω_r/ω_φ? | 3 |  | 0 :: √(6 + 3).
+! For U = −k/r at fixed ℓ, the minimum energy orbit is… | circular | parabolic | radial | hyperbolic :: E sits at the bottom of U_eff.
+## The orbit equation | =orbit/slices
+^ I can derive the conic solution and relate its parameters to E and ℓ.
+. Change launch speed and watch eccentricity. Each path is one member of the same family of curves.
+- With u = 1/r: u″ + u = −(μ/(ℓ²u²)) F(1/u) (**Binet**). For F = −k/r²: u″ + u = μk/ℓ².
+- Solution: **r(φ) = p/(1 + e cos φ)**, with p = ℓ²/(μk).
+- **e = √(1 + 2Eℓ²/(μk²))**. e = 0 circle; 0 < e < 1 ellipse; 1 parabola; > 1 hyperbola.
+- Ellipse: r_min = a(1 − e), r_max = a(1 + e), p = a(1 − e²), b = a√(1 − e²), **E = −k/(2a)**.
+- The **Laplace–Runge–Lenz vector** A = p × L − μk r̂ is conserved, points to perihelion, and has |A| = μke.
+> A launch at r₀ is tangential at speed v = 1.2 v_c. Find e. => r₀ is perihelion. v²r₀/GM = 1 + e = 1.44, so **e = 0.44**.
+~ semi-latus rectum = p = ℓ²/μk, the radius at φ = 90°
+~ Laplace–Runge–Lenz vector = a conserved vector along the major axis in the Kepler problem
+? The energy of a bound Kepler orbit depends only on… | a | e | ℓ | b :: E = −k/2a.
+? E = 0 gives which conic? | Parabola | Ellipse | Circle | Hyperbola :: e = 1.
+!n A comet has e = 0.6 and a = 10 AU. What is its perihelion distance in AU? | 4 | AU | 0 :: a(1 − e).
+!n Tangential launch at 1.3 times circular speed. What is e? | 0.69 |  | 0.005 :: 1.3² − 1.
+! Conservation of the LRL vector explains why Kepler ellipses… | do not precess | are planar | have equal areas | are bound :: The perihelion direction is fixed.
+## Kepler's third law and vis-viva | =orbit/kepler
+^ I can use the third law, vis-viva and Kepler's equation.
+. The ratio T²/a³ holds for every launch speed at a fixed mass. Now derive why.
+- From dA/dt = ℓ/2μ and area πab: **T² = 4π²a³/(G(m₁ + m₂))**.
+- **Vis-viva**: **v² = GM(2/r − 1/a)**.
+- **Virial theorem** for U ∝ 1/r: ⟨T⟩ = −½⟨U⟩, so E = −⟨T⟩.
+- **Kepler's equation**: **M = E − e sin E**, with M = 2πt/T, and tan(φ/2) = √((1+e)/(1−e)) tan(E/2). It is transcendental, so solve it numerically; Newton's method converges quickly.
+> Halley's comet: a = 17.8 AU, e = 0.967. Find its perihelion speed. (GM☉ = 887 km²/s² · AU) => r_p = 0.587 AU. v² = 887(2/0.587 − 1/17.8) = 887 × 3.351 = 2972, so v = **54.5 km/s**.
+~ vis-viva equation = v² = GM(2/r − 1/a)
+~ eccentric anomaly = the auxiliary angle E in Kepler's equation
+~ mean anomaly = 2πt/T, which grows uniformly in time
+? In vis-viva, a → ∞ gives… | escape speed | circular speed | zero speed | infinite speed :: v² = 2GM/r.
+? As a bound satellite loses energy to drag, its average speed… | increases | decreases | is unchanged | oscillates about zero :: ⟨T⟩ = −E, and E becomes more negative.
+!n A planet orbits a 0.5 solar-mass star with a = 2 AU. What is T in years? | 4 | years | 0 :: T² = 8/0.5 = 16.
+!n At r = a on an ellipse, v² equals how many times GM/a? | 1 |  | 0 :: 2/a − 1/a = 1/a.
+! Kepler's equation is solved numerically because… | it is transcendental in E | M is unknown | e is imaginary | the orbit is unbound :: E appears both alone and inside a sine.
+## Transfers, escape and scattering | =orbit/escape
+^ I can plan a Hohmann transfer and analyze unbound orbits.
+. Find the slowest launch that escapes. That single speed separates ellipses from hyperbolas.
+- **Hohmann transfer**: half an ellipse with a_t = (r₁ + r₂)/2. Two tangential burns, each found from vis-viva. Time is ½T_t.
+- Δv₁ = √(GM/r₁)(√(2r₂/(r₁+r₂)) − 1).
+- Burns at **high speed** change energy most: dE = v·dv (the **Oberth effect**).
+- **Hyperbolic excess**: v_∞² = v² − v_esc².
+- **Gravity assist**: speed relative to the planet is unchanged, but its direction turns, so heliocentric speed can change.
+- **Rutherford scattering**: tan(Θ/2) = k/(μv_∞²b), and dσ/dΩ = (k/(4E))² / sin⁴(Θ/2).
+> Find the Earth-to-Mars Hohmann time (1.00 and 1.52 AU). => a_t = 1.26 AU, T = 1.26^1.5 = 1.414 years; half is **0.71 years ≈ 258 days**.
+~ Hohmann transfer = a two-impulse transfer along an ellipse tangent to both orbits
+~ impact parameter = the perpendicular miss distance without the force
+~ hyperbolic excess speed = the speed left at infinity
+? To rendezvous with a target slightly ahead in the same circular orbit, first… | slow down | speed up | burn radially outward | wait without burning :: A lower orbit has a shorter period, so you catch up.
+? The Oberth effect says a burn is most effective… | at periapsis | at apoapsis | at infinity | at the minor axis :: Speed is highest there.
+!n For a Hohmann transfer between r = 1 AU and 3 AU, how long does it take in years? Round to 2 decimals. | 1.41 | years | 0.01 :: a = 2, T = 2.83, and half is 1.41.
+!n A probe is moving at 13 km/s where escape speed is 5 km/s. What is its v_∞ in km/s? | 12 | km/s | 0 :: √(169 − 25).
+! In a gravity assist, in the planet's frame, the probe's initial and final speeds far away are… | equal | larger at the end | smaller at the end | zero :: Energy is conserved in that frame.
+## Perturbations and real systems | top | {"params":{"speed":35,"mass":1},"layers":{"path":true,"velocity":false,"gravity":false,"areas":false,"well":false},"playing":true}
+^ I can analyze precession, tides, and three-body and relativistic effects.
+. This ellipse never rotates. Any extra term in the potential would make it precess.
+- Adding δU = β/r² shifts the apsidal angle; the orbit **precesses**.
+- **General relativity**: Δφ = 6πGM/(c²a(1 − e²)) per orbit. For Mercury that is **43″ per century**.
+- Oblateness (J₂) causes nodal regression, used for sun-synchronous orbits.
+- **Restricted three-body problem**: five **Lagrange points**. L1–L3 are unstable; L4 and L5 are stable if m₁/m₂ > about 24.96.
+- **Hill radius**: r_H ≈ a(m/3M)^{1/3}. **Tides** scale as 1/d³; the **Roche limit** (fluid) ≈ 2.44R(ρ_M/ρ_m)^{1/3}.
+- **Exoplanets**: radial velocity gives M sin i; transit depth gives (R_p/R_*)².
+> A planet with R_p = 0.1R_* transits. How deep is the dip? => (0.1)² = **1%**.
+~ apsidal precession = rotation of the major axis of an orbit
+~ Lagrange point = an equilibrium point in the rotating frame of two bodies
+~ Hill radius = the region where a body's gravity dominates over its primary's tide
+? GR precession is largest for orbits with… | small a and large e | large a and small e | large a and large e | small a and e = 0 :: It scales as 1/(a(1 − e²)).
+? Which Lagrange points can be stable? | L4 and L5 | L1 and L2 | L1 to L3 | All five :: The Coriolis force stabilizes them. Trojans are there.
+! The Moon's distance is halved. Tidal acceleration on Earth becomes… | 8 times larger | 2 times larger | 4 times larger | 16 times larger :: 1/d³.
+!n A transit dims a star by 0.25%. What is R_p/R_*? | 0.05 |  | 0.001 :: √0.0025.
+! Radial velocity alone gives a planet's… | minimum mass | exact mass | radius | density :: The inclination is unknown, so you get M sin i.
+
+@ crystal-solids | chemistry | y2 | lattice | Crystalline solids | Build unit cells and connect their geometry to density, diffraction and electronic properties.
+@std General and inorganic chemistry (ACS Anchoring Concepts: solids)
+## Lattices and unit cells | three | {"params":{"type":0,"cells":1,"size":100,"plane":0},"explode":0,"layers":{"atoms":true,"cell":true,"neighbors":false}}
+^ I can count atoms in a unit cell and distinguish lattice from basis.
+. Shrink the atoms so you can see through the cell. Which atoms are shared with neighboring boxes?
+%reach Find a structure with exactly 2 atoms per unit cell. | m:type == 1 | atoms | Corners add up to one atom. ; You need one more, wholly inside. | Eight corners give 1 and the center gives 1.
+- A **crystal** = a **lattice** of equivalent points + a **basis** of atoms at each point. There are **14 Bravais lattices** in 7 crystal systems.
+- **Sharing**: corner ⅛, edge ¼, face ½, body 1.
+- **SC**: 1 atom. **BCC**: 2. **FCC**: 4.
+- **Diamond** is FCC with a two-atom basis: 8 atoms per cell. It is **not** a Bravais lattice.
+- **Amorphous** solids, such as glass, lack long-range order and soften over a range.
+> A cell has A at the corners, B at the face centers and C at the body center. Find the formula. => A: 8 × ⅛ = 1. B: 6 × ½ = 3. C: 1. **ACB₃**, the perovskite structure, ABO₃.
+~ unit cell = the repeating box that builds the crystal by translation
+~ basis = the group of atoms attached to each lattice point
+~ Bravais lattice = one of 14 distinct arrays of equivalent points in 3D
+?n How many atoms are in an FCC unit cell? | 4 | atoms | 0 :: 8/8 + 6/2.
+? An edge atom contributes what fraction to a cell? | ¼ | ½ | ⅛ | 1 :: Four cells meet along an edge.
+! A compound has X at the corners and Y at the center of every edge. The formula is… | XY₃ | XY | X₃Y | XY₁₂ :: X = 1, Y = 12/4 = 3.
+!n How many atoms are in the cubic unit cell of diamond? | 8 | atoms | 0 :: 4 lattice points × 2 atoms.
+! Why is the diamond structure not a Bravais lattice? | Its atoms do not all have identical surroundings by translation | It is not cubic | It has no unit cell | It is amorphous :: The two atoms in the basis see bonds in opposite orientations.
+## Packing and coordination | diag | {"params":{"type":2,"cells":1,"size":100,"plane":0},"explode":0,"layers":{"atoms":true,"cell":true,"neighbors":false}}
+^ I can derive packing fractions and coordination numbers.
+. Atoms are full size and touching. In each cell, find the line along which they touch: edge, body diagonal or face diagonal.
+%reach Find the cell that fills the most space. | m:packing between 74 74.1 | packing | Compare "Space filled" for each unit cell. ; It has 12 nearest neighbors. | 74%, the densest possible packing of equal spheres.
+- **SC**: touch along the edge, a = 2r, CN 6, **52.4%** (π/6).
+- **BCC**: body diagonal, √3a = 4r, CN 8, **68.0%** (√3π/8).
+- **FCC**: face diagonal, √2a = 4r, CN 12, **74.0%** (√2π/6).
+- **HCP** is also 74% with CN 12. FCC stacks **ABCABC**; HCP stacks **ABAB**.
+- Close-packed arrays of N spheres have **N octahedral** and **2N tetrahedral** holes.
+> Derive the FCC packing fraction. => a = 2√2r, V = 16√2r³. Four spheres: 16πr³/3. Ratio = π/(3√2) = **0.740**.
+~ coordination number = the number of nearest neighbors
+~ packing fraction = the share of cell volume filled by touching spheres
+~ octahedral hole = a gap surrounded by six spheres
+? What is the coordination number in BCC? | 8 | 6 | 12 | 4 :: The center atom touches eight corners.
+? HCP and FCC differ in… | stacking sequence | coordination number | packing fraction | sphere size :: ABAB against ABCABC.
+!n An FCC metal has r = 128 pm. What is a in pm? | 362 | pm | 1 :: 2√2 × 128.
+!n A BCC metal has a = 287 pm. What is r in pm? | 124.3 | pm | 0.5 :: √3 × 287/4.
+!n A close-packed array has 100 atoms. How many tetrahedral holes are there? | 200 | holes | 0 :: 2N.
+## Density from geometry | three | {"params":{"type":2,"cells":2,"size":60,"plane":0},"explode":0,"layers":{"atoms":true,"cell":true,"neighbors":false}}
+^ I can link density, cell edge, molar mass and structure.
+. Two cells per side now. Density doesn't depend on how many cells you draw, so one is enough to compute it.
+- **ρ = ZM/(N_A a³)**, with a in **cm** (1 pm = 10⁻¹⁰ cm).
+- Given ρ, M and a, solve for **Z** to identify the lattice.
+- This once gave one of the most precise values of **N_A**, using silicon spheres.
+- **Defects**: vacancies, interstitials, substitutions, dislocations. **Schottky** defects lower density; **Frenkel** defects do not.
+- Vacancy fraction ≈ exp(−E_v/k_{B}T).
+> Copper is FCC, a = 361.5 pm, M = 63.55. Find ρ. => a³ = (3.615 × 10⁻⁸)³ = 4.724 × 10⁻²³ cm³. ρ = 4(63.55)/(6.022 × 10²³ × 4.724 × 10⁻²³) = **8.94 g/cm³**.
+~ Schottky defect = paired cation and anion vacancies
+~ Frenkel defect = an ion moved to an interstitial site
+? Which defect lowers the density of an ionic crystal? | Schottky | Frenkel | Neither | Both equally :: Ions leave the lattice sites, but the cell size stays about the same.
+? In ρ = ZM/(N_A a³), Z is the… | number of formula units per cell | atomic number | charge | coordination number :: Not the atomic number.
+!n A BCC metal has a = 286.6 pm and M = 55.85 g/mol. What is ρ in g/cm³? | 7.88 | g/cm³ | 0.05 :: 2(55.85)/(6.022×10²³ × 2.354×10⁻²³). This is iron.
+!n A cubic metal has ρ = 2.70 g/cm³, a = 405 pm and M = 26.98. What is Z? | 4 | atoms | 0.05 :: 2.70 × 6.022×10²³ × 6.64×10⁻²³ ÷ 26.98. Aluminum is FCC.
+! A metal changes from FCC to BCC with the same atomic radius. Its density… | decreases | increases | stays the same | doubles :: Packing goes from 74% to 68%.
+## Ionic structures and lattice energy | face | {"params":{"type":3,"cells":1,"size":100,"plane":0},"explode":0,"layers":{"atoms":true,"cell":true,"neighbors":false}}
+^ I can describe common ionic structures and estimate lattice energy.
+. Turn on nearest neighbors. Every sodium has six chlorides, and every chloride has six sodiums.
+%pick Click the ions that sit in the octahedral holes. | sodium | They are the smaller ions. ; Cations are usually smaller. | Na⁺ fills every octahedral hole in the Cl⁻ array. | chloride=The chlorides make the FCC array. What fits between them?
+- **Rock salt** (NaCl): FCC anions, all octahedral holes filled, **6:6**, 4 formula units.
+- **CsCl**: 8:8, primitive cubic, 1 formula unit. It is **not** BCC, because center and corner differ.
+- **Zinc blende** (ZnS): FCC anions, half the tetrahedral holes, 4:4. **Fluorite** (CaF₂): FCC cations, all tetrahedral holes, 8:4.
+- **Radius ratio** r₊/r₋: 0.225–0.414 tetrahedral; 0.414–0.732 octahedral; > 0.732 cubic. It is a guide, not a law.
+- **Lattice energy** ∝ |z₊z₋|/r₀. **Born–Landé**: U = −(N_A A z² e²/(4πε₀r₀))(1 − 1/n), with Madelung constant A = 1.748 for NaCl.
+- A **Born–Haber cycle** finds it through Hess's law.
+> Rank by lattice energy: NaF, MgO, KBr. => MgO has charges of 2 × 2 = 4 and small ions; NaF has smaller ions than KBr: **MgO > NaF > KBr**.
+~ lattice energy = the energy change when gaseous ions form a solid (or its reverse)
+~ Madelung constant = the geometric sum of electrostatic interactions in a crystal
+~ Born–Haber cycle = a Hess's law cycle for forming an ionic solid
+? What is the coordination in the NaCl structure? | 6:6 | 8:8 | 4:4 | 8:4 :: Octahedral holes.
+?n How many formula units are in one rock salt unit cell? | 4 | units | 0 :: 4 Na⁺ and 4 Cl⁻.
+! r₊ = 74 pm and r₋ = 184 pm. The predicted cation site is… | tetrahedral | octahedral | cubic | linear :: Ratio 0.40, just below 0.414.
+! Which has the largest lattice energy? | Al₂O₃ | MgO | NaCl | CaF₂ :: 3+ and 2− charges with small ions.
+!n NaCl has a = 564 pm. What is the Na–Cl distance in pm? | 282 | pm | 0 :: Half the cell edge.
+## Diffraction and Miller indices | three | {"params":{"type":1,"cells":1,"size":35,"plane":1},"explode":0,"layers":{"atoms":true,"cell":true,"neighbors":false}}
+^ I can index planes and analyze a cubic diffraction pattern.
+. Switch the red plane from (100) to (110) to (111). See which atoms each one passes through.
+- **Miller indices**: take intercepts, invert, clear fractions. Intercepts a, b/2, ∞ give (1 2 0). A bar means negative.
+- **Cubic spacing**: **d = a/√(h² + k² + l²)**.
+- **Bragg's law**: **nλ = 2d sin θ**.
+- **Structure factor** F = Σ f_j e^{2πi(hx+ky+lz)}. **Allowed**: SC all; **BCC h + k + l even**; **FCC all odd or all even**; diamond also excludes h + k + l = 4n + 2.
+- Ratios of sin²θ: SC 1:2:3:4:5:6:8; BCC 2:4:6:8 (as 1:2:3:4:5:6:**7**); FCC 3:4:8:11:12.
+> λ = 154 pm and the first FCC peak is at θ = 19.2°. Find a. => d₁₁₁ = 154/(2 × 0.3289) = 234 pm. a = 234√3 = **405 pm**.
+~ Miller indices = the integers (hkl) that name a set of lattice planes
+~ systematic absence = a reflection missing because waves cancel
+~ structure factor = the total scattering amplitude of the unit cell
+? A plane cuts the axes at a, ∞, ∞. Its indices are… | (100) | (011) | (111) | (001) :: 1/1, 1/∞, 1/∞.
+? Which reflection is absent for BCC? | (100) | (110) | (200) | (211) :: h + k + l is odd.
+!n A cubic crystal has a = 400 pm. What is d for (200), in pm? | 200 | pm | 0 :: 400/2.
+!n λ = 150 pm and d = 150 pm. What is θ in degrees, for n = 1? | 30 | ° | 0.05 :: sin θ = ½.
+! The first two reflections of a pattern have sin²θ in the ratio 3:4. The lattice is… | FCC | BCC | SC | diamond :: (111) and (200).
+## Bands and properties | three | {"params":{"type":2,"cells":3,"size":60,"plane":0},"explode":0,"layers":{"atoms":true,"cell":true,"neighbors":false}}
+^ I can explain metals, semiconductors, doping and mechanical behavior.
+. Imagine adding the orbitals of every atom in this block. The levels merge into bands.
+- N atomic orbitals make N levels, spaced so closely they form **bands**.
+- **Metal**: partly filled band or overlap, no gap. **Semiconductor**: gap up to about 3 eV (Si 1.12, GaAs 1.42). **Insulator**: larger (diamond 5.5).
+- Heating: conductivity of **metals falls** (phonon scattering); of **semiconductors rises** (carriers ∝ exp(−E_g/2k_{B}T)).
+- **Doping** Si: group 15 gives **n-type** (donor levels near the conduction band); group 13 gives **p-type**. A **p–n junction** rectifies.
+- **Photon**: λ(nm) = 1240/E(eV).
+- **Slip** occurs on close-packed planes. FCC has 12 slip systems and is ductile. Ionic crystals cleave because sliding brings like charges together.
+- Solid types: metallic, ionic, covalent network (diamond, SiO₂), molecular (ice).
+> An LED has a band gap of 1.9 eV. What color is it? => λ = 1240/1.9 = **653 nm: red**.
+~ band gap = the energy between the valence and conduction bands
+~ n-type = doped to have extra electrons as majority carriers
+~ p-type = doped to have holes as majority carriers
+~ slip system = a slip plane together with a slip direction
+? Doping silicon with phosphorus gives… | n-type | p-type | an insulator | a metal :: Phosphorus has one extra valence electron.
+? When heated, the conductivity of pure silicon… | increases | decreases | is unchanged | falls to zero :: More electrons cross the gap.
+!n A semiconductor has a gap of 2.48 eV. What wavelength does it emit, in nm? | 500 | nm | 1 :: 1240/2.48.
+! Why does NaCl shatter when struck but copper bends? | Slip brings like ions together | NaCl is softer | Copper has covalent bonds | NaCl is amorphous :: Repulsion splits the crystal.
+! A solid melts at 3,600 °C or higher, is very hard and does not conduct. It is most likely… | covalent network | molecular | metallic | ionic :: Like diamond.
+
+@ global-trade-history | history-geography | y1 | globe-trade | Premodern globalization | Test big arguments about trade, empire and world systems against the evidence.
+@std AHA History Discipline Core; AP World themes extended
+## Frameworks for world history | =silk-road/slide
+^ I can compare major frameworks for explaining long-distance connection.
+. Slide from −200 to 1700. The map claims there was a "system". What would count as proof?
+- **World-systems** (Wallerstein, 1974): a capitalist world-economy with **core, semi-periphery and periphery** emerges in the "long sixteenth century", centered on Europe.
+- **Abu-Lughod** (*Before European Hegemony*, 1989): a polycentric system of **eight overlapping circuits** existed c. 1250–1350. "The Fall of the East preceded the Rise of the West."
+- **Gunder Frank** (*ReOrient*, 1998): Asia, above all China, was central until about 1800.
+- **Braudel**: *longue durée* structures, conjunctures and events.
+- "Silk Road(s)" (*Seidenstraße*) was made popular by **Richthofen** in 1877. Recent work by **Hansen** argues much trade was local and modest, and that states and religion mattered as much as merchants.
+> A scholar says Europe created the first world economy. Use Abu-Lughod to respond. => By c. 1300, credit, shipping and manufactures already linked eight circuits from Flanders to China with **no single hegemon**. Europe joined an existing system. A supporter of Wallerstein would answer that exchange was in luxuries, without a single **division of labor**.
+~ world-system = an integrated economic zone with an unequal division of labor
+~ polycentric = having several centers of power
+~ longue durée = slow-changing structures over centuries
+~ historiography = the study of how history has been written
+? Who argued that a polycentric world system existed c. 1250–1350? | Janet Abu-Lughod | Immanuel Wallerstein | Adam Smith | Ferdinand von Richthofen :: In Before European Hegemony.
+? In Wallerstein's model, the periphery mainly… | supplies raw materials with coerced labor | controls finance | exports manufactures | has no contact with the core :: Surplus flows to the core.
+! Hansen's reading of documents from oasis towns suggests that Silk Road trade was often… | local and small-scale | a constant flow of Roman merchants | entirely by sea | state-free :: Chinese armies paying in silk were a major source of wealth.
+! Frank's ReOrient mainly criticizes… | Eurocentrism | environmental history | microhistory | oral history :: It puts Asia at the center until about 1800.
+! Which question separates Wallerstein from Abu-Lughod most sharply? | Whether an integrated system existed before 1500 | Whether silk was traded | Whether China had cities | Whether Columbus sailed :: They disagree on when, and how central Europe was.
+## Overland exchange and Afro-Eurasian empires | asia | {"time":100,"playing":false,"section":0,"layers":{"routes":true,"empire":false,"plates":false}}
+^ I can analyze how states, nomads and religions shaped overland exchange.
+. Around 100 CE, Rome, Parthia, the Kushans and the Han form a chain. No one empire sees the whole route.
+- **Han–Xiongnu** relations drove the Han west. *Heqin* gifts of silk and Zhang Qian's missions (from 138 BCE) were diplomacy before commerce.
+- **Transaction costs**: tolls, risk and transport favored a high **value-to-weight** ratio. Empires lowered protection costs.
+- **Sogdians** ran trade diasporas from Samarkand and Panjikent. Their "Ancient Letters" date from the early 4th century.
+- **Religions** traveled through institutions: Buddhist monasteries gave credit and lodging. Manichaeism, the Church of the East and Islam followed.
+- **Pastoral nomads** were traders, breeders and state-builders, not simply raiders.
+- After the **Battle of Talas** (751), papermaking spread west; the story of captured papermakers is debated.
+> Explain why empire size mattered for trade, using transaction costs. => Each border meant a new toll, currency and risk. One authority over a long stretch means **fewer payments and more secure contracts**, so more goods are worth moving.
+~ trade diaspora = a scattered merchant community linked by culture and trust
+~ transaction cost = the cost of making and enforcing an exchange
+~ heqin = Han marriage and gift diplomacy with the Xiongnu
+? Which group dominated Central Asian trade networks c. 300–800? | Sogdians | Vikings | Venetians | Swahili :: Their language was a lingua franca along the road.
+? What first motivated Zhang Qian's mission? | An alliance against the Xiongnu | Buying spices | Spreading Buddhism | Mapping Rome :: Strategy came before trade.
+! Buddhist monasteries helped trade mainly by providing… | lodging, credit and trust | armies | coins only | camels for sale :: Institutions reduce risk.
+! A trade diaspora solves which problem? | Enforcing agreements among distant strangers | A shortage of goods | Low population | Lack of literacy :: Shared community makes cheating costly.
+! Which good best fits a high value-to-weight ratio? | Musk | Grain | Timber | Bricks :: It could bear the cost of overland transport.
+## The Indian Ocean and Africa | indian | {"time":1100,"playing":false,"section":0,"layers":{"routes":true,"empire":false,"plates":false}}
+^ I can evaluate the Indian Ocean and trans-Saharan worlds as systems.
+. The purple line follows the monsoon. Compare its length with the land route, and think about the cost per ton.
+- **Monsoon seasonality** forced merchants to wait in port, creating mixed diaspora communities and *emporia* such as Calicut, Malacca and Kilwa.
+- **Chaudhuri** and **Pearson** see the ocean as a unit, like Braudel's Mediterranean. It was mostly **not** controlled by one state, and armed trade was the exception until 1498.
+- **Institutions**: *commenda* and *qirad* partnerships, *hawala* transfers, *karimi* merchants, Islamic law as shared commercial code. The **Geniza** letters document this.
+- **Swahili** cities are now understood as **African** and cosmopolitan, not Arab colonies.
+- **Trans-Saharan**: camels, gold, salt, copper, textiles and **enslaved people**. Ghana, Mali, Songhai; Timbuktu as a center of scholarship.
+- Sources: **Ibn Battuta**, al-Bakri, the *Periplus*, shipwrecks such as **Belitung** (c. 830), which carried about 60,000 Tang ceramics.
+> What does the Belitung wreck add that written sources do not? => It shows **mass-produced** export ceramics in an Arab- or Persian-style ship, so the trade was not only in small luxuries.
+~ emporium = a port where merchants meet and store goods
+~ qirad = an Islamic partnership where one side gives capital and the other labor
+~ Geniza = a store of documents from the Cairo synagogue, rich in merchant letters
+? What does the Belitung shipwreck show? | Large-scale export of Tang ceramics | Roman trade with Mali | Viking travel to China | Portuguese gunnery :: Tens of thousands of bowls.
+? Why did merchant diasporas form in Indian Ocean ports? | Merchants waited months for the monsoon | They were banned from sailing | Ports were cold | Goods grew there :: Seasonal winds set the calendar.
+! Current scholarship sees Swahili city-states as… | African societies with wide connections | Arab colonies | Portuguese foundations | Chinese outposts :: Archaeology shows local origins.
+! Which best supports the claim that the Indian Ocean was not simply a "Muslim lake"? | Evidence of Gujarati, Tamil, Jewish and Chinese merchants | Use of the lateen sail | The existence of Mecca | The monsoon :: Many communities took part.
+! Qirad contracts mainly allowed merchants to… | share risk between capital and labor | avoid all taxes | own ships only | buy land :: Investors risked money; agents risked effort.
+## Mongols and the fourteenth-century crisis | =silk-road/empire
+^ I can weigh the Mongol exchange against its costs and assess the plague's effects.
+. Slide from 1206 to 1279 and watch the area. Then keep going past 1347.
+- **Allsen**: the Mongols were active agents who moved astronomers, cooks, physicians, textiles and maps. "Mongol peace" describes some periods, not constant order.
+- **Costs**: sacks of Merv, Baghdad (1258) and north China. Death tolls in chronicles are uncertain and often inflated.
+- **Ortogh** merchants, **yam** relays, paper money (*jiaochao*) and religious exemptions.
+- **Black Death**: ancient DNA links a burst of *Yersinia pestis* lineages to the Tian Shan region, with burials at Issyk-Kul in 1338–39. It killed roughly 30–60% in much of Europe.
+- **Effects** differed: labor scarcity raised wages in England; elites strengthened serfdom in eastern Europe (the **Brenner debate**). A **Malthusian** reading alone cannot explain the difference.
+- The system Abu-Lughod describes broke down with the plague and Mongol fragmentation.
+> Plague cut population across Europe, yet serfdom faded in the west and grew in the east. What does that imply? => Demography alone does not determine outcomes. **Class relations and political institutions** shaped the response, which is Brenner's argument.
+~ ortogh = merchants in partnership with Mongol elites
+~ Brenner debate = the dispute over class structure and demography in European change
+~ Malthusian model = the view that population pressure on resources drives wages
+? Thomas Allsen's main argument is that the Mongols… | actively directed cultural exchange | only destroyed cities | had no role in trade | copied everything from Rome :: They were agents, not just a passive channel.
+? What evidence points to a Central Asian origin for the Black Death strain? | Ancient DNA from Issyk-Kul graves | Marco Polo's diary | Roman coins | Portuguese maps :: Published in 2022.
+! Brenner argues that differences after the plague came mainly from… | class relations | climate | religion | diet :: Similar population shocks led to different results.
+! Why should chronicle death tolls for Mongol conquests be handled with care? | Authors had motives and no reliable counts | Chronicles never existed | The Mongols wrote them all | Numbers were not yet invented :: Compare them with archaeology and tax records.
+! In most of western Europe, real wages after 1350… | rose | collapsed | stayed the same | were abolished :: Labor was scarce.
+## Atlantic empires, silver and slavery | =silk-road/sea
+^ I can analyze the Atlantic system and global silver flows.
+. In 1600 the Atlantic route is lit, and another line crosses the Pacific. That one carried silver.
+- **Columbian Exchange** (Crosby): Indigenous population fell by perhaps 80–90% in many regions over about 150 years, from disease **together with** war, enslavement and displacement.
+- **Potosí** (from 1545) and the *mita* labor draft. **Flynn and Giráldez** date globalization to **1571**, when Manila linked the Americas directly to Asia.
+- China's demand for silver, partly from the **Single Whip** tax reform, drew in perhaps a third or more of American silver.
+- **Slave trade**: about **12.5 million** embarked and **10.7 million** arrived (Trans-Atlantic Slave Trade Database). Brazil received by far the most; about 4% went to mainland North America.
+- **Williams thesis** (*Capitalism and Slavery*, 1944): slavery's profits helped fund British industrialization, and abolition followed economic decline. The scale is debated; **Inikori** stresses markets, **Eltis and Engerman** see a smaller direct effect.
+- **African agency and coercion**: African states took part as traders, and also resisted. Europe's demand and guns reshaped politics.
+> Of 12.5 million embarked, 10.7 million arrived. What was the average mortality at sea? => (12.5 − 10.7)/12.5 = **14.4%**. It excludes deaths during capture, on the march and in the first year.
+~ Williams thesis = the argument that slavery helped fund British industrial capitalism
+~ mita = the rotating labor draft used at Potosí
+~ Manila galleon = the ships that linked Acapulco and Manila, 1565–1815
+? Why do Flynn and Giráldez choose 1571 for the birth of globalization? | Manila linked the Americas and Asia | Columbus landed | The Suez Canal opened | The Dutch founded the VOC :: All populated continents were then linked.
+? Which place received the most enslaved Africans? | Brazil | Mainland North America | Mexico | Spain :: More than 4 million.
+!n About 12.5 million embarked and 10.7 million arrived. How many million died at sea? | 1.8 | million | 0.01 :: The difference.
+! What pulled American silver toward China? | Tax and monetary demand | Mining technology | Chinese colonies in Peru | Lack of silk :: Silver was worth more there against gold.
+! Which statement fits recent work on Indigenous depopulation? | Disease acted together with violence, forced labor and displacement | Disease alone explains everything | Population did not fall | War alone explains everything :: "Virgin soil" explanations on their own are criticized.
+## Divergence, evidence and argument | pacific | {"time":1700,"playing":false,"section":0,"layers":{"routes":true,"empire":false,"plates":false}}
+^ I can evaluate the Great Divergence and build a historical argument.
+. It is 1700. Most of the world's manufacturing is still in Asia. Why does that change?
+- **Great Divergence** (**Pomeranz**, 2000): the Yangzi delta and England were comparable until about 1750–1800. **Coal** location and **"ghost acres"** in the Americas made the difference.
+- **Alternatives**: high wages and cheap energy (**Allen**), institutions (**North; Acemoglu and Robinson**), culture of knowledge (**Mokyr**), military competition (**Hoffman**). Newer wage data place the gap earlier, by about 1700.
+- **Joint-stock companies**: the EIC (1600) and **VOC** (1602) joined trade with sovereign violence.
+- **Source criticism**: provenance, purpose, audience, silence. Beware **anachronism**, **teleology** and *post hoc* reasoning.
+- **Argument**: a contestable claim, evidence, reasoning, and a serious answer to the best counterargument.
+- **Counterfactuals** and **comparison** test causes. Change one factor and hold the rest as constant as you can.
+> Write a thesis on: "Did geography cause the Great Divergence?" => "Geography gave Britain accessible coal, but it became decisive only through **colonial land and coerced labor** and through institutions that rewarded energy-using invention; geography was **necessary, not sufficient**." It is contestable, ranks causes and sets up evidence.
+~ Great Divergence = the growing gap in income between western Europe and the rest after about 1750
+~ ghost acres = land outside a country that supplies its food and raw materials
+~ teleology = treating the outcome as if it had been inevitable
+~ provenance = the origin and history of a source
+? Pomeranz stresses which two factors? | Coal and New World resources | Religion and race | Climate and diet | Silk and tea :: Location of coal and "ghost acres".
+? "Europe was always destined to dominate" is an example of… | teleology | source criticism | comparison | microhistory :: It reads the outcome back into the past.
+! Which is the strongest thesis? | Silver mattered more than spices in linking world markets after 1571, because it joined Asian demand to American supply | Trade was important in history | Many goods were traded | This essay is about silver :: It is specific, arguable and gives a reason.
+! Allen explains British industrialization mainly by… | high wages and cheap coal | Protestant ethics | naval victories | better soil :: It paid to replace labor with energy.
+! An East India Company report describes local rulers as "disorderly". The best first question is… | who wrote it, for whom and why? | is it long enough? | is it in English? | does it agree with me? :: The company had an interest in justifying control.
+
+@ multivariable-calculus | math | y2 | surface | Multivariable differential calculus | See partial derivatives, gradients and constrained optima on a surface you can bend.
+@std Calculus III (Stewart ch. 14)
+## Functions of two variables | =surface/bend
+^ I can describe surfaces, level curves, limits and continuity.
+. Bend the surface with a, b and c. On this surface z = ax² + by² + cxy. The rings below are its level curves.
+- A **level curve** is f(x, y) = k. Close curves mean steep ground.
+- **Quadrics**: z = x² + y² paraboloid; z = x² − y² saddle; x² + y² + z² = r² sphere; z² = x² + y² cone.
+- **Limit**: lim f = L must hold along **every** path. Two paths with different values prove it does **not exist**.
+- To prove a limit exists, use the squeeze theorem or polar coordinates, where the bound must not depend on θ.
+- **Continuous** at (a, b): the limit equals f(a, b).
+> Does xy/(x² + y²) have a limit at the origin? => Along y = 0 it is 0. Along y = x it is x²/2x² = ½. Different values, so **the limit does not exist**.
+~ level curve = the set where f(x, y) equals a constant
+~ hyperbolic paraboloid = the saddle surface z = x²/a² − y²/b²
+? The level curves of z = x² + 4y² are… | ellipses | circles | hyperbolas | parabolas :: x² + 4y² = k.
+? To show a limit does not exist, you can… | find two paths with different values | show one path works | show f is continuous | evaluate f at the point :: One agreeing path never proves existence.
+! What is lim (x,y)→(0,0) of x²y/(x² + y²)? | 0 | ½ | 1 | Does not exist :: |x²y/(x²+y²)| ≤ |y| → 0.
+! Along y = mx, xy²/(x² + y⁴) → 0 for all m, but along x = y² it is ½. The limit… | does not exist | is 0 | is ½ | is m :: Every line is not every path.
+! The domain of ln(9 − x² − y²) is… | the open disk of radius 3 | the closed disk of radius 3 | all of ℝ² | the outside of the disk :: The argument must be positive.
+## Partial derivatives | =surface/slice
+^ I can compute and interpret partial derivatives.
+. The slice holds one variable still. The slope of that cut is a partial derivative.
+- **f_x** = lim (f(x+h, y) − f(x, y))/h: hold y constant.
+- **Clairaut**: if f_xy and f_yx are continuous, **f_xy = f_yx**.
+- **Implicit**: for F(x, y, z) = 0, ∂z/∂x = −F_x/F_z.
+- Partial derivatives can exist at a point where f is **not even continuous**.
+- **PDEs**: Laplace u_xx + u_yy = 0; heat u_t = k u_xx; wave u_tt = c²u_xx.
+> f = x²y³ + e^{xy}. Find f_x and f_xy. => f_x = **2xy³ + ye^{xy}**. f_xy = **6xy² + e^{xy} + xye^{xy}**.
+~ partial derivative = the derivative with respect to one variable, others held fixed
+~ Clairaut's theorem = continuous mixed partials are equal
+?n f = x³y − 2y². Find f_x at (1, 2). | 6 |  | 0 :: 3x²y = 6.
+? If f_xy and f_yx are continuous, then… | they are equal | they are opposite | both are zero | f is linear :: Clairaut's theorem.
+!n f = x²y + sin(xy). Find f_y at (2, 0). | 6 |  | 0 :: x² + x cos(xy) = 4 + 2.
+! x² + y² + z² = 9. ∂z/∂x is… | −x/z | x/z | −z/x | −x/y :: −F_x/F_z = −2x/2z.
+! Which function satisfies Laplace's equation? | x² − y² | x² + y² | x²y² | eˣ :: 2 − 2 = 0.
+## Linearization and the chain rule | =surface/flat
+^ I can find tangent planes, estimate change and use the multivariable chain rule.
+. The plane touches at your point and matches both slopes there. Zoom in and the surface looks flat.
+- **Tangent plane**: z = f(a,b) + f_x(a,b)(x − a) + f_y(a,b)(y − b).
+- **Differential**: dz = f_x dx + f_y dy.
+- f is **differentiable** if this linear approximation has error o(|h|). Continuous partials are sufficient.
+- **Chain rule**: dz/dt = f_x x′ + f_y y′. For x(s,t), y(s,t): z_s = f_x x_s + f_y y_s. In general, multiply **Jacobian matrices**.
+- Implication order: C¹ ⇒ differentiable ⇒ continuous, and partials exist. The reverses fail.
+> Find the tangent plane to z = x² + 3xy at (1, 2). => z = 7; f_x = 2x + 3y = 8; f_y = 3x = 3. **z = 7 + 8(x − 1) + 3(y − 2)**.
+~ differentiable = well approximated by a linear map near the point
+~ Jacobian matrix = the matrix of first partial derivatives
+? Which condition guarantees differentiability? | Continuous partial derivatives | Existing partial derivatives | Continuity | Existing directional derivatives :: C¹ is sufficient.
+?n z = x²y with x = t and y = t². Find dz/dt at t = 1. | 4 |  | 0 :: z = t⁴.
+!n Use linearization of √(x² + y²) at (3, 4) to estimate its value at (3.1, 3.9). | 4.98 |  | 0.001 :: 5 + 0.6(0.1) + 0.8(−0.1).
+! The tangent plane to z = xy at (2, 3) is… | z = 3x + 2y − 6 | z = 2x + 3y − 6 | z = 3x + 2y | z = 6 :: 6 + 3(x − 2) + 2(y − 3).
+!n w = f(x, y), f_x = 2, f_y = −1, x_s = 3 and y_s = 4 at a point. What is w_s? | 2 |  | 0 :: 6 − 4.
+## Gradient and directional derivatives | =surface/uphill
+^ I can use the gradient for direction, rate and normals.
+. Look from the top. The arrow crosses the level curves at right angles every time.
+- **∇f = ⟨f_x, f_y⟩**. For a **unit** vector u, **D_u f = ∇f · u = |∇f| cos θ**.
+- Steepest increase is along ∇f at rate |∇f|. Steepest decrease is along −∇f. Zero change is perpendicular to ∇f.
+- **∇f is normal to level curves**; ∇F is normal to level surfaces F = k.
+- The tangent plane to F = k at P: ∇F(P) · (r − P) = 0.
+- **Gradient descent** steps along −η∇f.
+> f = x²y at (1, 2). Find the rate of change toward (4, 6). => ∇f = ⟨2xy, x²⟩ = ⟨4, 1⟩. u = ⟨3, 4⟩/5. D_u f = (12 + 4)/5 = **3.2**.
+~ gradient = the vector of partial derivatives
+~ directional derivative = the rate of change of f in a unit direction
+? ∇f is perpendicular to… | level curves | the z-axis only | the tangent line of steepest ascent | itself :: f is constant along a level curve.
+?n ∇f = ⟨3, −4⟩. What is the maximum rate of increase? | 5 |  | 0 :: |∇f|.
+!n f = xy. Find D_u f at (1, 2) in the direction ⟨3, 4⟩. | 2 |  | 0 :: ⟨2, 1⟩ · ⟨0.6, 0.8⟩ = 1.2 + 0.8.
+! A normal to x² + 2y² + z² = 7 at (2, 1, 1) is… | ⟨2, 2, 1⟩ | ⟨2, 1, 1⟩ | ⟨4, 2, 2⟩ | ⟨1, 2, 1⟩ :: ∇F = ⟨4, 4, 2⟩, parallel to ⟨2, 2, 1⟩.
+! You forget to normalize u in ∇f · u. Your answer is off by a factor of… | |u| | 1/|∇f| | cos θ | 2 :: The dot product scales with |u|.
+## Unconstrained optimization | =surface/test
+^ I can find and classify critical points and absolute extrema.
+. Add twist until the bowl is about to tip into a saddle. The discriminant reads zero at that moment.
+- **Critical point**: ∇f = 0 or undefined.
+- **Second derivative test**: D = f_xx f_yy − f_xy². **D > 0, f_xx > 0**: minimum. **D > 0, f_xx < 0**: maximum. **D < 0**: saddle. **D = 0**: no information.
+- For z = ax² + by² + cxy, D = 4ab − c².
+- In n dimensions, use the **Hessian's eigenvalues**: all positive min, all negative max, mixed saddle.
+- **Absolute extrema** on a closed bounded set: compare critical points and the boundary (extreme value theorem).
+> Classify the critical points of f = x³ − 3x + y². => f_x = 3x² − 3 = 0, so x = ±1; y = 0. D = 12x. At (1, 0): D > 0 and f_xx = 6 > 0: **minimum**. At (−1, 0): D < 0: **saddle**.
+~ critical point = where ∇f is zero or undefined
+~ Hessian = the matrix of second partial derivatives
+~ saddle point = a critical point that is neither a max nor a min
+? D < 0 at a critical point means… | saddle point | minimum | maximum | inconclusive :: The Hessian has eigenvalues of both signs.
+? At a critical point f_xx = −3, f_yy = −4 and f_xy = 2. It is a… | maximum | minimum | saddle | degenerate point :: D = 8 > 0 and f_xx < 0.
+!n f = x² + xy + y² − 3x. Find the x-coordinate of the critical point. | 2 |  | 0 :: 2x + y = 3 and x + 2y = 0.
+! At the origin, f = x⁴ + y⁴ has D = 0. The origin is… | a minimum | a saddle | a maximum | not critical :: The test fails, but f ≥ 0 with equality only there.
+!n What is the maximum of f = x² + 2y² on the closed unit disk? | 2 |  | 0 :: On the boundary f = 1 + y².
+## Lagrange multipliers | top | {"params":{"a":0.6,"b":0.3,"c":0,"x":1,"y":0.6},"section":0,"layers":{"surface":true,"contours":true,"tangent":false,"gradient":true,"slice":false,"floor":true}}
+^ I can solve constrained optimization and interpret the multiplier.
+. Imagine walking a fixed path on this map. You are highest where your path just touches a level curve without crossing it.
+- At a constrained extremum with ∇g ≠ 0: **∇f = λ∇g**, together with g = k.
+- Geometrically, the level curve of f is **tangent** to the constraint.
+- **Two constraints**: ∇f = λ∇g + μ∇h.
+- **λ = df*/dk**: the change in the optimal value per unit of constraint (a shadow price).
+- Compare values at **all** solutions; check that a max or min exists (closed, bounded set).
+- **Taylor, second order**: f(a + h) ≈ f(a) + ∇f·h + ½hᵀHh.
+> Maximize xy subject to x + 2y = 8. => y = λ, x = 2λ. Then 2λ + 2λ = 8, so λ = 2: x = 4, y = 2. Maximum **8**. Check λ: f* = k²/8, and df*/dk = k/4 = 2 ✓.
+~ Lagrange multiplier = the scalar λ in ∇f = λ∇g
+~ constraint = a condition the variables must satisfy
+~ shadow price = λ, the marginal value of relaxing the constraint
+? At a constrained maximum, ∇f and ∇g are… | parallel | perpendicular | equal | both zero :: ∇f = λ∇g.
+?n Maximize xy subject to x + y = 10. What is the maximum? | 25 |  | 0 :: x = y = 5.
+!n Find the maximum of 3x + 4y on x² + y² = 1. | 5 |  | 0 :: It equals |⟨3, 4⟩|.
+!n Find the least distance from the origin to the plane x + 2y + 2z = 9. | 3 |  | 0 :: 9/√(1 + 4 + 4).
+! λ = 5 for a budget constraint of $100. If the budget rises to $101, the optimum rises by about… | 5 | 0.05 | 1 | 505 :: λ = df*/dk.

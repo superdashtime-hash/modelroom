@@ -1,0 +1,310 @@
+{
+ "$schema": "../schema/scene.schema.json",
+ "schemaVersion": "2.0",
+ "id": "globe-plates",
+ "model": {
+  "type": "globe",
+  "alt": "A globe with orange lines marking the edges of tectonic plates. It can be cut open to show the crust, mantle, liquid outer core and solid inner core.",
+  "note": "Plate boundaries: Bird (2003), PB2002. Coastlines: Natural Earth. The crust is drawn thicker than it is.",
+  "data": {
+   "anchors": {
+    "ridge": [
+     -30,
+     5
+    ],
+    "iceland": [
+     -18,
+     65
+    ],
+    "himalaya": [
+     84,
+     28
+    ],
+    "andes": [
+     -72,
+     -20
+    ],
+    "sanandreas": [
+     -120,
+     36
+    ],
+    "japan": [
+     143,
+     38
+    ],
+    "hawaii": [
+     -156,
+     20
+    ],
+    "rift": [
+     36,
+     -2
+    ],
+    "marianas": [
+     142.5,
+     12
+    ]
+   }
+  }
+ },
+ "look": {
+  "backdrop": "#2b1f1c",
+  "tone": "dark",
+  "accent": "#ff8f5c",
+  "exposure": 1,
+  "environment": 0.55,
+  "keyLight": 2.6
+ },
+ "params": [
+  {
+   "id": "rate",
+   "label": "Spreading rate",
+   "min": 1,
+   "max": 15,
+   "step": 0.5,
+   "default": 2.5,
+   "unit": "cm a year"
+  },
+  {
+   "id": "age",
+   "label": "Time passed",
+   "min": 0,
+   "max": 180,
+   "step": 1,
+   "default": 0,
+   "unit": "million years"
+  }
+ ],
+ "layers": [
+  {
+   "id": "plates",
+   "label": "Plate boundaries",
+   "default": true
+  }
+ ],
+ "stage": {
+  "section": {
+   "label": "Cut Earth"
+  }
+ },
+ "timeline": null,
+ "cameras": {
+  "atlantic": {
+   "azimuth": 62,
+   "elevation": 14,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "pacific": {
+   "azimuth": 236,
+   "elevation": 14,
+   "distance": 4.2,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "asia": {
+   "azimuth": 172,
+   "elevation": 24,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "americas": {
+   "azimuth": -10,
+   "elevation": 4,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "cut": {
+   "azimuth": -8,
+   "elevation": 20,
+   "distance": 4.6,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "africa": {
+   "azimuth": 122,
+   "elevation": 4,
+   "distance": 3.9,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hawaii": {
+   "azimuth": -66,
+   "elevation": 18,
+   "distance": 3.8,
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "readouts": [
+  "spread",
+  "depth"
+ ],
+ "hotspots": [
+  {
+   "id": "ridge",
+   "part": "plates",
+   "label": "Mid-Atlantic Ridge",
+   "alt": "Orange line down the middle of the Atlantic.",
+   "text": {
+    "simple": "Divergent boundary. Plates move apart about 2.5 cm a year and new crust forms from rising magma.",
+    "formal": "Divergent boundary. Plates move apart about 2.5 cm a year and new crust forms from rising magma."
+   },
+   "layer": "plates"
+  },
+  {
+   "id": "iceland",
+   "part": "plates",
+   "label": "Iceland",
+   "alt": "Island on the Atlantic ridge.",
+   "text": {
+    "simple": "The ridge rises above the sea here, helped by a hotspot. Iceland is slowly splitting.",
+    "formal": "The ridge rises above the sea here, helped by a hotspot. Iceland is slowly splitting."
+   },
+   "layer": "plates"
+  },
+  {
+   "id": "himalaya",
+   "part": "plates",
+   "label": "Himalaya",
+   "alt": "Mountains north of India.",
+   "text": {
+    "simple": "Continental–continental convergence. India pushes into Eurasia, the crust crumples and thickens, and there is little volcanism.",
+    "formal": "Continental–continental convergence. India pushes into Eurasia, the crust crumples and thickens, and there is little volcanism."
+   },
+   "layer": "plates"
+  },
+  {
+   "id": "andes",
+   "part": "plates",
+   "label": "Andes and trench",
+   "alt": "West edge of South America.",
+   "text": {
+    "simple": "Oceanic–continental convergence. The Nazca Plate sinks under South America, making a trench, earthquakes and volcanoes.",
+    "formal": "Oceanic–continental convergence. The Nazca Plate sinks under South America, making a trench, earthquakes and volcanoes."
+   },
+   "layer": "plates"
+  },
+  {
+   "id": "sanandreas",
+   "part": "plates",
+   "label": "San Andreas Fault",
+   "alt": "Line through California.",
+   "text": {
+    "simple": "Transform boundary. The Pacific and North American plates slide past each other, giving earthquakes but no volcanoes.",
+    "formal": "Transform boundary. The Pacific and North American plates slide past each other, giving earthquakes but no volcanoes."
+   },
+   "layer": "plates"
+  },
+  {
+   "id": "japan",
+   "part": "plates",
+   "label": "Japan",
+   "alt": "Islands beside a deep trench.",
+   "text": {
+    "simple": "Oceanic subduction builds an arc of volcanic islands and very large earthquakes.",
+    "formal": "Oceanic subduction builds an arc of volcanic islands and very large earthquakes."
+   },
+   "layer": "plates"
+  },
+  {
+   "id": "hawaii",
+   "part": "plates",
+   "label": "Hawaii",
+   "alt": "Islands far from any plate edge.",
+   "text": {
+    "simple": "A hotspot. The Pacific Plate moves over a plume of hot rock, leaving a chain of volcanoes that get older to the north-west.",
+    "formal": "A hotspot. The Pacific Plate moves over a plume of hot rock, leaving a chain of volcanoes that get older to the north-west."
+   }
+  },
+  {
+   "id": "rift",
+   "part": "plates",
+   "label": "East African Rift",
+   "alt": "Line down East Africa.",
+   "text": {
+    "simple": "A continent pulling apart. In millions of years it may open a new ocean.",
+    "formal": "A continent pulling apart. In millions of years it may open a new ocean."
+   },
+   "layer": "plates"
+  },
+  {
+   "id": "marianas",
+   "part": "plates",
+   "label": "Mariana Trench",
+   "alt": "Deep trench south of Japan.",
+   "text": {
+    "simple": "The deepest place in the ocean, about 11 km down, where old, cold ocean plate sinks.",
+    "formal": "The deepest place in the ocean, about 11 km down, where old, cold ocean plate sinks."
+   },
+   "layer": "plates"
+  },
+  {
+   "id": "mantle",
+   "part": "mantle",
+   "label": "Mantle",
+   "alt": "Thick red ring on the cut face.",
+   "text": {
+    "simple": "Solid rock that creeps and convects, to about 2,890 km deep.",
+    "formal": "Solid rock that creeps and convects, to about 2,890 km deep."
+   }
+  },
+  {
+   "id": "outerCore",
+   "part": "outerCore",
+   "label": "Outer core",
+   "alt": "Orange ring on the cut face.",
+   "text": {
+    "simple": "Liquid iron and nickel. Its motion makes the magnetic field.",
+    "formal": "Liquid iron and nickel. Its motion makes the magnetic field."
+   }
+  },
+  {
+   "id": "innerCore",
+   "part": "innerCore",
+   "label": "Inner core",
+   "alt": "Pale center of the cut face.",
+   "text": {
+    "simple": "Solid iron and nickel, kept solid by enormous pressure.",
+    "formal": "Solid iron and nickel, kept solid by enormous pressure."
+   }
+  }
+ ],
+ "tutor": {
+  "focus": "Plates move because hot Earth loses heat; boundary type predicts landforms and hazards.",
+  "misconceptions": [
+   "The mantle is liquid.",
+   "Continents float across the ocean floor.",
+   "Volcanoes occur only at plate edges."
+  ],
+  "starters": [
+   "Can you explain this another way?",
+   "What should I look at first?",
+   "Quiz me on this"
+  ]
+ }
+}
