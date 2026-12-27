@@ -1,7 +1,8 @@
-// Serves the app and keeps the Claude API key. The key is read from the environment (or .env) and never leaves this process.
+// Serves the app and keeps the AI key (Claude, or NVIDIA through nvidia.mjs). The key is read from the environment (or .env) and never leaves this process.
 // POST /api/tutor and POST /api/write answer with one JSON object per line, so text shows up as it is written.
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath, pathToFileURL } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
+import { nvidiaClient, NVIDIA_MODEL } from './nvidia.mjs';
 import { instructions } from './js/tutor/context.js'; import { Catalog } from './js/learn/catalog.js'; import { writeChapter } from './js/learn/writer.js';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -10,7 +11,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=
 const fail = (status, code) => Object.assign(new Error(code), { status, code });
 
 export function createServer({ client = null, model = 'claude-opus-5-6', perMinute = 12, perDay = 500, trustProxy = false } = {}) {
-  const extra = /haiku/.test(model) ? {} : { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' }; // if a safety check stops a harmless question, another model answers it
+  const extra = !/^claude-(opus|sonnet|fable)/.test(model) ? {} : { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' }; // if a safety check stops a harmless question, another model answers it
   const stream = (body, signal) => client.beta.messages.stream({ model, thinking: { type: 'adaptive' }, ...extra, ...body }, { signal });
 
   // ---- limits: this key pays for every visitor ---------------------------
@@ -54,7 +55,7 @@ export function createServer({ client = null, model = 'claude-opus-5-6', perMinu
     try { send({ done: true, chapter: await writeChapter(ask, T, i, T.scene ? read(`scenes/${T.scene}.json`) : null, stage => send({ stage })) }); } finally { clearInterval(beat); }
   }
 
-  const code = e => e.code === 'rate_limited' || e.code === 'daily_limit' || e.code === 'bad_request' ? e.code : e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError ? 'bad_key' : e instanceof Anthropic.RateLimitError ? 'rate_limited' : 'failed';
+  const code = e => ['rate_limited', 'daily_limit', 'bad_request', 'bad_key'].includes(e.code) ? e.code : e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError ? 'bad_key' : e instanceof Anthropic.RateLimitError ? 'rate_limited' : 'failed';
   async function body(req) { const all = []; let n = 0; for await (const c of req) { n += c.length; if (n > 300000) throw fail(413, 'bad_request'); all.push(c); } try { return JSON.parse(Buffer.concat(all)); } catch { throw fail(400, 'bad_request'); } }
   const json = (res, status, v) => { res.writeHead(status, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(v)); };
 
@@ -86,7 +87,7 @@ export function createServer({ client = null, model = 'claude-opus-5-6', perMinu
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try { process.loadEnvFile(path.join(ROOT, '.env')); } catch { /* no .env file: use the real environment */ }
-  const E = process.env, key = E.ANTHROPIC_API_KEY?.trim(), port = +E.PORT || 5173;
-  createServer({ client: key ? new Anthropic({ apiKey: key }) : null, model: E.CLAUDE_MODEL || undefined, perMinute: +E.LIMIT_PER_MINUTE || undefined, perDay: +E.LIMIT_PER_DAY || undefined, trustProxy: E.TRUST_PROXY === '1' })
-    .listen(port, () => console.log(`Modelroom: http://localhost:${port}  (AI ${key ? 'on' : 'off: no ANTHROPIC_API_KEY'})`));
+  const E = process.env, key = E.ANTHROPIC_API_KEY?.trim(), nv = !key && E.NVIDIA_API_KEY?.trim(), port = +E.PORT || 5173;
+  createServer({ client: key ? new Anthropic({ apiKey: key }) : nv ? nvidiaClient({ apiKey: nv }) : null, model: (nv ? E.NVIDIA_MODEL || NVIDIA_MODEL : E.CLAUDE_MODEL) || undefined, perMinute: +E.LIMIT_PER_MINUTE || undefined, perDay: +E.LIMIT_PER_DAY || undefined, trustProxy: E.TRUST_PROXY === '1' })
+    .listen(port, () => console.log(`Modelroom: http://localhost:${port}  (AI ${key ? 'on, Claude' : nv ? 'on, NVIDIA' : 'off: no API key'})`));
 }

@@ -27,9 +27,15 @@ Use a host that runs Node; GitHub Pages cannot keep a key secret. On [Render](ht
 - **Never put the key in a file you commit.** If one leaks, delete it in the Console and make a new one.
 - `CLAUDE_MODEL` changes the model (default `claude-opus-5-6`).
 
+## Use an NVIDIA key instead
+
+Put `NVIDIA_API_KEY=` in `.env` and leave `ANTHROPIC_API_KEY` empty. It uses `nvidia/nemotron-3.5-super-vl-120b-a12b`; change that with `NVIDIA_MODEL`. NVIDIA retires hosted models over time, so if the tutor stops answering, check the server's log and pick a current model on [build.nvidia.com](https://build.nvidia.com).
+
+NVIDIA's [trial terms](https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf) allow internal testing only, not production, and no personal data. A public site needs a paid NVIDIA subscription.
+
 ## Where things are
 
-- `server.mjs` serves the app and passes AI requests to Claude with your key; `js/tutor/server.js` is the browser's side of it
+- `server.mjs` serves the app and passes AI requests to Claude with your key (`nvidia.mjs` does the same for NVIDIA); `js/tutor/server.js` is the browser's side of it
 
 - `content/map/` every topic by level and subject; `content/*.txt` topics with 3D activities → `topics/*.json`; `content/full/` all others → `topics/pack/*.json`, one file per subject (see `content/README.md`)
 - `tools/build.py` compiles the text files; `tools/enrich.py` adds fuller notes to a file in `content/full/`
