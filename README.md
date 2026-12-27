@@ -4,12 +4,32 @@ A study app for Grades 1 to 12, AP courses and university years 1 to 4+.
 
 - **All 1,001 topics are written in full**: 4,218 chapters and 21,096 questions. `python3 tools/build.py` prints the current counts and any gaps.
 - **AP follows College Board's published outlines** for 2026-27. This project is not connected with College Board. Exam formats change, so check them each year.
-- **A topic added to the map but not yet written** still opens: Claude writes each chapter on demand, then answers its questions again without the key and drops any where the two disagree. This needs the page to run inside Claude, or your own `ask()` in `js/learn/writer.js`.
+- **A topic added to the map but not yet written** still opens: Claude writes each chapter on demand, then answers its questions again without the key and drops any where the two disagree. This needs the page to run inside Claude, or on `server.mjs` with a key.
 
 Every chapter goes **Try it** (when there is a 3D model), **Learn**, **Practice**. A study sheet and a final test (three questions a chapter) close each topic. 90% counts as mastered.
 
-    npm start      # http://localhost:5173
-    npm install && npm test
+## Run it
+
+Needs Node 22 or later.
+
+    npm install
+    cp .env.example .env   # optional: put your Claude API key in .env to turn the AI on
+    npm start              # http://localhost:5173
+    npm test
+
+Without a key everything works except the AI: the tutor falls back to the lessons' own hints. Any plain file host (`python3 -m http.server`) also works that way.
+
+## Put it online with AI
+
+Use a host that runs Node; GitHub Pages cannot keep a key secret. On [Render](https://render.com), choose New, then Blueprint, pick this repository, and paste your key when asked. On any other host, run `npm ci --omit=dev`, start with `node server.mjs`, and set `ANTHROPIC_API_KEY` in the host's own settings. Set `TRUST_PROXY=1` only when the app sits behind the host's proxy.
+
+- **The key pays for every visitor.** The server allows 500 AI requests a day in total and 12 a minute per visitor; change them with `LIMIT_PER_DAY` and `LIMIT_PER_MINUTE`. The daily count restarts when the server does, so also set a spend limit in the Claude Console.
+- **Never put the key in a file you commit.** If one leaks, delete it in the Console and make a new one.
+- `CLAUDE_MODEL` changes the model (default `claude-opus-5-6`).
+
+## Where things are
+
+- `server.mjs` serves the app and passes AI requests to Claude with your key; `js/tutor/server.js` is the browser's side of it
 
 - `content/map/` every topic by level and subject; `content/*.txt` topics with 3D activities → `topics/*.json`; `content/full/` all others → `topics/pack/*.json`, one file per subject (see `content/README.md`)
 - `tools/build.py` compiles the text files; `tools/enrich.py` adds fuller notes to a file in `content/full/`

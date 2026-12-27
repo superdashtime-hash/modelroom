@@ -4,6 +4,7 @@ import { Rail } from './ui/rail.js';
 import { PASS } from './learn/quiz.js';
 import { Catalog, shelf } from './learn/catalog.js';
 import { writeChapter } from './learn/writer.js';
+import { connected, call } from './tutor/server.js';
 import { Hud } from './ui/hud.js';
 import { Tutor } from './tutor/tutor.js';
 import { $, el, fmt } from './ui/dom.js';
@@ -22,7 +23,7 @@ class App {
 
   async start() {
     this.catalog = new Catalog(await this.json('topics/index.json')); this.topics = this.catalog.topics; this.files = {}; this.writing = new Map(); this.saved.grade = OLD[this.saved.grade] || this.saved.grade;
-    this.canWrite = null; this.sample = Promise.resolve(window.claude?.use?.('sample')).catch(() => null).then(s => { this.canWrite = !!s; if (this.rail?.lesson?.written && !document.body.classList.contains('home') && !this.rail.chapter.notes) this.rail.render(); return s; });
+    this.canWrite = null; this.sample = Promise.resolve(window.claude?.use?.('sample')).catch(() => null).then(async s => s || (await connected ? { server: true } : null)).then(s => { this.canWrite = !!s; if (this.rail?.lesson?.written && !document.body.classList.contains('home') && !this.rail.chapter.notes) this.rail.render(); return s; });
     for (const [a, b] of Object.entries(MOVED)) if (this.saved.notes[a]) { (this.saved.notes[b] ??= []).push(...this.saved.notes[a]); delete this.saved.notes[a]; }
     try {
       this.stage = new Stage({ canvas: $('#canvas'), overlay: $('#pins'), onSelect: p => this.select(p), onHotspot: (h, b) => this.openCard(h, b), onFrame: L => this.frame(L), onAnnotate: (h, e) => this.writeNote(h, e), onHover: (p, x, y) => this.tip(p, x, y) });
@@ -112,11 +113,11 @@ class App {
     const job = { stage: 'Asking Claude…' }, draw = () => { if (this.rail.lesson === L && !document.body.classList.contains('home') && (this.rail.i === i || this.rail.view === 'final')) this.rail.render(); }; this.writing.set(key, job); draw();
     try {
       const sample = await Promise.race([this.sample, new Promise(r => setTimeout(() => r(null), 70000))]); if (!sample) throw Object.assign(new Error('no sample'), { code: 'none' });
-      const chapter = await writeChapter(p => sample.json(p, { cache: false }), T, i, L.plain ? null : L, stage => { job.stage = stage; draw(); });
+      const step = stage => { job.stage = stage; draw(); }, chapter = sample.server ? (await call('write', { topic: L.id, chapter: i }, v => v.stage && step(v.stage))).chapter : await writeChapter(p => sample.json(p, { cache: false }), T, i, L.plain ? null : L, step);
       Object.assign(c, chapter); job.kept = shelf.write(L.id, c.id, chapter); this.writing.delete(key);
       if (this.rail.lesson === L && this.rail.i === i && !document.body.classList.contains('home')) { this.rail.go(i, 'try', false); this.announce(`${c.title} is ready.`); } else draw();
     } catch (e) {
-      console.warn('chapter', e?.code || e?.message); job.error = { not_granted: 'Claude was not allowed to write this. Try again and choose Allow when Claude asks.', rate_limited: 'You have reached a usage limit for now. Wait a while, then try again.', none: 'Claude is not available on this page right now.' }[e?.code] || 'Something went wrong while writing, and nothing was saved. Try again.'; draw(); return e?.code || 'error';
+      console.warn('chapter', e?.code || e?.message); job.error = { not_granted: 'Claude was not allowed to write this. Try again and choose Allow when Claude asks.', rate_limited: 'You have reached a usage limit for now. Wait a while, then try again.', daily_limit: 'This site has reached its AI limit for today. Try again tomorrow.', bad_key: 'This site’s API key was not accepted. Whoever runs the site needs to check it.', none: 'Claude is not available on this page right now.' }[e?.code] || 'Something went wrong while writing, and nothing was saved. Try again.'; draw(); return e?.code || 'error';
     }
   }
   async writeAll(list) { const L = this.lesson; for (const i of list) { const bad = await this.write(i, L); if (bad) { if (this.rail.lesson === L && this.rail.view === 'final') this.rail.go(i); return; } } }

@@ -43,7 +43,7 @@ The rule that holds it together: **`target` is what someone asked for, `live` ea
 | Assets | Procedural | glTF + Draco/KTX2 on a CDN | Use for scanned anatomy; keep mesh names equal to part ids |
 | Content | JSON files | JSON in Postgres, versioned; authoring tool on the same schema | One validator for authors, CI and runtime |
 | Accounts | None | Auth with Google Classroom, Clever, LTI 1.3 | How schools sign in |
-| Tutor | Claude in claude.ai, or your endpoint | Server route holding the key, streaming | Never put a key in a browser |
+| Tutor | Claude in claude.ai, or `server.mjs` with your key | User accounts and limits per student | Never put a key in a browser |
 | Events | `localStorage` | Append-only events (xAPI-shaped) to Postgres | Mastery and teacher reports |
 
 **Plain Three.js or React Three Fiber?** Plain, for the stage. The frame loop updates hundreds of values, and keeping that out of React avoids re-render bugs. R3F is a good fit if the team is React-first: wrap each model as `<primitive object={model.group} />` and call `model.update` in `useFrame`. The lesson format does not change.
@@ -56,7 +56,7 @@ Each turn sends `snapshot(app)`: grade, selected part and its notes, every slide
 
 Two rules are enforced in code as well as in the prompt: the tutor's tools refuse to move sliders while a slider challenge is open, and refuse to point at the answer to an open pick challenge.
 
-To run it on your own site, set `<html data-tutor-endpoint="/api/tutor">` and answer `POST { system, scene, history }` with `{ text }`. Before using it with students:
+On your own site, `server.mjs` holds the key, builds the system prompt and streams the reply. Tools still run in the browser, which sends Claude's blocks back with the results. Before using it with students:
 
 - Rebuild the system prompt on the server from the lesson id. Do not trust the one the browser sends.
 - Rate-limit per student, log for teacher review, and filter input and output.

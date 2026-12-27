@@ -1,0 +1,14 @@
+# Lets Render (render.com) set the app up from this repository. It asks for the key; the key is not stored here.
+services:
+  - type: web
+    name: modelroom
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.mjs
+    healthCheckPath: /api/status
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: TRUST_PROXY
+        value: "1"

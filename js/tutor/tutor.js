@@ -1,5 +1,6 @@
-// Tutor UI plus a swappable brain. Order: Claude inside claude.ai -> your own endpoint -> built-in hints.
+// Tutor UI plus a swappable brain. Order: Claude inside claude.ai -> your own server -> built-in hints.
 import { $, el } from '../ui/dom.js';
+import { connected, call } from './server.js';
 import { snapshot, instructions } from './context.js';
 
 async function claudeBrain() {
@@ -9,12 +10,19 @@ async function claudeBrain() {
     return (await sample(msgs, { tools, signal, onText: ({ text }) => onText(text) })).text;
   } };
 }
-// Production: keep the key on your server. POST { system, scene, history } -> { text }. See docs/ARCHITECTURE.md.
-// Turn it on with <html data-tutor-endpoint="/api/tutor">.
-function endpointBrain(url) {
-  return url && { live: true, async reply({ system, scene, history, signal }) {
-    const r = await fetch(url, { method: 'POST', signal, headers: { 'content-type': 'application/json' }, body: JSON.stringify({ system, scene, history }) });
-    if (!r.ok) throw new Error(`Tutor service: ${r.status}`); return (await r.json()).text;
+// On your own site: server.mjs holds the key. Tools run here in the browser, so a reply can take a few round trips.
+async function serverBrain() {
+  if (!await connected) return null;
+  return { live: true, async reply({ grade, plain, scene, history, tools, onText, signal }) {
+    const turn = [], can = { parts: tools.find(t => t.name === 'point_at')?.inputSchema.properties.id.enum, sliders: tools.find(t => t.name === 'move_slider')?.inputSchema.properties.id.enum }; let text = '';
+    for (let round = 0; round < 5; round++) {
+      if (text) text += '\n\n'; const end = await call('tutor', { grade, plain, scene, history, turn, can }, v => { if (v.text) onText(text += v.text); }, signal);
+      if (end.stop === 'refusal') return 'I can’t help with that one. What would you like to look at in this lesson?';
+      if (end.stop !== 'tool_use') break; if (round === 4) break;
+      const results = end.content.filter(c => c.type === 'tool_use').map(c => { try { return { type: 'tool_result', tool_use_id: c.id, content: JSON.stringify(tools.find(t => t.name === c.name).execute(c.input)) }; } catch (e) { return { type: 'tool_result', tool_use_id: c.id, is_error: true, content: e.message }; } });
+      turn.push({ role: 'assistant', content: end.content }, { role: 'user', content: results });
+    }
+    if (!text.trim()) throw new Error('empty'); return text.trim();
   } };
 }
 // No AI available: walk through the lesson's own hints. Labelled as such; it does not pretend to understand.
@@ -28,8 +36,7 @@ export class Tutor {
   constructor(app) {
     this.app = app; this.history = []; this.n = 0; this.brain = hintBrain; this.brainReady = false;
     $('#ask').addEventListener('submit', e => { e.preventDefault(); const q = $('#q').value.trim(); if (q && !this.busy) { $('#q').value = ''; this.ask(q); } });
-    const url = document.documentElement.dataset.tutorEndpoint;
-    this.ready = claudeBrain().catch(() => null).then(b => { this.brain = b || endpointBrain(url) || hintBrain; this.brainReady = true; this.sees(); });
+    this.ready = claudeBrain().catch(() => null).then(b => b || serverBrain()).then(b => { this.brain = b || hintBrain; this.brainReady = true; this.sees(); });
   }
   load(L) { this.abort?.abort(); this.busy = false; this.history = []; this.n = 0; $('#log').replaceChildren(); $('#starters').replaceChildren(...((L.plain ? ['Explain this another way', 'Give me an everyday example', 'Quiz me on this chapter'] : L.tutor.starters) || []).map((t, i) => el('button', { style: `--i:${i}`, type: 'button', onclick: () => this.ask(t) }, t))); this.sees(); }
   sees() {
@@ -55,12 +62,12 @@ export class Tutor {
     const say = t => { p.classList.remove('wait'); p.textContent = t; if (p !== $('#log').lastChild) $('#log').append(p); p.scrollIntoView({ block: 'nearest' }); };
     try {
       await Promise.race([this.ready, new Promise(r => setTimeout(r, 4000))]);
-      const text = await this.brain.reply({ app: this.app, system: instructions(this.app.lesson.grade, this.app.lesson.plain), scene: snapshot(this.app), history: mine.slice(-9), tools: this.tools(), signal: ac.signal, onText: t => ac.signal.aborted || say(t) });
+      const text = await this.brain.reply({ app: this.app, system: instructions(this.app.lesson.grade, this.app.lesson.plain), grade: this.app.lesson.grade, plain: this.app.lesson.plain, scene: snapshot(this.app), history: mine.slice(-9), tools: this.tools(), signal: ac.signal, onText: t => ac.signal.aborted || say(t) });
       if (ac.signal.aborted) return; say(text); mine.push({ role: 'assistant', content: text });
     } catch (e) {
       if (ac.signal.aborted) return; mine.pop();
       if (e?.code === 'not_granted') { this.brain = hintBrain; this.sees(); }
-      say(e?.code === 'rate_limited' ? 'The tutor has had a lot of questions. Wait a minute, then ask again.' : 'The tutor could not answer just now. The hints in the lesson still work.');
+      say(e?.code === 'rate_limited' ? 'The tutor has had a lot of questions. Wait a minute, then ask again.' : e?.code === 'daily_limit' ? 'The tutor has reached its limit for today. The hints in the lesson still work.' : e?.code === 'bad_key' ? 'The tutor’s API key was not accepted. Whoever runs this site needs to check it.' : 'The tutor could not answer just now. The hints in the lesson still work.');
     } finally { if (this.abort === ac) this.busy = false; }
   }
 }
