@@ -74,7 +74,7 @@ class App {
   }
   tile(t, where, h = 'h4') {
     const q = this.state(t), k = t.look;
-    return el('li', {}, el('a', { href: `#${t.id}`, style: `--c:${k.backdrop};--a:${k.accent}` }, t.scene && el('img', { src: this.thumb(t.scene), 'data-scene': t.scene, alt: '', loading: 'lazy', width: 88, height: 88 }),
+    return el('li', {}, el('a', { href: `#${t.id}`, style: `--c:${k.backdrop};--a:${k.accent}` }, t.scene && el('img', { src: `scenes/thumbs/${t.scene}.webp`, alt: '', loading: 'lazy', width: 88, height: 88 }),
       el('span', { class: 'words' }, where && el('span', { class: 'subject', text: `${t.level === 'ap' ? t.subject : `${t.levelName}, ${t.course}`}` }), el(h, { class: 'name', text: t.title }), el('span', { class: 'sum', text: t.parts.join(', ') }), q && el('span', { class: `state ${q[0]}`, text: q[1] }))));
   }
   list() { // cards come in one after another when the list changes, but not on every letter typed in the search box
@@ -223,12 +223,10 @@ class App {
   paint(L = document.body.classList.contains('home') ? null : this.lesson) {
     const root = document.documentElement, k = L && lessonColors(this.look, this.dark, L.look), dark = k ? k.dark : this.dark; root.dataset.tone = dark ? 'dark' : 'light'; root.dataset.look = this.look;
     if (k) { root.style.setProperty('--bg', k.bg); root.style.setProperty('--accent', k.accent); if (L === this.lesson) this.stage?.tint(k.flip); }
-    this.stage?.setStyle(this.look, dark); $('meta[name=theme-color]').content = k ? k.bg : getComputedStyle(root).getPropertyValue('--page').trim();
+    $('meta[name=theme-color]').content = k ? k.bg : getComputedStyle(root).getPropertyValue('--page').trim();
     if (this.look === 'doodle' && !$('#handFont')) document.head.append(el('link', { id: 'handFont', rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&display=swap' }));
     for (const b of document.querySelectorAll('.theme')) { b.replaceChildren(icon(this.dark ? SUN : MOON)); b.title = this.dark ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', `Switch to ${this.dark ? 'light' : 'dark'} mode`); }
-    for (const i of document.querySelectorAll('img[data-scene]')) i.src = this.thumb(i.dataset.scene);
   }
-  thumb(scene) { return `scenes/thumbs/${this.look === 'doodle' ? 'doodle/' : ''}${scene}.webp`; }
   motion() { const r = this.stage.reduced; document.body.classList.toggle('still', r); document.body.classList.toggle('moving', !r); }
   get narrow() { return innerWidth <= 980; }
   layout() {

@@ -4,7 +4,6 @@ import * as THREE from 'three';
 import { OrbitControls } from '../../vendor/OrbitControls.js';
 import { RoomEnvironment } from '../../vendor/RoomEnvironment.js';
 import { createStore } from './store.js';
-import { Doodle } from './doodle.js';
 
 const RAD = Math.PI / 180;
 
@@ -54,16 +53,11 @@ export class Stage {
     this.key.intensity = lesson.look.keyLight ?? 2.2;
     this.scene.environment && (this.envLevel = lesson.look.environment ?? 1);
     model.group.traverse(o => { if (o.material && 'envMapIntensity' in o.material) o.material.envMapIntensity = this.envLevel; });
-    this.plainLines(); this.buildPins();
+    this.buildPins();
     this.renderer.toneMappingExposure = lesson.look.exposure ?? 1;
     this.goTo(Object.keys(lesson.cameras)[0], true);
     return this.store;
   }
-  // style: 'doodle' or anything else for the normal look. chalk: light ink, for dark pages.
-  setStyle(style, chalk) { if (style !== 'doodle') { this.doodle?.dispose(); this.doodle = null; } else this.doodle ??= new Doodle(this.renderer); this.chalk = chalk; this.plainLines(); }
-  // Lines, dots and labels are already drawings: keep them out of the depth picture so they do not get an outline of their own.
-  plainLines() { this.model?.group.traverse(o => { if (o.isLine || o.isSprite || o.isPoints) for (const m of [].concat(o.material)) { m.userData.dw ??= m.depthWrite; m.depthWrite = m.userData.dw && !this.doodle; } }); }
-  draw() { if (this.doodle) this.doodle.render(this.scene, this.camera, { chalk: this.chalk, t: this.reduced ? 0 : performance.now() / 1000 }); else this.renderer.render(this.scene, this.camera); }
   // Dark theme: ink lines and labels turn light so they still show. Colors that carry meaning stay as they are.
   tint(dark) {
     if (!this.model) return; const all = { graph: 1, circle: 1 }[this.lesson.model.type], only = { fraction: 'line', surface: 'axes' }[this.lesson.model.type], c = new THREE.Color(), hsl = {};
@@ -253,7 +247,7 @@ export class Stage {
     this.holder.updateMatrixWorld(true);
     this.glow(performance.now() / 1000);
     this.updatePins();
-    this.draw();
+    this.renderer.render(this.scene, this.camera);
     this.onFrame?.(L);
   }
   glow(t) {

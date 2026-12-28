@@ -9,4 +9,3 @@ test('every theme keeps lesson text and buttons readable, light and dark', () =>
   }
 });
 test('an unknown saved theme falls back to Classic', () => { assert.equal(lookOf('nope'), 'classic'); assert.equal(lookOf('constructor'), 'classic'); assert.equal(lookOf(undefined), 'classic'); });
-test('every scene has a doodle picture', () => { for (const [n] of scenes) if (fs.existsSync(`scenes/thumbs/${n}.webp`)) assert.ok(fs.existsSync(`scenes/thumbs/doodle/${n}.webp`), n); });
