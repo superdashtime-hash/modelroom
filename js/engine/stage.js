@@ -58,6 +58,18 @@ export class Stage {
     this.goTo(Object.keys(lesson.cameras)[0], true);
     return this.store;
   }
+  // Dark theme: ink lines and labels turn light so they still show. Colors that carry meaning stay as they are.
+  tint(dark) {
+    if (!this.model) return; const all = { graph: 1, circle: 1 }[this.lesson.model.type], only = { fraction: 'line', surface: 'axes' }[this.lesson.model.type], c = new THREE.Color(), hsl = {};
+    const flip = m => { if (!m?.color) return; const u = m.userData; u.c0 ??= m.color.clone(); m.color.copy(u.c0); c.copy(u.c0).getHSL(hsl, THREE.SRGBColorSpace); if (dark && hsl.l < .36) m.color.setHSL(hsl.h, hsl.s * .6, .84 - hsl.l * .4, THREE.SRGBColorSpace); };
+    const visit = (o, mesh) => { if (o.material && (mesh || o.isLine || o.isSprite)) [].concat(o.material).forEach(flip); };
+    this.model.group.traverse(o => visit(o, all)); if (only) this.model.parts[only]?.traverse(o => visit(o, true));
+  }
+  // Slow devices get fewer pixels, then no shadows, instead of a stuttering model.
+  pace(dt) {
+    this.slow = (this.slow ?? 0) * .95 + (dt > .034 ? 1 : 0) * .05; this.frames = (this.frames || 0) + 1; if (this.slow < .6 || this.frames < 90) return;
+    this.frames = 0; const r = this.renderer, p = r.getPixelRatio(); if (p > 1) { r.setPixelRatio(Math.max(1, p * .75)); this.resize(); } else if (this.key.castShadow) this.key.castShadow = false;
+  }
   unload() {
     if (!this.model) return;
     this.holder.remove(this.model.group);
@@ -75,7 +87,7 @@ export class Stage {
   }
   fit() { // keep the framing the author chose, whatever room the panels leave
     const { w, h } = this.size(), i = this.insets;
-    return Math.min(3, Math.max(1, h / Math.max(80, Math.min(h - i.top - i.bottom, (w - i.left - i.right) * 1.02))));
+    return Math.min(5, Math.max(1, h / Math.max(80, Math.min(h - i.top - i.bottom, (w - i.left - i.right) * ({ 'blocks': .66, atom: .84 }[this.lesson?.model.type] || 1.02)))));
   }
   stepCamera(k) {
     const f = this.fly, c = this.camera, t = this.controls.target;
@@ -216,7 +228,7 @@ export class Stage {
     const dt = Math.min(.05, this.clock.getDelta());
     if (this.paused) return; // the topics page is showing
     if (!this.model) { this.renderer.clear(); return; }
-    const L = this.store.live, tl = this.lesson.timeline;
+    this.pace(dt); const L = this.store.live, tl = this.lesson.timeline;
     L.move = !this.reduced; this.store.tick(dt, this.reduced);
     if (tl) {
       const info = this.model.timeline?.(L) || {}, max = info.max ?? tl.max, rate = info.rate ?? tl.rate;

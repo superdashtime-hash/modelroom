@@ -1,6 +1,6 @@
 // Serves the app and keeps the AI key (Claude, or NVIDIA through nvidia.mjs). The key is read from the environment (or .env) and never leaves this process.
 // POST /api/tutor and POST /api/write answer with one JSON object per line, so text shows up as it is written.
-import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath, pathToFileURL } from 'node:url';
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { fileURLToPath, pathToFileURL } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import { nvidiaClient, NVIDIA_MODEL } from './nvidia.mjs';
 import { instructions } from './js/tutor/context.js'; import { Catalog } from './js/learn/catalog.js'; import { writeChapter } from './js/learn/writer.js';
@@ -71,12 +71,17 @@ export function createServer({ client = null, model = 'claude-opus-5-6', perMinu
       if (res.headersSent) { send({ error: code(e) }); res.end(); } else json(res, e instanceof Anthropic.APIError || !e.status ? 502 : e.status, { error: code(e) });
     }
   }
+  const packed = new Map(); // text files, compressed once each
   function file(req, res, p) {
     const rel = p === '/' ? 'index.html' : path.posix.normalize(p).slice(1), full = path.join(ROOT, rel), ok = rel === 'index.html' || (OPEN.has(rel.split('/')[0]) && !rel.split('/').some(x => x.startsWith('.')) && !rel.includes('\\'));
     if (!ok || !['GET', 'HEAD'].includes(req.method)) return json(res, 404, { error: 'not_found' });
     fs.stat(full, (err, st) => { if (err || !st.isFile()) return json(res, 404, { error: 'not_found' });
       const tag = `"${st.size.toString(36)}-${Math.round(st.mtimeMs).toString(36)}"`, h = { 'content-type': TYPES[path.extname(full)] || 'application/octet-stream', 'cache-control': 'no-cache', etag: tag, 'x-content-type-options': 'nosniff' };
       if (req.headers['if-none-match'] === tag) { res.writeHead(304, h); return res.end(); }
+      if (/\.(js|css|json|html|svg|txt)$/.test(full) && /\bgzip\b/.test(req.headers['accept-encoding'] || '')) {
+        const go = z => { res.writeHead(200, { ...h, 'content-encoding': 'gzip', vary: 'accept-encoding', 'content-length': z.length }); res.end(req.method === 'HEAD' ? undefined : z); }, old = packed.get(rel); if (old?.tag === tag) return go(old.z);
+        return fs.readFile(full, (e, raw) => e ? json(res, 404, { error: 'not_found' }) : zlib.gzip(raw, (e2, z) => { if (e2) return res.destroy(); packed.set(rel, { tag, z }); go(z); }));
+      }
       res.writeHead(200, { ...h, 'content-length': st.size }); if (req.method === 'HEAD') return res.end(); fs.createReadStream(full).on('error', () => res.destroy()).pipe(res); });
   }
   return http.createServer((req, res) => {

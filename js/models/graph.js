@@ -10,7 +10,7 @@ export function equation({ kind, a, h, k }) {
   if (!a) return `y = ${k < 0 ? '−' : ''}${n(k)}`; if (kind === 4) return `y = ${A === '1' ? '' : A === '−1' ? '−' : `${A} · `}2^(${u})${K}`.replace('2^(x)', '2ˣ');
   return `y = ${A}${[p, p + '²', p + '³', `|${u}|`, '', `√(${u})`][kind]}${K}`;
 }
-function label(t) { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'); g.font = '600 40px Figtree, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#26314a'; g.fillText(t, 32, 34); const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false })); s.scale.setScalar(.3); s.raycast = () => {}; return s; }
+function label(t) { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'); g.font = '600 40px Figtree, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(t, 32, 34); const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), color: '#26314a', transparent: true, depthWrite: false })); s.scale.setScalar(.3); s.raycast = () => {}; return s; }
 const S = .4, Y0 = -1; // world size of one unit; the x-axis sits low so there is room for tall curves
 export default async function create() {
   const { group, parts, reg } = kit(), ax = reg('axes', new THREE.Group()), dark = phys('#26314a'), lo = -5, hi = 10; let q = null, key = '', kind = -1, age = 0, m = 0;

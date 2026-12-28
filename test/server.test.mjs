@@ -41,3 +41,4 @@ test('an NVIDIA key works the same way, tools included', async () => {
     await up({ client: nvidiaClient({ apiKey: 'bad', baseURL }), model: NVIDIA_MODEL }, async u => assert.deepEqual(await (await ask(u, Q)).json(), { error: 'bad_key' }));
   } finally { nim.closeAllConnections(); nim.close(); }
 });
+test('text files are compressed and come back whole', () => up({}, async u => { for (let i = 0; i < 2; i++) { const r = await fetch(`${u}/topics/index.json`); assert.equal(r.headers.get('content-encoding'), 'gzip'); assert.ok(+r.headers.get('content-length') < 400000); assert.ok((await r.json()).levels.length > 10); } }));

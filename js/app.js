@@ -7,7 +7,7 @@ import { writeChapter } from './learn/writer.js';
 import { connected, call } from './tutor/server.js';
 import { Hud } from './ui/hud.js';
 import { Tutor } from './tutor/tutor.js';
-import { $, el, fmt } from './ui/dom.js';
+import { $, el, fmt, icon } from './ui/dom.js';
 
 // Topic addresses from before topics were split by grade.
 const MOVED = { heart: 'cardiac-physiology', orbit: 'gravity-orbits', molecule: 'molecular-shape', surface: 'multivariable-calculus' };
@@ -16,12 +16,19 @@ const BASICS = [['Drag', 'to turn the model'], ['Scroll or pinch', 'to zoom in']
 const KEYS = [['Next or previous chapter', '] and ['], ['Play or pause', 'Space'], ['Pull apart', 'E'], ['Cross-section', 'X'], ['Layers', '1 to 9'], ['All labels', 'L'], ['Pin a note', 'N'], ['Reset the view', 'R'], ['Ask the tutor', 'T'], ['Hide or show the lesson', 'H'], ['Hide or show controls', 'C'], ['Turn the model (canvas focused)', 'Arrows'], ['Zoom', '+ and −'], ['This list', '?']];
 const store = { get() { try { return JSON.parse(localStorage.getItem('modelroom')) || {}; } catch { return {}; } }, set(v) { try { localStorage.setItem('modelroom', JSON.stringify(v)); } catch { /* private mode */ } } };
 
+const SPLIT = matchMedia('(min-width:561px) and (max-width:980px) and (max-height:560px)'), NIGHT = matchMedia('(prefers-color-scheme:dark)');
+const SUN = ['M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z', 'M12 2.5v2', 'M12 19.5v2', 'M2.5 12h2', 'M19.5 12h2', 'M5.3 5.3l1.4 1.4', 'M17.3 17.3l1.4 1.4', 'M5.3 18.7l1.4-1.4', 'M17.3 6.7l1.4-1.4'], MOON = 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z';
+
+// Same hue as the light version, at a brightness that suits a dark page.
+const shade = (hex, sat, light) => { const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255), x = Math.max(r, g, b), d = x - Math.min(r, g, b), h = !d ? 0 : x === r ? ((g - b) / d + 6) % 6 : x === g ? (b - r) / d + 2 : (r - g) / d + 4; return `hsl(${Math.round(h * 60)} ${d ? sat : 4}% ${light}%)`; };
+
 class App {
-  saved = { grade: null, done: [], notes: {}, at: {}, scores: {}, tests: {}, labels: false, still: null, lesson: null, ...store.get() };
+  saved = { grade: null, done: [], notes: {}, at: {}, scores: {}, tests: {}, labels: false, still: null, theme: 'auto', lesson: null, ...store.get() };
   measures = null; mt = 0; side = 'controls';
   get formal() { return ['high', 'university'].includes(this.lesson?.grade); }
 
   async start() {
+    document.querySelectorAll('.theme').forEach(b => b.addEventListener('click', () => this.setTheme(this.dark ? 'light' : 'dark'))); NIGHT.addEventListener('change', () => this.paint()); this.paint();
     this.catalog = new Catalog(await this.json('topics/index.json')); this.topics = this.catalog.topics; this.files = {}; this.writing = new Map(); this.saved.grade = OLD[this.saved.grade] || this.saved.grade;
     this.canWrite = null; this.sample = Promise.resolve(window.claude?.use?.('sample')).catch(() => null).then(async s => s || (await connected ? { server: true } : null)).then(s => { this.canWrite = !!s; if (this.rail?.lesson?.written && !document.body.classList.contains('home') && !this.rail.chapter.notes) this.rail.render(); return s; });
     for (const [a, b] of Object.entries(MOVED)) if (this.saved.notes[a]) { (this.saved.notes[b] ??= []).push(...this.saved.notes[a]); delete this.saved.notes[a]; }
@@ -30,7 +37,7 @@ class App {
     } catch { $('#loading p').textContent = 'This browser cannot draw 3D (WebGL is off). Try another browser, or turn on hardware acceleration.'; document.body.classList.add('busy'); return; }
     this.stage.reducedOverride = this.saved.still; this.motion(); this.stage.motion.addEventListener('change', () => this.motion());
     this.rail = new Rail(this); this.hud = new Hud(this); this.tutor = new Tutor(this);
-    const lv = (l, t) => el('button', { type: 'button', 'data-g': l.id, 'aria-label': l.name, onclick: () => { $('#find').value = ''; location.hash = l.id; } }, t), school = this.catalog.levels.filter(l => l.id.startsWith('grade')), uni = this.catalog.levels.filter(l => l.id.startsWith('year')), ap = this.catalog.byLevel.get('ap');
+    const lv = (l, t) => el('button', { type: 'button', 'data-g': l.id, 'aria-label': l.name, onclick: () => { $('#find').value = ''; const there = location.hash === `#${l.id}`; this.jump = innerWidth <= 600; if (there) this.route(); else location.hash = l.id; } }, t), school = this.catalog.levels.filter(l => l.id.startsWith('grade')), uni = this.catalog.levels.filter(l => l.id.startsWith('year')), ap = this.catalog.byLevel.get('ap');
     $('#grades').replaceChildren(el('div', { role: 'group', 'aria-label': 'School grades' }, el('b', { text: 'Grade' }), el('div', { class: 'nums' }, school.map(l => lv(l, l.name.slice(6))))), el('div', { role: 'group', 'aria-label': 'University years' }, el('b', { text: 'University' }), el('div', { class: 'nums years' }, uni.map(l => lv(l, l.name)))), el('div', { role: 'group', 'aria-label': 'Advanced Placement' }, el('b', { text: 'AP' }), el('div', { class: 'nums one' }, lv(ap, 'AP courses'))));
     document.querySelectorAll('[data-by]').forEach(b => b.addEventListener('click', () => { $('#find').value = ''; const to = b.dataset.by === 'course' ? 'courses' : this.saved.grade || 'topics'; if (b.dataset.by === 'grade') { this.saved.by = 'grade'; this.course = null; } if (location.hash === `#${to}`) this.route(); else location.hash = to; }));
     $('#find').addEventListener('input', () => this.list());
@@ -62,8 +69,9 @@ class App {
   showHome() {
     this.want = null;
     if (this.lesson) this.closeCard(false); this.stage.paused = true; const was = !document.body.classList.contains('home');
-    document.body.classList.remove('wide', 'busy', 'plain'); document.body.classList.add('home'); document.documentElement.dataset.tone = 'light';
+    document.body.classList.remove('wide', 'busy', 'plain'); document.body.classList.add('home'); this.paint();
     document.querySelectorAll('[data-g]').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === this.saved.grade)); this.list();
+    if (this.jump) { this.jump = false; $('#gradeTitle').scrollIntoView({ behavior: this.stage.reduced ? 'auto' : 'smooth', block: 'start' }); } // on a phone the topics start below the fold
     if (was && this.lesson) $('#homeTitle').focus({ preventScroll: true });
   }
   tile(t, where, h = 'h4') {
@@ -136,11 +144,10 @@ class App {
     const T = this.catalog.byId.get(id); if (!T) return; let L; const want = this.want = id;
     try { L = await (this.files[id] ??= Promise.all([T.ready ? (T.pack ? this.json(`topics/pack/${T.pack}.json`).then(p => p[id]) : this.json(`topics/${id}.json`)) : this.catalog.shell(T, shelf.read), this.json(`scenes/${T.scene || 'page'}.json`)]).then(([topic, scene]) => ({ ...scene, ...(T.scene ? {} : { look: { ...scene.look, ...T.look } }), ...topic, levelName: T.levelName, plain: !T.scene }))); } catch (e) { console.error(e); delete this.files[id]; document.body.classList.remove('home', 'wide'); document.body.classList.add('busy'); $('#loading').classList.remove('spin'); $('#loading p').textContent = 'This topic did not load. Go back and choose it again.'; return; }
     if (this.want !== want) return;
-    const root = document.documentElement; root.dataset.tone = L.look.tone; document.body.classList.remove('home'); this.stage.paused = L.plain; this.saved.grade = L.level; this.subject = L.level === 'ap' ? L.subject : this.subject; document.body.classList.toggle('plain', L.plain);
+    document.body.classList.remove('home'); this.paint(L); this.stage.paused = L.plain; this.saved.grade = L.level; this.subject = L.level === 'ap' ? L.subject : this.subject; document.body.classList.toggle('plain', L.plain);
     $('#whereSubject').textContent = L.title; $('#whereTitle').textContent = L.levelName; if (L.plain) $('#coach').hidden = true; else this.coach();
     if (L === this.lesson && !this.failed) { if (this.rail.lesson === L) { this.rail.go(this.rail.i, this.rail.part, false); this.stage.arrive(); } return; } // already loaded, or still loading
     this.closeCard(); this.lesson = L; this.measures = null; this.stage.timeMax = undefined; this.failed = false;
-    root.style.setProperty('--bg', L.look.backdrop); root.style.setProperty('--accent', L.look.accent);
     document.body.classList.add('busy'); $('#loading p').textContent = L.plain ? 'Opening the lesson…' : 'Building the model…'; $('#loading').classList.add('spin');
     if (location.hash.slice(1) !== id) history.replaceState(null, '', `#${id}`);
     await new Promise(r => setTimeout(r, 40)); // let the backdrop paint before the heavy work
@@ -148,7 +155,7 @@ class App {
       const st = await this.stage.load(L, (await MODELS[L.model.type]()).default); if (!st || this.lesson !== L) return;
       st.subscribe(() => { this.hud.sync(); this.tutor.sees(); });
       $('#modelAlt').textContent = L.model.alt; $('#canvas').setAttribute('aria-label', `${L.title}. Interactive 3D model. Use the arrow keys to turn it.`);
-      this.measures = this.stage.model.measure(st.live);
+      this.measures = this.stage.model.measure(st.live); this.stage.tint(this.dark && L.look.tone === 'light');
       this.hud.load(L); this.tutor.load(L); $('#q').placeholder = L.plain ? 'Ask about this chapter' : 'Ask about what you see'; this.side = L.plain ? 'tutor' : 'controls'; this.showSide(this.side); this.tab('lesson'); this.layout(); this.rail.load(L, this.saved.at[id]); this.stage.stepCamera && this.stage.fly && this.stage.stepCamera(1); this.stage.arrive();
       (this.saved.notes[id] || []).forEach(n => this.stage.addNote(n));
       document.body.classList.remove('busy');
@@ -210,11 +217,21 @@ class App {
   dropNote(id) { this.saved.notes[this.lesson.id] = (this.saved.notes[this.lesson.id] || []).filter(n => n.id !== id); this.stage.removeNote(id); this.remember(); this.closeCard(); }
 
   // ---- layout and tools ------------------------------------------------------
+  // Theme: follow the device unless the student chose one. Lessons that are dark by design (space, globes) stay dark in both.
+  get dark() { return this.saved.theme === 'dark' || (this.saved.theme !== 'light' && NIGHT.matches); }
+  setTheme(t) { this.saved.theme = t; this.remember(); this.paint(); this.announce(`${this.dark ? 'Dark' : 'Light'} theme`); }
+  paint(L = document.body.classList.contains('home') ? null : this.lesson) {
+    const root = document.documentElement, k = L?.look, dark = this.dark, own = k?.tone === 'dark'; root.dataset.tone = dark || own ? 'dark' : 'light';
+    if (k) { root.style.setProperty('--bg', dark && !own ? shade(k.backdrop, 24, 15) : k.backdrop); root.style.setProperty('--accent', dark && !own ? shade(k.accent, 82, 74) : k.accent); if (L === this.lesson) this.stage?.tint(dark && !own); }
+    $('meta[name=theme-color]').content = k ? (dark && !own ? shade(k.backdrop, 24, 15) : k.backdrop) : dark ? '#161418' : '#f4f3f1';
+    for (const b of document.querySelectorAll('.theme')) { b.replaceChildren(icon(dark ? SUN : MOON)); b.title = dark ? 'Light theme' : 'Dark theme'; b.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} theme`); }
+  }
   motion() { const r = this.stage.reduced; document.body.classList.toggle('still', r); document.body.classList.toggle('moving', !r); }
   get narrow() { return innerWidth <= 980; }
   layout() {
     if (!this.stage) return; const b = document.body, cs = getComputedStyle(b), W = v => parseFloat(cs.getPropertyValue(v));
-    this.stage.setInsets(this.narrow ? { left: 0, right: 0, top: 60, bottom: innerHeight * .46 + 62 + $('#bar').offsetHeight } : { left: b.classList.contains('no-rail') ? 0 : W('--rail') + 16, right: b.classList.contains('no-side') ? 0 : W('--side') + 16, top: 60, bottom: 84 });
+    const bar = $('#bar').offsetHeight, tabs = $('#tabs').getBoundingClientRect();
+    this.stage.setInsets(SPLIT.matches ? { left: 0, right: innerWidth * .54, top: 50, bottom: bar + 14 } : this.narrow ? { left: 0, right: 0, top: tabs.height ? Math.min(60, tabs.top) : 60, bottom: (tabs.height ? innerHeight - tabs.top : innerHeight / 2) + 12 + bar } : { left: b.classList.contains('no-rail') ? 0 : W('--rail') + 16, right: b.classList.contains('no-side') ? 0 : W('--side') + 16, top: 60, bottom: 84 });
   }
   showSide(k) {
     this.side = k; $('#controls').hidden = k !== 'controls'; $('#tutor').hidden = k !== 'tutor'; $('#side').classList.toggle('tutoring', k === 'tutor');
@@ -228,10 +245,14 @@ class App {
   toggleLabels() { this.saved.labels = !this.saved.labels; document.body.classList.toggle('labels', this.saved.labels); this.remember(); this.hud.sync(); }
   resetView() { this.stage.goTo(this.rail.chapter.activity.camera); }
   announce(t) { const l = $('#live'); l.textContent = ''; setTimeout(() => { l.textContent = t; }, 60); }
+  themePick() {
+    const box = el('div', { class: 'pickone', role: 'group', 'aria-label': 'Theme' }), draw = () => box.replaceChildren(el('b', { text: 'Theme' }), ...[['auto', 'Match my device'], ['light', 'Light'], ['dark', 'Dark']].map(([id, t]) => el('button', { type: 'button', 'aria-pressed': String((this.saved.theme || 'auto') === id), onclick: () => { this.setTheme(id); draw(); box.querySelector('[aria-pressed=true]').focus(); } }, t))); draw(); return box;
+  }
   help() {
     const d = $('#help'), cb = (id, label, on, fn) => el('label', {}, el('input', { type: 'checkbox', id, checked: on, onchange: e => fn(e.target.checked) }), label);
     d.replaceChildren(el('h2', { id: 'helpTitle', text: 'How this works' }), el('ul', { class: 'basics' }, BASICS.map(([a, t]) => el('li', {}, el('span', {}, el('b', { text: a }), ` ${t}`)))), el('p', { text: 'Choose your grade, or a course such as Algebra 1, then a topic. In each chapter you try it on a 3D model if there is one, learn the ideas, then practice. When you have done every chapter, read the study sheet and take the final test. Stuck? Ask for a hint, or ask the tutor.' }),
       el('details', {}, el('summary', { text: 'Keyboard shortcuts' }), el('ul', {}, KEYS.map(([a, k]) => el('li', {}, el('span', { text: a }), el('kbd', { text: k }))))),
+      this.themePick(),
       cb('still', 'Reduce motion: no gliding or decorative animation', this.stage.reduced, v => { this.saved.still = v; this.stage.reducedOverride = v; this.motion(); if (v) this.stage.store.set({ playing: false }); this.remember(); }),
       cb('lab', 'Keep all labels visible', this.saved.labels, () => this.toggleLabels()),
       el('p', { class: 'small', text: 'Progress and notes are kept in this browser only.' }), el('p', { style: 'margin-top:12px' }, el('button', { class: 'go', type: 'button', text: 'Done', onclick: () => d.close() })));

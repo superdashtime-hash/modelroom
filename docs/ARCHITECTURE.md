@@ -85,3 +85,10 @@ Budget: 60 fps on a school Chromebook, under 200k triangles, under 150 draw call
 - `Stage` moves every model the same way: `arrive()` on opening, `cheer()` when a challenge is solved, `idle()` drift when left alone (never on the globe, whose lessons read the camera).
 - Models animate only while `s.move` is set, and jump to the finished picture without it. Measured values never depend on an animation.
 - `body.still` turns all of it off, from the Help setting or the system setting.
+
+## Themes and screen sizes
+
+- `paint()` in `js/app.js` sets the theme. It follows the device until the student picks one, and the choice is saved as `theme` in the browser. A small script in `index.html` sets the first color before anything is drawn.
+- Dark mode keeps each lesson's hue and changes its brightness. Lessons marked `"tone": "dark"` (space, globes) look the same in both themes. `Stage.tint()` lightens dark lines and labels drawn in 3D.
+- Layouts: wide screens put the lesson, model and controls side by side; 980px and under stacks them; a phone on its side puts the model left and the words right (`SPLIT` in `js/app.js` must match the query in `css/app.css`).
+- `Stage.pace()` lowers the drawing resolution, then drops shadows, on devices that cannot keep up.
