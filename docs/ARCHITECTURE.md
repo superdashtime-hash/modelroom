@@ -90,5 +90,7 @@ Budget: 60 fps on a school Chromebook, under 200k triangles, under 150 draw call
 
 - `paint()` in `js/app.js` sets the theme. It follows the device until the student picks one, and the choice is saved as `theme` in the browser. A small script in `index.html` sets the first color before anything is drawn.
 - Dark mode keeps each lesson's hue and changes its brightness. Lessons marked `"tone": "dark"` (space, globes) look the same in both themes. `Stage.tint()` lightens dark lines and labels drawn in 3D.
+- Color themes: lesson colors are in `js/ui/themes.js`, home page colors in `css/app.css` under `[data-look]`. To add one, add it in both places; `test/themes.test.mjs` checks that text stays readable.
+- Doodle: `js/engine/doodle.js` redraws the finished 3D picture as a sketch, so models need no changes. Its topic pictures come from `node tools/doodle-thumbs.mjs`; run that after adding a scene.
 - Layouts: wide screens put the lesson, model and controls side by side; 980px and under stacks them; a phone on its side puts the model left and the words right (`SPLIT` in `js/app.js` must match the query in `css/app.css`).
 - `Stage.pace()` lowers the drawing resolution, then drops shadows, on devices that cannot keep up.

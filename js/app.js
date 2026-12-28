@@ -7,6 +7,7 @@ import { writeChapter } from './learn/writer.js';
 import { connected, call } from './tutor/server.js';
 import { Hud } from './ui/hud.js';
 import { Tutor } from './tutor/tutor.js';
+import { LOOKS, lookOf, lessonColors } from './ui/themes.js';
 import { $, el, fmt, icon } from './ui/dom.js';
 
 // Topic addresses from before topics were split by grade.
@@ -17,13 +18,10 @@ const KEYS = [['Next or previous chapter', '] and ['], ['Play or pause', 'Space'
 const store = { get() { try { return JSON.parse(localStorage.getItem('modelroom')) || {}; } catch { return {}; } }, set(v) { try { localStorage.setItem('modelroom', JSON.stringify(v)); } catch { /* private mode */ } } };
 
 const SPLIT = matchMedia('(min-width:561px) and (max-width:980px) and (max-height:560px)'), NIGHT = matchMedia('(prefers-color-scheme:dark)');
-const SUN = ['M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z', 'M12 2.5v2', 'M12 19.5v2', 'M2.5 12h2', 'M19.5 12h2', 'M5.3 5.3l1.4 1.4', 'M17.3 17.3l1.4 1.4', 'M5.3 18.7l1.4-1.4', 'M17.3 6.7l1.4-1.4'], MOON = 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z';
-
-// Same hue as the light version, at a brightness that suits a dark page.
-const shade = (hex, sat, light) => { const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255), x = Math.max(r, g, b), d = x - Math.min(r, g, b), h = !d ? 0 : x === r ? ((g - b) / d + 6) % 6 : x === g ? (b - r) / d + 2 : (r - g) / d + 4; return `hsl(${Math.round(h * 60)} ${d ? sat : 4}% ${light}%)`; };
+const SUN = ['M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z', 'M12 2.5v2', 'M12 19.5v2', 'M2.5 12h2', 'M19.5 12h2', 'M5.3 5.3l1.4 1.4', 'M17.3 17.3l1.4 1.4', 'M5.3 18.7l1.4-1.4', 'M17.3 6.7l1.4-1.4'], PALETTE = ['M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-1.3-1-1.6-1-2.7 0-.9.7-1.5 1.7-1.5H17a4 4 0 0 0 4-4c0-4.5-4-8-9-8z', 'M7.5 12h.01', 'M9.5 7.8h.01', 'M14.5 7.8h.01'], MOON = 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z';
 
 class App {
-  saved = { grade: null, done: [], notes: {}, at: {}, scores: {}, tests: {}, labels: false, still: null, theme: 'auto', lesson: null, ...store.get() };
+  saved = { grade: null, done: [], notes: {}, at: {}, scores: {}, tests: {}, labels: false, still: null, theme: 'auto', look: 'classic', lesson: null, ...store.get() };
   measures = null; mt = 0; side = 'controls';
   get formal() { return ['high', 'university'].includes(this.lesson?.grade); }
 
@@ -44,7 +42,7 @@ class App {
     $('#back').addEventListener('click', () => this.home());
     document.querySelectorAll('[data-side]').forEach(b => b.addEventListener('click', () => this.showSide(b.dataset.side)));
     document.querySelectorAll('[data-tab]').forEach(b => b.tagName === 'BUTTON' && b.addEventListener('click', () => this.tab(b.dataset.tab)));
-    $('#helpBtn').addEventListener('click', () => this.help());
+    $('#helpBtn').addEventListener('click', () => this.help()); document.querySelectorAll('.looks').forEach(b => { b.prepend(icon(PALETTE)); b.addEventListener('click', () => this.themes()); });
     addEventListener('keydown', e => this.key(e)); let slim = this.narrow; addEventListener('resize', () => { this.layout(); if (slim !== this.narrow) { slim = this.narrow; if (this.rail.lesson && !document.body.classList.contains('home')) this.rail.render(); } });
     addEventListener('hashchange', () => this.route());
     document.body.classList.toggle('labels', !!this.saved.labels);
@@ -76,7 +74,7 @@ class App {
   }
   tile(t, where, h = 'h4') {
     const q = this.state(t), k = t.look;
-    return el('li', {}, el('a', { href: `#${t.id}`, style: `--c:${k.backdrop};--a:${k.accent}` }, t.scene && el('img', { src: `scenes/thumbs/${t.scene}.webp`, alt: '', loading: 'lazy', width: 88, height: 88 }),
+    return el('li', {}, el('a', { href: `#${t.id}`, style: `--c:${k.backdrop};--a:${k.accent}` }, t.scene && el('img', { src: this.thumb(t.scene), 'data-scene': t.scene, alt: '', loading: 'lazy', width: 88, height: 88 }),
       el('span', { class: 'words' }, where && el('span', { class: 'subject', text: `${t.level === 'ap' ? t.subject : `${t.levelName}, ${t.course}`}` }), el(h, { class: 'name', text: t.title }), el('span', { class: 'sum', text: t.parts.join(', ') }), q && el('span', { class: `state ${q[0]}`, text: q[1] }))));
   }
   list() { // cards come in one after another when the list changes, but not on every letter typed in the search box
@@ -220,12 +218,17 @@ class App {
   // Theme: follow the device unless the student chose one. Lessons that are dark by design (space, globes) stay dark in both.
   get dark() { return this.saved.theme === 'dark' || (this.saved.theme !== 'light' && NIGHT.matches); }
   setTheme(t) { this.saved.theme = t; this.remember(); this.paint(); this.announce(`${this.dark ? 'Dark' : 'Light'} theme`); }
+  get look() { return lookOf(this.saved.look); }
+  setLook(id) { this.saved.look = id; this.remember(); this.paint(); this.announce(`${LOOKS[id].name} theme`); }
   paint(L = document.body.classList.contains('home') ? null : this.lesson) {
-    const root = document.documentElement, k = L?.look, dark = this.dark, own = k?.tone === 'dark'; root.dataset.tone = dark || own ? 'dark' : 'light';
-    if (k) { root.style.setProperty('--bg', dark && !own ? shade(k.backdrop, 24, 15) : k.backdrop); root.style.setProperty('--accent', dark && !own ? shade(k.accent, 82, 74) : k.accent); if (L === this.lesson) this.stage?.tint(dark && !own); }
-    $('meta[name=theme-color]').content = k ? (dark && !own ? shade(k.backdrop, 24, 15) : k.backdrop) : dark ? '#161418' : '#f4f3f1';
-    for (const b of document.querySelectorAll('.theme')) { b.replaceChildren(icon(dark ? SUN : MOON)); b.title = dark ? 'Light theme' : 'Dark theme'; b.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} theme`); }
+    const root = document.documentElement, k = L && lessonColors(this.look, this.dark, L.look), dark = k ? k.dark : this.dark; root.dataset.tone = dark ? 'dark' : 'light'; root.dataset.look = this.look;
+    if (k) { root.style.setProperty('--bg', k.bg); root.style.setProperty('--accent', k.accent); if (L === this.lesson) this.stage?.tint(k.flip); }
+    this.stage?.setStyle(this.look, dark); $('meta[name=theme-color]').content = k ? k.bg : getComputedStyle(root).getPropertyValue('--page').trim();
+    if (this.look === 'doodle' && !$('#handFont')) document.head.append(el('link', { id: 'handFont', rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&display=swap' }));
+    for (const b of document.querySelectorAll('.theme')) { b.replaceChildren(icon(this.dark ? SUN : MOON)); b.title = this.dark ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', `Switch to ${this.dark ? 'light' : 'dark'} mode`); }
+    for (const i of document.querySelectorAll('img[data-scene]')) i.src = this.thumb(i.dataset.scene);
   }
+  thumb(scene) { return `scenes/thumbs/${this.look === 'doodle' ? 'doodle/' : ''}${scene}.webp`; }
   motion() { const r = this.stage.reduced; document.body.classList.toggle('still', r); document.body.classList.toggle('moving', !r); }
   get narrow() { return innerWidth <= 980; }
   layout() {
@@ -245,14 +248,17 @@ class App {
   toggleLabels() { this.saved.labels = !this.saved.labels; document.body.classList.toggle('labels', this.saved.labels); this.remember(); this.hud.sync(); }
   resetView() { this.stage.goTo(this.rail.chapter.activity.camera); }
   announce(t) { const l = $('#live'); l.textContent = ''; setTimeout(() => { l.textContent = t; }, 60); }
-  themePick() {
-    const box = el('div', { class: 'pickone', role: 'group', 'aria-label': 'Theme' }), draw = () => box.replaceChildren(el('b', { text: 'Theme' }), ...[['auto', 'Match my device'], ['light', 'Light'], ['dark', 'Dark']].map(([id, t]) => el('button', { type: 'button', 'aria-pressed': String((this.saved.theme || 'auto') === id), onclick: () => { this.setTheme(id); draw(); box.querySelector('[aria-pressed=true]').focus(); } }, t))); draw(); return box;
+  themes() {
+    const d = $('#themes'), save = (box, draw) => { draw(); box.querySelector('[aria-pressed=true]').focus(); };
+    const looks = el('div', { class: 'looks-grid', role: 'group', 'aria-label': 'Theme' }), drawLooks = () => looks.replaceChildren(...Object.entries(LOOKS).map(([id, t]) => el('button', { type: 'button', 'data-l': id, 'aria-pressed': String(this.look === id), onclick: () => { this.setLook(id); save(looks, drawLooks); } }, el('span', { class: 'swatch', 'aria-hidden': 'true', style: t.chips.map((c, i) => `--c${i}:${c}`).join(';') }, el('i', { text: 'Aa' }), el('i'), el('i')), el('span', { text: t.name }))));
+    const mode = el('div', { class: 'pickone', role: 'group', 'aria-label': 'Light or dark' }), drawMode = () => mode.replaceChildren(el('b', { text: 'Light or dark' }), ...[['auto', 'Match my device'], ['light', 'Light'], ['dark', 'Dark']].map(([id, t]) => el('button', { type: 'button', 'aria-pressed': String((this.saved.theme || 'auto') === id), onclick: () => { this.setTheme(id); save(mode, drawMode); } }, t)));
+    drawLooks(); drawMode(); d.replaceChildren(el('h2', { id: 'themesTitle', text: 'Themes' }), looks, mode, el('p', { style: 'margin-top:14px' }, el('button', { class: 'go', type: 'button', text: 'Done', onclick: () => d.close() }))); d.showModal(); looks.querySelector('[aria-pressed=true]').focus();
   }
   help() {
     const d = $('#help'), cb = (id, label, on, fn) => el('label', {}, el('input', { type: 'checkbox', id, checked: on, onchange: e => fn(e.target.checked) }), label);
     d.replaceChildren(el('h2', { id: 'helpTitle', text: 'How this works' }), el('ul', { class: 'basics' }, BASICS.map(([a, t]) => el('li', {}, el('span', {}, el('b', { text: a }), ` ${t}`)))), el('p', { text: 'Choose your grade, or a course such as Algebra 1, then a topic. In each chapter you try it on a 3D model if there is one, learn the ideas, then practice. When you have done every chapter, read the study sheet and take the final test. Stuck? Ask for a hint, or ask the tutor.' }),
       el('details', {}, el('summary', { text: 'Keyboard shortcuts' }), el('ul', {}, KEYS.map(([a, k]) => el('li', {}, el('span', { text: a }), el('kbd', { text: k }))))),
-      this.themePick(),
+      el('p', { style: 'margin:14px 0 6px' }, el('button', { type: 'button', class: 'soft', text: 'Themes and dark mode', onclick: () => { d.close(); this.themes(); } })),
       cb('still', 'Reduce motion: no gliding or decorative animation', this.stage.reduced, v => { this.saved.still = v; this.stage.reducedOverride = v; this.motion(); if (v) this.stage.store.set({ playing: false }); this.remember(); }),
       cb('lab', 'Keep all labels visible', this.saved.labels, () => this.toggleLabels()),
       el('p', { class: 'small', text: 'Progress and notes are kept in this browser only.' }), el('p', { style: 'margin-top:12px' }, el('button', { class: 'go', type: 'button', text: 'Done', onclick: () => d.close() })));
