@@ -1,9 +1,9 @@
 // Serves the app and keeps the AI key (Claude, or NVIDIA through nvidia.mjs). The key is read from the environment (or .env) and never leaves this process.
-// POST /api/tutor and POST /api/write answer with one JSON object per line, so text shows up as it is written.
+// POST /api/tutor, /api/write and /api/own answer with one JSON object per line, so text shows up as it is written.
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { fileURLToPath, pathToFileURL } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import { nvidiaClient, NVIDIA_MODEL } from './nvidia.mjs';
-import { instructions } from './js/tutor/context.js'; import { Catalog } from './js/learn/catalog.js'; import { writeChapter } from './js/learn/writer.js';
+import { instructions } from './js/tutor/context.js'; import { Catalog } from './js/learn/catalog.js'; import { writeChapter } from './js/learn/writer.js'; import { JOBS, SCENES, accept } from './js/learn/own.js';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const OPEN = new Set(['css', 'js', 'scenes', 'topics', 'data', 'vendor']); // the only folders a browser may read
@@ -47,26 +47,32 @@ export function createServer({ client = null, model = 'claude-opus-5-6', perMinu
   const read = p => JSON.parse(fs.readFileSync(path.join(ROOT, p))); let catalog;
   async function write(b, send, signal) { // the prompts are built here, so this cannot be used to ask for anything else
     const T = (catalog ??= new Catalog(read('topics/index.json'))).byId.get(b?.topic), i = b?.chapter; if (!T || T.ready || !Number.isInteger(i) || !T.parts[i]) throw fail(400, 'bad_request');
-    const ask = async prompt => {
-      const m = await stream({ max_tokens: 64000, output_config: { effort: 'medium' }, messages: [{ role: 'user', content: prompt }] }, signal).finalMessage(); if (m.stop_reason !== 'end_turn') throw new Error(`stopped: ${m.stop_reason}`);
-      const t = m.content.filter(c => c.type === 'text').map(c => c.text).join(''); return JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
-    };
-    const beat = setInterval(() => send({}), 15000); // keeps hosts from closing a quiet connection
-    try { send({ done: true, chapter: await writeChapter(ask, T, i, T.scene ? read(`scenes/${T.scene}.json`) : null, stage => send({ stage })) }); } finally { clearInterval(beat); }
+    await steady(send, async () => ({ chapter: await writeChapter(asker(signal), T, i, T.scene ? read(`scenes/${T.scene}.json`) : null, stage => send({ stage })) }));
+  }
+  const asker = signal => async (prompt, { images = [], plain = false } = {}) => {
+    const content = images.length ? [...images.map(data => ({ type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data } })), { type: 'text', text: prompt }] : prompt;
+    const m = await stream({ max_tokens: 64000, output_config: { effort: plain ? 'low' : 'medium' }, messages: [{ role: 'user', content }] }, signal).finalMessage(); if (m.stop_reason !== 'end_turn') throw Object.assign(new Error(`stopped: ${m.stop_reason}`), m.stop_reason === 'refusal' ? { code: 'refused' } : {});
+    const t = m.content.filter(c => c.type === 'text').map(c => c.text).join(''); return plain ? t : JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
+  };
+  async function steady(send, job) { const beat = setInterval(() => send({}), 15000); try { send({ done: true, ...await job() }); } finally { clearInterval(beat); } } // keeps hosts from closing a quiet connection
+  // ---- lessons from a student's own file or text: the prompts are built here too, with the text marked as material ------
+  async function own(b, send, signal) {
+    const a = accept(b?.job, b?.args); if (!a) throw fail(400, 'bad_request'); const S = b.job === 'chapter' && Object.hasOwn(SCENES, b.scene ?? '') ? read(`scenes/${b.scene}.json`) : null;
+    await steady(send, async () => { try { return { result: await JOBS[b.job](asker(signal), a, S, stage => send({ stage })) }; } catch (e) { if (e.code === 'nothing') return { nothing: e.say }; throw e; } });
   }
 
-  const code = e => ['rate_limited', 'daily_limit', 'bad_request', 'bad_key'].includes(e.code) ? e.code : e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError ? 'bad_key' : e instanceof Anthropic.RateLimitError ? 'rate_limited' : 'failed';
-  async function body(req) { const all = []; let n = 0; for await (const c of req) { n += c.length; if (n > 300000) throw fail(413, 'bad_request'); all.push(c); } try { return JSON.parse(Buffer.concat(all)); } catch { throw fail(400, 'bad_request'); } }
+  const code = e => ['rate_limited', 'daily_limit', 'bad_request', 'bad_key', 'refused'].includes(e.code) ? e.code : e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError ? 'bad_key' : e instanceof Anthropic.RateLimitError ? 'rate_limited' : 'failed';
+  async function body(req, most) { const all = []; let n = 0; for await (const c of req) { n += c.length; if (n > most) throw fail(413, 'bad_request'); all.push(c); } try { return JSON.parse(Buffer.concat(all)); } catch { throw fail(400, 'bad_request'); } }
   const json = (res, status, v) => { res.writeHead(status, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(v)); };
 
   async function api(req, res, name) {
     if (name === 'status' && req.method === 'GET') return json(res, 200, { ai: !!client });
-    const run = { tutor, write }[name]; if (!run || req.method !== 'POST') return json(res, 404, { error: 'not_found' });
+    const run = { tutor, write, own }[name]; if (!run || req.method !== 'POST') return json(res, 404, { error: 'not_found' });
     if (!client) return json(res, 503, { error: 'no_key' });
     const from = req.headers.origin; if (from && URL.parse(from)?.host !== req.headers.host) return json(res, 403, { error: 'other_site' }); // other websites may not spend this key
     const stop = new AbortController(); res.on('close', () => stop.abort());
     const send = v => { if (res.destroyed) return; if (!res.headersSent) res.writeHead(200, { 'content-type': 'application/x-ndjson', 'cache-control': 'no-store', 'x-accel-buffering': 'no' }); res.write(JSON.stringify(v) + '\n'); };
-    try { const b = await body(req); spend(req); await run(b, send, stop.signal); res.end(); } catch (e) {
+    try { const b = await body(req, name === 'own' ? 13e6 : 300000); spend(req); await run(b, send, stop.signal); res.end(); } catch (e) {
       if (stop.signal.aborted) return; if (!e.code || e.status >= 500) console.error(name, e.status || '', e.message);
       if (res.headersSent) { send({ error: code(e) }); res.end(); } else json(res, e instanceof Anthropic.APIError || !e.status ? 502 : e.status, { error: code(e) });
     }

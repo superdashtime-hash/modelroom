@@ -3,7 +3,7 @@ import { fmt } from '../ui/dom.js';
 export function snapshot(app) {
   const { stage, lesson: L, rail, measures } = app, T = stage.store.target, s = rail.chapter, c = rail.step.challenge, q = rail.part === 'practice' && (rail.quiz[s.id] || []).findIndex(x => !x.open);
   const pin = L.hotspots.find(h => h.id === app.openHotspot) || L.hotspots.find(h => h.part === T.selected);
-  if (L.plain) return { unit: L.title, subject: L.subject, level: L.levelName, view: rail.view, chapter: { title: s.title, goal: s.goal, part: rail.part, keyIdeas: s.notes, example: s.example }, practiceQuestion: q !== false && q >= 0 ? { question: s.practice[q].q, options: s.practice[q].options && [...s.practice[q].options].sort(), solved: false } : undefined };
+  if (L.plain) return { unit: L.title, subject: L.subject, level: L.levelName, view: rail.view, chapter: { title: s.title, goal: s.goal, part: rail.part, keyIdeas: s.notes, example: s.example }, studentsOwnMaterial: L.own ? app.own.excerpt(L.id, rail.i) : undefined, practiceQuestion: q !== false && q >= 0 ? { question: s.practice[q].q, options: s.practice[q].options && [...s.practice[q].options].sort(), solved: false } : undefined };
   return {
     model: L.title, whatIsOnScreen: L.model.alt, simplifications: L.model.note, grade: L.grade,
     selected: pin ? { id: pin.part, name: pin.label, notes: app.formal ? pin.text.formal : pin.text.simple } : T.selected,
@@ -11,7 +11,7 @@ export function snapshot(app) {
     sliders: Object.fromEntries(L.params.map(p => [p.id, { label: p.label, value: +T.params[p.id].toFixed(3), min: p.min, max: p.max, unit: p.unit }])),
     readouts: Object.fromEntries(Object.values(measures || {}).map(m => [m.label, fmt(m)])),
     pulledApart: L.stage.explode ? T.explode : undefined, cutaway: L.stage.section ? T.section : undefined, playing: L.timeline ? T.playing : undefined,
-    chapter: { title: s.title, goal: s.goal, part: rail.part, activity: s.activity?.text, keyIdeas: s.notes },
+    chapter: { title: s.title, goal: s.goal, part: rail.part, activity: s.activity?.text, keyIdeas: s.notes }, studentsOwnMaterial: L.own ? app.own.excerpt(L.id, rail.i) : undefined,
     practiceQuestion: q !== false && q >= 0 ? { question: s.practice[q].q, solved: false } : undefined,
     challenge: c && { prompt: c.prompt, solved: rail.done, hintsUsed: rail.hints, lastFeedback: rail.feedback, ...(rail.done ? { idea: c.success } : { privateHints: c.hints }) },
     teachingFocus: L.tutor.focus, commonMisconceptions: L.tutor.misconceptions, partsYouCanPointAt: L.hotspots.map(h => ({ id: h.id, name: h.label })),
@@ -27,6 +27,7 @@ How to reply:
 - At most 90 words, then exactly one question that moves the student one step on.
 - Use the chapter and keyIdeas in SCENE. If the student needs something from an earlier level, teach that first.
 - If practiceQuestion is unsolved, never state its answer, not even when asked directly. Offer the next smaller step.
+- If SCENE has studentsOwnMaterial, base your answer on it, and say so when you go beyond it.
 - If the student is mistaken, ask a question that exposes the problem instead of saying "wrong".
 - If you are not sure of a fact, say so.
 - If asked something off topic, answer in one sentence and come back to the chapter. If a student seems distressed or unsafe, respond kindly and ask them to talk to a trusted adult.

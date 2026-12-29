@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Modelroom</title>
-<meta name="claude:search" content="A study app covering 1,001 school, AP and university topics, sorted by Grades 1 to 12, AP courses and university years 1 to 4+. Subjects include math, English, science, history, geography, computing, arts, health, languages, engineering, economics and psychology. Every topic has chapters with notes, a worked example, vocabulary and practice, then a study sheet and a final test. All topics are written in full. Some have interactive 3D models. Includes an AI tutor. Study guide, exam prep, quiz.">
+<meta name="claude:search" content="A study app covering 1,001 school, AP and university topics, sorted by Grades 1 to 12, AP courses and university years 1 to 4+. Subjects include math, English, science, history, geography, computing, arts, health, languages, engineering, economics and psychology. Every topic has chapters with notes, a worked example, vocabulary and practice, then a study sheet and a final test. All topics are written in full. Some have interactive 3D models. Includes an AI tutor. Give it your own file, photo, notes or topic and it makes an interactive lesson from it. Study guide, exam prep, quiz.">
 <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <meta name="theme-color" content="#f4f3f1">
 <script>/* before first paint, so a dark page never flashes white */ try { var t = JSON.parse(localStorage.getItem('modelroom')) || {}, l = t.look; t = t.theme; } catch (e) {} if (l) document.documentElement.dataset.look = l; if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme:dark)').matches)) document.documentElement.dataset.tone = 'dark';</script>
@@ -31,9 +31,11 @@
     <div id="art" aria-hidden="true"></div>
     <h1 id="homeTitle" tabindex="-1">What grade are you in?</h1>
   </div>
-  <div id="by" role="group" aria-label="Browse"><button type="button" data-by="grade">By grade</button><button type="button" data-by="course">By course</button></div>
+  <div id="by" role="group" aria-label="Browse"><button type="button" data-by="grade">By grade</button><button type="button" data-by="course">By course</button><button type="button" data-by="own">My own</button></div>
   <div id="grades"></div>
   <p id="search"><label for="find">Or search</label><input id="find" type="search" autocomplete="off" placeholder="Try algebra, photosynthesis or Rome"></p>
+  <p id="tryOwn"><a href="#own">Or turn your own file or text into a lesson</a></p>
+  <div id="own" hidden></div>
   <h2 id="gradeTitle" aria-live="polite"></h2>
   <p id="listNote"></p>
   <div id="subjects" role="group" aria-label="Subjects"></div>

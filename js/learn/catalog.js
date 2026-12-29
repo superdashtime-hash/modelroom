@@ -1,6 +1,6 @@
 // The curriculum map: levels -> subjects -> topics. A topic is either written in full (ready) or written chapter by chapter when opened.
 export const slim = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-const LOOKS = [['#d9d2e6', '#5b2f8a'], ['#d3dfe6', '#1d5a80'], ['#d6e2d3', '#2b6340'], ['#ecdcc4', '#8f4310'], ['#eccfca', '#9a2a2a'], ['#e3ddc6', '#6a5410'], ['#cfe0de', '#14605c'], ['#e6d3df', '#8a2560']];
+export const LOOKS = [['#d9d2e6', '#5b2f8a'], ['#d3dfe6', '#1d5a80'], ['#d6e2d3', '#2b6340'], ['#ecdcc4', '#8f4310'], ['#eccfca', '#9a2a2a'], ['#e3ddc6', '#6a5410'], ['#cfe0de', '#14605c'], ['#e6d3df', '#8a2560']];
 export class Catalog {
   constructor(data) {
     this.levels = data.levels; this.scenes = data.scenes; this.topics = [];

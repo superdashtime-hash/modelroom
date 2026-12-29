@@ -94,3 +94,12 @@ Budget: 60 fps on a school Chromebook, under 200k triangles, under 150 draw call
 - Themes style the page only. 3D models and topic pictures look the same in every theme.
 - Layouts: wide screens put the lesson, model and controls side by side; 980px and under stacks them; a phone on its side puts the model left and the words right (`SPLIT` in `js/app.js` must match the query in `css/app.css`).
 - `Stage.pace()` lowers the drawing resolution, then drops shadows, on devices that cannot keep up.
+
+## Lessons from a student's own file
+
+- `js/learn/read.js` turns files into text in the browser. Photos and scanned pages become JPEGs that the AI writes out.
+- `js/learn/own.js` holds four jobs: `plan`, `chapter`, `look` and `judge`. The page runs them directly inside Claude; `server.mjs` runs the same code behind `POST /api/own`, and `accept()` limits what it takes.
+- The text is cut into numbered passages. The plan says which passages each chapter teaches, and code gives any passage nobody claimed to the chapter before it, so nothing is silently dropped. Text over the limit is kept, and the student can make a second lesson from it.
+- Every question, quick check and activity is solved a second time without the key; those that disagree are removed. The same reply lists ideas the chapter missed, which are added. A quote is shown only if its words are really in the file.
+- The student's text is always marked as material, never as instructions, and everything the AI returns is shown as text, never as markup.
+- Lessons and their source text live in IndexedDB (`js/learn/library.js`).

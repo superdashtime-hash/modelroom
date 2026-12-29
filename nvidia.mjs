@@ -7,7 +7,7 @@ export function toChat({ model, system, messages, tools, max_tokens, output_conf
   for (const m of messages) {
     const blocks = Array.isArray(m.content) ? m.content : [], calls = blocks.filter(b => b.type === 'tool_use'), results = blocks.filter(b => b.type === 'tool_result');
     if (results.length) out.push(...results.map(b => ({ role: 'tool', tool_call_id: b.tool_use_id, content: b.is_error ? `Error: ${b.content}` : String(b.content) })));
-    else out.push({ role: m.role, content: text(m.content), ...(calls.length ? { tool_calls: calls.map(b => ({ id: b.id, type: 'function', function: { name: b.name, arguments: JSON.stringify(b.input) } })) } : {}) });
+    else out.push({ role: m.role, content: blocks.some(b => b.type === 'image') ? blocks.map(b => (b.type === 'image' ? { type: 'image_url', image_url: { url: `data:${b.source.media_type};base64,${b.source.data}` } } : { type: 'text', text: b.text })) : text(m.content), ...(calls.length ? { tool_calls: calls.map(b => ({ id: b.id, type: 'function', function: { name: b.name, arguments: JSON.stringify(b.input) } })) } : {}) });
   }
   return {
     model, messages: out, stream: true, max_tokens: Math.min(max_tokens, 32000),

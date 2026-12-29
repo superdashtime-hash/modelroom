@@ -1,10 +1,12 @@
 // The learning path of one topic. Every chapter goes Try it -> Learn -> Practice; then a study sheet and a final test.
 import { el, $, fmt, rich, slider } from './dom.js';
 import { tween, confetti } from './motion.js';
+import { library } from '../learn/library.js';
 import { test } from '../engine/conditions.js';
+import { game, begin, over } from './play.js';
 import { isRight, answerText, shuffle, makeTest, find, grade, PASS } from '../learn/quiz.js';
 
-export const PARTS = [['try', 'Try it'], ['learn', 'Learn'], ['practice', 'Practice']];
+export const PARTS = [['try', 'Try it'], ['learn', 'Learn'], ['play', 'Activity'], ['practice', 'Practice']];
 const LETTERS = 'ABCD';
 export class Rail {
   constructor(app) { this.app = app; this.root = $('#rail'); }
@@ -17,10 +19,11 @@ export class Rail {
   has(part, c) { return this.app.saved.done.includes(this.key(part, c)); }
   mark(part = this.part) { const k = this.key(part); if (!this.app.saved.done.includes(k)) this.app.saved.done.push(k); this.app.remember(); }
 
-  load(lesson, at = [0, 'try']) { this.lesson = lesson; this.quiz = {}; this.sceneAt = null; this.go(Math.min(at[0] || 0, lesson.chapters.length + 1), at[1] || 'try', false); }
+  load(lesson, at = [0, 'try']) { this.lesson = lesson; this.quiz = {}; this.seen = {}; this.play = {}; this.sceneAt = null; this.go(Math.min(at[0] || 0, lesson.chapters.length + 1), at[1] || 'try', false); }
+  reset(c) { delete this.quiz[c.id]; delete this.seen[c.id]; delete this.play[c.id]; }
   go(i, part = 'try', focus = true) {
     if (i < 0 || i > this.n + 1) return; const { stage, saved } = this.app;
-    const plan = this.lesson.chapters[i]; if (part === 'try' && plan && !this.hasTry(plan)) part = 'learn';
+    const plan = this.lesson.chapters[i]; if (part === 'try' && plan && !this.hasTry(plan)) part = 'learn'; if (part === 'play' && !plan?.games?.length) part = 'learn';
     this.dir = this.i > i || (this.i === i && PARTS.findIndex(p => p[0] === part) < PARTS.findIndex(p => p[0] === this.part)) ? -1 : 1;
     this.i = i; this.part = part; this.hints = 0; this.held = 0; this.feedback = null; this.wrong = new Set(); this.done = false;
     document.body.classList.toggle('wide', this.view !== 'chapter'); stage.paused = this.view !== 'chapter' || this.lesson.plain; this.app.closeCard();
@@ -32,6 +35,9 @@ export class Rail {
     this.render(true); if (focus) this.root.focus({ preventScroll: true });
     this.app.announce(this.view === 'chapter' ? `Chapter ${i + 1} of ${this.n}, ${this.chapter.title}. ${PARTS.find(p => p[0] === part)[1]}.` : this.view === 'sheet' ? 'Study sheet' : 'Final test');
     this.app.remember();
+    if (this.lesson.own && this.app.canWrite !== false && focus && this.view === 'chapter') { // own lessons write themselves, one chapter ahead of the student
+      if (!plan.notes) this.app.write(i); else if (part !== 'learn' && i + 1 < this.n && !this.lesson.chapters[i + 1].notes) this.app.write(i + 1);
+    }
   }
   // Every chapter starts from the model's own defaults plus what the chapter sets, so it looks the same however you got there.
   scene(a) {
@@ -56,13 +62,13 @@ export class Rail {
   // ---- drawing ---------------------------------------------------------------
   render(top = false) {
     const old = this.root.querySelector('.body'), y = top || !old ? 0 : old.scrollTop, at = document.activeElement?.dataset?.f, look = this.look(); this.watchEl = null; this.near = null;
-    const [body, foot] = this.view === 'chapter' ? !this.chapter.notes ? this.unwritten() : { try: () => this.try(), learn: () => this.learn(), practice: () => this.practice() }[this.part]() : this.view === 'sheet' ? this.sheet() : this.final();
+    const [body, foot] = this.view === 'chapter' ? !this.chapter.notes ? this.unwritten() : { try: () => this.try(), learn: () => (this.lesson.own ? this.ideas() : this.learn()), play: () => this.games(), practice: () => this.practice() }[this.part]() : this.view === 'sheet' ? this.sheet() : this.final();
     this.root.replaceChildren(this.nav(), el('div', { class: top ? 'body in' : 'body', style: `--dir:${this.dir || 1}` }, body), el('footer', {}, foot));
-    this.root.querySelector('.body').scrollTop = y; if (at) this.root.querySelector(`[data-f="${at}"]`)?.focus({ preventScroll: true }); this.liven(look, top);
+    this.root.querySelector('.body').scrollTop = y; const row = this.root.querySelector('#steps .many'), now = row?.querySelector('[aria-current]'); if (now) row.scrollLeft = now.offsetLeft - row.offsetLeft - row.clientWidth / 2 + 20; if (at) this.root.querySelector(`[data-f="${at}"]`)?.focus({ preventScroll: true }); this.liven(look, top);
   }
   // Every change redraws the panel, so compare with what was there and animate only what is new.
   look() { const q = s => [...this.root.querySelectorAll(s)]; return { on: new Map(q('[data-f]').map(b => [b.dataset.f, this.face(b)])), says: new Set(q('.say').map(p => p.textContent)), at: this.root.querySelector('progress')?.value }; }
-  face(b) { return ['yes', 'no', 'done', 'on'].filter(c => b.classList.contains(c)).join() + (b.getAttribute('aria-current') || '') + (b.getAttribute('aria-pressed') === 'true' ? 'p' : ''); }
+  face(b) { return ['yes', 'no', 'done', 'on', 'miss'].filter(c => b.classList.contains(c)).join() + (b.getAttribute('aria-current') || '') + (b.getAttribute('aria-pressed') === 'true' ? 'p' : ''); }
   liven(was, top) {
     const q = s => [...this.root.querySelectorAll(s)], bar = this.root.querySelector('progress');
     for (const b of q('[data-f]')) { const f = this.face(b); if (f && was.on.has(b.dataset.f) && was.on.get(b.dataset.f) !== f && !(top && b.classList.contains('opt'))) b.classList.add('fresh'); }
@@ -73,9 +79,9 @@ export class Rail {
   btn(text, onclick, go = false, props = {}) { return el('button', { type: 'button', class: go ? 'go' : '', onclick, ...props }, text); }
   nav() {
     const { app } = this, L = this.lesson, best = app.saved.scores[L.id]?.best, items = [...L.chapters.map((c, i) => [String(i + 1), `Chapter ${i + 1}, ${c.title}`, this.has('practice', c)]), ['Study sheet', 'Study sheet', false], ['Final test', 'Final test', best >= PASS]];
-    const list = el('ol', { style: `--n:${this.n}` }, items.map(([t, name, done], i) => el('li', { class: i >= this.n ? 'long' : '' }, this.btn(t, () => this.go(i), false, { class: done ? 'done' : '', title: name, 'aria-label': name + (done ? ', done' : ''), 'aria-current': i === this.i ? 'step' : null, 'data-f': `n${i}` }))));
+    const list = el('ol', { class: this.n > 10 ? 'many' : '', style: `--n:${this.n}` }, items.map(([t, name, done], i) => el('li', { class: i >= this.n ? 'long' : '' }, this.btn(t, () => this.go(i), false, { class: done ? 'done' : '', title: name, 'aria-label': name + (done ? ', done' : ''), 'aria-current': i === this.i ? 'step' : null, 'data-f': `n${i}` }))));
     return el('nav', { id: 'steps', 'aria-label': 'Chapters' }, el('p', { text: this.view === 'chapter' ? `Chapter ${this.i + 1} of ${this.n}` : this.view === 'sheet' ? 'Study sheet' : 'Final test' }), list,
-      this.view === 'chapter' && this.chapter.notes && el('div', { class: 'parts', role: 'group', 'aria-label': 'Parts of this chapter' }, PARTS.filter(([id]) => id !== 'try' || this.hasTry()).map(([id, name]) => this.btn(name, () => this.go(this.i, id), false, { class: this.has(id) ? 'done' : '', 'aria-label': name + (this.has(id) ? ', done' : ''), 'aria-pressed': String(id === this.part), 'data-f': id }))));
+      this.view === 'chapter' && this.chapter.notes && el('div', { class: 'parts', role: 'group', 'aria-label': 'Parts of this chapter' }, PARTS.filter(([id]) => (id !== 'try' || this.hasTry()) && (id !== 'play' || this.chapter.games?.length)).map(([id, name]) => this.btn(name, () => this.go(this.i, id), false, { class: this.has(id) ? 'done' : '', 'aria-label': name + (this.has(id) ? ', done' : ''), 'aria-pressed': String(id === this.part), 'data-f': id }))));
   }
   try() {
     const { app } = this, c = this.chapter, a = c.activity, ch = a.challenge; let task = null;
@@ -98,10 +104,11 @@ export class Rail {
   unwritten() {
     const { app } = this, c = this.chapter, w = app.writing.get(this.key('w')), first = this.lesson.chapters.every(x => !x.notes), back = this.btn('Previous', () => this.go(this.i - 1, 'practice'), false, { disabled: this.i === 0 });
     if (w && !w.error) return [[el('h2', { text: c.title }), el('p', { role: 'status', text: w.stage }), el('div', { class: 'busybar', 'aria-hidden': 'true' }), el('p', { class: 'quiet', text: 'This can take a minute or two. You can look at other chapters while you wait.' })], [back]];
-    if (app.canWrite === false) return [[el('h2', { text: c.title }), el('p', { text: 'Claude writes this chapter when you open it, but Claude is not available on this page right now. Sign in to Claude and open the page there, or choose a topic marked Ready.' })], [back, this.btn('See Ready topics', () => app.home(), true)]];
-    return [[el('h2', { text: c.title }), first && el('p', { text: `This unit has ${this.n} chapters. Claude writes each one when you get to it: notes, a worked example, practice and test questions. Then it answers the questions a second time and removes any that do not match.` }), !first && el('p', { text: 'This chapter has not been written yet.' }), el('p', { class: 'quiet', text: 'It uses your Claude account and is saved in this browser.' }), w?.error && el('p', { class: 'say', role: 'alert', text: w.error })], [back, this.btn(w?.error ? 'Try again' : 'Write this chapter', () => app.write(this.i), true)]];
+    const mine = this.lesson.own, from = mine && !library.get(this.lesson.id)?.topic; if (app.canWrite === false) return [[el('h2', { text: c.title }), el('p', { text: 'Claude writes this chapter when you open it, but Claude is not available on this page right now. Sign in to Claude and open the page there, or choose a topic marked Ready.' })], [back, this.btn(mine ? 'My own lessons' : 'See Ready topics', () => app.home(), true)]];
+    return [[el('h2', { text: c.title }), first && el('p', { text: `This unit has ${this.n} chapters. Claude writes each one when you get to it: notes, a worked example, practice and test questions. Then it answers the questions a second time and removes any that do not match.${from ? ' It works from your material.' : ''}` }), !first && el('p', { text: 'This chapter has not been written yet.' }), el('p', { class: 'quiet', text: 'It uses your Claude account and is saved in this browser.' }), w?.error && el('p', { class: 'say', role: 'alert', text: w.error })], [back, this.btn(w?.error ? 'Try again' : 'Write this chapter', () => app.write(this.i), true)]];
   }
   source() { // shown under every chapter Claude wrote on demand
+    if (this.lesson.own) return el('div', { class: 'source' }, el('p', { class: 'small', text: `The AI wrote this ${library.get(this.lesson.id)?.topic ? 'from what it knows' : 'from your material'} and checked the answers twice. It can still be wrong, so compare it with ${library.get(this.lesson.id)?.topic ? 'a source you trust' : 'the original'}.` }), this.btn('Write it again', () => this.app.rewrite(this.i), false, { class: 'link' }));
     return this.lesson.written && el('div', { class: 'source' }, el('p', { class: 'small', text: 'Claude wrote this chapter and checked the answers twice. It can still be wrong, so compare it with your class notes.' }), this.btn('Write it again', () => this.app.rewrite(this.i), false, { class: 'link' }));
   }
   notes(c) { return el('ul', { class: 'notes' }, c.notes.map(n => el('li', {}, rich(n)))); }
@@ -111,15 +118,39 @@ export class Rail {
     const c = this.chapter;
     return [[el('h2', { text: c.title }), el('p', { class: 'goal' }, rich(c.goal)), this.notes(c), this.example(c), this.words(c), this.source()], [this.hasTry() ? this.btn('Previous', () => this.go(this.i, 'try')) : this.btn('Previous', () => this.go(this.i - 1, 'practice'), false, { disabled: this.i === 0 }), this.btn('Next: Practice', () => { this.mark('learn'); this.go(this.i, 'practice'); }, true)]];
   }
+  // In a student's own lesson the ideas come one at a time, some with a quick check.
+  ideas() {
+    const { app } = this, c = this.chapter, all = c.notes.length, s = this.seen[c.id] ??= this.has('learn') ? all : 1, left = all - s, next = c.games?.length ? ['Next: Activity', 'play'] : ['Next: Practice', 'practice'];
+    const show = n => { this.seen[c.id] = n; this.render(); const li = this.root.querySelector(`.notes>li:nth-child(${s + 1})`); li.classList.add('fresh'); li.scrollIntoView({ block: 'start', behavior: app.stage.reduced ? 'auto' : 'smooth' }); app.announce(li.querySelector('p').textContent); };
+    const item = (n, i) => el('li', {}, el('p', {}, rich(n)), c.quotes?.[i] && el('details', { class: 'quote' }, el('summary', { text: 'Where it says this' }), el('q', { text: c.quotes[i] })),
+      i === s - 1 && left > 0 && this.btn('I don’t get this', () => { app.showSide('tutor'); app.tutor.ask(`I don’t understand this: “${n.replace(/\*/g, '').slice(0, 300)}” Can you explain it in a simpler way?`); }, false, { class: 'link', 'data-f': 'lost' }),
+      c.checks?.[i] && this.ask(c.checks[i], (this.quiz[`${c.id}/i`] ??= {})[i] ??= { order: shuffle([0, 1, 2, 3]), tries: [], open: false }, `i${i}`, 'Quick check. '));
+    return [[el('h2', { text: c.title }), el('p', { class: 'goal' }, rich(c.goal)), el('ul', { class: 'notes ideas' }, c.notes.slice(0, s).map(item)),
+      ...(left ? [el('p', { class: 'quiet more' }, `Idea ${s} of ${all}. `, this.btn('Show them all', () => show(all), false, { class: 'link', 'data-f': 'all' }))] : [this.example(c), this.words(c), this.source()])],
+    [this.hasTry() ? this.btn('Previous', () => this.go(this.i, 'try')) : this.btn('Previous', () => this.go(this.i - 1, 'practice'), false, { disabled: this.i === 0 }), left ? this.btn('Next idea', () => show(s + 1), true, { 'data-f': 'next' }) : this.btn(next[0], () => { this.mark('learn'); this.go(this.i, next[1]); }, true, { 'data-f': 'next' })]];
+  }
+  games() {
+    const { app } = this, c = this.chapter, P = this.play[c.id] ??= { games: c.games.map(begin), text: '' }, all = c.games.every((g, i) => over(g, P.games[i])); if (all && !this.has('play')) this.mark('play');
+    const box = el('textarea', { rows: 4, maxlength: 2000, 'data-f': 'say', 'aria-label': 'Your explanation', disabled: P.busy }); box.value = P.text; box.addEventListener('input', () => { P.text = box.value; });
+    const L = this.lesson, check = async () => {
+      if (P.busy) return; if (P.text.trim().split(/\s+/).length < 4 && P.text.trim().length < 20) { P.error = 'Write at least a sentence first.'; return this.render(); } P.busy = true; P.error = P.reply = null; const draw = () => { if (this.lesson === L && this.chapter === c && this.part === 'play' && this.view === 'chapter') this.render(); }; draw();
+      try { P.reply = await app.own.judge(L, c, P.text.trim()); app.announce('Your explanation has been checked.'); } catch (e) { P.error = app.why(e).replace('while writing, and nothing was saved', 'while checking it'); } P.busy = false; draw();
+    };
+    const R = P.reply, part = (t, xs) => xs.length > 0 && [el('b', { text: t }), el('ul', {}, xs.map(x => el('li', {}, rich(x))))];
+    return [[el('h2', { text: 'Activity' }), ...c.games.map((g, i) => game(this, g, P.games[i], i)),
+      app.canWrite !== false && el('section', { class: 'game explain', 'aria-label': 'Explain it' }, el('p', {}, el('b', { text: 'Explain it in your own words' })), el('p', { class: 'quiet', text: `Pretend a friend missed this. What would you tell them about “${c.title}”? The AI checks what you got and what is missing.` }), box, P.error && el('p', { class: 'say', role: 'alert', text: P.error }), P.busy ? el('div', { class: 'busybar', role: 'status', 'aria-label': 'Checking' }) : this.btn(R ? 'Check it again' : 'Check my explanation', check, false, { class: 'soft', 'data-f': 'judge' }),
+        R && el('div', { class: 'say judged' }, part('You explained', R.got), part('Look at this again', R.fix), part('You could add', R.missing), R.next && el('p', {}, el('b', { text: 'Think about: ' }), rich(R.next))))],
+    [this.btn('Previous', () => this.go(this.i, 'learn')), this.btn(all ? 'Next: Practice' : 'Skip to Practice', () => this.go(this.i, 'practice'), all)]];
+  }
   practice() {
     const { app } = this, c = this.chapter, st = this.quiz[c.id] ??= c.practice.map(() => ({ order: shuffle([0, 1, 2, 3]), tries: [], open: false })), all = st.every(s => s.open);
     if (all && !this.has('practice')) { this.mark('practice'); }
     return [[el('h2', { text: 'Practice' }), el('p', { class: 'goal', text: 'Two tries each. Look back at Learn whenever you need to.' }), ...c.practice.map((q, n) => this.ask(q, st[n], n))],
-      [this.btn('Previous', () => this.go(this.i, 'learn')), this.btn(this.i < this.n - 1 ? (all ? 'Next chapter' : 'Skip chapter') : 'Study sheet', () => { this.go(this.i + 1); if (all && this.view === 'chapter' && !this.chapter.notes && app.canWrite) app.write(this.i); }, all)]];
+      [this.btn('Previous', () => this.go(this.i, 'play')), this.btn(this.i < this.n - 1 ? (all ? 'Next chapter' : 'Skip chapter') : 'Study sheet', () => { this.go(this.i + 1); if (all && this.view === 'chapter' && !this.chapter.notes && app.canWrite) app.write(this.i); }, all)]];
   }
-  ask(q, s, n) {
+  ask(q, s, n, head = `${n + 1}. `) {
     const right = s.tries.some(a => isRight(q, a)), judge = a => { if (s.open) return; if (a === '' || (!q.options && a === null)) return; s.tries.push(a); s.open = isRight(q, a) || s.tries.length > 1; this.render(); this.app.announce(isRight(q, a) ? `Right. ${q.why}` : s.open ? `The answer is ${answerText(q)}. ${q.why}` : 'Not yet. Try once more.'); };
-    return el('section', { class: 'q', 'aria-label': `Question ${n + 1}` }, el('p', {}, el('b', { text: `${n + 1}. ` }), rich(q.q)),
+    return el('section', { class: 'q', 'aria-label': typeof n === 'number' ? `Question ${n + 1}` : 'Quick check' }, el('p', {}, el('b', { text: head }), rich(q.q)),
       q.options ? s.order.map((o, k) => this.btn(rich(q.options[o]), () => judge(o), false, { class: `opt ${s.open && o === 0 ? 'yes' : s.tries.includes(o) ? 'no' : ''}`, disabled: s.open || s.tries.includes(o), 'data-f': `q${n}${k}` }))
         : this.number(q, s.open ? s.tries.at(-1) : '', judge, `q${n}`, s.open),
       s.open ? el('p', { class: `say ${right ? 'ok' : ''}` }, el('b', { text: right ? 'Right. ' : `The answer is ` }), !right && [el('b', {}, rich(answerText(q))), '. '], rich(q.why)) : s.tries.length > 0 && el('p', { class: 'say', text: 'Not yet. Try once more.' }));

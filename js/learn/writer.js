@@ -2,7 +2,7 @@
 // the questions again without seeing the key. Any question where the two disagree is thrown away.
 // `ask(prompt)` returns parsed JSON, so this file knows nothing about where the answers come from.
 import { isRight, shuffle } from './quiz.js';
-const LEVEL = { elementary: 'Use short sentences and everyday words a child of that age can read alone.', middle: 'Use plain words. Explain every new term.', high: 'Use correct terms and the depth of a full high school course.', university: 'Write at the depth of a university course for majors, with correct notation, conditions and standard results.' };
+export const LEVEL = { elementary: 'Use short sentences and everyday words a child of that age can read alone.', middle: 'Use plain words. Explain every new term.', high: 'Use correct terms and the depth of a full high school course.', university: 'Write at the depth of a university course for majors, with correct notation, conditions and standard results.' };
 
 export const writePrompt = (T, i, S) => `Write one chapter of a complete study unit.
 Level: ${T.levelName} (${T.subject}). ${LEVEL[T.grade]}
@@ -24,15 +24,15 @@ Rules:
   Write activity.text as one or two sentences telling the student what to change and what to notice, true of this model only. Leave activity out if the model does not fit this chapter.
   camera is one of: ${Object.keys(S.cameras).join(', ')}. params may set: ${S.params.map(p => `${p.id} (${p.label}, ${p.min} to ${p.max}${p.names ? `, meaning ${p.names.join(', ')}` : ''})`).join('; ') || 'none'}. layers are true or false: ${S.layers.map(l => `${l.id} (${l.label})`).join('; ') || 'none'}. part may name one thing to look at: ${S.hotspots.map(h => h.id).join(', ') || 'none'}.` : ''}`;
 
-const str = (v, max = 900) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : null);
+export const str = (v, max = 900) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : null);
 export function cleanQuestion(q) {
   const text = str(q?.q), why = str(q?.why, 500); if (!text || !why) return null;
   if (q.number !== undefined && q.number !== null && q.number !== '') { const n = Number(q.number), t = Number(q.tolerance ?? 0); return Number.isFinite(n) && Number.isFinite(t) ? { q: text, number: n, unit: str(q.unit, 30) || '', tolerance: Math.abs(t), why } : null; }
   const o = [q.right, ...(Array.isArray(q.wrong) ? q.wrong : [])].map(x => str(typeof x === 'number' ? String(x) : x, 300)); if (o.length !== 4 || o.includes(null) || new Set(o.map(x => x.toLowerCase())).size !== 4) return null;
   return { q: text, options: o, why };
 }
-export function cleanChapter(raw, S) {
-  const goal = str(raw?.goal, 240), notes = (Array.isArray(raw?.notes) ? raw.notes : []).map(n => str(n)).filter(Boolean), ex = { q: str(raw?.example?.q), a: str(raw?.example?.a, 1800) };
+export function cleanChapter(raw, S, most = 900) {
+  const goal = str(raw?.goal, 240), notes = (Array.isArray(raw?.notes) ? raw.notes : []).map(n => str(n, most)).filter(Boolean), ex = { q: str(raw?.example?.q), a: str(raw?.example?.a, 1800) };
   const words = (Array.isArray(raw?.words) ? raw.words : []).map(w => (Array.isArray(w) ? [str(w[0], 80), str(w[1], 300)] : [])).filter(w => w[0] && w[1]), seen = new Set();
   const questions = (Array.isArray(raw?.questions) ? raw.questions : []).map(cleanQuestion).filter(q => q && !seen.has(q.q) && seen.add(q.q));
   if (!goal || notes.length < 3 || !ex.q || !ex.a || !words.length) throw new Error('incomplete'); const activity = {}, a = raw.activity;
