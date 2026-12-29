@@ -9,3 +9,7 @@ test('every theme keeps lesson text and buttons readable, light and dark', () =>
   }
 });
 test('an unknown saved theme falls back to Classic', () => { assert.equal(lookOf('nope'), 'classic'); assert.equal(lookOf('constructor'), 'classic'); assert.equal(lookOf(undefined), 'classic'); });
+test('every theme but Classic has its own drawings, font and styles', async () => {
+  const { ART, ICON } = await import('../js/ui/art.js'), css = fs.readFileSync('css/app.css', 'utf8');
+  for (const [id, t] of Object.entries(LOOKS)) if (id !== 'classic') { assert.ok(ART[id] && t.fonts && css.includes(`[data-look=${id}]`), id); if (ICON[id]) assert.ok(ART[id].startsWith('<g>') && ART[id].includes('</g>'), `${id} icon`); }
+});

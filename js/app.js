@@ -8,6 +8,7 @@ import { connected, call } from './tutor/server.js';
 import { Hud } from './ui/hud.js';
 import { Tutor } from './tutor/tutor.js';
 import { LOOKS, lookOf, lessonColors } from './ui/themes.js';
+import { ART, ICON, picture } from './ui/art.js';
 import { $, el, fmt, icon } from './ui/dom.js';
 
 // Topic addresses from before topics were split by grade.
@@ -224,7 +225,8 @@ class App {
     const root = document.documentElement, k = L && lessonColors(this.look, this.dark, L.look), dark = k ? k.dark : this.dark; root.dataset.tone = dark ? 'dark' : 'light'; root.dataset.look = this.look;
     if (k) { root.style.setProperty('--bg', k.bg); root.style.setProperty('--accent', k.accent); if (L === this.lesson) this.stage?.tint(k.flip); }
     $('meta[name=theme-color]').content = k ? k.bg : getComputedStyle(root).getPropertyValue('--page').trim();
-    if (this.look === 'doodle' && !$('#handFont')) document.head.append(el('link', { id: 'handFont', rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&display=swap' }));
+    const f = LOOKS[this.look].fonts, art = $('#art'); if (f && !$(`#font-${this.look}`)) document.head.append(el('link', { id: `font-${this.look}`, rel: 'stylesheet', href: `https://fonts.googleapis.com/css2?family=${f}&display=swap` }));
+    if (art.dataset.for !== this.look) { art.dataset.for = this.look; art.replaceChildren(...(ART[this.look] ? [picture(this.look)] : [])); }
     for (const b of document.querySelectorAll('.theme')) { b.replaceChildren(icon(this.dark ? SUN : MOON)); b.title = this.dark ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', `Switch to ${this.dark ? 'light' : 'dark'} mode`); }
   }
   motion() { const r = this.stage.reduced; document.body.classList.toggle('still', r); document.body.classList.toggle('moving', !r); }
@@ -248,7 +250,7 @@ class App {
   announce(t) { const l = $('#live'); l.textContent = ''; setTimeout(() => { l.textContent = t; }, 60); }
   themes() {
     const d = $('#themes'), save = (box, draw) => { draw(); box.querySelector('[aria-pressed=true]').focus(); };
-    const looks = el('div', { class: 'looks-grid', role: 'group', 'aria-label': 'Theme' }), drawLooks = () => looks.replaceChildren(...Object.entries(LOOKS).map(([id, t]) => el('button', { type: 'button', 'data-l': id, 'aria-pressed': String(this.look === id), onclick: () => { this.setLook(id); save(looks, drawLooks); } }, el('span', { class: 'swatch', 'aria-hidden': 'true', style: t.chips.map((c, i) => `--c${i}:${c}`).join(';') }, el('i', { text: 'Aa' }), el('i'), el('i')), el('span', { text: t.name }))));
+    const looks = el('div', { class: 'looks-grid', role: 'group', 'aria-label': 'Theme' }), drawLooks = () => looks.replaceChildren(...Object.entries(LOOKS).map(([id, t]) => el('button', { type: 'button', 'data-l': id, 'aria-pressed': String(this.look === id), onclick: () => { this.setLook(id); save(looks, drawLooks); } }, el('span', { class: 'swatch', 'aria-hidden': 'true', style: t.chips.map((c, i) => `--c${i}:${c}`).join(';') }, el('i', { text: 'Aa' }), ...(ICON[id] ? [picture(id, ICON[id])] : [el('i'), el('i')])), el('span', { text: t.name }))));
     const mode = el('div', { class: 'pickone', role: 'group', 'aria-label': 'Light or dark' }), drawMode = () => mode.replaceChildren(el('b', { text: 'Light or dark' }), ...[['auto', 'Match my device'], ['light', 'Light'], ['dark', 'Dark']].map(([id, t]) => el('button', { type: 'button', 'aria-pressed': String((this.saved.theme || 'auto') === id), onclick: () => { this.setTheme(id); save(mode, drawMode); } }, t)));
     drawLooks(); drawMode(); d.replaceChildren(el('h2', { id: 'themesTitle', text: 'Themes' }), looks, mode, el('p', { style: 'margin-top:14px' }, el('button', { class: 'go', type: 'button', text: 'Done', onclick: () => d.close() }))); d.showModal(); looks.querySelector('[aria-pressed=true]').focus();
   }
