@@ -281,3 +281,8 @@ class App {
 }
 const app = new App(); window.modelroom = app; // handy in the console and in tests
 app.start().catch(e => { console.error(e); document.body.classList.add('busy'); $('#loading p').textContent = 'The lessons did not load. Reload the page to try again.'; });
+// Installing and offline use. The first visit loads before the worker is running, so tell it what to keep.
+if ('serviceWorker' in navigator && isSecureContext && !window.claude) navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(r => {
+  const keep = () => r.active?.postMessage(['./', ...performance.getEntriesByType('resource').map(e => e.name)]);
+  setTimeout(keep, 3000);
+}).catch(() => {}); // the app works the same without it

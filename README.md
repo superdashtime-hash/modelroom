@@ -21,6 +21,10 @@ Needs Node 22 or later.
 
 Without a key everything works except the AI: the tutor falls back to the lessons' own hints. Any plain file host (`python3 -m http.server`) also works that way.
 
+## Install it on a phone or computer
+
+Open the site in Chrome, Edge, Brave or Samsung Internet and choose Install (on iPhone: Safari, Share, Add to Home Screen). It needs an https address, such as GitHub Pages. Topics you have opened before also work with no connection; AI features need one.
+
 ## Put it online with AI
 
 Use a host that runs Node; GitHub Pages cannot keep a key secret. On [Render](https://render.com), choose New, then Blueprint, pick this repository, and paste your key when asked. On any other host, run `npm ci --omit=dev`, start with `node server.mjs`, and set `ANTHROPIC_API_KEY` in the host's own settings. Set `TRUST_PROXY=1` only when the app sits behind the host's proxy.
@@ -45,6 +49,7 @@ NVIDIA's [trial terms](https://assets.ngc.nvidia.com/products/api-catalog/legal/
 - `tools/scenes.py` → `scenes/*.json`, reusable model scenes; `js/models/` draws them
 - `js/learn/catalog.js` map, search and saved chapters; `js/learn/writer.js` on-demand chapters
 - `js/learn/read.js` gets the words out of files; `js/learn/own.js` plans, writes and checks lessons from them; `js/ui/own.js` is the page; `js/learn/library.js` saves them; `vendor/pdf*.js` is Mozilla's PDF.js
+- `manifest.json`, `icons/` and `sw.js` make it installable; `sw.js` always prefers the network and uses its saved copy only when offline
 - `js/learn/quiz.js` test building and marking; `js/ui/rail.js` the learning path
 - `schema/` JSON Schemas for scenes and topics; `docs/ARCHITECTURE.md` how it fits together
 

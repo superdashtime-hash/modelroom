@@ -6,8 +6,8 @@ import { nvidiaClient, NVIDIA_MODEL } from './nvidia.mjs';
 import { instructions } from './js/tutor/context.js'; import { Catalog } from './js/learn/catalog.js'; import { writeChapter } from './js/learn/writer.js'; import { JOBS, SCENES, accept } from './js/learn/own.js';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const OPEN = new Set(['css', 'js', 'scenes', 'topics', 'data', 'vendor']); // the only folders a browser may read
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.txt': 'text/plain; charset=utf-8' };
+const OPEN = new Set(['icons', 'manifest.json', 'sw.js', 'css', 'js', 'scenes', 'topics', 'data', 'vendor']); // the only folders a browser may read
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.png': 'image/png', '.txt': 'text/plain; charset=utf-8' };
 const fail = (status, code) => Object.assign(new Error(code), { status, code });
 
 export function createServer({ client = null, model = 'claude-opus-5-6', perMinute = 12, perDay = 500, trustProxy = false } = {}) {
