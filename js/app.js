@@ -10,6 +10,7 @@ import { Own } from './ui/own.js';
 import { Hud } from './ui/hud.js';
 import { Tutor } from './tutor/tutor.js';
 import { LOOKS, lookOf, lessonColors } from './ui/themes.js';
+import { COVERS, coverOf } from './ui/binders.js';
 import { ART, ICON, picture } from './ui/art.js';
 import { $, el, fmt, icon } from './ui/dom.js';
 
@@ -55,15 +56,36 @@ class App {
   }
   // The address decides the screen: #fractions opens that topic, #middle lists a grade's topics. So the browser's Back works.
   route() {
-    let id = location.hash.slice(1); id = MOVED[id] || OLD[id] || id; if (this.catalog.byId.has(id)) return this.open(id);
-    if (this.catalog.byLevel.has(id)) { if (id !== this.saved.grade) this.subject = null; this.saved.grade = id; this.saved.by = 'grade'; this.course = null; this.from = id; this.remember(); }
+    let id = location.hash.slice(1); id = MOVED[id] || OLD[id] || id; if (this.catalog.byId.has(id)) return this.open(id); this.binder = null;
+    if (this.catalog.byBinder.has(id)) { this.binder = this.catalog.byBinder.get(id); this.saved.grade = this.binder.level.id; this.saved.by = 'grade'; this.course = null; this.from = id; $('#find').value = ''; this.remember(); this.showHome(); return scrollTo(0, 0); }
+    if (this.catalog.byLevel.has(id)) { this.saved.grade = id; this.saved.by = 'grade'; this.course = null; this.from = id; this.remember(); }
     else if (id.startsWith('own')) { this.saved.by = 'own'; this.course = null; this.from = 'own'; this.remember(); if (id !== 'own') history.replaceState(null, '', '#own'); }
     else if (id === 'courses' || this.catalog.byCourse.has(id)) { this.saved.by = 'course'; this.course = this.catalog.byCourse.get(id) || null; this.from = id; this.remember(); }
     return this.showHome();
   }
-  home() { // back to the list you came from, if this topic is in it; otherwise to the topic's own level
-    const t = this.lesson && this.catalog.byId.get(this.lesson.id), c = this.catalog.byCourse.get(this.from), here = !t || $('#find').value.trim() || (c ? c.name === t.course : this.from === t.level);
-    location.hash = (here && this.from) || t?.level || this.saved.grade || 'topics';
+  home() { // back to the list you came from, if this topic is in it; otherwise to the topic's own binder
+    this.want = null; // a topic still on its way must not open over the list
+    const t = this.lesson && this.catalog.byId.get(this.lesson.id), c = this.catalog.byCourse.get(this.from), here = !t || t.own || $('#find').value.trim() || (c && c.name === t.course);
+    location.hash = (here && this.from) || t?.binder?.key || this.saved.grade || 'topics';
+  }
+  // ---- binders: a whole subject in teaching order ------------------------------
+  passed(t) { return this.saved.scores[t.id]?.best >= PASS; }
+  // What to study next: the first topic after this one with no final test yet, then any that was skipped, then those below the pass mark.
+  after(b, t = null) {
+    const ts = b.choose && t ? t.part.topics : b.topics, i = ts.indexOf(t), turn = [...ts.slice(i + 1), ...ts.slice(0, Math.max(i, 0))]; return turn.find(x => !this.saved.scores[x.id]) || turn.find(x => !this.passed(x)) || null;
+  }
+  upNext() { const t = this.lesson && this.catalog.byId.get(this.lesson.id); return t?.binder && !this.catalog.byCourse.has(this.from) ? { binder: t.binder, topic: this.after(t.binder, t) } : null; }
+  cover(b) {
+    const n = b.topics.filter(t => this.passed(t)).length, c = COVERS[coverOf(b)], of = b.topics.length, things = b.level.id === 'ap' ? 'units' : 'topics';
+    return el('li', {}, el('a', { class: 'binder', href: `#${b.key}`, style: `--k:${c.color}` }, icon(c.icon), el('span', { class: 'name', text: b.short }), el('span', { class: 'sum', text: n ? `${n} of ${of} ${things} done` : `${of} ${of === 1 ? things.slice(0, -1) : things}` }), el('span', { class: 'fill', 'aria-hidden': 'true' }, el('i', { style: `width:${n / of * 100}%` }))));
+  }
+  inside(b) { // one binder, opened
+    const n = b.topics.filter(t => this.passed(t)).length, of = b.topics.length, next = !b.choose && this.after(b), begun = b.topics.some(t => ['on', 'done'].includes(this.state(t)?.[0])), named = b.parts.some(p => p.name && !/^(Quarter|Semester) /.test(p.name)); let i = 0;
+    const head = el('div', { class: 'open', style: `--k:${COVERS[coverOf(b)].color}` },
+      el('p', { text: b.choose ? 'Choose your language.' : `${n ? `${n} of ${of}` : of} ${b.level.id === 'ap' ? 'units' : 'topics'}${n ? ' done' : ''}.${n || begun ? '' : named ? ' Each part is in the order it is taught.' : ' They are in the order a class would usually teach them.'}` }), n > 0 && el('progress', { max: of, value: n, 'aria-label': 'Topics done' }),
+      next ? el('a', { class: 'go', href: `#${next.id}` }, `${begun ? 'Continue' : 'Start'}: ${next.title}`) : !b.choose && el('p', { class: 'say ok', text: 'You have mastered everything in this binder.' }));
+    return [head, ...b.parts.map(p => el('section', { 'aria-label': p.name || b.title }, p.name && el('h2', { text: p.name }), el('ol', { class: 'path', start: i + 1 }, p.topics.map(t => { const q = this.state(t), ok = this.passed(t); i++;
+      return el('li', {}, el('a', { href: `#${t.id}`, class: t === next ? 'next' : '', 'aria-current': t === next ? 'step' : null }, el('span', { class: `dot ${ok ? 'ok' : ''}`, 'aria-hidden': 'true' }, ok ? icon('M5 12.5l4.5 4.5L19 7.5') : String(i)), el('span', { class: 'words' }, el('span', { class: 'name', text: t.title }), el('span', { class: 'sum', text: t.parts.join(', ') }), q && q[0] !== 'ready' && el('span', { class: `state ${q[0]}`, text: q[1] })))); }))))];
   }
   state(t) {
     const d = t.chapters.filter(c => this.saved.done.includes(`${t.id}/${c}/practice`)).length, s = this.saved.scores[t.id]?.best, begun = d || this.saved.done.some(k => k.startsWith(`${t.id}/`));
@@ -83,13 +105,13 @@ class App {
       el('span', { class: 'words' }, where && el('span', { class: 'subject', text: `${t.level === 'ap' ? t.subject : `${t.levelName}, ${t.course}`}` }), el(h, { class: 'name', text: t.title }), el('span', { class: 'sum', text: t.parts.join(', ') }), q && el('span', { class: `state ${q[0]}`, text: q[1] }))));
   }
   list() { // cards come in one after another when the list changes, but not on every letter typed in the search box
-    const box = $('#topics'), sig = [this.saved.by, this.course?.id, this.saved.grade, this.subject, !!$('#find').value.trim()].join(), on = sig !== this.listed; this.listed = sig;
+    const box = $('#topics'), sig = [this.saved.by, this.course?.id, this.saved.grade, this.binder?.key, !!$('#find').value.trim()].join(), on = sig !== this.listed; this.listed = sig;
     const heads = [$('#gradeTitle'), $('#listNote'), $('#subjects')]; for (const x of [box, ...heads]) x.classList.remove('enter'); this.fill();
-    if (on) { [...box.querySelectorAll('li,h2,h3,.course,.pick')].forEach((x, i) => x.style.setProperty('--i', Math.min(i, 16))); void box.offsetWidth; for (const x of [box, ...heads]) x.classList.add('enter'); }
+    if (on) { [...box.querySelectorAll('li,h2,h3')].forEach((x, i) => x.style.setProperty('--i', Math.min(i, 16))); void box.offsetWidth; for (const x of [box, ...heads]) x.classList.add('enter'); }
   }
   fill() { // one level, one course, all courses, or search results
     const own = this.saved.by === 'own', find = !own && $('#find').value.trim(), C = this.catalog, L = C.byLevel.get(this.saved.grade), box = $('#topics'), G = $('#gradeTitle'), chips = $('#subjects'), note = $('#listNote'), byCourse = this.saved.by === 'course';
-    $('#homeTitle').textContent = own ? 'What do you want to learn?' : byCourse ? 'What course are you taking?' : 'What grade are you in?'; $('#grades').hidden = byCourse || own; $('#search').hidden = $('#tryOwn').hidden = own; $('#own').hidden = !own; document.querySelectorAll('[data-by]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.by === (own ? 'own' : byCourse ? 'course' : 'grade'))));
+    const b = !own && !byCourse && !find && this.binder; document.body.classList.toggle('inbinder', !!b); $('#homeTitle').textContent = b ? b.title : own ? 'What do you want to learn?' : byCourse ? 'What course are you taking?' : 'What grade are you in?'; $('#grades').hidden = byCourse || own || !!b; $('#search').hidden = $('#tryOwn').hidden = own || !!b; $('#own').hidden = !own; document.querySelectorAll('[data-by]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.by === (own ? 'own' : byCourse ? 'course' : 'grade'))));
     chips.replaceChildren(); chips.className = ''; note.textContent = ''; if (own) { G.textContent = ''; this.own.draw(); return box.replaceChildren(); }
     const link = (c, on) => el('a', { href: `#${c.id}`, class: 'chip', 'aria-current': on ? 'page' : null, onclick: () => { $('#find').value = ''; if (location.hash === `#${c.id}`) this.route(); } }, c.name);
     if (find) {
@@ -105,18 +127,11 @@ class App {
       return box.replaceChildren(...[...parts].map(([k, ts]) => el('section', { 'aria-label': k }, el('h3', { text: k }), el('ul', {}, ts.map(t => this.tile(t))))));
     }
     if (!L) { G.textContent = ''; return box.replaceChildren(); }
-    const n = L.subjects.reduce((a, x) => a + x.topics.length, 0); G.textContent = L.id === 'ap' ? 'AP courses' : L.name.startsWith('Year') ? `University, ${L.name.toLowerCase()}` : L.name; const AP = L.id === 'ap';
-    const left = L.subjects.some(x => x.topics.some(t => !t.ready)); note.textContent = `${AP ? `${L.subjects.length} courses with ${n} units, based on College Board’s published outlines. This app is not connected with College Board. ` : `${n} topics. `}${left ? `Those marked Ready are already written. Claude writes the others when you open them.` : 'All of them are ready to study.'}`;
-    if (!L.subjects.some(x => x.name === this.subject)) this.subject = null;
-    const chip = x => el('button', { type: 'button', 'aria-pressed': String(this.subject === x), onclick: () => { this.subject = x; this.list(); if (AP) { box.scrollIntoView({ block: 'start' }); box.querySelector('a')?.focus({ preventScroll: true }); } else [...chips.querySelectorAll('button')].find(b => b.getAttribute('aria-pressed') === 'true')?.focus(); } }, x ? x.replace(/^AP /, '') : 'All subjects');
-    chips.classList.toggle('many', AP);
-    if (AP) { const of = x => C.courses.find(c => c.name === x.topics[0].course).field; chips.replaceChildren(...C.fields.map(f => [f, L.subjects.filter(x => of(x) === f)]).filter(x => x[1].length).map(([f, xs]) => el('div', { role: 'group', 'aria-label': f }, el('b', { text: f }), xs.map(x => chip(x.name))))); }
-    else chips.replaceChildren(chip(null), ...L.subjects.map(x => chip(x.name)));
-    if (AP && !this.subject) return box.replaceChildren(el('p', { class: 'pick', text: 'Choose a course to see its units.' }));
-    box.replaceChildren(...L.subjects.filter(x => !this.subject || x.name === this.subject).map(x => { // a subject, split into its courses
-      const g = C.groups(x.topics), one = AP || (g.length === 1);
-      return el('section', { 'aria-label': x.name }, el('h3', { text: x.name }), one ? el('ul', {}, x.topics.map(t => this.tile(t))) : el('div', { class: 'groups' }, g.map(([c, ts]) => el('div', { class: `cgroup s${Math.min(3, ts.length)}` }, el('h4', { class: 'course' }, c.name), el('ul', {}, ts.map(t => this.tile(t, false, 'h5')))))));
-    }));
+    if (b) { G.textContent = ''; chips.replaceChildren(el('a', { href: `#${L.id}`, class: 'chip all' }, L.id === 'ap' ? 'All AP courses' : `All ${L.name} binders`)); return box.replaceChildren(...this.inside(b)); }
+    const AP = L.id === 'ap'; G.textContent = AP ? 'AP courses' : L.name.startsWith('Year') ? `University, ${L.name.toLowerCase()}` : L.name;
+    note.textContent = AP ? 'Choose a course. Its binder takes you through every unit in order. Based on College Board’s published outlines; this app is not connected with College Board.' : 'Choose a binder. It takes you through the whole year, one topic at a time, in the order a class would usually teach it.';
+    const shelf = bs => el('ul', { class: 'shelf' }, bs.map(x => this.cover(x)));
+    box.replaceChildren(...(AP ? C.fields.map(f => [f, L.binders.filter(x => x.field === f)]).filter(x => x[1].length).map(([f, bs]) => el('section', { 'aria-label': f }, el('h3', { text: f }), shelf(bs))) : [shelf(L.binders)]));
   }
   // ---- chapters Claude writes on demand --------------------------------------
   async write(i, L = this.lesson) {
@@ -148,8 +163,8 @@ class App {
     const T = this.catalog.byId.get(id); if (!T) return; let L; const want = this.want = id;
     try { L = await (this.files[id] ??= Promise.all([T.ready ? (T.pack ? this.json(`topics/pack/${T.pack}.json`).then(p => p[id]) : this.json(`topics/${id}.json`)) : this.catalog.shell(T, T.own ? (t, c) => library.get(t).chapters[c] : shelf.read), this.json(`scenes/${T.scene || 'page'}.json`)]).then(([topic, scene]) => ({ ...scene, ...(T.scene ? {} : { look: { ...scene.look, ...T.look } }), ...topic, levelName: T.levelName, plain: !T.scene, own: !!T.own }))); } catch (e) { console.error(e); delete this.files[id]; document.body.classList.remove('home', 'wide'); document.body.classList.add('busy'); $('#loading').classList.remove('spin'); $('#loading p').textContent = 'This topic did not load. Go back and choose it again.'; return; }
     if (this.want !== want) return;
-    document.body.classList.remove('home'); this.paint(L); this.stage.paused = L.plain; if (!L.own) this.saved.grade = L.level; this.subject = L.level === 'ap' ? L.subject : this.subject; document.body.classList.toggle('plain', L.plain);
-    $('#whereSubject').textContent = L.title; $('#whereTitle').textContent = L.levelName; if (L.plain) $('#coach').hidden = true; else this.coach();
+    document.body.classList.remove('home'); this.paint(L); this.stage.paused = L.plain; if (!L.own) this.saved.grade = L.level; document.body.classList.toggle('plain', L.plain);
+    $('#back').textContent = T.binder && !this.catalog.byCourse.has(this.from) ? 'Binder' : 'All topics'; $('#whereSubject').textContent = L.title; $('#whereTitle').textContent = T.binder ? `${T.binder.title}, ${T.binder.topics.indexOf(T) + 1} of ${T.binder.topics.length}` : L.levelName; if (L.plain) $('#coach').hidden = true; else this.coach();
     if (L === this.lesson && !this.failed) { if (this.rail.lesson === L) { this.rail.go(this.rail.i, this.rail.part, false); this.stage.arrive(); } return; } // already loaded, or still loading
     this.closeCard(); this.lesson = L; this.measures = null; this.stage.timeMax = undefined; this.failed = false;
     document.body.classList.add('busy'); $('#loading p').textContent = L.plain ? 'Opening the lesson…' : 'Building the model…'; $('#loading').classList.add('spin');

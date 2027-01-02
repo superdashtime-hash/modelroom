@@ -41,6 +41,10 @@ Most topics live here, in files named by level and subject. The chapter titles c
 
 `?n` and `!n` work as above. Text can also use `` `code` ``. AP topics start with `@ap`, and each AP course is a subject on the map in `map/ap.txt`.
 
+## Binders
+
+`map/order.txt` puts every topic of a level into a binder (`## Math`) in teaching order. `### Name` starts a named part; without one, the build splits longer binders evenly into quarters (school) or semesters (university). `| choose` marks a binder whose parts are alternatives, such as languages. AP courses are binders in unit order and are not listed. The build stops if a topic is missing or listed twice.
+
 ## Courses
 
 `map/courses.txt` sorts every topic into one course: `# Field`, `## Course`, then a level and its topic titles separated by `; `. `Subject/*` takes a whole subject. The build stops if a topic is missing, listed twice or misspelled.

@@ -108,6 +108,21 @@ for L in levels:
             if len(found) != 1: bad.append(f"{b} is in {len(found)} courses in courses.txt, needs 1"); continue
             e['course'] = found[0][0][found[0][1]]; hit.add((id(found[0][0]), found[0][1]))
 bad += [f'courses.txt: no such topic {x}' for m in (place, whole) for x in m if (id(m), x) not in hit]
+# Binders: content/map/order.txt puts every topic of a level in teaching order. AP courses are binders already, in unit order.
+byname = {x[0]: L for x in LEVELS for L in levels if L['id'] == x[1]}; left = {}; B = None
+for k, L in byname.items():
+    L['binders'] = [dict(id=slug(S['name'].removeprefix('AP ')), name=S['name'], parts=[dict(topics=[e['id'] for e in S['topics']])]) for S in L['subjects']] if k == 'ap' else []
+    if k != 'ap': left[k] = {e['title']: e['id'] for S in L['subjects'] for e in S['topics']}
+for line in open('content/map/order.txt', encoding='utf-8').read().splitlines():
+    if line.startswith('### '): B['parts'].append(dict(name=line[4:], topics=[])); continue
+    if line.startswith('## '): n, _, pick = line[3:].partition(' | '); B = dict(id=slug(n), name=n, parts=[]); byname[k]['binders'].append(B); B.update(choose=True) if pick else None; continue
+    if line.startswith('# '): k = line[2:]; continue
+    if not line.strip(): continue
+    ts = [left[k].pop(n, None) or bad.append(f'order.txt: {k} {n} is not on the map, or is listed twice') for n in line.split('; ')]
+    if B['parts']: B['parts'][-1]['topics'] = ts; continue
+    cut, name = (4, 'Quarter') if k[0] == 'g' and len(ts) > 5 else (2, 'Semester') if k[0] == 'y' and len(ts) > 3 else (1, '')
+    for i in range(cut): B['parts'].append(dict(**({'name': f'{name} {i + 1}'} if name else {}), topics=ts[-(-i * len(ts) // cut):-(-(i + 1) * len(ts) // cut)]))
+bad += [f'order.txt: {k} {n} is missing' for k, d in left.items() for n in d]
 if full: bad += [f'not on the map: {x}' for x in full]
 if bad: raise SystemExit('\n'.join(bad))
 assert used == set(ready), set(ready) - used

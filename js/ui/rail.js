@@ -192,11 +192,13 @@ export class Rail {
   }
   results(T) {
     const { app } = this, L = this.lesson, g = grade(L, T), weak = g.rows.filter(r => r.right < r.of);
+    const up = app.upNext(), pass = g.percent >= PASS, on = up?.topic ? this.btn('Next topic', () => { location.hash = up.topic.id; }, pass, { 'aria-label': `Next topic: ${up.topic.title}` }) : this.btn('Finish topic', () => app.home(), pass && !!up);
     return [[el('h2', {}, el('span', { class: 'score', text: `${g.percent}%` }), `: ${g.right} of ${g.of} right`),
       el('p', { text: g.percent >= PASS ? 'You know this topic well. Go over anything you missed below.' : `Not at ${PASS}% yet. Study the chapters below, then try a new version of the test.` }),
+      up && el('p', { class: 'upnext' }, up.topic ? ['Next in ', up.binder.title, ': ', el('b', { text: up.topic.title })] : up.binder.choose ? 'That is everything for this language at this level.' : app.after(up.binder) ? 'This is the last topic left. Reach 90% to finish the binder.' : 'You have mastered everything in this binder.'),
       el('ul', { class: 'bars' }, g.rows.map(r => el('li', {}, el('span', { text: r.title }), el('meter', { min: 0, max: r.of, value: r.right, 'aria-hidden': 'true' }), el('b', { text: `${r.right} of ${r.of}` }), r.right < r.of ? this.btn('Study', () => this.go(r.i, 'learn'), false, { 'aria-label': `Study ${r.title}` }) : el('span')))),
       el('h3', { text: weak.length ? 'Every question, starting with the ones you missed' : 'Every question' }),
       ...[...T.items].sort((a, b) => isRight(find(L, a), a.a) - isRight(find(L, b), b.a)).map(it => { const q = find(L, it), ok = isRight(q, it.a), mine = it.a === null || it.a === '' ? 'no answer' : q.options ? q.options[it.a] : it.a; return el('section', { class: 'q' }, el('p', {}, rich(q.q)), !ok && el('p', { class: 'quiet' }, 'You said: ', rich(String(mine))), el('p', { class: `say ${ok ? 'ok' : ''}` }, el('b', {}, ok ? 'Right: ' : 'Answer: ', rich(answerText(q))), '. ', rich(q.why))); })],
-    [this.btn('Finish topic', () => app.home()), this.btn('Try a new version', () => { app.saved.tests[L.id] = makeTest(L, app.saved.scores[L.id].tries); app.remember(); this.render(true); }, g.percent < PASS)]];
+    [on, this.btn('Try a new version', () => { app.saved.tests[L.id] = makeTest(L, app.saved.scores[L.id].tries); app.remember(); this.render(true); }, g.percent < PASS)]];
   }
 }

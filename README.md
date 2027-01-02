@@ -6,6 +6,7 @@ A study app for Grades 1 to 12, AP courses and university years 1 to 4+.
 - **AP follows College Board's published outlines** for 2026-27. This project is not connected with College Board. Exam formats change, so check them each year.
 - **A topic added to the map but not yet written** still opens: Claude writes each chapter on demand, then answers its questions again without the key and drops any where the two disagree. This needs the page to run inside Claude, or on `server.mjs` with a key.
 
+- **Binders** hold one subject for one grade. Open one and it takes you through the whole year in teaching order, one topic after another.
 - **My own** turns any file or text into a lesson: PDF, Word, PowerPoint, Excel, e-books, web pages, code, photos and scans, or just a topic. Ideas come one at a time with quick checks, then activities, an explain-it-yourself box, practice and a final test. It needs AI (inside Claude, or `server.mjs` with a key). Sound, video and links cannot be read, and pictures inside documents are skipped.
 
 Every chapter goes **Try it** (when there is a 3D model), **Learn**, **Practice**. A study sheet and a final test (three questions a chapter) close each topic. 90% counts as mastered.
